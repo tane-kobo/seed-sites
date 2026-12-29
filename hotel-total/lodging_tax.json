@@ -183,7 +183,8 @@
     "sapporo-city",
     "hakodate-city",
     "otaru-city",
-    "kutchan-town"
+    "kutchan-town",
+    "tomakomai-city"
    ],
    "kind": "lodging",
    "basis": "per person per night",
@@ -216,6 +217,9 @@
    "unverified_note": "市町村独自税がある地域では道税に上乗せ（併課）。倶知安町・ニセコ町など定率3%の町で道税がどう扱われるか（3%に道税分を含むのか別途加算か）は検索で確認できず。道と同日に札幌・旭川など15市町村が独自税を導入（報道）。",
    "within": {
     "kutchan-town": {
+     "unverified": true
+    },
+    "tomakomai-city": {
      "unverified": true
     }
    }
@@ -1179,18 +1183,24 @@
    "applies_with": [],
    "kind": "lodging",
    "basis": "per person per night",
-   "price_basis": "",
-   "brackets": [],
+   "price_basis": "宿泊料金（1人1泊）。消費税等の扱いは未確認",
+   "brackets": [
+    { "min_price": 0, "max_price": 9999, "tax": 100 },
+    { "min_price": 10000, "max_price": 19999, "tax": 300 },
+    { "min_price": 20000, "max_price": 29999, "tax": 500 },
+    { "min_price": 30000, "max_price": 49999, "tax": 800 },
+    { "min_price": 50000, "max_price": 99999, "tax": 1500 },
+    { "min_price": 100000, "max_price": null, "tax": 3000 }
+   ],
    "rate_percent": null,
    "cap": null,
-   "exemptions": "",
-   "effective_from": null,
+   "exemptions": "修学旅行等の参加者（引率者含む）、12歳未満は課税免除。",
+   "effective_from": "2026-10-01",
    "future": [],
-   "source_url": "https://www.soumu.go.jp/menu_news/s-news/01zeimu02_02000430.html",
-   "secondary_url": "https://kenpo.jp.fujitsu.com/content/files/information/2026/hoyojyo/202608_nasu_shukuhakuzei.pdf",
-   "verified": false,
-   "unverified_note": "総務大臣同意2025-09-30（公式）。二次情報：2026-10-01宿泊分から、1万円未満100円、1万-2万円未満300円…10万円以上最大3,000円の段階制。全区分は未確認。",
-   "record_status": "planned"
+   "source_url": "https://www.soumu.go.jp/main_content/001033235.pdf",
+   "secondary_url": "",
+   "verified": true,
+   "unverified_note": "総務省同意資料（2025-09-30）で税率確認。施行日2026-10-01は同資料の『予定』。那須町公式ページは未取得。"
   },
   {
    "id": "shirahama-town",
@@ -1200,18 +1210,22 @@
    "applies_with": [],
    "kind": "lodging",
    "basis": "per person per night",
-   "price_basis": "",
-   "brackets": [],
+   "price_basis": "宿泊料金（1人1泊）。消費税等の扱いは未確認",
+   "brackets": [
+    { "min_price": 0, "max_price": 9999, "tax": 200 },
+    { "min_price": 10000, "max_price": 19999, "tax": 300 },
+    { "min_price": 20000, "max_price": 49999, "tax": 500 },
+    { "min_price": 50000, "max_price": null, "tax": 1000 }
+   ],
    "rate_percent": null,
    "cap": null,
-   "exemptions": "",
-   "effective_from": null,
+   "exemptions": "修学旅行等の参加者（引率者含む）、12歳未満、災害の被災者は課税免除。",
+   "effective_from": "2027-03-01",
    "future": [],
-   "source_url": "",
-   "secondary_url": "https://www.tokutakublog.com/shukuhakuzei-ichiran/",
-   "verified": false,
-   "unverified_note": "二次情報：2027-03-01施行予定、1万円未満200円〜5万円以上1,000円の段階制。",
-   "record_status": "planned"
+   "source_url": "https://www.soumu.go.jp/main_content/001093325.pdf",
+   "secondary_url": "",
+   "verified": true,
+   "unverified_note": "未施行（2027-03-01施行予定、総務大臣同意2026-09-30）。"
   },
   {
    "id": "yamagata-city",
@@ -1221,18 +1235,17 @@
    "applies_with": [],
    "kind": "lodging",
    "basis": "per person per night",
-   "price_basis": "",
+   "price_basis": "宿泊料金（1人1泊）。消費税等の扱いは未確認",
    "brackets": [],
-   "rate_percent": null,
+   "rate_percent": 3,
    "cap": null,
-   "exemptions": "",
-   "effective_from": null,
+   "exemptions": "修学旅行等の参加者（引率者含む）は課税免除。",
+   "effective_from": "2027-04-01",
    "future": [],
    "source_url": "https://www.soumu.go.jp/main_content/001080174.pdf",
-   "secondary_url": "https://miyako.com/lab/zei/2026-07-shukuhakuzei-shinki-donyu/",
-   "verified": false,
-   "unverified_note": "総務大臣同意2026-06-30（公式）。二次情報：宿泊料金の3%定率、免税点なし、2027-04-01施行予定。",
-   "record_status": "planned"
+   "secondary_url": "",
+   "verified": true,
+   "unverified_note": "未施行（2027-04-01施行予定、総務大臣同意2026-06-30）。免税点の記載は同資料にない。"
   },
   {
    "id": "tomakomai-city",
@@ -1244,18 +1257,17 @@
    ],
    "kind": "lodging",
    "basis": "per person per night",
-   "price_basis": "",
+   "price_basis": "宿泊料金（1人1泊）。消費税等の扱いは未確認",
    "brackets": [],
-   "rate_percent": null,
+   "rate_percent": 3,
    "cap": null,
-   "exemptions": "",
-   "effective_from": null,
+   "exemptions": "修学旅行等・認定こども園、保育所等の行事の参加者（引率者含む）は課税免除。",
+   "effective_from": "2027-04-01",
    "future": [],
-   "source_url": "",
-   "secondary_url": "https://miyako.com/lab/zei/2026-07-shukuhakuzei-shinki-donyu/",
-   "verified": false,
-   "unverified_note": "二次情報：道税込み合計で宿泊料金の3%、2027-04-01施行予定。",
-   "record_status": "planned"
+   "source_url": "https://www.soumu.go.jp/main_content/001080171.pdf",
+   "secondary_url": "",
+   "verified": true,
+   "unverified_note": "未施行（2027-04-01施行予定、総務大臣同意2026-06-30）。総務省資料の税率は3%。二次情報（miyako.com）は『道税込み合計で3%』としており、道税との合算の扱いは未確認（総額に入れない）。"
   },
   {
    "id": "ibusuki-city",
@@ -1265,18 +1277,19 @@
    "applies_with": [],
    "kind": "lodging",
    "basis": "per person per night",
-   "price_basis": "",
-   "brackets": [],
+   "price_basis": "定額のため金額判定なし",
+   "brackets": [
+    { "min_price": 0, "max_price": null, "tax": 200 }
+   ],
    "rate_percent": null,
    "cap": null,
-   "exemptions": "",
-   "effective_from": null,
+   "exemptions": "12歳に達する日以後の最初の3月31日までの者、修学旅行等の参加者（引率者含む）は課税免除。",
+   "effective_from": "2027-04-01",
    "future": [],
-   "source_url": "",
-   "secondary_url": "https://www.tokutakublog.com/shukuhakuzei-ichiran/",
-   "verified": false,
-   "unverified_note": "二次情報：1人1泊200円、2027-04-01施行予定。",
-   "record_status": "planned"
+   "source_url": "https://www.soumu.go.jp/main_content/001093327.pdf",
+   "secondary_url": "",
+   "verified": true,
+   "unverified_note": "未施行（2027-04-01施行予定、総務大臣同意2026-09-30）。"
   },
   {
    "id": "okayama-city",
@@ -1296,7 +1309,7 @@
    "source_url": "https://www.city.okayama.jp/kurashi/0000084306.html",
    "secondary_url": "",
    "verified": false,
-   "unverified_note": "市資料（2026-08）：200円一律、免税点・課税免除なしの条例案を2026年9月議会に提出予定、2027年度中の導入目標。可決・施行日は未確認。",
+   "unverified_note": "市資料（2026-08）：200円一律、免税点・課税免除なしの条例案を2026年9月議会に提出予定、2027年度中の導入目標。可決・施行日は未確認。2026-12-29 追記：市公式ページで2026-09-17に条例可決・同日国へ協議書提出・2027-10-01導入に向け準備中と確認。総務大臣同意と税額は開いたページでは未確認。",
    "record_status": "planned"
   },
   {
@@ -1317,7 +1330,7 @@
    "source_url": "https://www.kanaloco.jp/news/government/article-1284084.html",
    "secondary_url": "",
    "verified": false,
-   "unverified_note": "報道：2028年4月導入予定、1人1泊350円一律、全国初の法定外普通税とする方針（条例未成立）。入湯税（標準150円）は現行で課税。",
+   "unverified_note": "報道：2028年4月導入予定、1人1泊350円一律、全国初の法定外普通税とする方針（条例未成立）。入湯税（標準150円）は現行で課税。2026-12-29 追記：町公式ページは開けず。検索でも町議会の可決は確認できず。",
    "record_status": "planned"
   },
   {
@@ -1338,7 +1351,7 @@
    "source_url": "https://www.city.kamakura.kanagawa.jp/kankou/documents/02dai3kaisiryou.pdf",
    "secondary_url": "",
    "verified": false,
-   "unverified_note": "市が検討委員会を2026-02設置、事務局案は1人1泊300円一律。2026-06〜07パブコメ。導入時期未定。",
+   "unverified_note": "市が検討委員会を2026-02設置、事務局案は1人1泊300円一律。2026-06〜07パブコメ。導入時期未定。2026-12-29 追記：条例の可決は検索で確認できず（市の制度案PDFは開けず）。",
    "record_status": "planned"
   },
   {
@@ -1553,7 +1566,7 @@
    "source_url": "",
    "secondary_url": "https://www.town.shirahama.wakayama.jp/material/files/group/12/sankousiryou1.pdf",
    "verified": false,
-   "unverified_note": "白浜町の検討資料（他市比較表）と報道（data-max.co.jp）で確認。別府市公式・施行日は未確認（報道では『可決されれば翌年3月施行』）。境界は資料表記どおり6,000円以下/6,001-50,000円/50,001円以上。"
+   "unverified_note": "2026-12-29 再検索でも別府市公式の税率ページは見つからず。白浜町の検討資料（他市比較表）と報道（data-max.co.jp）で確認。別府市公式・施行日は未確認（報道では『可決されれば翌年3月施行』）。境界は資料表記どおり6,000円以下/6,001-50,000円/50,001円以上。"
   }
  ],
  "within_note": "within：市町村の税がある地域での都道府県税の額（同じ記録の exemptions・unverified_note の記載から）。unverified=true は合計の扱いが確認できていない組み合わせ（総額に入れない）。",

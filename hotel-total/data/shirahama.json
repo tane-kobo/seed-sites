@@ -17,11 +17,39 @@
    "name_ja": "白浜町（和歌山県）",
    "name_en": "Shirahama Town",
    "kind": "lodging",
-   "status": "planned",
+   "status": "active",
    "current": null,
-   "upcoming": [],
-   "price_basis": "",
-   "source_url": "",
+   "upcoming": [
+    {
+     "effective_from": "2027-03-01",
+     "brackets": [
+      {
+       "min_price": 0,
+       "max_price": 9999,
+       "tax": 200
+      },
+      {
+       "min_price": 10000,
+       "max_price": 19999,
+       "tax": 300
+      },
+      {
+       "min_price": 20000,
+       "max_price": 49999,
+       "tax": 500
+      },
+      {
+       "min_price": 50000,
+       "max_price": null,
+       "tax": 1000
+      }
+     ],
+     "rate": null,
+     "cap": null
+    }
+   ],
+   "price_basis": "宿泊料金（1人1泊）。消費税等の扱いは未確認",
+   "source_url": "https://www.soumu.go.jp/main_content/001093325.pdf",
    "checked": "2026-12-29"
   }
  ],

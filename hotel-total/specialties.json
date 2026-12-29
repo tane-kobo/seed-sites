@@ -1,0 +1,4131 @@
+{
+ "checked": "2026-12-29",
+ "note": "Official hosts (maff.go.jp, meti.go.jp, gi-act.maff.go.jp, densan-kyokai) were not reachable from the build environment. Every item was transcribed from web-search snippets of the official pages listed in source_url, so verified:false on every item. Cross-checks: GI items sum to 170 domestic products (MAFF says 170 as of 2026-07-10, plus nationwide 日本茶); crafts sum to 244 unique items on the 2025-10-27 METI list + 3 designated 2026-10-22 = 247 (METI press). reg_no is null where the snippet did not show it. GI type and official English names were not available and are null. Craft category is guessed from the name only. Liquor GIs (e.g. 琉球泡盛) are under the National Tax Agency, not MAFF, and are not included.",
+ "sources": [
+  {
+   "name": "農林水産省 地理的表示（GI）保護制度 登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "as_of": "2026-07-10",
+   "reached": false
+  },
+  {
+   "name": "農政局等 GI登録産品ページ (hokkaido)",
+   "url": "https://www.maff.go.jp/hokkaido/suishin/gi/index.html",
+   "reached": false
+  },
+  {
+   "name": "農政局等 GI登録産品ページ (tohoku)",
+   "url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+   "reached": false
+  },
+  {
+   "name": "農政局等 GI登録産品ページ (kanto)",
+   "url": "https://www.maff.go.jp/kanto/keiei/zigyo/gi_act.html",
+   "reached": false
+  },
+  {
+   "name": "農政局等 GI登録産品ページ (hokuriku)",
+   "url": "https://www.maff.go.jp/hokuriku/food/gi/index.html",
+   "reached": false
+  },
+  {
+   "name": "農政局等 GI登録産品ページ (tokai)",
+   "url": "https://www.maff.go.jp/tokai/keiei/shokuhin/chizai/index.html",
+   "reached": false
+  },
+  {
+   "name": "農政局等 GI登録産品ページ (kinki)",
+   "url": "https://www.maff.go.jp/kinki/keiei/tiiki_syokuhin/gi/kinki_gi.html",
+   "reached": false
+  },
+  {
+   "name": "農政局等 GI登録産品ページ (chushi)",
+   "url": "https://www.maff.go.jp/chushi/sesaku/kihon/touroku.html",
+   "reached": false
+  },
+  {
+   "name": "農政局等 GI登録産品ページ (kyushu)",
+   "url": "https://www.maff.go.jp/kyusyu/syokuryou/gi/products.html",
+   "reached": false
+  },
+  {
+   "name": "農政局等 GI登録産品ページ (okinawa)",
+   "url": "https://www.ogb.go.jp/nousui/syokusan/013224",
+   "reached": false
+  },
+  {
+   "name": "農林水産省 プレスリリース「日本茶」をはじめとする3産品をGIとして登録",
+   "url": "https://www.maff.go.jp/j/press/yusyutu_kokusai/chizai/260710.html",
+   "date": "2026-07-10",
+   "reached": false
+  },
+  {
+   "name": "経済産業省 伝統的工芸品指定品目一覧［都道府県別］（参考3）令和7年10月27日現在",
+   "url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf",
+   "reached": false
+  },
+  {
+   "name": "関東経済産業局 伝統的工芸品（東京都23品目）",
+   "url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html",
+   "reached": false
+  },
+  {
+   "name": "経済産業省 プレスリリース 箱根小田原からくり細工・京竹工芸・京七宝を指定（247品目）",
+   "url": "https://www.meti.go.jp/press/2026/10/20261022001.html",
+   "date": "2026-10-22",
+   "reached": false
+  }
+ ],
+ "counts": {
+  "gi_items": 169,
+  "gi_nationwide": 1,
+  "craft_entries": 252,
+  "craft_unique": 247
+ },
+ "nationwide": {
+  "gi": [
+   {
+    "name": "日本茶",
+    "reg_no": 179,
+    "area": "日本国（全国）",
+    "verified": false,
+    "source_url": "https://www.maff.go.jp/j/press/yusyutu_kokusai/chizai/260710.html",
+    "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0179/index.html"
+   }
+  ]
+ },
+ "prefectures": {
+  "北海道": {
+   "gi": [
+    {
+     "name": "夕張メロン",
+     "reg_no": 4,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/hokkaido/suishin/gi/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0004/index.html"
+    },
+    {
+     "name": "十勝川西長いも",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/hokkaido/suishin/gi/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "今金男しゃく",
+     "reg_no": 86,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/hokkaido/suishin/gi/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0086/index.html"
+    },
+    {
+     "name": "檜山海参",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/hokkaido/suishin/gi/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "網走湖産しじみ貝",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/hokkaido/suishin/gi/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "ところピンクにんにく",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/hokkaido/suishin/gi/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "十勝ラクレット",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/hokkaido/suishin/gi/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "浜中養殖うに",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/hokkaido/suishin/gi/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "十勝若牛",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/hokkaido/suishin/gi/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "しりうちにら北の華",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/hokkaido/suishin/gi/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "北海道米",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/hokkaido/suishin/gi/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "二風谷イタ",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "二風谷アツトウシ",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "青森県": {
+   "gi": [
+    {
+     "name": "あおもりカシス",
+     "reg_no": 1,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0001/index.html"
+    },
+    {
+     "name": "十三湖産大和しじみ",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "小川原湖産大和しじみ",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "つるたスチューベン",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "大鰐温泉もやし",
+     "reg_no": 90,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0090/index.html"
+    },
+    {
+     "name": "清水森ナンバ",
+     "reg_no": 105,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0105/index.html"
+    },
+    {
+     "name": "青森の黒にんにく",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "津軽塗",
+     "category": "漆器・木彫",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "岩手県": {
+   "gi": [
+    {
+     "name": "前沢牛",
+     "reg_no": 28,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0028/index.html"
+    },
+    {
+     "name": "岩手野田村荒海ホタテ",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "岩手木炭",
+     "reg_no": 66,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0066/index.html"
+    },
+    {
+     "name": "二子さといも",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "浄法寺漆",
+     "reg_no": 73,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0073/index.html"
+    },
+    {
+     "name": "甲子柿",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "広田湾産イシカゲ貝",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "西わらび",
+     "reg_no": 145,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0145/index.html"
+    },
+    {
+     "name": "川井赤しそ",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "南部鉄器",
+     "category": "金工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "岩谷堂箪笥",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "秀衡塗",
+     "category": "漆器・木彫",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "浄法寺塗",
+     "category": "漆器・木彫",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "宮城県": {
+   "gi": [
+    {
+     "name": "みやぎサーモン",
+     "reg_no": 31,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0031/index.html"
+    },
+    {
+     "name": "岩出山凍り豆腐",
+     "reg_no": 65,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0065/index.html",
+     "note": "東北農政局の県別一覧では宮城県に掲載"
+    },
+    {
+     "name": "河北せり",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "仙台せり",
+     "reg_no": 149,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0149/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "宮城伝統こけし",
+     "category": "人形・こけし",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "雄勝硯",
+     "category": "石工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "鳴子漆器",
+     "category": "漆器・木彫",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "仙台箪笥",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "秋田県": {
+   "gi": [
+    {
+     "name": "大館とんぶり",
+     "reg_no": 32,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0032/index.html"
+    },
+    {
+     "name": "ひばり野オクラ",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "松館しぼり大根",
+     "reg_no": 60,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0060/index.html"
+    },
+    {
+     "name": "いぶりがっこ",
+     "reg_no": 79,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0079/index.html"
+    },
+    {
+     "name": "大竹いちじく",
+     "reg_no": 93,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0093/index.html"
+    },
+    {
+     "name": "かづの牛",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "樺細工",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "川連漆器",
+     "category": "漆器・木彫",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "大館曲げわっぱ",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "秋田杉桶樽",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "山形県": {
+   "gi": [
+    {
+     "name": "米沢牛",
+     "reg_no": 26,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0026/index.html"
+    },
+    {
+     "name": "東根さくらんぼ",
+     "reg_no": 30,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0030/index.html"
+    },
+    {
+     "name": "山形セルリー",
+     "reg_no": 62,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0062/index.html"
+    },
+    {
+     "name": "小笹うるい",
+     "reg_no": 76,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0076/index.html"
+    },
+    {
+     "name": "山形ラ・フランス",
+     "reg_no": 99,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0099/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "山形鋳物",
+     "category": "金工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "置賜紬",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "山形仏壇",
+     "category": "仏壇・仏具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "天童将棋駒",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "羽越しな布",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf",
+     "shared_with_other_prefecture": true
+    }
+   ]
+  },
+  "福島県": {
+   "gi": [
+    {
+     "name": "南郷トマト",
+     "reg_no": 63,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0063/index.html"
+    },
+    {
+     "name": "阿久津曲がりねぎ",
+     "reg_no": 113,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0113/index.html"
+    },
+    {
+     "name": "川俣シャモ",
+     "reg_no": 118,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0118/index.html"
+    },
+    {
+     "name": "伊達のあんぽ柿",
+     "reg_no": 123,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0123/index.html"
+    },
+    {
+     "name": "たむらのエゴマ油",
+     "reg_no": 125,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0125/index.html"
+    },
+    {
+     "name": "昭和かすみ草",
+     "reg_no": 134,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0134/index.html"
+    },
+    {
+     "name": "会津地鶏",
+     "reg_no": 166,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tohoku/seisan/titekizaisan/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0166/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "会津塗",
+     "category": "漆器・木彫",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "大堀相馬焼",
+     "category": "陶磁器",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "会津本郷焼",
+     "category": "陶磁器",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "奥会津編み組細工",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "奥会津昭和からむし織",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "茨城県": {
+   "gi": [
+    {
+     "name": "江戸崎かぼちゃ",
+     "reg_no": 6,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kanto/keiei/zigyo/gi_act.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0006/index.html"
+    },
+    {
+     "name": "飯沼栗",
+     "reg_no": 38,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kanto/keiei/zigyo/gi_act.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0038/index.html"
+    },
+    {
+     "name": "水戸の柔甘ねぎ",
+     "reg_no": 59,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kanto/keiei/zigyo/gi_act.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0059/index.html"
+    },
+    {
+     "name": "奥久慈しゃも",
+     "reg_no": 71,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kanto/keiei/zigyo/gi_act.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0071/index.html"
+    },
+    {
+     "name": "行方かんしょ",
+     "reg_no": 131,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kanto/keiei/zigyo/gi_act.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0131/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "結城紬",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf",
+     "shared_with_other_prefecture": true
+    },
+    {
+     "name": "笠間焼",
+     "category": "陶磁器",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "真壁石燈籠",
+     "category": "石工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "栃木県": {
+   "gi": [
+    {
+     "name": "新里ねぎ",
+     "reg_no": 35,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kanto/keiei/zigyo/gi_act.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0035/index.html"
+    },
+    {
+     "name": "鹿沼在来そば",
+     "reg_no": 136,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kanto/keiei/zigyo/gi_act.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0136/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "結城紬",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf",
+     "shared_with_other_prefecture": true
+    },
+    {
+     "name": "益子焼",
+     "category": "陶磁器",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "群馬県": {
+   "gi": [
+    {
+     "name": "高山きゅうり",
+     "reg_no": 163,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kanto/keiei/zigyo/gi_act.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0163/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "伊勢崎絣",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "桐生織",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "東京都": {
+   "gi": [
+    {
+     "name": "東京しゃも",
+     "reg_no": 77,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kanto/keiei/zigyo/gi_act.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0077/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "村山大島紬",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html"
+    },
+    {
+     "name": "東京染小紋",
+     "category": "染色品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html"
+    },
+    {
+     "name": "本場黄八丈",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html"
+    },
+    {
+     "name": "江戸木目込人形",
+     "category": "人形・こけし",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html",
+     "shared_with_other_prefecture": true
+    },
+    {
+     "name": "東京銀器",
+     "category": "金工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html"
+    },
+    {
+     "name": "東京手描友禅",
+     "category": "染色品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html"
+    },
+    {
+     "name": "多摩織",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html"
+    },
+    {
+     "name": "江戸和竿",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html"
+    },
+    {
+     "name": "江戸指物",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html"
+    },
+    {
+     "name": "江戸からかみ",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html"
+    },
+    {
+     "name": "江戸切子",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html"
+    },
+    {
+     "name": "江戸節句人形",
+     "category": "人形・こけし",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html"
+    },
+    {
+     "name": "江戸木版画",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html"
+    },
+    {
+     "name": "江戸硝子",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html"
+    },
+    {
+     "name": "江戸べっ甲",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html"
+    },
+    {
+     "name": "東京アンチモニー工芸品",
+     "category": "金工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html"
+    },
+    {
+     "name": "東京無地染",
+     "category": "染色品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html"
+    },
+    {
+     "name": "江戸押絵",
+     "category": "人形・こけし",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html"
+    },
+    {
+     "name": "東京三味線",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html"
+    },
+    {
+     "name": "東京琴",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html"
+    },
+    {
+     "name": "江戸表具",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html"
+    },
+    {
+     "name": "東京本染注染",
+     "category": "染色品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html"
+    },
+    {
+     "name": "東京手彫り印章",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.kanto.meti.go.jp/seisaku/chiiki_brand/index_densan.html"
+    }
+   ]
+  },
+  "山梨県": {
+   "gi": [
+    {
+     "name": "あけぼの大豆",
+     "reg_no": 119,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kanto/keiei/zigyo/gi_act.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0119/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "甲州水晶貴石細工",
+     "category": "石工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "甲州印伝",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "甲州手彫印章",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "長野県": {
+   "gi": [
+    {
+     "name": "市田柿",
+     "reg_no": 13,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kanto/keiei/zigyo/gi_act.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0013/index.html"
+    },
+    {
+     "name": "すんき",
+     "reg_no": 34,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kanto/keiei/zigyo/gi_act.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0034/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "信州紬",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "木曽漆器",
+     "category": "漆器・木彫",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "飯山仏壇",
+     "category": "仏壇・仏具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "松本家具",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "内山紙",
+     "category": "和紙",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "南木曽ろくろ細工",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "信州打刃物",
+     "category": "金工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "静岡県": {
+   "gi": [
+    {
+     "name": "三島馬鈴薯",
+     "reg_no": 18,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kanto/keiei/zigyo/gi_act.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0018/index.html"
+    },
+    {
+     "name": "田子の浦しらす",
+     "reg_no": 36,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kanto/keiei/zigyo/gi_act.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0036/index.html"
+    },
+    {
+     "name": "西浦みかん寿太郎",
+     "reg_no": 103,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kanto/keiei/zigyo/gi_act.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0103/index.html"
+    },
+    {
+     "name": "深蒸し菊川茶",
+     "reg_no": 130,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kanto/keiei/zigyo/gi_act.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0130/index.html"
+    },
+    {
+     "name": "浜名湖うなぎ",
+     "reg_no": 177,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/j/press/yusyutu_kokusai/chizai/260710.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0177/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "駿河竹千筋細工",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "駿河雛具",
+     "category": "人形・こけし",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "駿河雛人形",
+     "category": "人形・こけし",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "新潟県": {
+   "gi": [
+    {
+     "name": "くろさき茶豆",
+     "reg_no": 29,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/hokuriku/food/gi/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0029/index.html"
+    },
+    {
+     "name": "津南の雪下にんじん",
+     "reg_no": 81,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/hokuriku/food/gi/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0081/index.html"
+    },
+    {
+     "name": "大口れんこん",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/hokuriku/food/gi/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "塩沢紬",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "小千谷縮",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "小千谷紬",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "村上木彫堆朱",
+     "category": "漆器・木彫",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "本塩沢",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "加茂桐箪笥",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "新潟・白根仏壇",
+     "category": "仏壇・仏具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "長岡仏壇",
+     "category": "仏壇・仏具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "三条仏壇",
+     "category": "仏壇・仏具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "燕鎚起銅器",
+     "category": "金工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "十日町絣",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "十日町明石ちぢみ",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "越後与板打刃物",
+     "category": "金工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "新潟漆器",
+     "category": "漆器・木彫",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "羽越しな布",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf",
+     "shared_with_other_prefecture": true
+    },
+    {
+     "name": "越後三条打刃物",
+     "category": "金工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "佐渡無名異焼",
+     "category": "陶磁器",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "富山県": {
+   "gi": [
+    {
+     "name": "入善ジャンボ西瓜",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/hokuriku/food/gi/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "富山干柿",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/hokuriku/food/gi/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "氷見稲積梅",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/hokuriku/food/gi/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "高岡銅器",
+     "category": "金工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "井波彫刻",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "高岡漆器",
+     "category": "漆器・木彫",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "越中和紙",
+     "category": "和紙",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "庄川挽物木地",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "越中福岡の菅笠",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "石川県": {
+   "gi": [
+    {
+     "name": "加賀丸いも",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/hokuriku/food/gi/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "能登志賀ころ柿",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/hokuriku/food/gi/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "いしり",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/hokuriku/food/gi/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "加賀れんこん",
+     "reg_no": 178,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/hokuriku/food/gi/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0178/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "加賀友禅",
+     "category": "染色品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "九谷焼",
+     "category": "陶磁器",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "輪島塗",
+     "category": "漆器・木彫",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "山中漆器",
+     "category": "漆器・木彫",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "金沢仏壇",
+     "category": "仏壇・仏具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "七尾仏壇",
+     "category": "仏壇・仏具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "金沢漆器",
+     "category": "漆器・木彫",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "牛首紬",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "加賀繍",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "金沢箔",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "福井県": {
+   "gi": [
+    {
+     "name": "吉川ナス",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/hokuriku/food/gi/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "山内かぶら",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/hokuriku/food/gi/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "上庄さといも",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/hokuriku/food/gi/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "若狭小浜小鯛ささ漬",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/hokuriku/food/gi/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "越前がに",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/hokuriku/food/gi/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "越前漆器",
+     "category": "漆器・木彫",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "越前和紙",
+     "category": "和紙",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "若狭めのう細工",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "若狭塗",
+     "category": "漆器・木彫",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "越前打刃物",
+     "category": "金工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "越前焼",
+     "category": "陶磁器",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "越前箪笥",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "岐阜県": {
+   "gi": [
+    {
+     "name": "奥飛騨山之村寒干し大根",
+     "reg_no": 48,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tokai/keiei/shokuhin/chizai/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0048/index.html"
+    },
+    {
+     "name": "堂上蜂屋柿",
+     "reg_no": 50,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tokai/keiei/shokuhin/chizai/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0050/index.html"
+    },
+    {
+     "name": "飛騨牛",
+     "reg_no": 126,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tokai/keiei/shokuhin/chizai/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0126/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "飛騨春慶",
+     "category": "漆器・木彫",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "一位一刀彫",
+     "category": "漆器・木彫",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "美濃焼",
+     "category": "陶磁器",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "美濃和紙",
+     "category": "和紙",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "岐阜提灯",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "岐阜和傘",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "愛知県": {
+   "gi": [
+    {
+     "name": "八丁味噌",
+     "reg_no": 49,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tokai/keiei/shokuhin/chizai/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0049/index.html"
+    },
+    {
+     "name": "豊橋なんぶとうがん",
+     "reg_no": 116,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tokai/keiei/shokuhin/chizai/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0116/index.html"
+    },
+    {
+     "name": "豊橋花穂",
+     "reg_no": 159,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tokai/keiei/shokuhin/chizai/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0159/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "有松・鳴海絞",
+     "category": "染色品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "常滑焼",
+     "category": "陶磁器",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "名古屋仏壇",
+     "category": "仏壇・仏具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "三河仏壇",
+     "category": "仏壇・仏具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "尾張仏具",
+     "category": "仏壇・仏具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "豊橋筆",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "赤津焼",
+     "category": "陶磁器",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "岡崎石工品",
+     "category": "石工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "名古屋桐箪笥",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "名古屋友禅",
+     "category": "染色品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "名古屋黒紋付染",
+     "category": "染色品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "尾張七宝",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "瀬戸染付焼",
+     "category": "陶磁器",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "三州鬼瓦工芸品",
+     "category": "石工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "名古屋節句飾",
+     "category": "人形・こけし",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "三重県": {
+   "gi": [
+    {
+     "name": "特産松阪牛",
+     "reg_no": 25,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/tokai/keiei/shokuhin/chizai/index.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0025/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "伊賀くみひも",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "四日市萬古焼",
+     "category": "陶磁器",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "鈴鹿墨",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "伊賀焼",
+     "category": "陶磁器",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "伊勢形紙",
+     "category": "和紙",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "滋賀県": {
+   "gi": [
+    {
+     "name": "近江牛",
+     "reg_no": 56,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kinki/keiei/tiiki_syokuhin/gi/kinki_gi.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0056/index.html"
+    },
+    {
+     "name": "伊吹そば",
+     "reg_no": 85,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kinki/keiei/tiiki_syokuhin/gi/kinki_gi.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0085/index.html"
+    },
+    {
+     "name": "近江日野産日野菜",
+     "reg_no": 122,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kinki/keiei/tiiki_syokuhin/gi/kinki_gi.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0122/index.html"
+    },
+    {
+     "name": "水口かんぴょう",
+     "reg_no": 150,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kinki/keiei/tiiki_syokuhin/gi/kinki_gi.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0150/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "彦根仏壇",
+     "category": "仏壇・仏具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "信楽焼",
+     "category": "陶磁器",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "近江上布",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "京都府": {
+   "gi": [
+    {
+     "name": "万願寺甘とう",
+     "reg_no": 37,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kinki/keiei/tiiki_syokuhin/gi/kinki_gi.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0037/index.html"
+    },
+    {
+     "name": "京賀茂なす",
+     "reg_no": 165,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kinki/keiei/tiiki_syokuhin/gi/kinki_gi.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0165/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "西陣織",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "京鹿の子絞",
+     "category": "染色品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "京仏壇",
+     "category": "仏壇・仏具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "京仏具",
+     "category": "仏壇・仏具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "京漆器",
+     "category": "漆器・木彫",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "京友禅",
+     "category": "染色品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "京小紋",
+     "category": "染色品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "京指物",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "京繍",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "京くみひも",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "京焼・清水焼",
+     "category": "陶磁器",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "京扇子",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "京うちわ",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "京黒紋付染",
+     "category": "染色品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "京石工芸品",
+     "category": "石工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "京人形",
+     "category": "人形・こけし",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "京表具",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "京竹工芸",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "2026-10-22",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2026/10/20261022001.html"
+    },
+    {
+     "name": "京七宝",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "2026-10-22",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2026/10/20261022001.html"
+    }
+   ]
+  },
+  "大阪府": {
+   "gi": [
+    {
+     "name": "富田林の海老芋",
+     "reg_no": 137,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kinki/keiei/tiiki_syokuhin/gi/kinki_gi.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0137/index.html"
+    },
+    {
+     "name": "泉州水なす",
+     "reg_no": 161,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kinki/keiei/tiiki_syokuhin/gi/kinki_gi.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0161/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "大阪欄間",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "大阪唐木指物",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "堺打刃物",
+     "category": "金工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "大阪仏壇",
+     "category": "仏壇・仏具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "大阪浪華錫器",
+     "category": "金工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "大阪泉州桐箪笥",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "大阪金剛簾",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "浪華本染め",
+     "category": "染色品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "いずみガラス",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "兵庫県": {
+   "gi": [
+    {
+     "name": "但馬牛",
+     "reg_no": 2,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kinki/keiei/tiiki_syokuhin/gi/kinki_gi.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0002/index.html"
+    },
+    {
+     "name": "神戸ビーフ",
+     "reg_no": 3,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kinki/keiei/tiiki_syokuhin/gi/kinki_gi.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0003/index.html"
+    },
+    {
+     "name": "佐用もち大豆",
+     "reg_no": 78,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kinki/keiei/tiiki_syokuhin/gi/kinki_gi.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0078/index.html"
+    },
+    {
+     "name": "淡路島3年とらふぐ",
+     "reg_no": 144,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kinki/keiei/tiiki_syokuhin/gi/kinki_gi.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0144/index.html"
+    },
+    {
+     "name": "揖保乃糸",
+     "reg_no": 154,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kinki/keiei/tiiki_syokuhin/gi/kinki_gi.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0154/index.html"
+    },
+    {
+     "name": "淡路島手延べそうめん",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kinki/keiei/tiiki_syokuhin/gi/kinki_gi.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "播州そろばん",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "丹波立杭焼",
+     "category": "陶磁器",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "出石焼",
+     "category": "陶磁器",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "播州毛鉤",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "豊岡杞柳細工",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "播州三木打刃物",
+     "category": "金工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "奈良県": {
+   "gi": [
+    {
+     "name": "三輪素麺",
+     "reg_no": 12,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kinki/keiei/tiiki_syokuhin/gi/kinki_gi.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0012/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "高山茶筌",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "奈良筆",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "奈良墨",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "和歌山県": {
+   "gi": [
+    {
+     "name": "紀州金山寺味噌",
+     "reg_no": 39,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kinki/keiei/tiiki_syokuhin/gi/kinki_gi.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0039/index.html"
+    },
+    {
+     "name": "わかやま布引だいこん",
+     "reg_no": 108,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kinki/keiei/tiiki_syokuhin/gi/kinki_gi.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0108/index.html"
+    },
+    {
+     "name": "あら川の桃",
+     "reg_no": 133,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kinki/keiei/tiiki_syokuhin/gi/kinki_gi.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0133/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "紀州漆器",
+     "category": "漆器・木彫",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "紀州箪笥",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "紀州へら竿",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "鳥取県": {
+   "gi": [
+    {
+     "name": "鳥取砂丘らっきょう",
+     "reg_no": 11,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/chushi/sesaku/kihon/touroku.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0011/index.html"
+    },
+    {
+     "name": "大山ブロッコリー",
+     "reg_no": 70,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/chushi/sesaku/kihon/touroku.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0070/index.html"
+    },
+    {
+     "name": "こおげ花御所柿",
+     "reg_no": 72,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/chushi/sesaku/kihon/touroku.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0072/index.html"
+    },
+    {
+     "name": "大栄西瓜",
+     "reg_no": 80,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/chushi/sesaku/kihon/touroku.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0080/index.html"
+    },
+    {
+     "name": "伯州美人",
+     "reg_no": 153,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/chushi/sesaku/kihon/touroku.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0153/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "因州和紙",
+     "category": "和紙",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "弓浜絣",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "出雲石燈ろう",
+     "category": "石工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf",
+     "shared_with_other_prefecture": true
+    }
+   ]
+  },
+  "島根県": {
+   "gi": [
+    {
+     "name": "東出雲のまる畑ほし柿",
+     "reg_no": 87,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/chushi/sesaku/kihon/touroku.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0087/index.html"
+    },
+    {
+     "name": "三瓶そば",
+     "reg_no": 91,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/chushi/sesaku/kihon/touroku.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0091/index.html"
+    },
+    {
+     "name": "益田アムスメロン",
+     "reg_no": 162,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/chushi/sesaku/kihon/touroku.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0162/index.html"
+    },
+    {
+     "name": "宍道湖産ヤマトシジミ・宍道湖しじみ",
+     "reg_no": 171,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/chushi/sesaku/kihon/touroku.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0171/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "出雲石燈ろう",
+     "category": "石工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf",
+     "shared_with_other_prefecture": true
+    },
+    {
+     "name": "雲州そろばん",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "石州和紙",
+     "category": "和紙",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "石見焼",
+     "category": "陶磁器",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "岡山県": {
+   "gi": [
+    {
+     "name": "連島ごぼう",
+     "reg_no": 24,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/chushi/sesaku/kihon/touroku.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0024/index.html"
+    },
+    {
+     "name": "備前黒皮かぼちゃ",
+     "reg_no": 143,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/chushi/sesaku/kihon/touroku.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0143/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "勝山竹細工",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "備前焼",
+     "category": "陶磁器",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "広島県": {
+   "gi": [
+    {
+     "name": "比婆牛",
+     "reg_no": 83,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/chushi/sesaku/kihon/touroku.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0083/index.html"
+    },
+    {
+     "name": "豊島タチウオ",
+     "reg_no": 84,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/chushi/sesaku/kihon/touroku.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0084/index.html"
+    },
+    {
+     "name": "大野あさり",
+     "reg_no": 89,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/chushi/sesaku/kihon/touroku.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0089/index.html"
+    },
+    {
+     "name": "福山のくわい",
+     "reg_no": 97,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/chushi/sesaku/kihon/touroku.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0097/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "熊野筆",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "広島仏壇",
+     "category": "仏壇・仏具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "宮島細工",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "福山琴",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "川尻筆",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "山口県": {
+   "gi": [
+    {
+     "name": "下関ふく",
+     "reg_no": 19,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/chushi/sesaku/kihon/touroku.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0019/index.html",
+     "note": "生産地は山口県下関市及び福岡県北九州市門司区"
+    },
+    {
+     "name": "美東ごぼう",
+     "reg_no": 40,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/chushi/sesaku/kihon/touroku.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0040/index.html"
+    },
+    {
+     "name": "徳地やまのいも",
+     "reg_no": 100,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/chushi/sesaku/kihon/touroku.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0100/index.html"
+    },
+    {
+     "name": "長州黒かしわ",
+     "reg_no": 152,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/chushi/sesaku/kihon/touroku.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0152/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "赤間硯",
+     "category": "石工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "大内塗",
+     "category": "漆器・木彫",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "萩焼",
+     "category": "陶磁器",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "徳島県": {
+   "gi": [
+    {
+     "name": "木頭ゆず",
+     "reg_no": 42,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/chushi/sesaku/kihon/touroku.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0042/index.html"
+    },
+    {
+     "name": "阿波尾鶏",
+     "reg_no": 127,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/chushi/sesaku/kihon/touroku.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0127/index.html"
+    },
+    {
+     "name": "徳島すだち",
+     "reg_no": 129,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/chushi/sesaku/kihon/touroku.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0129/index.html"
+    },
+    {
+     "name": "御膳みそ",
+     "reg_no": 167,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/chushi/sesaku/kihon/touroku.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0167/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "阿波和紙",
+     "category": "和紙",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "阿波正藍しじら織",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "大谷焼",
+     "category": "陶磁器",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "香川県": {
+   "gi": [
+    {
+     "name": "香川小原紅早生みかん",
+     "reg_no": 54,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/chushi/sesaku/kihon/touroku.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0054/index.html"
+    },
+    {
+     "name": "善通寺産四角スイカ",
+     "reg_no": 82,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/chushi/sesaku/kihon/touroku.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0082/index.html"
+    },
+    {
+     "name": "サヌキ白みそ",
+     "reg_no": 124,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/chushi/sesaku/kihon/touroku.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0124/index.html"
+    },
+    {
+     "name": "大野豆",
+     "reg_no": 141,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/chushi/sesaku/kihon/touroku.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0141/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "香川漆器",
+     "category": "漆器・木彫",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "丸亀うちわ",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "愛媛県": {
+   "gi": [
+    {
+     "name": "伊予生糸",
+     "reg_no": 10,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/chushi/sesaku/kihon/touroku.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0010/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "砥部焼",
+     "category": "陶磁器",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "大洲和紙",
+     "category": "和紙",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "高知県": {
+   "gi": [
+    {
+     "name": "物部ゆず",
+     "reg_no": 96,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/chushi/sesaku/kihon/touroku.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0096/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "土佐和紙",
+     "category": "和紙",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "土佐打刃物",
+     "category": "金工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "福岡県": {
+   "gi": [
+    {
+     "name": "八女伝統本玉露",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kyusyu/syokuryou/gi/products.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "はかた地どり",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kyusyu/syokuryou/gi/products.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "小石原焼",
+     "category": "陶磁器",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "博多人形",
+     "category": "人形・こけし",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "博多織",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "久留米絣",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "八女福島仏壇",
+     "category": "仏壇・仏具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "上野焼",
+     "category": "陶磁器",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "八女提灯",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "佐賀県": {
+   "gi": [
+    {
+     "name": "女山大根",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kyusyu/syokuryou/gi/products.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "伊万里・有田焼",
+     "category": "陶磁器",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "唐津焼",
+     "category": "陶磁器",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "長崎県": {
+   "gi": [
+    {
+     "name": "対州そば",
+     "reg_no": 61,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kyusyu/syokuryou/gi/products.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0061/index.html"
+    },
+    {
+     "name": "長崎からすみ",
+     "reg_no": 132,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kyusyu/syokuryou/gi/products.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0132/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "三川内焼",
+     "category": "陶磁器",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "波佐見焼",
+     "category": "陶磁器",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "長崎べっ甲",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "熊本県": {
+   "gi": [
+    {
+     "name": "くまもと県産い草",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kyusyu/syokuryou/gi/products.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "くまもと県産い草畳表",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kyusyu/syokuryou/gi/products.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "くまもとあか牛",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kyusyu/syokuryou/gi/products.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "菊池水田ごぼう",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kyusyu/syokuryou/gi/products.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "田浦銀太刀",
+     "reg_no": 88,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kyusyu/syokuryou/gi/products.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0088/index.html"
+    },
+    {
+     "name": "八代特産晩白柚",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kyusyu/syokuryou/gi/products.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "八代生姜",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kyusyu/syokuryou/gi/products.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "くまもと塩トマト",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kyusyu/syokuryou/gi/products.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "やまえ栗",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kyusyu/syokuryou/gi/products.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "くまもと踊る丹頂",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kyusyu/syokuryou/gi/products.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "南関素麺",
+     "reg_no": 174,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kyusyu/syokuryou/gi/products.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0174/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "小代焼",
+     "category": "陶磁器",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "天草陶磁器",
+     "category": "陶磁器",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "肥後象がん",
+     "category": "金工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "山鹿灯籠",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "大分県": {
+   "gi": [
+    {
+     "name": "くにさき七島藺表",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kyusyu/syokuryou/gi/products.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "別府竹細工",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "宮崎県": {
+   "gi": [
+    {
+     "name": "宮崎牛",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kyusyu/syokuryou/gi/products.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "ヤマダイかんしょ",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kyusyu/syokuryou/gi/products.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "米良糸巻大根",
+     "reg_no": 173,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kyusyu/syokuryou/gi/products.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0173/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "本場大島紬",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf",
+     "shared_with_other_prefecture": true
+    },
+    {
+     "name": "都城大弓",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "鹿児島県": {
+   "gi": [
+    {
+     "name": "鹿児島の壺造り黒酢",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kyusyu/syokuryou/gi/products.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "桜島小みかん",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kyusyu/syokuryou/gi/products.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "辺塚だいだい",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kyusyu/syokuryou/gi/products.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "鹿児島黒牛",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kyusyu/syokuryou/gi/products.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "えらぶゆり",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kyusyu/syokuryou/gi/products.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "種子島安納いも",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kyusyu/syokuryou/gi/products.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "種子島レザーリーフファン",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kyusyu/syokuryou/gi/products.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "枕崎鰹節",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kyusyu/syokuryou/gi/products.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    },
+    {
+     "name": "指宿鰹節",
+     "reg_no": null,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.maff.go.jp/kyusyu/syokuryou/gi/products.html",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "本場大島紬",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf",
+     "shared_with_other_prefecture": true
+    },
+    {
+     "name": "川辺仏壇",
+     "category": "仏壇・仏具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "薩摩焼",
+     "category": "陶磁器",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "沖縄県": {
+   "gi": [
+    {
+     "name": "琉球もろみ酢",
+     "reg_no": 44,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.ogb.go.jp/nousui/syokusan/013224",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0044/index.html"
+    },
+    {
+     "name": "ぐしちゃんピーマン",
+     "reg_no": 140,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.ogb.go.jp/nousui/syokusan/013224",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0140/index.html"
+    },
+    {
+     "name": "中城島にんじん",
+     "reg_no": 147,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.ogb.go.jp/nousui/syokusan/013224",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0147/index.html"
+    },
+    {
+     "name": "ちんすこう",
+     "reg_no": 155,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.ogb.go.jp/nousui/syokusan/013224",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0155/index.html"
+    },
+    {
+     "name": "沖縄黒糖",
+     "reg_no": 172,
+     "type": null,
+     "en": null,
+     "verified": false,
+     "source_url": "https://www.ogb.go.jp/nousui/syokusan/013224",
+     "registry_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0172/index.html"
+    }
+   ],
+   "crafts": [
+    {
+     "name": "久米島紬",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "宮古上布",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "読谷山花織",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "読谷山ミンサー",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "壺屋焼",
+     "category": "陶磁器",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "琉球絣",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "首里織",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "琉球びんがた",
+     "category": "染色品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "琉球漆器",
+     "category": "漆器・木彫",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "与那国織",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "喜如嘉の芭蕉布",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "八重山ミンサー",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "八重山上布",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "知花花織",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "南風原花織",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "三線",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "埼玉県": {
+   "gi": [],
+   "crafts": [
+    {
+     "name": "江戸木目込人形",
+     "category": "人形・こけし",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf",
+     "shared_with_other_prefecture": true
+    },
+    {
+     "name": "春日部桐箪笥",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "岩槻人形",
+     "category": "人形・こけし",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "秩父銘仙",
+     "category": "織物",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "行田足袋",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "千葉県": {
+   "gi": [],
+   "crafts": [
+    {
+     "name": "房州うちわ",
+     "category": "その他の工芸品・工芸用具",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "千葉工匠具",
+     "category": "金工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    }
+   ]
+  },
+  "神奈川県": {
+   "gi": [],
+   "crafts": [
+    {
+     "name": "鎌倉彫",
+     "category": "漆器・木彫",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "箱根寄木細工",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "小田原漆器",
+     "category": "漆器・木彫",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "on list as of 2025-10-27",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001-b.pdf"
+    },
+    {
+     "name": "箱根小田原からくり細工",
+     "category": "木工品・竹工品",
+     "category_basis": "name-derived (not from the official list)",
+     "designated": "2026-10-22",
+     "verified": false,
+     "source_url": "https://www.meti.go.jp/press/2026/10/20261022001.html"
+    }
+   ]
+  }
+ },
+ "area_prefecture": {
+  "sapporo": "北海道",
+  "susukino": "北海道",
+  "otaru": "北海道",
+  "hakodate": "北海道",
+  "furano": "北海道",
+  "niseko": "北海道",
+  "asahikawa": "北海道",
+  "biei": "北海道",
+  "noboribetsu": "北海道",
+  "toya": "北海道",
+  "jozankei": "北海道",
+  "kushiro": "北海道",
+  "shiretoko": "北海道",
+  "sendai": "宮城県",
+  "matsushima": "宮城県",
+  "aomori": "青森県",
+  "hirosaki": "青森県",
+  "towada": "青森県",
+  "morioka": "岩手県",
+  "hiraizumi": "岩手県",
+  "akita": "秋田県",
+  "kakunodate": "秋田県",
+  "yamagata": "山形県",
+  "zao": "山形県",
+  "ginzan": "山形県",
+  "akiu": "宮城県",
+  "aizu": "福島県",
+  "fukushima": "福島県",
+  "koriyama": "福島県",
+  "iwaki": "福島県",
+  "tokyo-station": "東京都",
+  "ginza": "東京都",
+  "shinjuku": "東京都",
+  "shibuya": "東京都",
+  "ikebukuro": "東京都",
+  "ueno": "東京都",
+  "asakusa": "東京都",
+  "akihabara": "東京都",
+  "roppongi": "東京都",
+  "shinagawa": "東京都",
+  "odaiba": "東京都",
+  "maihama": "千葉県",
+  "narita": "千葉県",
+  "yokohama": "神奈川県",
+  "kamakura": "神奈川県",
+  "hakone": "神奈川県",
+  "nikko": "栃木県",
+  "kawaguchiko": "山梨県",
+  "nihonbashi": "東京都",
+  "hamamatsucho": "東京都",
+  "shimbashi": "東京都",
+  "akasaka": "東京都",
+  "ebisu": "東京都",
+  "ryogoku": "東京都",
+  "oshiage": "東京都",
+  "kinshicho": "東京都",
+  "suidobashi": "東京都",
+  "ariake": "東京都",
+  "haneda": "東京都",
+  "kamata": "東京都",
+  "asakusabashi": "東京都",
+  "kichijoji": "東京都",
+  "tachikawa": "東京都",
+  "shin-yokohama": "神奈川県",
+  "minatomirai": "神奈川県",
+  "kannai": "神奈川県",
+  "kawasaki": "神奈川県",
+  "enoshima": "神奈川県",
+  "odawara": "神奈川県",
+  "makuhari": "千葉県",
+  "chiba": "千葉県",
+  "omiya": "埼玉県",
+  "kawagoe": "埼玉県",
+  "mito": "茨城県",
+  "tsukuba": "茨城県",
+  "hitachinaka": "茨城県",
+  "utsunomiya": "栃木県",
+  "kinugawa": "栃木県",
+  "kusatsu": "群馬県",
+  "ikaho": "群馬県",
+  "minakami": "群馬県",
+  "takasaki": "群馬県",
+  "tomioka": "群馬県",
+  "kofu": "山梨県",
+  "nagoya": "愛知県",
+  "sakae": "愛知県",
+  "kanazawa": "石川県",
+  "takayama": "岐阜県",
+  "matsumoto": "長野県",
+  "nagano": "長野県",
+  "karuizawa": "長野県",
+  "niigata": "新潟県",
+  "yuzawa": "新潟県",
+  "sado": "新潟県",
+  "toyama": "富山県",
+  "tateyama": "富山県",
+  "kaga": "石川県",
+  "fukui": "福井県",
+  "hakuba": "長野県",
+  "nozawa": "長野県",
+  "yudanaka": "長野県",
+  "tsumago": "長野県",
+  "kamikochi": "長野県",
+  "gifu": "岐阜県",
+  "gero": "岐阜県",
+  "shirakawago": "岐阜県",
+  "shizuoka": "静岡県",
+  "hamamatsu": "静岡県",
+  "atami": "静岡県",
+  "ito": "静岡県",
+  "kanayama": "愛知県",
+  "inuyama": "愛知県",
+  "ghibli": "愛知県",
+  "namba": "大阪府",
+  "umeda": "大阪府",
+  "shin-osaka": "大阪府",
+  "tennoji": "大阪府",
+  "usj": "大阪府",
+  "kyoto-station": "京都府",
+  "gion": "京都府",
+  "arashiyama": "京都府",
+  "nara": "奈良県",
+  "kobe": "兵庫県",
+  "himeji": "兵庫県",
+  "ise": "三重県",
+  "toba": "三重県",
+  "shinsaibashi": "大阪府",
+  "yodoyabashi": "大阪府",
+  "kyobashi": "大阪府",
+  "shin-imamiya": "大阪府",
+  "kix": "大阪府",
+  "karasuma": "京都府",
+  "nijo": "京都府",
+  "higashiyama": "京都府",
+  "uji": "京都府",
+  "amanohashidate": "京都府",
+  "yoshino": "奈良県",
+  "horyuji": "奈良県",
+  "arima": "兵庫県",
+  "kinosaki": "兵庫県",
+  "awaji": "兵庫県",
+  "takarazuka": "兵庫県",
+  "akashi": "兵庫県",
+  "otsu": "滋賀県",
+  "hikone": "滋賀県",
+  "omihachiman": "滋賀県",
+  "wakayama": "和歌山県",
+  "shirahama": "和歌山県",
+  "koyasan": "和歌山県",
+  "katsuura": "和歌山県",
+  "hongu": "和歌山県",
+  "hiroshima": "広島県",
+  "miyajima": "広島県",
+  "okayama": "岡山県",
+  "kurashiki": "岡山県",
+  "tottori": "鳥取県",
+  "matsue": "島根県",
+  "izumo": "島根県",
+  "iwamiginzan": "島根県",
+  "onomichi": "広島県",
+  "fukuyama": "広島県",
+  "hatchobori": "広島県",
+  "shimonoseki": "山口県",
+  "hagi": "山口県",
+  "takamatsu": "香川県",
+  "matsuyama": "愛媛県",
+  "tokushima": "徳島県",
+  "iya": "徳島県",
+  "kotohira": "香川県",
+  "naoshima": "香川県",
+  "shodoshima": "香川県",
+  "dogo": "愛媛県",
+  "kochi": "高知県",
+  "hakata": "福岡県",
+  "tenjin": "福岡県",
+  "beppu": "大分県",
+  "yufuin": "大分県",
+  "nagasaki": "長崎県",
+  "kumamoto": "熊本県",
+  "kagoshima": "鹿児島県",
+  "dazaifu": "福岡県",
+  "kokura": "福岡県",
+  "saga": "佐賀県",
+  "huistenbosch": "長崎県",
+  "unzen": "長崎県",
+  "goto": "長崎県",
+  "aso": "熊本県",
+  "kurokawa": "熊本県",
+  "amakusa": "熊本県",
+  "oita": "大分県",
+  "miyazaki": "宮崎県",
+  "takachiho": "宮崎県",
+  "ibusuki": "鹿児島県",
+  "kirishima": "鹿児島県",
+  "yakushima": "鹿児島県",
+  "amami": "鹿児島県",
+  "naha": "沖縄県",
+  "chatan": "沖縄県",
+  "onna": "沖縄県",
+  "motobu": "沖縄県",
+  "miyako": "沖縄県",
+  "ishigaki": "沖縄県"
+ }
+}

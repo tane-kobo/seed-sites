@@ -5765,14 +5765,15 @@
   {
    "id": "allergen",
    "what": "食物アレルギー表示の対象（特定原材料9品目・特定原材料に準ずるもの20品目）",
-   "detail": "令和8年4月1日施行の食品表示基準改正（令和8年内閣府令第34号）で、カシューナッツが特定原材料（表示義務）へ移行、ピスタチオが特定原材料に準ずるもの（表示推奨）に追加。カシューナッツの経過措置は令和10年3月31日まで（それまでは表示がない商品もありうる）。",
+   "detail": "令和8年4月1日の改正で、カシューナッツが特定原材料（表示義務）に追加、ピスタチオが特定原材料に準ずるもの（表示推奨）に追加。カシューナッツは2年間の経過措置があり、その間は表示がない商品もありうる。",
    "urls": [
     "https://www.caa.go.jp/policies/policy/food_labeling/food_sanitation/allergy/",
-    "https://www.mhlw.go.jp/content/10905000/001704059.pdf"
+    "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_261001_07.pdf",
+    "https://www.caa.go.jp/policies/policy/food_labeling/food_sanitation/allergy/assets/food_labeling_cms204_260401_03.pdf"
    ],
    "checked": "2026-12-29",
-   "status": "partly_verified",
-   "status_note": "公的資料（厚生労働省・自治体の事務連絡）の検索結果の要約で確認。この作業環境から消費者庁のページは直接開けなかったため、seed の点検で原文を開いて確かめること。"
+   "status": "verified",
+   "status_note": "消費者庁「別添 アレルゲンを含む食品に関する表示」の本文で、特定原材料9品目・準ずるもの20品目の全29品目を照合して一致。経過措置は同庁の令和8年4月1日付け事務連絡で確認。"
   },
   {
    "id": "visitor_pain",

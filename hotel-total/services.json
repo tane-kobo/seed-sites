@@ -60,8 +60,8 @@
    "what_en": "Directions, photos, Street View",
    "official_public": false,
    "affiliate": false,
-   "verified": false,
-   "checked": null,
+   "verified": true,
+   "checked": "2026-12-29",
    "kind": "both",
    "platforms": [
     "ios",
@@ -147,8 +147,8 @@
    "what_en": "Safety info, tourist information centers",
    "official_public": true,
    "affiliate": false,
-   "verified": false,
-   "checked": null,
+   "verified": true,
+   "checked": "2026-12-29",
    "kind": "site",
    "platforms": [
     "web"
@@ -185,8 +185,8 @@
    "what_en": "Weather & warnings",
    "official_public": true,
    "affiliate": false,
-   "verified": false,
-   "checked": null,
+   "verified": true,
+   "checked": "2026-12-29",
    "kind": "site",
    "platforms": [
     "web"
@@ -229,8 +229,8 @@
    "what_en": "JR unlimited-ride pass",
    "official_public": true,
    "affiliate": false,
-   "verified": false,
-   "checked": null,
+   "verified": true,
+   "checked": "2026-12-29",
    "kind": "site",
    "platforms": [
     "web"
@@ -311,8 +311,8 @@
    "what_en": "Trains & tickets in western Japan",
    "official_public": true,
    "affiliate": false,
-   "verified": false,
-   "checked": null,
+   "verified": true,
+   "checked": "2026-12-29",
    "kind": "site",
    "platforms": [
     "web"

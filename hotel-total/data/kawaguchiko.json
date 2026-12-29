@@ -39,8 +39,19 @@
  "taxi_fare": {
   "zone": "fujikawaguchiko",
   "name_en": "Fujikawaguchiko",
-  "verified": false,
-  "source_url": "https://www.fujiq-taxi.jp/news/info.php?no=80",
+  "verified": true,
+  "first_m": 1200,
+  "first_yen": 600,
+  "add_m": 229,
+  "add_yen": 100,
+  "night": {
+   "rate": 0.2,
+   "from": "22:00",
+   "to": "05:00"
+  },
+  "night_verified": false,
+  "effective_from": "2023-11-20",
+  "source_url": "https://wwwtb.mlit.go.jp/kanto/content/000304905.pdf",
   "checked": "2026-12-29"
  },
  "base_station": {

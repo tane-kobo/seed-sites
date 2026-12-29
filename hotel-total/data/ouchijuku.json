@@ -1,0 +1,45 @@
+{
+ "id": "ouchijuku",
+ "name_ja": "大内宿",
+ "name_en": "Ouchi-juku",
+ "prefecture_ja": "福島県",
+ "prefecture_en": "Fukushima",
+ "region": "tohoku",
+ "tags": [
+  "heritage"
+ ],
+ "page_en": "https://tane-kobo.github.io/seed-sites/hotel-total/en/area/ouchijuku.html",
+ "page_ja": "https://tane-kobo.github.io/seed-sites/hotel-total/area/ouchijuku.html",
+ "generated": "2026-12-29",
+ "lodging_tax": [],
+ "taxi_fare": null,
+ "base_station": {
+  "name_ja": "湯野上温泉",
+  "name_en": "湯野上温泉",
+  "lat": 37.30403,
+  "lon": 139.89518,
+  "operators": [
+   "会津鉄道"
+  ]
+ },
+ "stations_within_10min_walk": 1,
+ "stations_within_20min_walk": 1,
+ "same_name_stations": [],
+ "sights": [
+  {
+   "name_en": "Ouchi-juku",
+   "name_ja": "大内宿",
+   "nearest_station_ja": "湯野上温泉",
+   "straight_line_m_from_base": 0
+  }
+ ],
+ "walk_assumption": "80 m per minute; straight-line distance between station coordinates",
+ "sources": [
+  {
+   "what": "stations and lines",
+   "name": "Based on National Land Numerical Information (Railway data, N02-24), MLIT Japan",
+   "license": "CC BY 4.0",
+   "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2024.html"
+  }
+ ]
+}

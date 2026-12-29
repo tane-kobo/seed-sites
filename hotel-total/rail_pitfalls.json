@@ -1159,6 +1159,213 @@
    "verified": true,
    "checked": "2026-12-29",
    "note": "Seat fee varies between JR Hokkaido pages (¥840 / ¥1,000 / ticketless ¥800); not stated here."
+  },
+  {
+   "id": "tobu-revaty-shimoimaichi-split",
+   "region": "kanto",
+   "stations": [
+    "浅草",
+    "下今市",
+    "東武日光",
+    "鬼怒川温泉",
+    "会津田島"
+   ],
+   "lines": [
+    "東武鉄道|日光線",
+    "東武鉄道|鬼怒川線"
+   ],
+   "kind": "split_couple",
+   "title_ja": "東武の特急リバティには下今市で行き先が分かれる列車がある",
+   "title_en": "Some Tobu Revaty limited expresses split at Shimo-imaichi",
+   "what_ja": "浅草発の特急リバティの一部は、前3両と後3両で行き先が違う。例：後3両は東武日光行き、前3両は会津田島行き、または鬼怒川温泉行き。",
+   "what_en": "Some Revaty trains from Asakusa carry two destinations: e.g. the rear 3 cars go to Tobu-Nikko while the front 3 go to Aizu-Tajima or Kinugawa-Onsen.",
+   "how_ja": "特急券の号車と、乗る車両の行先表示を確認する。東武日光へ行くのか、鬼怒川方面へ行くのかを乗車前に確かめる。",
+   "how_en": "Check the car number on your ticket and the destination shown on that car before boarding (Nikko vs. Kinugawa/Aizu).",
+   "source_url": "https://www.tobu.co.jp/pdf/timetable/time-table_01_kudari.pdf",
+   "verified": true,
+   "checked": "2026-12-29",
+   "note": "Tobu limited express timetable (revision 2026-03-14) prints 後3両東武日光行／前3両会津田島行 and 前3両鬼怒川温泉行 for specific trains. Not every Revaty splits."
+  },
+  {
+   "id": "sunrise-okayama-split",
+   "region": "chugoku",
+   "stations": [
+    "東京",
+    "岡山",
+    "高松",
+    "出雲市"
+   ],
+   "lines": [
+    "JR西日本|山陽本線",
+    "JR西日本|伯備線",
+    "JR四国|瀬戸大橋線"
+   ],
+   "kind": "split_couple",
+   "title_ja": "寝台特急サンライズは岡山で高松行きと出雲市行きに分かれる",
+   "title_en": "The Sunrise sleeper splits at Okayama for Takamatsu and Izumoshi",
+   "what_ja": "サンライズ瀬戸（高松行き）とサンライズ出雲（出雲市行き）は東京〜岡山を連結して走り、岡山から別の行き先になる。",
+   "what_en": "Sunrise Seto (to Takamatsu) and Sunrise Izumo (to Izumoshi) run coupled between Tokyo and Okayama and go separate ways from Okayama.",
+   "how_ja": "きっぷの列車名（瀬戸か出雲か）と号車を確認し、その車両に乗る。",
+   "how_en": "Check the train name (Seto or Izumo) and car number on your ticket and board that car.",
+   "source_url": "https://www.jr-odekake.net/railroad/train/sunriseseto_izumo/pdf/jikokuhyo.pdf",
+   "verified": true,
+   "checked": "2026-12-29",
+   "note": "Timetable states 岡山―東京間〔サンライズ瀬戸〕に併結. Car numbers not on this page."
+  },
+  {
+   "id": "fukuoka-kaizuka-not-hakata",
+   "region": "kyushu",
+   "stations": [
+    "中洲川端",
+    "天神",
+    "博多",
+    "福岡空港",
+    "貝塚"
+   ],
+   "lines": [
+    "福岡市交通局|空港線",
+    "福岡市交通局|箱崎線"
+   ],
+   "kind": "same_platform_diff_dest",
+   "title_ja": "福岡の地下鉄「貝塚行き」は博多・空港へ行かない",
+   "title_en": "Fukuoka subway trains for Kaizuka do not go to Hakata or the airport",
+   "what_ja": "貝塚行きは中洲川端から箱崎線に入るため、博多・福岡空港方面には行かない。",
+   "what_en": "Kaizuka-bound trains leave the Airport Line at Nakasu-Kawabata for the Hakozaki Line, so they do not reach Hakata or Fukuoka Airport.",
+   "how_ja": "空港・博多へは行先が「福岡空港」「博多」の列車に乗る。乗ってしまったら中洲川端で乗り換える。",
+   "how_en": "For Hakata or the airport, board a train for Fukuoka Airport or Hakata; otherwise change at Nakasu-Kawabata.",
+   "source_url": "https://subway.city.fukuoka.lg.jp/subway/about/pdf/joho/joho_data03.pdf",
+   "verified": true,
+   "checked": "2026-12-29",
+   "note": "Fukuoka City Subway on-board announcement list (as of 2026-06-01)."
+  },
+  {
+   "id": "fukuoka-meinohama-chikuhi",
+   "region": "kyushu",
+   "stations": [
+    "姪浜",
+    "筑前前原",
+    "天神",
+    "博多",
+    "福岡空港"
+   ],
+   "lines": [
+    "福岡市交通局|空港線",
+    "JR九州|筑肥線"
+   ],
+   "kind": "through_service",
+   "title_ja": "姪浜止まりの地下鉄は、筑前前原・唐津方面へは乗り換え",
+   "title_en": "Subway trains ending at Meinohama: change there for Chikuzen-Maebaru and Karatsu",
+   "what_ja": "地下鉄空港線には姪浜止まりと、JR筑肥線の筑前前原方面へそのまま走る列車がある。姪浜行きに乗った場合は姪浜で乗り換えが必要。",
+   "what_en": "Airport Line trains either end at Meinohama or run through onto the JR Chikuhi Line towards Chikuzen-Maebaru. On a Meinohama train you must change there.",
+   "how_ja": "糸島・唐津方面へは行先が「筑前前原」などの列車を確認。姪浜行きなら姪浜で次の列車に乗る。",
+   "how_en": "For Itoshima or Karatsu, look for a train signed Chikuzen-Maebaru or beyond; from a Meinohama train, change at Meinohama.",
+   "source_url": "https://subway.city.fukuoka.lg.jp/subway/about/pdf/joho/joho_data03.pdf",
+   "verified": true,
+   "checked": "2026-12-29",
+   "note": "Announcements: 姪浜終点です。筑前前原・唐津方面はお乗り換えです / この電車は筑前前原行きです."
+  },
+  {
+   "id": "meitetsu-nagoya-centrair",
+   "region": "chubu",
+   "stations": [
+    "名鉄名古屋",
+    "中部国際空港",
+    "河和",
+    "内海"
+   ],
+   "lines": [
+    "名古屋鉄道|名古屋本線",
+    "名古屋鉄道|常滑線",
+    "名古屋鉄道|空港線"
+   ],
+   "kind": "same_platform_diff_dest",
+   "title_ja": "名鉄名古屋駅：河和行き・内海行きは空港へ行かない",
+   "title_en": "Meitetsu Nagoya: Kowa and Utsumi trains do not go to Centrair airport",
+   "what_ja": "空港方面の乗り場には河和・内海方面の列車も来る。また特別車は3番ホーム、一般車は4番ホームと乗り場が分かれている。",
+   "what_en": "Trains for Kowa and Utsumi also use the airport-direction boarding area and do not reach the airport. Reserved (special) cars board from platform 3, ordinary cars from platform 4.",
+   "how_ja": "「中部国際空港行き」を確認して乗る。特別車は3番ホーム、一般車は4番ホームの緑色の乗車位置で待つ。",
+   "how_en": "Board only a train marked for Central Japan International Airport. Special cars: platform 3; ordinary cars: platform 4 at the green boarding marks.",
+   "source_url": "https://www.meitetsu.co.jp/train/centrair/station_1201/",
+   "verified": true,
+   "checked": "2026-12-29",
+   "note": ""
+  },
+  {
+   "id": "tozai-rapid-skips",
+   "region": "kanto",
+   "stations": [
+    "南砂町",
+    "西葛西",
+    "葛西",
+    "南行徳",
+    "行徳",
+    "妙典",
+    "原木中山"
+   ],
+   "lines": [
+    "東京メトロ|東西線"
+   ],
+   "kind": "skips_stations",
+   "title_ja": "東西線の快速は南砂町〜原木中山の多くの駅を通過",
+   "title_en": "Tozai Line rapids skip most stations between Toyocho and Nishi-Funabashi",
+   "what_ja": "快速は南砂町・西葛西・葛西・南行徳・行徳・妙典・原木中山に止まらない（通勤快速は南砂町・西葛西・葛西に停車）。",
+   "what_en": "Rapid trains do not stop at Minami-sunamachi, Nishi-kasai, Kasai, Minami-gyotoku, Gyotoku, Myoden or Baraki-nakayama (Commuter Rapids do stop at the first three).",
+   "how_ja": "これらの駅へは「各駅停車」に乗る。",
+   "how_en": "Take a local train for these stations.",
+   "source_url": "https://www.tokyometro.jp/station/line_tozai/index.html",
+   "verified": true,
+   "checked": "2026-12-29",
+   "note": "Read from the stop markings (快速停車／通勤快速停車) on Tokyo Metro's line page; the page has no sentence listing skipped stations."
+  },
+  {
+   "id": "matsushima-two-stations",
+   "region": "tohoku",
+   "stations": [
+    "仙台",
+    "松島海岸",
+    "松島"
+   ],
+   "lines": [
+    "JR東日本|仙石線",
+    "JR東日本|東北本線"
+   ],
+   "kind": "other",
+   "title_ja": "松島は「松島海岸駅」と「松島駅」が別の路線",
+   "title_en": "Matsushima has two stations on different lines: Matsushima-kaigan and Matsushima",
+   "what_ja": "瑞巌寺へは仙石線の松島海岸駅から徒歩10分、東北本線の松島駅からは徒歩25分。名前につられて松島駅へ行くと遠い。",
+   "what_en": "Zuiganji Temple is a 10-minute walk from Matsushima-kaigan (Senseki Line) but 25 minutes from Matsushima Station (Tohoku Main Line).",
+   "how_ja": "観光には仙石線で「松島海岸」を目指す。",
+   "how_en": "For sightseeing, take the Senseki Line to Matsushima-kaigan.",
+   "source_url": "https://zuiganji.or.jp/guide/",
+   "verified": true,
+   "checked": "2026-12-29",
+   "note": "Source is Zuiganji temple's official access guide, not a railway company page."
+  },
+  {
+   "id": "hiroden-hiroshima-st-routes",
+   "region": "chugoku",
+   "stations": [
+    "広島駅",
+    "広電宮島口",
+    "広島港",
+    "江波"
+   ],
+   "lines": [
+    "広島電鉄|本線",
+    "広島電鉄|宇品線",
+    "広島電鉄|江波線"
+   ],
+   "kind": "same_platform_diff_dest",
+   "title_ja": "広島駅の路面電車は系統番号で行き先が違う",
+   "title_en": "Hiroshima Station streetcars: check the route number",
+   "what_ja": "広島駅からは宮島口方面の2号線のほか、広島港行き（1号線・5号線）や江波行き（6号線）も出る。",
+   "what_en": "From Hiroshima Station, route 2 goes to Hiroden-Miyajima-guchi, but routes 1 and 5 go to Hiroshima Port and route 6 to Eba.",
+   "how_ja": "乗る前に車両の系統番号と行先を確認する。宮島へは2号線。",
+   "how_en": "Check the route number and destination on the car; take route 2 for Miyajima.",
+   "source_url": "https://www.hiroden.co.jp/train/route-guide/stop-guide/m01.html",
+   "verified": true,
+   "checked": "2026-12-29",
+   "note": "Route sections also per https://www.hiroden.co.jp/train/route-guide/route-all.html. Platform assignment not stated on the page."
   }
  ]
 }

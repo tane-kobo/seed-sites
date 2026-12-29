@@ -224,3 +224,14 @@ Data checked: lodging tax 2026-12-29, taxi fares 2026-12-29. Languages: ja, en.
 - [Appi Kogen (安比高原)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/appi.html): Iwate; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/appi.json
 - [Lake Tazawa & Nyuto Onsen (田沢湖・乳頭温泉郷)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/tazawako.html): Akita; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/tazawako.json
 - [Yamadera (山寺)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/yamadera.html): Yamagata; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/yamadera.json
+- [Chubu Centrair Airport (中部国際空港)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/centrair.html): Aichi; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/centrair.json
+- [Yonezawa (米沢)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/yonezawa.html): Yamagata; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/yonezawa.json
+- [Kamogawa (鴨川)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kamogawa.html): Chiba; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kamogawa.json
+- [Mt. Takao (高尾山)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/takao.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/takao.json
+- [Yugawara Onsen (湯河原温泉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/yugawara.html): Kanagawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/yugawara.json
+- [Ouchi-juku (大内宿)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/ouchijuku.html): Fukushima; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/ouchijuku.json
+- [Naruko Onsen (鳴子温泉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/naruko.html): Miyagi; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/naruko.json
+- [Chichibu (秩父)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/chichibu.html): Saitama; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/chichibu.json
+- [Nasu (那須)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/nasu.html): Tochigi; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/nasu.json
+- [Isawa Onsen (石和温泉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/isawa.html): Yamanashi; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/isawa.json
+- [Myoko Kogen (妙高高原)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/myoko.html): Niigata; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/myoko.json

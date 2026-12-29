@@ -315,8 +315,8 @@
    "first_yen": 600,
    "add_m": 229,
    "add_yen": 100,
-   "time_sec": null,
-   "time_yen": null,
+   "time_sec": 85,
+   "time_yen": 100,
    "night": {
     "rate": 0.2,
     "from": "22:00",
@@ -324,11 +324,11 @@
    },
    "night_verified": false,
    "effective_from": "2023-11-20",
-   "revision": "Yamanashi A地区(国中/甲府) revised 2026-06-22 (1.1km/600, 231m/100); B地区 2026 revision NOT confirmed (one blog claims statewide).",
-   "source_url": "https://www.fujiq-taxi.jp/news/info.php?no=80",
-   "verified": false,
+   "revision": "Revised 2023-11-20 (old: 1.8km/740, 240m/90). The 2026-06-22 Kanto revision covers Yamanashi A地区 (旧山梨県A地区) only, not B地区.",
+   "source_url": "https://wwwtb.mlit.go.jp/kanto/content/000304905.pdf",
+   "verified": true,
    "fields_unverified": [],
-   "unverified_note": "Operator notice (Fujikyu taxi) for B地区 2023 revision; Kanto bureau 2023 release covers B地区 but figures not read. Check whether 2026-06-22 revision extended to B地区. | night: nationwide standard (深夜早朝割増 原則22時〜5時・2割, per 近畿運輸局 運賃制度公示); not confirmed for this zone specifically"
+   "unverified_note": "2026-12-29 関東運輸局の公式PDF本文で山梨県B地区の普通車上限運賃（1.2km/600円、229m/100円、1分25秒/100円）を確認。2026-05-22発表の改定（000374206.pdf）の適用地域にB地区は含まれない。それより後のB地区の改定は見つかっていない（全件は未確認）。 | night: 全国の原則（22時〜5時・2割）。この地区では未確認"
   },
   {
    "id": "nikko",
@@ -608,7 +608,7 @@
    "source_url": "https://www.okinawatimes.co.jp/articles/-/1908807",
    "verified": false,
    "fields_unverified": [],
-   "unverified_note": "News (沖縄タイムス/琉球新報) citing 沖縄総合事務局; 350m from news summary + trvlogue. | night: nationwide standard (深夜早朝割増 原則22時〜5時・2割, per 近畿運輸局 運賃制度公示); not confirmed for this zone specifically"
+   "unverified_note": "2026-12-29 追記：公式の公示は開けず（沖縄総合事務局のサイトは2026-12-28〜2027-01-04停止。1月4日以降に再確認）。琉球新報の記事（ryukyushimpo.jp/economics/entry-5478349.html）でも 1.65km/650円・350m/100円・8月24日からと一致。時間距離併用の数字は未確認。 | News (沖縄タイムス/琉球新報) citing 沖縄総合事務局; 350m from news summary + trvlogue. | night: nationwide standard (深夜早朝割増 原則22時〜5時・2割, per 近畿運輸局 運賃制度公示); not confirmed for this zone specifically"
   },
   {
    "id": "beppu",
@@ -618,8 +618,8 @@
    "first_yen": 650,
    "add_m": 299,
    "add_yen": 100,
-   "time_sec": null,
-   "time_yen": null,
+   "time_sec": 110,
+   "time_yen": 100,
    "night": {
     "rate": 0.2,
     "from": "22:00",
@@ -628,10 +628,10 @@
    "night_verified": false,
    "effective_from": "2026-07-01",
    "revision": "Revised 2026-07-01 (old: 1000m/550, 160m/50).",
-   "source_url": "https://www.oita-press.co.jp/1010000000/2026/06/02/JDC2026060201952",
-   "verified": false,
+   "source_url": "https://wwwtb.mlit.go.jp/kyushu/content/000375104.pdf",
+   "verified": true,
    "fields_unverified": [],
-   "unverified_note": "News (大分合同/OBS) citing Kyushu bureau; statewide, Beppu not individually confirmed. | night: nationwide standard (深夜早朝割増 原則22時〜5時・2割, per 近畿運輸局 運賃制度公示); not confirmed for this zone specifically"
+   "unverified_note": "2026-12-29 九州運輸局の公式PDF本文で大分ブロック（大分県全域＝別府を含む）の普通車上限運賃（1.0km/650円、299m/100円、1分50秒/100円）を確認。 | night: 全国の原則（22時〜5時・2割）。この地区では未確認"
   },
   {
    "id": "okayama",

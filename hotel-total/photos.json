@@ -1,0 +1,604 @@
+{
+ "source": "Wikimedia Commons",
+ "fetched": "2026-12-29",
+ "note": "Photos from Wikimedia Commons under CC0 / Public domain / CC BY / CC BY-SA only. Show author + license (with link) + file page link next to each photo. Chosen automatically by search; a photo may not show exactly the named place.",
+ "areas": {
+  "sapporo": [
+   {
+    "for": "area",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/%E6%9C%AD%E5%B9%8C%E9%A7%85.jpg/960px-%E6%9C%AD%E5%B9%8C%E9%A7%85.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E6%9C%AD%E5%B9%8C%E9%A7%85.jpg",
+    "w": 3840,
+    "h": 2160,
+    "author": "RTNN",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:札幌駅.jpg"
+   },
+   {
+    "for": "Odori Park",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Shiryokan_%2816169282072%29.jpg/960px-Shiryokan_%2816169282072%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Shiryokan_(16169282072).jpg",
+    "w": 4000,
+    "h": 3000,
+    "author": "redlegsfan21",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "File:Shiryokan (16169282072).jpg"
+   },
+   {
+    "for": "Sapporo Clock Tower",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Sapporo_Clock_Tower_Hokkaido_Japan_2.jpg/960px-Sapporo_Clock_Tower_Hokkaido_Japan_2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sapporo_Clock_Tower_Hokkaido_Japan_2.jpg",
+    "w": 1280,
+    "h": 960,
+    "author": "Unknown author",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "File:Sapporo Clock Tower Hokkaido Japan 2.jpg"
+   }
+  ],
+  "susukino": [
+   {
+    "for": "area",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Chuo_Sapporo_S4W4S4W3_01s4s3200.jpg/960px-Chuo_Sapporo_S4W4S4W3_01s4s3200.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chuo_Sapporo_S4W4S4W3_01s4s3200.jpg",
+    "w": 3200,
+    "h": 2133,
+    "author": "663highland",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "title": "File:Chuo Sapporo S4W4S4W3 01s4s3200.jpg"
+   },
+   {
+    "for": "Tanukikoji Shopping Street",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/%E7%8B%B8%E5%B0%8F%E8%B7%AF%E5%95%86%E5%BA%97%E8%A1%97%EF%BC%88Tanuki_Koji_Shopping_Arcade%EF%BC%89_-_panoramio.jpg/960px-%E7%8B%B8%E5%B0%8F%E8%B7%AF%E5%95%86%E5%BA%97%E8%A1%97%EF%BC%88Tanuki_Koji_Shopping_Arcade%EF%BC%89_-_panoramio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E7%8B%B8%E5%B0%8F%E8%B7%AF%E5%95%86%E5%BA%97%E8%A1%97%EF%BC%88Tanuki_Koji_Shopping_Arcade%EF%BC%89_-_panoramio.jpg",
+    "w": 2216,
+    "h": 1479,
+    "author": "t-konno",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "File:狸小路商店街（Tanuki Koji Shopping Arcade） - panoramio.jpg"
+   },
+   {
+    "for": "Odori Park",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Shiryokan_%2816169282072%29.jpg/960px-Shiryokan_%2816169282072%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Shiryokan_(16169282072).jpg",
+    "w": 4000,
+    "h": 3000,
+    "author": "redlegsfan21",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "File:Shiryokan (16169282072).jpg"
+   }
+  ],
+  "otaru": [
+   {
+    "for": "area",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Otaru_from_Tenguyama.JPG/960px-Otaru_from_Tenguyama.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Otaru_from_Tenguyama.JPG",
+    "w": 2560,
+    "h": 1920,
+    "author": "Soica2001 (talk)",
+    "license": "Public domain",
+    "license_url": "",
+    "title": "File:Otaru from Tenguyama.JPG"
+   }
+  ],
+  "hakodate": [
+   {
+    "for": "area",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/%E4%BA%94%E7%A8%9C%E9%83%AD%E5%85%AC%E5%9C%9220210723-IMG_4861.jpg/960px-%E4%BA%94%E7%A8%9C%E9%83%AD%E5%85%AC%E5%9C%9220210723-IMG_4861.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E4%BA%94%E7%A8%9C%E9%83%AD%E5%85%AC%E5%9C%9220210723-IMG_4861.jpg",
+    "w": 1600,
+    "h": 1067,
+    "author": "くろふね",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "title": "File:五稜郭公園20210723-IMG 4861.jpg"
+   },
+   {
+    "for": "Goryokaku",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/%E4%BA%94%E7%A8%9C%E9%83%AD%E5%85%AC%E5%9C%9220210723-IMG_4820.jpg/960px-%E4%BA%94%E7%A8%9C%E9%83%AD%E5%85%AC%E5%9C%9220210723-IMG_4820.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E4%BA%94%E7%A8%9C%E9%83%AD%E5%85%AC%E5%9C%9220210723-IMG_4820.jpg",
+    "w": 1600,
+    "h": 1067,
+    "author": "くろふね",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "title": "File:五稜郭公園20210723-IMG 4820.jpg"
+   }
+  ],
+  "furano": [
+   {
+    "for": "area",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Furano_Town_-_panoramio.jpg/960px-Furano_Town_-_panoramio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Furano_Town_-_panoramio.jpg",
+    "w": 2256,
+    "h": 1504,
+    "author": "pakku",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "title": "File:Furano Town - panoramio.jpg"
+   }
+  ],
+  "niseko": [
+   {
+    "for": "area",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Mt-nisekoannupuri-summer.jpg/960px-Mt-nisekoannupuri-summer.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mt-nisekoannupuri-summer.jpg",
+    "w": 2848,
+    "h": 2136,
+    "author": "No machine-readable author provided. Oga~commonswiki assumed (based on copyright claims).",
+    "license": "Public domain",
+    "license_url": "",
+    "title": "File:Mt-nisekoannupuri-summer.jpg"
+   }
+  ],
+  "asahikawa": [
+   {
+    "for": "area",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Asahikawa_city_Heiwa_street_shopping_park.jpg/960px-Asahikawa_city_Heiwa_street_shopping_park.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Asahikawa_city_Heiwa_street_shopping_park.jpg",
+    "w": 3648,
+    "h": 2736,
+    "author": "欅 (Keyaki)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "File:Asahikawa city Heiwa street shopping park.jpg"
+   },
+   {
+    "for": "Heiwa-dori Shopping Park",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/%E6%97%AD%E5%B7%9D%E5%B9%B3%E5%92%8C%E9%80%9A%E8%B2%B7%E7%89%A9%E5%85%AC%E5%9C%92_-_panoramio.jpg/960px-%E6%97%AD%E5%B7%9D%E5%B9%B3%E5%92%8C%E9%80%9A%E8%B2%B7%E7%89%A9%E5%85%AC%E5%9C%92_-_panoramio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E6%97%AD%E5%B7%9D%E5%B9%B3%E5%92%8C%E9%80%9A%E8%B2%B7%E7%89%A9%E5%85%AC%E5%9C%92_-_panoramio.jpg",
+    "w": 5184,
+    "h": 3456,
+    "author": "くろふね",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "title": "File:旭川平和通買物公園 - panoramio.jpg"
+   }
+  ],
+  "biei": [
+   {
+    "for": "area",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Hokkaido_-_Biei%2C_Shikisai_no_Oka%2C_july_2007_%28941993652%29.jpg/960px-Hokkaido_-_Biei%2C_Shikisai_no_Oka%2C_july_2007_%28941993652%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hokkaido_-_Biei,_Shikisai_no_Oka,_july_2007_(941993652).jpg",
+    "w": 2560,
+    "h": 1712,
+    "author": "yoppy from Kawasaki, Kanagawa, Japan",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "File:Hokkaido - Biei, Shikisai no Oka, july 2007 (941993652).jpg"
+   },
+   {
+    "for": "Shikisai-no-Oka",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/%E5%9B%9B%E5%AD%A3%E5%BD%A9%E3%81%AE%E4%B8%98-01.JPG/960px-%E5%9B%9B%E5%AD%A3%E5%BD%A9%E3%81%AE%E4%B8%98-01.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E5%AD%A3%E5%BD%A9%E3%81%AE%E4%B8%98-01.JPG",
+    "w": 1936,
+    "h": 1296,
+    "author": "Captain76",
+    "license": "Public domain",
+    "license_url": "",
+    "title": "File:四季彩の丘-01.JPG"
+   }
+  ],
+  "noboribetsu": [
+   {
+    "for": "area",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Noboribetsu_hot_spring_resort01.JPG/960px-Noboribetsu_hot_spring_resort01.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Noboribetsu_hot_spring_resort01.JPG",
+    "w": 3648,
+    "h": 2736,
+    "author": "User:欅",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "File:Noboribetsu hot spring resort01.JPG"
+   },
+   {
+    "for": "Noboribetsu Marine Park Nixe",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/20181106_Nixe_5427_%2848435586636%29.jpg/960px-20181106_Nixe_5427_%2848435586636%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:20181106_Nixe_5427_(48435586636).jpg",
+    "w": 7952,
+    "h": 5304,
+    "author": "Ray Swi-hymn from Sijhih-Taipei, Taiwan",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "File:20181106 Nixe 5427 (48435586636).jpg"
+   }
+  ],
+  "toya": [
+   {
+    "for": "Mt. Usu",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Mt._Usu-shinzan_-_panoramio_%282%29.jpg/960px-Mt._Usu-shinzan_-_panoramio_%282%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mt._Usu-shinzan_-_panoramio_(2).jpg",
+    "w": 2592,
+    "h": 1936,
+    "author": "Kenneth Lee Sutherla…",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "title": "File:Mt. Usu-shinzan - panoramio (2).jpg"
+   }
+  ],
+  "jozankei": [
+   {
+    "for": "area",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/%E8%B1%90%E5%B9%B3%E5%B7%9D_Toyohira_River_-_panoramio.jpg/960px-%E8%B1%90%E5%B9%B3%E5%B7%9D_Toyohira_River_-_panoramio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E8%B1%90%E5%B9%B3%E5%B7%9D_Toyohira_River_-_panoramio.jpg",
+    "w": 2361,
+    "h": 1770,
+    "author": "lienyuan lee",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "title": "File:豐平川 Toyohira River - panoramio.jpg"
+   }
+  ],
+  "kushiro": [
+   {
+    "for": "area",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/JR_Nemuro-Main-Line_Kushiro_Station_building.jpg/960px-JR_Nemuro-Main-Line_Kushiro_Station_building.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:JR_Nemuro-Main-Line_Kushiro_Station_building.jpg",
+    "w": 3567,
+    "h": 2088,
+    "author": "Mister0124",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:JR Nemuro-Main-Line Kushiro Station building.jpg"
+   }
+  ],
+  "shiretoko": [
+   {
+    "for": "area",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Oshinkoshin_Falls_%28Shiretoko%29_%E3%82%AA%E3%82%B7%E3%83%B3%E3%82%B3%E3%82%B7%E3%83%B3%E3%81%AE%E6%BB%9D%28%E7%9F%A5%E5%BA%8A%29.jpg/960px-Oshinkoshin_Falls_%28Shiretoko%29_%E3%82%AA%E3%82%B7%E3%83%B3%E3%82%B3%E3%82%B7%E3%83%B3%E3%81%AE%E6%BB%9D%28%E7%9F%A5%E5%BA%8A%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Oshinkoshin_Falls_(Shiretoko)_%E3%82%AA%E3%82%B7%E3%83%B3%E3%82%B3%E3%82%B7%E3%83%B3%E3%81%AE%E6%BB%9D(%E7%9F%A5%E5%BA%8A).jpg",
+    "w": 1280,
+    "h": 960,
+    "author": "Hajime NAKANO",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "File:Oshinkoshin Falls (Shiretoko) オシンコシンの滝(知床).jpg"
+   },
+   {
+    "for": "Oshinkoshin Falls",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/%E3%82%AA%E3%82%B7%E3%83%B3%E3%82%B3%E3%82%B7%E3%83%B3%E3%81%AE%E6%BB%9D%E3%81%AE%E7%8C%AB%E3%81%AE%E6%98%BC%E5%AF%9D.jpg/960px-%E3%82%AA%E3%82%B7%E3%83%B3%E3%82%B3%E3%82%B7%E3%83%B3%E3%81%AE%E6%BB%9D%E3%81%AE%E7%8C%AB%E3%81%AE%E6%98%BC%E5%AF%9D.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E3%82%AA%E3%82%B7%E3%83%B3%E3%82%B3%E3%82%B7%E3%83%B3%E3%81%AE%E6%BB%9D%E3%81%AE%E7%8C%AB%E3%81%AE%E6%98%BC%E5%AF%9D.jpg",
+    "w": 4000,
+    "h": 3000,
+    "author": "KAZUTAR",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "File:オシンコシンの滝の猫の昼寝.jpg"
+   }
+  ],
+  "sendai": [
+   {
+    "for": "area",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/JSF_in_K%C5%8Dt%C5%8Ddai_Park%2C_14th_Jun_2025.jpg/960px-JSF_in_K%C5%8Dt%C5%8Ddai_Park%2C_14th_Jun_2025.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:JSF_in_K%C5%8Dt%C5%8Ddai_Park,_14th_Jun_2025.jpg",
+    "w": 5568,
+    "h": 3712,
+    "author": "石巻敎祖",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "title": "File:JSF in Kōtōdai Park, 14th Jun 2025.jpg"
+   },
+   {
+    "for": "Kotodai Park & Jozenji-dori",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Koutoudai_Park3.jpg/960px-Koutoudai_Park3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Koutoudai_Park3.jpg",
+    "w": 2304,
+    "h": 1712,
+    "author": "KENPEI",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "File:Koutoudai Park3.jpg"
+   }
+  ],
+  "matsushima": [
+   {
+    "for": "area",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Matsushima_miyagi_z.JPG/960px-Matsushima_miyagi_z.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Matsushima_miyagi_z.JPG",
+    "w": 3264,
+    "h": 1840,
+    "author": "Chensiyuan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Matsushima miyagi z.JPG"
+   }
+  ],
+  "aomori": [
+   {
+    "for": "area",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Tsuru-no-matsu_the_large_pine_tree_in_Hirosaki_Castle.jpg/960px-Tsuru-no-matsu_the_large_pine_tree_in_Hirosaki_Castle.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tsuru-no-matsu_the_large_pine_tree_in_Hirosaki_Castle.jpg",
+    "w": 6000,
+    "h": 4000,
+    "author": "掬茶",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Tsuru-no-matsu the large pine tree in Hirosaki Castle.jpg"
+   },
+   {
+    "for": "Sannai-Maruyama Site",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Sannai-Maruyama_site_%2C_%E4%B8%89%E5%86%85%E4%B8%B8%E5%B1%B1%E9%81%BA%E8%B7%A1_-_panoramio_%282%29.jpg/960px-Sannai-Maruyama_site_%2C_%E4%B8%89%E5%86%85%E4%B8%B8%E5%B1%B1%E9%81%BA%E8%B7%A1_-_panoramio_%282%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sannai-Maruyama_site_,_%E4%B8%89%E5%86%85%E4%B8%B8%E5%B1%B1%E9%81%BA%E8%B7%A1_-_panoramio_(2).jpg",
+    "w": 2400,
+    "h": 1600,
+    "author": "z tanuki",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "title": "File:Sannai-Maruyama site , 三内丸山遺跡 - panoramio (2).jpg"
+   }
+  ],
+  "hirosaki": [
+   {
+    "for": "area",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Tsuru-no-matsu_the_large_pine_tree_in_Hirosaki_Castle.jpg/960px-Tsuru-no-matsu_the_large_pine_tree_in_Hirosaki_Castle.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tsuru-no-matsu_the_large_pine_tree_in_Hirosaki_Castle.jpg",
+    "w": 6000,
+    "h": 4000,
+    "author": "掬茶",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Tsuru-no-matsu the large pine tree in Hirosaki Castle.jpg"
+   },
+   {
+    "for": "Hirosaki Castle",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Hirosaki_Castle_%E5%BC%98%E5%89%8D%E5%9F%8E_%282492837538%29.jpg/960px-Hirosaki_Castle_%E5%BC%98%E5%89%8D%E5%9F%8E_%282492837538%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hirosaki_Castle_%E5%BC%98%E5%89%8D%E5%9F%8E_(2492837538).jpg",
+    "w": 1280,
+    "h": 853,
+    "author": "Yamaguchi Yoshiaki from Japan",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "title": "File:Hirosaki Castle 弘前城 (2492837538).jpg"
+   }
+  ],
+  "towada": [
+   {
+    "for": "area",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Oirase-TownOffice.jpg/960px-Oirase-TownOffice.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Oirase-TownOffice.jpg",
+    "w": 2048,
+    "h": 1536,
+    "author": "Wakkubox",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "title": "File:Oirase-TownOffice.jpg"
+   }
+  ],
+  "morioka": [
+   {
+    "for": "area",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Tokigane%2CMorioka%2CIwate.jpg/960px-Tokigane%2CMorioka%2CIwate.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tokigane,Morioka,Iwate.jpg",
+    "w": 1600,
+    "h": 1200,
+    "author": "Ty19080914",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Tokigane,Morioka,Iwate.jpg"
+   },
+   {
+    "for": "Morioka Castle Ruins Park",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/%E7%9B%9B%E5%B2%A1%E5%9F%8E%E8%B7%A1%E5%85%AC%E5%9C%92_Morioka_Castle_Ruin_-_panoramio.jpg/960px-%E7%9B%9B%E5%B2%A1%E5%9F%8E%E8%B7%A1%E5%85%AC%E5%9C%92_Morioka_Castle_Ruin_-_panoramio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E7%9B%9B%E5%B2%A1%E5%9F%8E%E8%B7%A1%E5%85%AC%E5%9C%92_Morioka_Castle_Ruin_-_panoramio.jpg",
+    "w": 4672,
+    "h": 3104,
+    "author": "Tomofumi Sato",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "File:盛岡城跡公園 Morioka Castle Ruin - panoramio.jpg"
+   }
+  ],
+  "hiraizumi": [
+   {
+    "for": "area",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/230728_Motsuji_Hiraizumi_Iwate_pref_Japan13s3.jpg/960px-230728_Motsuji_Hiraizumi_Iwate_pref_Japan13s3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:230728_Motsuji_Hiraizumi_Iwate_pref_Japan13s3.jpg",
+    "w": 5472,
+    "h": 3648,
+    "author": "663highland",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:230728 Motsuji Hiraizumi Iwate pref Japan13s3.jpg"
+   },
+   {
+    "for": "Chuson-ji",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/%E5%B9%B3%E6%B3%89_%E4%B8%AD%E5%B0%8A%E5%AF%BA_-_panoramio_%281%29.jpg/960px-%E5%B9%B3%E6%B3%89_%E4%B8%AD%E5%B0%8A%E5%AF%BA_-_panoramio_%281%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E6%B3%89_%E4%B8%AD%E5%B0%8A%E5%AF%BA_-_panoramio_(1).jpg",
+    "w": 2497,
+    "h": 1665,
+    "author": "Tomokazu Kitjaima",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "File:平泉 中尊寺 - panoramio (1).jpg"
+   },
+   {
+    "for": "Motsu-ji",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Hiraizumi_Motsuji_Cherryblossom_tree.jpg/960px-Hiraizumi_Motsuji_Cherryblossom_tree.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hiraizumi_Motsuji_Cherryblossom_tree.jpg",
+    "w": 3648,
+    "h": 2736,
+    "author": "Ymblanter",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:Hiraizumi Motsuji Cherryblossom tree.jpg"
+   }
+  ],
+  "akita": [
+   {
+    "for": "area",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/%E8%A7%92%E9%A4%A8%E6%AD%A6%E5%AE%B6%E5%B1%8B%E6%95%B7%E9%80%9A%E3%82%8A20250118-P1063209.jpg/960px-%E8%A7%92%E9%A4%A8%E6%AD%A6%E5%AE%B6%E5%B1%8B%E6%95%B7%E9%80%9A%E3%82%8A20250118-P1063209.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E8%A7%92%E9%A4%A8%E6%AD%A6%E5%AE%B6%E5%B1%8B%E6%95%B7%E9%80%9A%E3%82%8A20250118-P1063209.jpg",
+    "w": 1600,
+    "h": 1200,
+    "author": "くろふね",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "title": "File:角館武家屋敷通り20250118-P1063209.jpg"
+   }
+  ],
+  "kakunodate": [
+   {
+    "for": "area",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/%E8%A7%92%E9%A4%A8%E6%AD%A6%E5%AE%B6%E5%B1%8B%E6%95%B7%E9%80%9A%E3%82%8A20250118-P1063202.jpg/960px-%E8%A7%92%E9%A4%A8%E6%AD%A6%E5%AE%B6%E5%B1%8B%E6%95%B7%E9%80%9A%E3%82%8A20250118-P1063202.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E8%A7%92%E9%A4%A8%E6%AD%A6%E5%AE%B6%E5%B1%8B%E6%95%B7%E9%80%9A%E3%82%8A20250118-P1063202.jpg",
+    "w": 1600,
+    "h": 1200,
+    "author": "くろふね",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "title": "File:角館武家屋敷通り20250118-P1063202.jpg"
+   },
+   {
+    "for": "Samurai District",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/%E8%A7%92%E9%A4%A8%E6%AD%A6%E5%AE%B6%E5%B1%8B%E6%95%B7%E9%80%9A%E3%82%8A20250118-P1063209.jpg/960px-%E8%A7%92%E9%A4%A8%E6%AD%A6%E5%AE%B6%E5%B1%8B%E6%95%B7%E9%80%9A%E3%82%8A20250118-P1063209.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E8%A7%92%E9%A4%A8%E6%AD%A6%E5%AE%B6%E5%B1%8B%E6%95%B7%E9%80%9A%E3%82%8A20250118-P1063209.jpg",
+    "w": 1600,
+    "h": 1200,
+    "author": "くろふね",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "title": "File:角館武家屋敷通り20250118-P1063209.jpg"
+   }
+  ],
+  "yamagata": [
+   {
+    "for": "area",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/220430_Yamagata_Castle_Yamagata_Yamagata_pref_Japan01s3.jpg/960px-220430_Yamagata_Castle_Yamagata_Yamagata_pref_Japan01s3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:220430_Yamagata_Castle_Yamagata_Yamagata_pref_Japan01s3.jpg",
+    "w": 5550,
+    "h": 3700,
+    "author": "663highland",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:220430 Yamagata Castle Yamagata Yamagata pref Japan01s3.jpg"
+   },
+   {
+    "for": "Kajo Park",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Kajo_Park_Moat_2006.jpg/960px-Kajo_Park_Moat_2006.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kajo_Park_Moat_2006.jpg",
+    "w": 1200,
+    "h": 750,
+    "author": "No machine-readable author provided. Crown of Lenten rose assumed (based on copyright claims).",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "title": "File:Kajo Park Moat 2006.jpg"
+   }
+  ],
+  "zao": [
+   {
+    "for": "area",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/220430_ZaoOnsen_Yamagata_Yamagata_pref_Japan02s3.jpg/960px-220430_ZaoOnsen_Yamagata_Yamagata_pref_Japan02s3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:220430_ZaoOnsen_Yamagata_Yamagata_pref_Japan02s3.jpg",
+    "w": 6000,
+    "h": 4000,
+    "author": "663highland",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:220430 ZaoOnsen Yamagata Yamagata pref Japan02s3.jpg"
+   }
+  ],
+  "ginzan": [
+   {
+    "for": "area",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/%E9%8A%80%E5%B1%B1%E6%B8%A9%E6%B3%89_-_panoramio_%281%29.jpg/960px-%E9%8A%80%E5%B1%B1%E6%B8%A9%E6%B3%89_-_panoramio_%281%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E9%8A%80%E5%B1%B1%E6%B8%A9%E6%B3%89_-_panoramio_(1).jpg",
+    "w": 2816,
+    "h": 2112,
+    "author": "Mamusi Taka",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "File:銀山温泉 - panoramio (1).jpg"
+   },
+   {
+    "for": "Ginzan Onsen",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/%E9%8A%80%E5%B1%B1%E6%B8%A9%E6%B3%89_-_panoramio.jpg/960px-%E9%8A%80%E5%B1%B1%E6%B8%A9%E6%B3%89_-_panoramio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E9%8A%80%E5%B1%B1%E6%B8%A9%E6%B3%89_-_panoramio.jpg",
+    "w": 1280,
+    "h": 960,
+    "author": "ohkubo",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "File:銀山温泉 - panoramio.jpg"
+   }
+  ],
+  "akiu": [
+   {
+    "for": "area",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/211029_Akiu_Onsen_Sendai_Miyagi_pref_Japan01s3.jpg/960px-211029_Akiu_Onsen_Sendai_Miyagi_pref_Japan01s3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:211029_Akiu_Onsen_Sendai_Miyagi_pref_Japan01s3.jpg",
+    "w": 6000,
+    "h": 4000,
+    "author": "663highland",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:211029 Akiu Onsen Sendai Miyagi pref Japan01s3.jpg"
+   }
+  ],
+  "aizu": [
+   {
+    "for": "area",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Aizuwakamatsu%2C_Fukushima_Oka.jpg/960px-Aizuwakamatsu%2C_Fukushima_Oka.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Aizuwakamatsu,_Fukushima_Oka.jpg",
+    "w": 2589,
+    "h": 1166,
+    "author": "Okajun",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "File:Aizuwakamatsu, Fukushima Oka.jpg"
+   }
+  ],
+  "fukushima": [
+   {
+    "for": "area",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/%E8%8A%B1%E8%A6%8B%E5%B1%B1%E5%85%AC%E5%9C%92_%E3%82%B5%E3%82%B6%E3%82%A8%E3%81%95%E3%82%93_2013_%288664221866%29.jpg/960px-%E8%8A%B1%E8%A6%8B%E5%B1%B1%E5%85%AC%E5%9C%92_%E3%82%B5%E3%82%B6%E3%82%A8%E3%81%95%E3%82%93_2013_%288664221866%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E8%8A%B1%E8%A6%8B%E5%B1%B1%E5%85%AC%E5%9C%92_%E3%82%B5%E3%82%B6%E3%82%A8%E3%81%95%E3%82%93_2013_(8664221866).jpg",
+    "w": 1280,
+    "h": 960,
+    "author": "Hajime NAKANO",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "title": "File:花見山公園 サザエさん 2013 (8664221866).jpg"
+   },
+   {
+    "for": "Hanamiyama Park",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/20100418%E8%8A%B1%E8%A6%8B%E5%B1%B1%E5%85%AC%E5%9C%92%E5%85%A8%E6%99%AF.jpg/960px-20100418%E8%8A%B1%E8%A6%8B%E5%B1%B1%E5%85%AC%E5%9C%92%E5%85%A8%E6%99%AF.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:20100418%E8%8A%B1%E8%A6%8B%E5%B1%B1%E5%85%AC%E5%9C%92%E5%85%A8%E6%99%AF.jpg",
+    "w": 2560,
+    "h": 1704,
+    "author": "Original uploader was BehBeh at ja.wikipedia",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "title": "File:20100418花見山公園全景.jpg"
+   }
+  ],
+  "koriyama": [
+   {
+    "for": "area",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/%E7%A3%90%E6%A2%AF%E7%86%B1%E6%B5%B7%E6%B8%A9%E6%B3%89_%E8%90%A9%E5%A7%AB%E3%81%BE%E3%81%A4%E3%82%8A_%E7%8C%AE%E6%B9%AF%E7%A5%AD.jpg/960px-%E7%A3%90%E6%A2%AF%E7%86%B1%E6%B5%B7%E6%B8%A9%E6%B3%89_%E8%90%A9%E5%A7%AB%E3%81%BE%E3%81%A4%E3%82%8A_%E7%8C%AE%E6%B9%AF%E7%A5%AD.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E7%A3%90%E6%A2%AF%E7%86%B1%E6%B5%B7%E6%B8%A9%E6%B3%89_%E8%90%A9%E5%A7%AB%E3%81%BE%E3%81%A4%E3%82%8A_%E7%8C%AE%E6%B9%AF%E7%A5%AD.jpg",
+    "w": 3264,
+    "h": 2448,
+    "author": "Sugikats",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:磐梯熱海温泉 萩姫まつり 献湯祭.jpg"
+   },
+   {
+    "for": "Bandai-Atami Onsen",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/%E5%AE%9D%E3%81%AE%E6%B9%AF_%E7%A3%90%E6%A2%AF%E7%86%B1%E6%B5%B7%E6%B8%A9%E6%B3%89.jpg/960px-%E5%AE%9D%E3%81%AE%E6%B9%AF_%E7%A3%90%E6%A2%AF%E7%86%B1%E6%B5%B7%E6%B8%A9%E6%B3%89.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E5%AE%9D%E3%81%AE%E6%B9%AF_%E7%A3%90%E6%A2%AF%E7%86%B1%E6%B5%B7%E6%B8%A9%E6%B3%89.jpg",
+    "w": 3264,
+    "h": 2448,
+    "author": "Sugikats",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "title": "File:宝の湯 磐梯熱海温泉.jpg"
+   }
+  ]
+ }
+}

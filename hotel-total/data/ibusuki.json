@@ -17,11 +17,24 @@
    "name_ja": "指宿市",
    "name_en": "Ibusuki City",
    "kind": "lodging",
-   "status": "planned",
+   "status": "active",
    "current": null,
-   "upcoming": [],
-   "price_basis": "",
-   "source_url": "",
+   "upcoming": [
+    {
+     "effective_from": "2027-04-01",
+     "brackets": [
+      {
+       "min_price": 0,
+       "max_price": null,
+       "tax": 200
+      }
+     ],
+     "rate": null,
+     "cap": null
+    }
+   ],
+   "price_basis": "定額のため金額判定なし",
+   "source_url": "https://www.soumu.go.jp/main_content/001093327.pdf",
    "checked": "2026-12-29"
   }
  ],

@@ -56,8 +56,19 @@
  "taxi_fare": {
   "zone": "beppu",
   "name_en": "Beppu (Oita)",
-  "verified": false,
-  "source_url": "https://www.oita-press.co.jp/1010000000/2026/06/02/JDC2026060201952",
+  "verified": true,
+  "first_m": 1000,
+  "first_yen": 650,
+  "add_m": 299,
+  "add_yen": 100,
+  "night": {
+   "rate": 0.2,
+   "from": "22:00",
+   "to": "05:00"
+  },
+  "night_verified": false,
+  "effective_from": "2026-07-01",
+  "source_url": "https://wwwtb.mlit.go.jp/kyushu/content/000375104.pdf",
   "checked": "2026-12-29"
  },
  "base_station": {

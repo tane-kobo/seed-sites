@@ -1,0 +1,74 @@
+{
+ "id": "centrair",
+ "name_ja": "中部国際空港",
+ "name_en": "Chubu Centrair Airport",
+ "prefecture_ja": "愛知県",
+ "prefecture_en": "Aichi",
+ "region": "chubu",
+ "tags": [
+  "airport"
+ ],
+ "page_en": "https://tane-kobo.github.io/seed-sites/hotel-total/en/area/centrair.html",
+ "page_ja": "https://tane-kobo.github.io/seed-sites/hotel-total/area/centrair.html",
+ "generated": "2026-12-29",
+ "lodging_tax": [
+  {
+   "id": "tokoname-city",
+   "name_ja": "常滑市",
+   "name_en": "Tokoname City (Chubu Centrair Airport)",
+   "kind": "lodging",
+   "status": "active",
+   "current": {
+    "brackets": [
+     {
+      "min_price": 0,
+      "max_price": null,
+      "tax": 200
+     }
+    ],
+    "rate": null,
+    "cap": null
+   },
+   "upcoming": [],
+   "price_basis": "宿泊料金（定額のため金額判定なし）",
+   "source_url": "https://www.soumu.go.jp/main_content/000952982.pdf",
+   "checked": "2026-12-29"
+  }
+ ],
+ "taxi_fare": null,
+ "base_station": {
+  "name_ja": "中部国際空港",
+  "name_en": "中部国際空港",
+  "lat": 34.8599,
+  "lon": 136.81598,
+  "operators": [
+   "名古屋鉄道"
+  ]
+ },
+ "stations_within_10min_walk": 1,
+ "stations_within_20min_walk": 1,
+ "same_name_stations": [],
+ "sights": [
+  {
+   "name_en": "Rinku Tokoname",
+   "name_ja": "りんくう常滑",
+   "nearest_station_ja": "りんくう常滑",
+   "straight_line_m_from_base": 2459
+  },
+  {
+   "name_en": "Pottery Footpath",
+   "name_ja": "やきもの散歩道",
+   "nearest_station_ja": "常滑",
+   "straight_line_m_from_base": 3895
+  }
+ ],
+ "walk_assumption": "80 m per minute; straight-line distance between station coordinates",
+ "sources": [
+  {
+   "what": "stations and lines",
+   "name": "Based on National Land Numerical Information (Railway data, N02-24), MLIT Japan",
+   "license": "CC BY 4.0",
+   "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2024.html"
+  }
+ ]
+}
