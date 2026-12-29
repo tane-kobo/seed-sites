@@ -7,11 +7,12 @@
 </main>
 <footer>An independent, unofficial page. Not affiliated with Mercari, Yahoo! Auctions, Rakuma or any proxy service. Explanations describe how these words are commonly used; individual sellers may use them differently. Text you paste stays in your browser and is not sent anywhere.</footer>
 <script src="data.js"></script>
+<script src="terms.js"></script>
 <script>
 {
   const secs = [...new Set(GLOSSARY.map(g => g.sec))];
   document.getElementById("g").innerHTML = secs.map(s => `<h2>${esc(s)}</h2><table><thead><tr><th>Japanese</th><th>English</th><th>What it means for you</th></tr></thead><tbody>` +
-    GLOSSARY.filter(g => g.sec === s).map(g => `<tr class="${g.lvl}"><td><b lang="ja">${g.lvl === "warn" ? `<mark class="warn">${esc(g.jp)}</mark>` : esc(g.jp)}</b></td><td>${esc(g.en)}</td><td>${esc(g.m)}</td></tr>`).join("") + "</tbody></table>").join("");
+    GLOSSARY.filter(g => g.sec === s).map(g => `<tr class="${g.lvl}"><td><a href="term/${TERM_PAGES[g.jp]}.html"><b lang="ja">${g.lvl === "warn" ? `<mark class="warn">${esc(g.jp)}</mark>` : esc(g.jp)}</b></a></td><td>${esc(g.en)}</td><td>${esc(g.m)}</td></tr>`).join("") + "</tbody></table>").join("");
 }
 </script>
 <script data-goatcounter="https://tane-kobo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
