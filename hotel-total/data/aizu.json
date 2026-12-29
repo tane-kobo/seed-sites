@@ -1,0 +1,51 @@
+{
+ "id": "aizu",
+ "name_ja": "会津若松",
+ "name_en": "Aizu-Wakamatsu",
+ "prefecture_ja": "福島県",
+ "prefecture_en": "Fukushima",
+ "region": "tohoku",
+ "tags": [
+  "heritage"
+ ],
+ "page_en": "https://tane-kobo.github.io/seed-sites/hotel-total/en/area/aizu.html",
+ "page_ja": "https://tane-kobo.github.io/seed-sites/hotel-total/area/aizu.html",
+ "generated": "2026-12-29",
+ "lodging_tax": [],
+ "taxi_fare": null,
+ "base_station": {
+  "name_ja": "会津若松",
+  "name_en": "Aizu-Wakamatsu",
+  "lat": 37.50895,
+  "lon": 139.93017,
+  "operators": [
+   "東日本旅客鉄道"
+  ]
+ },
+ "stations_within_10min_walk": 1,
+ "stations_within_20min_walk": 2,
+ "same_name_stations": [],
+ "sights": [
+  {
+   "name_en": "Tsuruga Castle",
+   "name_ja": "鶴ヶ城",
+   "nearest_station_ja": "七日町",
+   "straight_line_m_from_base": 1218
+  },
+  {
+   "name_en": "Mt. Iimori",
+   "name_ja": "飯盛山",
+   "nearest_station_ja": "会津若松",
+   "straight_line_m_from_base": 0
+  }
+ ],
+ "walk_assumption": "80 m per minute; straight-line distance between station coordinates",
+ "sources": [
+  {
+   "what": "stations and lines",
+   "name": "Based on National Land Numerical Information (Railway data, N02-24), MLIT Japan",
+   "license": "CC BY 4.0",
+   "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2024.html"
+  }
+ ]
+}

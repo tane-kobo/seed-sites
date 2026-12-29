@@ -1,0 +1,64 @@
+{
+ "id": "shirahama",
+ "name_ja": "南紀白浜",
+ "name_en": "Nanki-Shirahama",
+ "prefecture_ja": "和歌山県",
+ "prefecture_en": "Wakayama",
+ "region": "kansai",
+ "tags": [
+  "resort"
+ ],
+ "page_en": "https://tane-kobo.github.io/seed-sites/hotel-total/en/area/shirahama.html",
+ "page_ja": "https://tane-kobo.github.io/seed-sites/hotel-total/area/shirahama.html",
+ "generated": "2026-12-29",
+ "lodging_tax": [
+  {
+   "id": "shirahama-town",
+   "name_ja": "白浜町（和歌山県）",
+   "name_en": "Shirahama Town",
+   "kind": "lodging",
+   "status": "planned",
+   "current": null,
+   "upcoming": [],
+   "price_basis": "",
+   "source_url": "",
+   "checked": "2026-12-29"
+  }
+ ],
+ "taxi_fare": null,
+ "base_station": {
+  "name_ja": "白浜",
+  "name_en": "Shirahama",
+  "lat": 33.6762,
+  "lon": 135.38744,
+  "operators": [
+   "西日本旅客鉄道"
+  ]
+ },
+ "stations_within_10min_walk": 1,
+ "stations_within_20min_walk": 1,
+ "same_name_stations": [],
+ "sights": [
+  {
+   "name_en": "Adventure World",
+   "name_ja": "アドベンチャーワールド",
+   "nearest_station_ja": "白浜",
+   "straight_line_m_from_base": 0
+  },
+  {
+   "name_en": "Shirarahama Beach",
+   "name_ja": "白良浜",
+   "nearest_station_ja": "白浜",
+   "straight_line_m_from_base": 0
+  }
+ ],
+ "walk_assumption": "80 m per minute; straight-line distance between station coordinates",
+ "sources": [
+  {
+   "what": "stations and lines",
+   "name": "Based on National Land Numerical Information (Railway data, N02-24), MLIT Japan",
+   "license": "CC BY 4.0",
+   "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2024.html"
+  }
+ ]
+}

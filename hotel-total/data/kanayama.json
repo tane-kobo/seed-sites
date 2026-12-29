@@ -1,0 +1,75 @@
+{
+ "id": "kanayama",
+ "name_ja": "金山",
+ "name_en": "Kanayama",
+ "prefecture_ja": "愛知県",
+ "prefecture_en": "Aichi",
+ "region": "chubu",
+ "tags": [],
+ "page_en": "https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kanayama.html",
+ "page_ja": "https://tane-kobo.github.io/seed-sites/hotel-total/area/kanayama.html",
+ "generated": "2026-12-29",
+ "lodging_tax": [
+  {
+   "id": "nagoya-aichi",
+   "name_ja": "名古屋市・愛知県",
+   "name_en": "Nagoya City / Aichi Prefecture",
+   "kind": "lodging",
+   "status": "planned",
+   "current": null,
+   "upcoming": [],
+   "price_basis": "",
+   "source_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/012/165/houkokusyor8.pdf",
+   "checked": "2026-12-29"
+  }
+ ],
+ "taxi_fare": {
+  "zone": "nagoya",
+  "name_en": "Nagoya",
+  "verified": true,
+  "first_m": 910,
+  "first_yen": 500,
+  "add_m": 232,
+  "add_yen": 100,
+  "night": {
+   "rate": 0.2,
+   "from": "22:00",
+   "to": "05:00"
+  },
+  "night_verified": false,
+  "effective_from": "2025-10-14",
+  "source_url": "https://www.meitakyo.com/assets/images/top/%E9%81%8B%E8%B3%83%E6%94%B9%E5%AE%9A%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf",
+  "checked": "2026-12-29"
+ },
+ "base_station": {
+  "name_ja": "金山",
+  "name_en": "Kanayama",
+  "lat": 35.14343,
+  "lon": 136.90148,
+  "operators": [
+   "名古屋市",
+   "名古屋鉄道",
+   "東海旅客鉄道"
+  ]
+ },
+ "stations_within_10min_walk": 2,
+ "stations_within_20min_walk": 6,
+ "same_name_stations": [],
+ "sights": [
+  {
+   "name_en": "Atsuta Shrine",
+   "name_ja": "熱田神宮",
+   "nearest_station_ja": "神宮前",
+   "straight_line_m_from_base": 2217
+  }
+ ],
+ "walk_assumption": "80 m per minute; straight-line distance between station coordinates",
+ "sources": [
+  {
+   "what": "stations and lines",
+   "name": "Based on National Land Numerical Information (Railway data, N02-24), MLIT Japan",
+   "license": "CC BY 4.0",
+   "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2024.html"
+  }
+ ]
+}

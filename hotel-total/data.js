@@ -1,4 +1,4 @@
-// 宿の本当の総額：宿泊料金 ＋ 駅・目的地までの移動（お金と時間）でくらべる。
+// 旅の本当の総額：宿泊料金 ＋ 駅・目的地までの移動（お金と時間）でくらべる。
 // 宿泊料金はデータとして持たない（毎日変わるため）。利用者が予約サイトで見た金額を入れる。
 // 2026-12-29 確認：東京・大阪の運賃は各タクシー協会の案内、徒歩80mは表示規約施行規則 第9条(9)。京都は公式の額を開けず未確認（null のまま）。
 // 外へのリンク：楽天トラベル・じゃらんは開けた。Google マップ・Booking.com の検索結果は自動の確認では中身を読めなかった。
@@ -28,7 +28,11 @@ function taxiFare(t, km) {
   return t.first + Math.ceil(((km - t.first_km) * 1000) / t.add_m) * t.add;
 }
 function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
-function yen(n) { return n == null ? "確認中" : n.toLocaleString("ja-JP") + "円"; }
+function yen(n) {
+  const t = typeof T === "object" ? T : { checking: "確認中", yen_pre: "", yen_post: "円", num_locale: "ja-JP" };
+  return n == null ? t.checking : t.yen_pre + n.toLocaleString(t.num_locale) + t.yen_post;
+}
 function sourcesHtml() {
-  return `<p class="src">出典：` + SOURCES.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener" data-goatcounter-click="/hotel-total/out/source">${esc(s.name)}</a>`).join("、") + `</p>`;
+  const en = typeof T === "object" && T._lang !== "ja";
+  return `<p class="src">${esc(en ? "Sources: " : "出典：")}` + SOURCES.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener" data-goatcounter-click="/hotel-total/out/source">${esc((en && s.name_en) || s.name)}</a>`).join(en ? ", " : "、") + `</p>`;
 }

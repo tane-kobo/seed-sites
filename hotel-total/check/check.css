@@ -1,0 +1,93 @@
+/* 宿の便利さチェック（check/）。手で直すのはこのファイル。ページは scripts/build_check.py が作る */
+.ck fieldset{border:0;margin:0;padding:0;min-width:0}
+.ck legend{font-weight:800;font-size:15px;margin-bottom:8px;padding:0}
+.ckf{display:grid;gap:18px}
+.row2{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));align-items:end}
+.ar{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.segs{display:flex;flex-wrap:wrap;gap:8px}
+.seg{position:relative;margin:0;font-size:15px;font-weight:600;color:var(--ink)}
+.seg input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
+.seg span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:999px;background:var(--card);cursor:pointer}
+.seg input:checked+span{background:var(--ac);border-color:var(--ac);color:var(--ac-ink)}
+.seg input:focus-visible+span{outline:3px solid color-mix(in srgb,var(--ac) 45%,transparent);outline-offset:2px}
+.tabs{display:flex;gap:4px;background:var(--soft);border-radius:12px;padding:4px;margin-bottom:10px}
+.tabs button{flex:1 1 0;margin:0;min-height:44px;padding:0 6px;background:transparent;color:var(--sub);font-size:14px;line-height:1.2}
+.tabs button+button{margin:0;background:transparent}
+.tabs button[aria-selected=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgb(0 0 0/.12)}
+.hint{font-size:13.5px;color:var(--sub);margin:4px 0 8px}
+.err{color:var(--warn);font-weight:700;font-size:14px}
+.lk,.stin{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end}
+.lk input{flex:1 1 220px;margin:0}
+.lk button,.stin button{margin:0;min-height:46px}
+.stin label{flex:1 1 140px}
+.stin label:nth-child(2){flex:0 1 150px}
+.uncw{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:12px}
+.uncw .lab{font-size:13px;font-weight:700;color:var(--sub)}
+.mapw{position:relative;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--card);touch-action:manipulation}
+.mapw svg{display:block;width:100%;height:auto;cursor:crosshair;user-select:none;-webkit-user-select:none}
+.mapw .off{position:absolute;left:8px;right:8px;bottom:8px;font-size:13px;font-weight:700;background:color-mix(in srgb,var(--card) 92%,transparent);border-radius:8px;padding:6px 10px}
+svg .pin{fill:#d6336c;stroke:#fff;stroke-width:3}
+svg .unc{fill:color-mix(in srgb,#d6336c 12%,transparent);stroke:#d6336c;stroke-width:1.6;stroke-dasharray:4 4}
+svg .arr{fill:#d6336c}
+.ins{margin:0}
+/* 結果 */
+#res .empty{color:var(--sub)}
+.vd{border-radius:var(--r);padding:18px clamp(16px,3vw,24px);margin:20px 0 14px;border:2px solid var(--line);background:var(--card)}
+.vd.good{border-color:var(--ok)}
+.vd.ok{border-color:#d99a00}
+.vd.bad{border-color:var(--warn)}
+.vd .vl{font-size:13px;font-weight:800;color:var(--sub);letter-spacing:.04em;text-transform:uppercase}
+.vd .vv{font-size:clamp(26px,6vw,34px);font-weight:800;line-height:1.2;margin:2px 0 8px}
+.vd.good .vv{color:var(--ok)}
+.vd.ok .vv{color:light-dark(#9a6b00,#f2c14e)}
+.vd.bad .vv{color:var(--warn)}
+.vd p{margin:.4em 0}
+.ckpc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px 20px;margin-top:10px}
+.ckpc h3{font-size:14px;margin:4px 0}
+.ckpc ul{margin:0;padding:0;list-style:none}
+.ckpc li{margin:4px 0;padding-left:1.4em;text-indent:-1.4em}
+.ckpro li:before{content:"✓";display:inline-block;width:1.4em;text-indent:0;color:var(--ok);font-weight:800}
+.ckcon li:before{content:"!";display:inline-block;width:1.4em;text-indent:0;color:var(--warn);font-weight:800}
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl th,.tbl td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl th{font-size:13px;color:var(--sub);font-weight:700}
+.tbl td.n{white-space:nowrap;font-weight:700}
+.tbl small{display:block}
+.rts{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.rt{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px}
+.rt .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.rt .top b{font-size:16px}
+.rt .t{font-size:20px;font-weight:800;white-space:nowrap}
+.rt .cmp{font-size:13px;color:var(--sub)}
+.rt .cmp .plus{color:var(--warn);font-weight:700}
+.rt ol{margin:6px 0 4px;padding-left:1.3em;font-size:14px;color:var(--sub)}
+.rt ol li{margin:2px 0}
+.rt .w{color:var(--warn);font-weight:700}
+.rt a.gm{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:14px}
+.tag{display:inline-block;font-size:11.5px;font-weight:700;border-radius:999px;padding:1px 8px;background:var(--ac-soft);color:var(--ac);margin-left:6px;vertical-align:2px}
+.pits,.rent{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.pits li,.rent li{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px}
+.pits li{border-left:4px solid var(--warn)}
+.rent .st,.badge{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:1px 9px;background:var(--soft);color:var(--sub)}
+.rent .st.ok,.badge.ok{background:color-mix(in srgb,var(--ok) 14%,transparent);color:var(--ok)}
+.rent p,.pits p{margin:.3em 0;font-size:14.5px}
+.src{font-size:13px;color:var(--sub)}
+.how{margin:24px 0 8px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:4px 16px}
+.how summary{cursor:pointer;font-weight:800;min-height:44px;display:flex;align-items:center}
+/* 部屋の中身 */
+.rm{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:12px 14px}
+.rm label{margin:0}
+.flags{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:6px}
+.flags li{padding:8px 12px;border-radius:10px;background:var(--soft);font-size:14.5px}
+.flags li.w{background:color-mix(in srgb,var(--warn) 10%,transparent)}
+.flags li.g{background:color-mix(in srgb,var(--ok) 10%,transparent)}
+.dec{display:grid;gap:8px}
+.dec input{margin:0 0 6px}
+.dec dl{margin:0;display:grid;gap:8px}
+.dec dl>div{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:10px 14px}
+.dec dt{font-weight:800;font-size:16px}
+.dec dt small{font-weight:600;margin-left:8px}
+.dec dd{margin:2px 0 0;font-size:14.5px}
+.dec dd.chk{color:var(--sub)}
+.dec dd.chk:before{content:"→ "}
+@media(max-width:600px){.tbl th:nth-child(3),.tbl td:nth-child(3){display:none}.ar{grid-template-columns:1fr}}

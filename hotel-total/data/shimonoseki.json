@@ -1,0 +1,50 @@
+{
+ "id": "shimonoseki",
+ "name_ja": "下関",
+ "name_en": "Shimonoseki",
+ "prefecture_ja": "山口県",
+ "prefecture_en": "Yamaguchi",
+ "region": "chugoku",
+ "tags": [],
+ "page_en": "https://tane-kobo.github.io/seed-sites/hotel-total/en/area/shimonoseki.html",
+ "page_ja": "https://tane-kobo.github.io/seed-sites/hotel-total/area/shimonoseki.html",
+ "generated": "2026-12-29",
+ "lodging_tax": [],
+ "taxi_fare": null,
+ "base_station": {
+  "name_ja": "下関",
+  "name_en": "Shimonoseki",
+  "lat": 33.94915,
+  "lon": 130.92161,
+  "operators": [
+   "九州旅客鉄道",
+   "西日本旅客鉄道"
+  ]
+ },
+ "stations_within_10min_walk": 1,
+ "stations_within_20min_walk": 1,
+ "same_name_stations": [],
+ "sights": [
+  {
+   "name_en": "Karato Market",
+   "name_ja": "唐戸市場",
+   "nearest_station_ja": "下関",
+   "straight_line_m_from_base": 0
+  },
+  {
+   "name_en": "Mojiko Retro",
+   "name_ja": "門司港レトロ",
+   "nearest_station_ja": "門司港",
+   "straight_line_m_from_base": 3637
+  }
+ ],
+ "walk_assumption": "80 m per minute; straight-line distance between station coordinates",
+ "sources": [
+  {
+   "what": "stations and lines",
+   "name": "Based on National Land Numerical Information (Railway data, N02-24), MLIT Japan",
+   "license": "CC BY 4.0",
+   "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2024.html"
+  }
+ ]
+}

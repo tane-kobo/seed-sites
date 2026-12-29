@@ -1,0 +1,52 @@
+{
+ "id": "toba",
+ "name_ja": "鳥羽",
+ "name_en": "Toba",
+ "prefecture_ja": "三重県",
+ "prefecture_en": "Mie",
+ "region": "kansai",
+ "tags": [
+  "resort"
+ ],
+ "page_en": "https://tane-kobo.github.io/seed-sites/hotel-total/en/area/toba.html",
+ "page_ja": "https://tane-kobo.github.io/seed-sites/hotel-total/area/toba.html",
+ "generated": "2026-12-29",
+ "lodging_tax": [],
+ "taxi_fare": null,
+ "base_station": {
+  "name_ja": "鳥羽",
+  "name_en": "Toba",
+  "lat": 34.48719,
+  "lon": 136.84166,
+  "operators": [
+   "東海旅客鉄道",
+   "近畿日本鉄道"
+  ]
+ },
+ "stations_within_10min_walk": 1,
+ "stations_within_20min_walk": 2,
+ "same_name_stations": [],
+ "sights": [
+  {
+   "name_en": "Toba Aquarium",
+   "name_ja": "鳥羽水族館",
+   "nearest_station_ja": "鳥羽",
+   "straight_line_m_from_base": 0
+  },
+  {
+   "name_en": "Mikimoto Pearl Island",
+   "name_ja": "ミキモト真珠島",
+   "nearest_station_ja": "鳥羽",
+   "straight_line_m_from_base": 0
+  }
+ ],
+ "walk_assumption": "80 m per minute; straight-line distance between station coordinates",
+ "sources": [
+  {
+   "what": "stations and lines",
+   "name": "Based on National Land Numerical Information (Railway data, N02-24), MLIT Japan",
+   "license": "CC BY 4.0",
+   "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2024.html"
+  }
+ ]
+}

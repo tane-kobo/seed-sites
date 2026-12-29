@@ -1,0 +1,4 @@
+{
+ "note": "地元の知恵（エリアごと）。kind: taxi_wait|crowding|closure|shortcut|weather|other。when.hours=[開始,終了]（時、終了は含まない・日をまたいでよい）、days=[mon..sun]、conditions=[rain,friday_night,after_last_train,peak_season]。文は tpl（i18n の lt_<tpl>、{from}{to}を埋める）を優先し、なければ tip_ja/tip_en。advice は i18n の adv_<advice>（train/subway/walk/bus/book_ahead/early）、ない値はそのまま出す。evidence: official（公式の発表）|data（統計など）|travelers（このサイトの報告。n件以上）|local（地元の人）。並びは official→data→travelers→local。source_url は official/data では必須。scripts/trip_upkeep.py が旅行者の報告から案を出し、ラズパイが確かめて足す。",
+ "tips": []
+}

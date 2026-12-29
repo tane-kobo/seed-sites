@@ -1,0 +1,80 @@
+{
+ "id": "kannai",
+ "name_ja": "関内・中華街",
+ "name_en": "Kannai / Chinatown",
+ "prefecture_ja": "神奈川県",
+ "prefecture_en": "Kanagawa",
+ "region": "kanto",
+ "tags": [],
+ "page_en": "https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kannai.html",
+ "page_ja": "https://tane-kobo.github.io/seed-sites/hotel-total/area/kannai.html",
+ "generated": "2026-12-29",
+ "lodging_tax": [
+  {
+   "id": "yokohama-city",
+   "name_ja": "横浜市",
+   "name_en": "Yokohama City",
+   "kind": "lodging",
+   "status": "none",
+   "current": null,
+   "upcoming": [],
+   "price_basis": "",
+   "source_url": "",
+   "checked": "2026-12-29"
+  }
+ ],
+ "taxi_fare": {
+  "zone": "yokohama",
+  "name_en": "Yokohama / Kawasaki (Keihin zone)",
+  "verified": true,
+  "first_m": 1000,
+  "first_yen": 500,
+  "add_m": 214,
+  "add_yen": 100,
+  "night": {
+   "rate": 0.2,
+   "from": "22:00",
+   "to": "05:00"
+  },
+  "night_verified": true,
+  "effective_from": "2026-03-16",
+  "source_url": "https://www.taxi-kanagawa.or.jp/wordpress/wp-content/uploads/2026/03/52afdb5f293380c30f19abfed56b1fb6.pdf",
+  "checked": "2026-12-29"
+ },
+ "base_station": {
+  "name_ja": "関内",
+  "name_en": "Kannai",
+  "lat": 35.44525,
+  "lon": 139.63601,
+  "operators": [
+   "東日本旅客鉄道",
+   "横浜市"
+  ]
+ },
+ "stations_within_10min_walk": 5,
+ "stations_within_20min_walk": 11,
+ "same_name_stations": [],
+ "sights": [
+  {
+   "name_en": "Yokohama Chinatown",
+   "name_ja": "横浜中華街",
+   "nearest_station_ja": "元町・中華街",
+   "straight_line_m_from_base": 1375
+  },
+  {
+   "name_en": "Yamashita Park",
+   "name_ja": "山下公園",
+   "nearest_station_ja": "日本大通り",
+   "straight_line_m_from_base": 633
+  }
+ ],
+ "walk_assumption": "80 m per minute; straight-line distance between station coordinates",
+ "sources": [
+  {
+   "what": "stations and lines",
+   "name": "Based on National Land Numerical Information (Railway data, N02-24), MLIT Japan",
+   "license": "CC BY 4.0",
+   "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2024.html"
+  }
+ ]
+}
