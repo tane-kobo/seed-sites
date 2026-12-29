@@ -1,0 +1,121 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>宿の本当の総額｜宿泊料金＋駅までのタクシー代・移動時間でホテルをくらべる</title>
+<meta name="description" content="安いホテルが駅から遠いと、タクシー代や移動時間で結局高くつくことがあります。宿泊料金に、駅や目的地までの往復の交通費と時間を足した「本当の総額」で2つの宿をくらべます。">
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="bar"><div class="in"><a class="site" href="index.html">宿の本当の総額</a><nav><a href="index.html" aria-current="page">2つの宿をくらべる</a><a href="stations.html">駅ごとの注意点</a></nav></div></header><main>
+<h1>宿泊料金＋移動で、2つの宿をくらべる</h1>
+<p>「〇〇駅周辺」でいちばん安い宿が、実は駅から遠いことがあります。滞在中に駅や目的地まで何度か往復すると、タクシー代や時間で差が縮まったり、逆転したりします。予約サイトで見た料金と、地図で見た距離を入れてください。</p>
+
+<div class="tool">
+<div class="grid">
+<label>人数<input id="people" type="number" inputmode="numeric" min="1" value="2"></label>
+<label>泊数<input id="nights" type="number" inputmode="numeric" min="1" value="2"></label>
+<label>滞在中の往復の回数<input id="trips" type="number" inputmode="numeric" min="0" value="3"></label>
+<label>タクシーの地域<select id="region"></select></label>
+</div>
+<label><input type="checkbox" id="usetime"> 移動の時間もお金に換算する（1時間あたり<input id="perhour" type="number" inputmode="numeric" min="0" step="100" value="1000" style="width:7em;display:inline-block">円）</label>
+</div>
+
+<div class="pair">
+<fieldset class="tool" id="A"><legend>宿A</legend></fieldset>
+<fieldset class="tool" id="B"><legend>宿B</legend></fieldset>
+</div>
+
+<div id="sum" class="best" aria-live="polite"></div>
+<div id="bars" class="bars" aria-hidden="true"></div>
+<div class="scroll"><table id="res"></table></div>
+<p class="note">タクシー代は、距離から上限運賃で計算した目安です（渋滞などの時間の加算、深夜の割増、迎車料金は含みません）。料金を知っている場合は「タクシー代を直接入れる」に入れてください。徒歩は1分80mで計算します。</p>
+<p class="note">宿泊料金は、この画面に入れた金額だけを使います。ページは料金を保存も送信もしません。</p>
+<div id="src"></div>
+<p><a href="stations.html">駅ごとの「名前に惑わされやすい」注意点</a></p>
+</main>
+<footer>個人が作った非公式のページです。予約サイト、鉄道会社、タクシー会社とは関係ありません。計算は目安です。運賃は改定されることがあるため、公式の案内で確かめてください。</footer>
+<script src="data.js"></script>
+<script src="signal.js"></script>
+<script>
+{
+  const $ = i => document.getElementById(i);
+  const DEF = { A: { name: "駅から遠い安い宿", price: 6000, mode: "taxi", km: 2.5, min: 30, train: 0, fare: "" },
+                B: { name: "駅に近い宿", price: 8500, mode: "walk", km: 0.4, min: 5, train: 0, fare: "" } };
+  for (const k of ["A", "B"]) {
+    const d = DEF[k];
+    $(k).insertAdjacentHTML("beforeend", `<div class="grid">
+<label>名前（任意）<input id="${k}name" value="${esc(d.name)}"></label>
+<label>1泊の料金（部屋全体・税込）<input id="${k}price" type="number" inputmode="numeric" min="0" step="100" value="${d.price}"></label>
+<label>駅・目的地までの手段<select id="${k}mode"><option value="walk">徒歩</option><option value="taxi">タクシー</option><option value="train">電車・バス</option></select></label>
+<label class="m walk taxi">片道の距離（km）<input id="${k}km" type="number" inputmode="decimal" min="0" step="0.1" value="${d.km}"></label>
+<label class="m train">片道の時間（分）<input id="${k}min" type="number" inputmode="numeric" min="0" value="${d.min}"></label>
+<label class="m train">片道の運賃（1人）<input id="${k}train" type="number" inputmode="numeric" min="0" step="10" value="${d.train}"></label>
+<label class="m taxi">タクシー代を直接入れる（片道・任意）<input id="${k}fare" type="number" inputmode="numeric" min="0" step="10" value="${d.fare}" placeholder="空なら距離から計算"></label>
+</div>`);
+    $(k + "mode").value = d.mode;
+  }
+  $("region").innerHTML = TAXI.map(t => `<option value="${t.id}">${esc(t.name)}${t.first == null ? "（運賃確認中）" : ""}</option>`).join("");
+  $("src").innerHTML = sourcesHtml();
+  const rq = new URLSearchParams(location.search).get("region"); if (rq && TAXI.some(t => t.id === rq)) $("region").value = rq;
+  const num = id => Math.max(0, parseFloat($(id).value) || 0);
+
+  function calc(k, people, nights, trips, t) {
+    const mode = $(k + "mode").value, km = num(k + "km");
+    let oneWayYen = 0, oneWayMin = 0, unknown = false;
+    if (mode === "walk") { oneWayMin = (km * 1000) / WALK_M_PER_MIN; }
+    if (mode === "taxi") {
+      const direct = $(k + "fare").value.trim();
+      const f = direct !== "" ? num(k + "fare") : taxiFare(t, km);
+      if (f == null) unknown = true; else oneWayYen = f;            // タクシーは1台の料金（人数で割らない）
+      oneWayMin = (km / TAXI_KMH) * 60;
+    }
+    if (mode === "train") { oneWayYen = num(k + "train") * people; oneWayMin = num(k + "min"); }
+    const stay = num(k + "price") * nights;
+    const move = unknown ? null : oneWayYen * 2 * trips;
+    const mins = oneWayMin * 2 * trips;
+    return { name: $(k + "name").value.trim() || "宿" + k, mode, stay, move, mins, unknown };
+  }
+  function run() {
+    for (const k of ["A", "B"]) {
+      const mode = $(k + "mode").value;
+      $(k).querySelectorAll(".m").forEach(el => el.hidden = !el.classList.contains(mode));
+    }
+    const people = Math.max(1, num("people")), nights = Math.max(1, num("nights")), trips = num("trips");
+    const t = TAXI.find(x => x.id === $("region").value);
+    const per = $("usetime").checked ? num("perhour") : 0;
+    const r = ["A", "B"].map(k => calc(k, people, nights, trips, t));
+    r.forEach(x => { x.total = x.move == null ? null : x.stay + x.move; x.withTime = x.total == null ? null : Math.round(x.total + (x.mins / 60) * per); });
+    const key = per ? "withTime" : "total";
+    const row = (h, f) => `<tr><th>${h}</th>${r.map(x => `<td>${f(x)}</td>`).join("")}</tr>`;
+    $("res").innerHTML = `<thead><tr><th></th>${r.map(x => `<th>${esc(x.name)}</th>`).join("")}</tr></thead><tbody>` +
+      row(`宿泊料金（${nights}泊）`, x => yen(x.stay)) +
+      row(`移動費（往復${trips}回）`, x => yen(x.move)) +
+      row("<b>本当の総額</b>", x => `<b>${yen(x.total)}</b>`) +
+      row("1人あたり", x => x.total == null ? "確認中" : yen(Math.round(x.total / people))) +
+      row("移動にかかる時間", x => `約${Math.round(x.mins)}分`) +
+      (per ? row(`時間も換算した総額（1時間${per.toLocaleString()}円）`, x => `<b>${yen(x.withTime)}</b>`) : "") + "</tbody>";
+    const [a, b] = r;
+    if (a[key] == null || b[key] == null) {
+      $("bars").innerHTML = "";
+      $("sum").innerHTML = `タクシー代が計算できません（${esc(t ? t.name : "")}の運賃は確認中）。地図アプリなどで調べた片道のタクシー代を「タクシー代を直接入れる」に入れてください。`;
+      return;
+    }
+    const cheapStay = a.stay <= b.stay ? a : b, other = cheapStay === a ? b : a;
+    const diff = Math.abs(a[key] - b[key]);
+    const winner = a[key] < b[key] ? a : b;
+    let msg = diff === 0 ? "総額は同じです。" : `<b>${esc(winner.name)}</b> のほうが、総額で <b>${diff.toLocaleString()}円</b> 安くなります。`;
+    if (cheapStay !== winner && diff > 0 && cheapStay.stay !== other.stay)
+      msg += ` 宿泊料金だけなら ${esc(cheapStay.name)} が ${(other.stay - cheapStay.stay).toLocaleString()}円 安いのに、移動を入れると逆転します。`;
+    const dm = Math.round(Math.abs(a.mins - b.mins));
+    if (dm >= 10) msg += ` 移動の時間は、${esc(a.mins > b.mins ? a.name : b.name)} のほうが約${dm}分長くなります。`;
+    $("sum").innerHTML = msg;
+    signalLater(() => { signal("region", t ? t.id : ""); ["A", "B"].forEach(k => signal("mode", $(k + "mode").value));
+      signal("result", diff === 0 ? "same" : cheapStay !== winner && cheapStay.stay !== other.stay ? "flip" : "cheap-wins"); });
+    // 総額を、宿泊料金と移動費に分けた横棒で見せる
+    const mx = Math.max(a.total, b.total) || 1;
+    $("bars").innerHTML = r.map(x => `<div class="br${x === winner ? " win" : ""}"><div class="bl"><span>${esc(x.name)}</span><b>${yen(x.total)}</b></div>` +
+      `<div class="bt"><i class="s" style="width:${(x.stay / mx * 100).toFixed(1)}%"></i><i class="m" style="width:${(x.move / mx * 100).toFixed(1)}%"></i></div></div>`).join("") +
+      `<div class="lg"><span><i class="s"></i>宿泊料金</span><span><i class="m"></i>移動費</span></div>`;
+  }
+  document.querySelectorAll("input,select").forEach(el => el.addEventListener("input", run));
+  run();
+}
+</script>
+<script data-goatcounter="https://tane-kobo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>

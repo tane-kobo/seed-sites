@@ -1,0 +1,48 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>勤怠表・残業時間の計算をエクセルで作る｜AIへの頼み方（コピーできる指示文）と式の例</title><meta name="description" content="出勤・退勤・休憩から、毎日の勤務時間と残業時間、月の合計を出したい人向け。ChatGPT・Claude・Copilot にそのまま貼れる頼み方と、できあがりの表・式の例、つまずきやすい点と確かめ方。"><link rel="stylesheet" href="../style.css"></head><body>
+<header class="bar"><div class="in"><a class="site" href="../index.html">エクセルはAIに頼む</a><nav><a href="../index.html">レシピ一覧</a><a href="../index.html#tool">頼み方を作る</a><a href="../index.html#trouble">うまくいかないとき</a></nav></div></header><main>
+<p class="note"><a href="../index.html">レシピ一覧</a></p>
+<h1>勤怠表・残業時間の計算をエクセルで作る</h1>
+<p>出勤・退勤・休憩から、毎日の勤務時間と残業時間、月の合計を出したい人向けです。AI（ChatGPT・Claude・Copilot など）に下の頼み方を貼ると、あなたの表に合わせた式と手順を教えてくれます。答えが合っているかは、最後の「確かめ方」で確認してください。</p>
+<h2>できあがりの形</h2>
+<div class="scroll"><table><thead><tr><th>列</th><th>中身</th><th>例</th></tr></thead><tbody>
+<tr><td>A</td><td>日付</td><td>2026/1/5</td></tr><tr><td>B</td><td>出勤</td><td>9:00</td></tr><tr><td>C</td><td>退勤</td><td>19:30</td></tr><tr><td>D</td><td>休憩</td><td>1:00</td></tr><tr><td>E</td><td>勤務時間</td><td>自動で計算</td></tr><tr><td>F</td><td>残業</td><td>自動で計算</td></tr>
+</tbody></table></div>
+<h2>AIへの頼み方</h2>
+<p><span class="ph">{ }</span> の中は、あなたの場合に書き換えてください（そのままでも動きます）。</p>
+<pre class="prompt" id="p">Excelで勤怠表を作りたいです。使っているのは<span class="ph">{Excelの版}</span>です。
+A列=日付、B列=出勤時刻、C列=退勤時刻、D列=休憩時間、E列=勤務時間、F列=残業時間 です。
+やりたいこと：
+1. E列に勤務時間（退勤−出勤−休憩）を出す。<span class="ph">{夜勤で日付をまたぐ日もあります}</span>
+2. F列に、1日<span class="ph">{8}</span>時間を超えた分を残業として出す
+3. 月の合計時間を出す（24時間を超えても正しく表示する）
+4. 給料の計算用に、時間を「7.5」のような小数でも出す
+式と表示形式の設定を、番号付きで教えてください。</pre>
+<button type="button" data-copy="p">頼み方をコピー</button>
+<h2>式の例</h2>
+<p>AIの答えとくらべる見本です。Excel の版によって使えない関数は、そう書いてあります。</p>
+<div class="scroll"><table><thead><tr><th>どこに</th><th>式</th></tr></thead><tbody>
+<tr><td>E2（下へコピー）</td><td><code class="f">=MOD(C2-B2,1)-D2</code><small>日付をまたいでも正しく計算する（またがないなら =C2-B2-D2 でもよい）</small></td></tr><tr><td>F2（下へコピー）</td><td><code class="f">=MAX(0,E2-TIME(8,0,0))</code><small>8時間を超えた分。超えなければ 0</small></td></tr><tr><td>月の合計</td><td><code class="f">=SUM(E2:E32)</code><small>表示形式を [h]:mm にする（h:mm だと24時間ごとに0に戻って見える）</small></td></tr><tr><td>小数の時間（給料の計算用）</td><td><code class="f">=E2*24</code><small>表示形式を「標準」か「数値」にする。7:30 → 7.5</small></td></tr>
+</tbody></table></div>
+<h2>つまずきやすいところ</h2>
+<ul><li>合計が「10:00」のように少なく見えるのは、表示形式が h:mm のため。[h]:mm にする</li><li>時刻を「9時」「9.00」と入れると計算できない。「9:00」と入れる</li><li>残業の決まり（何時間からか、休日・深夜の扱い）は会社の規則と法律によって違う。式はその決まりに合わせる</li></ul>
+<h2>確かめ方</h2>
+<ol class="steps"><li>9:00〜18:00・休憩1:00 の日が 8:00、残業 0:00 になるか</li><li>22:00〜翌6:00・休憩1:00 の日が 7:00 になるか</li></ol>
+<h2>うまくいかないときの頼み方</h2>
+<pre class="prompt" id="fix">さっきの式 <span class="ph">{=式}</span> を <span class="ph">{セル}</span> に入れたら、<span class="ph">{#N/A などのエラーや、おかしな結果}</span> になりました。
+表の中身は <span class="ph">{例：A2 に「1001」、マスタの A列には 1001}</span> です。
+原因として考えられることを3つ、確かめ方と直し方を番号付きで教えてください。</pre>
+<button type="button" data-copy="fix">コピー</button>
+<p><a href="../index.html#trouble">エラーの意味の一覧</a></p>
+</main>
+<footer>個人が作った非公式のページです。Microsoft、OpenAI、Anthropic とは関係ありません。式は Excel の日本語版での書き方です。AI の答えは間違うことがあるので、各ページの「確かめ方」で確認してから使ってください。入力した内容は送信されません。</footer>
+<script>
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-copy]"); if (!b) return;
+  const t = document.getElementById(b.dataset.copy).textContent;
+  navigator.clipboard?.writeText(t).then(() => { const o = b.textContent; b.textContent = "コピーしました"; setTimeout(() => b.textContent = o, 1500); }, () => {});
+  if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: "/excel-ai/out/copy-" + b.dataset.copy + "/" + (location.pathname.split("/").pop().replace(".html", "") || "index"), event: true });
+});
+</script>
+<script data-goatcounter="https://tane-kobo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>

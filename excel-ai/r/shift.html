@@ -1,0 +1,49 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>シフト表をエクセルで作る｜AIへの頼み方（コピーできる指示文）と式の例</title><meta name="description" content="アルバイトやパートの1か月のシフトを組み、日ごとの人数と、1人ずつの出勤日数を数えたい人向け。ChatGPT・Claude・Copilot にそのまま貼れる頼み方と、できあがりの表・式の例、つまずきやすい点と確かめ方。"><link rel="stylesheet" href="../style.css"></head><body>
+<header class="bar"><div class="in"><a class="site" href="../index.html">エクセルはAIに頼む</a><nav><a href="../index.html">レシピ一覧</a><a href="../index.html#tool">頼み方を作る</a><a href="../index.html#trouble">うまくいかないとき</a></nav></div></header><main>
+<p class="note"><a href="../index.html">レシピ一覧</a></p>
+<h1>シフト表をエクセルで作る</h1>
+<p>アルバイトやパートの1か月のシフトを組み、日ごとの人数と、1人ずつの出勤日数を数えたい人向けです。AI（ChatGPT・Claude・Copilot など）に下の頼み方を貼ると、あなたの表に合わせた式と手順を教えてくれます。答えが合っているかは、最後の「確かめ方」で確認してください。</p>
+<h2>できあがりの形</h2>
+<div class="scroll"><table><thead><tr><th>列</th><th>中身</th><th>例</th></tr></thead><tbody>
+<tr><td>A</td><td>名前</td><td>山田</td></tr><tr><td>B〜AF</td><td>1日〜31日（1行目に日付、2行目に曜日）</td><td>早・遅・休</td></tr><tr><td>AG</td><td>出勤日数</td><td>自動で計算</td></tr>
+</tbody></table></div>
+<h2>AIへの頼み方</h2>
+<p><span class="ph">{ }</span> の中は、あなたの場合に書き換えてください（そのままでも動きます）。</p>
+<pre class="prompt" id="p">Excelで1か月のシフト表を作りたいです。使っているのは<span class="ph">{Excelの版}</span>です。
+A列に名前（<span class="ph">{10}</span>人）、1行目のB列から右に1日〜月末の日付、2行目に曜日を出します。各マスには<span class="ph">{早・遅・休}</span>のどれかを入れます。
+やりたいこと：
+1. 1行目の日付は、B1に月の1日を入れたら右へ自動で続くようにする
+2. 2行目に曜日を自動で出し、土日の列に色を付ける
+3. 表の下に、日ごとの「早」「遅」の人数を出す
+4. 右端に、1人ずつの出勤日数（休以外の数）を出す
+5. 人数が<span class="ph">{2}</span>人未満の日に色を付ける
+式と、条件付き書式の設定手順を番号付きで教えてください。</pre>
+<button type="button" data-copy="p">頼み方をコピー</button>
+<h2>式の例</h2>
+<p>AIの答えとくらべる見本です。Excel の版によって使えない関数は、そう書いてあります。</p>
+<div class="scroll"><table><thead><tr><th>どこに</th><th>式</th></tr></thead><tbody>
+<tr><td>C1（右へコピー）</td><td><code class="f">=B1+1</code><small>B1 に月の1日を入れると、右へ日付が続く</small></td></tr><tr><td>B2（右へコピー）</td><td><code class="f">=TEXT(B1,&quot;aaa&quot;)</code><small>曜日を「月」「火」のように出す</small></td></tr><tr><td>日ごとの「早」の人数（B13 など）</td><td><code class="f">=COUNTIF(B3:B12,&quot;早&quot;)</code><small>その日の列で「早」の数</small></td></tr><tr><td>AG3（1人の出勤日数）</td><td><code class="f">=COUNTA(B3:AF3)-COUNTIF(B3:AF3,&quot;休&quot;)</code><small>空欄でないマスの数から「休」を引く</small></td></tr><tr><td>条件付き書式（B1:AF12 を選んで「数式を使用して…」）</td><td><code class="f">=WEEKDAY(B$1,2)&gt;5</code><small>土曜と日曜の列に色を付ける（2 は月曜=1〜日曜=7 の数え方）</small></td></tr>
+</tbody></table></div>
+<h2>つまずきやすいところ</h2>
+<ul><li>2月や30日の月は、月末を過ぎた列が翌月の日付になる。月末を過ぎた列は消すか、条件付き書式で文字を白くする</li><li>「早」と「早番」のように書き方が混ざると数えられない。入力規則で一覧から選ぶ形にする</li></ul>
+<h2>確かめ方</h2>
+<ol class="steps"><li>1人分の出勤日数を目で数えて、AG列と一致するか</li><li>土日の色が、カレンダーと同じ列に付いているか</li></ol>
+<h2>うまくいかないときの頼み方</h2>
+<pre class="prompt" id="fix">さっきの式 <span class="ph">{=式}</span> を <span class="ph">{セル}</span> に入れたら、<span class="ph">{#N/A などのエラーや、おかしな結果}</span> になりました。
+表の中身は <span class="ph">{例：A2 に「1001」、マスタの A列には 1001}</span> です。
+原因として考えられることを3つ、確かめ方と直し方を番号付きで教えてください。</pre>
+<button type="button" data-copy="fix">コピー</button>
+<p><a href="../index.html#trouble">エラーの意味の一覧</a></p>
+</main>
+<footer>個人が作った非公式のページです。Microsoft、OpenAI、Anthropic とは関係ありません。式は Excel の日本語版での書き方です。AI の答えは間違うことがあるので、各ページの「確かめ方」で確認してから使ってください。入力した内容は送信されません。</footer>
+<script>
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-copy]"); if (!b) return;
+  const t = document.getElementById(b.dataset.copy).textContent;
+  navigator.clipboard?.writeText(t).then(() => { const o = b.textContent; b.textContent = "コピーしました"; setTimeout(() => b.textContent = o, 1500); }, () => {});
+  if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: "/excel-ai/out/copy-" + b.dataset.copy + "/" + (location.pathname.split("/").pop().replace(".html", "") || "index"), event: true });
+});
+</script>
+<script data-goatcounter="https://tane-kobo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>

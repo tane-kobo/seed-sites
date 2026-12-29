@@ -1,0 +1,49 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>点数の集計と順位をエクセルで作る｜AIへの頼み方（コピーできる指示文）と式の例</title><meta name="description" content="テストや評価の点数から、合計・平均・順位・評価（A・B・C）を出したい人向け。ChatGPT・Claude・Copilot にそのまま貼れる頼み方と、できあがりの表・式の例、つまずきやすい点と確かめ方。"><link rel="stylesheet" href="../style.css"></head><body>
+<header class="bar"><div class="in"><a class="site" href="../index.html">エクセルはAIに頼む</a><nav><a href="../index.html">レシピ一覧</a><a href="../index.html#tool">頼み方を作る</a><a href="../index.html#trouble">うまくいかないとき</a></nav></div></header><main>
+<p class="note"><a href="../index.html">レシピ一覧</a></p>
+<h1>点数の集計と順位をエクセルで作る</h1>
+<p>テストや評価の点数から、合計・平均・順位・評価（A・B・C）を出したい人向けです。AI（ChatGPT・Claude・Copilot など）に下の頼み方を貼ると、あなたの表に合わせた式と手順を教えてくれます。答えが合っているかは、最後の「確かめ方」で確認してください。</p>
+<h2>できあがりの形</h2>
+<div class="scroll"><table><thead><tr><th>列</th><th>中身</th><th>例</th></tr></thead><tbody>
+<tr><td>A</td><td>名前</td><td>山田</td></tr><tr><td>B〜E</td><td>科目や項目ごとの点数</td><td>78</td></tr><tr><td>F</td><td>合計</td><td>自動で計算</td></tr><tr><td>G</td><td>平均</td><td>自動で計算</td></tr><tr><td>H</td><td>順位</td><td>自動で計算</td></tr><tr><td>I</td><td>評価</td><td>自動で表示</td></tr>
+</tbody></table></div>
+<h2>AIへの頼み方</h2>
+<p><span class="ph">{ }</span> の中は、あなたの場合に書き換えてください（そのままでも動きます）。</p>
+<pre class="prompt" id="p">Excelで点数を集計したいです。使っているのは<span class="ph">{Excelの版}</span>です。
+A列=名前（<span class="ph">{40}</span>人）、B列〜E列=<span class="ph">{4}</span>科目の点数。F列=合計、G列=平均、H列=順位、I列=評価 です。
+やりたいこと：
+1. 合計と平均（小数第<span class="ph">{1}</span>位まで）を出す
+2. 合計の高い順に順位を付ける（同点は同じ順位）
+3. 合計が<span class="ph">{320}</span>点以上ならA、<span class="ph">{240}</span>点以上ならB、それ未満はC と評価を出す
+4. 上位<span class="ph">{3}</span>人の名前を別の場所に出す
+5. 欠席で点数が空のときの扱い
+式と手順を番号付きで教えてください。</pre>
+<button type="button" data-copy="p">頼み方をコピー</button>
+<h2>式の例</h2>
+<p>AIの答えとくらべる見本です。Excel の版によって使えない関数は、そう書いてあります。</p>
+<div class="scroll"><table><thead><tr><th>どこに</th><th>式</th></tr></thead><tbody>
+<tr><td>F2 合計（下へコピー）</td><td><code class="f">=SUM(B2:E2)</code></td></tr><tr><td>G2 平均（下へコピー）</td><td><code class="f">=ROUND(AVERAGE(B2:E2),1)</code><small>AVERAGE は空のセルを数に入れない（0 点は入れる）</small></td></tr><tr><td>H2 順位（下へコピー）</td><td><code class="f">=RANK.EQ(F2,$F$2:$F$41,0)</code><small>0 は大きい順。同点は同じ順位で、次の順位は飛ぶ</small></td></tr><tr><td>I2 評価（2019 以降・365）</td><td><code class="f">=IFS(F2&gt;=320,&quot;A&quot;,F2&gt;=240,&quot;B&quot;,TRUE,&quot;C&quot;)</code><small>古い版では =IF(F2&gt;=320,&quot;A&quot;,IF(F2&gt;=240,&quot;B&quot;,&quot;C&quot;))</small></td></tr><tr><td>1位の名前</td><td><code class="f">=INDEX($A$2:$A$41,MATCH(LARGE($F$2:$F$41,1),$F$2:$F$41,0))</code><small>LARGE の 1 を 2、3 にすると2位、3位（同点がいると同じ名前が出る）</small></td></tr>
+</tbody></table></div>
+<h2>つまずきやすいところ</h2>
+<ul><li>順位の範囲に $ を付けないと、下へコピーしたときに範囲がずれて順位がおかしくなる</li><li>欠席を 0 と入れると平均が下がる。空のままにするか、別の印にする</li></ul>
+<h2>確かめ方</h2>
+<ol class="steps"><li>いちばん合計の高い人が 1 位になっているか</li><li>わざと同点の人を作って、同じ順位になるか</li></ol>
+<h2>うまくいかないときの頼み方</h2>
+<pre class="prompt" id="fix">さっきの式 <span class="ph">{=式}</span> を <span class="ph">{セル}</span> に入れたら、<span class="ph">{#N/A などのエラーや、おかしな結果}</span> になりました。
+表の中身は <span class="ph">{例：A2 に「1001」、マスタの A列には 1001}</span> です。
+原因として考えられることを3つ、確かめ方と直し方を番号付きで教えてください。</pre>
+<button type="button" data-copy="fix">コピー</button>
+<p><a href="../index.html#trouble">エラーの意味の一覧</a></p>
+</main>
+<footer>個人が作った非公式のページです。Microsoft、OpenAI、Anthropic とは関係ありません。式は Excel の日本語版での書き方です。AI の答えは間違うことがあるので、各ページの「確かめ方」で確認してから使ってください。入力した内容は送信されません。</footer>
+<script>
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-copy]"); if (!b) return;
+  const t = document.getElementById(b.dataset.copy).textContent;
+  navigator.clipboard?.writeText(t).then(() => { const o = b.textContent; b.textContent = "コピーしました"; setTimeout(() => b.textContent = o, 1500); }, () => {});
+  if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: "/excel-ai/out/copy-" + b.dataset.copy + "/" + (location.pathname.split("/").pop().replace(".html", "") || "index"), event: true });
+});
+</script>
+<script data-goatcounter="https://tane-kobo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>

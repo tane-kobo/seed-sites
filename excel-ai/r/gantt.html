@@ -1,0 +1,48 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>予定表・ガントチャートをエクセルで作る｜AIへの頼み方（コピーできる指示文）と式の例</title><meta name="description" content="作業ごとの開始日と終了日を入れたら、期間の部分に自動で色が付く予定表を作りたい人向け。ChatGPT・Claude・Copilot にそのまま貼れる頼み方と、できあがりの表・式の例、つまずきやすい点と確かめ方。"><link rel="stylesheet" href="../style.css"></head><body>
+<header class="bar"><div class="in"><a class="site" href="../index.html">エクセルはAIに頼む</a><nav><a href="../index.html">レシピ一覧</a><a href="../index.html#tool">頼み方を作る</a><a href="../index.html#trouble">うまくいかないとき</a></nav></div></header><main>
+<p class="note"><a href="../index.html">レシピ一覧</a></p>
+<h1>予定表・ガントチャートをエクセルで作る</h1>
+<p>作業ごとの開始日と終了日を入れたら、期間の部分に自動で色が付く予定表を作りたい人向けです。AI（ChatGPT・Claude・Copilot など）に下の頼み方を貼ると、あなたの表に合わせた式と手順を教えてくれます。答えが合っているかは、最後の「確かめ方」で確認してください。</p>
+<h2>できあがりの形</h2>
+<div class="scroll"><table><thead><tr><th>列</th><th>中身</th><th>例</th></tr></thead><tbody>
+<tr><td>A</td><td>作業</td><td>デザイン</td></tr><tr><td>B</td><td>開始日</td><td>2026/1/5</td></tr><tr><td>C</td><td>終了日</td><td>2026/1/9</td></tr><tr><td>D</td><td>日数</td><td>自動で計算</td></tr><tr><td>E〜</td><td>1行目に日付（1日ずつ右へ）</td><td>期間に色</td></tr>
+</tbody></table></div>
+<h2>AIへの頼み方</h2>
+<p><span class="ph">{ }</span> の中は、あなたの場合に書き換えてください（そのままでも動きます）。</p>
+<pre class="prompt" id="p">Excelで簡単なガントチャート（予定表）を作りたいです。使っているのは<span class="ph">{Excelの版}</span>です。
+A列=作業名、B列=開始日、C列=終了日、D列=日数。E1から右に、1日ずつ日付を<span class="ph">{60日分}</span>並べます。
+やりたいこと：
+1. E1 に最初の日付を入れたら、右へ1日ずつ自動で続くようにする
+2. 各作業の開始日から終了日までのマスに、自動で色を付ける
+3. 今日の列に、別の色で縦の線のような印を付ける
+4. D列に日数（<span class="ph">{土日を除く営業日}</span>）を出す
+式と条件付き書式の手順を番号付きで教えてください。</pre>
+<button type="button" data-copy="p">頼み方をコピー</button>
+<h2>式の例</h2>
+<p>AIの答えとくらべる見本です。Excel の版によって使えない関数は、そう書いてあります。</p>
+<div class="scroll"><table><thead><tr><th>どこに</th><th>式</th></tr></thead><tbody>
+<tr><td>F1（右へコピー）</td><td><code class="f">=E1+1</code><small>表示形式を「d」にすると日だけが出る</small></td></tr><tr><td>条件付き書式（E2 から右下まで選んで）</td><td><code class="f">=AND(E$1&gt;=$B2,E$1&lt;=$C2)</code><small>1行目の日付が開始日から終了日の間なら色を付ける</small></td></tr><tr><td>条件付き書式（今日の列）</td><td><code class="f">=E$1=TODAY()</code><small>別の色を付ける</small></td></tr><tr><td>D2 日数（土日を除く）</td><td><code class="f">=NETWORKDAYS(B2,C2)</code><small>土日も含めるなら =C2-B2+1</small></td></tr>
+</tbody></table></div>
+<h2>つまずきやすいところ</h2>
+<ul><li>条件付き書式の式で $ の位置（E$1 と $B2）を間違えると、色がずれる</li><li>列の幅を狭くしすぎると日付が「###」になる。表示形式を「d」にして幅を詰める</li></ul>
+<h2>確かめ方</h2>
+<ol class="steps"><li>1つの作業で、色の付いたマスの数が日数（土日を含む場合）と同じか</li><li>開始日を1日ずらしたら、色も1マスずれるか</li></ol>
+<h2>うまくいかないときの頼み方</h2>
+<pre class="prompt" id="fix">さっきの式 <span class="ph">{=式}</span> を <span class="ph">{セル}</span> に入れたら、<span class="ph">{#N/A などのエラーや、おかしな結果}</span> になりました。
+表の中身は <span class="ph">{例：A2 に「1001」、マスタの A列には 1001}</span> です。
+原因として考えられることを3つ、確かめ方と直し方を番号付きで教えてください。</pre>
+<button type="button" data-copy="fix">コピー</button>
+<p><a href="../index.html#trouble">エラーの意味の一覧</a></p>
+</main>
+<footer>個人が作った非公式のページです。Microsoft、OpenAI、Anthropic とは関係ありません。式は Excel の日本語版での書き方です。AI の答えは間違うことがあるので、各ページの「確かめ方」で確認してから使ってください。入力した内容は送信されません。</footer>
+<script>
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-copy]"); if (!b) return;
+  const t = document.getElementById(b.dataset.copy).textContent;
+  navigator.clipboard?.writeText(t).then(() => { const o = b.textContent; b.textContent = "コピーしました"; setTimeout(() => b.textContent = o, 1500); }, () => {});
+  if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: "/excel-ai/out/copy-" + b.dataset.copy + "/" + (location.pathname.split("/").pop().replace(".html", "") || "index"), event: true });
+});
+</script>
+<script data-goatcounter="https://tane-kobo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>

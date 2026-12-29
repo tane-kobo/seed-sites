@@ -1,0 +1,48 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>名簿の並べ替え・絞り込みをエクセルで作る｜AIへの頼み方（コピーできる指示文）と式の例</title><meta name="description" content="名簿から条件に合う人だけを別の場所に出したり、並べ替えた一覧を自動で作りたい人向け。ChatGPT・Claude・Copilot にそのまま貼れる頼み方と、できあがりの表・式の例、つまずきやすい点と確かめ方。"><link rel="stylesheet" href="../style.css"></head><body>
+<header class="bar"><div class="in"><a class="site" href="../index.html">エクセルはAIに頼む</a><nav><a href="../index.html">レシピ一覧</a><a href="../index.html#tool">頼み方を作る</a><a href="../index.html#trouble">うまくいかないとき</a></nav></div></header><main>
+<p class="note"><a href="../index.html">レシピ一覧</a></p>
+<h1>名簿の並べ替え・絞り込みをエクセルで作る</h1>
+<p>名簿から条件に合う人だけを別の場所に出したり、並べ替えた一覧を自動で作りたい人向けです。AI（ChatGPT・Claude・Copilot など）に下の頼み方を貼ると、あなたの表に合わせた式と手順を教えてくれます。答えが合っているかは、最後の「確かめ方」で確認してください。</p>
+<h2>できあがりの形</h2>
+<div class="scroll"><table><thead><tr><th>列</th><th>中身</th><th>例</th></tr></thead><tbody>
+<tr><td>A</td><td>名前</td><td>山田 花子</td></tr><tr><td>B</td><td>ふりがな</td><td>やまだ はなこ</td></tr><tr><td>C</td><td>地域</td><td>東京</td></tr><tr><td>D</td><td>入会日</td><td>2025/4/1</td></tr>
+</tbody></table></div>
+<h2>AIへの頼み方</h2>
+<p><span class="ph">{ }</span> の中は、あなたの場合に書き換えてください（そのままでも動きます）。</p>
+<pre class="prompt" id="p">Excelで名簿から必要な人だけを取り出したいです。使っているのは<span class="ph">{Excelの版}</span>です。
+名簿シート：A列=名前、B列=ふりがな、C列=地域、D列=入会日、データは2行目から<span class="ph">{300}</span>行目まであります。
+やりたいこと：
+1. 別のシートに、C列が「<span class="ph">{東京}</span>」の人だけを自動で出す（元の名簿を直したら反映される）
+2. その一覧を、ふりがなの順に並べる
+3. 入会日が<span class="ph">{2025/4/1}</span>以降の人だけに絞る条件を足す
+4. 該当する人がいないときは「該当なし」と出す
+私の版でFILTER関数やSORT関数が使えない場合の代わりの方法も教えてください。</pre>
+<button type="button" data-copy="p">頼み方をコピー</button>
+<h2>式の例</h2>
+<p>AIの答えとくらべる見本です。Excel の版によって使えない関数は、そう書いてあります。</p>
+<div class="scroll"><table><thead><tr><th>どこに</th><th>式</th></tr></thead><tbody>
+<tr><td>別シートの A2（365/2021）</td><td><code class="f">=FILTER(名簿!A2:D300,名簿!C2:C300=&quot;東京&quot;,&quot;該当なし&quot;)</code><small>条件に合う行だけを取り出す。1つ入れるだけで下と右へ広がる</small></td></tr><tr><td>絞ってから並べ替え（365/2021）</td><td><code class="f">=SORT(FILTER(名簿!A2:D300,名簿!C2:C300=&quot;東京&quot;,&quot;該当なし&quot;),2,1)</code><small>2列目（ふりがな）の昇順</small></td></tr><tr><td>条件を2つ（365/2021）</td><td><code class="f">=FILTER(名簿!A2:D300,(名簿!C2:C300=&quot;東京&quot;)*(名簿!D2:D300&gt;=DATE(2025,4,1)),&quot;該当なし&quot;)</code><small>条件どうしを * でつなぐと「かつ」になる（+ なら「または」）</small></td></tr>
+</tbody></table></div>
+<h2>つまずきやすいところ</h2>
+<ul><li>#SPILL!（#スピル!）が出たら、結果が広がる先のセルに何か入っている。下と右を空ける</li><li>FILTER と SORT は Excel 2021 と Microsoft 365（Web 版を含む）の関数。古い版では #NAME? になるので、データタブの「フィルター」か「詳細設定」を使う</li><li>ふりがなの列がないと、漢字の名前は読みの順に並ばない</li></ul>
+<h2>確かめ方</h2>
+<ol class="steps"><li>元の名簿でフィルターを使って絞った人数と、取り出した人数が同じか</li><li>元の名簿に1人足したとき、取り出した一覧にも出るか</li></ol>
+<h2>うまくいかないときの頼み方</h2>
+<pre class="prompt" id="fix">さっきの式 <span class="ph">{=式}</span> を <span class="ph">{セル}</span> に入れたら、<span class="ph">{#N/A などのエラーや、おかしな結果}</span> になりました。
+表の中身は <span class="ph">{例：A2 に「1001」、マスタの A列には 1001}</span> です。
+原因として考えられることを3つ、確かめ方と直し方を番号付きで教えてください。</pre>
+<button type="button" data-copy="fix">コピー</button>
+<p><a href="../index.html#trouble">エラーの意味の一覧</a></p>
+</main>
+<footer>個人が作った非公式のページです。Microsoft、OpenAI、Anthropic とは関係ありません。式は Excel の日本語版での書き方です。AI の答えは間違うことがあるので、各ページの「確かめ方」で確認してから使ってください。入力した内容は送信されません。</footer>
+<script>
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-copy]"); if (!b) return;
+  const t = document.getElementById(b.dataset.copy).textContent;
+  navigator.clipboard?.writeText(t).then(() => { const o = b.textContent; b.textContent = "コピーしました"; setTimeout(() => b.textContent = o, 1500); }, () => {});
+  if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: "/excel-ai/out/copy-" + b.dataset.copy + "/" + (location.pathname.split("/").pop().replace(".html", "") || "index"), event: true });
+});
+</script>
+<script data-goatcounter="https://tane-kobo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>

@@ -14,9 +14,10 @@
 <p class="note">Before you buy through a proxy service, check that the listing does not say 専用 (reserved) or 即購入禁止 (comment first): a proxy usually cannot comment for you.</p>
 <p><a href="glossary.html">See all terms</a> · <a href="search.html">Build a Japanese search</a></p>
 </main>
-<footer>An independent, unofficial page. Not affiliated with Mercari, Yahoo! Auctions, Rakuma or any proxy service. Explanations describe how these words are commonly used; individual sellers may use them differently. Text you paste stays in your browser and is not sent anywhere.</footer>
+<footer>An independent, unofficial page. Not affiliated with Mercari, Yahoo! Auctions, Rakuma or any proxy service. Explanations describe how these words are commonly used; individual sellers may use them differently. Text you paste stays in your browser and is not sent anywhere; only anonymous counts of which terms were found are recorded, to improve the glossary.</footer>
 <script src="data.js"></script>
 <script src="terms.js"></script>
+<script src="signal.js"></script>
 <script>
 {
   const $ = i => document.getElementById(i);
@@ -41,6 +42,7 @@
     const uniq = [...new Map(hits.map(h => [GLOSSARY[h.i].jp, { g: GLOSSARY[h.i], w: text.slice(h.s, h.e) }])).values()].sort((a, b) => ORDER[a.g.lvl] - ORDER[b.g.lvl]);
     const warns = uniq.filter(u => u.g.lvl === "warn").length;
     $("sum").innerHTML = !text.trim() ? "" : uniq.length ? `Found ${uniq.length} marketplace term${uniq.length > 1 ? "s" : ""}` + (warns ? `, <b>${warns} to read before buying</b>.` : ".") : "No marketplace terms found.";
+    if (text !== SAMPLE_TEXT) signalLater(() => { uniq.forEach(u => signal("term", TERM_PAGES[u.g.jp])); if (text.trim() && !uniq.length) signal("term", "none"); });
     $("list").innerHTML = uniq.length ? `<table><thead><tr><th>Term</th><th>Meaning</th><th>What it means for you</th></tr></thead><tbody>` +
       uniq.map(({ g, w }) => `<tr class="${g.lvl}"><td><a href="term/${TERM_PAGES[g.jp]}.html"><b lang="ja">${esc(w)}</b></a><br><small>${LABEL[g.lvl]}</small></td><td>${esc(g.en)}</td><td>${esc(g.m)}</td></tr>`).join("") + "</tbody></table>" : "";
   }

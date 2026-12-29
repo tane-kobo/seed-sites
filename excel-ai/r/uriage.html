@@ -1,0 +1,48 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>売上集計（月別・商品別）をエクセルで作る｜AIへの頼み方（コピーできる指示文）と式の例</title><meta name="description" content="売上の明細から、月ごと・商品ごと・担当者ごとの合計を出したい人向け。ChatGPT・Claude・Copilot にそのまま貼れる頼み方と、できあがりの表・式の例、つまずきやすい点と確かめ方。"><link rel="stylesheet" href="../style.css"></head><body>
+<header class="bar"><div class="in"><a class="site" href="../index.html">エクセルはAIに頼む</a><nav><a href="../index.html">レシピ一覧</a><a href="../index.html#tool">頼み方を作る</a><a href="../index.html#trouble">うまくいかないとき</a></nav></div></header><main>
+<p class="note"><a href="../index.html">レシピ一覧</a></p>
+<h1>売上集計（月別・商品別）をエクセルで作る</h1>
+<p>売上の明細から、月ごと・商品ごと・担当者ごとの合計を出したい人向けです。AI（ChatGPT・Claude・Copilot など）に下の頼み方を貼ると、あなたの表に合わせた式と手順を教えてくれます。答えが合っているかは、最後の「確かめ方」で確認してください。</p>
+<h2>できあがりの形</h2>
+<div class="scroll"><table><thead><tr><th>列</th><th>中身</th><th>例</th></tr></thead><tbody>
+<tr><td>A</td><td>日付</td><td>2026/1/5</td></tr><tr><td>B</td><td>商品</td><td>商品A</td></tr><tr><td>C</td><td>担当</td><td>佐藤</td></tr><tr><td>D</td><td>数量</td><td>3</td></tr><tr><td>E</td><td>単価</td><td>1,200</td></tr><tr><td>F</td><td>金額</td><td>自動で計算</td></tr>
+</tbody></table></div>
+<h2>AIへの頼み方</h2>
+<p><span class="ph">{ }</span> の中は、あなたの場合に書き換えてください（そのままでも動きます）。</p>
+<pre class="prompt" id="p">Excelで売上の明細を集計したいです。使っているのは<span class="ph">{Excelの版}</span>です。
+明細シート：A列=日付、B列=商品、C列=担当、D列=数量、E列=単価、F列=金額。明細は<span class="ph">{2,000}</span>行くらいあります。
+やりたいこと：
+1. F列に金額（数量×単価）を出す
+2. 集計シートに、行に商品、列に月（<span class="ph">{1月〜12月}</span>）の売上の合計表を作る
+3. 担当者ごとの合計も出す
+4. 関数で作る方法と、ピボットテーブルで作る方法の両方を、手順を番号付きで教えてください
+どちらがこの用途に向いているかも、理由と一緒に教えてください。</pre>
+<button type="button" data-copy="p">頼み方をコピー</button>
+<h2>式の例</h2>
+<p>AIの答えとくらべる見本です。Excel の版によって使えない関数は、そう書いてあります。</p>
+<div class="scroll"><table><thead><tr><th>どこに</th><th>式</th></tr></thead><tbody>
+<tr><td>F2（下へコピー）</td><td><code class="f">=D2*E2</code><small>金額＝数量×単価</small></td></tr><tr><td>集計シート：B1 に月の1日（2026/1/1）、A2 に商品名を入れて、B2</td><td><code class="f">=SUMIFS(明細!$F:$F,明細!$B:$B,$A2,明細!$A:$A,&quot;&gt;=&quot;&amp;B$1,明細!$A:$A,&quot;&lt;&quot;&amp;EDATE(B$1,1))</code><small>その商品・その月の売上の合計。右と下へコピーできる</small></td></tr><tr><td>担当者ごとの合計</td><td><code class="f">=SUMIFS(明細!$F:$F,明細!$C:$C,$A2)</code><small>A2 に担当者名</small></td></tr>
+</tbody></table></div>
+<h2>つまずきやすいところ</h2>
+<ul><li>集計シートの1行目に「1月」と文字で入れると比べられない。月の1日を日付で入れ、表示形式で「m月」にする</li><li>行数が多く、集計の切り口をよく変えるなら、ピボットテーブルのほうが速くて間違いが少ない</li></ul>
+<h2>確かめ方</h2>
+<ol class="steps"><li>集計表の総合計が、明細のF列の合計と一致するか</li><li>1つの月・1つの商品を、明細のフィルターで絞って合計し、集計表と一致するか</li></ol>
+<h2>うまくいかないときの頼み方</h2>
+<pre class="prompt" id="fix">さっきの式 <span class="ph">{=式}</span> を <span class="ph">{セル}</span> に入れたら、<span class="ph">{#N/A などのエラーや、おかしな結果}</span> になりました。
+表の中身は <span class="ph">{例：A2 に「1001」、マスタの A列には 1001}</span> です。
+原因として考えられることを3つ、確かめ方と直し方を番号付きで教えてください。</pre>
+<button type="button" data-copy="fix">コピー</button>
+<p><a href="../index.html#trouble">エラーの意味の一覧</a></p>
+</main>
+<footer>個人が作った非公式のページです。Microsoft、OpenAI、Anthropic とは関係ありません。式は Excel の日本語版での書き方です。AI の答えは間違うことがあるので、各ページの「確かめ方」で確認してから使ってください。入力した内容は送信されません。</footer>
+<script>
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-copy]"); if (!b) return;
+  const t = document.getElementById(b.dataset.copy).textContent;
+  navigator.clipboard?.writeText(t).then(() => { const o = b.textContent; b.textContent = "コピーしました"; setTimeout(() => b.textContent = o, 1500); }, () => {});
+  if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: "/excel-ai/out/copy-" + b.dataset.copy + "/" + (location.pathname.split("/").pop().replace(".html", "") || "index"), event: true });
+});
+</script>
+<script data-goatcounter="https://tane-kobo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>
