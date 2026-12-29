@@ -1,0 +1,476 @@
+{
+ "note": "都市のページの「結論」を、地元の感覚で決めた選び方。ここにあるものは自動の規則より優先する。エリアの id は areas.json にあるものだけ。理由は事実（路線・行き先・歩ける名所）で書き、治安や人についての主観は書かない。",
+ "source": "local knowledge",
+ "checked": "2026-12-29",
+ "cities": {
+  "tokyo": {
+   "first": {
+    "area": "shinjuku",
+    "ja": "電車がどこへでも出ていて、買い物と食事が夜まで歩いて回れる",
+    "en": "Trains to everywhere, and shops and food within walking distance until late"
+   },
+   "family": {
+    "area": "tokyo-station",
+    "ja": "新幹線と空港行きのバスが駅から出る。夜は落ち着いていて、荷物があっても動きやすい",
+    "en": "Bullet trains and airport buses leave from here; calm at night and easy with luggage"
+   },
+   "transport": {
+    "area": "tokyo-station",
+    "ja": "新幹線のほぼすべてと多くのJR線・地下鉄が集まる",
+    "en": "Almost all bullet trains plus many JR and subway lines"
+   },
+   "nightlife": {
+    "area": "shinjuku",
+    "ja": "居酒屋・バーの多い通りが駅のまわりに集まる（渋谷も近い）",
+    "en": "Izakaya and bar streets right around the station (Shibuya is close too)"
+   },
+   "budget": {
+    "area": "ueno",
+    "ja": "手ごろな宿が多く、成田空港へ京成スカイライナーで直行",
+    "en": "Many lower-priced hotels; direct Keisei Skyliner to Narita Airport"
+   }
+  },
+  "osaka": {
+   "first": {
+    "area": "namba",
+    "ja": "道頓堀・心斎橋の食べ歩きと買い物が歩いて回れる。南海で関西空港へ直行",
+    "en": "Dotonbori and Shinsaibashi food and shopping on foot; direct Nankai trains to Kansai Airport"
+   },
+   "family": {
+    "area": "umeda",
+    "ja": "京都・神戸へ乗り換えなし、新大阪（新幹線）へ1駅。大きな百貨店が駅に直結",
+    "en": "Direct trains to Kyoto and Kobe, one stop to Shin-Osaka (bullet train), big department stores connected to the station"
+   },
+   "transport": {
+    "area": "umeda",
+    "ja": "JR・阪急・阪神・地下鉄が集まり、新大阪（新幹線）へ1駅",
+    "en": "JR, Hankyu, Hanshin and subway lines; one stop to Shin-Osaka for the bullet train"
+   },
+   "nightlife": {
+    "area": "namba",
+    "ja": "道頓堀・裏なんばに夜遅くまで開いている店が多い",
+    "en": "Dotonbori and Ura-Namba have many places open late"
+   },
+   "budget": {
+    "area": "tennoji",
+    "ja": "梅田・なんばより宿の値段が下がりやすく、JRはるか（関西空港行き）が止まる",
+    "en": "Hotels tend to cost less than in Umeda or Namba; the JR Haruka to Kansai Airport stops here"
+   }
+  },
+  "kyoto": {
+   "first": {
+    "area": "gion",
+    "ja": "祇園・先斗町・錦市場へ歩いて行け、バスの便も多い",
+    "en": "Walk to Gion, Pontocho and Nishiki Market; many bus routes"
+   },
+   "family": {
+    "area": "kyoto-station",
+    "ja": "新幹線・はるか・空港バスが駅から出る。名所へのバスもここから",
+    "en": "Bullet train, Haruka and airport buses at the door; buses to most sights start here"
+   },
+   "transport": {
+    "area": "kyoto-station",
+    "ja": "新幹線・JR・近鉄・地下鉄・バスの拠点",
+    "en": "Hub for the bullet train, JR, Kintetsu, subway and buses"
+   },
+   "nightlife": {
+    "area": "gion",
+    "ja": "先斗町・木屋町に飲食店が集まる",
+    "en": "Pontocho and Kiyamachi are packed with bars and restaurants"
+   },
+   "budget": {
+    "area": "kyoto-station",
+    "ja": "駅の南側を中心にビジネスホテルが多い",
+    "en": "Many business hotels, especially south of the station"
+   }
+  },
+  "sapporo": {
+   "first": {
+    "area": "susukino",
+    "ja": "大通公園・すすきの・狸小路が歩いて回れる",
+    "en": "Odori Park, Susukino and Tanukikoji shopping arcade on foot"
+   },
+   "family": {
+    "area": "sapporo",
+    "ja": "新千歳空港へ快速エアポートで直行。地下街で雪の日も移動しやすい",
+    "en": "Direct Rapid Airport trains to New Chitose; underground walkways help on snowy days"
+   },
+   "transport": {
+    "area": "sapporo",
+    "ja": "JR・地下鉄・空港行きの列車とバスの拠点",
+    "en": "Hub for JR, subway and airport trains and buses"
+   },
+   "nightlife": {
+    "area": "susukino",
+    "ja": "北海道最大の飲食街",
+    "en": "Hokkaido's biggest dining and nightlife district"
+   },
+   "budget": {
+    "area": "susukino",
+    "ja": "宿の数が多く、値段の幅が広い",
+    "en": "A large number of hotels across a wide price range"
+   }
+  },
+  "yokohama": {
+   "first": {
+    "area": "minatomirai",
+    "ja": "港・赤レンガ倉庫・中華街へ歩いて行ける",
+    "en": "Waterfront, Red Brick Warehouse and Chinatown within walking distance"
+   },
+   "family": {
+    "area": "minatomirai",
+    "ja": "広い歩道と公園、ショッピングモールが集まる",
+    "en": "Wide walkways, parks and shopping malls together"
+   },
+   "transport": {
+    "area": "yokohama",
+    "ja": "JR・東急・京急・相鉄・地下鉄。京急で羽田空港へ直行",
+    "en": "JR, Tokyu, Keikyu, Sotetsu and subway; direct Keikyu trains to Haneda"
+   },
+   "nightlife": {
+    "area": "kannai",
+    "ja": "野毛・関内の居酒屋街が近い",
+    "en": "Close to the izakaya streets of Noge and Kannai"
+   }
+  },
+  "nagoya": {
+   "first": {
+    "area": "nagoya",
+    "ja": "新幹線・空港行きの列車が出て、名古屋城や栄へも地下鉄ですぐ",
+    "en": "Bullet train and airport trains here; Nagoya Castle and Sakae are a short subway ride"
+   },
+   "family": {
+    "area": "nagoya",
+    "ja": "駅ビルに買い物と食事が集まり、移動が少なくて済む",
+    "en": "Shopping and dining in the station buildings keep moving around to a minimum"
+   },
+   "transport": {
+    "area": "nagoya",
+    "ja": "新幹線・JR・名鉄・近鉄・地下鉄が集まる",
+    "en": "Bullet train, JR, Meitetsu, Kintetsu and subway lines"
+   },
+   "nightlife": {
+    "area": "sakae",
+    "ja": "名古屋で一番の繁華街",
+    "en": "Nagoya's main entertainment district"
+   },
+   "budget": {
+    "area": "kanayama",
+    "ja": "宿の値段が下がりやすく、名鉄でセントレア（空港）へ直行",
+    "en": "Hotels tend to cost less; direct Meitetsu trains to Centrair Airport"
+   }
+  },
+  "kobe": {
+   "first": {
+    "area": "kobe",
+    "ja": "北野異人館・南京町・港へ歩いて、または電車1〜2駅で行ける",
+    "en": "Kitano, Nankinmachi and the harbour on foot or one or two stops away"
+   },
+   "family": {
+    "area": "kobe",
+    "ja": "JR・阪急・阪神・地下鉄・ポートライナー（神戸空港）が集まる",
+    "en": "JR, Hankyu, Hanshin, subway and the Port Liner to Kobe Airport"
+   },
+   "transport": {
+    "area": "kobe",
+    "ja": "神戸空港へポートライナーで直行、大阪へ乗り換えなし",
+    "en": "Port Liner straight to Kobe Airport; direct trains to Osaka"
+   },
+   "nightlife": {
+    "area": "kobe",
+    "ja": "三宮の飲食店街",
+    "en": "Sannomiya's restaurant and bar streets"
+   }
+  },
+  "fukuoka": {
+   "first": {
+    "area": "tenjin",
+    "ja": "買い物と屋台、中洲へ歩いて行ける",
+    "en": "Shopping, yatai food stalls and Nakasu within walking distance"
+   },
+   "family": {
+    "area": "hakata",
+    "ja": "新幹線が止まり、福岡空港へ地下鉄で2駅",
+    "en": "Bullet train stop; Fukuoka Airport is two subway stops away"
+   },
+   "transport": {
+    "area": "hakata",
+    "ja": "新幹線・JR・地下鉄、空港へ地下鉄2駅",
+    "en": "Bullet train, JR and subway; two stops to the airport"
+   },
+   "nightlife": {
+    "area": "tenjin",
+    "ja": "天神・中洲の屋台と飲食店",
+    "en": "Yatai stalls and restaurants of Tenjin and Nakasu"
+   }
+  }
+ },
+ "traits_note": "エリアごとの性格（地元の知識・事実だけ）。terminal=多くの路線が集まる大きな駅 / shinkansen=新幹線の駅が近い / airport=空港へ乗り換えなしの列車・バス / shopping / upscale=高級店が多い / big-station=駅が大きく迷いやすい / food-nightlife=飲食店・飲み屋が多い / budget=宿の値段が下がりやすい / zoo-park=動物園・大きな公園 / quiet-night=夜は静か（オフィス街・住宅・寺社） / museums / traditional=古い町並み・寺社 / nature / onsen / far=中心から離れている / theme-park / waterfront / business=オフィス街 / hotel-hub=宿の数が多く新しい大型ホテルもある",
+ "traits": {
+  "tokyo-station": [
+   "terminal",
+   "shinkansen",
+   "airport",
+   "quiet-night",
+   "big-station",
+   "business",
+   "hotel-hub"
+  ],
+  "ginza": [
+   "shopping",
+   "upscale",
+   "hotel-hub"
+  ],
+  "shinjuku": [
+   "terminal",
+   "food-nightlife",
+   "shopping",
+   "big-station",
+   "airport",
+   "hotel-hub"
+  ],
+  "shibuya": [
+   "food-nightlife",
+   "shopping",
+   "big-station"
+  ],
+  "ikebukuro": [
+   "terminal",
+   "shopping",
+   "food-nightlife"
+  ],
+  "ueno": [
+   "budget",
+   "museums",
+   "zoo-park",
+   "airport",
+   "hotel-hub"
+  ],
+  "asakusa": [
+   "traditional",
+   "budget",
+   "quiet-night"
+  ],
+  "akihabara": [
+   "shopping"
+  ],
+  "roppongi": [
+   "food-nightlife",
+   "museums"
+  ],
+  "shinagawa": [
+   "shinkansen",
+   "airport",
+   "terminal",
+   "business",
+   "hotel-hub"
+  ],
+  "odaiba": [
+   "waterfront",
+   "shopping",
+   "far",
+   "quiet-night"
+  ],
+  "nihonbashi": [
+   "shopping",
+   "business",
+   "quiet-night",
+   "hotel-hub"
+  ],
+  "hamamatsucho": [
+   "airport",
+   "business"
+  ],
+  "shimbashi": [
+   "food-nightlife",
+   "business"
+  ],
+  "akasaka": [
+   "business",
+   "upscale"
+  ],
+  "ebisu": [
+   "food-nightlife"
+  ],
+  "ryogoku": [
+   "traditional",
+   "quiet-night"
+  ],
+  "oshiage": [
+   "shopping",
+   "airport"
+  ],
+  "kinshicho": [
+   "budget",
+   "food-nightlife"
+  ],
+  "suidobashi": [
+   "theme-park"
+  ],
+  "ariake": [
+   "waterfront",
+   "far"
+  ],
+  "haneda": [
+   "airport",
+   "far"
+  ],
+  "kamata": [
+   "budget",
+   "airport"
+  ],
+  "asakusabashi": [
+   "budget",
+   "airport"
+  ],
+  "namba": [
+   "food-nightlife",
+   "airport",
+   "shopping",
+   "big-station",
+   "hotel-hub"
+  ],
+  "umeda": [
+   "terminal",
+   "shopping",
+   "big-station",
+   "airport",
+   "hotel-hub"
+  ],
+  "shin-osaka": [
+   "shinkansen",
+   "business",
+   "quiet-night",
+   "airport",
+   "hotel-hub"
+  ],
+  "tennoji": [
+   "budget",
+   "zoo-park",
+   "airport",
+   "food-nightlife"
+  ],
+  "usj": [
+   "theme-park",
+   "far"
+  ],
+  "shinsaibashi": [
+   "shopping",
+   "food-nightlife"
+  ],
+  "yodoyabashi": [
+   "business",
+   "quiet-night"
+  ],
+  "kyobashi": [
+   "food-nightlife",
+   "budget"
+  ],
+  "shin-imamiya": [
+   "budget",
+   "airport",
+   "food-nightlife"
+  ],
+  "kyoto-station": [
+   "terminal",
+   "shinkansen",
+   "airport",
+   "budget",
+   "hotel-hub"
+  ],
+  "gion": [
+   "traditional",
+   "food-nightlife"
+  ],
+  "arashiyama": [
+   "nature",
+   "traditional",
+   "far",
+   "quiet-night"
+  ],
+  "karasuma": [
+   "business"
+  ],
+  "nijo": [
+   "traditional",
+   "quiet-night"
+  ],
+  "higashiyama": [
+   "traditional",
+   "quiet-night"
+  ],
+  "sapporo": [
+   "terminal",
+   "airport",
+   "shopping",
+   "hotel-hub"
+  ],
+  "susukino": [
+   "food-nightlife"
+  ],
+  "jozankei": [
+   "onsen",
+   "nature",
+   "far",
+   "quiet-night"
+  ],
+  "yokohama": [
+   "terminal",
+   "shopping",
+   "airport",
+   "hotel-hub"
+  ],
+  "shin-yokohama": [
+   "shinkansen",
+   "business",
+   "quiet-night"
+  ],
+  "minatomirai": [
+   "waterfront",
+   "shopping",
+   "hotel-hub"
+  ],
+  "kannai": [
+   "food-nightlife"
+  ],
+  "nagoya": [
+   "terminal",
+   "shinkansen",
+   "airport",
+   "shopping",
+   "hotel-hub"
+  ],
+  "sakae": [
+   "shopping",
+   "food-nightlife"
+  ],
+  "kanayama": [
+   "budget",
+   "airport"
+  ],
+  "kobe": [
+   "terminal",
+   "shopping",
+   "food-nightlife",
+   "airport",
+   "hotel-hub"
+  ],
+  "arima": [
+   "onsen",
+   "nature",
+   "far",
+   "quiet-night"
+  ],
+  "hakata": [
+   "shinkansen",
+   "terminal",
+   "airport",
+   "hotel-hub"
+  ],
+  "tenjin": [
+   "shopping",
+   "food-nightlife",
+   "hotel-hub"
+  ]
+ }
+}
