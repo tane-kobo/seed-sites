@@ -1,0 +1,87 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>相場と総額をくらべる｜メルカリ・ラクマ・ヤフオク・買取の手取り、新品・中古・フリマの送料込み総額</title><meta name="description" content="表示価格ではなく、手元に残るお金と支払う総額でくらべます。売るならメルカリ・ラクマ・ヤフオク・買取の手取り、買うなら新品・中古店・フリマの送料込みの総額。各サイトの相場へのリンクつき。"><link rel="stylesheet" href="style.css"></head><body>
+<header class="bar"><div class="in"><a class="site" href="index.html">フリマ総額くらべ</a><nav><a href="sell.html" aria-current="page">相場・総額</a><a href="price.html">手取り計算</a><a href="listing.html">説明文</a><a href="size.html">発送サイズ</a><a href="message.html">取引メッセージ</a></nav></div></header><main>
+<h1>相場と総額をくらべる</h1>
+<p>表示されている値段ではなく、手元に残るお金・支払う総額でくらべます。売るときは手数料と送料を引いた手取り、買うときは送料を足した総額です。</p>
+<div class="tool">
+<div class="chips" style="margin-bottom:8px"><button type="button" class="chip on" data-mode="sell">売る</button><button type="button" class="chip" data-mode="buy">買う</button></div>
+<div class="grid"><label>品名<input id="q" placeholder="ニンテンドースイッチ 有機ELモデル"></label><label>品物の種類<select id="k"></select></label></div>
+<p class="grp">1. 各サイトで値段を調べる（新しいタブで開きます）</p>
+<div id="links"><p><small>品名を入れると、各サイトの検索結果へのリンクが出ます。</small></p></div>
+<p class="grp" id="step2">2. 見つけた値段を入れて、総額でくらべる</p>
+<div style="overflow-x:auto"><table class="cmp"><thead><tr><th>売り先・買う先</th><th id="hp">売れる値段</th><th id="hf">手数料</th><th>送料</th><th id="ht">手取り</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div id="out" class="best" aria-live="polite"></div>
+<p class="note" id="cmpnote"></p>
+</div>
+<h2 id="tipsh">検索を正確にするコツ</h2>
+<table><tbody id="tips"></tbody></table>
+<div data-sources></div>
+<div class="more"><h2>関連ページ</h2><ul><li><a href="index.html">道具の一覧</a></li><li><a href="price.html">手取り計算</a></li><li><a href="listing.html">商品説明の下書き</a></li><li><a href="size.html">発送サイズ判定</a></li><li><a href="message.html">取引メッセージ文例</a></li><li><a href="thin.html">厚さ3cm以内の送り方の比較</a></li><li><a href="box.html">専用の箱・封筒の送り方の比較</a></li><li><a href="all.html">発送方法の送料一覧</a></li></ul></div></main>
+<footer>個人が作った非公式のページです。メルカリ、ヤマト運輸、日本郵便とは関係ありません。計算・判定は目安です。条件は変わることがあるため、各社の公式の案内で確かめてください。入力した内容は送信されません。</footer>
+<script src="data.js"></script>
+<script>
+{
+  const $ = i => document.getElementById(i);
+  // 売るときの比較先：各売り先の手数料の率。買取は手数料なし（査定額がそのまま入る）。送料は入力。
+  const SELL_ROWS = [...PLATFORMS.map(p => ({ name: p.name, rate: p.rate })), { name: "買取店・宅配買取", rate: 0 }];
+  const BUY_ROWS = ["メルカリなどのフリマ", "ヤフオク", "新品（Amazon・楽天など）", "中古店"].map(name => ({ name }));
+  let mode = "sell";
+  const ev = path => { try { window.goatcounter?.count?.({ path: "/furima-tools/ev/" + path, event: true }); } catch (e) {} };
+  const links = () => {
+    const q = $("q").value.trim(), e = encodeURIComponent(q), k = $("k").value;
+    const list = SEARCH.filter(x => (!x.modes || x.modes.includes(mode)) && (!x.kinds || x.kinds.includes(k)));
+    const rank = g => mode === "buy" ? (g.includes("出品中") ? 0 : g.includes("新品") ? 1 : g.includes("中古") ? 2 : 3) : 0;
+    const groups = [...new Set(list.map(x => x.group))].sort((a, b) => rank(a) - rank(b));
+    if (!q) { $("links").innerHTML = "<p><small>品名を入れると、各サイトの検索結果へのリンクが出ます。</small></p>"; return; }
+    $("links").innerHTML = groups.map(g => `<p class="grp">${esc(g)}</p><div class="chips">` +
+      list.filter(x => x.group === g).map(x => `<a class="chip" href="${esc(affUrl(x, x.url.replace("{q}", e)))}" target="_blank" rel="nofollow noopener${isAff(x) ? " sponsored" : ""}" data-goatcounter-click="/furima-tools/out/${esc(x.id)}">${esc(x.name)}${isAff(x) ? " <small>PR</small>" : ""}</a>`).join("") + "</div>").join("")
+      + (list.some(isAff) ? '<p class="note">PR の付いたリンクから買い物があると、このページの運営者に紹介料が入ることがあります。</p>' : "");
+  };
+  const n = v => Math.max(0, +v || 0);
+  const draw = () => {
+    const rs = mode === "sell" ? SELL_ROWS : BUY_ROWS;
+    $("hp").textContent = mode === "sell" ? "売れる値段" : "本体の値段";
+    $("hf").textContent = mode === "sell" ? "手数料" : "—";
+    $("ht").textContent = mode === "sell" ? "手取り" : "総額";
+    $("rows").innerHTML = rs.map((r, i) => `<tr><td>${esc(r.name)}</td><td><input id="p${i}" type="number" inputmode="numeric" min="0" aria-label="${esc(r.name)}の値段"></td>` +
+      `<td class="n" id="f${i}">${mode === "sell" ? (r.rate == null ? "未確認" : Math.round(r.rate * 1000) / 10 + "%") : ""}</td><td><input id="s${i}" type="number" inputmode="numeric" min="0" aria-label="${esc(r.name)}の送料"></td><td class="n" id="t${i}"></td></tr>`).join("");
+    $("cmpnote").textContent = mode === "sell"
+      ? "手数料は各売り先の基本の率です（キャンペーンなどで変わります。ラクマは販売実績で下がることがあるようですが未確認です。端数で1円ずれることがあります）。送料は自分で払う場合に入れてください。買取は送料無料のことが多いですが、査定は品物を送ってから決まります。"
+      : "送料込みの値段なら、送料は0のままにしてください。中古は状態で値段が変わるので、状態の近いものでくらべてください。";
+    rs.forEach((_, i) => ["p", "s"].forEach(c => $(c + i).addEventListener("input", calc)));
+    calc();
+  };
+  const calc = () => {
+    const rs = mode === "sell" ? SELL_ROWS : BUY_ROWS;
+    const res = rs.map((r, i) => {
+      const p = n($("p" + i).value), s = n($("s" + i).value);
+      if (mode === "sell" && r.rate == null) { $("t" + i).textContent = ""; return null; }
+      if (!p) { $("t" + i).textContent = ""; if (mode === "sell") $("f" + i).textContent = Math.round(r.rate * 1000) / 10 + "%"; return null; }
+      if (mode === "sell") { const f = fee(p, r.rate); $("f" + i).textContent = f.toLocaleString() + "円"; const t = p - f - s; $("t" + i).textContent = t.toLocaleString() + "円"; return { r, t }; }
+      const t = p + s; $("t" + i).textContent = t.toLocaleString() + "円"; return { r, t };
+    }).filter(Boolean);
+    if (res.length < 2) { $("out").innerHTML = res.length ? "" : ""; return; }
+    res.sort((a, b) => mode === "sell" ? b.t - a.t : a.t - b.t);
+    const d = Math.abs(res[0].t - res[res.length - 1].t);
+    $("out").innerHTML = mode === "sell"
+      ? `いちばん多く残るのは <b>${esc(res[0].r.name)}</b>（手取り ${res[0].t.toLocaleString()}円）。いちばん少ない所との差は ${d.toLocaleString()}円です。`
+      : `総額がいちばん安いのは <b>${esc(res[0].r.name)}</b>（${res[0].t.toLocaleString()}円）。いちばん高い所との差は ${d.toLocaleString()}円です。`;
+  };
+  const tips = () => {
+    $("tipsh").textContent = mode === "sell" ? "検索を正確にするコツ" : "買う前の確認ポイント";
+    $("tips").innerHTML = (mode === "sell" ? TIPS : BUY_TIPS).map(t => `<tr><th>${esc(t.kind)}</th><td>${esc(t.tip)}</td></tr>`).join("");
+  };
+  document.addEventListener("DOMContentLoaded", () => {
+    $("k").innerHTML = KINDS.map(k => `<option>${esc(k)}</option>`).join("");
+    document.querySelectorAll("[data-mode]").forEach(b => b.addEventListener("click", () => {
+      mode = b.dataset.mode; document.querySelectorAll("[data-mode]").forEach(x => x.classList.toggle("on", x === b));
+      links(); tips(); draw(); ev("mode/" + mode);
+    }));
+    $("q").addEventListener("input", links);
+    $("k").addEventListener("input", () => { links(); ev("kind/" + KINDS.indexOf($("k").value)); });
+    links(); tips(); draw();
+  });
+}
+</script>
+<script data-goatcounter="https://tane-kobo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>

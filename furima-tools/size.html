@@ -1,0 +1,38 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>発送サイズ判定｜メルカリ・ラクマ・ヤフオクで寸法と重さから送れる方法と送料</title><meta name="description" content="梱包した荷物の縦・横・厚さと重さを入れると、らくらくメルカリ便・ゆうゆうメルカリ便のどの方法で送れるかと、安い順の送料が分かる非公式の道具です。"><link rel="stylesheet" href="style.css"></head><body>
+<header class="bar"><div class="in"><a class="site" href="index.html">フリマ総額くらべ</a><nav><a href="sell.html">相場・総額</a><a href="price.html">手取り計算</a><a href="listing.html">説明文</a><a href="size.html" aria-current="page">発送サイズ</a><a href="message.html">取引メッセージ</a></nav></div></header><main>
+<h1>発送サイズ判定</h1>
+<p>梱包後の縦・横・厚さと重さから、売り先（メルカリ・ラクマ・Yahoo!オークション）ごとに、送れる方法を安い順に表示します。</p>
+<div class="tool">
+<div class="grid">
+<label>売り先<select id="pf"></select></label>
+<label>縦（cm）<input id="d1" type="number" inputmode="decimal" min="0" step="0.1" value="30"></label>
+<label>横（cm）<input id="d2" type="number" inputmode="decimal" min="0" step="0.1" value="22"></label>
+<label>厚さ（cm）<input id="d3" type="number" inputmode="decimal" min="0" step="0.1" value="2.5"></label>
+<label>重さ（g）<input id="w" type="number" inputmode="numeric" min="0" step="10" value="400"></label>
+</div>
+<div id="result" aria-live="polite"></div>
+</div>
+<p class="note">厚さは、いちばん厚いところで測ります。ぎりぎりの場合は、窓口で測られて別の方法に変わることがあります（その場合は差額がかかることがあります）。</p>
+<div data-sources></div>
+<div class="more"><h2>関連ページ</h2><ul><li><a href="index.html">道具の一覧</a></li><li><a href="price.html">手取り計算</a></li><li><a href="sell.html">相場と総額をくらべる</a></li><li><a href="listing.html">商品説明の下書き</a></li><li><a href="message.html">取引メッセージ文例</a></li><li><a href="thin.html">厚さ3cm以内の送り方の比較</a></li><li><a href="box.html">専用の箱・封筒の送り方の比較</a></li><li><a href="all.html">発送方法の送料一覧</a></li></ul></div></main>
+<footer>個人が作った非公式のページです。メルカリ、ヤマト運輸、日本郵便とは関係ありません。計算・判定は目安です。条件は変わることがあるため、各社の公式の案内で確かめてください。入力した内容は送信されません。</footer>
+<script src="data.js"></script>
+<script>
+{
+  const $ = i => document.getElementById(i);
+  function run() {
+    const d = ["d1", "d2", "d3"].map(i => parseFloat($(i).value) || 0), kg = (parseFloat($("w").value) || 0) / 1000;
+    const ok = METHODS.filter(m => m.pf === $("pf").value && fits(m, d, kg)).sort(byTotal);
+    if (!d.every(x => x > 0)) { $("result").innerHTML = "<p>縦・横・厚さを入れてください。</p>"; return; }
+    if (!ok.length) { $("result").innerHTML = "<p>この寸法・重さで送れる方法は見つかりませんでした。大型の荷物向けの方法を、公式の案内で確かめてください。</p>"; return; }
+    const b = ok.find(m => total(m) != null);
+    $("result").innerHTML = (b ? `<div class="best">料金が分かる中でいちばん安いのは <b>${esc(b.name)}</b>（${esc(b.group)}）で <b>${total(b)}円</b> です。</div>` : `<div class="best">送れる方法はありますが、料金はまだ確認中です。</div>`) + table(ok);
+  }
+  $("pf").innerHTML = pfOptions("メルカリ");
+  ["pf", "d1", "d2", "d3", "w"].forEach(i => $(i).addEventListener("input", run));
+  document.addEventListener("DOMContentLoaded", run);
+}
+</script>
+<script data-goatcounter="https://tane-kobo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>

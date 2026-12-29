@@ -1,0 +1,53 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Japanese Mercari & Yahoo Auctions listing decoder: what ジャンク, 専用, 即購入禁止 really mean</title><meta name="description" content="Paste a Japanese listing from Mercari, Yahoo! Auctions or Rakuma and see what each marketplace term really means for a buyer: junk, reserved, comment before buying, not tested, no returns and more."><link rel="stylesheet" href="style.css"></head><body>
+<header class="bar"><div class="in"><a class="site" href="index.html">Japan Listing Decoder</a><nav><a href="index.html" aria-current="page">Decode a listing</a><a href="search.html">Japanese search words</a><a href="glossary.html">Glossary</a><a href="tools.html">Tools</a><a href="stationery.html">Stationery</a><a href="cards.html">Trading cards</a></nav></div></header><main>
+<h1>Decode a Japanese listing</h1>
+<p>Machine translation turns words like ジャンク or 専用 into English, but not into what they mean for you as a buyer. Paste the listing title and description below.</p>
+<div class="tool">
+<label>Japanese listing text<textarea id="t" rows="6"></textarea></label>
+<p class="note" id="isSample">The text above is a sample listing written for this page.</p>
+<button type="button" id="sample">Load a sample listing</button> <button type="button" id="clear">Clear</button>
+</div>
+<div id="sum" class="best" aria-live="polite"></div>
+<div id="view" class="decoded"></div>
+<div id="list"></div>
+<p class="note">Before you buy through a proxy service, check that the listing does not say 専用 (reserved) or 即購入禁止 (comment first): a proxy usually cannot comment for you.</p>
+<p><a href="glossary.html">See all terms</a> · <a href="search.html">Build a Japanese search</a></p>
+</main>
+<footer>An independent, unofficial page. Not affiliated with Mercari, Yahoo! Auctions, Rakuma or any proxy service. Explanations describe how these words are commonly used; individual sellers may use them differently. Text you paste stays in your browser and is not sent anywhere.</footer>
+<script src="data.js"></script>
+<script>
+{
+  const $ = i => document.getElementById(i);
+  const SAMPLE_TEXT = "【美品】ニンテンドースイッチ 本体のみ 動作確認済み\n目立った傷や汚れなしですが、自宅保管のため神経質な方はご遠慮ください。\n即購入OK・値下げ不可です。送料込み、匿名配送で発送します。\nノークレーム・ノーリターンでお願いします。";
+  const ORDER = { warn: 0, note: 1, ok: 2 }, LABEL = { warn: "Read before buying", note: "Good to know", ok: "Good sign" };
+  const RX = GLOSSARY.map(g => new RegExp(g.p, "g"));
+  function decode(text) {
+    const hits = [];
+    GLOSSARY.forEach((g, i) => { RX[i].lastIndex = 0; let m; while ((m = RX[i].exec(text)) && m[0]) hits.push({ s: m.index, e: m.index + m[0].length, i }); });
+    hits.sort((a, b) => (b.e - b.s) - (a.e - a.s) || a.s - b.s);
+    const taken = [], used = new Array(text.length).fill(false);
+    for (const h of hits) { let free = true; for (let k = h.s; k < h.e; k++) if (used[k]) { free = false; break; } if (free) { taken.push(h); for (let k = h.s; k < h.e; k++) used[k] = true; } }
+    return taken.sort((a, b) => a.s - b.s);
+  }
+  function run() {
+    const text = $("t").value, hits = decode(text);
+    $("isSample").hidden = text !== SAMPLE_TEXT;
+    let html = "", pos = 0;
+    for (const h of hits) { const g = GLOSSARY[h.i]; html += esc(text.slice(pos, h.s)) + `<mark class="${g.lvl}" title="${esc(g.en)}">${esc(text.slice(h.s, h.e))}</mark>`; pos = h.e; }
+    html += esc(text.slice(pos));
+    $("view").innerHTML = text.trim() ? html.replace(/\n/g, "<br>") : "";
+    const uniq = [...new Map(hits.map(h => [GLOSSARY[h.i].jp, { g: GLOSSARY[h.i], w: text.slice(h.s, h.e) }])).values()].sort((a, b) => ORDER[a.g.lvl] - ORDER[b.g.lvl]);
+    const warns = uniq.filter(u => u.g.lvl === "warn").length;
+    $("sum").innerHTML = !text.trim() ? "" : uniq.length ? `Found ${uniq.length} marketplace term${uniq.length > 1 ? "s" : ""}` + (warns ? `, <b>${warns} to read before buying</b>.` : ".") : "No marketplace terms found.";
+    $("list").innerHTML = uniq.length ? `<table><thead><tr><th>Term</th><th>Meaning</th><th>What it means for you</th></tr></thead><tbody>` +
+      uniq.map(({ g, w }) => `<tr class="${g.lvl}"><td><b lang="ja">${esc(w)}</b><br><small>${LABEL[g.lvl]}</small></td><td>${esc(g.en)}</td><td>${esc(g.m)}</td></tr>`).join("") + "</tbody></table>" : "";
+  }
+  $("t").addEventListener("input", run);
+  $("sample").addEventListener("click", () => { $("t").value = SAMPLE_TEXT; run(); });
+  $("clear").addEventListener("click", () => { $("t").value = ""; run(); $("t").focus(); });
+  document.addEventListener("DOMContentLoaded", () => { if (!$("t").value) $("t").value = SAMPLE_TEXT; run(); });
+}
+</script>
+<script data-goatcounter="https://tane-kobo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>

@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Buying Japanese trading cards on Mercari and Yahoo Auctions: terms to know and search</title><meta name="description" content="Japanese words for sealed boxes, promo cards, old-back Pokémon cards, graded cards and condition terms such as 白欠け and サーチ済み."><link rel="stylesheet" href="style.css"></head><body>
+<header class="bar"><div class="in"><a class="site" href="index.html">Japan Listing Decoder</a><nav><a href="index.html">Decode a listing</a><a href="search.html">Japanese search words</a><a href="glossary.html">Glossary</a><a href="tools.html">Tools</a><a href="stationery.html">Stationery</a><a href="cards.html" aria-current="page">Trading cards</a></nav></div></header><main>
+<h1>Japanese trading cards</h1>
+<p>Card listings use their own condition words. Check the warnings below, then search with the Japanese names.</p>
+<table><thead><tr><th>English</th><th>Japanese</th><th>Reading</th><th>Search</th></tr></thead><tbody id="c"></tbody></table>
+<h2>Condition words in card listings</h2><div id="cw"></div>
+<p><a href="search.html">Add conditions like sealed or with box</a> · <a href="index.html">Decode a listing</a></p>
+</main>
+<footer>An independent, unofficial page. Not affiliated with Mercari, Yahoo! Auctions, Rakuma or any proxy service. Explanations describe how these words are commonly used; individual sellers may use them differently. Text you paste stays in your browser and is not sent anywhere.</footer>
+<script src="data.js"></script>
+<script>
+{
+  document.getElementById("c").innerHTML = CATEGORIES.cards.map(x => `<tr><td>${esc(x.en)}</td><td><b lang="ja">${esc(x.jp)}</b></td><td>${esc(x.r)}</td><td><a href="search.html?q=${encodeURIComponent(x.jp)}">Search</a></td></tr>`).join("");
+  document.getElementById("cw").innerHTML = "<table><thead><tr><th>Japanese</th><th>English</th><th>What it means for you</th></tr></thead><tbody>" + GLOSSARY.filter(g => g.sec === "Trading cards").map(g => `<tr class="${g.lvl}"><td><b lang="ja">${esc(g.jp)}</b></td><td>${esc(g.en)}</td><td>${esc(g.m)}</td></tr>`).join("") + "</tbody></table>";
+}
+</script>
+<script data-goatcounter="https://tane-kobo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>

@@ -1,0 +1,33 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>フリマの取引メッセージ文例｜購入のお礼・発送連絡・値下げ交渉の返事</title><meta name="description" content="フリマアプリの取引で使うメッセージの文例集。購入のお礼、発送の連絡、発送が遅れるお詫び、値下げ交渉への返事、受取評価のお礼を、名前を入れてコピーできます。"><link rel="stylesheet" href="style.css"></head><body>
+<header class="bar"><div class="in"><a class="site" href="index.html">フリマ総額くらべ</a><nav><a href="sell.html">相場・総額</a><a href="price.html">手取り計算</a><a href="listing.html">説明文</a><a href="size.html">発送サイズ</a><a href="message.html" aria-current="page">取引メッセージ</a></nav></div></header><main>
+<h1>取引メッセージ文例</h1>
+<p>場面を選び、相手の名前などを入れてください。</p>
+<div class="tool">
+<div class="chips"><button class="chip" data-k="thanks">購入のお礼</button><button class="chip" data-k="shipped">発送の連絡</button><button class="chip" data-k="late">発送が遅れるお詫び</button><button class="chip" data-k="yes">値下げを受けるとき</button><button class="chip" data-k="no">値下げを断るとき</button><button class="chip" data-k="review">受取評価のお礼</button></div>
+<div class="grid">
+<label>相手の名前<input id="buyer" value="〇〇"></label>
+<label>発送までの日数<input id="days" value="2日"></label>
+<label>値下げ後の価格（円）<input id="price" value="1800"></label>
+<label>発送予定日<input id="date" value="〇月〇日"></label>
+</div>
+<textarea id="msg" rows="7" style="width:100%;font-size:16px;padding:10px;border-radius:8px;border:1px solid #bba68f;margin-top:12px"></textarea>
+<button data-copy="msg">コピー</button>
+</div>
+<div class="more"><h2>関連ページ</h2><ul><li><a href="index.html">道具の一覧</a></li><li><a href="price.html">手取り計算</a></li><li><a href="sell.html">相場と総額をくらべる</a></li><li><a href="listing.html">商品説明の下書き</a></li><li><a href="size.html">発送サイズ判定</a></li><li><a href="thin.html">厚さ3cm以内の送り方の比較</a></li><li><a href="box.html">専用の箱・封筒の送り方の比較</a></li><li><a href="all.html">発送方法の送料一覧</a></li></ul></div></main>
+<footer>個人が作った非公式のページです。メルカリ、ヤマト運輸、日本郵便とは関係ありません。計算・判定は目安です。条件は変わることがあるため、各社の公式の案内で確かめてください。入力した内容は送信されません。</footer>
+<script src="data.js"></script>
+<script>
+{
+  const T = {"thanks": "{buyer}様\nこの度はご購入いただき、ありがとうございます。\n{days}以内に発送いたします。発送しましたら、あらためてご連絡します。\n最後までよろしくお願いいたします。", "shipped": "{buyer}様\n本日、商品を発送いたしました。\nお手元に届きましたら、中身をご確認のうえ、受取評価をお願いいたします。\nこの度はありがとうございました。", "late": "{buyer}様\n大変申し訳ございません。都合により、発送が{date}になる見込みです。\nお待たせしてしまい申し訳ありませんが、よろしくお願いいたします。", "yes": "{buyer}様\nコメントありがとうございます。\n{price}円でしたらお受けできます。価格を変更しましたので、よろしければご購入ください。", "no": "{buyer}様\nコメントありがとうございます。\n申し訳ありませんが、現在の価格が精一杯のため、値下げは控えさせていただいております。\nご検討いただけましたら幸いです。", "review": "{buyer}様\n受取評価をいただき、ありがとうございました。\nまた機会がありましたら、よろしくお願いいたします。"};
+  const $ = i => document.getElementById(i); let cur = "thanks";
+  const run = () => {
+    $("msg").value = T[cur].replace(/\{(\w+)\}/g, (_, k) => $(k)?.value || "");
+    document.querySelectorAll(".chip").forEach(b => b.classList.toggle("on", b.dataset.k === cur));
+  };
+  document.querySelectorAll(".chip").forEach(b => b.addEventListener("click", () => { cur = b.dataset.k; run(); }));
+  ["buyer", "days", "price", "date"].forEach(i => $(i).addEventListener("input", run)); run();
+}
+</script>
+<script data-goatcounter="https://tane-kobo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>

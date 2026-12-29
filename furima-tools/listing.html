@@ -1,0 +1,76 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>商品説明の下書き｜品物の種類ごとに、買う人が知りたい項目を埋めて説明文を作る</title><meta name="description" content="フリマの商品説明を、品物の種類ごとに買う人がよく質問する項目（型番、動作、実寸、残量など）を埋めて作ります。質問への返事の手間を減らすための下書きです。"><link rel="stylesheet" href="style.css"></head><body>
+<header class="bar"><div class="in"><a class="site" href="index.html">フリマ総額くらべ</a><nav><a href="sell.html">相場・総額</a><a href="price.html">手取り計算</a><a href="listing.html" aria-current="page">説明文</a><a href="size.html">発送サイズ</a><a href="message.html">取引メッセージ</a></nav></div></header><main>
+<h1>商品説明の下書き</h1>
+<p>品物の種類を選ぶと、買う人がよく質問する項目が出ます。先に書いておくと、質問への返事や、届いてからの行き違いが減ります。分かる項目だけ入れてください（空欄は文章に入りません）。</p>
+<div class="tool"><div class="grid">
+<label>品物の種類<select id="kind"></select></label>
+<label>品名<input id="name" placeholder="ニットカーディガン"></label>
+<label>ブランド<input id="brand" value=""></label>
+<label>サイズ<input id="size" placeholder="M"></label>
+<label>色<input id="color" placeholder="ベージュ"></label>
+<label>状態<select id="cond"><option>新品、未使用</option><option>未使用に近い</option><option>目立った傷や汚れなし</option><option>やや傷や汚れあり</option><option>傷や汚れあり</option><option>全体的に状態が悪い</option></select></label>
+<label>買った時期<input id="when" placeholder="2年ほど前"></label>
+<label>使った回数・期間<input id="used" placeholder="数回着用"></label>
+<label>付属品<input id="acc" value=""></label>
+<label>傷・汚れの詳しい説明<input id="flaw" value=""></label>
+<label>発送方法<select id="ship"></select></label>
+<label>発送までの日数<select id="days"><option>1〜2日</option><option>2〜3日</option><option>4〜7日</option></select></label>
+</div>
+<p class="grp">この種類で書いておくとよい項目</p>
+<div class="grid" id="extra"></div>
+<p><label style="display:inline"><input type="checkbox" id="pet" style="width:auto"> ペットはいません</label>　
+<label style="display:inline"><input type="checkbox" id="smoke" style="width:auto"> 喫煙者はいません</label></p>
+<textarea id="txt" rows="12" style="width:100%;font-size:16px;padding:10px;border-radius:8px;border:1px solid #bba68f"></textarea>
+<button data-copy="txt">コピー</button> <small id="len"></small>
+</div>
+<div class="more"><h2>関連ページ</h2><ul><li><a href="index.html">道具の一覧</a></li><li><a href="price.html">手取り計算</a></li><li><a href="sell.html">相場と総額をくらべる</a></li><li><a href="size.html">発送サイズ判定</a></li><li><a href="message.html">取引メッセージ文例</a></li><li><a href="thin.html">厚さ3cm以内の送り方の比較</a></li><li><a href="box.html">専用の箱・封筒の送り方の比較</a></li><li><a href="all.html">発送方法の送料一覧</a></li></ul></div></main>
+<footer>個人が作った非公式のページです。メルカリ、ヤマト運輸、日本郵便とは関係ありません。計算・判定は目安です。条件は変わることがあるため、各社の公式の案内で確かめてください。入力した内容は送信されません。</footer>
+<script src="data.js"></script>
+<script>
+{
+  const $ = i => document.getElementById(i), v = i => $(i).value.trim();
+  document.addEventListener("DOMContentLoaded", () => {
+    const EXTRA = {
+      "ゲーム機・家電": [["e_model", "型番・モデル", "有機ELモデル（型番 HEG-001）"], ["e_work", "動作確認", "電源が入り、ゲームができることを確認済み"], ["e_reset", "初期化", "初期化済み"]],
+      "服・バッグ・靴": [["e_meas", "実寸（cm）", "着丈60・身幅50・袖丈58"], ["e_mat", "素材", "綿100%"], ["e_fit", "着た感じ", "やや大きめ"]],
+      "ブランド品": [["e_shop", "購入場所", "直営店"], ["e_set", "付属品（箱・保存袋・カード）", "箱・保存袋あり"], ["e_code", "型番・シリアル", ""]],
+      "スニーカー": [["e_cm", "サイズ（cm）", "27.0cm"], ["e_box", "箱", "箱あり"], ["e_wear", "着用回数", "室内で2回"]],
+      "香水・化粧品": [["e_ml", "容量", "50ml"], ["e_left", "残量", "8割ほど"], ["e_open", "開封・購入場所", "開封済み・百貨店で購入"]],
+      "本・CD・ソフト": [["e_vol", "巻数・版", "1〜10巻・初版"], ["e_mark", "書き込み・日焼け", "書き込みなし・カバーに少し日焼け"], ["e_bonus", "帯・特典", "帯あり"]],
+      "トレカ・グッズ": [["e_no", "カード番号・弾", ""], ["e_keep", "保管方法", "スリーブに入れて保管"]],
+      "その他": []
+    };
+    $("kind").innerHTML = Object.keys(EXTRA).map(k => `<option>${esc(k)}</option>`).join("");
+    const drawExtra = () => {
+      $("extra").innerHTML = EXTRA[$("kind").value].map(([id, l, ph]) => `<label>${esc(l)}<input id="${id}" placeholder="${esc(ph)}"></label>`).join("") || "<small>（この種類の追加項目はありません）</small>";
+      $("extra").querySelectorAll("input").forEach(e => e.addEventListener("input", run));
+    };
+    $("ship").innerHTML = '<option value="">（書かない）</option>' + METHODS.filter(m => !/サイズ$/.test(m.name) || /60サイズ/.test(m.name)).map(m => `<option>${esc(m.group)}（${esc(m.name.replace(/ 60サイズ/, ""))}）</option>`).join("");
+    const run = () => {
+      const L = [];
+      L.push(`ご覧いただきありがとうございます。`, ``);
+      L.push(`【商品】${[v("brand"), v("name")].filter(Boolean).join(" ")}`);
+      if (v("size")) L.push(`【サイズ】${v("size")}`);
+            if (v("color")) L.push(`【色】${v("color")}`);
+      L.push(`【状態】${v("cond")}`);
+      for (const [id, l] of EXTRA[$("kind").value]) if ($(id) && v(id)) L.push(`【${l.replace(/（.*）/, "")}】${v(id)}`);
+      if (v("when")) L.push(`${v("when")}に購入しました。`);
+      if (v("used")) L.push(`使用状況：${v("used")}`);
+      if (v("flaw")) L.push(`${v("flaw")}。写真でご確認ください。`);
+      if (v("acc")) L.push(`【付属品】${v("acc")}`);
+      L.push(``);
+      if (v("ship")) L.push(`【発送】${v("ship")}で、ご購入から${v("days")}で発送します。`); else L.push(`ご購入から${v("days")}で発送します。`);
+      const home = [$("pet").checked && "ペット", $("smoke").checked && "喫煙者"].filter(Boolean);
+      if (home.length) L.push(`${home.join("・")}のいない家庭で保管していました。`);
+      if (!v("cond").startsWith("新品")) L.push(`中古品のため、神経質な方はご遠慮ください。`);
+      L.push(`気になる点があれば、お気軽にコメントください。`);
+      $("txt").value = L.join("\n"); $("len").textContent = `${$("txt").value.length}文字`;
+    };
+    $("kind").addEventListener("input", () => { drawExtra(); run(); });
+    document.querySelectorAll("input,select").forEach(e => e.addEventListener("input", run)); drawExtra(); run();
+  });
+}
+</script>
+<script data-goatcounter="https://tane-kobo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>

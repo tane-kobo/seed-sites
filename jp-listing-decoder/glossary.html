@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Japanese flea market and auction terms glossary (Mercari, Yahoo Auctions, Rakuma)</title><meta name="description" content="A glossary of Japanese words used in Mercari, Yahoo! Auctions and Rakuma listings, with what each means for an overseas buyer: condition grades, listing rules, shipping and auction terms."><link rel="stylesheet" href="style.css"></head><body>
+<header class="bar"><div class="in"><a class="site" href="index.html">Japan Listing Decoder</a><nav><a href="index.html">Decode a listing</a><a href="search.html">Japanese search words</a><a href="glossary.html" aria-current="page">Glossary</a><a href="tools.html">Tools</a><a href="stationery.html">Stationery</a><a href="cards.html">Trading cards</a></nav></div></header><main>
+<h1>Glossary of Japanese listing terms</h1>
+<p>Grouped by where you will see them. Terms marked <mark class="warn">like this</mark> are the ones to read before buying.</p>
+<div id="g"></div>
+</main>
+<footer>An independent, unofficial page. Not affiliated with Mercari, Yahoo! Auctions, Rakuma or any proxy service. Explanations describe how these words are commonly used; individual sellers may use them differently. Text you paste stays in your browser and is not sent anywhere.</footer>
+<script src="data.js"></script>
+<script>
+{
+  const secs = [...new Set(GLOSSARY.map(g => g.sec))];
+  document.getElementById("g").innerHTML = secs.map(s => `<h2>${esc(s)}</h2><table><thead><tr><th>Japanese</th><th>English</th><th>What it means for you</th></tr></thead><tbody>` +
+    GLOSSARY.filter(g => g.sec === s).map(g => `<tr class="${g.lvl}"><td><b lang="ja">${g.lvl === "warn" ? `<mark class="warn">${esc(g.jp)}</mark>` : esc(g.jp)}</b></td><td>${esc(g.en)}</td><td>${esc(g.m)}</td></tr>`).join("") + "</tbody></table>").join("");
+}
+</script>
+<script data-goatcounter="https://tane-kobo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>

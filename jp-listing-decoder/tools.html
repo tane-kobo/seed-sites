@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Japanese hand tools on Mercari and Yahoo Auctions: names to search in Japanese</title><meta name="description" content="Japanese names for pull saws, planes, chisels, whetstones and other hand tools, to search Mercari Japan and Yahoo! Auctions for used and vintage tools."><link rel="stylesheet" href="style.css"></head><body>
+<header class="bar"><div class="in"><a class="site" href="index.html">Japan Listing Decoder</a><nav><a href="index.html">Decode a listing</a><a href="search.html">Japanese search words</a><a href="glossary.html">Glossary</a><a href="tools.html" aria-current="page">Tools</a><a href="stationery.html">Stationery</a><a href="cards.html">Trading cards</a></nav></div></header><main>
+<h1>Japanese hand tools</h1>
+<p>Used and vintage Japanese hand tools are listed under their Japanese names. Search with these words; click a name to start a search.</p>
+<table><thead><tr><th>English</th><th>Japanese</th><th>Reading</th><th>Search</th></tr></thead><tbody id="c"></tbody></table>
+
+<p><a href="search.html">Add conditions like sealed or with box</a> · <a href="index.html">Decode a listing</a></p>
+</main>
+<footer>An independent, unofficial page. Not affiliated with Mercari, Yahoo! Auctions, Rakuma or any proxy service. Explanations describe how these words are commonly used; individual sellers may use them differently. Text you paste stays in your browser and is not sent anywhere.</footer>
+<script src="data.js"></script>
+<script>
+{
+  document.getElementById("c").innerHTML = CATEGORIES.tools.map(x => `<tr><td>${esc(x.en)}</td><td><b lang="ja">${esc(x.jp)}</b></td><td>${esc(x.r)}</td><td><a href="search.html?q=${encodeURIComponent(x.jp)}">Search</a></td></tr>`).join("");
+  
+}
+</script>
+<script data-goatcounter="https://tane-kobo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>

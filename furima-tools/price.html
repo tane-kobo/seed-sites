@@ -1,0 +1,48 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>手取り計算｜メルカリ・ラクマ・ヤフオクの手数料と送料を引いた利益、出品価格の逆算</title><meta name="description" content="フリマアプリで売れたときの手取りを、販売手数料・送料・梱包資材代から計算します。欲しい手取りから出品価格を逆算することもできます。"><link rel="stylesheet" href="style.css"></head><body>
+<header class="bar"><div class="in"><a class="site" href="index.html">フリマ総額くらべ</a><nav><a href="sell.html">相場・総額</a><a href="price.html" aria-current="page">手取り計算</a><a href="listing.html">説明文</a><a href="size.html">発送サイズ</a><a href="message.html">取引メッセージ</a></nav></div></header><main>
+<h1>手取り計算</h1>
+<p>販売価格から販売手数料・送料・資材代を引いた手取りを計算します。下の欄では、欲しい手取りから出品価格を逆算します。</p>
+<div class="tool">
+<div class="grid">
+<label>売り先<select id="pf"></select></label>
+<label>販売価格（円）<input id="p" type="number" inputmode="numeric" min="300" value="2000"></label>
+<label>発送方法<select id="m"></select></label>
+<label>梱包資材など（円）<input id="x" type="number" inputmode="numeric" min="0" value="0"></label>
+<label>仕入れ値（円・任意）<input id="c" type="number" inputmode="numeric" min="0" value="0"></label>
+</div>
+<div id="out" class="best" aria-live="polite"></div>
+</div>
+<h2>欲しい手取りから、出品価格を逆算</h2>
+<div class="tool"><div class="grid">
+<label>欲しい手取り（円）<input id="want" type="number" inputmode="numeric" min="0" value="1500"></label>
+<div id="out2" class="best" aria-live="polite"></div></div></div>
+<p class="note">売上金を銀行口座に振り込むときは、別に振込手数料がかかることがあります。まとめて振り込むと割合は小さくなります。ラクマの手数料は10%で計算しています（販売実績で下がることがあるようですが未確認です）。手数料の端数で1円ずれることがあります。</p>
+<div data-sources></div>
+<div class="more"><h2>関連ページ</h2><ul><li><a href="index.html">道具の一覧</a></li><li><a href="sell.html">相場と総額をくらべる</a></li><li><a href="listing.html">商品説明の下書き</a></li><li><a href="size.html">発送サイズ判定</a></li><li><a href="message.html">取引メッセージ文例</a></li><li><a href="thin.html">厚さ3cm以内の送り方の比較</a></li><li><a href="box.html">専用の箱・封筒の送り方の比較</a></li><li><a href="all.html">発送方法の送料一覧</a></li></ul></div></main>
+<footer>個人が作った非公式のページです。メルカリ、ヤマト運輸、日本郵便とは関係ありません。計算・判定は目安です。条件は変わることがあるため、各社の公式の案内で確かめてください。入力した内容は送信されません。</footer>
+<script src="data.js"></script>
+<script>
+{
+  const $ = i => document.getElementById(i);
+  document.addEventListener("DOMContentLoaded", () => {
+    $("pf").innerHTML = PLATFORMS.filter(p => p.rate != null).map(p => `<option>${esc(p.name)}</option>`).join("");
+    const rate = () => PLATFORMS.find(p => p.name === $("pf").value).rate;
+    const fillM = () => { $("m").innerHTML = METHODS.filter(m => m.pf === $("pf").value && total(m) != null).sort(byTotal).map(m => `<option value="${METHODS.indexOf(m)}">${esc(m.name)}（${total(m)}円）</option>`).join("") + '<option value="-1">送料は購入者負担・自分で用意</option>'; };
+    fillM();
+    const run = () => {
+      const p = +$("p").value || 0, i = +$("m").value, m = METHODS[i], ship = m ? total(m) : 0, r = rate(), fe = q0 => fee(q0, r), x = +$("x").value || 0, c = +$("c").value || 0;
+      const net = p - fe(p) - ship - x - c;
+      $("out").innerHTML = `手取り <b>${net.toLocaleString()}円</b><br><small>販売価格 ${p.toLocaleString()} − 手数料 ${fe(p).toLocaleString()}（${Math.round(r * 1000) / 10}%） − 送料 ${ship.toLocaleString()} − 資材 ${x.toLocaleString()}${c ? " − 仕入れ " + c.toLocaleString() : ""}</small>`;
+      const want = +$("want").value || 0; let q = Math.max(300, Math.ceil((want + ship + x + c) / (1 - r)));
+      while (q - fe(q) - ship - x - c < want) q++;
+      while (q > 300 && (q - 1) - fe(q - 1) - ship - x - c >= want) q--;
+      $("out2").innerHTML = `出品価格を <b>${q.toLocaleString()}円</b> 以上にすると、手取りが ${want.toLocaleString()}円以上になります。<br><small>上で選んだ発送方法・資材・仕入れ値で計算</small>`;
+    };
+    $("pf").addEventListener("input", () => { fillM(); run(); });
+    ["p", "m", "x", "c", "want"].forEach(i => $(i).addEventListener("input", run)); run();
+  });
+}
+</script>
+<script data-goatcounter="https://tane-kobo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>

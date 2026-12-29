@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to search Mercari Japan and Yahoo Auctions in Japanese: build the right keywords</title><meta name="description" content="Translate what you want into the Japanese words sellers actually use, such as 未開封 (sealed), 箱あり (with box) or 日本限定 (Japan exclusive), then search Japanese marketplaces or a proxy service."><link rel="stylesheet" href="style.css"></head><body>
+<header class="bar"><div class="in"><a class="site" href="index.html">Japan Listing Decoder</a><nav><a href="index.html">Decode a listing</a><a href="search.html" aria-current="page">Japanese search words</a><a href="glossary.html">Glossary</a><a href="tools.html">Tools</a><a href="stationery.html">Stationery</a><a href="cards.html">Trading cards</a></nav></div></header><main>
+<h1>Build a Japanese search</h1>
+<p>Searching in English through a proxy relies on machine translation and often misses listings. Sellers write in Japanese, so search with the words they use.</p>
+<div class="tool">
+<label>Item name (Japanese works best)<input id="q" placeholder="ポケモンカード / 万年筆 / 鉋"></label>
+<p class="note">Tip: find the Japanese product name on the maker's Japanese website, or on the Japanese Wikipedia page for the item.</p>
+<p class="grp">Add what you want</p>
+<div class="chips" id="quals"></div>
+<p class="grp">Your Japanese search</p>
+<p><input id="out" readonly lang="ja" aria-label="Japanese search words"> <button type="button" id="copy">Copy</button></p>
+<div id="links"></div>
+</div>
+<h2>Item names by category</h2>
+<p><a href="tools.html">Japanese hand tools</a> · <a href="stationery.html">Stationery</a> · <a href="cards.html">Trading cards</a></p>
+</main>
+<footer>An independent, unofficial page. Not affiliated with Mercari, Yahoo! Auctions, Rakuma or any proxy service. Explanations describe how these words are commonly used; individual sellers may use them differently. Text you paste stays in your browser and is not sent anywhere.</footer>
+<script src="data.js"></script>
+<script>
+{
+  const $ = i => document.getElementById(i), on = new Set();
+  $("quals").innerHTML = QUALIFIERS.map((x, i) => `<button type="button" class="chip" data-i="${i}">${esc(x.en)} <span lang="ja">${esc(x.jp)}</span></button>`).join("");
+  function run() {
+    const words = [$("q").value.trim(), ...[...on].map(i => QUALIFIERS[i].jp)].filter(Boolean);
+    $("out").value = words.join(" ");
+    $("links").innerHTML = words.length ? outLinks(words.join(" ")) : "";
+  }
+  $("quals").addEventListener("click", e => { const b = e.target.closest("[data-i]"); if (!b) return; const i = +b.dataset.i; on.has(i) ? on.delete(i) : on.add(i); b.classList.toggle("on"); run(); });
+  $("q").addEventListener("input", run);
+  $("copy").addEventListener("click", e => copyText($("out").value, e.target));
+  const pre = new URLSearchParams(location.search).get("q"); if (pre) $("q").value = pre;
+  run();
+}
+</script>
+<script data-goatcounter="https://tane-kobo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>

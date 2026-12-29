@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tane-kobo.github.io/seed-sites/sitemap.xml
