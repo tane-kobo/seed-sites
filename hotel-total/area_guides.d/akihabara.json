@@ -1,0 +1,253 @@
+{
+ "tagline_ja": "電気街とアニメ・ゲームの聖地。日曜は大通りが歩行者天国に",
+ "tagline_en": "Electric Town: electronics, anime, games — and a car-free main street on Sundays",
+ "intro_ja": "秋葉原は、家電の店から始まり、いまはアニメ・漫画・ゲーム・フィギュアの店が集まる街です。中央通りの両側に大型店や専門店のビルが並び、ビルの上の階に小さな専門店が入っています。日曜日の午後は中央通りが歩行者天国になります。",
+ "intro_en": "Akihabara began as an electronics district and is now the centre of anime, manga, games and figures. Big stores and multi-storey speciality shops line Chuo-dori, with small specialists tucked onto upper floors. On Sunday afternoons the main street closes to cars.",
+ "known_for": ["anime-pop", "shopping", "temples-shrines", "local-life"],
+ "feel": {
+  "price": 1,
+  "pace": "lively",
+  "night": "moderate",
+  "best_time_ja": "日曜の午後（中央通りが歩行者天国になります）",
+  "best_time_en": "Sunday afternoons, when Chuo-dori goes car-free"
+ },
+ "stay_if_ja": [
+  "アニメ・ゲーム・フィギュアの店を何日もかけて回りたい",
+  "JRの山手線・総武線と日比谷線・つくばエクスプレスが使え、上野・浅草・東京駅へ近い"
+ ],
+ "stay_if_en": [
+  "Several days in the anime, game and figure shops",
+  "JR Yamanote and Sobu lines plus the Hibiya Line and Tsukuba Express — close to Ueno, Asakusa and Tokyo Station"
+ ],
+ "skip_if_ja": [
+  "夜遅くまで飲食を楽しみたい：多くの店が20〜21時ごろに閉まります"
+ ],
+ "skip_if_en": [
+  "Late-night dining and drinking: many shops close around 20:00–21:00"
+ ],
+ "highlights": [
+  {
+   "id": "denkigai",
+   "name_ja": "秋葉原電気街・中央通り",
+   "name_en": "Akihabara Electric Town & Chuo-dori",
+   "type": "shopping",
+   "desc_ja": "中央通りの両側に、家電・パソコン部品・アニメグッズ・フィギュア・中古ゲームの店が集まります。日曜の午後は約570mの区間が歩行者天国になります。",
+   "desc_en": "Both sides of Chuo-dori are packed with electronics, PC parts, anime goods, figures and second-hand games. On Sunday afternoons a 570 m stretch becomes a pedestrian street.",
+   "mins": 120,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "when_ja": "歩行者天国 日曜 13:00〜18:00（10〜3月は17:00まで）",
+   "when_en": "Car-free Sundays 13:00–18:00 (to 17:00 Oct–Mar)",
+   "book": "no",
+   "tip_ja": "大通りより、裏通りやビルの上の階に専門店や中古店が多くあります。",
+   "tip_en": "The best speciality and second-hand shops are on the back streets and upper floors rather than the main road.",
+   "pitfalls_ja": [
+    "歩行者天国は天候やイベントで中止になることがあります",
+    "路上でのメイドカフェの勧誘は、料金を確かめてから入りましょう"
+   ],
+   "pitfalls_en": [
+    "The car-free hours may be cancelled for weather or events",
+    "If a maid-café promoter approaches you on the street, check the prices before going in"
+   ],
+   "tags": ["kids_ok", "rainy_day"],
+   "access_ja": "JR秋葉原駅の電気街口を出てすぐ",
+   "access_en": "Right outside the Electric Town Exit of JR Akihabara Station",
+   "commons_query": "Akihabara Chuo-dori Electric Town",
+   "wikipedia_en": "Akihabara",
+   "lat": 35.7,
+   "lon": 139.7713,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "kandamyojin",
+   "name_ja": "神田明神",
+   "name_en": "Kanda Myojin Shrine",
+   "type": "sight",
+   "desc_ja": "1300年近い歴史がある神社で、秋葉原・神田・日本橋の氏神です。電気街の近くにあるため、ITの安全を願うお守りや、アニメとの合作の絵馬があります。",
+   "desc_en": "A shrine with nearly 1,300 years of history and the guardian shrine of Akihabara, Kanda and Nihonbashi. Being next to Electric Town, it sells charms for IT safety and anime-themed ema prayer plaques.",
+   "mins": 30,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": ["kids_ok"],
+   "access_ja": "JR秋葉原駅の電気街口から徒歩約7分、御茶ノ水駅の聖橋口から徒歩約5分",
+   "access_en": "About 7 min on foot from the Electric Town Exit of JR Akihabara, 5 min from the Hijiribashi Exit of Ochanomizu",
+   "commons_query": "Kanda Myojin shrine gate",
+   "wikipedia_en": "Kanda Shrine",
+   "lat": 35.702,
+   "lon": 139.768,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "retrogames",
+   "name_ja": "中古ゲーム・フィギュアの専門店",
+   "name_en": "Retro-game and figure shops",
+   "type": "shopping",
+   "desc_ja": "ファミコンなど昔のゲーム機とソフト、中古のフィギュアやカードを扱う専門店が、ビルの各階に入っています。",
+   "desc_en": "Multi-floor specialists in vintage consoles and cartridges, second-hand figures and trading cards.",
+   "mins": 60,
+   "book": "no",
+   "tip_ja": "海外で遊ぶ場合、ゲーム機の地域の設定や電圧が合うかを店で確かめましょう。",
+   "tip_en": "If you plan to play at home, ask whether the console's region lock and voltage will work there.",
+   "tags": ["rainy_day"],
+   "commons_query": "Akihabara retro game shop",
+   "wikipedia_en": "Akihabara",
+   "lat": 35.7005,
+   "lon": 139.7705,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "maach",
+   "name_ja": "マーチエキュート神田万世橋",
+   "name_en": "mAAch ecute Kanda Manseibashi",
+   "type": "shopping",
+   "desc_ja": "かつての万世橋駅の赤れんがの高架下を利用した商業施設で、カフェや雑貨の店が入っています。中央線の電車が真横を走る、旧ホームの展望デッキもあります。",
+   "desc_en": "Shops and cafés in the red-brick arches of the former Manseibashi Station. A deck on the old platform puts you right beside passing Chuo Line trains.",
+   "mins": 30,
+   "book": "no",
+   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "commons_query": "mAAch ecute Kanda Manseibashi",
+   "wikipedia_en": "Manseibashi Station",
+   "lat": 35.6977,
+   "lon": 139.77,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "yodobashi",
+   "name_ja": "ヨドバシカメラ マルチメディアAkiba",
+   "name_en": "Yodobashi Camera Multimedia Akiba",
+   "type": "shopping",
+   "desc_ja": "駅の東側にある大型の家電店で、カメラ・パソコン・イヤホンからおもちゃまで1つの建物でそろいます。免税の手続きができます。",
+   "desc_en": "A huge electronics store on the east side of the station, with cameras, computers, earphones and toys under one roof, and tax-free service.",
+   "mins": 60,
+   "book": "no",
+   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "access_ja": "JR秋葉原駅の昭和通り口からすぐ",
+   "access_en": "Next to the Showa-dori Exit of JR Akihabara Station",
+   "commons_query": "Yodobashi Akiba building",
+   "wikipedia_en": "Yodobashi Camera",
+   "lat": 35.6987,
+   "lon": 139.7745,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [1, 0, 2, 3],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "カレー・ラーメン",
+   "name_en": "Curry and ramen",
+   "desc_ja": "手早く食べられる専門店が多く、日本式のカレーや大盛りのラーメンが人気です。",
+   "desc_en": "Plenty of quick counter spots for Japanese curry and hearty ramen.",
+   "price_ja": "1食 900〜1,500円程度",
+   "price_en": "About ¥900–1,500 a meal"
+  },
+  {
+   "id": "e2",
+   "kind": "eat",
+   "name_ja": "メイドカフェ",
+   "name_en": "Maid cafés",
+   "desc_ja": "メイドの衣装の店員が接客する、秋葉原発祥の喫茶店です。席料と時間制の店が多く、料金表を確かめてから入りましょう。",
+   "desc_en": "Cafés where staff in maid costumes serve customers, an Akihabara invention. Most charge a seating fee and work on a time limit — check the price list first."
+  },
+  {
+   "id": "e3",
+   "kind": "buy",
+   "name_ja": "ガチャガチャ（カプセルトイ）",
+   "name_en": "Gacha capsule toys",
+   "desc_ja": "数百台のカプセルトイの機械が並ぶ店があり、小さなお土産探しに向いています。",
+   "desc_en": "Shops with hundreds of capsule-toy machines — good for small souvenirs.",
+   "price_ja": "1回 300〜500円程度",
+   "price_en": "About ¥300–500 a go"
+  }
+ ],
+ "budget": {
+  "lunch": [900, 1800],
+  "dinner": [1500, 4000],
+  "drink": [500, 900],
+  "cafe": [500, 1000]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "羽田空港",
+    "from_en": "Haneda Airport",
+    "min": 35,
+    "how_ja": "東京モノレールで浜松町へ、JR山手線・京浜東北線に乗り換え",
+    "how_en": "Tokyo Monorail to Hamamatsucho, then JR Yamanote or Keihin-Tohoku Line"
+   },
+   {
+    "from_ja": "成田空港",
+    "from_en": "Narita Airport",
+    "min": 55,
+    "how_ja": "京成スカイライナーで日暮里へ、JR山手線・京浜東北線に乗り換え",
+    "how_en": "Keisei Skyliner to Nippori, then JR Yamanote or Keihin-Tohoku Line"
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "東京駅（新幹線）",
+    "from_en": "Tokyo Station (bullet train)",
+    "min": 4,
+    "how_ja": "JR山手線・京浜東北線",
+    "how_en": "JR Yamanote or Keihin-Tohoku Line"
+   }
+  ],
+  "walk_ja": "電気街は駅の西側の中央通りに集まり、歩いて回れます。上野までは歩いて約20分、神田明神へは約7分です。",
+  "walk_en": "Electric Town is concentrated along Chuo-dori west of the station and easy on foot; Ueno is about 20 min away, Kanda Myojin about 7 min."
+ },
+ "from_here": [
+  {
+   "to_ja": "上野",
+   "to_en": "Ueno",
+   "min": 4,
+   "how_ja": "JR山手線・京浜東北線",
+   "how_en": "JR Yamanote or Keihin-Tohoku Line",
+   "area": "ueno"
+  },
+  {
+   "to_ja": "浅草",
+   "to_en": "Asakusa",
+   "min": 5,
+   "how_ja": "つくばエクスプレス",
+   "how_en": "Tsukuba Express",
+   "area": "asakusa"
+  },
+  {
+   "to_ja": "銀座",
+   "to_en": "Ginza",
+   "min": 10,
+   "how_ja": "日比谷線（乗り換えなし）",
+   "how_en": "Hibiya Line, no change",
+   "area": "ginza"
+  },
+  {
+   "to_ja": "新宿",
+   "to_en": "Shinjuku",
+   "min": 20,
+   "how_ja": "JR総武線各駅停車（乗り換えなし）",
+   "how_en": "JR Sobu Line local, no change",
+   "area": "shinjuku"
+  }
+ ],
+ "local_take_ja": "地元の人は、新品は大型店、中古やレアものは裏通りの専門店と使い分けます。目当ての店のある階を事前に調べて、ビルを上から下へ回ると効率よく見られます。",
+ "local_take_en": "Locals buy new items at the big stores and go to back-street specialists for second-hand and rare finds. Check which floor a shop is on, then work each building from the top down.",
+ "good_to_know_ja": [
+  "多くの店は10〜11時ごろに開きます。朝早くに行っても開いていません",
+  "電化製品は日本の電圧（100V）用のものが多いので、海外で使えるか確かめましょう"
+ ],
+ "good_to_know_en": [
+  "Most shops open around 10:00–11:00 — there's little point arriving early",
+  "Many appliances are built for Japan's 100 V supply; check they will work at home"
+ ],
+ "sources": [
+  "https://akiba.or.jp/wp_en/pedestrianzone",
+  "https://www.japan-guide.com/e/e3003.html",
+  "https://www.japan.travel/en/spot/1701/",
+  "https://visit-chiyoda.tokyo/app/en/spot/detail/151"
+ ],
+ "checked": "2026-12-29",
+ "status": "verified"
+}

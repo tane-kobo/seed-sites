@@ -1,0 +1,295 @@
+{
+ "tagline_ja": "ビールの名の街。落ち着いたレストランと、桜並木の中目黒へ歩いて",
+ "tagline_en": "Named after a beer: relaxed dining, with cherry-lined Nakameguro a walk away",
+ "intro_ja": "恵比寿は、ヱビスビールの工場の貨物駅から名前のついた街で、大人向けのレストランやバーの多い落ち着いた繁華街です。工場の跡地の恵比寿ガーデンプレイスには、ビールの醸造所と写真美術館があります。目黒川沿いの中目黒へは歩いて行け、春は川沿いの桜が見事です。",
+ "intro_en": "Ebisu takes its name from the freight station of the Yebisu beer brewery and is now a relaxed district of grown-up restaurants and bars. Yebisu Garden Place, on the brewery's former site, has a working brewery and a photography museum. Nakameguro and its cherry-lined Meguro River are within walking distance.",
+ "known_for": [
+  "dining",
+  "nightlife",
+  "museums",
+  "local-life"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "lively",
+  "night": "busy",
+  "best_time_ja": "夕方から夜。春の桜の時期は中目黒へ",
+  "best_time_en": "Evenings; Nakameguro in cherry-blossom season"
+ },
+ "stay_if_ja": [
+  "渋谷に近く、より落ち着いた街に泊まりたい",
+  "食事とお酒を楽しむ夜を過ごしたい",
+  "JR山手線と日比谷線で、渋谷・六本木・銀座へ乗り換えなしで行きたい"
+ ],
+ "stay_if_en": [
+  "Close to Shibuya but calmer",
+  "Evenings of good food and drink",
+  "JR Yamanote and Hibiya lines direct to Shibuya, Roppongi and Ginza"
+ ],
+ "skip_if_ja": [
+  "名所を中心に観光したい：大きな見どころは少ない街です"
+ ],
+ "skip_if_en": [
+  "Headline sightseeing: there are few major sights"
+ ],
+ "highlights": [
+  {
+   "id": "gardenplace",
+   "name_ja": "恵比寿ガーデンプレイス",
+   "name_en": "Yebisu Garden Place",
+   "type": "sight",
+   "desc_ja": "ヱビスビールの工場の跡地につくられた、れんが色の建物と広場のある複合施設です。冬は大きなシャンデリアの電飾が飾られます。",
+   "desc_en": "A complex of brick-red buildings and plazas on the former Yebisu brewery site, decorated with a giant chandelier illumination in winter.",
+   "mins": 45,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tip_ja": "駅から動く歩道「恵比寿スカイウォーク」で約5分です。",
+   "tip_en": "The Ebisu Skywalk moving walkway takes about 5 min from the station.",
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
+   "commons_query": "Yebisu Garden Place",
+   "wikipedia_en": "Yebisu Garden Place",
+   "lat": 35.6421,
+   "lon": 139.7136,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "brewery",
+   "name_ja": "ヱビス ブルワリー トウキョウ",
+   "name_en": "Yebisu Brewery Tokyo",
+   "type": "experience",
+   "desc_ja": "ガーデンプレイスの中にある小さな醸造所で、ここで造ったビールを試飲できます。ヱビスビールの歴史の展示もあります。",
+   "desc_en": "A small working brewery inside Garden Place where you can taste beer brewed on site, with displays on Yebisu's history.",
+   "mins": 60,
+   "book": "recommended",
+   "pitfalls_ja": [
+    "火曜日は休みです",
+    "ガイドつきのツアーは日本語で行われます"
+   ],
+   "pitfalls_en": [
+    "Closed on Tuesdays",
+    "Guided tours are in Japanese"
+   ],
+   "commons_query": "Yebisu Brewery Tokyo",
+   "wikipedia_en": "Yebisu",
+   "lat": 35.6425,
+   "lon": 139.7135,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "topmuseum",
+   "name_ja": "東京都写真美術館",
+   "name_en": "Tokyo Photographic Art Museum",
+   "type": "culture",
+   "desc_ja": "写真と映像の専門の美術館で、日本や海外の写真家の展示を行っています。",
+   "desc_en": "A museum dedicated to photography and moving images, with exhibitions of Japanese and international photographers.",
+   "mins": 60,
+   "book": "no",
+   "pitfalls_ja": [
+    "月曜日は休館です"
+   ],
+   "pitfalls_en": [
+    "Closed on Mondays"
+   ],
+   "tags": [
+    "rainy_day",
+    "stroller_ok"
+   ],
+   "commons_query": "Tokyo Photographic Art Museum",
+   "wikipedia_en": "Tokyo Photographic Art Museum",
+   "lat": 35.6417,
+   "lon": 139.714,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "yokocho",
+   "name_ja": "恵比寿横丁",
+   "name_en": "Ebisu Yokocho",
+   "type": "nightlife",
+   "desc_ja": "古い市場の建物の中に、小さな飲食店がずらりと並ぶ屋内の横丁です。相席になることも多く、にぎやかに飲めます。",
+   "desc_en": "An indoor alley of small eateries packed into an old market building — shared tables and a lively crowd.",
+   "mins": 90,
+   "when_ja": "夜",
+   "when_en": "Evenings",
+   "book": "no",
+   "pitfalls_ja": [
+    "週末の夜は満席になりやすいです"
+   ],
+   "pitfalls_en": [
+    "Fills up on weekend nights"
+   ],
+   "commons_query": "Ebisu Yokocho",
+   "wikipedia_en": "Ebisu, Shibuya",
+   "lat": 35.647,
+   "lon": 139.7108,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "nakameguro",
+   "name_ja": "中目黒・目黒川",
+   "name_en": "Nakameguro & the Meguro River",
+   "type": "nature",
+   "desc_ja": "目黒川沿いに小さなカフェや服の店が並ぶ街です。春は川の両岸の桜並木が満開になり、夜は提灯で照らされます。",
+   "desc_en": "A neighbourhood of small cafés and boutiques along the Meguro River. In spring both banks are lined with blossoming cherry trees, lit by lanterns at night.",
+   "mins": 60,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "3月下旬〜4月上旬の桜の時期",
+   "when_en": "Late March to early April for the cherry blossoms",
+   "book": "no",
+   "pitfalls_ja": [
+    "桜の時期の週末は川沿いが非常に混みます"
+   ],
+   "pitfalls_en": [
+    "Extremely crowded along the river on cherry-blossom weekends"
+   ],
+   "tags": [
+    "kids_ok"
+   ],
+   "access_ja": "恵比寿駅から歩いて約15分、または日比谷線で1駅",
+   "access_en": "About 15 min on foot from Ebisu, or one stop on the Hibiya Line",
+   "commons_query": "Meguro River cherry blossoms Nakameguro",
+   "wikipedia_en": "Nakameguro",
+   "lat": 35.644,
+   "lon": 139.699,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [
+  0,
+  2,
+  1,
+  3
+ ],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "焼き鳥・居酒屋",
+   "name_en": "Yakitori and izakaya",
+   "desc_ja": "駅の西口の周りに、落ち着いた焼き鳥店や居酒屋が多くあります。",
+   "desc_en": "Plenty of relaxed yakitori bars and izakaya around the west exit.",
+   "price_ja": "1人 4,000〜7,000円程度",
+   "price_en": "About ¥4,000–7,000 per person"
+  },
+  {
+   "id": "e2",
+   "kind": "eat",
+   "name_ja": "ラーメン",
+   "name_en": "Ramen",
+   "desc_ja": "柚子の香りのあっさりした塩ラーメンの有名店などがあります。",
+   "desc_en": "Well-known shops include light, yuzu-scented shio ramen.",
+   "price_ja": "1杯 1,000〜1,500円程度",
+   "price_en": "About ¥1,000–1,500 a bowl"
+  },
+  {
+   "id": "e3",
+   "kind": "eat",
+   "name_ja": "中目黒のカフェ",
+   "name_en": "Cafés in Nakameguro",
+   "desc_ja": "川沿いに個人のカフェやパン屋が多く、散歩の途中に立ち寄れます。",
+   "desc_en": "Independent cafés and bakeries line the river, ideal for a stop on a stroll."
+  }
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   2500
+  ],
+  "dinner": [
+   3500,
+   8000
+  ],
+  "drink": [
+   700,
+   1500
+  ],
+  "cafe": [
+   600,
+   1300
+  ]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "羽田空港",
+    "from_en": "Haneda Airport",
+    "min": 40,
+    "how_ja": "京急線で品川へ、JR山手線に乗り換え",
+    "how_en": "Keikyu Line to Shinagawa, then JR Yamanote Line"
+   },
+   {
+    "from_ja": "成田空港",
+    "from_en": "Narita Airport",
+    "min": 90,
+    "how_ja": "JR 成田エクスプレスで渋谷か品川へ、山手線に乗り換え",
+    "how_en": "JR Narita Express to Shibuya or Shinagawa, then Yamanote Line"
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "品川駅（新幹線）",
+    "from_en": "Shinagawa (bullet train)",
+    "min": 10,
+    "how_ja": "JR山手線（乗り換えなし）",
+    "how_en": "JR Yamanote Line, no change"
+   }
+  ],
+  "walk_ja": "東口にガーデンプレイス、西口に飲食店が集まります。渋谷へは歩いて約20分、代官山へは約10分です。",
+  "walk_en": "Garden Place is on the east side, restaurants mostly on the west. Shibuya is about 20 min on foot, Daikanyama about 10 min."
+ },
+ "from_here": [
+  {
+   "to_ja": "渋谷",
+   "to_en": "Shibuya",
+   "min": 2,
+   "how_ja": "JR山手線",
+   "how_en": "JR Yamanote Line",
+   "area": "shibuya"
+  },
+  {
+   "to_ja": "六本木",
+   "to_en": "Roppongi",
+   "min": 5,
+   "how_ja": "日比谷線",
+   "how_en": "Hibiya Line",
+   "area": "roppongi"
+  },
+  {
+   "to_ja": "新宿",
+   "to_en": "Shinjuku",
+   "min": 10,
+   "how_ja": "JR山手線・埼京線",
+   "how_en": "JR Yamanote or Saikyo Line",
+   "area": "shinjuku"
+  },
+  {
+   "to_ja": "銀座",
+   "to_en": "Ginza",
+   "min": 17,
+   "how_ja": "日比谷線（乗り換えなし）",
+   "how_en": "Hibiya Line, no change",
+   "area": "ginza"
+  }
+ ],
+ "local_take_ja": "地元の人は、夕方に恵比寿で食事をしてから、代官山や中目黒まで歩いてもう1軒寄ります。",
+ "local_take_en": "Locals eat in Ebisu, then walk on to Daikanyama or Nakameguro for one more drink.",
+ "good_to_know_ja": [
+  "人気の店は予約が必要なことが多く、特に週末の夜は早く埋まります"
+ ],
+ "good_to_know_en": [
+  "Popular restaurants often need a reservation, especially on weekend nights"
+ ],
+ "sources": [
+  "https://japan-guide.com/blog/raina/240510.html",
+  "https://sapporobeer.jp/brewery/y_museum/reservation",
+  "https://www.walkerplus.com/spot/ar0313s503817/price.html"
+ ],
+ "checked": "2026-12-29",
+ "status": "draft"
+}

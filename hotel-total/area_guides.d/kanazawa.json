@@ -1,0 +1,253 @@
+{
+ "tagline_ja": "兼六園と茶屋街、近江町市場の海鮮。加賀百万石の城下町",
+ "tagline_en": "Kenroku-en, geisha teahouse districts and Omicho's seafood in an old castle town",
+ "intro_ja": "金沢は、江戸時代に加賀藩・前田家の城下町として栄えた街です。日本三名園の一つ・兼六園と金沢城を中心に、格子戸の茶屋が並ぶひがし茶屋街、武家屋敷の長町、海鮮の近江町市場、現代美術の21世紀美術館が、歩いてかバスで回れる範囲にあります。",
+ "intro_en": "A city that flourished as the castle town of the Maeda lords in the Edo period. Around Kenroku-en, one of Japan's three great gardens, and Kanazawa Castle are the latticed teahouses of the Higashi Chaya district, the samurai lanes of Nagamachi, Omicho seafood market and the 21st Century Museum of contemporary art — all within walking or short bus distance.",
+ "known_for": ["history", "nature", "markets", "museums", "culture"],
+ "feel": {
+  "price": 2,
+  "pace": "lively",
+  "night": "moderate",
+  "best_time_ja": "兼六園は朝。雪吊りの冬景色は12〜2月",
+  "best_time_en": "Kenroku-en in the morning; snow-rope winter scenes December to February"
+ },
+ "stay_if_ja": [
+  "茶屋街や兼六園を、朝と夕方の静かな時間に歩きたい",
+  "北陸新幹線で東京と行き来する"
+ ],
+ "stay_if_en": [
+  "The teahouse districts and Kenroku-en in the quiet early and late hours",
+  "Travelling to and from Tokyo on the Hokuriku Shinkansen"
+ ],
+ "skip_if_ja": [
+  "金沢駅のそばに泊まって歩いて観光したい：兼六園・茶屋街へは駅からバスで10〜15分かかります"
+ ],
+ "skip_if_en": [
+  "Sightseeing on foot from a station hotel: Kenroku-en and the teahouse districts are 10–15 min by bus from the station"
+ ],
+ "highlights": [
+  {
+   "id": "kenrokuen",
+   "name_ja": "兼六園",
+   "name_en": "Kenroku-en Garden",
+   "type": "nature",
+   "desc_ja": "加賀藩の前田家が江戸時代を通して造った大名庭園で、日本三名園の一つです。池・曲水・茶屋・灯籠をめぐり、冬は松の枝を雪から守る「雪吊り」が見られます。",
+   "desc_en": "The Maeda lords' garden, shaped over the Edo period and ranked among Japan's three great gardens. Paths wind past ponds, streams, teahouses and stone lanterns; in winter, rope 'umbrellas' protect the pine branches from snow.",
+   "mins": 90,
+   "cost_ja": "大人 320円（現金のみ）",
+   "cost_en": "Adults ¥320 (cash only)",
+   "fee": 320,
+   "when_ja": "3月1日〜10月15日 7:00〜18:00、10月16日〜2月末 8:00〜17:00",
+   "when_en": "7:00–18:00 from 1 March to 15 October; 8:00–17:00 from 16 October to end of February",
+   "book": "no",
+   "tip_ja": "開園前の早朝は、一部の門から無料で入れます（季節で時刻が変わります）。",
+   "tip_en": "Some gates open free of charge in the early morning before regular hours (times vary by season).",
+   "pitfalls_ja": [
+    "入園料は現金でのみ払えます"
+   ],
+   "pitfalls_en": [
+    "Admission is cash only"
+   ],
+   "tags": ["kids_ok", "stroller_ok"],
+   "commons_query": "Kenrokuen Kotoji lantern",
+   "wikipedia_en": "Kenroku-en",
+   "lat": 36.5621,
+   "lon": 136.6627,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "castle",
+   "name_ja": "金沢城公園",
+   "name_en": "Kanazawa Castle Park",
+   "type": "sight",
+   "desc_ja": "前田家の城跡で、白い鉛瓦の菱櫓・五十間長屋などが木造で復元されています。兼六園と橋でつながっています。",
+   "desc_en": "The Maeda clan's castle site, with turrets and long storehouses rebuilt in wood under pale lead-tile roofs. A bridge connects it to Kenroku-en.",
+   "mins": 60,
+   "cost_ja": "公園は無料。復元された建物の中は有料",
+   "cost_en": "Grounds free; the rebuilt buildings charge for entry",
+   "book": "no",
+   "tags": ["kids_ok", "stroller_ok"],
+   "commons_query": "Kanazawa Castle Gojukken Nagaya",
+   "wikipedia_en": "Kanazawa Castle",
+   "lat": 36.5653,
+   "lon": 136.6596,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "higashichaya",
+   "name_ja": "ひがし茶屋街",
+   "name_en": "Higashi Chaya District",
+   "type": "culture",
+   "desc_ja": "江戸時代の茶屋（芸妓が客をもてなす店）の木造の町家が並ぶ通りです。金箔の工芸品店や、茶屋を使ったカフェがあります。",
+   "desc_en": "A street of Edo-period wooden teahouses where geiko entertained guests, now with gold-leaf craft shops and cafés in the old buildings.",
+   "mins": 60,
+   "cost_ja": "通りは無料",
+   "cost_en": "Street free",
+   "when_ja": "朝か夕方",
+   "when_en": "Morning or early evening",
+   "book": "no",
+   "tags": ["kids_ok"],
+   "commons_query": "Higashi Chaya District Kanazawa",
+   "wikipedia_en": "Higashi Chaya District",
+   "lat": 36.5726,
+   "lon": 136.6668,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "omicho",
+   "name_ja": "近江町市場",
+   "name_en": "Omicho Market",
+   "type": "dining",
+   "desc_ja": "「金沢の台所」と呼ばれる市場で、日本海の魚介の店が並びます。市場の食堂で、のどぐろや甘えびをのせた海鮮丼を食べられます。",
+   "desc_en": "Known as 'Kanazawa's kitchen': stalls of Sea of Japan seafood, and diners serving rice bowls topped with sweet shrimp, blackthroat seaperch and more.",
+   "mins": 60,
+   "when_ja": "午前中",
+   "when_en": "Mornings",
+   "book": "no",
+   "pitfalls_ja": [
+    "人気の食堂は昼前に行列ができます",
+    "休む店が多い曜日があります（店によって違います）"
+   ],
+   "pitfalls_en": [
+    "Popular diners have queues by late morning",
+    "Many stalls close on certain weekdays (varies by shop)"
+   ],
+   "tags": ["kids_ok", "rainy_day"],
+   "commons_query": "Omicho Market Kanazawa",
+   "wikipedia_en": "Ōmichō Market",
+   "lat": 36.5715,
+   "lon": 136.6566,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "museum21",
+   "name_ja": "金沢21世紀美術館",
+   "name_en": "21st Century Museum of Contemporary Art",
+   "type": "culture",
+   "desc_ja": "円形のガラス張りの現代美術館です。プールの底に人が立っているように見える作品「スイミング・プール」が知られています。",
+   "desc_en": "A circular, glass-walled contemporary art museum, best known for Leandro Erlich's 'Swimming Pool', where visitors appear to stand underwater.",
+   "mins": 90,
+   "cost_ja": "展覧会によります。無料で入れる場所もあります",
+   "cost_en": "Depends on the exhibition; some areas are free",
+   "book": "recommended",
+   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "commons_query": "21st Century Museum of Contemporary Art Kanazawa",
+   "wikipedia_en": "21st Century Museum of Contemporary Art, Kanazawa",
+   "lat": 36.5608,
+   "lon": 136.6582,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "nagamachi",
+   "name_ja": "長町武家屋敷跡",
+   "name_en": "Nagamachi Samurai District",
+   "type": "culture",
+   "desc_ja": "土塀と石畳の路地に、加賀藩の武士の屋敷が残る一角です。用水路沿いの静かな散歩道です。",
+   "desc_en": "Lanes of earthen walls and stone paving where Maeda samurai once lived, along a quiet canal.",
+   "mins": 45,
+   "cost_ja": "通りは無料",
+   "cost_en": "Streets free",
+   "book": "no",
+   "tags": ["kids_ok"],
+   "commons_query": "Nagamachi samurai district Kanazawa",
+   "wikipedia_en": "Nagamachi",
+   "lat": 36.5628,
+   "lon": 136.6497,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [3, 1, 0, 4],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "海鮮丼・寿司",
+   "name_en": "Seafood bowls and sushi",
+   "desc_ja": "日本海の魚介を使った寿司と海鮮丼が金沢の名物です。冬はズワイガニ（加能ガニ）が旬です。",
+   "desc_en": "Sushi and seafood bowls from the Sea of Japan; winter brings snow crab.",
+   "price_ja": "海鮮丼 2,500〜5,000円程度",
+   "price_en": "Seafood bowls about ¥2,500–5,000"
+  },
+  {
+   "id": "e2",
+   "kind": "eat",
+   "name_ja": "金沢おでん",
+   "name_en": "Kanazawa oden",
+   "desc_ja": "車麩や「かに面」（冬）など、金沢ならではの具が入るおでんです。一年中食べられます。",
+   "desc_en": "Oden with local ingredients like kurumafu wheat gluten and, in winter, a whole crab shell stuffed with crab; served year-round."
+  },
+  {
+   "id": "e3",
+   "kind": "buy",
+   "name_ja": "金箔の工芸品",
+   "name_en": "Gold-leaf crafts",
+   "desc_ja": "金沢は日本の金箔のほとんどを作る街です。茶屋街で金箔の小物や、金箔をのせたソフトクリームがあります。",
+   "desc_en": "Kanazawa makes nearly all of Japan's gold leaf; the teahouse districts sell gold-leaf crafts and even gold-topped soft-serve."
+  },
+  {
+   "id": "e4",
+   "kind": "buy",
+   "name_ja": "和菓子",
+   "name_en": "Wagashi",
+   "desc_ja": "茶の湯の文化が根付く金沢は和菓子の街で、老舗の菓子店が多くあります。",
+   "desc_en": "With its deep tea-ceremony culture, Kanazawa is full of long-established confectioners."
+  }
+ ],
+ "budget": {
+  "lunch": [1200, 3500],
+  "dinner": [3500, 9000],
+  "drink": [600, 1000],
+  "cafe": [600, 1500]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "小松空港",
+    "from_en": "Komatsu Airport",
+    "min": 45,
+    "how_ja": "空港リムジンバス（金沢駅へ）",
+    "how_en": "Airport limousine bus to Kanazawa Station"
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "東京駅",
+    "from_en": "Tokyo Station",
+    "min": 150,
+    "how_ja": "北陸新幹線（乗り換えなし）",
+    "how_en": "Hokuriku Shinkansen, no change"
+   },
+   {
+    "from_ja": "大阪駅",
+    "from_en": "Osaka Station",
+    "min": 130,
+    "how_ja": "JR特急サンダーバードで敦賀、北陸新幹線に乗り換え",
+    "how_en": "JR Thunderbird to Tsuruga, then the Hokuriku Shinkansen"
+   }
+  ],
+  "walk_ja": "金沢駅から近江町市場へは歩いて約15分。兼六園・金沢城・21世紀美術館は互いに歩いて5〜10分、ひがし茶屋街へは兼六園から約20分です。駅からはバスが便利です。",
+  "walk_en": "Omicho Market is about 15 min on foot from Kanazawa Station. Kenroku-en, the castle and the 21st Century Museum are 5–10 min apart, and Higashi Chaya about 20 min from Kenroku-en. Buses from the station are the easiest way in."
+ },
+ "from_here": [
+  {"to_ja": "加賀温泉郷", "to_en": "Kaga Onsen", "min": 15, "how_ja": "北陸新幹線で加賀温泉駅", "how_en": "Hokuriku Shinkansen to Kaga-Onsen", "area": "kaga"},
+  {"to_ja": "白川郷", "to_en": "Shirakawa-go", "min": 80, "how_ja": "高速バス（予約制）", "how_en": "Highway bus (reservations required)", "area": "shirakawago"},
+  {"to_ja": "富山", "to_en": "Toyama", "min": 25, "how_ja": "北陸新幹線", "how_en": "Hokuriku Shinkansen", "area": "toyama"}
+ ],
+ "local_take_ja": "地元の人は、兼六園を朝の無料の時間に散歩します。ひがし茶屋街は、日帰りの人が帰った夕方以降が静かで、町家の灯りがきれいです。",
+ "local_take_en": "Locals stroll Kenroku-en during the free early-morning hours. Higashi Chaya is calmest after the day-trippers leave, when the teahouse lights come on.",
+ "good_to_know_ja": [
+  "金沢駅の東口の木造の門「鼓門」は、駅の目印です",
+  "冬は雨や雪の日が多く、傘と滑りにくい靴が必要です"
+ ],
+ "good_to_know_en": [
+  "The giant wooden Tsuzumi Gate at the station's east exit is the city's landmark meeting point",
+  "Winters bring frequent rain and snow — pack an umbrella and grippy shoes"
+ ],
+ "sources": [
+  "https://shiro-niwa.pref.ishikawa.lg.jp/kenrokuen-garden/e/info.html",
+  "https://shiro-niwa.pref.ishikawa.lg.jp/kanazawa-castle/en/info/fee.php",
+  "https://www.westjr.co.jp/global/en/ticket/hokuriku-arch-pass/Explore_Japan/spot/ishikawa/kenroku-en-garden/index.html"
+ ],
+ "checked": "2026-12-29",
+ "status": "draft"
+}

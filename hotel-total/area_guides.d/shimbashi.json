@@ -1,0 +1,278 @@
+{
+ "tagline_ja": "高架下の焼き鳥と会社帰りの飲み屋街。汐留の高層ビルの夜景",
+ "tagline_en": "Yakitori under the tracks, after-work bars, and night views from Shiodome",
+ "intro_ja": "新橋は、日本で最初の鉄道の駅が置かれた街で、いまは会社員が仕事帰りに集まる飲み屋街として知られます。駅の周りの高架下や路地に焼き鳥・居酒屋が並び、東側の汐留には高層ビルと無料の展望スペースがあります。銀座と築地場外市場へ歩いて行けます。",
+ "intro_en": "Shimbashi was the site of Japan's first railway terminus and is now known as the place where office workers drink after work. Yakitori joints and izakaya fill the railway arches and lanes around the station, while the Shiodome towers to the east have a free observation floor. Ginza and Tsukiji Outer Market are walkable.",
+ "known_for": ["nightlife", "dining", "business", "views", "local-life"],
+ "feel": {
+  "price": 2,
+  "pace": "lively",
+  "night": "busy",
+  "best_time_ja": "平日の夜（18時以降）",
+  "best_time_en": "Weekday evenings from 18:00"
+ },
+ "stay_if_ja": [
+  "築地場外市場へ朝ごはんを食べに歩いて行きたい",
+  "羽田空港へ乗り換えなしで行きたい（京急線直通の都営浅草線）",
+  "お台場へゆりかもめで行きたい"
+ ],
+ "stay_if_en": [
+  "Walking to Tsukiji Outer Market for breakfast",
+  "Direct trains to Haneda on the Toei Asakusa/Keikyu line",
+  "The Yurikamome to Odaiba starts here"
+ ],
+ "skip_if_ja": [
+  "静かな夜を過ごしたい：駅の周りは平日の夜遅くまでにぎやかです",
+  "週末に地元の店で飲みたい：会社員向けの店は土日に休むことがあります"
+ ],
+ "skip_if_en": [
+  "Quiet nights: the station area is busy late on weekday evenings",
+  "Weekend bar-hopping: some after-work places close on Saturdays and Sundays"
+ ],
+ "highlights": [
+  {
+   "id": "gadoshita",
+   "name_ja": "新橋の高架下の飲み屋街",
+   "name_en": "Shimbashi railway-arch bars",
+   "type": "nightlife",
+   "desc_ja": "JRの線路の高架下から有楽町まで、焼き鳥や居酒屋の店が続きます。仕事帰りの会社員でいっぱいになる、東京の典型的な夜の風景です。",
+   "desc_en": "Yakitori joints and izakaya run under the JR tracks all the way to Yurakucho, packed with office workers after hours — a classic Tokyo evening scene.",
+   "mins": 90,
+   "cost_ja": "1人 2,500〜4,000円程度",
+   "cost_en": "About ¥2,500–4,000 per person",
+   "when_ja": "平日の18時以降、特に金曜",
+   "when_en": "Weekday evenings from 18:00, especially Fridays",
+   "book": "no",
+   "pitfalls_ja": [
+    "現金のみの店が多く、店内でたばこを吸える店もあります"
+   ],
+   "pitfalls_en": [
+    "Many places are cash only, and some allow smoking inside"
+   ],
+   "access_ja": "新橋駅の烏森口から徒歩1〜3分",
+   "access_en": "1–3 min on foot from the Karasumori Exit of Shimbashi Station",
+   "commons_query": "Shimbashi gado-shita izakaya",
+   "wikipedia_en": "Shinbashi",
+   "lat": 35.668,
+   "lon": 139.759,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "slsquare",
+   "name_ja": "SL広場",
+   "name_en": "SL Square",
+   "type": "sight",
+   "desc_ja": "日比谷口の前の広場で、蒸気機関車が置かれています。日本の鉄道の始まりの地を記念するもので、待ち合わせの目印です。",
+   "desc_en": "The plaza outside the Hibiya Exit, with a steam locomotive on display marking the birthplace of Japan's railways — a standard meeting point.",
+   "mins": 10,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": ["kids_ok", "stroller_ok"],
+   "commons_query": "Shimbashi SL Square steam locomotive",
+   "wikipedia_en": "Shimbashi Station",
+   "lat": 35.6664,
+   "lon": 139.7578,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "skyview",
+   "name_ja": "カレッタ汐留 SKY VIEW",
+   "name_en": "Caretta Shiodome SKY VIEW",
+   "type": "sight",
+   "desc_ja": "高層ビルの46階、地上約200mにある無料の展望スペースです。東京湾・浜離宮・レインボーブリッジを見下ろせます。",
+   "desc_en": "A free observation space on the 46th floor, about 200 m up, overlooking Tokyo Bay, Hama-rikyu Gardens and Rainbow Bridge.",
+   "mins": 20,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "11:00〜23:00",
+   "when_en": "11:00–23:00",
+   "book": "no",
+   "tip_ja": "地下2階から46階への直通エレベーターで上がります。",
+   "tip_en": "Take the express elevator from the 2nd basement straight to the 46th floor.",
+   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "commons_query": "Caretta Shiodome",
+   "wikipedia_en": "Caretta Shiodome",
+   "lat": 35.6645,
+   "lon": 139.7625,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "admt",
+   "name_ja": "アドミュージアム東京",
+   "name_en": "ADMT Advertising Museum Tokyo",
+   "type": "culture",
+   "desc_ja": "江戸時代の浮世絵の広告から現代のテレビCMまで、日本の広告の歴史を紹介する無料の博物館です。",
+   "desc_en": "A free museum tracing Japanese advertising from Edo-period woodblock posters to modern TV commercials.",
+   "mins": 45,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "11:00〜18:00",
+   "when_en": "11:00–18:00",
+   "book": "no",
+   "pitfalls_ja": [
+    "日曜日と月曜日は休館です"
+   ],
+   "pitfalls_en": [
+    "Closed on Sundays and Mondays"
+   ],
+   "tags": ["rainy_day", "stroller_ok"],
+   "access_ja": "カレッタ汐留の地下",
+   "access_en": "In the basement of Caretta Shiodome",
+   "commons_query": "Advertising Museum Tokyo",
+   "wikipedia_en": "Advertising Museum Tokyo",
+   "lat": 35.6643,
+   "lon": 139.7627,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "tsukiji",
+   "name_ja": "築地場外市場",
+   "name_en": "Tsukiji Outer Market",
+   "type": "dining",
+   "desc_ja": "かつての築地市場の周りに残る商店街で、鮮魚・玉子焼き・乾物の店と食堂が並びます。朝食の海鮮丼や鮨が定番です。",
+   "desc_en": "The market streets that grew up around the old Tsukiji fish market, with seafood, tamagoyaki omelette and dried-goods stalls. Go for a seafood-bowl or sushi breakfast.",
+   "mins": 90,
+   "when_ja": "7時〜10時。14時ごろには閉まり始めます",
+   "when_en": "Best 7:00–10:00; most shops wind down by 14:00",
+   "book": "no",
+   "pitfalls_ja": [
+    "日曜・祝日と一部の水曜は休む店が多いです"
+   ],
+   "pitfalls_en": [
+    "Many shops close on Sundays, holidays and some Wednesdays"
+   ],
+   "tags": ["kids_ok"],
+   "access_ja": "新橋駅から徒歩約15分",
+   "access_en": "About 15 min on foot from Shimbashi Station",
+   "commons_query": "Tsukiji Outer Market",
+   "wikipedia_en": "Tsukiji fish market",
+   "lat": 35.6655,
+   "lon": 139.7707,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [4, 2, 3, 0],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "焼き鳥",
+   "name_en": "Yakitori",
+   "desc_ja": "高架下の店で、炭火の串を1本ずつ注文します。生ビールと合わせるのが新橋の定番です。",
+   "desc_en": "Order charcoal-grilled skewers one at a time under the arches, with a draught beer — the Shimbashi standard.",
+   "price_ja": "1本 150〜400円程度",
+   "price_en": "About ¥150–400 a skewer"
+  },
+  {
+   "id": "e2",
+   "kind": "eat",
+   "name_ja": "立ち飲み",
+   "name_en": "Standing bars",
+   "desc_ja": "立ったまま飲む手ごろな店が多く、1杯だけ飲んで次の店へ移るのが新橋の楽しみ方です。",
+   "desc_en": "Cheap standing bars where you have one drink and move on — the local way to bar-hop.",
+   "price_ja": "1杯 400〜700円程度",
+   "price_en": "About ¥400–700 a drink"
+  },
+  {
+   "id": "e3",
+   "kind": "eat",
+   "name_ja": "そば・ラーメンの昼食",
+   "name_en": "Soba and ramen lunches",
+   "desc_ja": "会社員向けの手早く安い昼食の店が多く、昼の12時台は混みます。",
+   "desc_en": "Fast, cheap lunch counters for office workers — crowded from 12:00 to 13:00.",
+   "price_ja": "1食 700〜1,200円程度",
+   "price_en": "About ¥700–1,200 a meal"
+  }
+ ],
+ "budget": {
+  "lunch": [800, 1500],
+  "dinner": [2500, 5000],
+  "drink": [400, 900],
+  "cafe": [500, 1000]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "羽田空港",
+    "from_en": "Haneda Airport",
+    "min": 25,
+    "how_ja": "京急線・都営浅草線の直通（乗り換えなし）",
+    "how_en": "Keikyu Line through-train on the Toei Asakusa Line, no change"
+   },
+   {
+    "from_ja": "成田空港",
+    "from_en": "Narita Airport",
+    "min": 75,
+    "how_ja": "京成線・都営浅草線の直通（アクセス特急）",
+    "how_en": "Keisei Access Express through on the Toei Asakusa Line"
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "東京駅（新幹線）",
+    "from_en": "Tokyo Station (bullet train)",
+    "min": 4,
+    "how_ja": "JR山手線・京浜東北線・東海道線",
+    "how_en": "JR Yamanote, Keihin-Tohoku or Tokaido Line"
+   }
+  ],
+  "walk_ja": "西側（烏森口・日比谷口）に飲み屋街、東側（汐留口）に高層ビルがあります。銀座へは歩いて約5分、築地場外市場へは約15分です。",
+  "walk_en": "The bar streets are on the west side (Karasumori and Hibiya exits), the towers on the east (Shiodome exit). Ginza is about 5 min on foot, Tsukiji Outer Market about 15 min."
+ },
+ "from_here": [
+  {
+   "to_ja": "銀座",
+   "to_en": "Ginza",
+   "min": 2,
+   "how_ja": "銀座線",
+   "how_en": "Ginza Line",
+   "area": "ginza"
+  },
+  {
+   "to_ja": "お台場",
+   "to_en": "Odaiba",
+   "min": 15,
+   "how_ja": "ゆりかもめ",
+   "how_en": "Yurikamome",
+   "area": "odaiba"
+  },
+  {
+   "to_ja": "浅草",
+   "to_en": "Asakusa",
+   "min": 20,
+   "how_ja": "銀座線・都営浅草線（乗り換えなし）",
+   "how_en": "Ginza or Toei Asakusa Line, no change",
+   "area": "asakusa"
+  },
+  {
+   "to_ja": "横浜",
+   "to_en": "Yokohama",
+   "min": 25,
+   "how_ja": "JR東海道線",
+   "how_en": "JR Tokaido Line",
+   "area": "yokohama"
+  }
+ ],
+ "local_take_ja": "地元の会社員は、仕事帰りに高架下で1杯目を飲み、路地の店をはしごします。朝は築地場外市場まで歩いて朝食をとることもあります。",
+ "local_take_en": "Office workers start under the arches after work and hop through the lanes from there; in the morning some walk to Tsukiji for breakfast.",
+ "good_to_know_ja": [
+  "汐留側のビル群は地下通路でつながっていて、雨の日も濡れずに歩けます",
+  "会社員向けの店は土日・祝日に休むことがあります"
+ ],
+ "good_to_know_en": [
+  "The Shiodome towers are linked by underground walkways, handy on rainy days",
+  "Places aimed at office workers may close on weekends and holidays"
+ ],
+ "sources": [
+  "https://www.gltjp.com/en/directory/item/10500/",
+  "https://www.timeout.com/tokyo/art/admt-advertising-museum-tokyo",
+  "https://haveagood-holiday.com/en/articles/219658",
+  "https://www.gotokyo.org/en/story/guide/tsukijioutermarket/index.html"
+ ],
+ "checked": "2026-12-29",
+ "status": "verified"
+}

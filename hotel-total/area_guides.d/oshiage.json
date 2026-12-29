@@ -1,0 +1,249 @@
+{
+ "tagline_ja": "東京スカイツリーの足元。水族館と商業施設、浅草へ歩いて",
+ "tagline_en": "At the foot of Tokyo Skytree, with an aquarium, shops and Asakusa a walk away",
+ "intro_ja": "押上は、高さ634mの東京スカイツリーが建つ下町です。タワーの足元の東京ソラマチに約300の店と水族館が入り、雨の日も1日過ごせます。隅田川を渡って浅草へ歩いて約20分です。",
+ "intro_en": "Oshiage is the old-town neighbourhood beneath the 634 m Tokyo Skytree. Tokyo Solamachi at its base holds around 300 shops and an aquarium — a full day out even in the rain — and Asakusa is about 20 min away on foot across the Sumida River.",
+ "known_for": [
+  "views",
+  "shopping",
+  "family",
+  "local-life"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "lively",
+  "night": "quiet",
+  "best_time_ja": "平日の夕方（日没と夜景を続けて見られます）",
+  "best_time_en": "Weekday late afternoons, for sunset then night views"
+ },
+ "stay_if_ja": [
+  "羽田・成田の両空港へ乗り換えなしで行きたい（京成線・都営浅草線）",
+  "子ども連れでスカイツリーと水族館に行きたい"
+ ],
+ "stay_if_en": [
+  "Direct trains to both Haneda and Narita (Keisei/Toei Asakusa lines)",
+  "Families heading to Skytree and the aquarium"
+ ],
+ "skip_if_ja": [
+  "夜遅くまで遊びたい：ソラマチが閉まると静かになります",
+  "新宿・渋谷で過ごす日が多い：移動に30分以上かかります"
+ ],
+ "skip_if_en": [
+  "Late nights: things go quiet once Solamachi closes",
+  "Days in Shinjuku or Shibuya: trips take 30 min or more"
+ ],
+ "highlights": [
+  {
+   "id": "skytree",
+   "name_ja": "東京スカイツリー",
+   "name_en": "Tokyo Skytree",
+   "type": "sight",
+   "desc_ja": "高さ634mの電波塔で、350mの天望デッキと450mの天望回廊から関東平野を見渡せます。晴れた日は富士山も見えます。",
+   "desc_en": "A 634 m broadcasting tower with observation decks at 350 m (Tembo Deck) and 450 m (Tembo Galleria), looking out over the Kanto plain and, on clear days, Mt Fuji.",
+   "mins": 90,
+   "cost_ja": "天望デッキは平日・Webの事前購入が最も安く、土日祝と当日は高くなります",
+   "cost_en": "Tembo Deck is cheapest on weekdays bought online in advance; weekends, holidays and same-day tickets cost more",
+   "book": "recommended",
+   "tip_ja": "天望回廊（450m）は、天望デッキで追加の券を買って上がります。",
+   "tip_en": "The Tembo Galleria (450 m) needs an add-on ticket bought on the Tembo Deck.",
+   "pitfalls_ja": [
+    "曇りや雨の日は景色がほとんど見えないことがあります。当日の天気を見て決めましょう"
+   ],
+   "pitfalls_en": [
+    "On cloudy or rainy days there may be little to see — check the weather on the day"
+   ],
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
+   "access_ja": "押上駅（スカイツリー前）から直結",
+   "access_en": "Directly connected to Oshiage Station",
+   "commons_query": "Tokyo Skytree",
+   "wikipedia_en": "Tokyo Skytree",
+   "lat": 35.7101,
+   "lon": 139.8107,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "solamachi",
+   "name_ja": "東京ソラマチ",
+   "name_en": "Tokyo Solamachi",
+   "type": "shopping",
+   "desc_ja": "スカイツリーの足元の商業施設で、日本の土産・キャラクターの店・飲食店が集まります。",
+   "desc_en": "The mall at the base of Skytree, with Japanese souvenirs, character shops and restaurants.",
+   "mins": 90,
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
+   "commons_query": "Tokyo Solamachi",
+   "wikipedia_en": "Tokyo Skytree",
+   "lat": 35.7102,
+   "lon": 139.8095,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "aquarium",
+   "name_ja": "すみだ水族館",
+   "name_en": "Sumida Aquarium",
+   "type": "nature",
+   "desc_ja": "ソラマチの5・6階にある水族館で、屋内の開放的なプールのペンギンと、クラゲの展示が人気です。",
+   "desc_en": "An aquarium on the 5th and 6th floors of Solamachi, popular for its open indoor penguin pool and jellyfish displays.",
+   "mins": 90,
+   "cost_ja": "大人 2,700円",
+   "cost_en": "Adults ¥2,700",
+   "fee": 2700,
+   "when_ja": "平日 10:00〜20:00、土日祝 9:00〜21:00",
+   "when_en": "Weekdays 10:00–20:00; weekends and holidays 9:00–21:00",
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
+   "commons_query": "Sumida Aquarium penguins",
+   "wikipedia_en": "Sumida Aquarium",
+   "lat": 35.7099,
+   "lon": 139.8099,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "riverwalk",
+   "name_ja": "隅田川と浅草への散歩道",
+   "name_en": "Sumida River walk to Asakusa",
+   "type": "nature",
+   "desc_ja": "北十間川沿いの遊歩道から隅田川を渡ると浅草です。川越しにスカイツリーを見上げる眺めが楽しめます。",
+   "desc_en": "A riverside path along the Kitajukken River leads across the Sumida to Asakusa, with views back to Skytree over the water.",
+   "mins": 30,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
+   "commons_query": "Sumida River Skytree view",
+   "wikipedia_en": "Sumida River",
+   "lat": 35.7105,
+   "lon": 139.8015,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [
+  2,
+  1,
+  0,
+  3
+ ],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "もんじゃ焼き",
+   "name_en": "Monjayaki",
+   "desc_ja": "鉄板で焼く、とろりとした東京の下町の粉もの料理です。客が自分で焼く店が多くあります。",
+   "desc_en": "Tokyo's runny griddle-cooked batter dish from the old downtown; at most places you cook it yourself.",
+   "price_ja": "1枚 1,000〜1,800円程度",
+   "price_en": "About ¥1,000–1,800 each"
+  },
+  {
+   "id": "e2",
+   "kind": "buy",
+   "name_ja": "スカイツリーの限定土産",
+   "name_en": "Skytree-only souvenirs",
+   "desc_ja": "ソラマチの店に、スカイツリーの形の菓子や限定のグッズが並びます。",
+   "desc_en": "Solamachi's shops sell Skytree-shaped sweets and limited-edition goods."
+  }
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   2500
+  ],
+  "dinner": [
+   2000,
+   5000
+  ],
+  "drink": [
+   500,
+   1000
+  ],
+  "cafe": [
+   500,
+   1100
+  ]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "羽田空港",
+    "from_en": "Haneda Airport",
+    "min": 50,
+    "how_ja": "京急線・都営浅草線の直通（乗り換えなし）",
+    "how_en": "Keikyu/Toei Asakusa Line through-train, no change"
+   },
+   {
+    "from_ja": "成田空港",
+    "from_en": "Narita Airport",
+    "min": 60,
+    "how_ja": "京成線の直通（アクセス特急）",
+    "how_en": "Keisei Access Express, no change"
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "東京駅（新幹線）",
+    "from_en": "Tokyo Station (bullet train)",
+    "min": 20,
+    "how_ja": "半蔵門線で大手町から押上へ",
+    "how_en": "Hanzomon Line from Otemachi"
+   }
+  ],
+  "walk_ja": "押上駅とスカイツリーは直結しています。浅草へは隅田川を渡って歩いて約20分です。",
+  "walk_en": "Oshiage Station connects directly to Skytree; Asakusa is about 20 min on foot across the Sumida River."
+ },
+ "from_here": [
+  {
+   "to_ja": "浅草",
+   "to_en": "Asakusa",
+   "min": 3,
+   "how_ja": "都営浅草線・東武スカイツリーライン",
+   "how_en": "Toei Asakusa Line or Tobu Skytree Line",
+   "area": "asakusa"
+  },
+  {
+   "to_ja": "銀座",
+   "to_en": "Ginza",
+   "min": 18,
+   "how_ja": "都営浅草線で東銀座へ",
+   "how_en": "Toei Asakusa Line to Higashi-Ginza",
+   "area": "ginza"
+  },
+  {
+   "to_ja": "渋谷",
+   "to_en": "Shibuya",
+   "min": 30,
+   "how_ja": "半蔵門線（乗り換えなし）",
+   "how_en": "Hanzomon Line, no change",
+   "area": "shibuya"
+  }
+ ],
+ "local_take_ja": "地元の人は、スカイツリーには晴れた日の夕方に上がり、日没と夜景を続けて見ます。天気が悪い日は水族館やソラマチで過ごします。",
+ "local_take_en": "Locals go up Skytree on a clear late afternoon to catch sunset and the night view in one visit, and save the aquarium and Solamachi for bad-weather days.",
+ "good_to_know_ja": [
+  "押上駅は「押上（スカイツリー前）」と表示されます。東武線の「とうきょうスカイツリー駅」も近くにあります"
+ ],
+ "good_to_know_en": [
+  "The station is signed Oshiage (Skytree-mae); Tobu's Tokyo Skytree Station is also nearby"
+ ],
+ "sources": [
+  "https://tokyocheapo.com/entertainment/sightseeing/tokyo-skytree/",
+  "https://en.sumida-aquarium.com/about/price/"
+ ],
+ "checked": "2026-12-29",
+ "status": "draft"
+}

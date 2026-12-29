@@ -5,13 +5,13 @@ const PROFILE = (() => {
   const KEY = "jtt_profile_v1";
   const L = (document.documentElement.lang || "en").startsWith("ja") ? "ja" : "en";
   const TX = {
-    ja: { open: "だれと旅行？", title: "旅の条件（この端末だけに保存）", party: "だれと", kids: "子どもの年齢", age: "主な旅行者の年代", region: "住んでいる国・地域", interests: "好きなこと",
-      save: "保存", clear: "消す", note: "条件に合わせて、ページの並びと強調だけを変えます（何も隠しません）。送るのは大まかな組み合わせの件数だけです。", set: "条件：",
+    ja: { open: "旅の条件", title: "旅の条件", party: "同行者", kids: "子どもの年齢", age: "主な旅行者の年代", region: "住んでいる国・地域", interests: "興味のあること",
+      save: "保存", clear: "消す", note: "この端末にだけ保存します。条件に合わせて表示の順番を変えます。", set: "条件：",
       p: { solo: "ひとり", couple: "ふたり", friends: "友人と", family: "家族（子ども連れ）", seniors: "高齢の家族と", business: "仕事で" },
       k: { baby: "赤ちゃん", u6: "6歳未満", "6to12": "6〜12歳" }, a: { "18-29": "18〜29歳", "30-49": "30〜49歳", "50-64": "50〜64歳", "65+": "65歳以上" },
       i: { food: "食べ歩き", shopping: "買い物", nightlife: "夜遊び", history: "歴史・文化", nature: "自然", onsen: "温泉", anime: "アニメ・ポップカルチャー", theme: "テーマパーク" } },
-    en: { open: "Who's traveling?", title: "Your trip (saved on this device only)", party: "Traveling as", kids: "Kids' ages", age: "Main traveler's age", region: "Home country / region", interests: "Interests",
-      save: "Save", clear: "Clear", note: "We only reorder and highlight things to match — nothing is hidden. Only a coarse anonymous count is sent.", set: "Trip: ",
+    en: { open: "Your trip", title: "Your trip", party: "Traveling as", kids: "Kids' ages", age: "Main traveler's age", region: "Home country / region", interests: "Interests",
+      save: "Save", clear: "Clear", note: "Saved on this device only. Used to put the most relevant information first.", set: "Trip: ",
       p: { solo: "Solo", couple: "Couple", friends: "Friends", family: "Family with kids", seniors: "With seniors", business: "Business" },
       k: { baby: "Baby", u6: "Under 6", "6to12": "6–12" }, a: { "18-29": "18–29", "30-49": "30–49", "50-64": "50–64", "65+": "65+" },
       i: { food: "Food", shopping: "Shopping", nightlife: "Nightlife", history: "History & culture", nature: "Nature", onsen: "Onsen", anime: "Anime & pop culture", theme: "Theme parks" } } }[L];
@@ -45,7 +45,7 @@ const PROFILE = (() => {
 <p class="pl">${esc(TX.region)}</p><select name="region"><option value="">—</option>${REG.map(([k, v]) => `<option value="${k}"${p.region === k ? " selected" : ""}>${esc(v)}</option>`).join("")}</select>
 <p class="pl">${esc(TX.interests)}</p>${chips("interests", TX.i, true, p.interests)}
 <p class="fine">${esc(TX.note)}</p>
-<div class="pf-act"><button class="btn" value="save">${esc(TX.save)}</button> <button class="chip" value="clear">${esc(TX.clear)}</button></div></form>`;
+<div class="pf-act"><button class="btn" value="save">${esc(TX.save)}</button> <button class="btn ghost" value="clear">${esc(TX.clear)}</button></div></form>`;
     d.querySelectorAll(".pf-g").forEach(g => g.addEventListener("click", e => {
       const b = e.target.closest("button"); if (!b) return;
       if (g.dataset.m === "1") b.classList.toggle("on"); else g.querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b && !x.classList.contains("on")));
@@ -68,10 +68,15 @@ const PROFILE = (() => {
   }
   function mount() {
     const bar = document.querySelector("header.bar .in"); if (!bar || document.getElementById("pfbtn")) return;
-    const b = document.createElement("button"); b.type = "button"; b.id = "pfbtn"; b.className = "pfbtn"; b.textContent = label(get());
+    const b = document.createElement("button"); b.type = "button"; b.id = "pfbtn"; b.className = "pfbtn";
+    const ICON = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c.8-3.6 3.8-5.6 7.5-5.6s6.7 2 7.5 5.6"/></svg>';
+    const SH = document.documentElement.lang === "ja" ? "旅の条件" : "Trip";   // 狭い画面での短い名前（アイコンだけにしない）
+    const show = p => { b.innerHTML = ICON + "<span></span>" + `<em class="pfs">${SH}</em>`; b.querySelector("span").textContent = label(p); b.setAttribute("aria-label", label(p)); b.classList.toggle("set", !!(p && p.party)); };
+    show(get());
     b.addEventListener("click", open);
-    const lang = bar.querySelector("details.lang"); bar.insertBefore(b, lang || null);
-    document.addEventListener("profilechange", e => { b.textContent = label(e.detail); });
+    const slot = document.getElementById("pfslot");
+    if (slot) slot.replaceWith(b); else { const lang = bar.querySelector("details.lang"); bar.insertBefore(b, lang || null); }
+    document.addEventListener("profilechange", e => show(e.detail));
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mount); else mount();
   return { get, set: put, open, T: TX };

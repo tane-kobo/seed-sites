@@ -1,7 +1,7 @@
 {
  "id": "odaiba",
- "name_ja": "お台場・豊洲",
- "name_en": "Odaiba & Toyosu",
+ "name_ja": "お台場",
+ "name_en": "Odaiba",
  "prefecture_ja": "東京都",
  "prefecture_en": "Tokyo",
  "region": "kanto",
@@ -84,7 +84,7 @@
    "ゆりかもめ"
   ]
  },
- "stations_within_10min_walk": 4,
+ "stations_within_10min_walk": 2,
  "stations_within_20min_walk": 6,
  "same_name_stations": [],
  "sights": [

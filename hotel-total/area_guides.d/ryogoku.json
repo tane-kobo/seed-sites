@@ -1,0 +1,268 @@
+{
+ "tagline_ja": "相撲の街。国技館と江戸東京博物館、力士の料理ちゃんこ鍋",
+ "tagline_en": "Sumo town: the Kokugikan arena, the Edo-Tokyo Museum and chanko hotpot",
+ "intro_ja": "両国は、相撲の聖地として知られる下町です。国技館では1月・5月・9月に大相撲の本場所が開かれ、周りには相撲部屋や力士の食べるちゃんこ鍋の店があります。隣の江戸東京博物館では、江戸から現代までの東京の暮らしを実物大の模型で見られます。",
+ "intro_en": "Ryogoku is the home of sumo. The Kokugikan arena hosts the grand tournaments in January, May and September, and the streets around it have sumo stables and restaurants serving chanko, the wrestlers' hotpot. Next door, the Edo-Tokyo Museum brings the city's history to life with full-scale models.",
+ "known_for": [
+  "history",
+  "museums",
+  "local-life",
+  "dining"
+ ],
+ "feel": {
+  "price": 1,
+  "pace": "calm",
+  "night": "quiet",
+  "best_time_ja": "1月・5月・9月の本場所の期間",
+  "best_time_en": "During the January, May and September tournaments"
+ },
+ "stay_if_ja": [
+  "大相撲を見に行く",
+  "浅草・スカイツリー・秋葉原に近い下町に、手ごろな値段で泊まりたい"
+ ],
+ "stay_if_en": [
+  "Going to a sumo tournament",
+  "An affordable old-town base near Asakusa, Skytree and Akihabara"
+ ],
+ "skip_if_ja": [
+  "夜遅くまで遊びたい：夜は早く静かになります"
+ ],
+ "skip_if_en": [
+  "Late nights: the neighbourhood quietens early"
+ ],
+ "highlights": [
+  {
+   "id": "kokugikan",
+   "name_ja": "両国国技館",
+   "name_en": "Ryogoku Kokugikan",
+   "type": "experience",
+   "desc_ja": "大相撲の東京場所が開かれる国技館です。本場所は15日間、日曜日に始まり日曜日に終わります。午前中から下位の力士の取組が始まり、夕方に横綱や大関が登場します。",
+   "desc_en": "The arena for Tokyo's grand sumo tournaments, held over 15 days from a Sunday to a Sunday. Lower-ranked bouts begin in the morning, building to the top wrestlers in the late afternoon.",
+   "mins": 240,
+   "when_ja": "1月・5月・9月の本場所",
+   "when_en": "Tournaments in January, May and September",
+   "book": "required",
+   "tip_ja": "当日券は数が少なく、朝早くから並びます。前売りの券は発売日の早いうちに売り切れることが多いです。",
+   "tip_en": "Same-day tickets are limited and the queue starts early; advance tickets often sell out soon after release.",
+   "pitfalls_ja": [
+    "本場所の期間以外は、取組を見ることはできません"
+   ],
+   "pitfalls_en": [
+    "No bouts to watch outside tournament periods"
+   ],
+   "tags": [
+    "rainy_day"
+   ],
+   "access_ja": "JR両国駅の西口から徒歩約2分",
+   "access_en": "About 2 min on foot from the West Exit of JR Ryogoku Station",
+   "commons_query": "Ryogoku Kokugikan sumo",
+   "wikipedia_en": "Ryōgoku Kokugikan",
+   "lat": 35.6969,
+   "lon": 139.7934,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "sumomuseum",
+   "name_ja": "相撲博物館",
+   "name_en": "Sumo Museum",
+   "type": "culture",
+   "desc_ja": "国技館の中にある小さな博物館で、横綱の化粧まわしや番付表など相撲の歴史の資料を展示しています。",
+   "desc_en": "A small museum inside the Kokugikan showing sumo history — grand champions' ceremonial aprons, ranking sheets and more.",
+   "mins": 20,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "pitfalls_ja": [
+    "土日・祝日は休館です",
+    "本場所の期間は、相撲の観戦券を持つ人だけが入れます"
+   ],
+   "pitfalls_en": [
+    "Closed on weekends and holidays",
+    "During tournaments, only ticket-holders can enter"
+   ],
+   "tags": [
+    "rainy_day"
+   ],
+   "commons_query": "Sumo Museum Ryogoku",
+   "wikipedia_en": "Ryōgoku Kokugikan",
+   "lat": 35.697,
+   "lon": 139.7932,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "edotokyo",
+   "name_ja": "江戸東京博物館",
+   "name_en": "Edo-Tokyo Museum",
+   "type": "culture",
+   "desc_ja": "江戸時代から現代までの東京の歴史を紹介する博物館です。実物大で復元した日本橋や、町並みの模型があります。約4年の改修を終え、2026年3月に再開しました。",
+   "desc_en": "A museum of Tokyo's history from the Edo period to today, with a full-scale reconstruction of Nihonbashi bridge and detailed models of the old city. It reopened in March 2026 after about four years of renovation.",
+   "mins": 120,
+   "book": "no",
+   "pitfalls_ja": [
+    "月曜日は休館です（祝日の場合は翌日）"
+   ],
+   "pitfalls_en": [
+    "Closed on Mondays (the next day if Monday is a holiday)"
+   ],
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
+   "access_ja": "JR両国駅の西口から徒歩約3分",
+   "access_en": "About 3 min on foot from the West Exit of JR Ryogoku Station",
+   "commons_query": "Edo-Tokyo Museum building",
+   "wikipedia_en": "Edo-Tokyo Museum",
+   "lat": 35.6966,
+   "lon": 139.7957,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "hokusai",
+   "name_ja": "すみだ北斎美術館",
+   "name_en": "Sumida Hokusai Museum",
+   "type": "culture",
+   "desc_ja": "「富嶽三十六景」で知られる浮世絵師、葛飾北斎の美術館です。北斎はこの地域で生まれ育ちました。",
+   "desc_en": "A museum devoted to Katsushika Hokusai, the ukiyo-e artist behind the Great Wave, who was born and raised in this area.",
+   "mins": 60,
+   "cost_ja": "常設展 一般 400円（企画展は別料金）",
+   "cost_en": "Permanent exhibition ¥400 (special exhibitions extra)",
+   "fee": 400,
+   "when_ja": "9:30〜17:30",
+   "when_en": "9:30–17:30",
+   "book": "no",
+   "pitfalls_ja": [
+    "月曜日は休館です（祝日の場合は翌日）"
+   ],
+   "pitfalls_en": [
+    "Closed on Mondays (the next day if Monday is a holiday)"
+   ],
+   "tags": [
+    "rainy_day",
+    "stroller_ok"
+   ],
+   "access_ja": "両国駅（大江戸線）のA3出口から徒歩約5分、JR両国駅の東口から約9分",
+   "access_en": "About 5 min on foot from Exit A3 of Ryogoku (Oedo Line), 9 min from the JR East Exit",
+   "commons_query": "Sumida Hokusai Museum",
+   "wikipedia_en": "Sumida Hokusai Museum",
+   "lat": 35.6961,
+   "lon": 139.7992,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [
+  2,
+  1,
+  3
+ ],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "ちゃんこ鍋",
+   "name_en": "Chanko nabe",
+   "desc_ja": "力士が体をつくるために食べる具だくさんの鍋です。元力士が営む店もあります。",
+   "desc_en": "The protein-packed hotpot that sumo wrestlers eat to build bulk; some restaurants are run by retired wrestlers.",
+   "price_ja": "1人 3,000〜6,000円程度",
+   "price_en": "About ¥3,000–6,000 per person"
+  },
+  {
+   "id": "e2",
+   "kind": "buy",
+   "name_ja": "相撲の土産",
+   "name_en": "Sumo souvenirs",
+   "desc_ja": "駅の周りや国技館で、力士の手形や番付の柄の手ぬぐい、湯のみを買えます。",
+   "desc_en": "Around the station and at the Kokugikan: handprints of wrestlers, and towels and teacups printed with ranking sheets."
+  }
+ ],
+ "budget": {
+  "lunch": [
+   900,
+   2000
+  ],
+  "dinner": [
+   2500,
+   6000
+  ],
+  "drink": [
+   500,
+   900
+  ],
+  "cafe": [
+   500,
+   1000
+  ]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "羽田空港",
+    "from_en": "Haneda Airport",
+    "min": 50,
+    "how_ja": "京急線・都営浅草線で浅草橋へ、JR総武線に乗り換え",
+    "how_en": "Keikyu/Toei Asakusa Line to Asakusabashi, then JR Sobu Line"
+   },
+   {
+    "from_ja": "成田空港",
+    "from_en": "Narita Airport",
+    "min": 70,
+    "how_ja": "京成線・都営浅草線で浅草橋へ、JR総武線に乗り換え",
+    "how_en": "Keisei/Toei Asakusa Line to Asakusabashi, then JR Sobu Line"
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "東京駅（新幹線）",
+    "from_en": "Tokyo Station (bullet train)",
+    "min": 15,
+    "how_ja": "JR総武線快速で錦糸町か馬喰町へ乗り換え、または秋葉原で総武線各駅停車へ",
+    "how_en": "Change to the JR Sobu Line local at Akihabara"
+   }
+  ],
+  "walk_ja": "国技館と江戸東京博物館は駅の北側に並び、北斎美術館は南へ歩いて約10分です。隅田川沿いを歩けば浅草橋や浅草方面へ行けます。",
+  "walk_en": "The Kokugikan and Edo-Tokyo Museum stand side by side north of the station; the Hokusai Museum is about 10 min south. The Sumida riverside walk leads towards Asakusa."
+ },
+ "from_here": [
+  {
+   "to_ja": "秋葉原",
+   "to_en": "Akihabara",
+   "min": 4,
+   "how_ja": "JR総武線",
+   "how_en": "JR Sobu Line",
+   "area": "akihabara"
+  },
+  {
+   "to_ja": "浅草",
+   "to_en": "Asakusa",
+   "min": 10,
+   "how_ja": "都営大江戸線で蔵前へ、または隅田川沿いを歩いて約30分",
+   "how_en": "Oedo Line to Kuramae, or a 30-min riverside walk",
+   "area": "asakusa"
+  },
+  {
+   "to_ja": "新宿",
+   "to_en": "Shinjuku",
+   "min": 25,
+   "how_ja": "JR総武線（乗り換えなし）",
+   "how_en": "JR Sobu Line, no change",
+   "area": "shinjuku"
+  }
+ ],
+ "local_take_ja": "本場所の朝、国技館の周りでは場所入りする力士を見られます。地元の人はちゃんこ鍋を、本場所の帰りや冬の夜の食事に選びます。",
+ "local_take_en": "On tournament mornings you can see wrestlers arriving at the Kokugikan. Locals go for chanko after the sumo or on a cold winter night.",
+ "good_to_know_ja": [
+  "JRの両国駅と大江戸線の両国駅は離れています（歩いて約5分）"
+ ],
+ "good_to_know_en": [
+  "JR Ryogoku and the Oedo Line's Ryogoku Station are about 5 min apart on foot"
+ ],
+ "sources": [
+  "https://en.japantravel.com/tokyo/guide-to-sumo-at-the-kokugikan/59643",
+  "https://www.japan-guide.com/blog/thomas/260325.html",
+  "https://www.timeout.com/tokyo/news/the-edo-tokyo-museum-will-finally-reopen-in-march-2026-120825",
+  "https://japan-guide.com/e/e3054_hokusai.html"
+ ],
+ "checked": "2026-12-29",
+ "status": "draft"
+}

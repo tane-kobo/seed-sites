@@ -1,0 +1,267 @@
+{
+ "tagline_ja": "美術館と展望台、東京タワー。夜はバーとクラブの街",
+ "tagline_en": "Art museums, city views and Tokyo Tower by day; bars and clubs by night",
+ "intro_ja": "六本木は、六本木ヒルズ・東京ミッドタウン・麻布台ヒルズの3つの大きな複合施設に、美術館・展望台・レストランが集まる街です。国立新美術館や森美術館、チームラボボーダレスを歩いて回れ、東京タワーも近くにあります。夜は外国人の多いバーやクラブでにぎわいます。",
+ "intro_en": "Roppongi is built around three big complexes — Roppongi Hills, Tokyo Midtown and Azabudai Hills — housing art museums, observation decks and restaurants. The National Art Center, Mori Art Museum and teamLab Borderless are all walkable, with Tokyo Tower close by. At night the bars and clubs fill with an international crowd.",
+ "known_for": ["museums", "views", "nightlife", "dining", "luxury"],
+ "feel": {
+  "price": 3,
+  "pace": "lively",
+  "night": "busy",
+  "best_time_ja": "昼は美術館、日没後は展望台と東京タワー",
+  "best_time_en": "Museums by day; observation decks and Tokyo Tower after dark"
+ },
+ "stay_if_ja": [
+  "美術館めぐりと夜景を両方楽しみたい",
+  "外国語の通じるレストランやバーで夜を過ごしたい"
+ ],
+ "stay_if_en": [
+  "Combining art museums with night views",
+  "Restaurants and bars used to international guests"
+ ],
+ "skip_if_ja": [
+  "JRで移動する日が多い：六本木にはJRの駅がなく、地下鉄（日比谷線・大江戸線）だけです",
+  "静かな夜を過ごしたい：交差点の周りは週末の深夜までにぎやかです"
+ ],
+ "skip_if_en": [
+  "Frequent JR travel: Roppongi has no JR station, only the Hibiya and Oedo subway lines",
+  "Quiet nights: the main crossing is busy until late on weekends"
+ ],
+ "highlights": [
+  {
+   "id": "tcv",
+   "name_ja": "六本木ヒルズ展望台 東京シティビュー・森美術館",
+   "name_en": "Tokyo City View & Mori Art Museum (Roppongi Hills)",
+   "type": "culture",
+   "desc_ja": "森タワーの52階に屋内の展望台、53階に現代美術の森美術館があります。展望台からは東京タワーを正面に、都心を360度見渡せます。",
+   "desc_en": "Mori Tower's 52nd floor holds an indoor observation deck facing Tokyo Tower with a 360° city view; the Mori Art Museum, showing contemporary art, is on the floor above.",
+   "mins": 90,
+   "cost_ja": "展望台は時期と曜日で料金が変わります。Webで買うと安くなります",
+   "cost_en": "Observation-deck prices vary by date; cheaper online",
+   "when_ja": "森美術館は多くの日 22:00まで（火曜は17:00まで）",
+   "when_en": "Mori Art Museum usually open until 22:00 (17:00 on Tuesdays)",
+   "book": "recommended",
+   "pitfalls_ja": [
+    "屋上の「スカイデッキ」は閉鎖が続いています",
+    "森美術館は展示の入れ替え期間は休館します"
+   ],
+   "pitfalls_en": [
+    "The open-air rooftop Sky Deck remains closed",
+    "The Mori Art Museum closes between exhibitions"
+   ],
+   "tags": ["rainy_day", "stroller_ok"],
+   "access_ja": "六本木駅（日比谷線）の1C出口から直結",
+   "access_en": "Connected to Exit 1C of Roppongi Station (Hibiya Line)",
+   "commons_query": "Roppongi Hills Mori Tower",
+   "wikipedia_en": "Mori Art Museum",
+   "lat": 35.6604,
+   "lon": 139.7292,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "nact",
+   "name_ja": "国立新美術館",
+   "name_en": "The National Art Center, Tokyo",
+   "type": "culture",
+   "desc_ja": "ガラスの波打つ外観で知られる、黒川紀章の設計の美術館です。収蔵品を持たず、大型の企画展を開いています。建物の中に入るのは無料で、逆円すい形の上にあるカフェやレストランが人気です。",
+   "desc_en": "Kisho Kurokawa's museum with a rippling glass façade. It has no permanent collection and hosts major temporary exhibitions. Entering the building is free, and the café and restaurant perched on giant inverted cones are popular.",
+   "mins": 60,
+   "cost_ja": "建物は無料。展覧会は展示ごとに料金が異なります",
+   "cost_en": "Building free; each exhibition has its own ticket",
+   "when_ja": "10:00〜18:00（金・土は20:00まで）",
+   "when_en": "10:00–18:00 (to 20:00 Fri & Sat)",
+   "book": "no",
+   "pitfalls_ja": [
+    "火曜日は休館です（祝日の場合は翌平日）"
+   ],
+   "pitfalls_en": [
+    "Closed on Tuesdays (the next weekday if Tuesday is a holiday)"
+   ],
+   "tags": ["rainy_day", "stroller_ok"],
+   "access_ja": "乃木坂駅（千代田線）の6出口から直結",
+   "access_en": "Connected to Exit 6 of Nogizaka Station (Chiyoda Line)",
+   "commons_query": "National Art Center Tokyo facade",
+   "wikipedia_en": "National Art Center, Tokyo",
+   "lat": 35.6653,
+   "lon": 139.7263,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "borderless",
+   "name_ja": "チームラボボーダレス（麻布台ヒルズ）",
+   "name_en": "teamLab Borderless (Azabudai Hills)",
+   "type": "experience",
+   "desc_ja": "光と映像の作品が部屋から部屋へ動き回る、地図のないデジタルアートの美術館です。自分で歩き回って作品を見つけます。",
+   "desc_en": "A digital-art museum without a map, where works of light and projection move from room to room and you wander to discover them.",
+   "mins": 120,
+   "cost_ja": "大人 3,400円〜（日によって変わります）",
+   "cost_en": "Adults from ¥3,400 (varies by date)",
+   "fee": 3400,
+   "book": "required",
+   "tip_ja": "床に映る作品が多いので、明るい色の服だと作品がきれいに映ります。",
+   "tip_en": "Many works are projected on the floor and on you — light-coloured clothes show them best.",
+   "pitfalls_ja": [
+    "日時指定の券は週末を中心に売り切れることがあります",
+    "当日に会場で買うと料金が上がります"
+   ],
+   "pitfalls_en": [
+    "Timed tickets often sell out, especially at weekends",
+    "Tickets bought on site cost more"
+   ],
+   "tags": ["kids_ok", "rainy_day"],
+   "access_ja": "神谷町駅（日比谷線）から地下で直結",
+   "access_en": "Connected underground to Kamiyacho Station (Hibiya Line)",
+   "commons_query": "teamLab Borderless Azabudai",
+   "wikipedia_en": "TeamLab Borderless",
+   "lat": 35.6608,
+   "lon": 139.74,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "tokyotower",
+   "name_ja": "東京タワー",
+   "name_en": "Tokyo Tower",
+   "type": "sight",
+   "desc_ja": "1958年に完成した高さ333mの赤と白の電波塔で、東京の象徴です。150mのメインデッキと、ガイドつきのツアーで上る250mのトップデッキがあります。",
+   "desc_en": "The 333 m red-and-white broadcast tower completed in 1958, a symbol of Tokyo. There's a Main Deck at 150 m and a Top Deck at 250 m, reached on a guided tour.",
+   "mins": 60,
+   "when_ja": "日没後（タワーがライトアップされます）",
+   "when_en": "After dark, when the tower is lit",
+   "book": "recommended",
+   "tip_ja": "タワーを見るなら、麻布台ヒルズや芝公園からの眺めがきれいです。",
+   "tip_en": "For views of the tower itself, Azabudai Hills and Shiba Park are the best vantage points.",
+   "pitfalls_ja": [
+    "トップデッキのツアーは日時指定の予約制です"
+   ],
+   "pitfalls_en": [
+    "The Top Deck Tour is by timed reservation"
+   ],
+   "tags": ["kids_ok", "rainy_day"],
+   "access_ja": "赤羽橋駅（大江戸線）から徒歩約5分、神谷町駅から約7分",
+   "access_en": "About 5 min on foot from Akabanebashi (Oedo Line), 7 min from Kamiyacho",
+   "commons_query": "Tokyo Tower night",
+   "wikipedia_en": "Tokyo Tower",
+   "lat": 35.6586,
+   "lon": 139.7454,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "midtown",
+   "name_ja": "東京ミッドタウン",
+   "name_en": "Tokyo Midtown",
+   "type": "shopping",
+   "desc_ja": "デザインの店やレストラン、サントリー美術館、デザインの展示館「21_21 DESIGN SIGHT」が集まる複合施設です。裏手の芝生の公園でひと休みできます。",
+   "desc_en": "A complex of design shops and restaurants, the Suntory Museum of Art and the 21_21 DESIGN SIGHT gallery, with a lawn park behind it.",
+   "mins": 60,
+   "book": "no",
+   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "access_ja": "六本木駅（大江戸線）の8出口から直結",
+   "access_en": "Connected to Exit 8 of Roppongi Station (Oedo Line)",
+   "commons_query": "Tokyo Midtown Roppongi",
+   "wikipedia_en": "Tokyo Midtown",
+   "lat": 35.6655,
+   "lon": 139.731,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [1, 4, 0, 3],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "世界各国の料理",
+   "name_en": "International restaurants",
+   "desc_ja": "ヒルズやミッドタウンを中心に、各国の料理店が多く、英語のメニューのある店も多い街です。",
+   "desc_en": "Around the Hills and Midtown, cuisines from all over the world, with English menus widely available."
+  },
+  {
+   "id": "e2",
+   "kind": "eat",
+   "name_ja": "麻布十番の商店街",
+   "name_en": "Azabu-Juban shopping street",
+   "desc_ja": "六本木から歩いて約10分の、老舗の鯛焼き・せんべい・そば店が残る商店街です。",
+   "desc_en": "About 10 min on foot from Roppongi: a shopping street of long-established taiyaki, rice-cracker and soba shops."
+  },
+  {
+   "id": "e3",
+   "kind": "buy",
+   "name_ja": "デザイン雑貨",
+   "name_en": "Design goods",
+   "desc_ja": "ミッドタウンや美術館のショップで、日本のデザインの食器や文房具を選べます。",
+   "desc_en": "Midtown and the museum shops sell Japanese-designed tableware and stationery."
+  }
+ ],
+ "budget": {
+  "lunch": [1200, 3500],
+  "dinner": [4000, 12000],
+  "drink": [800, 1800],
+  "cafe": [700, 1500]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "羽田空港",
+    "from_en": "Haneda Airport",
+    "min": 40,
+    "how_ja": "空港リムジンバス、または京急線と地下鉄の乗り継ぎ",
+    "how_en": "Airport limousine bus, or Keikyu Line and subway"
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "東京駅（新幹線）",
+    "from_en": "Tokyo Station (bullet train)",
+    "min": 20,
+    "how_ja": "丸ノ内線で銀座へ、日比谷線に乗り換え",
+    "how_en": "Marunouchi Line to Ginza, then Hibiya Line"
+   }
+  ],
+  "walk_ja": "六本木ヒルズ・国立新美術館・ミッドタウンは歩いて10分ほどの範囲にあります。麻布台ヒルズと東京タワーへは歩いて約15分です。",
+  "walk_en": "Roppongi Hills, the National Art Center and Midtown are within about 10 min of each other on foot; Azabudai Hills and Tokyo Tower are about 15 min away."
+ },
+ "from_here": [
+  {
+   "to_ja": "銀座",
+   "to_en": "Ginza",
+   "min": 10,
+   "how_ja": "日比谷線（乗り換えなし）",
+   "how_en": "Hibiya Line, no change",
+   "area": "ginza"
+  },
+  {
+   "to_ja": "恵比寿",
+   "to_en": "Ebisu",
+   "min": 5,
+   "how_ja": "日比谷線",
+   "how_en": "Hibiya Line",
+   "area": "ebisu"
+  },
+  {
+   "to_ja": "新宿",
+   "to_en": "Shinjuku",
+   "min": 10,
+   "how_ja": "大江戸線",
+   "how_en": "Oedo Line",
+   "area": "shinjuku"
+  }
+ ],
+ "local_take_ja": "地元の人は、美術館の帰りに麻布十番まで歩いて食事をします。夜の六本木交差点の周りは観光客と外国人の多い店が中心で、落ち着いて飲むなら西麻布や麻布十番を選びます。",
+ "local_take_en": "Locals walk down to Azabu-Juban to eat after the museums. The bars around Roppongi Crossing cater mostly to visitors; for a quieter drink they head to Nishi-Azabu or Azabu-Juban.",
+ "good_to_know_ja": [
+  "夜の交差点の周りで店に誘う客引きにはついて行かないでください。高額な請求の被害が報告されています",
+  "美術館は休館日がそれぞれ違います（国立新美術館は火曜休み）"
+ ],
+ "good_to_know_en": [
+  "Don't follow street touts near the crossing at night — overcharging incidents are reported",
+  "Museums close on different days (the National Art Center closes on Tuesdays)"
+ ],
+ "sources": [
+  "https://nact.jp/english/information/inquiry",
+  "https://art-view.roppongihills.com/en/info/",
+  "https://www.timeout.com/tokyo/attractions/tokyo-city-view",
+  "https://www.gotokyo.org/en/spot/1742/index.html",
+  "https://www.japan-guide.com/e/e3009.html"
+ ],
+ "checked": "2026-12-29",
+ "status": "verified"
+}

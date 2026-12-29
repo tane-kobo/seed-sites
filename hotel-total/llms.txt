@@ -1,14 +1,15 @@
-# Japan Trip Total
+# Jimoto Japan
 
-> Where to stay in Japan and how much the trip really costs: room rate + local lodging/bathing tax + taxi or train between the hotel and the station, using only official figures with sources and check dates. Unverified figures are labelled and excluded from totals.
+> Where to stay and how to get around in Japan — from people who live here. Neighbourhood guides (sights, access, local tips), a hotel location check, a two-hotel cost comparison (room rate + local lodging tax + transport) and on-the-ground help cards.
 
-Data checked: lodging tax 2026-12-29, taxi fares 2026-12-29. Languages: ja, en.
+Languages: ja, en.
 
 ## Tools
-- [Compare two hotels by the real total](https://tane-kobo.github.io/seed-sites/hotel-total/en/compare.html): room × nights + lodging tax (by stay date) + bathing tax + transport, verdict first
-- [Sources](https://tane-kobo.github.io/seed-sites/hotel-total/en/sources.html)
+- [Compare two hotels](https://tane-kobo.github.io/seed-sites/hotel-total/en/compare.html): room × nights + lodging tax + bathing tax + transport
+- [Check a hotel's location](https://tane-kobo.github.io/seed-sites/hotel-total/check/)
+- [References & useful links](https://tane-kobo.github.io/seed-sites/hotel-total/en/references.html)
 
-## Machine-readable facts per area (JSON, with sources and check dates)
+## Machine-readable facts per area (JSON)
 - Pattern: https://tane-kobo.github.io/seed-sites/hotel-total/data/<area-id>.json
 
 ## Areas
@@ -50,12 +51,12 @@ Data checked: lodging tax 2026-12-29, taxi fares 2026-12-29. Languages: ja, en.
 - [Ueno (上野)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/ueno.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/ueno.json
 - [Asakusa (浅草)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/asakusa.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/asakusa.json
 - [Akihabara (秋葉原)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/akihabara.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/akihabara.json
-- [Roppongi & Akasaka (六本木・赤坂)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/roppongi.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/roppongi.json
+- [Roppongi (六本木)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/roppongi.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/roppongi.json
 - [Shinagawa (品川)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/shinagawa.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/shinagawa.json
-- [Odaiba & Toyosu (お台場・豊洲)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/odaiba.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/odaiba.json
+- [Odaiba (お台場)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/odaiba.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/odaiba.json
 - [Maihama (Tokyo Disney Resort) (舞浜（東京ディズニーリゾート）)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/maihama.html): Chiba; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/maihama.json
 - [Narita (成田)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/narita.html): Chiba; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/narita.json
-- [Yokohama & Minato Mirai (横浜・みなとみらい)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/yokohama.html): Kanagawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/yokohama.json
+- [Yokohama Station (横浜駅周辺)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/yokohama.html): Kanagawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/yokohama.json
 - [Kamakura (鎌倉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kamakura.html): Kanagawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kamakura.json
 - [Hakone (箱根)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/hakone.html): Kanagawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/hakone.json
 - [Nikko (日光)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/nikko.html): Tochigi; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/nikko.json
@@ -125,10 +126,10 @@ Data checked: lodging tax 2026-12-29, taxi fares 2026-12-29. Languages: ja, en.
 - [Kanayama (金山)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kanayama.html): Aichi; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kanayama.json
 - [Inuyama (犬山)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/inuyama.html): Aichi; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/inuyama.json
 - [Nagakute (Ghibli Park) (長久手（ジブリパーク）)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/ghibli.html): Aichi; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/ghibli.json
-- [Namba & Shinsaibashi (なんば・心斎橋)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/namba.html): Osaka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/namba.json
+- [Namba & Dotonbori (なんば・道頓堀)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/namba.html): Osaka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/namba.json
 - [Umeda & Osaka Station (梅田・大阪駅)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/umeda.html): Osaka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/umeda.json
 - [Shin-Osaka (新大阪)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/shin-osaka.html): Osaka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/shin-osaka.json
-- [Tennoji & Shinsekai (天王寺・新世界)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/tennoji.html): Osaka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/tennoji.json
+- [Tennoji & Abeno (天王寺・阿倍野)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/tennoji.html): Osaka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/tennoji.json
 - [Universal Studios Japan (ユニバーサル・スタジオ・ジャパン)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/usj.html): Osaka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/usj.json
 - [Kyoto Station (京都駅)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kyoto-station.html): Kyoto; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kyoto-station.json
 - [Kawaramachi & Gion (河原町・祇園)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/gion.html): Kyoto; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/gion.json

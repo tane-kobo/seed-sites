@@ -65,8 +65,8 @@
    "広島電鉄"
   ]
  },
- "stations_within_10min_walk": 12,
- "stations_within_20min_walk": 32,
+ "stations_within_10min_walk": 10,
+ "stations_within_20min_walk": 23,
  "same_name_stations": [],
  "sights": [
   {

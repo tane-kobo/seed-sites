@@ -1,0 +1,149 @@
+{
+ "tagline_ja": "熱田神宮に近い乗り換え駅。中部国際空港へ直通、宿代は名古屋駅より手ごろ",
+ "tagline_en": "An interchange near Atsuta Shrine with direct airport trains and lower hotel rates",
+ "intro_ja": "金山は、JR・名鉄・地下鉄が集まる名古屋の南の乗り換え駅です。中部国際空港へ名鉄で乗り換えなしで行け、名古屋駅・栄へも数分です。南へ一駅の熱田神宮は、三種の神器の一つ・草薙剣を祀る、名古屋で最も格式の高い神社です。",
+ "intro_en": "A southern Nagoya interchange where JR, Meitetsu and the subway meet, with direct trains to Chubu Centrair Airport and a few minutes to Nagoya Station and Sakae. One stop south, Atsuta Shrine — keeper of the Kusanagi sword, one of Japan's three imperial regalia — is Nagoya's most important shrine.",
+ "known_for": ["temples-shrines", "business", "dining"],
+ "feel": {
+  "price": 1,
+  "pace": "lively",
+  "night": "moderate",
+  "best_time_ja": "午前の熱田神宮",
+  "best_time_en": "Atsuta Shrine in the morning"
+ },
+ "stay_if_ja": [
+  "中部国際空港へ乗り換えなしで行きたい",
+  "名古屋駅の周りより手ごろな宿にしたい"
+ ],
+ "stay_if_en": [
+  "A direct train to Chubu Centrair Airport",
+  "Hotels cheaper than around Nagoya Station"
+ ],
+ "skip_if_ja": [
+  "新幹線に乗る日が多い：名古屋駅へ乗り換えが必要です",
+  "宿の周りで観光や買い物を楽しみたい：駅の周りはビジネス街です"
+ ],
+ "skip_if_en": [
+  "Frequent shinkansen days: Nagoya Station needs a change of train",
+  "Sightseeing and shopping on the doorstep: the station area is mainly offices"
+ ],
+ "highlights": [
+  {
+   "id": "atsuta",
+   "name_ja": "熱田神宮",
+   "name_en": "Atsuta Shrine",
+   "type": "culture",
+   "desc_ja": "三種の神器の一つ・草薙剣を祀ると伝わる、1900年以上の歴史を持つ神社です。大きなクスノキの森に包まれた境内を、白い砂利の参道に沿って歩きます。",
+   "desc_en": "A shrine with over 1,900 years of history, said to enshrine the Kusanagi sword, one of Japan's three imperial regalia. Gravel paths lead through a forest of huge camphor trees.",
+   "mins": 60,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": ["kids_ok", "stroller_ok"],
+   "access_ja": "名鉄の神宮前駅から歩いて約3分。地下鉄の神宮西駅・JR熱田駅からも近い",
+   "access_en": "About 3 min on foot from Meitetsu Jingu-mae; Jingu-nishi (subway) and JR Atsuta are also close",
+   "commons_query": "Atsuta Shrine Nagoya",
+   "wikipedia_en": "Atsuta Shrine",
+   "lat": 35.127,
+   "lon": 136.9087,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "shirotori",
+   "name_ja": "白鳥庭園",
+   "name_en": "Shirotori Garden",
+   "type": "nature",
+   "desc_ja": "熱田神宮の西にある、池と流れを中心にした回遊式の日本庭園です。茶室で抹茶をいただけます。",
+   "desc_en": "A Japanese stroll garden built around ponds and streams, west of Atsuta Shrine, with a teahouse serving matcha.",
+   "mins": 60,
+   "book": "no",
+   "tags": ["kids_ok"],
+   "commons_query": "Shirotori Garden Nagoya",
+   "wikipedia_en": "Shirotori Garden",
+   "lat": 35.1307,
+   "lon": 136.902,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [0, 1],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "ひつまぶし",
+   "name_en": "Hitsumabushi",
+   "desc_ja": "熱田神宮の周りには、ひつまぶしの老舗があります。昼は行列ができます。",
+   "desc_en": "Long-established hitsumabushi (grilled eel on rice) restaurants are near Atsuta Shrine; expect lunchtime queues.",
+   "price_ja": "4,000〜6,000円程度",
+   "price_en": "About ¥4,000–6,000"
+  },
+  {
+   "id": "e2",
+   "kind": "eat",
+   "name_ja": "きしめん",
+   "name_en": "Kishimen",
+   "desc_ja": "熱田神宮の境内にも、平たいうどん・きしめんの店があります。",
+   "desc_en": "There's even a kishimen (flat udon) stand inside the Atsuta Shrine grounds."
+  },
+  {
+   "id": "e3",
+   "kind": "eat",
+   "name_ja": "駅前の居酒屋",
+   "name_en": "Station-side izakaya",
+   "desc_ja": "金山駅の周りに、手羽先や味噌串カツを出す手ごろな居酒屋が多くあります。",
+   "desc_en": "Plenty of affordable izakaya around Kanayama Station serve chicken wings and miso kushikatsu.",
+   "price_ja": "1人 2,000〜4,000円程度",
+   "price_en": "About ¥2,000–4,000 per person"
+  }
+ ],
+ "budget": {
+  "lunch": [900, 2000],
+  "dinner": [2000, 5000],
+  "drink": [400, 800],
+  "cafe": [450, 900]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "中部国際空港（セントレア）",
+    "from_en": "Chubu Centrair Airport",
+    "min": 25,
+    "how_ja": "名鉄 特急ミュースカイ・特急（乗り換えなし）",
+    "how_en": "Meitetsu μSKY or limited express, no change"
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "名古屋駅（新幹線）",
+    "from_en": "Nagoya Station (bullet train)",
+    "min": 5,
+    "how_ja": "JR東海道線・中央線または名鉄",
+    "how_en": "JR Tokaido or Chuo Line, or Meitetsu"
+   }
+  ],
+  "walk_ja": "熱田神宮へは名鉄で神宮前駅まで1駅、金山から歩くと約20分です。",
+  "walk_en": "Atsuta Shrine is one stop on Meitetsu to Jingu-mae, or about 20 min on foot from Kanayama."
+ },
+ "from_here": [
+  {"to_ja": "名古屋駅", "to_en": "Nagoya Station", "min": 5, "how_ja": "JR・名鉄", "how_en": "JR or Meitetsu", "area": "nagoya"},
+  {"to_ja": "栄", "to_en": "Sakae", "min": 10, "how_ja": "地下鉄名城線", "how_en": "Meijo Line", "area": "sakae"},
+  {"to_ja": "熱田神宮", "to_en": "Atsuta Shrine", "min": 3, "how_ja": "名鉄で神宮前（1駅）", "how_en": "Meitetsu to Jingu-mae, one stop"}
+ ],
+ "local_take_ja": "地元の人は、初詣や節目のお参りに熱田神宮へ行きます。金山駅は仕事帰りに飲む人の多い駅で、駅前の居酒屋は夕方から混みます。",
+ "local_take_en": "Locals visit Atsuta Shrine for New Year and life milestones. Kanayama is an after-work drinking spot, and its izakaya fill up from early evening.",
+ "good_to_know_ja": [
+  "熱田神宮の最寄りは、名鉄の「神宮前」駅と地下鉄の「神宮西」駅です。金山駅からは少し離れています",
+  "正月三が日の熱田神宮は、初詣の人で非常に混みます"
+ ],
+ "good_to_know_en": [
+  "Atsuta Shrine's nearest stations are Meitetsu Jingu-mae and subway Jingu-nishi, not Kanayama itself",
+  "Atsuta Shrine is extremely crowded over the first three days of the New Year"
+ ],
+ "sources": [
+  "https://aichinow.pref.aichi.jp/vi/amazing/column/15/index.html",
+  "https://www.gltjp.com/en/summary/area/nagoya/"
+ ],
+ "checked": "2026-12-29",
+ "status": "draft"
+}

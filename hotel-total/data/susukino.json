@@ -103,8 +103,8 @@
    "札幌市"
   ]
  },
- "stations_within_10min_walk": 10,
- "stations_within_20min_walk": 20,
+ "stations_within_10min_walk": 8,
+ "stations_within_20min_walk": 15,
  "same_name_stations": [],
  "sights": [
   {

@@ -1,0 +1,327 @@
+{
+ "_about": "荷物を預ける・送る方法（全国の方法・主な駅の有人の預かり所・エリアから駅への対応）。scripts/build_trip.py → trip_luggage.py が area/*.html の「アクセス」と luggage.html に出す。verified: true のものだけ画面に出す。料金・時間は変わるので、各項目に出典(sources)と確認日(checked)を付け、90日ごとに確かめ直す（scripts/trip_upkeep.py が一覧にする）。公式サイトはこの環境から開けないものが多く、2026-12-29 の確認は検索結果に出た公式ページの記載による。",
+ "updated": "2026-12-29",
+ "options": [
+  {
+   "id": "lockers",
+   "kind": "locker",
+   "title": {"ja": "コインロッカー", "en": "Coin lockers"},
+   "body": {"ja": "駅の改札の内外にあります。大きな駅ほど数とサイズが多い一方、早い時間に埋まります。", "en": "Found inside and outside station ticket gates. Large stations have the most lockers and sizes, and they fill up quickly."},
+   "facts": [
+    {"ja": "料金の目安（1日）：小 ¥400〜500／中 ¥500〜600／大 ¥700〜800／特大 ¥800〜", "en": "Typical daily rates: small ¥400–500 / medium ¥500–600 / large ¥700–800 / extra large from ¥800"},
+    {"ja": "交通系ICカード（Suica・PASMO など）で払えるロッカーが多く、カードがそのまま鍵になります。硬貨だけのロッカーもあるため、100円玉を用意すると安心です。", "en": "Many lockers accept transport IC cards (Suica, PASMO, etc.), and the card becomes your key. Some take 100-yen coins only, so carry a few."},
+    {"ja": "連続で使えるのは3日までのものが多く、深夜の決まった時刻を過ぎると1日分が加算されます。", "en": "Many allow up to 3 days in a row; another day's fee is added after a set time overnight."},
+    {"ja": "大きな駅のロッカーは早く埋まります。スーツケースは有人の預かり所や予約サービスも検討してください。", "en": "Lockers at major stations fill quickly. For a suitcase, consider a staffed counter or a booking service."}
+   ],
+   "sources": ["https://www.gotokyo.org/en/plan/luggage-storage/index.html", "https://www.jreast.co.jp/en/multi/welcomesuica/welcomesuica.html", "https://media.jreast.co.jp/articles/65"],
+   "checked": "2026-12-29",
+   "verified": true
+  },
+  {
+   "id": "lockers_morning",
+   "kind": "tip",
+   "title": {"ja": "大きな駅のロッカーは午前10〜11時ごろに埋まる", "en": "Big-station lockers fill by 10–11am"},
+   "body": {"ja": "", "en": ""},
+   "facts": [],
+   "sources": [],
+   "checked": "2026-12-29",
+   "verified": false,
+   "note": "時刻を示す公式・統計の出典が見つからない。確かめられるまで出さない（画面では「早い時間に埋まる」とだけ書く。出典 gotokyo.org）"
+  },
+  {
+   "id": "counters",
+   "kind": "counter",
+   "title": {"ja": "有人の手荷物預かり所", "en": "Staffed baggage counters"},
+   "body": {"ja": "主な駅には、係員が荷物を預かる窓口があります。ロッカーに入らない大きな荷物や、ロッカーが満杯のときに使えます。料金は1個ごと。多くは当日中の受け取りで、閉まる時刻があります。", "en": "Major stations have counters where staff keep your bags — useful when lockers are full or your bag is too big. Priced per item; most are same-day only and close in the evening."},
+   "facts": [],
+   "sources": ["https://www.gransta.jp/news/info/cloakservice/", "https://osaka-info.jp/en/handsfreetravel-osaka/sightseeing-from-shin-osaka-station/"],
+   "checked": "2026-12-29",
+   "verified": true
+  },
+  {
+   "id": "ecbo",
+   "kind": "app",
+   "title": {"ja": "ecbo cloak（エクボクローク）", "en": "ecbo cloak"},
+   "body": {"ja": "カフェや店、駅の窓口などの空きスペースに荷物を預ける予約サービス（日本の会社）。事前に予約するので、ロッカーが満杯でも預けられます。", "en": "A Japanese booking service for storing bags at shops, cafés and station counters. Book ahead and you have a space even when lockers are full."},
+   "facts": [
+    {"ja": "料金の目安（1日）：バッグ ¥500〜／スーツケース ¥800〜（店により異なる）", "en": "From ¥500/day for a bag and ¥800/day for a suitcase (varies by location)"},
+    {"ja": "東京・大阪・京都・福岡・名古屋・札幌など全国", "en": "Nationwide, including Tokyo, Osaka, Kyoto, Fukuoka, Nagoya and Sapporo"}
+   ],
+   "links": [{"label": {"ja": "ecbo cloak で探す", "en": "Find space on ecbo cloak"}, "url": "https://cloak.ecbo.io/en", "url_ja": "https://cloak.ecbo.io/ja", "key": "ecbo-cloak"}],
+   "sources": ["https://cloak.ecbo.io/en", "https://cloak.ecbo.io/en/jpn/city/tokyo/1"],
+   "checked": "2026-12-29",
+   "verified": true
+  },
+  {
+   "id": "bounce",
+   "kind": "app",
+   "title": {"ja": "Bounce（バウンス）", "en": "Bounce"},
+   "body": {"ja": "店やコンビニなどに荷物を預ける予約サービス。東京・大阪・京都・福岡で利用できます。", "en": "Book storage at partner shops and convenience stores. Available in Tokyo, Osaka, Kyoto and Fukuoka."},
+   "facts": [],
+   "links": [{"label": {"ja": "Bounce で探す", "en": "Find space on Bounce"}, "url": "https://bounce.com/", "key": "bounce"}],
+   "sources": ["https://www.travelvoice.jp/english/luggage-storage-service-bounce-launched-its-service-at-convenience-stores-in-tokyo", "https://bounce.com/luggage-storage/osaka"],
+   "checked": "2026-12-29",
+   "verified": true
+  },
+  {
+   "id": "delivery",
+   "kind": "delivery",
+   "title": {"ja": "荷物を宿・空港へ送る", "en": "Send bags to your hotel or the airport"},
+   "body": {"ja": "宅配便（ヤマト運輸など）で、スーツケースを次の宿や空港へ送れます。身軽に移動でき、新幹線の大きな荷物の予約も不要になります。", "en": "Courier services such as Yamato Transport carry your suitcase to your next hotel or the airport, so you travel light and skip the Shinkansen oversized-baggage booking."},
+   "facts": [
+    {"ja": "宿へ：多くは翌日以降に届きます。当日配送は受付の窓口と締切時刻が限られます（締切は窓口ごとに異なる）。", "en": "To a hotel: usually next day or later. Same-day delivery is offered only at some counters, with a morning or midday cut-off that varies by counter."},
+    {"ja": "空港へ：出発の2日前（地域により3日前）までに送ります。荷物は出発の前日までに空港の窓口に届き、その空港から出る便があることが条件です。", "en": "To the airport: send it at least 2 days before your flight (3 in some areas). It must reach the airport counter the day before, and you need a flight leaving that airport."},
+    {"ja": "目安：東京駅から京都へスーツケース1個 約¥3,160〜（翌日着）。成田・羽田・関西空港の窓口では、別に取扱料 ¥660 がかかります。", "en": "Example: one suitcase from Tokyo Station to Kyoto from about ¥3,160 (next day). Narita, Haneda and Kansai airport counters add a ¥660 handling fee."},
+    {"ja": "宿へ送るときは、届いた荷物を受け取れるか宿に確かめてください（無人の宿・民泊・コンビニへの当日配送は不可）。", "en": "Check that your hotel accepts deliveries. Same-day delivery does not go to unstaffed hotels, Airbnb-type rentals or convenience stores."}
+   ],
+   "links": [{"label": {"ja": "ヤマト運輸（旅行者向け）", "en": "Yamato Transport for travellers"}, "url": "https://www.kuronekoyamato.co.jp/en/tourist/", "key": "yamato-tourist"},
+             {"label": {"ja": "当日配送の窓口一覧", "en": "Same-day delivery counters"}, "url": "https://www.kuronekoyamato.co.jp/ytc/en/send/services/baggage-branch-list/", "key": "yamato-sameday"}],
+   "sources": ["https://www.kuronekoyamato.co.jp/ytc/en/send/services/same-day-delivery/", "https://www.kuronekoyamato.co.jp/ytc/en/send/services/airport/", "https://faq-en.kuronekoyamato.co.jp/app/answers/detail/a_id/2907/", "https://faq-en.kuronekoyamato.co.jp/app/answers/detail/a_id/3322/", "https://www.kuronekoyamato.co.jp/ytc/promotion/haneda_sameday_delivery/en/index.html"],
+   "checked": "2026-12-29",
+   "verified": true
+  },
+  {
+   "id": "airport_sameday",
+   "kind": "delivery",
+   "title": {"ja": "空港から宿へ、着いたその日に", "en": "Airport to hotel on arrival day"},
+   "body": {"ja": "到着した空港の宅配カウンターで預けると、その日のうちに宿へ届けてもらえる場合があります。", "en": "Drop your suitcase at the courier counter on arrival and it can reach your hotel the same day."},
+   "facts": [
+    {"ja": "成田空港 → 東京都内の宿：午前10時30分まで（第3ターミナルは9時50分まで）に預ける（ヤマト運輸）", "en": "Narita → Tokyo hotels: drop off by 10:30 (Terminal 3: 9:50) with Yamato Transport"},
+    {"ja": "関西空港：ヤマト運輸のカウンターは第1ターミナル北4階（6:30〜22:30）。第2ターミナルにはありません。", "en": "Kansai Airport: Yamato counter at Terminal 1 North, 4F (6:30–22:30). There is no counter in Terminal 2."},
+    {"ja": "羽田空港：第3ターミナル2階到着ロビーにカウンター。当日配送の締切と料金は窓口で確かめてください。", "en": "Haneda: counter in the Terminal 3 arrivals lobby (2F). Confirm the same-day cut-off and fee at the counter."}
+   ],
+   "sources": ["https://faq-en.kuronekoyamato.co.jp/app/answers/detail/a_id/7984/", "https://www.kansai-airport.or.jp/en/service/delivery/delivery-service", "https://www.kuronekoyamato.co.jp/ytc/promotion/haneda_sameday_delivery/en/index.html"],
+   "checked": "2026-12-29",
+   "verified": true,
+   "note": "羽田の当日配送の締切（18:30と書かれたページ）と料金（¥4,490／¥5,780）はページにより食い違うため出さない"
+  },
+  {
+   "id": "handsfree_mark",
+   "kind": "mark",
+   "title": {"ja": "「手ぶら観光」のマーク", "en": "The “Hands-Free Travel” mark"},
+   "body": {"ja": "空港・駅・ホテル・百貨店などで、荷物の預かり（左の印）や配送（右の印）を行う窓口に付いている国のマークです。必要なサービスの印があるか確かめてください。", "en": "A national mark shown at airports, stations, hotels and department stores that store bags (Storage) or deliver them (Delivery). Check the counter shows the service you need."},
+   "facts": [
+    {"ja": "受け付ける荷物の目安：3辺の合計160cm・25〜30kgまで。貴重品・壊れ物・生もの・液体・危険物は不可。", "en": "Typical limits: up to 160 cm total and 25–30 kg. No valuables, fragile items, perishables, liquids or hazardous goods."}
+   ],
+   "links": [{"label": {"ja": "日本政府観光局（荷物の預け方）", "en": "JNTO: luggage and storage"}, "url": "https://www.japan.travel/en/plan/getting-around/luggage-storage/", "key": "jnto-luggage"}],
+   "sources": ["https://www.japan.travel/en/plan/getting-around/luggage-storage/", "https://japan-magazine.jnto.go.jp/en/1508_handsfreetravel.html"],
+   "checked": "2026-12-29",
+   "verified": true
+  },
+  {
+   "id": "shinkansen_oversize",
+   "kind": "rule",
+   "title": {"ja": "新幹線の大きな荷物（東海道・山陽・九州新幹線）", "en": "Large bags on the Shinkansen (Tokaido, Sanyo, Kyushu)"},
+   "body": {"ja": "3辺の合計が160cmを超え250cm以内の荷物は「特大荷物」。「特大荷物スペースつき座席」の予約が必要です（追加料金なし、数に限り）。予約せずに持ち込むと手数料 ¥1,000 がかかります。", "en": "Bags with total dimensions over 160 cm and up to 250 cm count as oversized. You must reserve a “seat with oversized baggage area” (no extra charge, limited number). Bringing one without a reservation costs ¥1,000."},
+   "facts": [
+    {"ja": "160cm以下：座席の上の棚へ。250cm超：車内に持ち込めません。", "en": "160 cm or less: overhead rack. Over 250 cm: not allowed on board."},
+    {"ja": "スポーツ用品・楽器・ベビーカー・車いすなどは対象外（予約不要）。", "en": "Sports gear, musical instruments, strollers and wheelchairs are exempt."},
+    {"ja": "予約はネット・券売機・窓口で。JR九州レールパスのネット予約では選べないため、駅の窓口で。", "en": "Book online, at ticket machines or at a ticket office. The JR Kyushu Rail Pass online booking cannot select these seats — use a station ticket office."},
+    {"ja": "東北・北陸など他の新幹線は、各社の案内を確かめてください。", "en": "For other lines (Tohoku, Hokuriku, etc.), check the operator's rules."}
+   ],
+   "links": [{"label": {"ja": "JR東海（スマートEX）の案内", "en": "JR Central (smartEX) rules"}, "url": "https://smart-ex.jp/en/entraining/oversized-baggage/", "key": "shinkansen-oversize"},
+             {"label": {"ja": "JR東日本の大きな荷物の案内", "en": "JR East oversized luggage guide"}, "url": "https://www.jreast.co.jp/en/multi/luggage-area/", "key": "jreast-oversize"}],
+   "sources": ["https://smart-ex.jp/en/entraining/oversized-baggage/", "https://japanrailpass.net/assets/pdf/oversized_baggage_EN_230317.pdf", "https://www.jrkyushu.co.jp/english/guide/oversized_baggage.html"],
+   "checked": "2026-12-29",
+   "verified": true
+  },
+  {
+   "id": "hotel_hold",
+   "kind": "advice",
+   "title": {"ja": "宿に預ける", "en": "Leave bags at your hotel"},
+   "body": {"ja": "チェックイン前やチェックアウト後に荷物を預かってもらえるか、宿のフロントに聞いてください。宿から次の宿・空港へ送る手配ができることもあります。", "en": "Ask the front desk whether they can keep your bags before check-in or after check-out. Many can also arrange delivery to your next hotel or the airport."},
+   "facts": [],
+   "sources": ["https://www.japan.travel/en/sg/guide/travel-around-japan-luggage-free/"],
+   "checked": "2026-12-29",
+   "verified": true,
+   "note": "事実（料金・可否）は書かない。宿に確かめるよう促す言い方だけ"
+  }
+ ],
+ "stations": {
+  "tokyo": {
+   "name": {"ja": "東京駅", "en": "Tokyo Station"},
+   "counters": [
+    {"name": {"ja": "グランスタ 手荷物一時預かり所", "en": "GRANSTA baggage storage"},
+     "where": {"ja": "改札内 地下1階（グランスタ東京）", "en": "Inside the gates, B1 (GRANSTA Tokyo)"},
+     "hours": "8:30–21:00",
+     "price": {"ja": "1個 ¥500（100cmまで）／¥1,000（200cmまで）／¥2,000（200cm超）。当日の受付は20:30まで", "en": "Per item: ¥500 (up to 100 cm) / ¥1,000 (up to 200 cm) / ¥2,000 (over 200 cm). Drop-off until 20:30"},
+     "oversize": {"ja": "3辺の合計250cm未満・30kg未満まで", "en": "Under 250 cm total and 30 kg"},
+     "sources": ["https://www.gransta.jp/news/info/cloakservice/"], "checked": "2026-12-29", "verified": true,
+     "note": "出典のお知らせは約1年半前の掲載。料金改定を90日ごとに確かめる"},
+    {"name": {"ja": "JR東日本 訪日旅行センター（東京駅）", "en": "JR EAST Travel Service Center (Tokyo)"},
+     "where": {"ja": "丸の内北口改札を出てすぐ（1階）", "en": "Just outside the Marunouchi North Exit gate, 1F"},
+     "hours": "8:30–19:00",
+     "price": {"ja": "当日中の一時預かり（料金は窓口で）", "en": "Same-day storage (ask for the fee)"},
+     "sources": ["https://www.jreast.co.jp/en/multi/customer_support/service_center_tokyo.html"], "checked": "2026-12-29", "verified": true},
+    {"name": {"ja": "新幹線宅配・手荷物預かり所", "en": "Shinkansen Parcel Service & Baggage Storage"},
+     "where": {"ja": "八重洲南口改札の外", "en": "Outside the Yaesu South Gate"},
+     "hours": "5:30–23:00",
+     "price": {"ja": "料金は窓口で", "en": "Ask for the fee"},
+     "sources": ["http://www.tokyostationcity.com/en/information/"], "checked": "2026-12-29", "verified": true}
+   ],
+   "lockers": [],
+   "apps": {"ja": "ecbo cloak・Bounce の預け先が駅の周りに多数", "en": "Many ecbo cloak and Bounce locations around the station"},
+   "sources": ["https://cloak.ecbo.io/en/jpn/city/tokyo/1"], "checked": "2026-12-29", "verified": true
+  },
+  "shinjuku": {
+   "name": {"ja": "新宿駅", "en": "Shinjuku Station"},
+   "counters": [
+    {"name": {"ja": "小田急 旅行センター 新宿西口", "en": "Odakyu Sightseeing Service Center, Shinjuku West"},
+     "where": {"ja": "小田急線 新宿駅 西口", "en": "Odakyu Shinjuku Station, West Exit"},
+     "hours": "8:00–16:00",
+     "price": {"ja": "受け取りは19:00まで。最長3日（超過は追加料金）。料金は窓口で", "en": "Pick up by 19:00. Up to 3 days (extra fee per day). Ask for the fee"},
+     "oversize": {"ja": "3辺の合計160cm・25kgまで", "en": "Up to 160 cm total and 25 kg"},
+     "sources": ["https://www.odakyu.jp/english/support/baggage/"], "checked": "2026-12-29", "verified": true},
+    {"name": {"ja": "小田急 旅行センター 新宿南口", "en": "Odakyu Sightseeing Service Center, Shinjuku South"},
+     "where": {"ja": "小田急線 新宿駅 南口", "en": "Odakyu Shinjuku Station, South Exit"},
+     "hours": "8:00–18:30",
+     "price": {"ja": "受け取りは19:00まで。最長3日（超過は追加料金）。料金は窓口で", "en": "Pick up by 19:00. Up to 3 days (extra fee per day). Ask for the fee"},
+     "oversize": {"ja": "3辺の合計160cm・25kgまで", "en": "Up to 160 cm total and 25 kg"},
+     "sources": ["https://www.odakyu.jp/english/support/baggage/"], "checked": "2026-12-29", "verified": true}
+   ],
+   "lockers": [],
+   "apps": {"ja": "ecbo cloak・Bounce の預け先が駅の周りに多数", "en": "Many ecbo cloak and Bounce locations around the station"},
+   "sources": ["https://bounce.com/a/tokyo"], "checked": "2026-12-29", "verified": true
+  },
+  "kyoto": {
+   "name": {"ja": "京都駅", "en": "Kyoto Station"},
+   "counters": [
+    {"name": {"ja": "臨時手荷物預かり所（春・秋の観光シーズン）", "en": "Seasonal luggage counter (spring and autumn peaks)"},
+     "where": {"ja": "京都駅の周辺（時期ごとに京都市が発表）", "en": "At Kyoto Station (announced by the city each season)"},
+     "hours": "9:00–20:00",
+     "price": {"ja": "1個 ¥800〜1,000程度（ecbo cloak で予約すると安め。時期によって変わります）。市内の宿への配送も", "en": "About ¥800–1,000 per item (cheaper booked on ecbo cloak; varies by season). Delivery to city hotels also offered"}, "price_seen": "2024年春の例（ecbo cloak 予約 ¥800／当日 ¥1,000）",
+     "sources": ["https://hands-free.kyoto.travel/news/22?lang=en", "https://www.city.kyoto.lg.jp/sankan/cmsfiles/contents/0000333/333524/koho.pdf"], "checked": "2026-12-29", "verified": true,
+     "note": "開設期間・料金は毎シーズン変わる。2026年秋の料金は未確認"},
+    {"name": {"ja": "クロスト京都", "en": "Crosta Kyoto"},
+     "where": {"ja": "JR京都駅 地下中央口", "en": "JR Kyoto Station, underground Central Exit"},
+     "hours": "8:00–20:00",
+     "price": {"ja": "1日 ¥800（2018年の発表）", "en": "¥800/day (2018 notice)"},
+     "sources": ["https://www.westjr.co.jp/global/en/pdf/press_20180312.pdf"], "checked": "2026-12-29", "verified": false,
+     "note": "2018年の発表しか見つからない。今の時間・料金を確かめてから出す"}
+   ],
+   "lockers": [],
+   "apps": {"ja": "ecbo cloak の預け先が駅の周りに多数", "en": "Many ecbo cloak locations around the station"},
+   "sources": ["https://hands-free.kyoto.travel/news/22?lang=en"], "checked": "2026-12-29", "verified": true
+  },
+  "shin-osaka": {
+   "name": {"ja": "新大阪駅", "en": "Shin-Osaka Station"},
+   "counters": [
+    {"name": {"ja": "クロスト新大阪", "en": "Crosta Shin-Osaka"},
+     "where": {"ja": "JR新大阪駅 1階 中央口", "en": "JR Shin-Osaka Station, 1F Central Exit"},
+     "hours": "9:00–20:00",
+     "price": {"ja": "1個 ¥1,000。市内の宿への当日配送 1個 ¥2,000", "en": "¥1,000 per item. Same-day delivery to city hotels ¥2,000 per item"},
+     "sources": ["https://osaka-info.jp/en/handsfreetravel-osaka/sightseeing-from-shin-osaka-station/", "https://www.westjr.co.jp/global/en/pdf/press_20180312.pdf"], "checked": "2026-12-29", "verified": true},
+    {"name": {"ja": "新大阪ラゲッジステーション", "en": "Shin-Osaka Luggage Station"},
+     "where": {"ja": "新大阪駅 2階", "en": "Shin-Osaka Station, 2F"},
+     "hours": "7:00–22:00",
+     "price": {"ja": "料金は窓口で", "en": "Ask for the fee"},
+     "sources": ["https://en.osaka-info.jp/special/universal/tourism/luggagestation/"], "checked": "2026-12-29", "verified": true}
+   ],
+   "lockers": [],
+   "apps": {"ja": "ecbo cloak・Bounce の預け先あり", "en": "ecbo cloak and Bounce locations nearby"},
+   "sources": ["https://osaka-info.jp/en/handsfreetravel-osaka/sightseeing-from-shin-osaka-station/"], "checked": "2026-12-29", "verified": true
+  },
+  "osaka": {
+   "name": {"ja": "大阪駅（梅田）", "en": "Osaka Station (Umeda)"},
+   "counters": [
+    {"name": {"ja": "クロスト大阪", "en": "Crosta Osaka"},
+     "where": {"ja": "JR大阪駅", "en": "JR Osaka Station"},
+     "hours": "9:00–20:00",
+     "price": {"ja": "1個 ¥1,000。市内の宿への当日配送 1個 ¥2,000", "en": "¥1,000 per item. Same-day delivery to city hotels ¥2,000 per item"},
+     "sources": ["https://osaka-info.jp/en/handsfreetravel-osaka/sightseeing-from-osaka-station/"], "checked": "2026-12-29", "verified": true,
+     "note": "駅の中の場所（階・改札）が出典にない"}
+   ],
+   "lockers": [],
+   "apps": {"ja": "ecbo cloak・Bounce の預け先が駅の周りに多数", "en": "Many ecbo cloak and Bounce locations around the station"},
+   "sources": ["https://bounce.com/luggage-storage/osaka"], "checked": "2026-12-29", "verified": true
+  },
+  "hakata": {
+   "name": {"ja": "博多駅", "en": "Hakata Station"},
+   "counters": [
+    {"name": {"ja": "博多駅 手荷物預かり所", "en": "Hakata Station baggage storage"},
+     "where": {"ja": "1階コンコース 中央改札の前", "en": "1F concourse, in front of the Central Ticket Gate"},
+     "hours": "10:30–18:30",
+     "price": {"ja": "1月1日は休み。閉まった後の受け取りは翌日（延長 1個1日 ¥1,000）。料金は窓口で", "en": "Closed 1 January. Collect next day if late (extension ¥1,000 per item per day). Ask for the fee"},
+     "sources": ["https://www.jrkyushu.co.jp/train/nimotsu/personal/baggage-storage-service-information-en.pdf"], "checked": "2026-12-29", "verified": true}
+   ],
+   "lockers": [],
+   "apps": {"ja": "ecbo cloak・Bounce の預け先あり", "en": "ecbo cloak and Bounce locations nearby"},
+   "sources": ["https://cloak.ecbo.io/en"], "checked": "2026-12-29", "verified": true
+  },
+  "hakone-yumoto": {
+   "name": {"ja": "箱根湯本駅", "en": "Hakone-Yumoto Station"},
+   "counters": [
+    {"name": {"ja": "箱根の宿への手荷物配送（小田急）", "en": "Odakyu luggage delivery to Hakone hotels"},
+     "where": {"ja": "箱根湯本駅の窓口", "en": "Counter at Hakone-Yumoto Station"},
+     "hours": "12:00",
+     "hours_label": "cutoff",
+     "price": {"ja": "12時までに預けると当日中に宿へ。片道1個 ¥1,500（140cm・15kgまで）／¥2,500（200cm・30kgまで）", "en": "Drop off by 12:00 for same-day delivery to your hotel. One way ¥1,500 (up to 140 cm, 15 kg) / ¥2,500 (up to 200 cm, 30 kg)"},
+     "sources": ["https://www.odakyu.jp/english/support/baggage/"], "checked": "2026-12-29", "verified": true}
+   ],
+   "lockers": [],
+   "apps": null,
+   "sources": ["https://www.odakyu.jp/english/support/baggage/"], "checked": "2026-12-29", "verified": true
+  },
+  "narita": {
+   "name": {"ja": "成田空港", "en": "Narita Airport"},
+   "counters": [
+    {"name": {"ja": "ヤマト運輸 空港カウンター（当日配送）", "en": "Yamato Transport airport counter (same-day)"},
+     "where": {"ja": "空港の宅配カウンター", "en": "Airport courier counter"},
+     "hours": "10:30",
+     "hours_label": "cutoff",
+     "price": {"ja": "10時30分まで（第3ターミナルは9時50分）に預けると東京都内の宿へ当日配送", "en": "Drop off by 10:30 (Terminal 3: 9:50) for same-day delivery to Tokyo hotels"},
+     "sources": ["https://faq-en.kuronekoyamato.co.jp/app/answers/detail/a_id/7984/"], "checked": "2026-12-29", "verified": true}
+   ],
+   "lockers": [], "apps": null,
+   "sources": ["https://faq-en.kuronekoyamato.co.jp/app/answers/detail/a_id/7984/"], "checked": "2026-12-29", "verified": true
+  },
+  "haneda": {
+   "name": {"ja": "羽田空港", "en": "Haneda Airport"},
+   "counters": [
+    {"name": {"ja": "ヤマト運輸 第3ターミナル", "en": "Yamato Transport, Terminal 3"},
+     "where": {"ja": "第3ターミナル 2階 到着ロビー", "en": "Terminal 3, 2F arrivals lobby"},
+     "hours": "5:00–23:00",
+     "price": {"ja": "宿への当日配送あり。締切と料金は窓口で", "en": "Same-day delivery to hotels available. Ask for the cut-off and fee"},
+     "sources": ["https://www.kuronekoyamato.co.jp/ytc/promotion/haneda_sameday_delivery/en/index.html"], "checked": "2026-12-29", "verified": true}
+   ],
+   "lockers": [], "apps": null,
+   "sources": ["https://tokyo-haneda.com/en/service/facilities/baggage_checkroom.html"], "checked": "2026-12-29", "verified": true
+  },
+  "kix": {
+   "name": {"ja": "関西空港", "en": "Kansai Airport"},
+   "counters": [
+    {"name": {"ja": "ヤマト運輸", "en": "Yamato Transport"},
+     "where": {"ja": "第1ターミナル 北4階（第2ターミナルにはなし）", "en": "Terminal 1 North, 4F (none in Terminal 2)"},
+     "hours": "6:30–22:30",
+     "price": {"ja": "宿への当日配送あり。締切と料金は窓口で", "en": "Same-day delivery to hotels available. Ask for the cut-off and fee"},
+     "sources": ["https://www.kansai-airport.or.jp/en/service/delivery/delivery-service"], "checked": "2026-12-29", "verified": true}
+   ],
+   "lockers": [], "apps": null,
+   "sources": ["https://www.kansai-airport.or.jp/en/service/delivery/delivery-service"], "checked": "2026-12-29", "verified": true
+  }
+ },
+ "areas": {
+  "tokyo-station": {"station": "tokyo", "role": "base"},
+  "nihonbashi": {"station": "tokyo", "role": "terminal"},
+  "ginza": {"station": "tokyo", "role": "terminal"},
+  "shinjuku": {"station": "shinjuku", "role": "base"},
+  "hakone": {"station": "hakone-yumoto", "role": "base"},
+  "kyoto-station": {"station": "kyoto", "role": "base"},
+  "karasuma": {"station": "kyoto", "role": "terminal"},
+  "gion": {"station": "kyoto", "role": "terminal"},
+  "higashiyama": {"station": "kyoto", "role": "terminal"},
+  "nijo": {"station": "kyoto", "role": "terminal"},
+  "arashiyama": {"station": "kyoto", "role": "terminal"},
+  "shin-osaka": {"station": "shin-osaka", "role": "base"},
+  "umeda": {"station": "osaka", "role": "base"},
+  "yodoyabashi": {"station": "osaka", "role": "terminal"},
+  "namba": {"station": "shin-osaka", "role": "terminal"},
+  "shinsaibashi": {"station": "shin-osaka", "role": "terminal"},
+  "tennoji": {"station": "shin-osaka", "role": "terminal"},
+  "hakata": {"station": "hakata", "role": "base"},
+  "tenjin": {"station": "hakata", "role": "terminal"},
+  "narita": {"station": "narita", "role": "base"},
+  "haneda": {"station": "haneda", "role": "base"},
+  "kix": {"station": "kix", "role": "base"}
+ }
+}

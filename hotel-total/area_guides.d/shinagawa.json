@@ -1,0 +1,191 @@
+{
+ "tagline_ja": "新幹線と羽田空港に近い南の玄関口。四十七士の泉岳寺と水族館",
+ "tagline_en": "Tokyo's southern gateway for bullet trains and Haneda, with the 47 Ronin's temple",
+ "intro_ja": "品川は、東海道新幹線の全列車が止まり、羽田空港へ京急線で約15分の、移動に便利なターミナルです。駅の周りは大きなホテルとオフィスビルが中心で、ホテルの中の水族館や、赤穂浪士（四十七士）の墓がある泉岳寺に歩いて行けます。",
+ "intro_en": "Shinagawa is a transport hub: every Tokaido Shinkansen train stops here, and Haneda Airport is about 15 min away on the Keikyu Line. Big hotels and office towers surround the station, with an aquarium inside a hotel and Sengaku-ji, burial place of the 47 Ronin, within walking distance.",
+ "known_for": ["business", "history", "family"],
+ "feel": {
+  "price": 2,
+  "pace": "lively",
+  "night": "quiet",
+  "best_time_ja": "到着日と出発日",
+  "best_time_en": "Arrival and departure days"
+ },
+ "stay_if_ja": [
+  "羽田空港への移動を短くしたい（京急線で約15分）",
+  "京都・大阪へ新幹線で移動する日がある",
+  "大きなホテルで落ち着いて泊まりたい"
+ ],
+ "stay_if_en": [
+  "A short hop to Haneda Airport (about 15 min on the Keikyu Line)",
+  "Bullet-train trips to Kyoto or Osaka",
+  "Large, quiet hotels"
+ ],
+ "skip_if_ja": [
+  "宿のまわりで観光や食べ歩きをしたい：名所は少なく、観光には電車で出かけます"
+ ],
+ "skip_if_en": [
+  "Sightseeing on your doorstep: there are few sights nearby, so most days start with a train ride"
+ ],
+ "highlights": [
+  {
+   "id": "sengakuji",
+   "name_ja": "泉岳寺",
+   "name_en": "Sengaku-ji Temple",
+   "type": "culture",
+   "desc_ja": "主君の仇を討って切腹した赤穂浪士（四十七士）の墓がある寺です。「忠臣蔵」として歌舞伎や映画で語り継がれる話で、いまも墓に線香を供える人が絶えません。",
+   "desc_en": "The temple where the 47 Ronin — samurai who avenged their lord and were then ordered to commit ritual suicide — are buried. Their story, told as Chushingura in kabuki and film, still draws visitors to burn incense at the graves.",
+   "mins": 40,
+   "cost_ja": "境内と墓は無料。記念館は500円",
+   "cost_en": "Grounds and graves free; museum ¥500",
+   "fee": 0,
+   "when_ja": "境内 7:00〜18:00（10〜3月は17:00まで）",
+   "when_en": "Grounds 7:00–18:00 (to 17:00 Oct–Mar)",
+   "book": "no",
+   "tip_ja": "墓地の入口で線香を買って供えられます。",
+   "tip_en": "Incense to offer at the graves is sold at the entrance to the cemetery.",
+   "tags": ["kids_ok"],
+   "access_ja": "泉岳寺駅（都営浅草線・京急線）からすぐ。高輪ゲートウェイ駅から徒歩約10分",
+   "access_en": "Steps from Sengakuji Station (Toei Asakusa and Keikyu lines); about 10 min on foot from Takanawa Gateway",
+   "commons_query": "Sengakuji 47 ronin graves",
+   "wikipedia_en": "Sengaku-ji",
+   "lat": 35.638,
+   "lon": 139.7388,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "aquapark",
+   "name_ja": "マクセル アクアパーク品川",
+   "name_en": "Maxell Aqua Park Shinagawa",
+   "type": "experience",
+   "desc_ja": "品川プリンスホテルの中にある水族館で、光と音の演出を使ったイルカのショーが人気です。夜遅くまで開いている日が多く、雨の日にも向いています。",
+   "desc_en": "An aquarium inside the Shinagawa Prince Hotel, best known for dolphin shows with light and sound effects. Often open into the evening, and a good rainy-day option.",
+   "mins": 90,
+   "book": "no",
+   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "access_ja": "品川駅の高輪口から徒歩約2分",
+   "access_en": "About 2 min on foot from the Takanawa Exit of Shinagawa Station",
+   "commons_query": "Maxell Aqua Park Shinagawa",
+   "wikipedia_en": "Maxell Aqua Park Shinagawa",
+   "lat": 35.6278,
+   "lon": 139.7368,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "ekinaka",
+   "name_ja": "品川駅の駅ナカ（エキュート品川）",
+   "name_en": "Station shops (ecute Shinagawa)",
+   "type": "shopping",
+   "desc_ja": "改札の中に、弁当・菓子・総菜の店が集まっています。新幹線に乗る前に、駅弁や手土産を買えます。",
+   "desc_en": "Shops inside the ticket gates selling bento, sweets and deli food — handy for an ekiben or gifts before the bullet train.",
+   "mins": 30,
+   "book": "no",
+   "tags": ["stroller_ok", "rainy_day"],
+   "commons_query": "ecute Shinagawa",
+   "wikipedia_en": "Shinagawa Station",
+   "lat": 35.6285,
+   "lon": 139.7388,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "品達のラーメン",
+   "name_en": "Ramen at Shinatatsu",
+   "desc_ja": "高輪口の京急線の高架下に、ラーメンの有名店が並ぶ一角があります。",
+   "desc_en": "Under the Keikyu tracks by the Takanawa Exit, a row of well-known ramen shops.",
+   "price_ja": "1杯 1,000〜1,500円程度",
+   "price_en": "About ¥1,000–1,500 a bowl"
+  },
+  {
+   "id": "e2",
+   "kind": "buy",
+   "name_ja": "駅弁",
+   "name_en": "Ekiben",
+   "desc_ja": "新幹線の改札の近くで駅弁を買えます。東京駅より混みにくいのが利点です。",
+   "desc_en": "Station bento near the shinkansen gates — usually less crowded than at Tokyo Station.",
+   "price_ja": "1個 1,000〜2,000円程度",
+   "price_en": "About ¥1,000–2,000 each"
+  }
+ ],
+ "budget": {
+  "lunch": [1000, 2500],
+  "dinner": [3000, 7000],
+  "drink": [600, 1200],
+  "cafe": [600, 1200]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "羽田空港",
+    "from_en": "Haneda Airport",
+    "min": 15,
+    "how_ja": "京急線（快特・エアポート急行、乗り換えなし）",
+    "how_en": "Keikyu Line (Rapid Limited Express or Airport Express), no change"
+   },
+   {
+    "from_ja": "成田空港",
+    "from_en": "Narita Airport",
+    "min": 75,
+    "how_ja": "JR 成田エクスプレス（全席指定）、または京成線と京急線の直通",
+    "how_en": "JR Narita Express (reserved seats), or Keisei/Keikyu through-trains"
+   }
+  ],
+  "walk_ja": "駅の西側（高輪口）にホテルと水族館、東側（港南口）にオフィスビルがあります。東西は駅の中の自由通路でつながっています。",
+  "walk_en": "Hotels and the aquarium are on the west (Takanawa) side; offices on the east (Konan) side. A free passage through the station links the two."
+ },
+ "from_here": [
+  {
+   "to_ja": "渋谷",
+   "to_en": "Shibuya",
+   "min": 13,
+   "how_ja": "JR山手線",
+   "how_en": "JR Yamanote Line",
+   "area": "shibuya"
+  },
+  {
+   "to_ja": "東京駅",
+   "to_en": "Tokyo Station",
+   "min": 10,
+   "how_ja": "JR山手線・京浜東北線",
+   "how_en": "JR Yamanote or Keihin-Tohoku Line",
+   "area": "tokyo-station"
+  },
+  {
+   "to_ja": "浅草",
+   "to_en": "Asakusa",
+   "min": 25,
+   "how_ja": "京急線・都営浅草線の直通",
+   "how_en": "Keikyu/Toei Asakusa Line through-train",
+   "area": "asakusa"
+  },
+  {
+   "to_ja": "横浜",
+   "to_en": "Yokohama",
+   "min": 18,
+   "how_ja": "京急線、またはJR東海道線",
+   "how_en": "Keikyu Line or JR Tokaido Line",
+   "area": "yokohama"
+  }
+ ],
+ "local_take_ja": "地元の人にとって品川は、新幹線と羽田への乗り換えの駅です。食事は駅ナカや高架下ですませ、観光は電車で出かけます。",
+ "local_take_en": "For locals Shinagawa is where you change for the bullet train or Haneda — they eat at the station or under the tracks and head elsewhere to sightsee.",
+ "good_to_know_ja": [
+  "京急線の羽田空港行きは、ホームの行き先表示で「羽田空港」と書かれた列車に乗りましょう（途中で分かれる列車があります）",
+  "東海道新幹線は全列車が品川に止まるため、東京駅まで行かずに乗れます"
+ ],
+ "good_to_know_en": [
+  "On the Keikyu Line, board trains showing 'Haneda Airport' as the destination — some trains split or go elsewhere",
+  "Every Tokaido Shinkansen train stops at Shinagawa, so there's no need to go to Tokyo Station"
+ ],
+ "sources": [
+  "https://www.japan-guide.com/e/e3000.html",
+  "https://aqua-park.jp/en/aqua/info/index.html",
+  "https://www.gotokyo.org/en/tourists/topics_event/topics/150629/topics.html"
+ ],
+ "checked": "2026-12-29",
+ "status": "verified"
+}

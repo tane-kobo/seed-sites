@@ -1,0 +1,211 @@
+{
+ "tagline_ja": "新幹線の駅とラーメン博物館。横浜アリーナと日産スタジアム",
+ "tagline_en": "A bullet-train stop with a ramen museum, Yokohama Arena and Nissan Stadium",
+ "intro_ja": "新横浜は、東海道新幹線の全列車が止まる駅を中心としたビジネスの街です。昭和の町並みを再現した館内で全国のラーメンを食べ比べられる新横浜ラーメン博物館があり、コンサート会場の横浜アリーナやサッカーの日産スタジアムへ歩いて行けます。",
+ "intro_en": "Shin-Yokohama is a business district around a station where every Tokaido Shinkansen train stops. The Shin-Yokohama Ramen Museum lets you sample regional ramen in a recreated mid-20th-century streetscape, and Yokohama Arena and Nissan Stadium are within walking distance.",
+ "known_for": [
+  "business",
+  "dining"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "calm",
+  "night": "quiet",
+  "best_time_ja": "コンサートや試合の日",
+  "best_time_en": "Concert and match days"
+ },
+ "stay_if_ja": [
+  "横浜アリーナや日産スタジアムのイベントに行く",
+  "新幹線で京都・大阪へ移動する日がある"
+ ],
+ "stay_if_en": [
+  "Attending an event at Yokohama Arena or Nissan Stadium",
+  "Bullet-train days to Kyoto or Osaka"
+ ],
+ "skip_if_ja": [
+  "横浜の港の観光が中心：みなとみらい・中華街へは地下鉄で約20分かかります"
+ ],
+ "skip_if_en": [
+  "Harbour sightseeing: Minato Mirai and Chinatown are about 20 min away by subway"
+ ],
+ "highlights": [
+  {
+   "id": "ramenmuseum",
+   "name_ja": "新横浜ラーメン博物館",
+   "name_en": "Shin-Yokohama Ramen Museum",
+   "type": "dining",
+   "desc_ja": "地下に昭和33年ごろの町並みを再現し、全国や海外の有名なラーメン店が出店しています。小さめの「ミニラーメン」で何軒か食べ比べられます。",
+   "desc_en": "A recreated 1958 streetscape in the basement hosts famous ramen shops from around Japan and abroad; half-size 'mini' bowls let you try several.",
+   "mins": 90,
+   "cost_ja": "入場料が必要（ラーメンは別料金）",
+   "cost_en": "Entry fee plus the cost of your ramen",
+   "when_ja": "平日 11:00〜21:00、土日祝 10:30〜21:00",
+   "when_en": "Weekdays 11:00–21:00; weekends and holidays 10:30–21:00",
+   "book": "no",
+   "tip_ja": "1杯ずつ食べ比べるなら、ミニラーメンを選ぶと3〜4軒回れます。",
+   "tip_en": "Order mini bowls and you can manage three or four shops.",
+   "pitfalls_ja": [
+    "週末の昼は人気の店に行列ができます"
+   ],
+   "pitfalls_en": [
+    "Popular shops have queues at weekend lunchtimes"
+   ],
+   "tags": [
+    "kids_ok",
+    "rainy_day"
+   ],
+   "access_ja": "新横浜駅から徒歩約5分",
+   "access_en": "About 5 min on foot from Shin-Yokohama Station",
+   "commons_query": "Shin-Yokohama Ramen Museum",
+   "wikipedia_en": "Shin-Yokohama Rāmen Museum",
+   "lat": 35.508,
+   "lon": 139.6155,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "arena",
+   "name_ja": "横浜アリーナ",
+   "name_en": "Yokohama Arena",
+   "type": "experience",
+   "desc_ja": "コンサートやスポーツの大会が開かれる屋内の会場です。",
+   "desc_en": "An indoor venue for concerts and sporting events.",
+   "mins": 180,
+   "book": "no",
+   "tags": [
+    "rainy_day"
+   ],
+   "access_ja": "新横浜駅から徒歩約5分",
+   "access_en": "About 5 min on foot from Shin-Yokohama Station",
+   "commons_query": "Yokohama Arena",
+   "wikipedia_en": "Yokohama Arena",
+   "lat": 35.5126,
+   "lon": 139.62,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "nissan",
+   "name_ja": "日産スタジアム",
+   "name_en": "Nissan Stadium",
+   "type": "experience",
+   "desc_ja": "Jリーグの横浜F・マリノスの本拠地で、2002年のワールドカップの決勝が行われた国内最大級のスタジアムです。",
+   "desc_en": "Home of J-League side Yokohama F. Marinos and one of Japan's largest stadiums, which hosted the 2002 World Cup final.",
+   "mins": 180,
+   "book": "no",
+   "access_ja": "新横浜駅から徒歩約15分、小机駅から約7分",
+   "access_en": "About 15 min on foot from Shin-Yokohama, 7 min from Kozukue",
+   "commons_query": "Nissan Stadium Yokohama",
+   "wikipedia_en": "Nissan Stadium",
+   "lat": 35.51,
+   "lon": 139.6063,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "ラーメンの食べ比べ",
+   "name_en": "Ramen tasting",
+   "desc_ja": "ラーメン博物館で、北海道から九州まで地方ごとの味を食べ比べられます。",
+   "desc_en": "At the Ramen Museum, compare regional styles from Hokkaido to Kyushu."
+  },
+  {
+   "id": "e2",
+   "kind": "buy",
+   "name_ja": "駅弁と新幹線の土産",
+   "name_en": "Ekiben and station souvenirs",
+   "desc_ja": "新幹線の改札の近くで、シウマイ弁当や横浜の土産を買えます。",
+   "desc_en": "By the shinkansen gates, buy shumai bento and Yokohama souvenirs."
+  }
+ ],
+ "budget": {
+  "lunch": [
+   900,
+   2000
+  ],
+  "dinner": [
+   2000,
+   5000
+  ],
+  "drink": [
+   500,
+   1000
+  ],
+  "cafe": [
+   500,
+   1100
+  ]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "羽田空港",
+    "from_en": "Haneda Airport",
+    "min": 40,
+    "how_ja": "空港リムジンバス（乗り換えなし）",
+    "how_en": "Airport limousine bus, no change"
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "東京駅",
+    "from_en": "Tokyo Station",
+    "min": 20,
+    "how_ja": "東海道新幹線（品川にも止まります）",
+    "how_en": "Tokaido Shinkansen (also stops at Shinagawa)"
+   }
+  ],
+  "walk_ja": "駅の北側にホテルとラーメン博物館、横浜アリーナがあります。日産スタジアムへは歩いて約15分です。",
+  "walk_en": "Hotels, the Ramen Museum and Yokohama Arena are north of the station; Nissan Stadium is about 15 min on foot."
+ },
+ "from_here": [
+  {
+   "to_ja": "横浜駅",
+   "to_en": "Yokohama Station",
+   "min": 12,
+   "how_ja": "JR横浜線、または市営地下鉄ブルーライン",
+   "how_en": "JR Yokohama Line or Municipal Subway Blue Line",
+   "area": "yokohama"
+  },
+  {
+   "to_ja": "関内・中華街",
+   "to_en": "Kannai & Chinatown",
+   "min": 20,
+   "how_ja": "市営地下鉄ブルーライン（関内まで乗り換えなし）",
+   "how_en": "Municipal Subway Blue Line to Kannai, no change",
+   "area": "kannai"
+  },
+  {
+   "to_ja": "品川",
+   "to_en": "Shinagawa",
+   "min": 12,
+   "how_ja": "東海道新幹線",
+   "how_en": "Tokaido Shinkansen",
+   "area": "shinagawa"
+  },
+  {
+   "to_ja": "渋谷",
+   "to_en": "Shibuya",
+   "min": 30,
+   "how_ja": "東急新横浜線・東横線の直通",
+   "how_en": "Tokyu Shin-Yokohama Line through onto the Toyoko Line",
+   "area": "shibuya"
+  }
+ ],
+ "local_take_ja": "地元の人にとって新横浜は、新幹線に乗る駅と、ライブや試合の会場の街です。観光は横浜駅やみなとみらいへ出かけます。",
+ "local_take_en": "For locals, Shin-Yokohama is where you catch the bullet train or go to a concert or match; sightseeing happens down at Yokohama Station and Minato Mirai.",
+ "good_to_know_ja": [
+  "イベントの終了後は駅が非常に混むため、少し時間をずらすか、小机駅（JR横浜線）を使う人もいます"
+ ],
+ "good_to_know_en": [
+  "Stations are packed after events; some people wait a while or walk to Kozukue Station (JR Yokohama Line)"
+ ],
+ "sources": [
+  "https://japan-guide.com/e/e3202.html",
+  "https://www.walkerplus.com/spot/ar0314s03776/price.html",
+  "https://www.welcome.city.yokohama.jp/spot/details.php?bbid=17"
+ ],
+ "checked": "2026-12-29",
+ "status": "draft"
+}

@@ -1,0 +1,256 @@
+{
+ "tagline_ja": "将軍の城・二条城と、地元の商店街。京都の中心の西側の落ち着いた住宅街",
+ "tagline_en": "The shogun's Nijo Castle and local shopping streets on central Kyoto's quieter west side",
+ "intro_ja": "二条城の周りは、京都の中心の西側に広がる落ち着いた地区です。徳川将軍の城・二条城を中心に、平安京の庭の名残・神泉苑や、地元の人が通う三条会商店街があります。地下鉄東西線とJR嵯峨野線が通り、嵐山へも中心部へも行きやすい場所です。",
+ "intro_en": "A calm district on the west side of central Kyoto, centred on Nijo Castle, the Tokugawa shoguns' Kyoto seat. Nearby are Shinsen-en, a remnant of an ancient imperial garden, and the Sanjo-kai arcade where locals shop. The Tozai subway line and JR Sagano Line make both Arashiyama and the centre easy to reach.",
+ "known_for": [
+  "history",
+  "local-life",
+  "culture"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "calm",
+  "night": "quiet",
+  "best_time_ja": "二条城は開城直後。桜は3月下旬〜4月上旬",
+  "best_time_en": "Nijo Castle right after opening; cherry blossom late March to early April"
+ },
+ "stay_if_ja": [
+  "静かな場所に泊まり、嵐山（JRで約10分）と中心部の両方に出かけたい",
+  "地元の人の暮らしに近い街に泊まりたい"
+ ],
+ "stay_if_en": [
+  "A quiet base with easy trips both to Arashiyama (about 10 min by JR) and the centre",
+  "Staying among everyday Kyoto neighbourhoods"
+ ],
+ "skip_if_ja": [
+  "夜に祇園や先斗町で飲み歩きたい：タクシーで約15分かかります",
+  "宿の周りに店が多いほうがいい：夜は早めに閉まる店が多いです"
+ ],
+ "skip_if_en": [
+  "Evenings in Gion or Pontocho: about 15 min by taxi",
+  "Plenty of shops around the hotel: many close early in the evening"
+ ],
+ "highlights": [
+  {
+   "id": "nijojo",
+   "name_ja": "二条城",
+   "name_en": "Nijo Castle",
+   "type": "sight",
+   "desc_ja": "徳川家康が京都での住まいとして築いた城で、世界遺産です。二の丸御殿は、歩くと鳥の鳴き声のような音がする「うぐいす張り」の廊下と、豪華な襖絵で知られます。1867年、ここで将軍が政権を朝廷に返しました。",
+   "desc_en": "The castle Tokugawa Ieyasu built as his Kyoto residence, now a World Heritage Site. Ninomaru Palace is famous for its 'nightingale floors', which chirp underfoot, and lavish painted screens. In 1867 the last shogun returned power to the emperor here.",
+   "mins": 90,
+   "cost_ja": "入城料＋二の丸御殿 1,300円",
+   "cost_en": "Castle grounds + Ninomaru Palace ¥1,300",
+   "fee": 1300,
+   "when_ja": "8:45〜16:00（入城の受付）。開城直後が空いています",
+   "when_en": "Entry 8:45–16:00; quietest right after opening",
+   "book": "no",
+   "tip_ja": "公式サイトで、訪問日の30日前から入城券を買えます。",
+   "tip_en": "Tickets can be bought on the official site from 30 days before your visit.",
+   "pitfalls_ja": [
+    "二の丸御殿は、1・7・8・12月の火曜日、12月26〜28日、1月1〜3日は見学できません",
+    "城は12月29〜31日が休みです",
+    "二の丸御殿の中は撮影禁止です"
+   ],
+   "pitfalls_en": [
+    "Ninomaru Palace is closed on Tuesdays in January, July, August and December, 26–28 December and 1–3 January",
+    "The castle itself is closed 29–31 December",
+    "No photography inside Ninomaru Palace"
+   ],
+   "tags": [
+    "kids_ok"
+   ],
+   "access_ja": "地下鉄東西線の二条城前駅からすぐ",
+   "access_en": "Next to Nijojo-mae Station (Tozai Line)",
+   "commons_query": "Nijo Castle Ninomaru Palace",
+   "wikipedia_en": "Nijō Castle",
+   "lat": 35.0142,
+   "lon": 135.7481,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "shinsenen",
+   "name_ja": "神泉苑",
+   "name_en": "Shinsen-en Garden",
+   "type": "nature",
+   "desc_ja": "平安京ができたころ、天皇のための庭として造られた池の名残です。朱色の橋がかかる池のまわりを、自由に歩けます。",
+   "desc_en": "What remains of a pond garden laid out for the emperors when Kyoto was founded in the 8th century, with a vermilion bridge over the water. Free to wander.",
+   "mins": 20,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
+   "commons_query": "Shinsen-en Kyoto",
+   "wikipedia_en": "Shinsen-en",
+   "lat": 35.0108,
+   "lon": 135.7496,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "sanjokai",
+   "name_ja": "三条会商店街",
+   "name_en": "Sanjo-kai Shopping Street",
+   "type": "shopping",
+   "desc_ja": "屋根付きの長い商店街で、総菜・豆腐・和菓子の店など、地元の人の日々の買い物の店が並びます。",
+   "desc_en": "A long covered arcade of delis, tofu makers and sweet shops — where the neighbourhood does its everyday shopping.",
+   "mins": 45,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
+   "commons_query": "Sanjokai shopping street Kyoto",
+   "wikipedia_en": "Nakagyō-ku, Kyoto",
+   "lat": 35.0092,
+   "lon": 135.7454,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "gosho",
+   "name_ja": "京都御所と京都御苑",
+   "name_en": "Kyoto Imperial Palace & Gyoen",
+   "type": "sight",
+   "desc_ja": "明治のはじめまで天皇が住んでいた御所です。広い砂利の庭から宮殿の建物を見学できます。まわりの京都御苑は大きな公園です。",
+   "desc_en": "The emperors' residence until the late 1860s, with ceremonial halls seen from gravel courtyards, set in the large Kyoto Gyoen park.",
+   "mins": 90,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "月曜・祝日休み（月曜が祝日の場合は翌日）",
+   "when_en": "Closed Mondays and national holidays (Tuesday if Monday is a holiday)",
+   "book": "no",
+   "pitfalls_ja": [
+    "12月28日〜1月4日は公開していません"
+   ],
+   "pitfalls_en": [
+    "Closed 28 December to 4 January"
+   ],
+   "tags": [
+    "kids_ok"
+   ],
+   "access_ja": "二条城から東へ歩いて約20分。地下鉄丸太町駅から約5分",
+   "access_en": "About 20 min east of Nijo Castle on foot; about 5 min from Marutamachi Station",
+   "commons_query": "Kyoto Imperial Palace Shishinden",
+   "wikipedia_en": "Kyoto Imperial Palace",
+   "lat": 35.0254,
+   "lon": 135.7621,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  2
+ ],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "定食・洋食の店",
+   "name_en": "Set-meal and yoshoku restaurants",
+   "desc_ja": "観光地の値段ではない、地元の人向けの定食屋や洋食屋が商店街の周りにあります。",
+   "desc_en": "Neighbourhood set-meal and Western-style diners around the arcade, at local rather than tourist prices.",
+   "price_ja": "ランチ 800〜1,500円程度",
+   "price_en": "Lunch about ¥800–1,500"
+  },
+  {
+   "id": "e2",
+   "kind": "buy",
+   "name_ja": "豆腐・湯葉・和菓子",
+   "name_en": "Tofu, yuba and wagashi",
+   "desc_ja": "三条会商店街とその周りに、豆腐店や和菓子店があります。",
+   "desc_en": "Tofu makers and wagashi confectioners in and around the Sanjo-kai arcade."
+  }
+ ],
+ "budget": {
+  "lunch": [
+   800,
+   2000
+  ],
+  "dinner": [
+   2500,
+   6000
+  ],
+  "drink": [
+   500,
+   900
+  ],
+  "cafe": [
+   500,
+   1200
+  ]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "関西空港",
+    "from_en": "Kansai Airport",
+    "min": 95,
+    "how_ja": "JR特急はるかで京都駅、JR嵯峨野線で二条駅",
+    "how_en": "JR Haruka to Kyoto, then the JR Sagano Line to Nijo"
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "京都駅（新幹線）",
+    "from_en": "Kyoto Station (bullet train)",
+    "min": 10,
+    "how_ja": "JR嵯峨野線で二条駅（約5分）、または地下鉄",
+    "how_en": "JR Sagano Line to Nijo (about 5 min), or the subway"
+   }
+  ],
+  "walk_ja": "二条城・神泉苑・三条会商店街は歩いて10分ほどの範囲です。京都御所へは約20分。",
+  "walk_en": "Nijo Castle, Shinsen-en and the Sanjo-kai arcade are within about 10 min of each other on foot; the Imperial Palace is about 20 min."
+ },
+ "from_here": [
+  {
+   "to_ja": "嵐山",
+   "to_en": "Arashiyama",
+   "min": 10,
+   "how_ja": "JR嵯峨野線（二条駅から）",
+   "how_en": "JR Sagano Line from Nijo",
+   "area": "arashiyama"
+  },
+  {
+   "to_ja": "京都駅",
+   "to_en": "Kyoto Station",
+   "min": 10,
+   "how_ja": "JR嵯峨野線（二条駅から）",
+   "how_en": "JR Sagano Line from Nijo",
+   "area": "kyoto-station"
+  },
+  {
+   "to_ja": "河原町・祇園",
+   "to_en": "Kawaramachi & Gion",
+   "min": 15,
+   "how_ja": "地下鉄東西線で京都市役所前、または三条京阪",
+   "how_en": "Tozai Line to Kyoto-Shiyakusho-mae or Sanjo-Keihan",
+   "area": "gion"
+  }
+ ],
+ "local_take_ja": "地元の人は、二条城を桜の時期の夜間の特別公開で楽しみます。ふだんの買い物は三条会商店街で済ませます。",
+ "local_take_en": "Locals visit Nijo Castle for its evening cherry-blossom openings, and do their everyday shopping at the Sanjo-kai arcade.",
+ "good_to_know_ja": [
+  "JR・地下鉄の「二条」駅（同じ場所）と、二条城の正面の地下鉄「二条城前」駅は別の駅です。二条城へは二条城前駅が近いです",
+  "二条城の入城の受付は16時までです。午後遅くに行くと御殿を急いで回ることになります"
+ ],
+ "good_to_know_en": [
+  "'Nijo' (JR and subway, same place) and 'Nijojo-mae' (subway, at the castle gate) are different stations; Nijojo-mae is the one for the castle",
+  "Nijo Castle's last entry is 16:00 — arriving late in the afternoon means rushing the palace"
+ ],
+ "sources": [
+  "https://nijo-jocastle.city.kyoto.lg.jp/admission/fee/?lang=en",
+  "https://nijo-jocastle.city.kyoto.lg.jp/guide/?lang=en",
+  "https://kyoto.travel/cn/historic-sites/175.html"
+ ],
+ "checked": "2026-12-29",
+ "status": "verified"
+}

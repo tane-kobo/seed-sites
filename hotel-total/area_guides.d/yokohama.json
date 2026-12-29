@@ -1,0 +1,258 @@
+{
+ "tagline_ja": "横浜の玄関口。電車でみなとみらい・中華街へ数分、東京へも乗り換えなし",
+ "tagline_en": "Yokohama's main hub: minutes from Minato Mirai and Chinatown, direct to Tokyo",
+ "intro_ja": "横浜駅は、JR・私鉄・地下鉄の6社が集まる横浜最大のターミナルです。駅の周りには百貨店と地下街が広がり、みなとみらい・中華街へは電車で数分です。東京・品川・渋谷へ乗り換えなしで行けるため、東京と横浜の両方を回る旅の拠点に向いています。",
+ "intro_en": "Yokohama Station is the city's biggest hub, served by six railway companies. Department stores and underground malls surround it, Minato Mirai and Chinatown are a few minutes away by train, and direct trains run to Tokyo, Shinagawa and Shibuya — a good base for a trip covering both cities.",
+ "known_for": [
+  "shopping",
+  "dining",
+  "business",
+  "waterfront"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "very-busy",
+  "night": "busy",
+  "best_time_ja": "昼は港側の観光、夜は駅の周りで食事",
+  "best_time_en": "Harbour sightseeing by day, dining around the station at night"
+ },
+ "stay_if_ja": [
+  "東京と横浜の両方を回りたい",
+  "羽田空港へ京急線で乗り換えなしで行きたい（約25分）",
+  "鎌倉・箱根へJRや小田急・相鉄で出かけたい"
+ ],
+ "stay_if_en": [
+  "Covering both Tokyo and Yokohama",
+  "Direct Keikyu trains to Haneda (about 25 min)",
+  "Day trips to Kamakura or Hakone"
+ ],
+ "skip_if_ja": [
+  "港の景色の見えるホテルがよい：港沿いはみなとみらいのほうが向いています"
+ ],
+ "skip_if_en": [
+  "Harbour-view hotels: Minato Mirai is better suited"
+ ],
+ "highlights": [
+  {
+   "id": "depachika",
+   "name_ja": "駅の百貨店と地下街",
+   "name_en": "Station department stores and underground malls",
+   "type": "shopping",
+   "desc_ja": "高島屋・そごうの百貨店と、駅の東西に広がる地下街に、店や飲食店が集まります。デパ地下では横浜の土産や弁当を選べます。",
+   "desc_en": "Takashimaya and Sogo department stores and underground malls on both sides of the station; the basement food halls sell Yokohama souvenirs and bento.",
+   "mins": 60,
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
+   "commons_query": "Yokohama Station east exit",
+   "wikipedia_en": "Yokohama Station",
+   "lat": 35.4655,
+   "lon": 139.6235,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "aircabin",
+   "name_ja": "ヨコハマエアキャビン",
+   "name_en": "Yokohama Air Cabin",
+   "type": "experience",
+   "desc_ja": "桜木町駅と運河パークを結ぶ、都市の中のロープウェイです。約5分の空中の移動で、みなとみらいの街と港を見下ろせます。",
+   "desc_en": "An urban ropeway linking Sakuragicho Station with Unga Park, gliding over Minato Mirai and the harbour in about 5 minutes.",
+   "mins": 20,
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "access_ja": "JR桜木町駅からすぐ（横浜駅から1駅）",
+   "access_en": "Next to JR Sakuragicho (one stop from Yokohama)",
+   "commons_query": "Yokohama Air Cabin",
+   "wikipedia_en": "Yokohama Air Cabin",
+   "lat": 35.452,
+   "lon": 139.634,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "redbrick",
+   "name_ja": "横浜赤レンガ倉庫",
+   "name_en": "Yokohama Red Brick Warehouse",
+   "type": "shopping",
+   "desc_ja": "明治から大正にかけて建てられた港の倉庫を、店や飲食店に生かした2棟のれんがの建物です。前の広場では、季節ごとにビールや冬のクリスマスのイベントが開かれます。",
+   "desc_en": "Two brick port warehouses from the early 20th century, now filled with shops and restaurants. The plaza in front hosts seasonal events such as beer festivals and a winter Christmas market.",
+   "mins": 60,
+   "cost_ja": "無料（イベントは別料金のことがあります）",
+   "cost_en": "Free (some events charge)",
+   "fee": 0,
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
+   "commons_query": "Yokohama Red Brick Warehouse",
+   "wikipedia_en": "Yokohama Red Brick Warehouse",
+   "lat": 35.4527,
+   "lon": 139.643,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "chinatown",
+   "name_ja": "横浜中華街",
+   "name_en": "Yokohama Chinatown",
+   "type": "dining",
+   "desc_ja": "日本最大の中華街で、数ブロックの範囲に中華料理店や食材の店が数百軒並びます。肉まんや小籠包の食べ歩きができ、商売の神様の関羽をまつる関帝廟もあります。",
+   "desc_en": "Japan's largest Chinatown, with several hundred restaurants and grocers packed into a few blocks. Snack on steamed buns and soup dumplings as you walk, and visit Kanteibyo, the temple of Guan Yu, god of business.",
+   "mins": 90,
+   "book": "no",
+   "tip_ja": "食べ放題の店の客引きが多いので、メニューと料金を確かめてから入りましょう。",
+   "tip_en": "Many restaurants tout all-you-can-eat deals — check the menu and price before going in.",
+   "pitfalls_ja": [
+    "週末の昼は大通りが非常に混みます"
+   ],
+   "pitfalls_en": [
+    "The main streets are very crowded at weekend lunchtimes"
+   ],
+   "tags": [
+    "kids_ok"
+   ],
+   "access_ja": "元町・中華街駅（みなとみらい線）から徒歩約1分、JR石川町駅から約5分",
+   "access_en": "About 1 min on foot from Motomachi-Chukagai Station (Minatomirai Line), 5 min from JR Ishikawacho",
+   "commons_query": "Yokohama Chinatown gate",
+   "wikipedia_en": "Yokohama Chinatown",
+   "lat": 35.4425,
+   "lon": 139.6458,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [
+  1,
+  2,
+  3
+ ],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "家系ラーメン",
+   "name_en": "Iekei ramen",
+   "desc_ja": "豚骨しょうゆのこってりしたスープに太い麺、ほうれん草と海苔をのせた横浜発祥のラーメンです。麺の固さや味の濃さを選べます。",
+   "desc_en": "Yokohama's own ramen: rich pork-bone and soy broth, thick noodles, spinach and nori, with noodle firmness and richness to order.",
+   "price_ja": "1杯 900〜1,300円程度",
+   "price_en": "About ¥900–1,300 a bowl"
+  },
+  {
+   "id": "e2",
+   "kind": "buy",
+   "name_ja": "シウマイ弁当",
+   "name_en": "Shumai bento",
+   "desc_ja": "横浜駅の名物の駅弁で、シウマイ（焼売）と俵型のご飯が入っています。新幹線や電車の旅のお供の定番です。",
+   "desc_en": "Yokohama Station's famous ekiben of pork shumai dumplings and rice — a classic for train journeys.",
+   "price_ja": "1個 1,000円前後",
+   "price_en": "Around ¥1,000"
+  }
+ ],
+ "budget": {
+  "lunch": [
+   900,
+   2000
+  ],
+  "dinner": [
+   2500,
+   6000
+  ],
+  "drink": [
+   500,
+   1000
+  ],
+  "cafe": [
+   500,
+   1100
+  ]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "羽田空港",
+    "from_en": "Haneda Airport",
+    "min": 25,
+    "how_ja": "京急線（乗り換えなし）",
+    "how_en": "Keikyu Line, no change"
+   },
+   {
+    "from_ja": "成田空港",
+    "from_en": "Narita Airport",
+    "min": 90,
+    "how_ja": "JR 成田エクスプレス（乗り換えなし、全席指定）",
+    "how_en": "JR Narita Express, no change (reserved seats)"
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "新横浜駅（新幹線）",
+    "from_en": "Shin-Yokohama (bullet train)",
+    "min": 12,
+    "how_ja": "JR横浜線、または市営地下鉄ブルーライン",
+    "how_en": "JR Yokohama Line or Municipal Subway Blue Line"
+   }
+  ],
+  "walk_ja": "東口に百貨店と地下街、西口に飲食店や家電店が集まります。みなとみらいへは東口から歩いて約15分ですが、電車が便利です。",
+  "walk_en": "Department stores and malls are on the east side, restaurants and electronics stores on the west. Minato Mirai is about 15 min on foot from the east exit, but the train is easier."
+ },
+ "from_here": [
+  {
+   "to_ja": "みなとみらい",
+   "to_en": "Minato Mirai",
+   "min": 4,
+   "how_ja": "みなとみらい線",
+   "how_en": "Minatomirai Line",
+   "area": "minatomirai"
+  },
+  {
+   "to_ja": "関内・中華街",
+   "to_en": "Kannai & Chinatown",
+   "min": 8,
+   "how_ja": "みなとみらい線、またはJR根岸線",
+   "how_en": "Minatomirai Line or JR Negishi Line",
+   "area": "kannai"
+  },
+  {
+   "to_ja": "品川",
+   "to_en": "Shinagawa",
+   "min": 18,
+   "how_ja": "京急線、またはJR東海道線",
+   "how_en": "Keikyu Line or JR Tokaido Line",
+   "area": "shinagawa"
+  },
+  {
+   "to_ja": "渋谷",
+   "to_en": "Shibuya",
+   "min": 30,
+   "how_ja": "東急東横線（特急・急行）",
+   "how_en": "Tokyu Toyoko Line (limited express or express)",
+   "area": "shibuya"
+  },
+  {
+   "to_ja": "鎌倉",
+   "to_en": "Kamakura",
+   "min": 25,
+   "how_ja": "JR横須賀線（乗り換えなし）",
+   "how_en": "JR Yokosuka Line, no change"
+  }
+ ],
+ "local_take_ja": "地元の人は、駅の周りの地下街で用事をすませ、港側へは電車で出かけます。夕食は西口の居酒屋や家系ラーメンが定番です。",
+ "local_take_en": "Locals run errands in the station's underground malls and take the train down to the harbour; dinner is often an izakaya or iekei ramen on the west side.",
+ "good_to_know_ja": [
+  "横浜駅は工事が多く通路が複雑です。乗る路線の改札の名前を確かめて歩きましょう",
+  "新幹線は横浜駅には止まらず、新横浜駅から乗ります"
+ ],
+ "good_to_know_en": [
+  "The station is complex and often under construction — follow signs for your line's gates",
+  "Bullet trains don't stop at Yokohama Station; board at Shin-Yokohama"
+ ],
+ "sources": [
+  "https://www.timeout.com/tokyo/museums/cupnoodles-museum",
+  "https://en.japantravel.com/places/japan/yokohama-chinatown/9"
+ ],
+ "checked": "2026-12-29",
+ "status": "draft"
+}

@@ -1,0 +1,157 @@
+{
+ "tagline_ja": "札幌の中心からバスで約1時間、渓谷沿いの温泉街",
+ "tagline_en": "A riverside hot-spring town in a gorge, about an hour from central Sapporo",
+ "intro_ja": "定山渓温泉は、札幌の南西の山あいの、豊平川の渓谷沿いにある温泉街です。大きな温泉ホテルと旅館が並び、日帰りで入れる湯や足湯もあります。秋の紅葉と冬の雪景色が美しく、札幌の中心からバスで約1時間で行けます。",
+ "intro_en": "A hot-spring town in the mountains south-west of Sapporo, strung along the gorge of the Toyohira River. Large onsen hotels and ryokan line the river, with day-use baths and free foot baths too. Autumn leaves and winter snow are the highlights, about an hour from central Sapporo by bus.",
+ "known_for": ["onsen", "nature", "views"],
+ "feel": {
+  "price": 2,
+  "pace": "calm",
+  "night": "quiet",
+  "best_time_ja": "紅葉は10月上旬〜中旬、雪景色は12〜2月",
+  "best_time_en": "Autumn colours early to mid-October; snow scenes December to February"
+ },
+ "stay_if_ja": [
+  "札幌の観光と、温泉旅館での1泊を組み合わせたい",
+  "大浴場と露天風呂でゆっくりしたい"
+ ],
+ "stay_if_en": [
+  "Combining Sapporo sightseeing with a night at an onsen hotel",
+  "Long soaks in big indoor and outdoor baths"
+ ],
+ "skip_if_ja": [
+  "夜に外で食べ歩きたい：飲食店は少なく、夕食は宿で食べるのが基本です",
+  "毎日札幌の中心に出かける：片道約1時間かかります"
+ ],
+ "skip_if_en": [
+  "Eating out in the evening: few restaurants — dinner is usually at the hotel",
+  "Daily trips into central Sapporo: about an hour each way"
+ ],
+ "highlights": [
+  {
+   "id": "futami",
+   "name_ja": "二見吊橋と遊歩道",
+   "name_en": "Futami suspension bridge & riverside path",
+   "type": "nature",
+   "desc_ja": "温泉街の奥の、渓谷にかかる赤い吊り橋です。温泉街から川沿いの遊歩道を歩いて行けます。",
+   "desc_en": "A red suspension bridge over the gorge at the far end of the town, reached on a riverside walking path.",
+   "mins": 45,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "紅葉の時期（10月上旬〜中旬）",
+   "when_en": "Autumn-leaf season, early to mid-October",
+   "book": "no",
+   "pitfalls_ja": [
+    "冬は遊歩道が雪や氷で歩きにくくなります"
+   ],
+   "pitfalls_en": [
+    "In winter the path can be snowy and icy"
+   ],
+   "tags": ["kids_ok"],
+   "commons_query": "Futami suspension bridge Jozankei",
+   "wikipedia_en": "Jōzankei Onsen",
+   "walk_min_from_base": null
+  },
+  {
+   "id": "ashiyu",
+   "name_ja": "足湯",
+   "name_en": "Foot baths",
+   "type": "experience",
+   "desc_ja": "温泉街のあちこちに、無料で入れる足湯があります。タオルを1枚持って歩くと便利です。",
+   "desc_en": "Free foot baths are dotted around the town; carry a small towel.",
+   "mins": 20,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": ["kids_ok"],
+   "commons_query": "Jozankei Onsen foot bath",
+   "wikipedia_en": "Jōzankei Onsen",
+   "walk_min_from_base": null
+  },
+  {
+   "id": "higaeri",
+   "name_ja": "日帰り温泉",
+   "name_en": "Day-use hot springs",
+   "type": "experience",
+   "desc_ja": "多くの温泉ホテルが、泊まらない人にも大浴場を開放しています。渓谷を望む露天風呂がある宿もあります。",
+   "desc_en": "Many onsen hotels open their large baths to non-staying visitors, some with open-air pools overlooking the gorge.",
+   "mins": 90,
+   "book": "no",
+   "pitfalls_ja": [
+    "入れ墨・タトゥーがあると入浴を断る施設が多いです",
+    "日帰り入浴の時間は宿ごとに違い、昼過ぎから夕方までのところが多いです"
+   ],
+   "pitfalls_en": [
+    "Many baths refuse guests with tattoos",
+    "Day-use hours differ by hotel; often from early afternoon to early evening"
+   ],
+   "tags": ["rainy_day"],
+   "commons_query": "Jozankei Onsen outdoor bath",
+   "wikipedia_en": "Jōzankei Onsen",
+   "walk_min_from_base": null
+  }
+ ],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "宿の夕食",
+   "name_en": "Dinner at the hotel",
+   "desc_ja": "多くの宿で、北海道の海鮮や肉を使ったビュッフェか会席の夕食が付きます。",
+   "desc_en": "Most hotels include a buffet or multi-course dinner featuring Hokkaido seafood and meat."
+  },
+  {
+   "id": "e2",
+   "kind": "buy",
+   "name_ja": "河童のお土産",
+   "name_en": "Kappa souvenirs",
+   "desc_ja": "定山渓には河童の伝説があり、河童の像や河童にちなんだ菓子が温泉街のあちこちにあります。",
+   "desc_en": "Jozankei has a kappa (river-imp) legend — kappa statues and kappa-themed sweets are all over town."
+  }
+ ],
+ "access": {
+  "airports": [
+   {
+    "from_ja": "新千歳空港",
+    "from_en": "New Chitose Airport",
+    "min": 100,
+    "how_ja": "空港からの直行バス、またはJRで札幌駅、バスに乗り換え",
+    "how_en": "Direct airport bus, or JR to Sapporo Station then a bus"
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "札幌駅",
+    "from_en": "Sapporo Station",
+    "min": 60,
+    "how_ja": "予約制の直行バス「かっぱライナー」。路線バス、または地下鉄で真駒内、バスに乗り換え（約70分）でも",
+    "how_en": "The reservation-only Kappa Liner express bus; or local buses, or the subway to Makomanai then a bus (about 70 min)"
+   }
+  ],
+  "walk_ja": "温泉街は川沿いに歩いて15分ほどの範囲にまとまっています。二見吊橋へは中心から約15分。",
+  "walk_en": "The town is compact — about 15 min end to end along the river; the Futami bridge is about 15 min from the centre."
+ },
+ "from_here": [
+  {"to_ja": "札幌駅", "to_en": "Sapporo Station", "min": 60, "how_ja": "バス", "how_en": "Bus", "area": "sapporo"},
+  {"to_ja": "すすきの", "to_en": "Susukino", "min": 60, "how_ja": "バス（すすきのを経由する便あり）", "how_en": "Bus (some services via Susukino)", "area": "susukino"}
+ ],
+ "local_take_ja": "札幌の人にとって定山渓は、週末に気軽に行ける近場の温泉です。紅葉の時期の週末は、道路とバスが混み合います。",
+ "local_take_en": "For Sapporo residents Jozankei is the easy weekend onsen getaway; roads and buses get busy on autumn-leaf weekends.",
+ "good_to_know_ja": [
+  "かっぱライナーは予約制です。1〜2月は路線バスも非常に混みます",
+  "宿によっては札幌駅との無料の送迎バスがあります。予約のときに確かめましょう"
+ ],
+ "good_to_know_en": [
+  "The Kappa Liner requires a reservation; local buses are very crowded in January and February",
+  "Some hotels run free shuttles from Sapporo Station — check when booking"
+ ],
+ "sources": [
+  "https://jozankei.jp/en/news/newaccess/",
+  "https://www.gltjp.com/en/directory/item/13932/",
+  "https://domingo.ne.jp/en/article/53094/1"
+ ],
+ "checked": "2026-12-29",
+ "status": "draft"
+}

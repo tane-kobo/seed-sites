@@ -1,0 +1,327 @@
+{
+ "tagline_ja": "世界一乗降客の多い駅を中心に、庭園・高層ビル・飲み屋の路地がそろう街",
+ "tagline_en": "Tokyo's busiest hub: gardens, skyscrapers and tiny bar alleys",
+ "intro_ja": "新宿は、巨大な新宿駅を中心に広がる繁華街です。西口には高層ビルと無料で上れる都庁の展望室、東口には百貨店と歌舞伎町の繁華街、少し離れて新宿御苑の広い庭園があります。焼き鳥の路地や小さなバーの集まる一角も駅から歩いて行けます。",
+ "intro_en": "Shinjuku spreads out from the vast Shinjuku Station. The west side has skyscrapers and the free observation decks of the Metropolitan Government Building; the east side has department stores and the Kabukicho entertainment district, with the wide lawns of Shinjuku Gyoen a short walk beyond. Yakitori alleys and tiny bars are all within walking distance of the station.",
+ "known_for": ["nightlife", "shopping", "views", "nature", "dining"],
+ "feel": {
+  "price": 2,
+  "pace": "very-busy",
+  "night": "busy",
+  "best_time_ja": "日中は新宿御苑と展望室、日没後は路地の飲み屋街",
+  "best_time_en": "Gardens and observation decks by day, the bar alleys after dark"
+ },
+ "stay_if_ja": [
+  "東京のどこへ行くにも乗り換えを少なくしたい（JR・私鉄・地下鉄が集まります）",
+  "箱根や富士山方面へ日帰りしたい（小田急ロマンスカー、高速バスの新宿バスタ）",
+  "夜遅くまで食事や飲み歩きをしたい"
+ ],
+ "stay_if_en": [
+  "Fewest changes to anywhere in Tokyo (JR, private railways and subways all meet here)",
+  "Day trips to Hakone or Mt Fuji by Odakyu Romancecar or highway bus from Busta Shinjuku",
+  "Eating and drinking until late"
+ ],
+ "skip_if_ja": [
+  "大きな荷物で駅を通る：新宿駅は構内が広く出口が多いため、宿に近い出口を事前に確かめないと迷いやすいです",
+  "静かな夜を過ごしたい：歌舞伎町の周りは深夜までにぎやかです"
+ ],
+ "skip_if_en": [
+  "Navigating with large luggage: Shinjuku Station is vast with dozens of exits — check which exit is nearest your hotel",
+  "Quiet nights: the streets around Kabukicho stay busy past midnight"
+ ],
+ "highlights": [
+  {
+   "id": "gyoen",
+   "name_ja": "新宿御苑",
+   "name_en": "Shinjuku Gyoen National Garden",
+   "type": "nature",
+   "desc_ja": "かつての皇室の庭園で、日本庭園・フランス式整形庭園・イギリス風景式庭園と温室があります。春の桜と秋の紅葉の名所で、広い芝生でゆっくり休めます。",
+   "desc_en": "A former imperial garden combining a Japanese garden, a French formal garden, an English landscape garden and a greenhouse. Famous for spring cherry blossoms and autumn leaves, with wide lawns for a break from the city.",
+   "mins": 90,
+   "cost_ja": "入園料 500円（中学生以下は無料）",
+   "cost_en": "Admission ¥500 (free for under-16s)",
+   "fee": 500,
+   "when_ja": "9:00開園。閉園は季節で16:30〜19:00",
+   "when_en": "Opens 9:00; closes 16:30–19:00 depending on season",
+   "book": "no",
+   "tip_ja": "新宿駅からより、地下鉄丸ノ内線の新宿御苑前駅（新宿門まで徒歩約5分）が近いです。",
+   "tip_en": "Shinjuku-gyoemmae Station on the Marunouchi Line is closer than Shinjuku Station — about 5 min to Shinjuku Gate.",
+   "pitfalls_ja": [
+    "月曜日は休園です（祝日の場合は翌平日）",
+    "園内に酒類は持ち込めません"
+   ],
+   "pitfalls_en": [
+    "Closed on Mondays (the next weekday if Monday is a holiday)",
+    "Alcohol is not allowed in the garden"
+   ],
+   "tags": ["kids_ok", "stroller_ok"],
+   "commons_query": "Shinjuku Gyoen garden",
+   "wikipedia_en": "Shinjuku Gyo-en",
+   "lat": 35.6852,
+   "lon": 139.7101,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "tocho",
+   "name_ja": "東京都庁の展望室",
+   "name_en": "Tokyo Metropolitan Government Building observation deck",
+   "type": "sight",
+   "desc_ja": "東京都庁の45階、地上約200mにある展望室で、無料で入れます。晴れた日は西に富士山が見えます。",
+   "desc_en": "Free observation decks on the 45th floor of the city hall towers, about 200 m up. On clear days Mt Fuji is visible to the west.",
+   "mins": 45,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "南展望室 9:30〜22:00（最終入室21:30）",
+   "when_en": "South deck 9:30–22:00 (last entry 21:30)",
+   "book": "no",
+   "tip_ja": "富士山は空気の澄んだ冬の朝に見えやすいです。",
+   "tip_en": "Mt Fuji is most often visible on clear winter mornings.",
+   "pitfalls_ja": [
+    "南と北の展望室はそれぞれ月に2日ほど休室日があり、北展望室は17:30に閉まります"
+   ],
+   "pitfalls_en": [
+    "The south and north decks each close about two days a month, and the north deck closes at 17:30"
+   ],
+   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "access_ja": "都庁前駅（都営大江戸線）から直結。新宿駅西口から徒歩約10分",
+   "access_en": "Directly connected to Tochomae Station (Toei Oedo Line); about 10 min on foot from Shinjuku Station West Exit",
+   "commons_query": "Tokyo Metropolitan Government Building observatory view",
+   "wikipedia_en": "Tokyo Metropolitan Government Building",
+   "lat": 35.6896,
+   "lon": 139.6917,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "omoide",
+   "name_ja": "思い出横丁",
+   "name_en": "Omoide Yokocho",
+   "type": "nightlife",
+   "desc_ja": "新宿駅西口の線路沿いにある、戦後の闇市から続く細い路地です。焼き鳥やもつ焼きの数席だけの店が並び、煙の立つ昔ながらの飲み屋街の雰囲気が残っています。",
+   "desc_en": "Narrow lanes beside the tracks at Shinjuku's west exit, dating from the post-war black market. Tiny yakitori and offal-grill counters seat a handful of people each, in a smoky, old-style drinking alley.",
+   "mins": 60,
+   "cost_ja": "1人 2,000〜3,500円程度（数本の串と飲み物2〜3杯）",
+   "cost_en": "About ¥2,000–3,500 per person for skewers and 2–3 drinks",
+   "when_ja": "夕方以降",
+   "when_en": "Evenings",
+   "book": "no",
+   "pitfalls_ja": [
+    "席料やお通し（小さな前菜）の料金がかかる店があります",
+    "現金のみの店が多いです"
+   ],
+   "pitfalls_en": [
+    "Some places add a seating charge or an otoshi (small starter) charge",
+    "Many places are cash only"
+   ],
+   "commons_query": "Omoide Yokocho Shinjuku",
+   "wikipedia_en": "Omoide Yokochō",
+   "lat": 35.6929,
+   "lon": 139.6995,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "goldengai",
+   "name_ja": "新宿ゴールデン街",
+   "name_en": "Shinjuku Golden Gai",
+   "type": "nightlife",
+   "desc_ja": "細い路地6本に、数席だけの小さなバーが約200軒ひしめく一角です。店ごとに映画・音楽などの個性があり、店主や常連と話しながら飲む場所です。",
+   "desc_en": "Six narrow alleys packed with around 200 tiny bars, many seating only a handful. Each bar has its own theme — film, music, punk — and the point is to chat with the owner and regulars.",
+   "mins": 90,
+   "cost_ja": "席料 500〜1,500円程度＋飲み物",
+   "cost_en": "Cover charge about ¥500–1,500 plus drinks",
+   "when_ja": "21時以降",
+   "when_en": "From around 21:00",
+   "book": "no",
+   "tip_ja": "席料は入口に表示されていることが多いので、入る前に確かめましょう。外国人歓迎と書かれた店から入ると気軽です。",
+   "tip_en": "Cover charges are usually posted on the door — check before going in. Bars with a 'welcome' sign in English are an easy start.",
+   "pitfalls_ja": [
+    "店内の撮影を断る店が多く、路地での撮影を禁じる掲示もあります",
+    "常連だけの店もあります"
+   ],
+   "pitfalls_en": [
+    "Many bars do not allow photos inside, and signs ask visitors not to photograph in the alleys",
+    "Some bars are for regulars only"
+   ],
+   "commons_query": "Shinjuku Golden Gai alley",
+   "wikipedia_en": "Golden Gai",
+   "lat": 35.694,
+   "lon": 139.7046,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "kabukicho",
+   "name_ja": "歌舞伎町・ゴジラヘッド",
+   "name_en": "Kabukicho & the Godzilla Head",
+   "type": "sight",
+   "desc_ja": "日本最大級の繁華街で、ネオンの通りに飲食店・映画館・ゲームセンターが集まります。新宿東宝ビルの8階のテラスから、実物大とされるゴジラの頭が通りを見下ろしています。",
+   "desc_en": "One of Japan's largest entertainment districts: neon streets of restaurants, cinemas and game arcades. A life-size Godzilla head peers over the street from the 8th-floor terrace of the Shinjuku Toho Building.",
+   "mins": 30,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "when_ja": "日没後",
+   "when_en": "After dark",
+   "book": "no",
+   "pitfalls_ja": [
+    "路上で店に誘う客引きにはついて行かないでください。法外な料金を請求される被害が報告されています"
+   ],
+   "pitfalls_en": [
+    "Don't follow street touts into bars — overcharging scams are reported"
+   ],
+   "access_ja": "新宿駅東口から徒歩約5分、西武新宿駅から徒歩約3分",
+   "access_en": "About 5 min on foot from Shinjuku Station East Exit, 3 min from Seibu-Shinjuku Station",
+   "commons_query": "Godzilla head Shinjuku Toho Building",
+   "wikipedia_en": "Kabukichō",
+   "lat": 35.695,
+   "lon": 139.7019,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "isetan",
+   "name_ja": "伊勢丹新宿店",
+   "name_en": "Isetan Shinjuku",
+   "type": "shopping",
+   "desc_ja": "1933年から続く本館の建物で知られる百貨店です。地下の食料品売り場には和菓子・弁当・総菜が並び、手土産やホテルでの夕食を選べます。",
+   "desc_en": "A department store in a landmark 1933 building. The basement food hall sells wagashi sweets, bento and prepared dishes — good for gifts or a hotel-room dinner.",
+   "mins": 60,
+   "book": "no",
+   "tip_ja": "海外のパスポートを提示すると、免税の手続きができます（購入額の条件あり）。",
+   "tip_en": "Tax-free shopping is available with a foreign passport (minimum purchase applies).",
+   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "access_ja": "新宿三丁目駅（丸ノ内線・副都心線・都営新宿線）から直結",
+   "access_en": "Directly connected to Shinjuku-sanchome Station (Marunouchi, Fukutoshin and Toei Shinjuku lines)",
+   "commons_query": "Isetan Shinjuku main building",
+   "wikipedia_en": "Isetan",
+   "lat": 35.6917,
+   "lon": 139.7046,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [0, 5, 4, 3],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "ラーメン",
+   "name_en": "Ramen",
+   "desc_ja": "駅の周りに有名店が集まり、煮干しや濃厚な豚骨など種類も豊富です。多くの店は入口の券売機で先に食券を買います。",
+   "desc_en": "Well-known shops cluster around the station, from dried-sardine broths to rich pork-bone styles. Most have a ticket machine at the door — buy your ticket before sitting down.",
+   "price_ja": "1杯 1,000〜1,500円程度",
+   "price_en": "About ¥1,000–1,500 a bowl"
+  },
+  {
+   "id": "e2",
+   "kind": "eat",
+   "name_ja": "焼き鳥・もつ焼き",
+   "name_en": "Yakitori",
+   "desc_ja": "思い出横丁の小さな店で、炭火の串を1本ずつ注文します。塩かタレかを選べます。",
+   "desc_en": "Order charcoal-grilled skewers one at a time at the counters of Omoide Yokocho — choose salt (shio) or sweet sauce (tare).",
+   "price_ja": "1本 200〜400円程度",
+   "price_en": "About ¥200–400 a skewer"
+  },
+  {
+   "id": "e3",
+   "kind": "buy",
+   "name_ja": "家電・カメラ（ヨドバシカメラ・ビックカメラ）",
+   "name_en": "Electronics and cameras (Yodobashi, Bic Camera)",
+   "desc_ja": "西口と東口に大型の家電店があり、カメラ・イヤホン・炊飯器などを免税で買えます。",
+   "desc_en": "Big electronics stores on both sides of the station sell cameras, earphones and rice cookers, with tax-free service."
+  },
+  {
+   "id": "e4",
+   "kind": "buy",
+   "name_ja": "デパ地下の和菓子",
+   "name_en": "Wagashi from the food halls",
+   "desc_ja": "伊勢丹・高島屋・京王・小田急の地下で、老舗の和菓子を個包装の詰め合わせで買えます。",
+   "desc_en": "Boxes of individually wrapped sweets from long-established makers in the basements of Isetan, Takashimaya, Keio and Odakyu.",
+   "price_ja": "1箱 1,000〜3,000円程度",
+   "price_en": "About ¥1,000–3,000 a box"
+  }
+ ],
+ "budget": {
+  "lunch": [1000, 2500],
+  "dinner": [3000, 8000],
+  "drink": [600, 1200],
+  "cafe": [600, 1200]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "成田空港",
+    "from_en": "Narita Airport",
+    "min": 80,
+    "how_ja": "JR 成田エクスプレス（全席指定、乗り換えなし）",
+    "how_en": "JR Narita Express, no change (reserved seats)"
+   },
+   {
+    "from_ja": "羽田空港",
+    "from_en": "Haneda Airport",
+    "min": 45,
+    "how_ja": "京急線で品川へ、JR山手線に乗り換え。空港リムジンバスもあります",
+    "how_en": "Keikyu Line to Shinagawa, then JR Yamanote Line; airport limousine buses also run"
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "東京駅（新幹線）",
+    "from_en": "Tokyo Station (bullet train)",
+    "min": 15,
+    "how_ja": "JR中央線快速（乗り換えなし）",
+    "how_en": "JR Chuo Line Rapid, no change"
+   }
+  ],
+  "walk_ja": "西口（高層ビル・都庁）と東口（百貨店・歌舞伎町）は駅をはさんで分かれています。駅の中の通路で行き来できますが、出口の名前を確かめて歩くと迷いません。",
+  "walk_en": "The west side (skyscrapers, city hall) and east side (department stores, Kabukicho) are split by the station. Passages run through it, but follow the exit names to avoid getting lost."
+ },
+ "from_here": [
+  {
+   "to_ja": "渋谷",
+   "to_en": "Shibuya",
+   "min": 7,
+   "how_ja": "JR山手線",
+   "how_en": "JR Yamanote Line",
+   "area": "shibuya"
+  },
+  {
+   "to_ja": "池袋",
+   "to_en": "Ikebukuro",
+   "min": 6,
+   "how_ja": "JR埼京線・湘南新宿ライン",
+   "how_en": "JR Saikyo Line or Shonan-Shinjuku Line",
+   "area": "ikebukuro"
+  },
+  {
+   "to_ja": "東京駅",
+   "to_en": "Tokyo Station",
+   "min": 15,
+   "how_ja": "JR中央線快速",
+   "how_en": "JR Chuo Line Rapid",
+   "area": "tokyo-station"
+  },
+  {
+   "to_ja": "箱根湯本",
+   "to_en": "Hakone-Yumoto",
+   "min": 85,
+   "how_ja": "小田急ロマンスカー（全席指定）",
+   "how_en": "Odakyu Romancecar (reserved seats)"
+  }
+ ],
+ "local_take_ja": "地元の人は、待ち合わせの目印に新宿駅の出口の名前（東口・南口・西口など）を使います。人の多い東口の大通りより、新宿三丁目の裏通りの居酒屋で飲むことが多い街です。",
+ "local_take_en": "Locals arrange to meet by exit name (East, South, West) because the station is so large, and tend to drink in the back-street izakaya of Shinjuku-sanchome rather than on the main East Exit avenues.",
+ "good_to_know_ja": [
+  "新宿駅・新宿三丁目駅・西武新宿駅・都庁前駅は、別の駅です。地図アプリで降りる駅を確かめましょう",
+  "高速バスは南口の「バスタ新宿」から出ます"
+ ],
+ "good_to_know_en": [
+  "Shinjuku, Shinjuku-sanchome, Seibu-Shinjuku and Tochomae are separate stations — check which one your route uses",
+  "Highway buses leave from Busta Shinjuku at the South Exit"
+ ],
+ "sources": [
+  "https://www.env.go.jp/garden/shinjukugyoen/english/2_guide/guide.html",
+  "https://www.zaimu.metro.tokyo.lg.jp/documents/d/zaimu/250404minamisaikai-pdf",
+  "https://www.gotokyo.org/en/spot/63/",
+  "https://www.kanpai-japan.com/tokyo/godzilla-head-shinjuku",
+  "https://www.roughguides.com/article/tokyos-tiniest-drinking-dens-a-guide-to-golden-gai"
+ ],
+ "checked": "2026-12-29",
+ "status": "verified"
+}

@@ -1,0 +1,235 @@
+{
+ "tagline_ja": "平安神宮・南禅寺・哲学の道。寺と庭と美術館が集まる東山のふもと",
+ "tagline_en": "Heian Shrine, Nanzen-ji and the Philosopher's Path — temples, gardens and museums at the foot of the eastern hills",
+ "intro_ja": "東山・岡崎は、京都の東の山のふもとに寺と庭が続く地区です。朱色の大鳥居の平安神宮と美術館が並ぶ岡崎公園を中心に、南禅寺・知恩院、銀閣寺へ続く哲学の道があります。祇園へも歩いて行け、夜は静かです。",
+ "intro_en": "A district of temples and gardens along the foot of Kyoto's eastern hills. Around Okazaki Park, with Heian Shrine's giant vermilion torii and the art museums, are Nanzen-ji, Chion-in and the Philosopher's Path leading to Ginkaku-ji. Gion is walkable, and nights are quiet.",
+ "known_for": ["temples-shrines", "nature", "museums", "history"],
+ "feel": {
+  "price": 3,
+  "pace": "calm",
+  "night": "quiet",
+  "best_time_ja": "朝。桜は3月下旬〜4月上旬、紅葉は11月中旬〜下旬",
+  "best_time_en": "Mornings; cherry blossom late March – early April, autumn leaves mid- to late November"
+ },
+ "stay_if_ja": [
+  "寺と庭を朝の静かな時間に歩きたい",
+  "祇園まで歩いて行けて、夜は静かな場所に泊まりたい"
+ ],
+ "stay_if_en": [
+  "Temples and gardens in the quiet early morning",
+  "Walking distance to Gion with peaceful nights"
+ ],
+ "skip_if_ja": [
+  "新幹線や関西空港への移動が多い：京都駅へは地下鉄の乗り換えが必要です",
+  "夜遅くまで食事や買い物をしたい：店は早めに閉まります"
+ ],
+ "skip_if_en": [
+  "Frequent shinkansen or airport trips: Kyoto Station needs a subway change",
+  "Late dining and shopping: shops and restaurants close early"
+ ],
+ "highlights": [
+  {
+   "id": "heian",
+   "name_ja": "平安神宮",
+   "name_en": "Heian Shrine",
+   "type": "sight",
+   "desc_ja": "平安京の宮殿を縮小して再現した、朱色と緑の社殿の神社です。高さ約24mの大鳥居が岡崎のシンボル。社殿の裏に、池と桜で知られる神苑（庭園）があります。",
+   "desc_en": "A shrine whose vermilion-and-green halls are a scaled-down replica of the ancient imperial palace. Its giant torii is Okazaki's landmark, and behind the halls lies a garden famous for its ponds and weeping cherries.",
+   "mins": 60,
+   "cost_ja": "境内は無料、神苑 600円",
+   "cost_en": "Grounds free; garden ¥600",
+   "fee": 600,
+   "book": "no",
+   "tags": ["kids_ok", "stroller_ok"],
+   "commons_query": "Heian Shrine Kyoto",
+   "wikipedia_en": "Heian Shrine",
+   "lat": 35.016,
+   "lon": 135.7824,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "nanzenji",
+   "name_ja": "南禅寺",
+   "name_en": "Nanzen-ji Temple",
+   "type": "culture",
+   "desc_ja": "禅宗の大寺院で、巨大な三門と、境内を横切るれんが造りの水路橋「水路閣」で知られます。周りには湯豆腐の老舗が並びます。",
+   "desc_en": "A major Zen temple known for its huge Sanmon gate and the red-brick Meiji-era aqueduct that runs through the grounds. Old yudofu (simmered tofu) restaurants line the approach.",
+   "mins": 60,
+   "cost_ja": "境内は無料。三門 600円、方丈などは別料金",
+   "cost_en": "Grounds free; Sanmon gate ¥600, other halls charged separately",
+   "fee": 600,
+   "book": "no",
+   "tip_ja": "三門に上ると、京都の街を見渡せます。",
+   "tip_en": "Climbing the Sanmon gate gives a view across the city.",
+   "tags": ["kids_ok"],
+   "access_ja": "地下鉄東西線の蹴上駅から歩いて約10分",
+   "access_en": "About 10 min on foot from Keage Station (Tozai Line)",
+   "commons_query": "Nanzen-ji Suirokaku aqueduct",
+   "wikipedia_en": "Nanzen-ji",
+   "lat": 35.0112,
+   "lon": 135.7944,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "tetsugaku",
+   "name_ja": "哲学の道",
+   "name_en": "Philosopher's Path",
+   "type": "nature",
+   "desc_ja": "南禅寺の北から銀閣寺まで、疎水沿いに約2km続く石の小道です。哲学者が散歩したことから名付けられ、春は桜のトンネルになります。",
+   "desc_en": "A stone path of about 2 km beside a canal, from north of Nanzen-ji to Ginkaku-ji, named after a philosopher who walked it daily. In spring it becomes a tunnel of cherry blossom.",
+   "mins": 45,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "桜は3月下旬〜4月上旬",
+   "when_en": "Cherry blossom late March to early April",
+   "book": "no",
+   "tags": ["kids_ok", "stroller_ok"],
+   "commons_query": "Philosopher's Path Kyoto",
+   "wikipedia_en": "Philosopher's Walk",
+   "lat": 35.0218,
+   "lon": 135.7946,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "ginkakuji",
+   "name_ja": "銀閣寺（慈照寺）",
+   "name_en": "Ginkaku-ji (Silver Pavilion)",
+   "type": "culture",
+   "desc_ja": "室町時代の将軍・足利義政の山荘を寺にしたもので、世界遺産です。「銀閣」と呼ばれますが銀は貼られていません。砂を盛った庭と苔の庭を歩いて回ります。",
+   "desc_en": "A World Heritage temple built as the retreat of the 15th-century shogun Ashikaga Yoshimasa. Despite the name the pavilion was never covered in silver; visitors follow a path through sculpted sand and moss gardens.",
+   "mins": 60,
+   "cost_ja": "大人 500円",
+   "cost_en": "Adults ¥500",
+   "fee": 500,
+   "book": "no",
+   "tags": ["kids_ok"],
+   "commons_query": "Ginkaku-ji Kyoto",
+   "wikipedia_en": "Ginkaku-ji",
+   "lat": 35.027,
+   "lon": 135.7982,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "chionin",
+   "name_ja": "知恩院",
+   "name_en": "Chion-in Temple",
+   "type": "culture",
+   "desc_ja": "浄土宗の総本山です。高さ約24mの三門は、日本最大級の木造の門です。",
+   "desc_en": "Head temple of the Jodo (Pure Land) school, whose Sanmon gate, about 24 m tall, is one of Japan's largest wooden gates.",
+   "mins": 45,
+   "book": "no",
+   "pitfalls_ja": [
+    "三門の先の石段は急で長く、ベビーカーでは登れません"
+   ],
+   "pitfalls_en": [
+    "The stone steps beyond the gate are long and steep — not possible with a stroller"
+   ],
+   "tags": ["kids_ok"],
+   "commons_query": "Chion-in Sanmon gate",
+   "wikipedia_en": "Chion-in",
+   "lat": 35.005,
+   "lon": 135.7834,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "kyocera",
+   "name_ja": "京都市京セラ美術館",
+   "name_en": "Kyoto City KYOCERA Museum of Art",
+   "type": "culture",
+   "desc_ja": "1933年の建物を改装した、日本で最も古い公立美術館の一つです。日本画を中心とした所蔵品展と企画展が開かれています。",
+   "desc_en": "One of Japan's oldest public art museums, in a renovated 1933 building, with collection displays centred on Japanese-style painting and temporary exhibitions.",
+   "mins": 90,
+   "cost_ja": "展覧会によります",
+   "cost_en": "Depends on the exhibition",
+   "book": "no",
+   "tags": ["rainy_day", "stroller_ok"],
+   "commons_query": "Kyoto City KYOCERA Museum of Art",
+   "wikipedia_en": "Kyoto City Museum of Art",
+   "lat": 35.0124,
+   "lon": 135.7826,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [1, 2, 3],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "湯豆腐",
+   "name_en": "Yudofu (simmered tofu)",
+   "desc_ja": "南禅寺の門前は湯豆腐の名所で、庭を眺めながらコースで食べる老舗があります。",
+   "desc_en": "The approach to Nanzen-ji is famous for yudofu, often served as a set meal overlooking a garden.",
+   "price_ja": "コース 3,000〜4,500円程度",
+   "price_en": "About ¥3,000–4,500 for a set"
+  },
+  {
+   "id": "e2",
+   "kind": "eat",
+   "name_ja": "うどん・そば",
+   "name_en": "Udon and soba",
+   "desc_ja": "岡崎の周りに、京風の出汁のうどんの人気店があります。",
+   "desc_en": "Okazaki has popular noodle shops serving udon in Kyoto-style broth.",
+   "price_ja": "1杯 900〜1,500円程度",
+   "price_en": "About ¥900–1,500"
+  },
+  {
+   "id": "e3",
+   "kind": "eat",
+   "name_ja": "哲学の道のカフェ",
+   "name_en": "Cafés on the Philosopher's Path",
+   "desc_ja": "疎水沿いの道に、和菓子や抹茶を出す茶店とカフェが点在します。",
+   "desc_en": "Teahouses and cafés serving matcha and sweets are dotted along the canal path."
+  }
+ ],
+ "budget": {
+  "lunch": [1200, 4000],
+  "dinner": [3500, 10000],
+  "drink": [600, 1200],
+  "cafe": [700, 1500]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "関西空港",
+    "from_en": "Kansai Airport",
+    "min": 100,
+    "how_ja": "JR特急はるかで京都駅、地下鉄烏丸線・東西線を乗り継ぎ",
+    "how_en": "JR Haruka to Kyoto, then the Karasuma and Tozai subway lines"
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "京都駅（新幹線）",
+    "from_en": "Kyoto Station (bullet train)",
+    "min": 20,
+    "how_ja": "地下鉄烏丸線で烏丸御池、東西線に乗り換えて東山駅。タクシーなら約20分",
+    "how_en": "Karasuma Line to Karasuma-Oike, change to the Tozai Line for Higashiyama; about 20 min by taxi"
+   }
+  ],
+  "walk_ja": "平安神宮・美術館・知恩院は東山駅から歩いて約10分。南禅寺へは約15分、哲学の道を銀閣寺まで歩くと約30分です。",
+  "walk_en": "Heian Shrine, the art museum and Chion-in are about 10 min from Higashiyama Station on foot. Nanzen-ji is about 15 min; the Philosopher's Path to Ginkaku-ji takes about 30 min."
+ },
+ "from_here": [
+  {"to_ja": "祇園・八坂神社", "to_en": "Gion & Yasaka Shrine", "min": 15, "how_ja": "徒歩（知恩院・円山公園を通って）", "how_en": "On foot via Chion-in and Maruyama Park", "area": "gion"},
+  {"to_ja": "京都駅", "to_en": "Kyoto Station", "min": 20, "how_ja": "地下鉄東西線・烏丸線（烏丸御池で乗り換え）", "how_en": "Tozai and Karasuma lines, change at Karasuma-Oike", "area": "kyoto-station"},
+  {"to_ja": "二条城", "to_en": "Nijo Castle", "min": 10, "how_ja": "地下鉄東西線（乗り換えなし）", "how_en": "Tozai Line, no change", "area": "nijo"}
+ ],
+ "local_take_ja": "地元の人は、哲学の道を桜の時期の早朝か、人の少ない初夏の新緑のころに歩きます。秋の紅葉の名所・永観堂は、11月の週末は非常に混みます。",
+ "local_take_en": "Locals walk the Philosopher's Path early on spring mornings or in the fresh green of early summer. Eikan-do, a famous autumn-leaf temple nearby, is extremely crowded on November weekends.",
+ "good_to_know_ja": [
+  "寺の拝観は16〜17時ごろに受付が終わるところが多いです",
+  "紅葉の時期は、拝観料が上がったり、夜間の特別拝観が別料金になったりする寺があります"
+ ],
+ "good_to_know_en": [
+  "Many temples stop admitting visitors around 16:00–17:00",
+  "In the autumn-leaf season some temples raise admission or charge separately for evening illuminations"
+ ],
+ "sources": [
+  "https://www.nippon.com/en/japan-data/h01822/",
+  "https://www.fodors.com/world/asia/japan/kyoto/review-135640.html",
+  "https://www.keihan.co.jp/travel/en/sightseeing/area/eastern-kyoto.html"
+ ],
+ "checked": "2026-12-29",
+ "status": "draft"
+}

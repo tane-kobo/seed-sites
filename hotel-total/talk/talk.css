@@ -1,8 +1,10 @@
 /* 会話カード（食事制限・アレルギー／救急）。../style.css（base.css＋hotel-total.css）の変数を使う。scripts/build_talk.py のページ用 */
 .talk{--card-bg:light-dark(#fff,#000);--card-ink:light-dark(#0b0d10,#fff);--pick:var(--ac);--emg:light-dark(#c62828,#ff7a70)}
 main.tk{max-width:1180px;padding-bottom:56px}
-.tk-top{display:flex;justify-content:flex-end;margin-top:12px}
-.tl-lang{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--sub)}
+.tk-top{display:flex;justify-content:flex-end;align-items:center;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tk-mt{order:-1;font-size:12px;font-weight:600;color:var(--sub);border:1px solid var(--line);border-radius:999px;padding:2px 10px}
+.tk-mt[hidden]{display:none}
+.tl-lang{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--sub)}.tl-lang span{white-space:nowrap;flex:none}
 .tl-lang select{margin:0;width:auto;min-width:170px;min-height:44px}
 .tk-head h1{margin-top:10px}
 .tk-crumb{font-size:13px;margin:4px 0 0}

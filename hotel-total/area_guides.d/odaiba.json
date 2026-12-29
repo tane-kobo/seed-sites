@@ -1,0 +1,237 @@
+{
+ "tagline_ja": "レインボーブリッジと海辺の公園、豊洲市場。湾岸の埋め立て地",
+ "tagline_en": "Rainbow Bridge views, a seaside park and Toyosu Market on Tokyo Bay",
+ "intro_ja": "お台場は、東京湾の埋め立て地につくられた街です。砂浜のある海浜公園からレインボーブリッジと都心の高層ビルを眺められ、大型のショッピングモールが集まります。隣の豊洲には、築地から移った東京の中央卸売市場があります。都心から無人運転の「ゆりかもめ」で海を渡って行きます。",
+ "intro_en": "Odaiba is built on reclaimed land in Tokyo Bay. Its sandy seaside park looks across to Rainbow Bridge and the city skyline, and big shopping malls cluster nearby. Neighbouring Toyosu is home to Tokyo's central wholesale market, which moved here from Tsukiji. The driverless Yurikamome line crosses the bay from central Tokyo.",
+ "known_for": ["waterfront", "views", "family", "shopping", "markets"],
+ "feel": {
+  "price": 2,
+  "pace": "calm",
+  "night": "quiet",
+  "best_time_ja": "夕方から日没後（レインボーブリッジの夜景）",
+  "best_time_en": "Late afternoon into dusk, for the lit-up Rainbow Bridge"
+ },
+ "stay_if_ja": [
+  "子ども連れで、広い公園や屋内の遊び場の近くに泊まりたい",
+  "海とレインボーブリッジが見える部屋に泊まりたい"
+ ],
+ "stay_if_en": [
+  "Families wanting open space and indoor attractions nearby",
+  "A room with views of the bay and Rainbow Bridge"
+ ],
+ "skip_if_ja": [
+  "毎日あちこちへ観光に出かける：ゆりかもめは時間がかかり、都心へ出るのに乗り換えが必要です",
+  "夜も食事や飲み歩きを楽しみたい：モールが閉まると静かになります"
+ ],
+ "skip_if_en": [
+  "Daily sightseeing across the city: the Yurikamome is slow and most trips need a change",
+  "Evenings out: things go quiet once the malls close"
+ ],
+ "highlights": [
+  {
+   "id": "seasidepark",
+   "name_ja": "お台場海浜公園・レインボーブリッジ",
+   "name_en": "Odaiba Seaside Park & Rainbow Bridge",
+   "type": "nature",
+   "desc_ja": "人工の砂浜が続く海辺の公園で、正面にレインボーブリッジと都心の高層ビル、自由の女神像のレプリカが見えます。夜は橋がライトアップされます。",
+   "desc_en": "A seaside park along an artificial beach, facing Rainbow Bridge, the city skyline and a replica of the Statue of Liberty. The bridge is lit up at night.",
+   "mins": 45,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "日没前後",
+   "when_en": "Around sunset",
+   "book": "no",
+   "tip_ja": "レインボーブリッジは歩いて渡れる遊歩道があり、都心側から歩いて来ることもできます。",
+   "tip_en": "Rainbow Bridge has a pedestrian walkway, so you can also walk over from the city side.",
+   "pitfalls_ja": [
+    "海水浴はできません（泳げるのはイベントの日だけです）"
+   ],
+   "pitfalls_en": [
+    "Swimming is not allowed except at special events"
+   ],
+   "tags": ["kids_ok", "stroller_ok"],
+   "access_ja": "お台場海浜公園駅（ゆりかもめ）から徒歩約3分",
+   "access_en": "About 3 min on foot from Odaiba-kaihinkoen Station (Yurikamome)",
+   "commons_query": "Odaiba Seaside Park Rainbow Bridge",
+   "wikipedia_en": "Odaiba",
+   "lat": 35.6298,
+   "lon": 139.7745,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "toyosu",
+   "name_ja": "豊洲市場",
+   "name_en": "Toyosu Market",
+   "type": "dining",
+   "desc_ja": "2018年に築地から移った東京の中央卸売市場です。見学者用の通路の窓から、マグロのせりや仲卸の売り場を見下ろせます。市場の中の寿司店や食堂で、朝から新鮮な魚を食べられます。",
+   "desc_en": "Tokyo's central wholesale market, moved here from Tsukiji in 2018. Visitor walkways look down through windows on the tuna auction and wholesale floors, and the market's sushi counters and diners serve fresh fish from early morning.",
+   "mins": 90,
+   "cost_ja": "見学は無料",
+   "cost_en": "Free to visit",
+   "fee": 0,
+   "when_ja": "5:00〜17:00。マグロのせりは早朝（5時半〜6時半ごろ）",
+   "when_en": "5:00–17:00; the tuna auction is early morning (roughly 5:30–6:30)",
+   "book": "no",
+   "tip_ja": "せりを間近で見られる低い階の見学デッキは、事前の抽選制です。上の階の窓からなら予約なしで見られます。",
+   "tip_en": "The close-up lower observation deck for the auction is by advance lottery; the upper-floor windows need no booking.",
+   "pitfalls_ja": [
+    "日曜・祝日と、市場の休みの日（主に水曜）は休みです。行く前に市場の営業日のカレンダーを確かめましょう",
+    "ゆりかもめの始発は5時台なので、せりに間に合わせるにはタクシーが必要なことがあります"
+   ],
+   "pitfalls_en": [
+    "Closed on Sundays, public holidays and market holidays (mostly Wednesdays) — check the market calendar first",
+    "The first Yurikamome trains run after 5:00, so reaching the auction may need a taxi"
+   ],
+   "tags": ["kids_ok"],
+   "access_ja": "市場前駅（ゆりかもめ）から直結",
+   "access_en": "Connected to Shijo-mae Station (Yurikamome)",
+   "commons_query": "Toyosu Market tuna auction",
+   "wikipedia_en": "Toyosu Market",
+   "lat": 35.645,
+   "lon": 139.784,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "miraikan",
+   "name_ja": "日本科学未来館",
+   "name_en": "Miraikan (National Museum of Emerging Science)",
+   "type": "culture",
+   "desc_ja": "ロボットや宇宙、地球環境を体験型の展示で紹介する科学館です。展示の多くに英語の説明があります。",
+   "desc_en": "A science museum with hands-on exhibits on robotics, space and the planet, most with English explanations.",
+   "mins": 120,
+   "cost_ja": "常設展 大人 630円",
+   "cost_en": "Permanent exhibitions: adults ¥630",
+   "fee": 630,
+   "when_ja": "10:00〜17:00",
+   "when_en": "10:00–17:00",
+   "book": "no",
+   "pitfalls_ja": [
+    "改修工事のため、2026年10月1日から2027年4月22日まで休館しています",
+    "火曜日は休館です（祝日と長期休みの時期は開館することがあります）"
+   ],
+   "pitfalls_en": [
+    "Closed for refurbishment from 1 October 2026 to 22 April 2027",
+    "Closed on Tuesdays (sometimes open on holidays and during school breaks)"
+   ],
+   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "access_ja": "テレコムセンター駅（ゆりかもめ）から徒歩約4分",
+   "access_en": "About 4 min on foot from Telecom Center Station (Yurikamome)",
+   "commons_query": "Miraikan Odaiba building",
+   "wikipedia_en": "Miraikan",
+   "lat": 35.6193,
+   "lon": 139.7766,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "malls",
+   "name_ja": "お台場のショッピングモール",
+   "name_en": "Odaiba shopping malls",
+   "type": "shopping",
+   "desc_ja": "ダイバーシティ東京プラザ・アクアシティお台場・デックス東京ビーチなどの大型モールが駅のまわりに集まり、屋内の遊び場や海の見えるレストランがあります。",
+   "desc_en": "Big malls — DiverCity Tokyo Plaza, Aqua City and DECKS Tokyo Beach — cluster near the stations, with indoor play attractions and bay-view restaurants.",
+   "mins": 90,
+   "book": "no",
+   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "commons_query": "Aqua City Odaiba",
+   "wikipedia_en": "Odaiba",
+   "lat": 35.6268,
+   "lon": 139.7745,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [1, 3, 0],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "豊洲市場の寿司と海鮮丼",
+   "name_en": "Sushi and seafood bowls at Toyosu",
+   "desc_ja": "市場の中の食堂は早朝から開き、多くは昼過ぎに閉まります。人気店は朝から行列になります。",
+   "desc_en": "The market restaurants open at dawn and most close by early afternoon; the popular ones have queues from the start.",
+   "price_ja": "1人 3,000〜6,000円程度",
+   "price_en": "About ¥3,000–6,000 per person"
+  },
+  {
+   "id": "e2",
+   "kind": "eat",
+   "name_ja": "海の見えるレストラン",
+   "name_en": "Bay-view restaurants",
+   "desc_ja": "モールの海側の店から、レインボーブリッジの夜景を見ながら食事ができます。",
+   "desc_en": "Restaurants on the bay side of the malls look out on Rainbow Bridge at night."
+  }
+ ],
+ "budget": {
+  "lunch": [1200, 3000],
+  "dinner": [2500, 7000],
+  "drink": [600, 1200],
+  "cafe": [600, 1200]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "羽田空港",
+    "from_en": "Haneda Airport",
+    "min": 30,
+    "how_ja": "空港リムジンバス（乗り換えなし）",
+    "how_en": "Airport limousine bus, no change"
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "東京駅（新幹線）",
+    "from_en": "Tokyo Station (bullet train)",
+    "min": 30,
+    "how_ja": "JR山手線で新橋へ、ゆりかもめに乗り換え",
+    "how_en": "JR Yamanote Line to Shimbashi, then the Yurikamome"
+   }
+  ],
+  "walk_ja": "お台場の中は、海浜公園とモールが歩いて10分ほどの範囲にあります。豊洲市場や未来館へはゆりかもめで数駅です。",
+  "walk_en": "In Odaiba itself the seaside park and malls are within about 10 min on foot; Toyosu Market and Miraikan are a few stops away on the Yurikamome."
+ },
+ "from_here": [
+  {
+   "to_ja": "新橋",
+   "to_en": "Shimbashi",
+   "min": 15,
+   "how_ja": "ゆりかもめ",
+   "how_en": "Yurikamome",
+   "area": "shimbashi"
+  },
+  {
+   "to_ja": "有明・豊洲",
+   "to_en": "Ariake & Toyosu",
+   "min": 10,
+   "how_ja": "ゆりかもめ",
+   "how_en": "Yurikamome",
+   "area": "ariake"
+  },
+  {
+   "to_ja": "新宿",
+   "to_en": "Shinjuku",
+   "min": 30,
+   "how_ja": "りんかい線・JR埼京線の直通（東京テレポート駅から）",
+   "how_en": "Rinkai Line through-train onto the JR Saikyo Line, from Tokyo Teleport",
+   "area": "shinjuku"
+  }
+ ],
+ "local_take_ja": "地元の人は、休日に子どもを連れてモールと海浜公園で1日過ごします。夕方に海浜公園でレインボーブリッジの点灯を見てから帰るのが定番です。",
+ "local_take_en": "Locals come with children for a day of malls and the seaside park, staying until Rainbow Bridge lights up at dusk.",
+ "good_to_know_ja": [
+  "ゆりかもめは一般の地下鉄と別の会社なので、乗り換えのたびに運賃がかかります。1日に何度も乗るなら1日乗車券が便利です",
+  "大型の実物大のガンダム像は2026年に撤去されました"
+ ],
+ "good_to_know_en": [
+  "The Yurikamome is run separately from the subways, so fares add up — a day pass pays off if you ride it several times",
+  "The life-size Gundam statue was removed in 2026"
+ ],
+ "sources": [
+  "https://www.shijou.metro.tokyo.lg.jp/english/toyosu/",
+  "https://asset.japan.travel/image/upload/v1767774751/pdf/2026_TIC/202601/2026_Toyosu_Fish_Market.pdf",
+  "https://www.miraikan.jst.go.jp/en/news/general/202503273946.html",
+  "https://www.miraikan.jst.go.jp/en/visit/admission",
+  "https://en.wikipedia.org/wiki/Statue_of_Unicorn_Gundam"
+ ],
+ "checked": "2026-12-29",
+ "status": "draft"
+}

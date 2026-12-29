@@ -80,8 +80,8 @@
    "阪急電鉄"
   ]
  },
- "stations_within_10min_walk": 6,
- "stations_within_20min_walk": 12,
+ "stations_within_10min_walk": 2,
+ "stations_within_20min_walk": 10,
  "same_name_stations": [],
  "sights": [
   {

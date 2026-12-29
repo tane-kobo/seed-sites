@@ -1,7 +1,7 @@
 {
  "id": "roppongi",
- "name_ja": "六本木・赤坂",
- "name_en": "Roppongi & Akasaka",
+ "name_ja": "六本木",
+ "name_en": "Roppongi",
  "prefecture_ja": "東京都",
  "prefecture_en": "Tokyo",
  "region": "kanto",
@@ -85,8 +85,8 @@
    "東京都"
   ]
  },
- "stations_within_10min_walk": 3,
- "stations_within_20min_walk": 13,
+ "stations_within_10min_walk": 2,
+ "stations_within_20min_walk": 6,
  "same_name_stations": [],
  "sights": [
   {

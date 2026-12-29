@@ -1,0 +1,226 @@
+{
+ "tagline_ja": "平和記念公園と原爆ドームへ歩いて行ける、広島の繁華街の中心",
+ "tagline_en": "Downtown Hiroshima, within walking distance of the Peace Memorial Park and A-Bomb Dome",
+ "intro_ja": "八丁堀・紙屋町は、広島の買い物と食事の中心です。屋根付きの本通商店街と百貨店が並び、西へ歩くと原爆ドームと平和記念公園、北には広島城と縮景園があります。お好み焼きの店が集まる「お好み村」もこの地区にあります。",
+ "intro_en": "Hiroshima's shopping and dining heart. The covered Hondori arcade and department stores line the streets; walk west to the Atomic Bomb Dome and Peace Memorial Park, or north to Hiroshima Castle and Shukkeien Garden. Okonomimura, a building full of okonomiyaki counters, is here too.",
+ "known_for": ["history", "museums", "dining", "shopping", "nightlife"],
+ "feel": {
+  "price": 2,
+  "pace": "lively",
+  "night": "busy",
+  "best_time_ja": "平和記念公園は朝。夜はお好み焼きと流川の飲食店",
+  "best_time_en": "The Peace Park in the morning; okonomiyaki and Nagarekawa's bars at night"
+ },
+ "stay_if_ja": [
+  "平和記念公園・原爆ドームへ歩いて行きたい（約10〜15分）",
+  "夜に食事や飲みに歩いて出かけたい"
+ ],
+ "stay_if_en": [
+  "Walking to the Peace Park and A-Bomb Dome, about 10–15 min",
+  "Dining and drinking out on foot at night"
+ ],
+ "skip_if_ja": [
+  "新幹線に乗る日が多い：広島駅へは路面電車で約15分かかります",
+  "静かな夜を過ごしたい：流川・薬研堀の周りは深夜までにぎやかです"
+ ],
+ "skip_if_en": [
+  "Frequent shinkansen days: Hiroshima Station is about 15 min by streetcar",
+  "Quiet nights: the Nagarekawa and Yagenbori area stays lively until late"
+ ],
+ "highlights": [
+  {
+   "id": "peacepark",
+   "name_ja": "平和記念公園と原爆ドーム",
+   "name_en": "Peace Memorial Park & Atomic Bomb Dome",
+   "type": "sight",
+   "desc_ja": "1945年8月6日の原子爆弾で壊滅した街の中心につくられた公園です。爆心地近くで骨組みだけが残った原爆ドームは、世界遺産です。慰霊碑・原爆の子の像・平和の灯が並びます。",
+   "desc_en": "A park built at the heart of the city destroyed by the atomic bomb on 6 August 1945. The skeletal Atomic Bomb Dome, left standing near the hypocentre, is a World Heritage Site; the Cenotaph, Children's Peace Monument and Peace Flame stand nearby.",
+   "mins": 60,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": ["kids_ok", "stroller_ok"],
+   "commons_query": "Atomic Bomb Dome Hiroshima",
+   "wikipedia_en": "Hiroshima Peace Memorial Park",
+   "lat": 34.3955,
+   "lon": 132.4536,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "museum",
+   "name_ja": "広島平和記念資料館",
+   "name_en": "Hiroshima Peace Memorial Museum",
+   "type": "culture",
+   "desc_ja": "被爆者の遺品や写真、証言で、原爆の被害と核兵器の問題を伝える資料館です。展示は日本語と英語で説明されています。",
+   "desc_en": "Belongings of victims, photographs and survivor testimony convey what the bomb did and the issue of nuclear weapons. Exhibits are labelled in Japanese and English.",
+   "mins": 90,
+   "cost_ja": "大人 200円（中学生以下無料）",
+   "cost_en": "Adults ¥200 (free for junior-high age and under)",
+   "fee": 200,
+   "when_ja": "開館直後が空いています。12月30・31日休館",
+   "when_en": "Quietest right after opening; closed 30–31 December",
+   "book": "no",
+   "pitfalls_ja": [
+    "昼前後は入館に列ができることがあります",
+    "被害の写真や遺品の展示があり、小さな子どもには衝撃が大きい場合があります"
+   ],
+   "pitfalls_en": [
+    "Queues to enter can form around midday",
+    "Graphic photographs and belongings of victims may be distressing for young children"
+   ],
+   "tags": ["rainy_day", "stroller_ok"],
+   "commons_query": "Hiroshima Peace Memorial Museum",
+   "wikipedia_en": "Hiroshima Peace Memorial Museum",
+   "lat": 34.3915,
+   "lon": 132.452,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "shukkeien",
+   "name_ja": "縮景園",
+   "name_en": "Shukkeien Garden",
+   "type": "nature",
+   "desc_ja": "江戸時代の広島藩主の庭で、池の周りに山・谷・橋を縮めて配した回遊式の庭園です。",
+   "desc_en": "The Edo-period garden of Hiroshima's feudal lords, a stroll garden with miniature hills, valleys and bridges around a central pond.",
+   "mins": 60,
+   "book": "no",
+   "tags": ["kids_ok"],
+   "commons_query": "Shukkeien Garden Hiroshima",
+   "wikipedia_en": "Shukkei-en",
+   "lat": 34.4003,
+   "lon": 132.4673,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "castle",
+   "name_ja": "広島城",
+   "name_en": "Hiroshima Castle",
+   "type": "sight",
+   "desc_ja": "堀に囲まれた城の跡で、原爆で倒壊した天守は戦後に再建されました。堀と石垣の周りは散歩道になっています。",
+   "desc_en": "A moated castle site whose keep, destroyed by the bomb, was rebuilt after the war. Paths circle the moat and stone walls.",
+   "mins": 45,
+   "cost_ja": "城の公園は無料",
+   "cost_en": "Castle grounds free",
+   "book": "no",
+   "tags": ["kids_ok", "stroller_ok"],
+   "commons_query": "Hiroshima Castle",
+   "wikipedia_en": "Hiroshima Castle",
+   "lat": 34.4027,
+   "lon": 132.4594,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "okonomimura",
+   "name_ja": "お好み村",
+   "name_en": "Okonomimura",
+   "type": "dining",
+   "desc_ja": "ビルの数フロアに、お好み焼きの小さな店が並ぶ建物です。鉄板のカウンターで、焼くところを目の前で見られます。",
+   "desc_en": "A building with several floors of small okonomiyaki counters, where the cooking happens on the griddle in front of you.",
+   "mins": 60,
+   "book": "no",
+   "tags": ["night"],
+   "commons_query": "Okonomimura Hiroshima",
+   "wikipedia_en": "Okonomiyaki",
+   "lat": 34.3922,
+   "lon": 132.4627,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "hondori",
+   "name_ja": "本通商店街",
+   "name_en": "Hondori shopping arcade",
+   "type": "shopping",
+   "desc_ja": "平和記念公園の東から延びる、広島で一番の屋根付きの商店街です。服・ドラッグストア・土産の店が並びます。",
+   "desc_en": "Hiroshima's main covered arcade, running east from the Peace Park, with fashion, drugstores and souvenir shops.",
+   "mins": 45,
+   "book": "no",
+   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "commons_query": "Hondori shopping street Hiroshima",
+   "wikipedia_en": "Hondōri",
+   "lat": 34.393,
+   "lon": 132.459,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [1, 0, 5, 4],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "広島風お好み焼き",
+   "name_en": "Hiroshima-style okonomiyaki",
+   "desc_ja": "生地・キャベツ・そば（または、うどん）・卵を重ねて焼く広島の焼き方です。大阪のように混ぜません。",
+   "desc_en": "Layered rather than mixed: batter, a mound of cabbage, noodles and egg, griddled in stages.",
+   "price_ja": "1枚 900〜1,500円程度",
+   "price_en": "About ¥900–1,500"
+  },
+  {
+   "id": "e2",
+   "kind": "eat",
+   "name_ja": "牡蠣",
+   "name_en": "Oysters",
+   "desc_ja": "広島は日本一の牡蠣の産地です。冬が旬で、焼き牡蠣・牡蠣フライを出す店が多くあります。",
+   "desc_en": "Hiroshima produces more oysters than anywhere else in Japan; they're best in winter, grilled or fried.",
+   "price_ja": "1,500〜3,500円程度",
+   "price_en": "About ¥1,500–3,500"
+  },
+  {
+   "id": "e3",
+   "kind": "buy",
+   "name_ja": "もみじ饅頭",
+   "name_en": "Momiji manju",
+   "desc_ja": "もみじの葉の形の焼き菓子で、広島の定番の土産です。",
+   "desc_en": "Maple-leaf-shaped cakes filled with bean paste or custard — Hiroshima's classic souvenir."
+  }
+ ],
+ "budget": {
+  "lunch": [900, 2000],
+  "dinner": [2500, 6000],
+  "drink": [500, 900],
+  "cafe": [450, 1100]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "広島空港",
+    "from_en": "Hiroshima Airport",
+    "min": 60,
+    "how_ja": "空港リムジンバス（広島駅または紙屋町方面へ）",
+    "how_en": "Airport limousine bus (to Hiroshima Station or the Kamiyacho area)"
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "広島駅（新幹線）",
+    "from_en": "Hiroshima Station (bullet train)",
+    "min": 15,
+    "how_ja": "路面電車（広電）。タクシーなら約10分",
+    "how_en": "Hiroden streetcar; about 10 min by taxi"
+   }
+  ],
+  "walk_ja": "本通・お好み村は八丁堀から歩いて5〜10分、原爆ドーム・平和記念公園へは約15分、広島城・縮景園へは約10〜15分です。",
+  "walk_en": "Hondori and Okonomimura are 5–10 min from Hatchobori on foot; the A-Bomb Dome and Peace Park about 15 min; Hiroshima Castle and Shukkeien 10–15 min."
+ },
+ "from_here": [
+  {"to_ja": "広島駅", "to_en": "Hiroshima Station", "min": 15, "how_ja": "路面電車", "how_en": "Streetcar", "area": "hiroshima"},
+  {"to_ja": "宮島", "to_en": "Miyajima", "min": 60, "how_ja": "路面電車かJRで宮島口、フェリーに乗り換え。平和記念公園から高速船でも", "how_en": "Streetcar or JR to Miyajimaguchi, then the ferry; or a high-speed boat from the Peace Park", "area": "miyajima"}
+ ],
+ "local_take_ja": "広島の人はお好み焼きに強いこだわりがあり、行きつけの店を持っています。平和記念公園は、地元の人にとって通勤や散歩で毎日通る場所でもあります。",
+ "local_take_en": "Hiroshima people are passionate about okonomiyaki and each has a favourite counter. The Peace Park is also part of locals' daily commute and evening walks.",
+ "good_to_know_ja": [
+  "路面電車（広電）は、市内のどこまで乗っても同じ運賃です",
+  "宮島へ渡ると、1人100円の訪問税がかかります（フェリーの運賃と一緒に払います）"
+ ],
+ "good_to_know_en": [
+  "Hiroden streetcars charge a flat fare within the city",
+  "Visitors to Miyajima pay a ¥100 visitor tax, collected with the ferry fare"
+ ],
+ "sources": [
+  "https://www.ana.co.jp/en/us/japan-travel-planner/hiroshima/0000009.html",
+  "https://www.city.hiroshima.lg.jp/english/peace/1029920/1009860.html",
+  "https://www.gltjp.com/en/article/item/20627/"
+ ],
+ "checked": "2026-12-29",
+ "status": "draft"
+}

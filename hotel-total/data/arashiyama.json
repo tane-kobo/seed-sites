@@ -80,8 +80,8 @@
    "京福電気鉄道"
   ]
  },
- "stations_within_10min_walk": 7,
- "stations_within_20min_walk": 9,
+ "stations_within_10min_walk": 4,
+ "stations_within_20min_walk": 8,
  "same_name_stations": [
   {
    "name_ja": "嵐山",

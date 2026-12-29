@@ -1,0 +1,357 @@
+{
+ "tagline_ja": "スクランブル交差点と若者文化の街。歩いて明治神宮・原宿・表参道へ",
+ "tagline_en": "The Scramble Crossing, youth fashion, and Meiji Jingu within walking distance",
+ "intro_ja": "渋谷は、東京の若者文化とファッションの中心です。駅前のスクランブル交差点を中心に店や飲食店が集まり、北へ歩くと原宿の竹下通り、並木道の表参道、森に囲まれた明治神宮があります。にぎやかな街と静かな神社を1日で回れるのが特徴です。",
+ "intro_en": "Shibuya is the centre of Tokyo's youth culture and fashion. Shops and restaurants surround the famous Scramble Crossing, and a walk north leads to Harajuku's Takeshita Street, the tree-lined boutiques of Omotesando and the forested Meiji Jingu shrine — busy streets and a quiet shrine in a single day.",
+ "known_for": [
+  "shopping",
+  "nightlife",
+  "views",
+  "temples-shrines",
+  "dining"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "very-busy",
+  "night": "busy",
+  "best_time_ja": "明治神宮は朝、交差点と展望台は日没前後",
+  "best_time_en": "Meiji Jingu in the morning; the crossing and rooftop views around sunset"
+ },
+ "stay_if_ja": [
+  "原宿・表参道・明治神宮を歩いて回りたい",
+  "夜も食事やバーを楽しみたい",
+  "新宿（約7分）・池袋へJR山手線で乗り換えなしで行きたい"
+ ],
+ "stay_if_en": [
+  "Walking to Harajuku, Omotesando and Meiji Jingu",
+  "Restaurants and bars into the night",
+  "Direct JR Yamanote Line trains to Shinjuku (about 7 min) and Ikebukuro"
+ ],
+ "skip_if_ja": [
+  "大きな荷物で動く：渋谷駅は再開発の工事が続き、乗り換えの通路が長く分かりにくいです",
+  "静かな宿のまわりがよい：駅の周りは深夜までにぎやかです"
+ ],
+ "skip_if_en": [
+  "Travelling with large luggage: Shibuya Station is still under redevelopment, with long, confusing transfer routes",
+  "Quiet surroundings: the station area stays busy late into the night"
+ ],
+ "highlights": [
+  {
+   "id": "scramble",
+   "name_ja": "渋谷スクランブル交差点・ハチ公像",
+   "name_en": "Shibuya Scramble Crossing & Hachiko statue",
+   "type": "sight",
+   "desc_ja": "信号が青になると、すべての方向から一斉に人が渡る世界的に有名な交差点です。駅前の忠犬ハチ公の像は、亡くなった飼い主を駅で待ち続けた犬の像で、待ち合わせの目印になっています。",
+   "desc_en": "The world-famous crossing where pedestrians surge from every direction at once when the lights change. The Hachiko statue beside it honours a dog that waited at the station for its late owner for years, and is Tokyo's classic meeting point.",
+   "mins": 20,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "金・土の夜が最も混みます",
+   "when_en": "Busiest on Friday and Saturday nights",
+   "book": "no",
+   "tip_ja": "上から眺めるなら、渋谷マークシティへの連絡通路（無料）や渋谷ヒカリエ11階のスカイロビー（無料）が手軽です。",
+   "tip_en": "For a free view from above, try the passage to Shibuya Mark City or the 11th-floor Sky Lobby of Shibuya Hikarie.",
+   "pitfalls_ja": [
+    "ハチ公像の前は待ち合わせの人で混み、写真を撮るには列に並ぶことがあります"
+   ],
+   "pitfalls_en": [
+    "The Hachiko statue is crowded with people meeting up; there may be a queue for photos"
+   ],
+   "tags": [
+    "kids_ok"
+   ],
+   "access_ja": "渋谷駅のハチ公口を出てすぐ",
+   "access_en": "Right outside the Hachiko Exit of Shibuya Station",
+   "commons_query": "Shibuya Scramble Crossing",
+   "wikipedia_en": "Shibuya Crossing",
+   "lat": 35.6595,
+   "lon": 139.7005,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "shibuyasky",
+   "name_ja": "渋谷スカイ",
+   "name_en": "Shibuya Sky",
+   "type": "sight",
+   "desc_ja": "駅直結の渋谷スクランブルスクエアの屋上にある展望台で、高さ約230mの屋外のデッキから交差点・新宿の高層ビル・晴れた日は富士山まで見渡せます。",
+   "desc_en": "An open-air rooftop deck about 230 m up on Shibuya Scramble Square, directly above the station, with views over the crossing, the Shinjuku skyline and, on clear days, Mt Fuji.",
+   "mins": 60,
+   "cost_ja": "Web 2,700円（15時以降 3,400円）。当日窓口は300円高くなります",
+   "cost_en": "Online ¥2,700 (¥3,400 from 15:00); ¥300 more at the counter on the day",
+   "fee": 2700,
+   "when_ja": "10:00〜22:30（最終入場21:20）",
+   "when_en": "10:00–22:30 (last entry 21:20)",
+   "book": "recommended",
+   "tip_ja": "日没の時間帯は人気で、数週間前に売り切れることがあります。早めにWebで日時を指定して買いましょう。",
+   "tip_en": "Sunset slots are popular and can sell out weeks ahead — book a timed ticket online early.",
+   "pitfalls_ja": [
+    "強風や雨のときは屋上が閉まり、屋内の展望フロアだけになります",
+    "屋上には大きな荷物や帽子などを持ち込めず、ロッカーに預けます"
+   ],
+   "pitfalls_en": [
+    "The rooftop closes in strong wind or rain, leaving only the indoor floor",
+    "Bags and loose items such as hats must go in lockers before the rooftop"
+   ],
+   "tags": [
+    "kids_ok"
+   ],
+   "access_ja": "渋谷駅から直結（渋谷スクランブルスクエア14階の入口から）",
+   "access_en": "Directly connected to Shibuya Station; entrance on the 14th floor of Shibuya Scramble Square",
+   "commons_query": "Shibuya Sky observation deck",
+   "wikipedia_en": "Shibuya Scramble Square",
+   "lat": 35.6584,
+   "lon": 139.7022,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "meijijingu",
+   "name_ja": "明治神宮",
+   "name_en": "Meiji Jingu",
+   "type": "sight",
+   "desc_ja": "明治天皇と昭憲皇太后をまつる神社で、約70万㎡の人工の森に囲まれています。大きな木の鳥居をくぐり、玉砂利の参道を10分ほど歩くと本殿に着きます。都心とは思えない静けさです。",
+   "desc_en": "The shrine of Emperor Meiji and Empress Shoken, set in a planted forest of some 70 hectares. Pass under giant wooden torii gates and walk about 10 min along gravel paths to the main hall — remarkably quiet for central Tokyo.",
+   "mins": 60,
+   "cost_ja": "無料（御苑は500円）",
+   "cost_en": "Free (the Inner Garden is ¥500)",
+   "fee": 0,
+   "when_ja": "日の出から日没まで（月によって変わります）",
+   "when_en": "Sunrise to sunset (times vary by month)",
+   "book": "no",
+   "tip_ja": "朝の早い時間は人が少なく、森の空気が澄んでいます。",
+   "tip_en": "Early morning is the quietest time, with the forest at its freshest.",
+   "pitfalls_ja": [
+    "冬は16時ごろに閉門するため、午後遅くに行くと入れないことがあります",
+    "正月の三が日は非常に混みます"
+   ],
+   "pitfalls_en": [
+    "In winter the gates close around 16:00, so a late-afternoon visit may be too late",
+    "Extremely crowded over the first three days of the New Year"
+   ],
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
+   "access_ja": "JR原宿駅・地下鉄明治神宮前駅から南の入口まで徒歩約1分",
+   "access_en": "About 1 min on foot from JR Harajuku or Meiji-jingumae Station to the south entrance",
+   "commons_query": "Meiji Jingu torii",
+   "wikipedia_en": "Meiji Shrine",
+   "lat": 35.6764,
+   "lon": 139.6993,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "takeshita",
+   "name_ja": "竹下通り（原宿）",
+   "name_en": "Takeshita Street, Harajuku",
+   "type": "shopping",
+   "desc_ja": "原宿駅前から続く約350mの通りで、10代向けの服や雑貨の店、クレープの店が並びます。「カワイイ」文化の発信地として知られています。",
+   "desc_en": "A 350 m lane opposite Harajuku Station lined with teen fashion, accessory shops and crêpe stands — the home of Tokyo's kawaii culture.",
+   "mins": 45,
+   "book": "no",
+   "tip_ja": "原宿のクレープは、生クリームと果物を包んで歩きながら食べるスタイルです。",
+   "tip_en": "Harajuku crêpes are rolled around cream and fruit and eaten on the go.",
+   "pitfalls_ja": [
+    "週末の午後は通りがほとんど進めないほど混みます。平日の午前が歩きやすいです"
+   ],
+   "pitfalls_en": [
+    "Weekend afternoons are shoulder-to-shoulder; weekday mornings are much easier"
+   ],
+   "tags": [
+    "kids_ok"
+   ],
+   "access_ja": "JR原宿駅の竹下口の目の前",
+   "access_en": "Directly opposite the Takeshita Exit of JR Harajuku Station",
+   "commons_query": "Takeshita Street Harajuku",
+   "wikipedia_en": "Takeshita Street",
+   "lat": 35.6716,
+   "lon": 139.7031,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "omotesando",
+   "name_ja": "表参道",
+   "name_en": "Omotesando",
+   "type": "shopping",
+   "desc_ja": "明治神宮の参道として造られたケヤキ並木の大通りです。海外ブランドの店が有名建築家の建物に入り、裏通りには小さなセレクトショップやカフェが集まります。",
+   "desc_en": "A zelkova-lined avenue originally built as the approach to Meiji Jingu. Global brands occupy buildings by famous architects, and the back streets hide small boutiques and cafés.",
+   "mins": 60,
+   "book": "no",
+   "tags": [
+    "stroller_ok"
+   ],
+   "commons_query": "Omotesando avenue zelkova",
+   "wikipedia_en": "Omotesandō",
+   "lat": 35.6672,
+   "lon": 139.709,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "nonbei",
+   "name_ja": "のんべい横丁",
+   "name_en": "Nonbei Yokocho",
+   "type": "nightlife",
+   "desc_ja": "JRの線路沿いにある、数席だけの小さな飲み屋が並ぶ路地です。新しいビルが並ぶ駅前とは対照的な、昔ながらの一角です。",
+   "desc_en": "A short alley of tiny bars beside the JR tracks, each seating just a few people — an old-style corner in contrast to the new towers around the station.",
+   "mins": 60,
+   "when_ja": "夜",
+   "when_en": "Evenings",
+   "book": "no",
+   "pitfalls_ja": [
+    "席料がかかる店や、現金のみの店があります"
+   ],
+   "pitfalls_en": [
+    "Some bars add a cover charge, and some are cash only"
+   ],
+   "commons_query": "Nonbei Yokocho Shibuya",
+   "wikipedia_en": "Shibuya",
+   "lat": 35.6597,
+   "lon": 139.7027,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [
+  2,
+  3,
+  4,
+  0
+ ],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "回転寿司・立ち食い寿司",
+   "name_en": "Conveyor-belt and standing sushi",
+   "desc_ja": "駅の周りに手ごろな寿司店が多く、タブレットで注文する店もあります。",
+   "desc_en": "Plenty of affordable sushi around the station, many with tablet ordering.",
+   "price_ja": "1皿 150〜600円程度",
+   "price_en": "About ¥150–600 a plate"
+  },
+  {
+   "id": "e2",
+   "kind": "eat",
+   "name_ja": "原宿のクレープ",
+   "name_en": "Harajuku crêpes",
+   "desc_ja": "竹下通りの名物。生クリームと果物を包んだ甘いもののほか、ツナやカレーの食事系もあります。",
+   "desc_en": "Takeshita Street's signature snack — sweet versions with cream and fruit, or savoury tuna and curry fillings.",
+   "price_ja": "1個 600〜1,000円程度",
+   "price_en": "About ¥600–1,000 each"
+  },
+  {
+   "id": "e3",
+   "kind": "buy",
+   "name_ja": "東急・西武・渋谷パルコ",
+   "name_en": "Shibuya PARCO and department stores",
+   "desc_ja": "渋谷パルコには任天堂やポケモンの公式ストア、日本のデザイナーの店が入っています。",
+   "desc_en": "Shibuya PARCO houses official Nintendo and Pokémon stores alongside Japanese designer labels."
+  },
+  {
+   "id": "e4",
+   "kind": "buy",
+   "name_ja": "100円ショップ・雑貨",
+   "name_en": "Variety and 100-yen shops",
+   "desc_ja": "原宿・渋谷には大型の100円ショップや雑貨店があり、文房具や台所用品を手ごろに買えます。",
+   "desc_en": "Large 100-yen and lifestyle stores in Harajuku and Shibuya sell stationery and kitchenware cheaply."
+  }
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   2500
+  ],
+  "dinner": [
+   3000,
+   7000
+  ],
+  "drink": [
+   600,
+   1200
+  ],
+  "cafe": [
+   600,
+   1300
+  ]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "羽田空港",
+    "from_en": "Haneda Airport",
+    "min": 45,
+    "how_ja": "京急線で品川へ、JR山手線に乗り換え。空港リムジンバスもあります",
+    "how_en": "Keikyu Line to Shinagawa, then JR Yamanote Line; airport limousine buses also run"
+   },
+   {
+    "from_ja": "成田空港",
+    "from_en": "Narita Airport",
+    "min": 85,
+    "how_ja": "JR 成田エクスプレス（全席指定、乗り換えなし）",
+    "how_en": "JR Narita Express, no change (reserved seats)"
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "品川駅（新幹線）",
+    "from_en": "Shinagawa (bullet train)",
+    "min": 13,
+    "how_ja": "JR山手線（乗り換えなし）",
+    "how_en": "JR Yamanote Line, no change"
+   }
+  ],
+  "walk_ja": "渋谷駅から原宿駅まで歩いて約20分。明治通りか表参道を通れば、店を見ながら歩けます。",
+  "walk_en": "Shibuya to Harajuku is about 20 min on foot, browsing shops along Meiji-dori or Omotesando."
+ },
+ "from_here": [
+  {
+   "to_ja": "新宿",
+   "to_en": "Shinjuku",
+   "min": 7,
+   "how_ja": "JR山手線",
+   "how_en": "JR Yamanote Line",
+   "area": "shinjuku"
+  },
+  {
+   "to_ja": "恵比寿",
+   "to_en": "Ebisu",
+   "min": 2,
+   "how_ja": "JR山手線",
+   "how_en": "JR Yamanote Line",
+   "area": "ebisu"
+  },
+  {
+   "to_ja": "銀座",
+   "to_en": "Ginza",
+   "min": 16,
+   "how_ja": "銀座線（乗り換えなし）",
+   "how_en": "Ginza Line, no change",
+   "area": "ginza"
+  },
+  {
+   "to_ja": "横浜",
+   "to_en": "Yokohama",
+   "min": 30,
+   "how_ja": "東急東横線（特急・急行）",
+   "how_en": "Tokyu Toyoko Line (limited express or express)",
+   "area": "yokohama"
+  }
+ ],
+ "local_take_ja": "地元の人は、交差点の周りの人混みを避けて、奥渋谷（神山町）や代官山の小さなカフェや飲食店へ歩きます。原宿へは駅で乗り換えずに歩いて行くことが多いです。",
+ "local_take_en": "Locals step away from the crowds around the crossing to the small cafés and restaurants of Oku-Shibuya (Kamiyamacho) and Daikanyama, and often walk to Harajuku rather than take the train.",
+ "good_to_know_ja": [
+  "渋谷駅の東急東横線・副都心線・田園都市線は地下深くにあり、JRからの乗り換えに10分ほどかかることがあります",
+  "渋谷・原宿・表参道は駅が別でも歩いてつながっているため、1駅分なら歩いたほうが早いことがあります"
+ ],
+ "good_to_know_en": [
+  "The Tokyu Toyoko, Fukutoshin and Den-en-toshi platforms are deep underground; allow up to 10 min to change from JR",
+  "Shibuya, Harajuku and Omotesando are close enough that walking one stop is often quicker than the train"
+ ],
+ "sources": [
+  "https://www.gotokyo.org/en/spot/1749/index.html",
+  "https://tokyocheapo.com/place/shibuya-sky",
+  "https://www.meijijingu.or.jp/en/visit/",
+  "https://www.gltjp.com/en/directory/item/12452",
+  "https://www.timeout.com/tokyo/things-to-do/where-to-get-the-best-views-of-shibuya-crossing"
+ ],
+ "checked": "2026-12-29",
+ "status": "draft"
+}

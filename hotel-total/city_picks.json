@@ -52,9 +52,9 @@
     "en": "Dotonbori and Ura-Namba have many places open late"
    },
    "budget": {
-    "area": "tennoji",
-    "ja": "梅田・なんばより宿の値段が下がりやすく、JRはるか（関西空港行き）が止まる",
-    "en": "Hotels tend to cost less than in Umeda or Namba; the JR Haruka to Kansai Airport stops here"
+    "area": "shin-imamiya",
+    "ja": "大阪の中心で宿の値段がいちばん下がりやすい地区。南海・JRで関西空港へ乗り換えなし",
+    "en": "Central Osaka's lowest hotel prices; direct Nankai and JR trains to Kansai Airport"
    }
   },
   "kyoto": {
@@ -472,5 +472,228 @@
    "food-nightlife",
    "hotel-hub"
   ]
+ },
+ "explainers_note": "エリア名に添える1行（何がある所か）。地元の知識で、事実だけ。場所（どの方向に何km）は自動で足す。ないエリアは、街の性格と名所から自動で作る。",
+ "explainers": {
+  "tokyo-station": {
+   "en": "Tokyo's main rail terminal, with offices, hotels and the Imperial Palace gardens",
+   "ja": "東京の玄関口となる駅。オフィス街とホテル、皇居外苑が隣接"
+  },
+  "ginza": {
+   "en": "Upscale shopping streets, department stores and the Tsukiji market area",
+   "ja": "高級店と百貨店が並ぶ街。築地の市場エリアも徒歩圏"
+  },
+  "shinjuku": {
+   "en": "Skyscrapers, shopping and nightlife around one of the world's busiest stations",
+   "ja": "世界有数の乗降客数の駅を中心に、高層ビル・買い物・夜の街"
+  },
+  "shibuya": {
+   "en": "The famous scramble crossing, youth fashion, Harajuku and Meiji Jingu Shrine",
+   "ja": "スクランブル交差点と若者のファッションの街。原宿・明治神宮も近い"
+  },
+  "ikebukuro": {
+   "en": "Big rail hub with department stores, Sunshine City and anime shops",
+   "ja": "百貨店とサンシャインシティ、アニメ関連の店が集まる大きな乗換駅"
+  },
+  "ueno": {
+   "en": "Ueno Park, national museums and Ameyoko street market; direct trains to Narita",
+   "ja": "上野公園と国立の博物館、アメ横。成田空港へ直通の列車"
+  },
+  "asakusa": {
+   "en": "Old-town streets around Senso-ji temple, with Tokyo Skytree across the river",
+   "ja": "浅草寺を中心とした下町。川向こうに東京スカイツリー"
+  },
+  "akihabara": {
+   "en": "Electronics, anime and gaming shops",
+   "ja": "電気街。アニメ・ゲームの店が集まる"
+  },
+  "roppongi": {
+   "en": "Art museums, Tokyo Tower views and international nightlife",
+   "ja": "美術館と東京タワーの眺め、外国人の多い夜の街"
+  },
+  "shinagawa": {
+   "en": "Bullet-train stop and business district with direct trains to Haneda Airport",
+   "ja": "新幹線の停車駅とオフィス街。羽田空港へ直通"
+  },
+  "odaiba": {
+   "en": "Waterfront island of malls, Toyosu fish market and open bay views",
+   "ja": "湾岸の埋立地。大型商業施設、豊洲市場、海の眺め"
+  },
+  "nihonbashi": {
+   "en": "Historic merchant district with flagship department stores; calm at night",
+   "ja": "老舗百貨店が並ぶ歴史ある商業地。夜は落ち着いている"
+  },
+  "hamamatsucho": {
+   "en": "Gateway to the Haneda monorail, near Tokyo Tower and Zojo-ji temple",
+   "ja": "羽田空港へのモノレールの起点。東京タワーと増上寺に近い"
+  },
+  "shimbashi": {
+   "en": "Office district with lively after-work izakaya under the railway tracks",
+   "ja": "オフィス街。高架下に仕事帰りの居酒屋がにぎわう"
+  },
+  "akasaka": {
+   "en": "Quiet upmarket business district near Hie Shrine and the National Diet",
+   "ja": "日枝神社・国会議事堂に近い、落ち着いた高級なビジネス街"
+  },
+  "ebisu": {
+   "en": "Relaxed dining neighbourhood around Yebisu Garden Place, near Naka-Meguro",
+   "ja": "恵比寿ガーデンプレイスを中心とした飲食の街。中目黒も近い"
+  },
+  "ryogoku": {
+   "en": "Sumo district with the national sumo arena and riverside old-town streets",
+   "ja": "国技館のある相撲の街。隅田川沿いの下町"
+  },
+  "oshiage": {
+   "en": "At the foot of Tokyo Skytree, with its large shopping complex",
+   "ja": "東京スカイツリーと大型商業施設の足元"
+  },
+  "kinshicho": {
+   "en": "Local shopping and dining hub east of the river, with good-value hotels",
+   "ja": "隅田川の東の商業地。手ごろな宿が多い"
+  },
+  "suidobashi": {
+   "en": "Tokyo Dome amusement area and Koishikawa Korakuen garden",
+   "ja": "東京ドームの遊園地と小石川後楽園"
+  },
+  "ariake": {
+   "en": "Bayside convention district with Tokyo Big Sight and teamLab Planets",
+   "ja": "東京ビッグサイトとチームラボプラネッツのある湾岸の展示場の街"
+  },
+  "haneda": {
+   "en": "Hotels inside and beside Haneda Airport, for early or late flights",
+   "ja": "羽田空港の中と隣のホテル。早朝・深夜の便に"
+  },
+  "kamata": {
+   "en": "Down-to-earth neighbourhood a short ride from Haneda Airport",
+   "ja": "羽田空港に近い、地元の暮らしの街"
+  },
+  "asakusabashi": {
+   "en": "Wholesale district between Akihabara and Asakusa with lower-priced hotels",
+   "ja": "秋葉原と浅草の間の問屋街。手ごろな宿が多い"
+  },
+  "namba": {
+   "en": "Osaka's food and entertainment hub: Dotonbori, Shinsaibashi and Kuromon Market",
+   "ja": "大阪の食と娯楽の中心。道頓堀・心斎橋・黒門市場"
+  },
+  "umeda": {
+   "en": "Northern business and shopping hub around Osaka Station, with huge department stores",
+   "ja": "大阪駅を中心とする北の玄関口。大型の百貨店と商業施設"
+  },
+  "shin-osaka": {
+   "en": "Osaka's bullet-train station; practical and quiet, few sights nearby",
+   "ja": "大阪の新幹線の駅。移動に便利で静か。周りの名所は少ない"
+  },
+  "tennoji": {
+   "en": "Abeno Harukas skyscraper, Tennoji Zoo and retro Shinsekai",
+   "ja": "あべのハルカス、天王寺動物園、昔ながらの新世界"
+  },
+  "usj": {
+   "en": "Hotels at the gates of Universal Studios Japan",
+   "ja": "ユニバーサル・スタジオ・ジャパンの目の前のホテル"
+  },
+  "shinsaibashi": {
+   "en": "Covered shopping arcade and Amerikamura youth district next to Dotonbori",
+   "ja": "アーケードの商店街とアメリカ村。道頓堀のすぐ北"
+  },
+  "yodoyabashi": {
+   "en": "Calm office district on Nakanoshima island by the river",
+   "ja": "川に囲まれた中之島のそばの、落ち着いたオフィス街"
+  },
+  "kyobashi": {
+   "en": "Local izakaya district by Osaka Castle Park",
+   "ja": "大阪城公園に近い、居酒屋の多い地元の繁華街"
+  },
+  "shin-imamiya": {
+   "en": "Budget hotels near Shinsekai, with direct trains to Kansai Airport",
+   "ja": "新世界に近い手ごろな宿の多い地域。関西空港へ直通"
+  },
+  "kyoto-station": {
+   "en": "Kyoto's main rail terminal: bullet trains, airport express and many hotels",
+   "ja": "京都の玄関口。新幹線と空港特急が発着し、ホテルが多い"
+  },
+  "gion": {
+   "en": "Geisha district, Nishiki Market and Kyoto's main shopping streets",
+   "ja": "祇園の花街と錦市場、京都の中心の繁華街"
+  },
+  "arashiyama": {
+   "en": "Bamboo grove, Togetsukyo Bridge and riverside temples on Kyoto's western edge",
+   "ja": "竹林と渡月橋、川沿いの寺。京都の西の端"
+  },
+  "karasuma": {
+   "en": "Central business district between Nishiki Market and the Imperial Palace",
+   "ja": "錦市場と京都御所の間の、街の中心のオフィス街"
+  },
+  "nijo": {
+   "en": "Quiet streets around Nijo Castle",
+   "ja": "二条城の周りの静かな住宅と町家の地域"
+  },
+  "higashiyama": {
+   "en": "Temple quarter: Heian Shrine, Nanzen-ji and Chion-in, quiet at night",
+   "ja": "平安神宮・南禅寺・知恩院の寺社の地域。夜は静か"
+  },
+  "sapporo": {
+   "en": "Sapporo's main station: shopping centres and the airport train",
+   "ja": "札幌の玄関口。駅ビルの商業施設と空港行きの列車"
+  },
+  "susukino": {
+   "en": "Hokkaido's biggest nightlife and ramen district",
+   "ja": "北海道最大の繁華街。ラーメン横丁など"
+  },
+  "jozankei": {
+   "en": "Hot-spring resort in a mountain valley outside the city",
+   "ja": "市街から離れた山あいの温泉地"
+  },
+  "yokohama": {
+   "en": "Yokohama's main terminal with department stores, next to Minato Mirai",
+   "ja": "横浜の玄関口。百貨店が並び、みなとみらいに隣接"
+  },
+  "shin-yokohama": {
+   "en": "Bullet-train stop with business hotels and the Ramen Museum",
+   "ja": "新幹線の停車駅。ビジネスホテルとラーメン博物館"
+  },
+  "minatomirai": {
+   "en": "Modern harbourfront with Red Brick Warehouse and bay-view hotels",
+   "ja": "赤レンガ倉庫と海の見えるホテルのある港の新しい街"
+  },
+  "kannai": {
+   "en": "Chinatown, Yamashita Park and the historic port district",
+   "ja": "中華街と山下公園、歴史ある港の街"
+  },
+  "nagoya": {
+   "en": "Nagoya's bullet-train terminal with towering station department stores",
+   "ja": "名古屋の新幹線の駅。駅の高層ビルに百貨店"
+  },
+  "sakae": {
+   "en": "Downtown shopping and nightlife district around Oasis 21 and the TV tower",
+   "ja": "オアシス21とテレビ塔の周りの、繁華街と買い物の中心"
+  },
+  "kanayama": {
+   "en": "Rail junction near Atsuta Shrine with direct trains to Chubu Airport",
+   "ja": "熱田神宮に近い乗換駅。中部国際空港へ直通"
+  },
+  "kobe": {
+   "en": "Central Kobe: shopping streets, Chinatown and the harbour",
+   "ja": "神戸の中心。商店街と南京町、港"
+  },
+  "arima": {
+   "en": "One of Japan's oldest hot-spring towns, behind Mount Rokko",
+   "ja": "六甲山の北の、日本最古級の温泉街"
+  },
+  "hakata": {
+   "en": "Fukuoka's bullet-train terminal, minutes from the airport by subway",
+   "ja": "福岡の新幹線の駅。空港まで地下鉄ですぐ"
+  },
+  "tenjin": {
+   "en": "Fukuoka's downtown shopping district, near the Nakasu food stalls",
+   "ja": "福岡の繁華街と買い物の中心。中洲の屋台も近い"
+  },
+  "hiroshima": {
+   "en": "Hiroshima's bullet-train station on the city's east side",
+   "ja": "広島の新幹線の駅。街の東側"
+  },
+  "hatchobori": {
+   "en": "City centre near Peace Memorial Park and Hiroshima Castle",
+   "ja": "平和記念公園と広島城に近い街の中心"
+  }
  }
 }

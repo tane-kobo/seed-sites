@@ -377,7 +377,7 @@
    "what_ja": "南海なんば、Osaka Metroなんば、JR難波、近鉄・阪神の大阪難波はそれぞれ別の駅で、乗換は改札を出て歩く。JR難波は少し離れている。",
    "what_en": "Nankai Namba, Osaka Metro Namba, JR Namba and Kintetsu/Hanshin Osaka-Namba are separate stations; transfers mean leaving the gates and walking. JR Namba is somewhat farther away.",
    "how_ja": "乗換案内で会社名付きの駅名を指定。南海（関空・ラピート）とJR（大和路線）を取り違えない。",
-   "how_en": "Specify the company-specific station name in route apps; don't mix up Nankai (airport/rapi:t) with JR Namba (Yamatoji Line).",
+   "how_en": "Specify the company-specific station name in route apps; don't mix up Nankai Namba (trains to Kansai Airport) with JR Namba (Yamatoji Line).",
    "source_url": "https://www.nankai.co.jp/traffic/station/namba.html",
    "verified": true,
    "checked": "2026-12-29",

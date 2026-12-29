@@ -1,0 +1,283 @@
+{
+ "tagline_ja": "横浜の港の新しい顔。夜景・赤レンガ倉庫・カップヌードルミュージアム",
+ "tagline_en": "Yokohama's modern waterfront: night views, the Red Brick Warehouse and the Cupnoodles Museum",
+ "intro_ja": "みなとみらいは、横浜港の造船所の跡地に開発された海辺の街です。高層ビル・観覧車・ホテルが並び、港沿いの遊歩道で赤レンガ倉庫や大さん橋まで歩けます。夜はビルと観覧車の明かりが海に映り、横浜を代表する夜景になります。",
+ "intro_en": "Minato Mirai is Yokohama's waterfront district, built on former shipyards. Towers, a giant Ferris wheel and hotels line the harbour, with a promenade leading to the Red Brick Warehouse and Osanbashi Pier. At night the lights reflect in the water — Yokohama's signature view.",
+ "known_for": [
+  "waterfront",
+  "views",
+  "family",
+  "shopping",
+  "museums"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "calm",
+  "night": "moderate",
+  "best_time_ja": "夕方から夜（港の夜景）",
+  "best_time_en": "Dusk into evening, for the harbour lights"
+ },
+ "stay_if_ja": [
+  "海と夜景の見えるホテルに泊まりたい",
+  "子ども連れで、遊園地や体験型の博物館に歩いて行きたい",
+  "中華街へ歩いて行ける場所がよい"
+ ],
+ "stay_if_en": [
+  "A hotel room with harbour views",
+  "Families wanting rides and hands-on museums on foot",
+  "Walking distance to Chinatown"
+ ],
+ "skip_if_ja": [
+  "東京の観光が中心：渋谷まで約35分、新宿まで約45分かかります"
+ ],
+ "skip_if_en": [
+  "Tokyo-focused trips: Shibuya is about 35 min away and Shinjuku about 45"
+ ],
+ "highlights": [
+  {
+   "id": "cupnoodles",
+   "name_ja": "カップヌードルミュージアム 横浜",
+   "name_en": "Cupnoodles Museum Yokohama",
+   "type": "experience",
+   "desc_ja": "インスタントラーメンを発明した安藤百福の歩みを紹介する体験型の博物館です。自分でカップをデザインし、スープと具を選んで、世界に1つのカップヌードルを作れます。",
+   "desc_en": "A hands-on museum about Momofuku Ando, inventor of instant noodles. Design your own cup, choose the soup and toppings, and take home a one-of-a-kind Cup Noodle.",
+   "mins": 90,
+   "cost_ja": "入館料 大人 500円。カップヌードル作りは別料金",
+   "cost_en": "Adults ¥500; making your own Cup Noodle costs extra",
+   "fee": 500,
+   "book": "recommended",
+   "tip_ja": "カップヌードル作りは整理券制で、週末は早い時間に配り終わることがあります。",
+   "tip_en": "My Cupnoodles Factory runs on numbered tickets that can run out early at weekends.",
+   "pitfalls_ja": [
+    "火曜日は休館です"
+   ],
+   "pitfalls_en": [
+    "Closed on Tuesdays"
+   ],
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
+   "access_ja": "みなとみらい駅・馬車道駅から徒歩約8分",
+   "access_en": "About 8 min on foot from Minatomirai or Bashamichi Station",
+   "commons_query": "Cupnoodles Museum Yokohama",
+   "wikipedia_en": "Cupnoodles Museum",
+   "lat": 35.4555,
+   "lon": 139.6385,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "redbrick",
+   "name_ja": "横浜赤レンガ倉庫",
+   "name_en": "Yokohama Red Brick Warehouse",
+   "type": "shopping",
+   "desc_ja": "明治から大正にかけて建てられた港の倉庫を、店や飲食店に生かした2棟のれんがの建物です。前の広場では、季節ごとにビールや冬のクリスマスのイベントが開かれます。",
+   "desc_en": "Two brick port warehouses from the early 20th century, now filled with shops and restaurants. The plaza in front hosts seasonal events such as beer festivals and a winter Christmas market.",
+   "mins": 60,
+   "cost_ja": "無料（イベントは別料金のことがあります）",
+   "cost_en": "Free (some events charge)",
+   "fee": 0,
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
+   "commons_query": "Yokohama Red Brick Warehouse",
+   "wikipedia_en": "Yokohama Red Brick Warehouse",
+   "lat": 35.4527,
+   "lon": 139.643,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "skygarden",
+   "name_ja": "横浜ランドマークタワー スカイガーデン",
+   "name_en": "Landmark Tower Sky Garden",
+   "type": "sight",
+   "desc_ja": "横浜ランドマークタワーの69階、高さ273mにある展望フロアです。港・ベイブリッジ・晴れた日は富士山を見渡せます。",
+   "desc_en": "The 69th-floor observation deck of the Landmark Tower, 273 m up, overlooking the port, Bay Bridge and, on clear days, Mt Fuji.",
+   "mins": 45,
+   "when_ja": "10:00〜21:00（土曜などは延長あり）",
+   "when_en": "10:00–21:00 (later on Saturdays and some other days)",
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
+   "access_ja": "みなとみらい駅から徒歩約3分、JR桜木町駅から約5分",
+   "access_en": "About 3 min on foot from Minatomirai Station, 5 min from JR Sakuragicho",
+   "commons_query": "Yokohama Landmark Tower Sky Garden view",
+   "wikipedia_en": "Yokohama Landmark Tower",
+   "lat": 35.4547,
+   "lon": 139.6316,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "cosmoworld",
+   "name_ja": "よこはまコスモワールド",
+   "name_en": "Yokohama Cosmo World",
+   "type": "experience",
+   "desc_ja": "海辺の遊園地で、大観覧車「コスモクロック21」は夜になると時計の明かりが灯ります。入場は無料で、乗り物ごとに料金を払います。",
+   "desc_en": "A waterfront amusement park whose giant Cosmo Clock 21 Ferris wheel lights up as a clock at night. Entry is free; pay per ride.",
+   "mins": 60,
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Cosmo Clock 21 Yokohama night",
+   "wikipedia_en": "Cosmo World",
+   "lat": 35.4554,
+   "lon": 139.6375,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "osanbashi",
+   "name_ja": "大さん橋",
+   "name_en": "Osanbashi Pier",
+   "type": "sight",
+   "desc_ja": "客船の発着する桟橋で、木の甲板が波のように起伏する屋上は24時間開放されています。みなとみらいの夜景を正面から眺められます。",
+   "desc_en": "The cruise-ship pier, whose undulating wooden rooftop deck is open 24 hours and looks straight back at the Minato Mirai skyline.",
+   "mins": 30,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "日没後",
+   "when_en": "After dark",
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
+   "commons_query": "Osanbashi Pier Yokohama night view",
+   "wikipedia_en": "Osanbashi Pier",
+   "lat": 35.4515,
+   "lon": 139.6475,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [
+  2,
+  0,
+  1,
+  4
+ ],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "中華街の肉まん・小籠包",
+   "name_en": "Steamed buns and soup dumplings in Chinatown",
+   "desc_ja": "歩いて約15分の中華街で、店先の肉まんや焼き小籠包を食べ歩けます。",
+   "desc_en": "In Chinatown, about 15 min on foot, buy steamed pork buns and pan-fried soup dumplings from street counters.",
+   "price_ja": "1個 300〜700円程度",
+   "price_en": "About ¥300–700 each"
+  },
+  {
+   "id": "e2",
+   "kind": "eat",
+   "name_ja": "ナポリタン",
+   "name_en": "Spaghetti Napolitan",
+   "desc_ja": "ケチャップで炒めたスパゲッティで、横浜のホテルが発祥とされる洋食です。",
+   "desc_en": "Ketchup-fried spaghetti, a Japanese-Western classic said to have originated at a Yokohama hotel.",
+   "price_ja": "1皿 1,000〜1,800円程度",
+   "price_en": "About ¥1,000–1,800 a plate"
+  },
+  {
+   "id": "e3",
+   "kind": "buy",
+   "name_ja": "横浜の洋菓子",
+   "name_en": "Yokohama Western sweets",
+   "desc_ja": "港町の横浜には、ラム酒のケーキやクッキーなど洋菓子の老舗の土産があります。",
+   "desc_en": "As a port city, Yokohama has long-established makers of Western-style sweets — rum cakes and cookies make good gifts."
+  }
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   2500
+  ],
+  "dinner": [
+   3000,
+   7000
+  ],
+  "drink": [
+   600,
+   1200
+  ],
+  "cafe": [
+   600,
+   1300
+  ]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "羽田空港",
+    "from_en": "Haneda Airport",
+    "min": 35,
+    "how_ja": "京急線で横浜へ、みなとみらい線に乗り換え。空港リムジンバスもあります",
+    "how_en": "Keikyu Line to Yokohama, then Minatomirai Line; limousine buses also run"
+   },
+   {
+    "from_ja": "成田空港",
+    "from_en": "Narita Airport",
+    "min": 100,
+    "how_ja": "JR 成田エクスプレスで横浜へ",
+    "how_en": "JR Narita Express to Yokohama"
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "新横浜駅（新幹線）",
+    "from_en": "Shin-Yokohama (bullet train)",
+    "min": 25,
+    "how_ja": "市営地下鉄ブルーラインで桜木町へ",
+    "how_en": "Municipal Subway Blue Line to Sakuragicho"
+   }
+  ],
+  "walk_ja": "桜木町駅からランドマークタワー・コスモワールド・赤レンガ倉庫・大さん橋まで、港沿いの遊歩道で歩いて回れます。中華街までは約20分です。",
+  "walk_en": "From Sakuragicho, a harbourside promenade links the Landmark Tower, Cosmo World, the Red Brick Warehouse and Osanbashi; Chinatown is about 20 min on foot."
+ },
+ "from_here": [
+  {
+   "to_ja": "関内・中華街",
+   "to_en": "Kannai & Chinatown",
+   "min": 5,
+   "how_ja": "みなとみらい線で元町・中華街へ",
+   "how_en": "Minatomirai Line to Motomachi-Chukagai",
+   "area": "kannai"
+  },
+  {
+   "to_ja": "横浜駅",
+   "to_en": "Yokohama Station",
+   "min": 4,
+   "how_ja": "みなとみらい線",
+   "how_en": "Minatomirai Line",
+   "area": "yokohama"
+  },
+  {
+   "to_ja": "渋谷",
+   "to_en": "Shibuya",
+   "min": 35,
+   "how_ja": "みなとみらい線・東急東横線の直通",
+   "how_en": "Minatomirai/Tokyu Toyoko Line through-train",
+   "area": "shibuya"
+  }
+ ],
+ "local_take_ja": "地元の人は、夕方に赤レンガ倉庫から大さん橋まで歩き、大さん橋の屋上でみなとみらいの夜景を眺めます。",
+ "local_take_en": "Locals stroll from the Red Brick Warehouse to Osanbashi at dusk and watch the skyline light up from the pier's rooftop.",
+ "good_to_know_ja": [
+  "JR桜木町駅とみなとみらい線のみなとみらい駅は別の駅です。赤レンガ倉庫へは馬車道駅や日本大通り駅も近いです"
+ ],
+ "good_to_know_en": [
+  "JR Sakuragicho and the Minatomirai Line's Minatomirai Station are different; Bashamichi and Nihon-odori stations are also close to the Red Brick Warehouse"
+ ],
+ "sources": [
+  "https://trip.pref.kanagawa.jp/destination/cupnoodles-museum/284",
+  "https://www.timeout.com/tokyo/museums/cupnoodles-museum",
+  "https://japan-guide.com/e/e3202.html"
+ ],
+ "checked": "2026-12-29",
+ "status": "draft"
+}

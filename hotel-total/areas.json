@@ -1016,8 +1016,8 @@
   {
    "id": "roppongi",
    "region": "kanto",
-   "ja": "六本木・赤坂",
-   "en": "Roppongi & Akasaka",
+   "ja": "六本木",
+   "en": "Roppongi",
    "base": {
     "st": "六本木",
     "op": "東京地下鉄"
@@ -1068,8 +1068,8 @@
   {
    "id": "odaiba",
    "region": "kanto",
-   "ja": "お台場・豊洲",
-   "en": "Odaiba & Toyosu",
+   "ja": "お台場",
+   "en": "Odaiba",
    "base": {
     "st": "台場",
     "op": "ゆりかもめ"
@@ -1134,8 +1134,8 @@
   {
    "id": "yokohama",
    "region": "kanto",
-   "ja": "横浜・みなとみらい",
-   "en": "Yokohama & Minato Mirai",
+   "ja": "横浜駅周辺",
+   "en": "Yokohama Station",
    "base": {
     "st": "横浜",
     "op": "東日本旅客鉄道"
@@ -2878,8 +2878,8 @@
   {
    "id": "namba",
    "region": "kansai",
-   "ja": "なんば・心斎橋",
-   "en": "Namba & Shinsaibashi",
+   "ja": "なんば・道頓堀",
+   "en": "Namba & Dotonbori",
    "base": {
     "st": "難波",
     "op": "南海電気鉄道"
@@ -3000,8 +3000,8 @@
   {
    "id": "tennoji",
    "region": "kansai",
-   "ja": "天王寺・新世界",
-   "en": "Tennoji & Shinsekai",
+   "ja": "天王寺・阿倍野",
+   "en": "Tennoji & Abeno",
    "base": {
     "st": "天王寺",
     "op": "西日本旅客鉄道"

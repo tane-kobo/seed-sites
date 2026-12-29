@@ -1,0 +1,288 @@
+{
+ "tagline_ja": "サンシャインシティとアニメの店。宿代が手ごろな都心北のターミナル",
+ "tagline_en": "Sunshine City, anime shops and good-value hotels at Tokyo's northern hub",
+ "intro_ja": "池袋は、新宿・渋谷と並ぶ山手線の大きなターミナルです。東口にはサンシャインシティ（展望台・水族館・ポケモンセンター）と、女性向けのアニメの店が集まる乙女ロードがあり、駅には東武・西武の2つの百貨店が直結しています。新宿や渋谷より宿代が手ごろなことが多い街です。",
+ "intro_en": "Ikebukuro is one of the big Yamanote Line hubs alongside Shinjuku and Shibuya. The east side has Sunshine City — observatory, aquarium and Pokémon Center — and Otome Road's anime shops, and two department stores, Tobu and Seibu, sit right on top of the station. Hotels are often cheaper than in Shinjuku or Shibuya.",
+ "known_for": [
+  "anime-pop",
+  "shopping",
+  "family",
+  "dining",
+  "views"
+ ],
+ "feel": {
+  "price": 1,
+  "pace": "very-busy",
+  "night": "busy",
+  "best_time_ja": "水族館は平日の午前、展望台は日没前後",
+  "best_time_en": "The aquarium on weekday mornings, the observatory around sunset"
+ },
+ "stay_if_ja": [
+  "新宿・渋谷より手ごろな宿で、山手線の大きな駅の近くに泊まりたい",
+  "子ども連れで水族館やポケモンセンターに行きたい",
+  "成田・羽田へのリムジンバスや、日光・川越方面の私鉄を使いたい"
+ ],
+ "stay_if_en": [
+  "Cheaper hotels than Shinjuku or Shibuya, still on a major Yamanote hub",
+  "Families heading to the aquarium or the Pokémon Center",
+  "Airport limousine buses, and private railways to Kawagoe and Nikko"
+ ],
+ "skip_if_ja": [
+  "浅草・銀座など東側の観光地を中心に回る：乗り換えが必要で時間がかかります"
+ ],
+ "skip_if_en": [
+  "Focusing on eastern sights such as Asakusa and Ginza: trips need changes and take longer"
+ ],
+ "highlights": [
+  {
+   "id": "sunshine60",
+   "name_ja": "サンシャイン60展望台 てんぼうパーク",
+   "name_en": "Sunshine 60 Observatory (Tenbou Park)",
+   "type": "sight",
+   "desc_ja": "サンシャイン60の60階、高さ約250mの展望台です。人工芝の上でくつろぎながら、新宿の高層ビルや東京スカイツリーを眺められます。",
+   "desc_en": "A 60th-floor observatory about 250 m up in the Sunshine 60 tower, laid with artificial turf for lounging, with views to the Shinjuku skyline and Tokyo Skytree.",
+   "mins": 45,
+   "cost_ja": "平日 700円程度（土日祝は高くなります）",
+   "cost_en": "About ¥700 on weekdays (more at weekends and holidays)",
+   "fee": 700,
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
+   "commons_query": "Sunshine 60 observatory",
+   "wikipedia_en": "Sunshine 60",
+   "lat": 35.7295,
+   "lon": 139.7193,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "aquarium",
+   "name_ja": "サンシャイン水族館",
+   "name_en": "Sunshine Aquarium",
+   "type": "nature",
+   "desc_ja": "ビルの屋上にある水族館で、頭の上の水槽をペンギンが空を飛ぶように泳ぐ「天空のペンギン」が有名です。",
+   "desc_en": "A rooftop aquarium best known for its 'Sky Penguin' tank, where penguins appear to fly overhead against the city sky.",
+   "mins": 90,
+   "when_ja": "9:00〜21:00（入場は閉館の1時間前まで）",
+   "when_en": "9:00–21:00 (last entry 1 hour before closing)",
+   "book": "recommended",
+   "pitfalls_ja": [
+    "土日祝などは日時を指定した事前の予約が必要な日があります"
+   ],
+   "pitfalls_en": [
+    "On weekends, holidays and some other days, timed tickets must be booked in advance"
+   ],
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
+   "commons_query": "Sunshine Aquarium penguin",
+   "wikipedia_en": "Sunshine Aquarium",
+   "lat": 35.729,
+   "lon": 139.72,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "pokemon",
+   "name_ja": "ポケモンセンターメガトウキョー",
+   "name_en": "Pokémon Center Mega Tokyo",
+   "type": "shopping",
+   "desc_ja": "サンシャインシティの専門店街「アルパ」2階にある、国内最大級のポケモンの公式ショップです。ぬいぐるみや限定のグッズがそろいます。",
+   "desc_en": "One of Japan's largest official Pokémon stores, on the 2nd floor of Sunshine City's Alpa mall, with plush toys and exclusive goods.",
+   "mins": 45,
+   "book": "no",
+   "pitfalls_ja": [
+    "新商品の発売日や週末は、入場の整理券や列ができることがあります"
+   ],
+   "pitfalls_en": [
+    "On release days and weekends there may be queues or numbered entry tickets"
+   ],
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
+   "commons_query": "Pokemon Center Mega Tokyo",
+   "wikipedia_en": "Pokémon Center",
+   "lat": 35.7288,
+   "lon": 139.7185,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "otome",
+   "name_ja": "乙女ロード・アニメイト池袋本店",
+   "name_en": "Otome Road & Animate Ikebukuro",
+   "type": "shopping",
+   "desc_ja": "サンシャインシティの西側の通りで、女性向けのアニメ・漫画・同人誌の店が集まり「乙女ロード」と呼ばれます。近くのアニメイト池袋本店は、アニメグッズの大型店です。",
+   "desc_en": "The street beside Sunshine City known as 'Otome Road' for its anime, manga and fan-comic shops aimed at women. Nearby Animate Ikebukuro is a flagship anime-goods store.",
+   "mins": 60,
+   "book": "no",
+   "tags": [
+    "rainy_day"
+   ],
+   "commons_query": "Otome Road Ikebukuro",
+   "wikipedia_en": "Otome Road",
+   "lat": 35.7303,
+   "lon": 139.7175,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "rikkyo",
+   "name_ja": "立教大学のキャンパス",
+   "name_en": "Rikkyo University campus",
+   "type": "culture",
+   "desc_ja": "西口から歩いて行ける、つたの絡まる赤れんがの校舎で知られる大学です。冬は大きなヒマラヤ杉がクリスマスの電飾で飾られます。",
+   "desc_en": "A university known for its ivy-clad red-brick buildings, a short walk from the west exit. In winter its giant Himalayan cedars are lit for Christmas.",
+   "mins": 20,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "book": "no",
+   "pitfalls_ja": [
+    "大学の施設なので、授業のある日は静かに見学しましょう。入れない建物があります"
+   ],
+   "pitfalls_en": [
+    "It's a working campus — keep quiet on class days; buildings may be closed to visitors"
+   ],
+   "commons_query": "Rikkyo University Ikebukuro campus",
+   "wikipedia_en": "Rikkyo University",
+   "lat": 35.7307,
+   "lon": 139.7044,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [
+  2,
+  1,
+  0,
+  3
+ ],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "ラーメン",
+   "name_en": "Ramen",
+   "desc_ja": "東口を中心に有名店が多く、つけ麺や濃厚な豚骨のラーメンを食べられます。",
+   "desc_en": "Many well-known shops, especially on the east side, for tsukemen dipping noodles and rich pork-bone ramen.",
+   "price_ja": "1杯 1,000〜1,500円程度",
+   "price_en": "About ¥1,000–1,500 a bowl"
+  },
+  {
+   "id": "e2",
+   "kind": "eat",
+   "name_ja": "西口の中華料理",
+   "name_en": "Chinese food on the west side",
+   "desc_ja": "西口・北口の周りには、中国の家庭料理や本場の味を出す店が集まります。",
+   "desc_en": "The west and north exits are home to restaurants serving regional Chinese home cooking."
+  },
+  {
+   "id": "e3",
+   "kind": "buy",
+   "name_ja": "デパ地下（東武・西武）",
+   "name_en": "Tobu and Seibu food halls",
+   "desc_ja": "駅に直結する2つの百貨店の地下で、弁当や菓子の手土産を選べます。",
+   "desc_en": "The basements of the two department stores attached to the station sell bento and gift sweets."
+  }
+ ],
+ "budget": {
+  "lunch": [
+   900,
+   2000
+  ],
+  "dinner": [
+   2500,
+   6000
+  ],
+  "drink": [
+   500,
+   1000
+  ],
+  "cafe": [
+   500,
+   1100
+  ]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "成田空港",
+    "from_en": "Narita Airport",
+    "min": 90,
+    "how_ja": "JR 成田エクスプレス（一部の列車）、または空港リムジンバス",
+    "how_en": "JR Narita Express (some trains) or airport limousine bus"
+   },
+   {
+    "from_ja": "羽田空港",
+    "from_en": "Haneda Airport",
+    "min": 60,
+    "how_ja": "京急線で品川へ、JR山手線に乗り換え。空港リムジンバスもあります",
+    "how_en": "Keikyu Line to Shinagawa, then JR Yamanote Line; airport limousine buses also run"
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "東京駅（新幹線）",
+    "from_en": "Tokyo Station (bullet train)",
+    "min": 20,
+    "how_ja": "丸ノ内線（乗り換えなし）",
+    "how_en": "Marunouchi Line, no change"
+   }
+  ],
+  "walk_ja": "サンシャインシティは東口から歩いて約10分、立教大学は西口から約7分です。駅の中を東西に抜ける通路は地下にあります。",
+  "walk_en": "Sunshine City is about 10 min on foot from the east exit, Rikkyo University about 7 min from the west exit. The east–west passages through the station are underground."
+ },
+ "from_here": [
+  {
+   "to_ja": "新宿",
+   "to_en": "Shinjuku",
+   "min": 6,
+   "how_ja": "JR埼京線・湘南新宿ライン",
+   "how_en": "JR Saikyo Line or Shonan-Shinjuku Line",
+   "area": "shinjuku"
+  },
+  {
+   "to_ja": "渋谷",
+   "to_en": "Shibuya",
+   "min": 12,
+   "how_ja": "JR埼京線・湘南新宿ライン、または副都心線",
+   "how_en": "JR Saikyo or Shonan-Shinjuku Line, or Fukutoshin Line",
+   "area": "shibuya"
+  },
+  {
+   "to_ja": "東京駅",
+   "to_en": "Tokyo Station",
+   "min": 20,
+   "how_ja": "丸ノ内線",
+   "how_en": "Marunouchi Line",
+   "area": "tokyo-station"
+  },
+  {
+   "to_ja": "川越",
+   "to_en": "Kawagoe",
+   "min": 30,
+   "how_ja": "東武東上線（急行）",
+   "how_en": "Tobu Tojo Line express"
+  }
+ ],
+ "local_take_ja": "地元の人は、東口のサンシャイン通りで買い物と食事をすませ、静かに過ごしたい日は西口公園や立教大学のほうへ歩きます。",
+ "local_take_en": "Locals shop and eat along Sunshine-dori on the east side, and head west towards Nishiguchi Park and Rikkyo University for a calmer afternoon.",
+ "good_to_know_ja": [
+  "東武百貨店は西口、西武百貨店は東口にあります（名前と逆に覚えやすいので注意）",
+  "サンシャインシティへは、地下鉄有楽町線の東池袋駅からも地下通路で行けます"
+ ],
+ "good_to_know_en": [
+  "Tobu is on the west side and Seibu on the east — the reverse of what many expect",
+  "Sunshine City can also be reached by underground passage from Higashi-Ikebukuro Station on the Yurakucho Line"
+ ],
+ "sources": [
+  "https://www.gotokyo.org/en/spot/31/",
+  "https://www.timeout.com/tokyo/attractions/sky-circus-sunshine-60-observatory",
+  "https://sunshinecity.jp/en/aquarium/ticket",
+  "https://sunshinecity.jp/en/observatory/information/faq.html"
+ ],
+ "checked": "2026-12-29",
+ "status": "draft"
+}

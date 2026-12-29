@@ -1,0 +1,298 @@
+{
+ "tagline_ja": "中華街と山下公園、洋館の山手。港町の歴史の残る横浜の中心",
+ "tagline_en": "Chinatown, Yamashita Park and the Bluff — historic heart of the port city",
+ "intro_ja": "関内は、1859年の開港から横浜の中心だった地区です。日本最大の中華街、海沿いの山下公園、丘の上に外国人の住んだ洋館が残る山手が歩いて回れる範囲にあります。夜は桜木町側の野毛の飲み屋街がにぎわいます。",
+ "intro_en": "Kannai has been the centre of Yokohama since the port opened in 1859. Japan's largest Chinatown, waterfront Yamashita Park and the Bluff (Yamate), where foreign residents' Western-style houses still stand, are all within walking distance. In the evening the Noge bar district near Sakuragicho comes alive.",
+ "known_for": [
+  "dining",
+  "history",
+  "waterfront",
+  "street-food",
+  "nightlife"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "lively",
+  "night": "moderate",
+  "best_time_ja": "昼は中華街と山手、夜は野毛",
+  "best_time_en": "Chinatown and the Bluff by day, Noge at night"
+ },
+ "stay_if_ja": [
+  "中華街で食事をしたい",
+  "港町の歴史を歩いて見て回りたい",
+  "宿代をみなとみらいより抑えたい"
+ ],
+ "stay_if_en": [
+  "Dining in Chinatown",
+  "Exploring the port's history on foot",
+  "Lower hotel rates than Minato Mirai"
+ ],
+ "skip_if_ja": [
+  "東京の観光が中心：渋谷まで約40分かかります"
+ ],
+ "skip_if_en": [
+  "Tokyo-focused trips: Shibuya is about 40 min away"
+ ],
+ "highlights": [
+  {
+   "id": "chinatown",
+   "name_ja": "横浜中華街",
+   "name_en": "Yokohama Chinatown",
+   "type": "dining",
+   "desc_ja": "日本最大の中華街で、数ブロックの範囲に中華料理店や食材の店が数百軒並びます。肉まんや小籠包の食べ歩きができ、商売の神様の関羽をまつる関帝廟もあります。",
+   "desc_en": "Japan's largest Chinatown, with several hundred restaurants and grocers packed into a few blocks. Snack on steamed buns and soup dumplings as you walk, and visit Kanteibyo, the temple of Guan Yu, god of business.",
+   "mins": 90,
+   "book": "no",
+   "tip_ja": "食べ放題の店の客引きが多いので、メニューと料金を確かめてから入りましょう。",
+   "tip_en": "Many restaurants tout all-you-can-eat deals — check the menu and price before going in.",
+   "pitfalls_ja": [
+    "週末の昼は大通りが非常に混みます"
+   ],
+   "pitfalls_en": [
+    "The main streets are very crowded at weekend lunchtimes"
+   ],
+   "tags": [
+    "kids_ok"
+   ],
+   "access_ja": "元町・中華街駅（みなとみらい線）から徒歩約1分、JR石川町駅から約5分",
+   "access_en": "About 1 min on foot from Motomachi-Chukagai Station (Minatomirai Line), 5 min from JR Ishikawacho",
+   "commons_query": "Yokohama Chinatown gate",
+   "wikipedia_en": "Yokohama Chinatown",
+   "lat": 35.4425,
+   "lon": 139.6458,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "yamashita",
+   "name_ja": "山下公園・氷川丸",
+   "name_en": "Yamashita Park & Hikawa Maru",
+   "type": "nature",
+   "desc_ja": "海沿いに約1km続く公園で、港を行き交う船を眺めながら散歩できます。東端には、1930年に造られた客船の氷川丸が係留され、船内を見学できます。",
+   "desc_en": "A waterfront park running about 1 km along the harbour. At its east end the 1930 ocean liner Hikawa Maru is moored and open to visitors.",
+   "mins": 60,
+   "cost_ja": "公園は無料（氷川丸は有料）",
+   "cost_en": "Park free (Hikawa Maru charges admission)",
+   "fee": 0,
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
+   "access_ja": "元町・中華街駅から徒歩約3分",
+   "access_en": "About 3 min on foot from Motomachi-Chukagai Station",
+   "commons_query": "Yamashita Park Hikawa Maru",
+   "wikipedia_en": "Yamashita Park",
+   "lat": 35.4458,
+   "lon": 139.651,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "yamate",
+   "name_ja": "山手の洋館と港の見える丘公園",
+   "name_en": "The Bluff's Western houses & Harbor View Park",
+   "type": "culture",
+   "desc_ja": "開港後に外国人が住んだ丘の上の住宅地で、明治から昭和の初めの洋館が残り、多くは無料で中を見学できます。港の見える丘公園からは港とベイブリッジを見下ろせます。",
+   "desc_en": "The hilltop where foreign residents settled after the port opened. Western-style houses from the late 19th and early 20th centuries survive, many free to enter, and Harbor View Park overlooks the port and Bay Bridge.",
+   "mins": 90,
+   "cost_ja": "多くの洋館は無料",
+   "cost_en": "Most houses free",
+   "fee": 0,
+   "book": "no",
+   "pitfalls_ja": [
+    "丘の上へは坂と階段を上ります",
+    "洋館は休館日がそれぞれ決まっています"
+   ],
+   "pitfalls_en": [
+    "Reaching the Bluff means climbing slopes and steps",
+    "Each house has its own closing day"
+   ],
+   "access_ja": "元町・中華街駅から坂を上って徒歩約10分",
+   "access_en": "About 10 min uphill on foot from Motomachi-Chukagai Station",
+   "commons_query": "Yamate Western houses Yokohama Bluff",
+   "wikipedia_en": "Yamate, Yokohama",
+   "lat": 35.4385,
+   "lon": 139.6505,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "noge",
+   "name_ja": "野毛の飲み屋街",
+   "name_en": "Noge bar district",
+   "type": "nightlife",
+   "desc_ja": "桜木町駅の西側の、昭和の雰囲気が残る飲み屋街です。数百軒の居酒屋や立ち飲みの店が路地に並びます。",
+   "desc_en": "A drinking district west of Sakuragicho Station with a mid-20th-century feel — hundreds of izakaya and standing bars in narrow lanes.",
+   "mins": 90,
+   "when_ja": "夕方以降",
+   "when_en": "From early evening",
+   "book": "no",
+   "pitfalls_ja": [
+    "現金のみの店や、席料のかかる店があります"
+   ],
+   "pitfalls_en": [
+    "Some places are cash only or add a seating charge"
+   ],
+   "access_ja": "JR桜木町駅から徒歩約5分",
+   "access_en": "About 5 min on foot from JR Sakuragicho",
+   "commons_query": "Noge Yokohama izakaya",
+   "wikipedia_en": "Noge, Yokohama",
+   "lat": 35.4495,
+   "lon": 139.629,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "sankeien",
+   "name_ja": "三溪園",
+   "name_en": "Sankeien Garden",
+   "type": "nature",
+   "desc_ja": "実業家の原三溪がつくった日本庭園で、京都や鎌倉から移築した古い寺の建物や三重塔が池のまわりに立ちます。",
+   "desc_en": "A Japanese garden created by businessman Hara Sankei, with old temple buildings and a three-storey pagoda moved here from Kyoto and Kamakura, set around a pond.",
+   "mins": 90,
+   "when_ja": "9:00〜17:00（入園は16:30まで）",
+   "when_en": "9:00–17:00 (last entry 16:30)",
+   "book": "no",
+   "pitfalls_ja": [
+    "駅から離れていて、バスで行きます（横浜駅から約35分）",
+    "年末（12月29日〜31日）は休園です"
+   ],
+   "pitfalls_en": [
+    "Far from the stations — reached by bus (about 35 min from Yokohama Station)",
+    "Closed 29–31 December"
+   ],
+   "tags": [
+    "kids_ok"
+   ],
+   "access_ja": "横浜駅東口から市営バス8・148系統で「三溪園」へ",
+   "access_en": "City bus 8 or 148 from Yokohama Station East Exit to Sankeien",
+   "commons_query": "Sankeien Garden pagoda",
+   "wikipedia_en": "Sankei-en",
+   "lat": 35.417,
+   "lon": 139.663,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  2
+ ],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "中華街の飲茶と肉まん",
+   "name_en": "Dim sum and pork buns in Chinatown",
+   "desc_ja": "店先で肉まんや焼き小籠包を買って食べ歩くか、店に入って飲茶のコースを楽しめます。",
+   "desc_en": "Grab steamed pork buns and pan-fried soup dumplings from street counters, or sit down for a dim sum course.",
+   "price_ja": "食べ歩き 1品 300〜700円程度 / 飲茶 2,000〜4,000円程度",
+   "price_en": "Street snacks about ¥300–700 each / dim sum about ¥2,000–4,000"
+  },
+  {
+   "id": "e2",
+   "kind": "eat",
+   "name_ja": "サンマーメン",
+   "name_en": "Sanmamen",
+   "desc_ja": "もやしと野菜のあんかけをのせた、横浜で生まれたしょうゆラーメンです。",
+   "desc_en": "A Yokohama-born soy ramen topped with a thick sauce of bean sprouts and vegetables.",
+   "price_ja": "1杯 800〜1,200円程度",
+   "price_en": "About ¥800–1,200 a bowl"
+  },
+  {
+   "id": "e3",
+   "kind": "buy",
+   "name_ja": "元町の老舗の店",
+   "name_en": "Motomachi's old shops",
+   "desc_ja": "山手のふもとの元町商店街に、港町の時代から続く洋品や洋菓子の店が並びます。",
+   "desc_en": "The Motomachi shopping street at the foot of the Bluff has fashion and Western-sweets shops dating back to the port's early days."
+  }
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   2500
+  ],
+  "dinner": [
+   2500,
+   6000
+  ],
+  "drink": [
+   500,
+   1000
+  ],
+  "cafe": [
+   600,
+   1200
+  ]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "羽田空港",
+    "from_en": "Haneda Airport",
+    "min": 40,
+    "how_ja": "京急線で横浜へ、JR根岸線かみなとみらい線に乗り換え",
+    "how_en": "Keikyu Line to Yokohama, then JR Negishi or Minatomirai Line"
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "新横浜駅（新幹線）",
+    "from_en": "Shin-Yokohama (bullet train)",
+    "min": 20,
+    "how_ja": "市営地下鉄ブルーライン（関内まで乗り換えなし）",
+    "how_en": "Municipal Subway Blue Line to Kannai, no change"
+   }
+  ],
+  "walk_ja": "関内駅から中華街まで歩いて約10〜15分、山下公園まで約15分、山手へはさらに坂を上って約10分です。みなとみらいへは海沿いを歩いて約20分です。",
+  "walk_en": "Chinatown is about 10–15 min on foot from Kannai Station and Yamashita Park about 15 min, with the Bluff another 10 min uphill; Minato Mirai is about 20 min along the waterfront."
+ },
+ "from_here": [
+  {
+   "to_ja": "みなとみらい",
+   "to_en": "Minato Mirai",
+   "min": 5,
+   "how_ja": "みなとみらい線",
+   "how_en": "Minatomirai Line",
+   "area": "minatomirai"
+  },
+  {
+   "to_ja": "横浜駅",
+   "to_en": "Yokohama Station",
+   "min": 5,
+   "how_ja": "JR根岸線",
+   "how_en": "JR Negishi Line",
+   "area": "yokohama"
+  },
+  {
+   "to_ja": "渋谷",
+   "to_en": "Shibuya",
+   "min": 40,
+   "how_ja": "みなとみらい線・東急東横線の直通（元町・中華街から）",
+   "how_en": "Minatomirai/Tokyu Toyoko through-train from Motomachi-Chukagai",
+   "area": "shibuya"
+  },
+  {
+   "to_ja": "東京駅",
+   "to_en": "Tokyo Station",
+   "min": 40,
+   "how_ja": "JR京浜東北・根岸線（乗り換えなし）",
+   "how_en": "JR Keihin-Tohoku/Negishi Line, no change",
+   "area": "tokyo-station"
+  }
+ ],
+ "local_take_ja": "地元の人は、中華街の大通りの店より、1本入った路地の小さな店で食べます。夜は野毛で何軒かはしごします。",
+ "local_take_en": "Locals eat at the small places a lane back from Chinatown's main street, and bar-hop through Noge at night.",
+ "good_to_know_ja": [
+  "中華街へはJR関内駅・石川町駅、みなとみらい線の元町・中華街駅のどれからも歩けます。元町・中華街駅がいちばん近いです"
+ ],
+ "good_to_know_en": [
+  "Chinatown is walkable from JR Kannai, JR Ishikawacho and Motomachi-Chukagai stations — the last is closest"
+ ],
+ "sources": [
+  "https://en.japantravel.com/places/japan/yokohama-chinatown/9",
+  "https://www.timeout.com/tokyo/bars-and-pubs/best-restaurants-and-bar-in-retro-nightlife-hub-yokohama-noge",
+  "https://www.japan-guide.com/e/e3205.html",
+  "https://www.gltjp.com/en/directory/item/11134/"
+ ],
+ "checked": "2026-12-29",
+ "status": "draft"
+}

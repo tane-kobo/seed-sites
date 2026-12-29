@@ -1,0 +1,188 @@
+{
+ "tagline_ja": "羽田に近い庶民的な街。黒湯の銭湯と羽根つき餃子",
+ "tagline_en": "A down-to-earth base near Haneda: black-water bathhouses and winged gyoza",
+ "intro_ja": "蒲田は、羽田空港へ京急線で約10分の、庶民的な商店街と飲食店の多い街です。この辺りの銭湯は、地下からくみ上げる黒褐色の「黒湯」で知られ、羽根のように薄く焼き目を付けた羽根つき餃子の店も多くあります。",
+ "intro_en": "Kamata, about 10 min from Haneda on the Keikyu Line, is an everyday neighbourhood of shopping arcades and inexpensive restaurants. Its public bathhouses are known for kuroyu, dark-brown mineral water drawn from underground, and the area is full of shops serving 'winged' gyoza with a crisp lacy skirt.",
+ "known_for": [
+  "local-life",
+  "onsen",
+  "dining"
+ ],
+ "feel": {
+  "price": 1,
+  "pace": "lively",
+  "night": "moderate",
+  "best_time_ja": "夕方（銭湯と餃子）",
+  "best_time_en": "Evenings, for a bath and gyoza"
+ },
+ "stay_if_ja": [
+  "羽田空港に近い手ごろな宿がよい",
+  "地元の人の通う銭湯や食堂を体験したい",
+  "横浜へもJR京浜東北線で乗り換えなしで行ける"
+ ],
+ "stay_if_en": [
+  "Affordable hotels close to Haneda",
+  "Neighbourhood bathhouses and diners that locals use",
+  "Direct JR Keihin-Tohoku trains to Yokohama"
+ ],
+ "skip_if_ja": [
+  "名所を中心に観光したい：都心の名所へは30分ほどかかります"
+ ],
+ "skip_if_en": [
+  "Headline sightseeing: central sights are about 30 min away"
+ ],
+ "highlights": [
+  {
+   "id": "kuroyu",
+   "name_ja": "黒湯の銭湯",
+   "name_en": "Black-water bathhouses",
+   "type": "experience",
+   "desc_ja": "蒲田の周りの銭湯の多くは、地下からくみ上げた黒褐色の温泉「黒湯」を使っています。地元の人が仕事帰りに通う、日本の銭湯の文化を体験できます。",
+   "desc_en": "Many bathhouses around Kamata use kuroyu, dark-brown mineral water pumped from underground — a chance to experience everyday sento culture alongside locals.",
+   "mins": 60,
+   "cost_ja": "東京都の銭湯の大人料金（数百円）。サウナは別料金のことがあります",
+   "cost_en": "Tokyo's standard bathhouse fee (a few hundred yen); sauna often extra",
+   "book": "no",
+   "tip_ja": "タオルは持参するか、受付で借りるか買いましょう。体を洗ってから湯船に入ります。",
+   "tip_en": "Bring a towel or rent/buy one at the counter, and wash before getting into the bath.",
+   "pitfalls_ja": [
+    "入れ墨を断る銭湯もあります",
+    "多くは午後から開き、休みの曜日が決まっています"
+   ],
+   "pitfalls_en": [
+    "Some bathhouses refuse guests with tattoos",
+    "Most open in the afternoon and close one day a week"
+   ],
+   "commons_query": "Kamata Onsen sento",
+   "wikipedia_en": "Sentō",
+   "lat": 35.5585,
+   "lon": 139.713,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "honmonji",
+   "name_ja": "池上本門寺",
+   "name_en": "Ikegami Honmonji Temple",
+   "type": "sight",
+   "desc_ja": "日蓮宗の大本山で、日蓮が亡くなった地に建つ寺です。96段の石段を上った丘の上に、五重塔や大堂が並びます。",
+   "desc_en": "A head temple of Nichiren Buddhism, built where Nichiren died. A 96-step stone stairway climbs to a hilltop with a five-storey pagoda and great hall.",
+   "mins": 60,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "access_ja": "蒲田から東急池上線で池上駅へ（約5分）、駅から徒歩約10分",
+   "access_en": "Tokyu Ikegami Line from Kamata to Ikegami (about 5 min), then about 10 min on foot",
+   "commons_query": "Ikegami Honmonji pagoda",
+   "wikipedia_en": "Ikegami Honmon-ji",
+   "lat": 35.5786,
+   "lon": 139.7036,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "羽根つき餃子",
+   "name_en": "Winged gyoza (hanetsuki)",
+   "desc_ja": "焼くときに小麦粉を溶いた水を加え、餃子のまわりに羽根のような薄い焼き目を付けたものです。蒲田には専門店が多くあります。",
+   "desc_en": "Gyoza fried with a flour-and-water slurry that sets into a thin, crisp lattice around them; Kamata has many specialists.",
+   "price_ja": "1皿 300〜600円程度",
+   "price_en": "About ¥300–600 a plate"
+  },
+  {
+   "id": "e2",
+   "kind": "eat",
+   "name_ja": "商店街の居酒屋",
+   "name_en": "Arcade izakaya",
+   "desc_ja": "駅の東西の商店街に、手ごろな居酒屋や立ち飲みの店が多くあります。",
+   "desc_en": "The arcades on both sides of the station are full of inexpensive izakaya and standing bars."
+  }
+ ],
+ "budget": {
+  "lunch": [
+   700,
+   1500
+  ],
+  "dinner": [
+   1500,
+   4000
+  ],
+  "drink": [
+   400,
+   800
+  ],
+  "cafe": [
+   400,
+   900
+  ]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "羽田空港",
+    "from_en": "Haneda Airport",
+    "min": 15,
+    "how_ja": "京急空港線で京急蒲田へ（JR蒲田までは歩いて約10分）",
+    "how_en": "Keikyu Airport Line to Keikyu-Kamata (about 10 min on foot from JR Kamata)"
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "品川駅（新幹線）",
+    "from_en": "Shinagawa (bullet train)",
+    "min": 15,
+    "how_ja": "JR京浜東北線（乗り換えなし）",
+    "how_en": "JR Keihin-Tohoku Line, no change"
+   }
+  ],
+  "walk_ja": "JR蒲田駅と京急蒲田駅は歩いて約10分離れています。宿を選ぶときは、どちらの駅に近いかを確かめましょう。",
+  "walk_en": "JR Kamata and Keikyu-Kamata stations are about 10 min apart on foot — check which one a hotel is near."
+ },
+ "from_here": [
+  {
+   "to_ja": "品川",
+   "to_en": "Shinagawa",
+   "min": 15,
+   "how_ja": "JR京浜東北線",
+   "how_en": "JR Keihin-Tohoku Line",
+   "area": "shinagawa"
+  },
+  {
+   "to_ja": "横浜",
+   "to_en": "Yokohama",
+   "min": 15,
+   "how_ja": "JR京浜東北線",
+   "how_en": "JR Keihin-Tohoku Line",
+   "area": "yokohama"
+  },
+  {
+   "to_ja": "東京駅",
+   "to_en": "Tokyo Station",
+   "min": 25,
+   "how_ja": "JR京浜東北線（乗り換えなし）",
+   "how_en": "JR Keihin-Tohoku Line, no change",
+   "area": "tokyo-station"
+  }
+ ],
+ "local_take_ja": "地元の人は、仕事帰りに黒湯の銭湯に入り、そのあと羽根つき餃子とビールで夕食にします。",
+ "local_take_en": "Locals soak in a black-water bath after work, then have winged gyoza and a beer for dinner.",
+ "good_to_know_ja": [
+  "JR蒲田駅と京急蒲田駅は別の駅で、羽田空港へは京急蒲田から乗ります"
+ ],
+ "good_to_know_en": [
+  "JR Kamata and Keikyu-Kamata are separate stations; trains to Haneda leave from Keikyu-Kamata"
+ ],
+ "sources": [
+  "https://unique-ota.city.ota.tokyo.jp/en/charm/tourism/sento/",
+  "https://unique-ota.city.ota.tokyo.jp/en/charm/life/pickup-202602-01/",
+  "https://www.timeout.com/tokyo/things-to-do/kamata-area-guide"
+ ],
+ "checked": "2026-12-29",
+ "status": "draft"
+}

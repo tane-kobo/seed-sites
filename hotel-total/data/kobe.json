@@ -50,8 +50,8 @@
    "西日本旅客鉄道"
   ]
  },
- "stations_within_10min_walk": 6,
- "stations_within_20min_walk": 13,
+ "stations_within_10min_walk": 4,
+ "stations_within_20min_walk": 9,
  "same_name_stations": [
   {
    "name_ja": "三宮",

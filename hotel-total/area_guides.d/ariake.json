@@ -1,0 +1,263 @@
+{
+ "tagline_ja": "東京ビッグサイトの展示会と、チームラボプラネッツ・豊洲市場",
+ "tagline_en": "Tokyo Big Sight's exhibitions, teamLab Planets and Toyosu Market",
+ "intro_ja": "有明・豊洲は、東京湾の埋め立て地に広がる新しい街です。国際展示場の東京ビッグサイトでは、コミックマーケットや大きな見本市が開かれます。豊洲には水の中を裸足で歩くデジタルアートのチームラボプラネッツと、東京の中央卸売市場の豊洲市場があります。",
+ "intro_en": "Ariake and Toyosu are newer districts on reclaimed land in Tokyo Bay. Tokyo Big Sight hosts Comiket and major trade fairs; Toyosu has teamLab Planets, where you walk barefoot through water-filled digital art, and Toyosu Market, Tokyo's central wholesale market.",
+ "known_for": [
+  "business",
+  "markets",
+  "waterfront",
+  "family"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "calm",
+  "night": "quiet",
+  "best_time_ja": "展示会の日。豊洲市場は早朝",
+  "best_time_en": "Event days; Toyosu Market early in the morning"
+ },
+ "stay_if_ja": [
+  "東京ビッグサイトの展示会やイベントに行く",
+  "羽田空港へバスやりんかい線で行きやすい場所がよい"
+ ],
+ "stay_if_en": [
+  "Attending an event or trade fair at Tokyo Big Sight",
+  "Easy access to Haneda by bus or the Rinkai Line"
+ ],
+ "skip_if_ja": [
+  "都心の観光が中心：浅草・新宿などへは乗り換えがあり時間がかかります",
+  "夜の食事や街歩きを楽しみたい：夜は静かです"
+ ],
+ "skip_if_en": [
+  "Sightseeing in central Tokyo: trips to Asakusa or Shinjuku need changes and take time",
+  "Evenings out: it's quiet at night"
+ ],
+ "highlights": [
+  {
+   "id": "bigsight",
+   "name_ja": "東京ビッグサイト",
+   "name_en": "Tokyo Big Sight",
+   "type": "sight",
+   "desc_ja": "逆さまのピラミッドを4つ並べたような建物で知られる、日本最大の展示場です。コミックマーケット（夏と冬）や、自動車・アニメなどの大きなイベントが開かれます。",
+   "desc_en": "Japan's largest exhibition centre, known for its building of four upside-down pyramids. It hosts Comiket each summer and winter and big shows for cars, anime and more.",
+   "mins": 60,
+   "book": "no",
+   "pitfalls_ja": [
+    "人気のイベントの日は、駅と会場の周りが非常に混みます"
+   ],
+   "pitfalls_en": [
+    "On big event days the stations and surroundings are extremely crowded"
+   ],
+   "tags": [
+    "rainy_day"
+   ],
+   "access_ja": "東京ビッグサイト駅（ゆりかもめ）から徒歩約3分、国際展示場駅（りんかい線）から約7分",
+   "access_en": "About 3 min on foot from Tokyo Big Sight Station (Yurikamome), 7 min from Kokusai-tenjijo (Rinkai Line)",
+   "commons_query": "Tokyo Big Sight building",
+   "wikipedia_en": "Tokyo Big Sight",
+   "lat": 35.6298,
+   "lon": 139.7942,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "planets",
+   "name_ja": "チームラボプラネッツ",
+   "name_en": "teamLab Planets",
+   "type": "experience",
+   "desc_ja": "裸足になって、ひざ近くまで水の張られた部屋や、光と映像の作品の中を歩いて体験するデジタルアートの施設です。",
+   "desc_en": "A digital-art space you experience barefoot, wading through water-filled rooms and walking among works of light and projection.",
+   "mins": 120,
+   "book": "required",
+   "tip_ja": "水に入る作品があるので、ひざまでまくり上げられるズボンかスカートで行きましょう。",
+   "tip_en": "Some works involve wading, so wear trousers you can roll up to the knee, or a skirt.",
+   "pitfalls_ja": [
+    "料金は日時によって変わり、週末は売り切れることがあります",
+    "床が鏡になっている部屋があるので、スカートの人は注意が必要です"
+   ],
+   "pitfalls_en": [
+    "Prices vary by date and weekend slots can sell out",
+    "Some rooms have mirrored floors — something to consider if wearing a skirt"
+   ],
+   "tags": [
+    "kids_ok",
+    "rainy_day"
+   ],
+   "access_ja": "新豊洲駅（ゆりかもめ）からすぐ",
+   "access_en": "Next to Shin-Toyosu Station (Yurikamome)",
+   "commons_query": "teamLab Planets Toyosu",
+   "wikipedia_en": "TeamLab",
+   "lat": 35.6491,
+   "lon": 139.7898,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "toyosu",
+   "name_ja": "豊洲市場",
+   "name_en": "Toyosu Market",
+   "type": "dining",
+   "desc_ja": "2018年に築地から移った東京の中央卸売市場です。見学者用の通路の窓から、マグロのせりや仲卸の売り場を見下ろせます。市場の中の寿司店や食堂で、朝から新鮮な魚を食べられます。",
+   "desc_en": "Tokyo's central wholesale market, moved here from Tsukiji in 2018. Visitor walkways look down on the tuna auction and wholesale floors, and the market's sushi counters and diners serve fresh fish from early morning.",
+   "mins": 90,
+   "cost_ja": "見学は無料",
+   "cost_en": "Free to visit",
+   "fee": 0,
+   "when_ja": "5:00〜17:00。マグロのせりは早朝",
+   "when_en": "5:00–17:00; the tuna auction is early morning",
+   "book": "no",
+   "tip_ja": "せりを間近で見られる低い階の見学デッキは事前の抽選制です。上の階の窓からなら予約なしで見られます。",
+   "tip_en": "The close-up lower observation deck is by advance lottery; the upper-floor windows need no booking.",
+   "pitfalls_ja": [
+    "日曜・祝日と市場の休みの日（主に水曜）は休みです。行く前に市場の営業日のカレンダーを確かめましょう"
+   ],
+   "pitfalls_en": [
+    "Closed on Sundays, public holidays and market holidays (mostly Wednesdays) — check the market calendar first"
+   ],
+   "tags": [
+    "kids_ok"
+   ],
+   "access_ja": "市場前駅（ゆりかもめ）から直結",
+   "access_en": "Connected to Shijo-mae Station (Yurikamome)",
+   "commons_query": "Toyosu Market tuna auction",
+   "wikipedia_en": "Toyosu Market",
+   "lat": 35.645,
+   "lon": 139.784,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "ariakegarden",
+   "name_ja": "有明ガーデン",
+   "name_en": "Ariake Garden",
+   "type": "shopping",
+   "desc_ja": "店・飲食店・劇場と、温浴施設のある大型の商業施設です。展示会の前後の食事や買い物に便利です。",
+   "desc_en": "A large complex of shops, restaurants, a theatre and a spa — handy for meals and shopping around Big Sight events.",
+   "mins": 60,
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
+   "commons_query": "Ariake Garden Tokyo",
+   "wikipedia_en": "Ariake, Tokyo",
+   "lat": 35.637,
+   "lon": 139.792,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [
+  2,
+  1
+ ],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "豊洲市場の寿司と海鮮丼",
+   "name_en": "Sushi and seafood bowls at Toyosu",
+   "desc_ja": "市場の中の食堂は早朝から開き、多くは昼過ぎに閉まります。",
+   "desc_en": "The market restaurants open at dawn; most close by early afternoon.",
+   "price_ja": "1人 3,000〜6,000円程度",
+   "price_en": "About ¥3,000–6,000 per person"
+  },
+  {
+   "id": "e2",
+   "kind": "eat",
+   "name_ja": "モールのフードコート",
+   "name_en": "Mall food courts",
+   "desc_ja": "有明ガーデンや豊洲の商業施設には、手ごろなフードコートがあります。",
+   "desc_en": "Ariake Garden and the Toyosu malls have affordable food courts."
+  }
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   2500
+  ],
+  "dinner": [
+   2000,
+   5000
+  ],
+  "drink": [
+   500,
+   1000
+  ],
+  "cafe": [
+   500,
+   1100
+  ]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "羽田空港",
+    "from_en": "Haneda Airport",
+    "min": 30,
+    "how_ja": "空港リムジンバス（乗り換えなし）",
+    "how_en": "Airport limousine bus, no change"
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "東京駅（新幹線）",
+    "from_en": "Tokyo Station (bullet train)",
+    "min": 25,
+    "how_ja": "都営バス（東京駅から東京ビッグサイト）、または有楽町線で豊洲へ",
+    "how_en": "Toei bus from Tokyo Station to Big Sight, or Yurakucho Line to Toyosu"
+   }
+  ],
+  "walk_ja": "東京ビッグサイトと有明ガーデンは歩いて約10分です。豊洲市場とチームラボプラネッツへはゆりかもめで数駅です。",
+  "walk_en": "Big Sight and Ariake Garden are about 10 min apart on foot; Toyosu Market and teamLab Planets are a few stops away on the Yurikamome."
+ },
+ "from_here": [
+  {
+   "to_ja": "お台場",
+   "to_en": "Odaiba",
+   "min": 10,
+   "how_ja": "ゆりかもめ",
+   "how_en": "Yurikamome",
+   "area": "odaiba"
+  },
+  {
+   "to_ja": "新橋",
+   "to_en": "Shimbashi",
+   "min": 25,
+   "how_ja": "ゆりかもめ",
+   "how_en": "Yurikamome",
+   "area": "shimbashi"
+  },
+  {
+   "to_ja": "銀座",
+   "to_en": "Ginza",
+   "min": 15,
+   "how_ja": "有楽町線（豊洲から）",
+   "how_en": "Yurakucho Line from Toyosu",
+   "area": "ginza"
+  },
+  {
+   "to_ja": "新宿",
+   "to_en": "Shinjuku",
+   "min": 35,
+   "how_ja": "りんかい線・JR埼京線の直通（国際展示場から）",
+   "how_en": "Rinkai Line through onto the JR Saikyo Line, from Kokusai-tenjijo",
+   "area": "shinjuku"
+  }
+ ],
+ "local_take_ja": "地元の人は、豊洲市場には朝早く行って朝食をとり、昼前には引き上げます。展示会の帰りは、有明ガーデンで食事をしてから混雑が落ち着くのを待ちます。",
+ "local_take_en": "Locals visit Toyosu Market early for breakfast and leave before noon. After events at Big Sight, they eat at Ariake Garden and wait for the crowds to thin.",
+ "good_to_know_ja": [
+  "ゆりかもめとりんかい線は、それぞれ別の会社なので運賃が別にかかります",
+  "国際展示場駅（りんかい線）は改札まで長い階段とエスカレーターがあります"
+ ],
+ "good_to_know_en": [
+  "The Yurikamome and Rinkai Line are run by separate companies, with separate fares",
+  "Kokusai-tenjijo Station (Rinkai Line) has long stairs and escalators to the gates"
+ ],
+ "sources": [
+  "https://bigsight.jp/english/visitor/access",
+  "https://www.teamlab.art/jp/e/planets",
+  "https://www.shijou.metro.tokyo.lg.jp/english/toyosu/",
+  "https://japantravel.navitime.com/en/area/jp/guide/NTJhowto0085-en/"
+ ],
+ "checked": "2026-12-29",
+ "status": "draft"
+}

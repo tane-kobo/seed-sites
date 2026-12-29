@@ -1,7 +1,7 @@
 {
  "id": "namba",
- "name_ja": "なんば・心斎橋",
- "name_en": "Namba & Shinsaibashi",
+ "name_ja": "なんば・道頓堀",
+ "name_en": "Namba & Dotonbori",
  "prefecture_ja": "大阪府",
  "prefecture_en": "Osaka",
  "region": "kansai",
@@ -75,8 +75,8 @@
    "南海電気鉄道"
   ]
  },
- "stations_within_10min_walk": 6,
- "stations_within_20min_walk": 22,
+ "stations_within_10min_walk": 5,
+ "stations_within_20min_walk": 10,
  "same_name_stations": [
   {
    "name_ja": "難波",

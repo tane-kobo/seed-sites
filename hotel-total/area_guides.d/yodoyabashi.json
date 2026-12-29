@@ -1,0 +1,205 @@
+{
+ "tagline_ja": "川に囲まれた中之島の近代建築と美術館。大阪の中心の落ち着いたビジネス街",
+ "tagline_en": "Riverside Nakanoshima — historic buildings, museums and a calm business district",
+ "intro_ja": "淀屋橋・本町は、大阪の銀行や会社が集まる中心のビジネス街です。北側の中之島は2本の川にはさまれた細長い島で、赤れんがの中央公会堂・バラ園・美術館が並びます。梅田となんばのちょうど中間にあり、夜と週末は静かです。",
+ "intro_en": "Central Osaka's banking and business district. To the north, Nakanoshima is a long, narrow island between two rivers, lined with the red-brick Central Public Hall, a rose garden and art museums. Halfway between Umeda and Namba, it is quiet at night and at weekends.",
+ "known_for": ["business", "museums", "waterfront", "history"],
+ "feel": {
+  "price": 2,
+  "pace": "calm",
+  "night": "quiet",
+  "best_time_ja": "バラ園は5月中旬と10月。川沿いは夕方",
+  "best_time_en": "The rose garden in mid-May and October; the riverside at dusk"
+ },
+ "stay_if_ja": [
+  "梅田にもなんばにも地下鉄で数分で行きたい（御堂筋線で梅田まで2駅）",
+  "夜は静かな場所で休みたい"
+ ],
+ "stay_if_en": [
+  "A few minutes to both Umeda and Namba on the Midosuji Line",
+  "Quiet nights"
+ ],
+ "skip_if_ja": [
+  "夜遅くまで食べ歩きたい：飲食店は平日の昼と夜が中心で、週末は閉まる店が多いです",
+  "宿の周りで買い物を楽しみたい：大きな商業施設は梅田・心斎橋に集まっています"
+ ],
+ "skip_if_en": [
+  "Late-night eating out: many restaurants cater to office workers and close at weekends",
+  "Shopping on the doorstep: the big malls are in Umeda and Shinsaibashi"
+ ],
+ "highlights": [
+  {
+   "id": "koukaido",
+   "name_ja": "大阪市中央公会堂",
+   "name_en": "Osaka City Central Public Hall",
+   "type": "sight",
+   "desc_ja": "1918年に完成した、赤れんがと石造りのネオ・ルネサンス様式の公会堂で、国の重要文化財です。地下にレストランがあります。",
+   "desc_en": "A red-brick and stone neo-Renaissance hall completed in 1918 and designated an Important Cultural Property. There is a restaurant in the basement.",
+   "mins": 30,
+   "cost_ja": "外観は無料",
+   "cost_en": "Exterior free",
+   "book": "no",
+   "tags": ["kids_ok", "stroller_ok"],
+   "commons_query": "Osaka City Central Public Hall",
+   "wikipedia_en": "Osaka City Central Public Hall",
+   "lat": 34.6929,
+   "lon": 135.5059,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "rosegarden",
+   "name_ja": "中之島公園のバラ園",
+   "name_en": "Nakanoshima Park Rose Garden",
+   "type": "nature",
+   "desc_ja": "島の東端の川沿いにあるバラ園で、約310品種・約3,700株が植えられています。春と秋に花の盛りを迎えます。",
+   "desc_en": "A riverside rose garden at the island's eastern tip, with about 3,700 bushes of some 310 varieties, blooming in spring and autumn.",
+   "mins": 30,
+   "when_ja": "5月中旬、10月",
+   "when_en": "Mid-May and October",
+   "book": "no",
+   "tags": ["kids_ok", "stroller_ok"],
+   "access_ja": "なにわ橋駅（京阪中之島線）からすぐ",
+   "access_en": "Next to Naniwabashi Station (Keihan Nakanoshima Line)",
+   "commons_query": "Nakanoshima Park rose garden Osaka",
+   "wikipedia_en": "Nakanoshima Park",
+   "lat": 34.6925,
+   "lon": 135.5093,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "museums",
+   "name_ja": "中之島の美術館（大阪中之島美術館・国立国際美術館）",
+   "name_en": "Nakanoshima museums (Nakanoshima Museum of Art & National Museum of Art)",
+   "type": "culture",
+   "desc_ja": "島の西側に、黒い箱形の大阪中之島美術館と、地下に展示室がある国立国際美術館が並びます。近代・現代の美術の展覧会が開かれています。",
+   "desc_en": "On the island's west side, the black-cube Nakanoshima Museum of Art and the largely underground National Museum of Art stage modern and contemporary exhibitions.",
+   "mins": 90,
+   "cost_ja": "展覧会によります",
+   "cost_en": "Depends on the exhibition",
+   "book": "no",
+   "tags": ["rainy_day", "stroller_ok"],
+   "access_ja": "渡辺橋駅（京阪中之島線）から歩いて約5分",
+   "access_en": "About 5 min on foot from Watanabebashi (Keihan Nakanoshima Line)",
+   "commons_query": "Nakanoshima Museum of Art Osaka",
+   "wikipedia_en": "Nakanoshima Museum of Art, Osaka",
+   "lat": 34.6919,
+   "lon": 135.4919,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "kitahama",
+   "name_ja": "北浜の川沿いのテラス",
+   "name_en": "Kitahama riverside terraces",
+   "type": "dining",
+   "desc_ja": "土佐堀川の南岸に、川に張り出したテラス席のあるカフェやレストランが並びます。対岸の中之島の建物を眺めながら食事ができます。",
+   "desc_en": "Cafés and restaurants on the south bank of the Tosabori River with terraces built out over the water, looking across to Nakanoshima.",
+   "mins": 60,
+   "when_ja": "春〜秋の夕方",
+   "when_en": "Evenings, spring to autumn",
+   "book": "recommended",
+   "tags": ["kids_ok"],
+   "commons_query": "Kitahama terrace Tosabori River Osaka",
+   "wikipedia_en": "Kitahama",
+   "lat": 34.6913,
+   "lon": 135.5072,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "tekijuku",
+   "name_ja": "適塾",
+   "name_en": "Tekijuku",
+   "type": "culture",
+   "desc_ja": "江戸時代の終わりに医師の緒方洪庵が開いた蘭学の塾で、木造の町家がそのまま残っています。福沢諭吉もここで学びました。",
+   "desc_en": "A school of Western learning founded by the physician Ogata Koan in the late Edo period, in its original wooden townhouse. Fukuzawa Yukichi, the face of the old ¥10,000 note, studied here.",
+   "mins": 30,
+   "book": "no",
+   "commons_query": "Tekijuku Osaka",
+   "wikipedia_en": "Tekijuku",
+   "lat": 34.6896,
+   "lon": 135.5049,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [4, 3, 0, 1],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "平日のランチ",
+   "name_en": "Weekday lunch sets",
+   "desc_ja": "会社員向けの定食や洋食の店が多く、平日の昼は手ごろな値段で食べられます。",
+   "desc_en": "Office-worker set lunches — Japanese and Western — are good value on weekdays.",
+   "price_ja": "900〜1,500円程度",
+   "price_en": "About ¥900–1,500"
+  },
+  {
+   "id": "e2",
+   "kind": "eat",
+   "name_ja": "北浜のカフェ",
+   "name_en": "Kitahama cafés",
+   "desc_ja": "近代建築を使ったカフェや、川を望むテラスのカフェがあります。",
+   "desc_en": "Cafés in old Western-style buildings and on riverside terraces.",
+   "price_ja": "800〜2,000円程度",
+   "price_en": "About ¥800–2,000"
+  },
+  {
+   "id": "e3",
+   "kind": "eat",
+   "name_ja": "きつねうどん",
+   "name_en": "Kitsune udon",
+   "desc_ja": "甘く煮た油揚げをのせたうどんで、大阪の船場が発祥とされます。昆布だしの澄んだつゆが大阪の味です。",
+   "desc_en": "Udon topped with sweet simmered fried tofu, said to have been invented in Osaka's Senba district; the clear kelp broth is the Osaka style."
+  }
+ ],
+ "budget": {
+  "lunch": [900, 2000],
+  "dinner": [3000, 8000],
+  "drink": [500, 1000],
+  "cafe": [600, 1500]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "伊丹空港",
+    "from_en": "Itami Airport",
+    "min": 35,
+    "how_ja": "空港リムジンバスで大阪駅、地下鉄御堂筋線に乗り換え",
+    "how_en": "Limousine bus to Osaka Station, then the Midosuji Line"
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "新大阪駅（新幹線）",
+    "from_en": "Shin-Osaka (bullet train)",
+    "min": 10,
+    "how_ja": "地下鉄御堂筋線（乗り換えなし）",
+    "how_en": "Midosuji Line, no change"
+   }
+  ],
+  "walk_ja": "中央公会堂・バラ園・北浜のテラス・適塾は、淀屋橋駅から歩いて10分ほどの範囲です。美術館へは約15分。",
+  "walk_en": "The Central Public Hall, rose garden, Kitahama terraces and Tekijuku are all within about 10 min of Yodoyabashi Station on foot. The museums are about 15 min."
+ },
+ "from_here": [
+  {"to_ja": "梅田（大阪駅）", "to_en": "Umeda (Osaka Station)", "min": 3, "how_ja": "地下鉄御堂筋線", "how_en": "Midosuji Line", "area": "umeda"},
+  {"to_ja": "なんば・心斎橋", "to_en": "Namba & Shinsaibashi", "min": 6, "how_ja": "地下鉄御堂筋線", "how_en": "Midosuji Line", "area": "namba"},
+  {"to_ja": "京都（祇園四条）", "to_en": "Kyoto (Gion-Shijo)", "min": 50, "how_ja": "京阪 特急（淀屋橋から乗り換えなし）", "how_en": "Keihan limited express from Yodoyabashi, no change", "area": "gion"},
+  {"to_ja": "大阪城", "to_en": "Osaka Castle", "min": 15, "how_ja": "京阪で天満橋、歩いて約15分", "how_en": "Keihan to Temmabashi, then about 15 min on foot", "area": "kyobashi"}
+ ],
+ "local_take_ja": "地元の人は、天気の良い夕方に中之島の川沿いを散歩し、北浜のテラスで一杯飲みます。週末のオフィス街は静かで、川沿いを歩くのに向いています。",
+ "local_take_en": "On fine evenings locals stroll the Nakanoshima riverbanks and have a drink on a Kitahama terrace. At weekends the office district empties out — good for a quiet riverside walk.",
+ "good_to_know_ja": [
+  "京阪の淀屋橋駅は、京都へ向かう京阪本線の始発駅です。座って京都まで行けます",
+  "週末と祝日は、オフィス街の飲食店の多くが休みです"
+ ],
+ "good_to_know_en": [
+  "Keihan's Yodoyabashi Station is the starting point of the line to Kyoto, so seats are easy to get",
+  "Many office-district restaurants close on weekends and holidays"
+ ],
+ "sources": [
+  "https://osaka-info.jp/en/spot/nakanoshima-park/",
+  "https://www.mlit.go.jp/tagengo-db/en/R4-00632.html",
+  "https://www.keihan.co.jp/travel/en/sightseeing/station/nakanoshima.html"
+ ],
+ "checked": "2026-12-29",
+ "status": "draft"
+}

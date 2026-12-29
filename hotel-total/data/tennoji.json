@@ -1,7 +1,7 @@
 {
  "id": "tennoji",
- "name_ja": "天王寺・新世界",
- "name_en": "Tennoji & Shinsekai",
+ "name_ja": "天王寺・阿倍野",
+ "name_en": "Tennoji & Abeno",
  "prefecture_ja": "大阪府",
  "prefecture_en": "Osaka",
  "region": "kansai",
@@ -76,8 +76,8 @@
    "西日本旅客鉄道"
   ]
  },
- "stations_within_10min_walk": 5,
- "stations_within_20min_walk": 20,
+ "stations_within_10min_walk": 4,
+ "stations_within_20min_walk": 10,
  "same_name_stations": [],
  "sights": [
   {

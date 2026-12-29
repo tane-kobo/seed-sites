@@ -1,0 +1,315 @@
+{
+ "tagline_ja": "博物館と動物園の上野公園、活気のあるアメ横。成田空港への玄関口",
+ "tagline_en": "Museums and the zoo in Ueno Park, the bustling Ameyoko market, and fast trains to Narita",
+ "intro_ja": "上野は、広い上野公園に国立の博物館・美術館と動物園が集まる文化の街です。駅の南にはアメ横の商店街が続き、乾物・果物・菓子の店や立ち飲みの店でにぎわいます。京成線で成田空港へ直接行けるため、到着日や出発日の宿にも便利です。",
+ "intro_en": "Ueno is Tokyo's museum quarter: national museums, art galleries and a zoo share the grounds of spacious Ueno Park. South of the station, the Ameyoko market street bustles with dried-food, fruit and snack stalls and standing bars. Direct Keisei trains to Narita make it a practical base for arrival and departure days.",
+ "known_for": [
+  "museums",
+  "markets",
+  "family",
+  "street-food",
+  "history"
+ ],
+ "feel": {
+  "price": 1,
+  "pace": "lively",
+  "night": "moderate",
+  "best_time_ja": "博物館は平日の午前、アメ横は夕方",
+  "best_time_en": "Museums on weekday mornings, Ameyoko in the early evening"
+ },
+ "stay_if_ja": [
+  "成田空港へ乗り換えなしで行きたい（京成スカイライナーで約45分）",
+  "博物館や動物園をゆっくり回りたい",
+  "宿代と食費を抑えたい"
+ ],
+ "stay_if_en": [
+  "Direct trains to Narita (about 45 min on the Keisei Skyliner)",
+  "Unhurried days in the museums and zoo",
+  "Keeping hotel and food costs down"
+ ],
+ "skip_if_ja": [
+  "渋谷・新宿で過ごす夜が多い：山手線で約25〜30分かかります",
+  "おしゃれなレストランやバーを求める：庶民的な飲食店が中心です"
+ ],
+ "skip_if_en": [
+  "Evenings in Shibuya or Shinjuku: about 25–30 min away on the Yamanote Line",
+  "Stylish restaurants and cocktail bars: the dining scene is down-to-earth"
+ ],
+ "highlights": [
+  {
+   "id": "tnm",
+   "name_ja": "東京国立博物館",
+   "name_en": "Tokyo National Museum",
+   "type": "culture",
+   "desc_ja": "日本で最も古い博物館で、仏像・刀・着物・浮世絵など日本美術の名品を収めています。本館を回るだけで、日本の美術の流れが分かります。",
+   "desc_en": "Japan's oldest museum, holding masterpieces of Japanese art — Buddhist sculpture, swords, kimono and ukiyo-e prints. The main Honkan building alone gives an overview of Japanese art history.",
+   "mins": 120,
+   "cost_ja": "一般 1,000円（18歳未満・70歳以上は無料。特別展は別料金）",
+   "cost_en": "Adults ¥1,000 (free under 18 and over 70; special exhibitions extra)",
+   "fee": 1000,
+   "when_ja": "9:30〜17:00（金・土は延長あり）",
+   "when_en": "9:30–17:00 (later on Fridays and Saturdays)",
+   "book": "no",
+   "pitfalls_ja": [
+    "月曜日は休館です（祝日の場合は開館し、翌平日に休館）"
+   ],
+   "pitfalls_en": [
+    "Closed on Mondays (open on holiday Mondays, closed the next weekday instead)"
+   ],
+   "tags": [
+    "rainy_day",
+    "stroller_ok"
+   ],
+   "commons_query": "Tokyo National Museum Honkan",
+   "wikipedia_en": "Tokyo National Museum",
+   "lat": 35.7188,
+   "lon": 139.7765,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "zoo",
+   "name_ja": "上野動物園",
+   "name_en": "Ueno Zoo",
+   "type": "nature",
+   "desc_ja": "1882年に開園した日本で最も古い動物園です。上野公園の中にあり、ゾウ・ゴリラ・トラなどを見られます。子ども連れに向いています。",
+   "desc_en": "Japan's oldest zoo, opened in 1882, inside Ueno Park. Elephants, gorillas, tigers and other animals; well suited to families with children.",
+   "mins": 120,
+   "cost_ja": "一般 600円（12歳以下は無料）",
+   "cost_en": "Adults ¥600 (free for 12 and under)",
+   "fee": 600,
+   "when_ja": "9:30〜17:00（入園は16:00まで）",
+   "when_en": "9:30–17:00 (last entry 16:00)",
+   "book": "no",
+   "pitfalls_ja": [
+    "月曜日は休園です（祝日の場合は翌日）",
+    "園内は東園と西園に分かれ、坂があります"
+   ],
+   "pitfalls_en": [
+    "Closed on Mondays (the next day if Monday is a holiday)",
+    "The zoo is split into East and West gardens with a slope between them"
+   ],
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
+   "commons_query": "Ueno Zoo entrance",
+   "wikipedia_en": "Ueno Zoo",
+   "lat": 35.7163,
+   "lon": 139.7713,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "uenopark",
+   "name_ja": "上野恩賜公園",
+   "name_en": "Ueno Park",
+   "type": "nature",
+   "desc_ja": "博物館・美術館・動物園・寺社が集まる広い公園です。春は花見の名所として知られ、南側の不忍池では夏に蓮が水面を覆います。",
+   "desc_en": "A large park holding museums, galleries, the zoo, temples and shrines. One of Tokyo's best-known cherry-blossom spots in spring; in summer lotuses cover Shinobazu Pond at the south end.",
+   "mins": 60,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
+   "access_ja": "JR上野駅の公園口からすぐ",
+   "access_en": "Right outside the Park Exit of JR Ueno Station",
+   "commons_query": "Ueno Park Shinobazu Pond",
+   "wikipedia_en": "Ueno Park",
+   "lat": 35.7148,
+   "lon": 139.7734,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "ameyoko",
+   "name_ja": "アメ横商店街",
+   "name_en": "Ameyoko market street",
+   "type": "shopping",
+   "desc_ja": "上野駅から御徒町駅までの高架沿いに続く商店街で、戦後の闇市から始まりました。乾物・果物・菓子・服の店が数百軒並び、串焼きや海鮮丼の店、立ち飲みの店もあります。",
+   "desc_en": "A market street running beside the tracks from Ueno to Okachimachi, born as a post-war black market. Several hundred stalls sell dried foods, fruit, snacks and clothes, alongside skewer stands, seafood-bowl counters and standing bars.",
+   "mins": 60,
+   "when_ja": "多くの店は10時〜20時ごろ",
+   "when_en": "Most shops roughly 10:00–20:00",
+   "book": "no",
+   "pitfalls_ja": [
+    "年末（12月下旬）は正月の買い出しの人で非常に混みます",
+    "現金のみの店が多いです"
+   ],
+   "pitfalls_en": [
+    "Extremely crowded in late December with New Year shoppers",
+    "Many stalls are cash only"
+   ],
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Ameyoko Ueno market",
+   "wikipedia_en": "Ameya-Yokochō",
+   "lat": 35.7101,
+   "lon": 139.7745,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "yanaka",
+   "name_ja": "谷中銀座",
+   "name_en": "Yanaka Ginza",
+   "type": "shopping",
+   "desc_ja": "戦災を免れた古い町並みが残る谷中地区の商店街です。総菜・メンチカツ・和菓子の小さな店が並び、食べ歩きを楽しめます。入口の「夕やけだんだん」の階段から見る夕暮れが知られています。",
+   "desc_en": "The shopping street of Yanaka, a neighbourhood that escaped wartime bombing and keeps its old townscape. Small shops sell croquettes, deli food and sweets to eat as you stroll; the Yuyake Dandan steps at the entrance are known for their sunsets.",
+   "mins": 60,
+   "book": "no",
+   "pitfalls_ja": [
+    "夕方には閉まる店が多く、店ごとに定休日があります"
+   ],
+   "pitfalls_en": [
+    "Many shops close in the early evening, each with its own closing day"
+   ],
+   "tags": [
+    "kids_ok"
+   ],
+   "access_ja": "JR日暮里駅の西口から徒歩約5分。上野駅からは1駅（山手線）",
+   "access_en": "About 5 min on foot from the West Exit of JR Nippori Station, one stop from Ueno on the Yamanote Line",
+   "commons_query": "Yanaka Ginza shopping street",
+   "wikipedia_en": "Yanaka, Taitō",
+   "lat": 35.7277,
+   "lon": 139.7663,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [
+  2,
+  0,
+  3
+ ],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "アメ横の海鮮丼と串焼き",
+   "name_en": "Seafood bowls and skewers at Ameyoko",
+   "desc_ja": "高架下や路地の小さな店で、海鮮丼やケバブ、焼き鳥を手ごろに食べられます。",
+   "desc_en": "Small counters under the tracks and in the lanes serve seafood bowls, kebabs and yakitori at low prices.",
+   "price_ja": "海鮮丼 1,000〜2,000円程度",
+   "price_en": "Seafood bowls about ¥1,000–2,000"
+  },
+  {
+   "id": "e2",
+   "kind": "eat",
+   "name_ja": "とんかつ",
+   "name_en": "Tonkatsu",
+   "desc_ja": "上野と御徒町には、昭和の初めから続くとんかつの老舗があります。",
+   "desc_en": "Ueno and Okachimachi have tonkatsu (breaded pork cutlet) houses dating back to the early 20th century.",
+   "price_ja": "定食 1,500〜3,500円程度",
+   "price_en": "Set meals about ¥1,500–3,500"
+  },
+  {
+   "id": "e3",
+   "kind": "buy",
+   "name_ja": "アメ横の乾物と菓子",
+   "name_en": "Dried foods and sweets at Ameyoko",
+   "desc_ja": "抹茶の菓子、乾物、茶葉などを、まとめ買いで安く買えます。",
+   "desc_en": "Matcha sweets, dried goods and tea, often cheaper in bulk."
+  }
+ ],
+ "budget": {
+  "lunch": [
+   800,
+   2000
+  ],
+  "dinner": [
+   2000,
+   5000
+  ],
+  "drink": [
+   400,
+   800
+  ],
+  "cafe": [
+   500,
+   1000
+  ]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "成田空港",
+    "from_en": "Narita Airport",
+    "min": 45,
+    "how_ja": "京成スカイライナー（全席指定）で京成上野へ",
+    "how_en": "Keisei Skyliner (reserved seats) to Keisei-Ueno"
+   },
+   {
+    "from_ja": "羽田空港",
+    "from_en": "Haneda Airport",
+    "min": 40,
+    "how_ja": "東京モノレールで浜松町へ、JR山手線・京浜東北線に乗り換え",
+    "how_en": "Tokyo Monorail to Hamamatsucho, then JR Yamanote or Keihin-Tohoku Line"
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "東京駅（新幹線）",
+    "from_en": "Tokyo Station (bullet train)",
+    "min": 7,
+    "how_ja": "JR山手線・京浜東北線。東北・北陸新幹線は上野にも止まります",
+    "how_en": "JR Yamanote or Keihin-Tohoku Line; Tohoku and Hokuriku shinkansen also stop at Ueno"
+   }
+  ],
+  "walk_ja": "上野公園・アメ横・不忍池は駅から歩いて回れます。浅草へは歩いて約25分、谷中へは公園を抜けて約20分です。",
+  "walk_en": "Ueno Park, Ameyoko and Shinobazu Pond are all walkable from the station; Asakusa is about 25 min on foot, and Yanaka about 20 min through the park."
+ },
+ "from_here": [
+  {
+   "to_ja": "浅草",
+   "to_en": "Asakusa",
+   "min": 5,
+   "how_ja": "銀座線（上野駅から）",
+   "how_en": "Ginza Line from Ueno",
+   "area": "asakusa"
+  },
+  {
+   "to_ja": "秋葉原",
+   "to_en": "Akihabara",
+   "min": 4,
+   "how_ja": "JR山手線・京浜東北線",
+   "how_en": "JR Yamanote or Keihin-Tohoku Line",
+   "area": "akihabara"
+  },
+  {
+   "to_ja": "銀座",
+   "to_en": "Ginza",
+   "min": 11,
+   "how_ja": "銀座線（乗り換えなし）",
+   "how_en": "Ginza Line, no change",
+   "area": "ginza"
+  },
+  {
+   "to_ja": "新宿",
+   "to_en": "Shinjuku",
+   "min": 25,
+   "how_ja": "JR山手線",
+   "how_en": "JR Yamanote Line",
+   "area": "shinjuku"
+  }
+ ],
+ "local_take_ja": "地元の人は、昼はアメ横の店で買い物をし、夕方は高架下の立ち飲みで一杯飲みます。博物館の帰りに不忍池のまわりを散歩するのも定番です。",
+ "local_take_en": "Locals shop the Ameyoko stalls by day and stop for a drink at the standing bars under the tracks in the evening. A stroll around Shinobazu Pond after the museums is a classic.",
+ "good_to_know_ja": [
+  "JR上野駅と京成上野駅は別の駅です。成田行きのスカイライナーは京成上野駅から出ます（徒歩約5分）",
+  "上野の博物館・美術館は月曜休みが多いです"
+ ],
+ "good_to_know_en": [
+  "JR Ueno and Keisei-Ueno are separate stations; Skyliner trains to Narita leave from Keisei-Ueno (about 5 min on foot)",
+  "Most museums and galleries in Ueno close on Mondays"
+ ],
+ "sources": [
+  "https://bijutsutecho.com/magazine/news/exhibition/25774",
+  "https://www.klook.com/en-US/blog/tokyo-museums-guide/",
+  "https://trulytokyo.com/ueno-zoological-gardens/",
+  "https://www.japan-guide.com/e/e3012.html",
+  "https://www.gotokyo.org/en/destinations/northern-tokyo/yanaka-and-nezu/"
+ ],
+ "checked": "2026-12-29",
+ "status": "verified"
+}

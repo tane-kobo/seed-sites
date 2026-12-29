@@ -1,0 +1,210 @@
+{
+ "tagline_ja": "空港から地下鉄5分の博多駅。とんこつラーメン、屋台、古い寺社の街",
+ "tagline_en": "Hakata Station, 5 min from the airport — tonkotsu ramen, food stalls and old temples",
+ "intro_ja": "博多は、九州の玄関口・博多駅を中心とした福岡の東側の地区です。福岡空港から地下鉄でわずか約5分で、新幹線も発着します。駅の西の那珂川沿いの中洲には夜になると屋台が並び、駅との間に櫛田神社や日本最初の禅寺・聖福寺など、古い商人の町の寺社が残ります。",
+ "intro_en": "The eastern half of central Fukuoka, centred on Hakata Station, Kyushu's main rail gateway — just 5 min by subway from Fukuoka Airport, with shinkansen services too. After dark food stalls line the Naka River at Nakasu, west of the station, and in between stand the shrines and temples of the old merchant town, including Kushida Shrine and Shofuku-ji, Japan's first Zen temple.",
+ "known_for": ["dining", "street-food", "nightlife", "temples-shrines", "shopping"],
+ "feel": {
+  "price": 2,
+  "pace": "lively",
+  "night": "busy",
+  "best_time_ja": "日没後の屋台。博多祇園山笠は7月1〜15日",
+  "best_time_en": "Food stalls after dark; the Hakata Gion Yamakasa festival runs 1–15 July"
+ },
+ "stay_if_ja": [
+  "空港・新幹線との行き来を短くしたい",
+  "長崎・熊本・別府など九州の各地へ日帰りで出かける"
+ ],
+ "stay_if_en": [
+  "The shortest trips to the airport and shinkansen",
+  "Day trips around Kyushu — Nagasaki, Kumamoto, Beppu"
+ ],
+ "skip_if_ja": [
+  "買い物とカフェの街に泊まりたい：天神のほうが店が多いです",
+  "静かな夜を過ごしたい：中洲の周りは深夜までにぎやかです"
+ ],
+ "skip_if_en": [
+  "Shopping and café culture: Tenjin has more",
+  "Quiet nights: the Nakasu area stays busy until late"
+ ],
+ "highlights": [
+  {
+   "id": "yatai",
+   "name_ja": "中洲の屋台",
+   "name_en": "Nakasu food stalls (yatai)",
+   "type": "dining",
+   "desc_ja": "夕方になると那珂川沿いに組み立てられる、10人ほどが座れる屋外の屋台です。ラーメン・おでん・焼き鳥を、隣の客と肩を並べて食べます。",
+   "desc_en": "Open-air stalls assembled each evening along the Naka River, each seating about ten. Ramen, oden and yakitori are eaten shoulder to shoulder with other customers.",
+   "mins": 60,
+   "when_ja": "日没後〜深夜",
+   "when_en": "From dusk until late",
+   "book": "no",
+   "tip_ja": "1軒で長居せず、1〜2品と飲み物で次の屋台へ移るのが屋台の楽しみ方です。",
+   "tip_en": "The custom is to order a dish or two and a drink, then move on to the next stall.",
+   "pitfalls_ja": [
+    "雨や強風の日、店の都合で休む屋台があります",
+    "現金だけの屋台があります"
+   ],
+   "pitfalls_en": [
+    "Stalls may not open in rain or strong wind, or on their own days off",
+    "Some stalls are cash-only"
+   ],
+   "tags": ["night"],
+   "commons_query": "Nakasu yatai Fukuoka night",
+   "wikipedia_en": "Yatai (food cart)",
+   "lat": 33.5918,
+   "lon": 130.4057,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "kushida",
+   "name_ja": "櫛田神社",
+   "name_en": "Kushida Shrine",
+   "type": "culture",
+   "desc_ja": "博多の総鎮守の神社で、7月の祭り「博多祇園山笠」の中心です。境内には、高さ10mを超える豪華な飾り山笠が一年中飾られています。",
+   "desc_en": "Hakata's guardian shrine and the heart of the July Yamakasa festival. An ornate festival float over 10 m tall is on display in the grounds all year.",
+   "mins": 30,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": ["kids_ok", "stroller_ok"],
+   "commons_query": "Kushida Shrine Hakata Yamakasa float",
+   "wikipedia_en": "Kushida Shrine",
+   "lat": 33.5931,
+   "lon": 130.4106,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "canalcity",
+   "name_ja": "キャナルシティ博多",
+   "name_en": "Canal City Hakata",
+   "type": "shopping",
+   "desc_ja": "建物の間に運河が流れる大型の商業施設で、噴水のショーが定期的にあります。全国のラーメン店を集めた「ラーメンスタジアム」もあります。",
+   "desc_en": "A large mall built around an artificial canal, with regular fountain shows and Ramen Stadium, a floor of ramen shops from around Japan.",
+   "mins": 90,
+   "book": "no",
+   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "commons_query": "Canal City Hakata",
+   "wikipedia_en": "Canal City Hakata",
+   "lat": 33.5897,
+   "lon": 130.4108,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "shofukuji",
+   "name_ja": "聖福寺と御供所の寺町",
+   "name_en": "Shofuku-ji & the Gokusho temple quarter",
+   "type": "culture",
+   "desc_ja": "1195年に建てられた、日本で最初の禅寺とされる聖福寺を中心に、古い寺が集まる静かな一角です。博多駅から歩いて約10分です。",
+   "desc_en": "A quiet quarter of old temples around Shofuku-ji, founded in 1195 and regarded as Japan's first Zen temple — about 10 min on foot from Hakata Station.",
+   "mins": 45,
+   "cost_ja": "境内は無料",
+   "cost_en": "Grounds free",
+   "book": "no",
+   "tags": ["kids_ok"],
+   "commons_query": "Shofukuji Fukuoka",
+   "wikipedia_en": "Shōfuku-ji (Fukuoka)",
+   "lat": 33.5965,
+   "lon": 130.4137,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "kawabata",
+   "name_ja": "川端通商店街",
+   "name_en": "Kawabata Shopping Arcade",
+   "type": "shopping",
+   "desc_ja": "櫛田神社の北に延びる、古くからの屋根付きの商店街です。博多の伝統工芸品や老舗の甘味の店があります。",
+   "desc_en": "An old covered arcade running north from Kushida Shrine, with Hakata craft shops and traditional sweet makers.",
+   "mins": 30,
+   "book": "no",
+   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "commons_query": "Kawabata shopping arcade Fukuoka",
+   "wikipedia_en": "Hakata-ku, Fukuoka",
+   "lat": 33.5945,
+   "lon": 130.4078,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [3, 1, 4, 0],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "博多ラーメン",
+   "name_en": "Hakata tonkotsu ramen",
+   "desc_ja": "豚骨の白く濃いスープに細い麺。麺の硬さを選べ、「替え玉」で麺だけおかわりできます。",
+   "desc_en": "Thin noodles in a rich, milky pork-bone broth. You choose the noodle firmness and can order a 'kaedama' refill of noodles.",
+   "price_ja": "1杯 800〜1,200円程度",
+   "price_en": "About ¥800–1,200 a bowl"
+  },
+  {
+   "id": "e2",
+   "kind": "eat",
+   "name_ja": "もつ鍋",
+   "name_en": "Motsunabe",
+   "desc_ja": "牛のもつとキャベツ・ニラを、醤油か味噌のスープで煮込む博多の鍋料理です。",
+   "desc_en": "Hakata's hot pot of beef offal, cabbage and garlic chives in soy or miso broth.",
+   "price_ja": "1人 1,500〜3,000円程度",
+   "price_en": "About ¥1,500–3,000 per person"
+  },
+  {
+   "id": "e3",
+   "kind": "eat",
+   "name_ja": "水炊き",
+   "name_en": "Mizutaki",
+   "desc_ja": "鶏を白濁したスープで煮る博多の鍋料理。最後にスープでおじやを作ります。",
+   "desc_en": "Chicken simmered in a cloudy broth, finished with rice porridge made from the soup."
+  },
+  {
+   "id": "e4",
+   "kind": "buy",
+   "name_ja": "辛子明太子",
+   "name_en": "Mentaiko",
+   "desc_ja": "唐辛子で漬けたたらこで、福岡の定番の土産。博多駅の土産売り場に専門店が並びます。",
+   "desc_en": "Spicy marinated pollock roe, Fukuoka's classic gift; specialist shops fill Hakata Station's souvenir halls."
+  }
+ ],
+ "budget": {
+  "lunch": [800, 2000],
+  "dinner": [2500, 6000],
+  "drink": [500, 900],
+  "cafe": [450, 1100]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "福岡空港",
+    "from_en": "Fukuoka Airport",
+    "min": 5,
+    "how_ja": "地下鉄空港線（国内線ターミナルから。国際線ターミナルからは連絡バスかバス）",
+    "how_en": "Subway Airport Line (from the domestic terminal; from the international terminal take the shuttle or a bus)"
+   }
+  ],
+  "walk_ja": "櫛田神社・キャナルシティ・川端商店街は博多駅から歩いて10〜15分、中洲の屋台へは約15分です。",
+  "walk_en": "Kushida Shrine, Canal City and the Kawabata arcade are 10–15 min on foot from Hakata Station, and the Nakasu stalls about 15 min."
+ },
+ "from_here": [
+  {"to_ja": "天神", "to_en": "Tenjin", "min": 5, "how_ja": "地下鉄空港線", "how_en": "Subway Airport Line", "area": "tenjin"},
+  {"to_ja": "太宰府", "to_en": "Dazaifu", "min": 40, "how_ja": "西鉄バス「旅人」（博多バスターミナルから）", "how_en": "Nishitetsu 'Tabito' bus from Hakata Bus Terminal", "area": "dazaifu"},
+  {"to_ja": "小倉", "to_en": "Kokura", "min": 15, "how_ja": "新幹線", "how_en": "Shinkansen", "area": "kokura"},
+  {"to_ja": "長崎", "to_en": "Nagasaki", "min": 90, "how_ja": "JR特急リレーかもめで武雄温泉、西九州新幹線に乗り換え", "how_en": "JR Relay Kamome to Takeo-Onsen, then the Nishi-Kyushu Shinkansen", "area": "nagasaki"}
+ ],
+ "local_take_ja": "地元の人は、観光客の多い中洲の屋台より、少し離れた屋台や、昔からのラーメン店に行きます。飲んだ後はラーメンで締めるのが博多の定番です。",
+ "local_take_en": "Locals often pass on the busiest Nakasu stalls for quieter ones or long-standing ramen shops, and a night out traditionally ends with a bowl of ramen.",
+ "good_to_know_ja": [
+  "地下鉄の博多駅から天神まで約5分。福岡の中心部はとても小さく、移動の時間がかかりません",
+  "博多祇園山笠（7月1〜15日）の最終日、15日の早朝に「追い山」が行われ、周りの道が通行止めになります"
+ ],
+ "good_to_know_en": [
+  "Tenjin is about 5 min from Hakata by subway — central Fukuoka is compact",
+  "During the Hakata Gion Yamakasa (1–15 July), the climactic float race runs in the early morning of the 15th and closes surrounding streets"
+ ],
+ "sources": [
+  "https://www.ana.co.jp/en/us/travel-information/airport-and-city-info/fukuoka/",
+  "https://www.japan-guide.com/e/e4802.html",
+  "https://cdn.gltjp.com/en/article/item/20187/"
+ ],
+ "checked": "2026-12-29",
+ "status": "draft"
+}

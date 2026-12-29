@@ -63,8 +63,8 @@
    "九州旅客鉄道"
   ]
  },
- "stations_within_10min_walk": 6,
- "stations_within_20min_walk": 16,
+ "stations_within_10min_walk": 5,
+ "stations_within_20min_walk": 10,
  "same_name_stations": [],
  "sights": [
   {

@@ -1,0 +1,229 @@
+{
+ "tagline_ja": "通天閣と串カツの新世界。関西空港へ直通の、宿代の安い地区",
+ "tagline_en": "Tsutenkaku, kushikatsu and Shinsekai — budget stays with a direct airport line",
+ "intro_ja": "新今宮は、レトロな繁華街「新世界」の玄関口です。通天閣の足もとに串カツの店と派手な看板が並び、昭和の大阪の雰囲気が残ります。南海の空港線とJR環状線が通り、手ごろな宿やホステルが多い地区です。",
+ "intro_en": "The gateway to Shinsekai, Osaka's retro entertainment quarter, where kushikatsu counters and loud signboards crowd the foot of Tsutenkaku tower. Nankai's airport line and the JR Loop Line stop here, and budget hotels and hostels are plentiful.",
+ "known_for": ["street-food", "views", "local-life", "onsen"],
+ "feel": {
+  "price": 1,
+  "pace": "lively",
+  "night": "moderate",
+  "best_time_ja": "昼から夕方（新世界の店は夜早めに閉まるところが多いです）",
+  "best_time_en": "Midday to early evening; many Shinsekai shops close fairly early"
+ },
+ "stay_if_ja": [
+  "宿代を抑えたい：大阪の中心部でも手ごろな宿やホステルが多い地区です",
+  "関西空港へ南海で乗り換えなしで行きたい"
+ ],
+ "stay_if_en": [
+  "Keeping costs down: some of central Osaka's cheapest hotels and hostels",
+  "A direct Nankai train to Kansai Airport"
+ ],
+ "skip_if_ja": [
+  "おしゃれなカフェや買い物の街に泊まりたい：心斎橋・梅田のほうが向いています",
+  "京都・神戸へ毎日出かける：梅田のほうが便利です"
+ ],
+ "skip_if_en": [
+  "Stylish cafés and shopping on the doorstep: Shinsaibashi or Umeda suit better",
+  "Daily trips to Kyoto or Kobe: Umeda is better connected"
+ ],
+ "highlights": [
+  {
+   "id": "tsutenkaku",
+   "name_ja": "通天閣",
+   "name_en": "Tsutenkaku Tower",
+   "type": "sight",
+   "desc_ja": "新世界の真ん中に立つ、1956年に再建された展望塔です。展望台には、足の裏をなでると願いがかなうとされる福の神「ビリケンさん」がいます。",
+   "desc_en": "The 1956 observation tower at the centre of Shinsekai. Up top sits Billiken, a lucky god whose soles visitors rub for good fortune.",
+   "mins": 45,
+   "cost_ja": "一般展望台 大人 1,200円",
+   "cost_en": "Main observation deck ¥1,200",
+   "fee": 1200,
+   "book": "no",
+   "pitfalls_ja": [
+    "週末は展望台へのエレベーターに長い列ができます"
+   ],
+   "pitfalls_en": [
+    "Weekend queues for the lift to the deck can be long"
+   ],
+   "tags": ["kids_ok", "rainy_day"],
+   "commons_query": "Tsutenkaku Shinsekai",
+   "wikipedia_en": "Tsūtenkaku",
+   "lat": 34.6525,
+   "lon": 135.5063,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "shinsekai",
+   "name_ja": "新世界の街並み",
+   "name_en": "Shinsekai streets",
+   "type": "sight",
+   "desc_ja": "1912年に、パリとニューヨークを手本に造られた繁華街です。巨大なふぐや串カツの立体看板が並び、昭和の大阪の雰囲気がそのまま残っています。",
+   "desc_en": "An entertainment district laid out in 1912 on Paris and New York models. Giant pufferfish and kushikatsu signboards give it a time-capsule, mid-century Osaka feel.",
+   "mins": 60,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "昼〜夕方",
+   "when_en": "Midday to early evening",
+   "book": "no",
+   "tags": ["kids_ok"],
+   "commons_query": "Shinsekai Osaka street signs",
+   "wikipedia_en": "Shinsekai",
+   "lat": 34.6519,
+   "lon": 135.5058,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "janjan",
+   "name_ja": "ジャンジャン横丁",
+   "name_en": "Jan-Jan Yokocho",
+   "type": "dining",
+   "desc_ja": "新今宮駅から新世界へ続く、細いアーケードの路地です。串カツ・どて焼きの店と、将棋や囲碁の会所が並びます。",
+   "desc_en": "The narrow covered alley leading from Shin-Imamiya Station into Shinsekai: kushikatsu and doteyaki counters alongside old shogi and go clubs.",
+   "mins": 45,
+   "book": "no",
+   "pitfalls_ja": [
+    "人気の串カツ店は週末の昼に行列ができます"
+   ],
+   "pitfalls_en": [
+    "Popular kushikatsu counters have queues at weekend lunchtimes"
+   ],
+   "tags": ["rainy_day"],
+   "commons_query": "Jan Jan Yokocho Shinsekai",
+   "wikipedia_en": "Shinsekai",
+   "lat": 34.6507,
+   "lon": 135.5051,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "spaworld",
+   "name_ja": "スパワールド",
+   "name_en": "Spa World",
+   "type": "experience",
+   "desc_ja": "ヨーロッパ風とアジア風の浴場が月替わりで男女入れ替わる、大型の温浴施設です。水着で入るプールもあります。",
+   "desc_en": "A huge bathhouse with European- and Asian-themed bathing floors that swap between men and women monthly, plus a swimsuit pool zone.",
+   "mins": 180,
+   "book": "no",
+   "pitfalls_ja": [
+    "入れ墨・タトゥーがあると、大きさにかかわらず入館できません",
+    "深夜0時を過ぎると追加料金がかかります"
+   ],
+   "pitfalls_en": [
+    "Guests with tattoos of any size are refused entry",
+    "Staying past midnight incurs a surcharge"
+   ],
+   "tags": ["rainy_day"],
+   "commons_query": "Spa World Osaka",
+   "wikipedia_en": "Spa World",
+   "lat": 34.6503,
+   "lon": 135.5034,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "tennojipark",
+   "name_ja": "天王寺公園・慶沢園",
+   "name_en": "Tennoji Park & Keitakuen Garden",
+   "type": "nature",
+   "desc_ja": "新世界の東隣の公園で、日本庭園の慶沢園、大阪市立美術館、天王寺動物園があります。",
+   "desc_en": "The park just east of Shinsekai, home to Keitakuen traditional garden, the Osaka City Museum of Fine Arts and Tennoji Zoo.",
+   "mins": 60,
+   "book": "no",
+   "tags": ["kids_ok", "stroller_ok"],
+   "commons_query": "Keitakuen Garden Tennoji",
+   "wikipedia_en": "Tennōji Park",
+   "lat": 34.6497,
+   "lon": 135.5105,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [2, 1, 0, 4],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "串カツ",
+   "name_en": "Kushikatsu",
+   "desc_ja": "新世界は串カツの本場とされます。共用のソースへの「二度づけ」は禁止で、キャベツは無料のことが多いです。",
+   "desc_en": "Shinsekai is regarded as kushikatsu's home. No double-dipping in the shared sauce; the raw cabbage is usually free.",
+   "price_ja": "1本 100〜300円程度",
+   "price_en": "About ¥100–300 a skewer"
+  },
+  {
+   "id": "e2",
+   "kind": "eat",
+   "name_ja": "どて焼き",
+   "name_en": "Doteyaki",
+   "desc_ja": "牛すじの白味噌煮込み。串カツと一緒に頼む定番です。",
+   "desc_en": "Beef tendon simmered in white miso — the usual side order with kushikatsu."
+  },
+  {
+   "id": "e3",
+   "kind": "eat",
+   "name_ja": "ふぐ料理",
+   "name_en": "Fugu (pufferfish)",
+   "desc_ja": "大きなふぐの提灯の看板の店など、新世界には手ごろなふぐ料理の店があります。",
+   "desc_en": "Shinsekai has relatively affordable fugu restaurants — look for the giant pufferfish lanterns."
+  },
+  {
+   "id": "e4",
+   "kind": "buy",
+   "name_ja": "ビリケンのお土産",
+   "name_en": "Billiken souvenirs",
+   "desc_ja": "通天閣のふもとの土産物店に、福の神ビリケンの置物や菓子が並びます。",
+   "desc_en": "Shops around Tsutenkaku sell Billiken figurines and sweets."
+  }
+ ],
+ "budget": {
+  "lunch": [700, 1500],
+  "dinner": [1500, 4000],
+  "drink": [300, 700],
+  "cafe": [400, 900]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "関西空港",
+    "from_en": "Kansai Airport",
+    "min": 40,
+    "how_ja": "南海 空港急行（乗り換えなし）。特急ラピートも停まります",
+    "how_en": "Nankai airport express, no change; the reserved-seat \"rapi:t\" train (extra fee) also stops"
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "新大阪駅（新幹線）",
+    "from_en": "Shin-Osaka (bullet train)",
+    "min": 20,
+    "how_ja": "地下鉄御堂筋線で動物園前駅（乗り換えなし）",
+    "how_en": "Midosuji Line to Dobutsuen-mae, no change"
+   }
+  ],
+  "walk_ja": "新世界・通天閣・ジャンジャン横丁・スパワールドは、新今宮駅・動物園前駅から歩いて5分以内です。天王寺駅へは約15分。",
+  "walk_en": "Shinsekai, Tsutenkaku, Jan-Jan Yokocho and Spa World are all within 5 min of Shin-Imamiya and Dobutsuen-mae stations. Tennoji Station is about 15 min on foot."
+ },
+ "from_here": [
+  {"to_ja": "なんば", "to_en": "Namba", "min": 5, "how_ja": "南海（1駅）または地下鉄御堂筋線", "how_en": "Nankai (one stop) or the Midosuji Line", "area": "namba"},
+  {"to_ja": "天王寺", "to_en": "Tennoji", "min": 3, "how_ja": "JR環状線", "how_en": "JR Loop Line", "area": "tennoji"},
+  {"to_ja": "梅田（大阪駅）", "to_en": "Umeda (Osaka Station)", "min": 15, "how_ja": "地下鉄御堂筋線（動物園前から）", "how_en": "Midosuji Line from Dobutsuen-mae", "area": "umeda"},
+  {"to_ja": "高野山", "to_en": "Koyasan", "min": 120, "how_ja": "南海高野線で極楽橋、ケーブルカーに乗り換え", "how_en": "Nankai Koya Line to Gokurakubashi, then the cable car", "area": "koyasan"}
+ ],
+ "local_take_ja": "地元の人は新世界の大通りの有名店より、ジャンジャン横丁の小さな店で串カツを食べます。通天閣の下の通りは、観光客の少ない平日の昼が歩きやすいです。",
+ "local_take_en": "Locals eat kushikatsu at the small counters of Jan-Jan Yokocho rather than the big-name shops on the main drag, and find Shinsekai easiest to enjoy on a weekday lunchtime.",
+ "good_to_know_ja": [
+  "新世界の最寄りは、JR・南海の新今宮駅と、地下鉄の動物園前駅・恵美須町駅です",
+  "大浴場のある施設は、入れ墨・タトゥーで入れないことが多いです"
+ ],
+ "good_to_know_en": [
+  "Shinsekai is served by Shin-Imamiya (JR, Nankai) and Dobutsuen-mae and Ebisucho (subway)",
+  "Large bathhouses commonly refuse guests with tattoos"
+ ],
+ "sources": [
+  "https://metronine.osaka/en/spot/tsutenkaku/",
+  "https://www.veltra.com/en/asia/japan/osaka/a/186542",
+  "https://explore.osaka/things-to-do/spa-world-osaka/",
+  "https://www.japan-travel-kit.com/guides/attractions/spa-world-osaka-tickets"
+ ],
+ "checked": "2026-12-29",
+ "status": "verified"
+}

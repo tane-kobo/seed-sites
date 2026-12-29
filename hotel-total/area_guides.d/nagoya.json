@@ -1,0 +1,197 @@
+{
+ "tagline_ja": "新幹線と空港特急の名古屋駅。ひつまぶし・味噌カツの名古屋めしと、ものづくりの博物館",
+ "tagline_en": "Nagoya's rail hub — local specialities like hitsumabushi and miso katsu, and industry museums",
+ "intro_ja": "名古屋駅は、東海道新幹線・中部国際空港への名鉄・近鉄が集まる名古屋の玄関口です。駅の周りに高層ビルと地下街が広がり、ひつまぶし・味噌カツ・手羽先などの「名古屋めし」の店が集まります。トヨタの産業技術記念館やノリタケの森へ歩いて行け、名古屋城へも地下鉄で約10分です。",
+ "intro_en": "Nagoya's gateway, served by the Tokaido Shinkansen and the Meitetsu and Kintetsu lines to Chubu Centrair Airport. Towers and underground malls surround the station, packed with restaurants serving Nagoya specialities — hitsumabushi eel, miso katsu and chicken wings. Toyota's industry museum and the Noritake Garden are walkable, and Nagoya Castle is about 10 min by subway.",
+ "known_for": ["dining", "museums", "shopping", "business"],
+ "feel": {
+  "price": 2,
+  "pace": "very-busy",
+  "night": "moderate",
+  "best_time_ja": "朝（喫茶店のモーニング）と夕方",
+  "best_time_en": "Morning (café breakfast sets) and evening"
+ },
+ "stay_if_ja": [
+  "新幹線で東京・京都・大阪と行き来する",
+  "中部国際空港へ名鉄で乗り換えなしで行きたい（約30分）"
+ ],
+ "stay_if_en": [
+  "Shinkansen trips to Tokyo, Kyoto or Osaka",
+  "A direct Meitetsu train to Chubu Centrair Airport, about 30 min"
+ ],
+ "skip_if_ja": [
+  "夜の街で飲み歩きたい：栄・錦のほうが店が多いです",
+  "迷いたくない：JR・名鉄・近鉄・地下鉄の駅と地下街が広く、乗り場が分かりにくいです"
+ ],
+ "skip_if_en": [
+  "Bar-hopping at night: Sakae and Nishiki have far more choice",
+  "Avoiding confusion: the JR, Meitetsu, Kintetsu and subway stations and malls are sprawling"
+ ],
+ "highlights": [
+  {
+   "id": "castle",
+   "name_ja": "名古屋城と本丸御殿",
+   "name_en": "Nagoya Castle & Honmaru Palace",
+   "type": "sight",
+   "desc_ja": "徳川家康が築いた城で、天守の屋根の金の鯱（しゃちほこ）が名古屋の象徴です。2018年に復元された本丸御殿は、金の襖絵の豪華な部屋が続き、中を見学できます。",
+   "desc_en": "The castle built by Tokugawa Ieyasu, whose golden shachihoko roof ornaments are Nagoya's emblem. The Honmaru Palace, rebuilt in 2018, is a sequence of rooms with gilded painted screens that visitors can walk through.",
+   "mins": 90,
+   "when_ja": "9:00〜16:30（入場は16:00まで）",
+   "when_en": "9:00–16:30 (last entry 16:00)",
+   "book": "no",
+   "pitfalls_ja": [
+    "天守閣は耐震の問題で中に入れません（外から見られます）",
+    "12月29日〜1月1日は休みです",
+    "入場料は2026年10月1日に改定されました。公式サイトで確かめましょう"
+   ],
+   "pitfalls_en": [
+    "The main keep is closed inside for earthquake-safety reasons (it can be seen from outside)",
+    "Closed 29 December to 1 January",
+    "Admission changed on 1 October 2026; check the official site"
+   ],
+   "tags": ["kids_ok"],
+   "access_ja": "地下鉄名城線の名古屋城駅から歩いて約5分",
+   "access_en": "About 5 min on foot from Nagoyajo Station (Meijo Line)",
+   "commons_query": "Nagoya Castle Honmaru Palace",
+   "wikipedia_en": "Nagoya Castle",
+   "lat": 35.1856,
+   "lon": 136.8991,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "toyota",
+   "name_ja": "トヨタ産業技術記念館",
+   "name_en": "Toyota Commemorative Museum of Industry and Technology",
+   "type": "culture",
+   "desc_ja": "トヨタの始まりである自動織機の工場の建物を使った博物館です。織機から自動車まで、実際の機械を動かして見せてくれます。",
+   "desc_en": "A museum in Toyota's original loom factory, tracing the company from automatic looms to cars with working machines demonstrated on the floor.",
+   "mins": 120,
+   "book": "no",
+   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "access_ja": "名鉄の栄生駅から歩いて約3分。名古屋駅から歩いて約20分",
+   "access_en": "About 3 min on foot from Meitetsu Sako Station, or about 20 min from Nagoya Station",
+   "commons_query": "Toyota Commemorative Museum of Industry and Technology",
+   "wikipedia_en": "Toyota Commemorative Museum of Industry and Technology",
+   "lat": 35.1823,
+   "lon": 136.8768,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "noritake",
+   "name_ja": "ノリタケの森",
+   "name_en": "Noritake Garden",
+   "type": "nature",
+   "desc_ja": "陶磁器メーカー・ノリタケの創業の地の、赤れんがの工場跡を残した公園です。器の博物館と店があります。",
+   "desc_en": "Park grounds at the founding site of the Noritake porcelain company, with old red-brick factory buildings, a ceramics museum and shops.",
+   "mins": 60,
+   "cost_ja": "庭園は無料",
+   "cost_en": "Garden free",
+   "book": "no",
+   "tags": ["kids_ok", "stroller_ok"],
+   "commons_query": "Noritake Garden Nagoya",
+   "wikipedia_en": "Noritake",
+   "lat": 35.1798,
+   "lon": 136.8822,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "scmaglev",
+   "name_ja": "リニア・鉄道館",
+   "name_en": "SCMAGLEV and Railway Park",
+   "type": "culture",
+   "desc_ja": "JR東海の鉄道博物館で、歴代の新幹線・リニアの試験車両・蒸気機関車が並び、運転の体験もできます。",
+   "desc_en": "JR Central's railway museum: generations of shinkansen, maglev test cars and steam locomotives, plus driving simulators.",
+   "mins": 150,
+   "book": "no",
+   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "access_ja": "あおなみ線で金城ふ頭駅（名古屋駅から約25分）",
+   "access_en": "Aonami Line to Kinjo-futo, about 25 min from Nagoya Station",
+   "commons_query": "SCMAGLEV and Railway Park",
+   "wikipedia_en": "SCMaglev and Railway Park",
+   "lat": 35.048,
+   "lon": 136.851,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [2, 1],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "ひつまぶし",
+   "name_en": "Hitsumabushi",
+   "desc_ja": "刻んだうなぎの蒲焼きをご飯にのせた名古屋の名物。そのまま、薬味をのせて、だしをかけてと、3通りに食べます。",
+   "desc_en": "Nagoya's eel speciality: grilled eel over rice, eaten three ways — plain, with condiments, then with dashi poured over.",
+   "price_ja": "4,000〜6,000円程度",
+   "price_en": "About ¥4,000–6,000"
+  },
+  {
+   "id": "e2",
+   "kind": "eat",
+   "name_ja": "味噌カツ・手羽先",
+   "name_en": "Miso katsu and tebasaki",
+   "desc_ja": "豚カツに甘い赤味噌のたれをかけた味噌カツと、甘辛くこしょうを効かせた鶏の手羽先揚げ。駅の地下街エスカに名古屋めしの店が集まります。",
+   "desc_en": "Pork cutlet in sweet red-miso sauce, and peppery fried chicken wings. The Esca underground mall at the station gathers many Nagoya-food restaurants.",
+   "price_ja": "1,200〜2,500円程度",
+   "price_en": "About ¥1,200–2,500"
+  },
+  {
+   "id": "e3",
+   "kind": "eat",
+   "name_ja": "きしめん",
+   "name_en": "Kishimen",
+   "desc_ja": "平たく幅広いうどん。名古屋駅の新幹線・在来線のホームの立ち食いの店でも食べられます。",
+   "desc_en": "Flat, wide udon noodles — even sold at stand-up counters on Nagoya Station's platforms."
+  },
+  {
+   "id": "e4",
+   "kind": "eat",
+   "name_ja": "喫茶店のモーニング",
+   "name_en": "Café 'morning service'",
+   "desc_ja": "朝、コーヒー1杯の値段でトーストやゆで卵が付くのが名古屋の喫茶店の習慣です。",
+   "desc_en": "Nagoya's café custom: order a morning coffee and toast and a boiled egg come at no extra charge."
+  }
+ ],
+ "budget": {
+  "lunch": [1000, 2500],
+  "dinner": [2500, 6000],
+  "drink": [500, 900],
+  "cafe": [450, 1000]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "中部国際空港（セントレア）",
+    "from_en": "Chubu Centrair Airport",
+    "min": 30,
+    "how_ja": "名鉄 特急ミュースカイ（全席指定）",
+    "how_en": "Meitetsu μSKY limited express (reserved seats)"
+   }
+  ],
+  "walk_ja": "ノリタケの森へは約15分、トヨタ産業技術記念館へは約20分。名古屋城へは地下鉄（栄か久屋大通で乗り換え）か、バスで行きます。",
+  "walk_en": "Noritake Garden is about 15 min on foot and the Toyota museum about 20. Nagoya Castle is reached by subway (change at Sakae or Hisaya-odori) or bus."
+ },
+ "from_here": [
+  {"to_ja": "栄", "to_en": "Sakae", "min": 5, "how_ja": "地下鉄東山線", "how_en": "Higashiyama Line", "area": "sakae"},
+  {"to_ja": "金山・熱田神宮", "to_en": "Kanayama & Atsuta Shrine", "min": 5, "how_ja": "JR・名鉄（金山まで）", "how_en": "JR or Meitetsu to Kanayama", "area": "kanayama"},
+  {"to_ja": "犬山", "to_en": "Inuyama", "min": 30, "how_ja": "名鉄犬山線", "how_en": "Meitetsu Inuyama Line", "area": "inuyama"},
+  {"to_ja": "京都", "to_en": "Kyoto", "min": 35, "how_ja": "新幹線", "how_en": "Shinkansen", "area": "kyoto-station"}
+ ],
+ "local_take_ja": "地元の人は、朝は喫茶店のモーニングで済ませます。新幹線に乗る前は、ホームのきしめんの店で一杯食べていく人も多いです。",
+ "local_take_en": "Locals start the day with a café 'morning service', and many grab a bowl of kishimen at the platform counters before boarding the shinkansen.",
+ "good_to_know_ja": [
+  "名鉄の名古屋駅は、同じホームから行き先の違う電車が次々に出ます。乗る前に行き先と車両の位置を確かめましょう",
+  "近鉄の駅は「近鉄名古屋」、名鉄は「名鉄名古屋」と、JRの名古屋駅とは別の駅です"
+ ],
+ "good_to_know_en": [
+  "At Meitetsu Nagoya, trains to different destinations leave from the same platform in quick succession — check the destination and boarding position first",
+  "Kintetsu-Nagoya and Meitetsu-Nagoya are separate stations from JR Nagoya"
+ ],
+ "sources": [
+  "https://www.nagoyajo.city.nagoya.jp/en/information",
+  "https://www.nagoyajo.city.nagoya.jp/en",
+  "https://aichinow.pref.aichi.jp/en/spots/detail/17/"
+ ],
+ "checked": "2026-12-29",
+ "status": "draft"
+}

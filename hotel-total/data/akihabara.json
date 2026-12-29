@@ -86,8 +86,8 @@
    "首都圏新都市鉄道"
   ]
  },
- "stations_within_10min_walk": 7,
- "stations_within_20min_walk": 25,
+ "stations_within_10min_walk": 3,
+ "stations_within_20min_walk": 20,
  "same_name_stations": [],
  "sights": [
   {

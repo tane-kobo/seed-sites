@@ -8,7 +8,7 @@
   const WALK = 80 / 1.3;           // 直線 1 m あたり：道のりは直線の 1.3 倍、80 m/分
   const WAIT = 3;                   // 最初に乗るときの待ち（分）
   const ORIGIN_R = 1500, END_R = 1200, DIRECT_R = 2500;
-  const S = { meta: null, rail: null, g: null, area: null, map: null, pin: null, method: "map", st: null, mode: "hotel", touched: false };
+  const S = { meta: null, rail: null, g: null, area: null, map: null, pin: null, method: "map", st: null, mode: "hotel", touched: false, short: [] };
 
   function dist(a1, o1, a2, o2) {
     const k = Math.cos((a1 + a2) / 2 * Math.PI / 180);
@@ -50,6 +50,9 @@
       const t = d / 1000 / v * 60 + dw;
       adj[a].push([b, t, 0]); adj[b].push([a, t, 0]);
     }
+    // 快速・特急（追加料金なし）の停車駅どうしの区間と、路線の名前だけが変わる直通（scripts/rail_time.py が rail.json に足す）
+    if (r.exp) for (let k = 0; k < r.exp.length; k += 3) { const a = r.exp[k], b = r.exp[k + 1], t = r.exp[k + 2] / 10; adj[a].push([b, t, 0]); adj[b].push([a, t, 0]); }
+    if (r.thr) for (let k = 0; k < r.thr.length; k += 2) { const a = r.thr[k], b = r.thr[k + 1]; adj[a].push([b, 0, 0]); adj[b].push([a, 0, 0]); }
     for (let k = 0; k < r.xfer.length; k += 4) {
       const a = r.xfer[k], b = r.xfer[k + 1], t = r.xfer[k + 2] / 10, g = r.xfer[k + 3];
       adj[a].push([b, t, 1 + g]); adj[b].push([a, t, 1 + g]);
@@ -153,7 +156,7 @@
     const box = $("mapw"), m = S.map;
     if (!m) { box.innerHTML = ""; return; }
     const P = proj(m.base), parts = [`<rect width="${W}" height="${W}" class="bg"/>`];
-    for (const r of [1600, 800]) parts.push(`<circle cx="${W / 2}" cy="${W / 2}" r="${(r * P.s).toFixed(1)}" class="ring"/>`);
+    for (const r of [20 * WALK, 10 * WALK]) parts.push(`<circle cx="${W / 2}" cy="${W / 2}" r="${(r * P.s).toFixed(1)}" class="ring"/>`);
     const rp = { s: [], j: [], o: [] };
     for (const [t, d] of m.rail) {
       let x = 0, y = 0; const pts = [];
@@ -319,7 +322,7 @@
     const baseName = stName(S.area.base.n, S.area.base.ops[0]);
     if (delta >= 10) cons.push(fmt(U.c_add, { min: mins(delta), base: baseName }));
     if (spread >= 8) cons.push(fmt(U.c_range, { min: mins(spread) }));
-    const trips = Math.max(1, +$("trips").value || 3), nights = Math.max(1, +$("nights").value || 3), rate = +$("yen").value || 0;
+    const trips = Math.max(1, +$("trips").value || 3), nights = Math.max(1, +$("nights").value || 2), rate = 0;
     const ranged = S.pin.r > 0 && dMax - dMin >= 1;
     const dTxt = ranged ? fmtRange(Math.max(0, dMin), Math.max(0, dMax)) : fmtMin(Math.max(0, delta));
     const hrs = x => (Math.max(0, x) * trips * nights / 60).toFixed(1);
@@ -338,6 +341,7 @@
     const roomLine = roomSummary();
     let h = `<div class="vd ${v}"><div class="vl">${esc(U.v_h)}</div><div class="vv">${esc(vLabel)}</div><p>${vs}</p>${roomLine ? `<p>${roomLine}</p>` : ""}
 <div class="ckpc">${pros.length ? `<div class="ckpro"><h3>${esc(U.pros)}</h3><ul>${pros.slice(0, 3).map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}${cons.length ? `<div class="ckcon"><h3>${esc(U.cons)}</h3><ul>${cons.slice(0, 3).map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}</div></div>`;
+    if (S.short.length > 1) h += shortHtml(center);
     // 最寄りの駅の表
     h += `<h2>${esc(U.near_h)}</h2>`;
     if (S.method === "st") h += `<p>${esc(fmt(U.p_walk, { min: S.st.min, st: nearName }))} (${L === "ja" ? "掲載どおり" : "as listed"})</p>`;
@@ -374,6 +378,17 @@
     res.innerHTML = h;
     updateUrl();
     if (S.touched && typeof signal === "function") { signal("check", `${S.area.id}_${v}`); signal("check_mode", S.mode); }
+  }
+  // 都市のページで選んだ候補のエリア（?areas=a,b,c）の中心駅から、この場所までの距離（直線×1.3 ÷ 80m/分の目安）
+  function shortHtml(c) {
+    const xs = S.short.map(areaById).filter(Boolean).map(a => ({ a, d: dist(c.lat, c.lon, a.base.lat, a.base.lon) }));
+    const near = xs.reduce((m, x) => (x.d < m.d ? x : m), xs[0]);
+    const li = ({ a, d }) => {
+      const st = stName(a.base.n, a.base.ops[0]), nm = L === "ja" ? a.ja : a.en;
+      const t = d <= 10 * WALK ? fmt(U.sh_in, { min: fmtMin(walkMin(d)), st }) : d <= 2000 ? fmt(U.sh_walk, { min: fmtMin(walkMin(d)), st }) : fmt(U.sh_far, { km: (d / 1000).toFixed(1), st });
+      return `<li${near.a === a ? ' class="near"' : ""}><b>${esc(nm)}</b>${near.a === a ? ` <span class="tag">${esc(U.sh_near)}</span>` : ""}<br>${esc(t)}</li>`;
+    };
+    return `<div class="ckshort"><h3>${esc(U.sh_h)}</h3><ol>${xs.map(li).join("")}</ol></div>`;
   }
   function rentalHtml() {
     const M = S.meta, d = M.checked;
@@ -439,6 +454,7 @@
     if (S.area) q.set("area", S.area.id);
     if (S.pin) { q.set("lat", S.pin.lat.toFixed(5)); q.set("lon", S.pin.lon.toFixed(5)); if (S.pin.r) q.set("r", Math.round(S.pin.r)); }
     if (S.mode === "rental") q.set("mode", "rental");
+    if (S.short.length) q.set("areas", S.short.join(","));
     try { history.replaceState(null, "", `${location.pathname}?${q}`); } catch (e) {}
   }
 
@@ -454,6 +470,7 @@
     S.meta = meta; S.rail = rail; S.g = prepGraph(rail);
     const q = new URLSearchParams(location.search);
     S.mode = q.get("mode") === "rental" ? "rental" : "hotel";
+    S.short = (q.get("areas") || "").split(",").filter(id => areaById(id)).slice(0, 5);
     document.querySelector(`input[name=mode][value=${S.mode}]`).checked = true;
     $("maphint").textContent = S.mode === "rental" ? U.map_help_r : U.map_help;
     const lat = parseFloat(q.get("lat")), lon = parseFloat(q.get("lon")), r = parseInt(q.get("r") || "0", 10);
@@ -492,7 +509,7 @@
   };
   $("stb").addEventListener("click", doSt);
   $("stn").addEventListener("keydown", e => { if (e.key === "Enter") doSt(); });
-  ["trips", "nights", "yen"].forEach(id => $(id).addEventListener("input", () => { if (S.pin) run(); }));
+  ["trips", "nights"].forEach(id => $(id).addEventListener("input", () => { if (S.pin) run(); }));
   document.querySelectorAll("#rmw input, #rmw select").forEach(el => el.addEventListener("input", () => { drawRoom(); if (S.pin) run(); }));
   $("decq").addEventListener("input", e => {
     const q = e.target.value.trim().toLowerCase();

@@ -52,8 +52,8 @@
    "伊予鉄道"
   ]
  },
- "stations_within_10min_walk": 10,
- "stations_within_20min_walk": 22,
+ "stations_within_10min_walk": 4,
+ "stations_within_20min_walk": 15,
  "same_name_stations": [],
  "sights": [
   {

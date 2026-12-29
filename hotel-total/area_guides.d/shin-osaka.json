@@ -1,0 +1,125 @@
+{
+ "tagline_ja": "新幹線の駅の前。早朝の出発や、大きな荷物の移動に便利なビジネス街",
+ "tagline_en": "The bullet-train station district — convenient for early departures and heavy luggage",
+ "intro_ja": "新大阪は、東海道・山陽新幹線が停まる大阪の新幹線の駅です。駅の周りはオフィスとビジネスホテルが中心で、観光の名所はほとんどありません。地下鉄御堂筋線で梅田まで約6分、なんばまで約15分なので、移動の拠点として泊まる人が多い地区です。",
+ "intro_en": "Osaka's shinkansen station on the Tokaido and Sanyo lines. The surrounding streets are mostly offices and business hotels, with few sights, but the Midosuji Line reaches Umeda in about 6 min and Namba in about 15, so it works well as a transit base.",
+ "known_for": ["business"],
+ "feel": {
+  "price": 2,
+  "pace": "lively",
+  "night": "quiet",
+  "best_time_ja": "早朝・夜の移動の前後",
+  "best_time_en": "Before an early train or after a late arrival"
+ },
+ "stay_if_ja": [
+  "早朝の新幹線に乗る、または夜遅く新幹線で着く",
+  "大きな荷物を持って、乗り換えを少なくしたい（関西空港へも特急はるかで乗り換えなし）"
+ ],
+ "stay_if_en": [
+  "An early-morning shinkansen or a late-night arrival",
+  "Heavy luggage and few changes (the Haruka runs direct to Kansai Airport)"
+ ],
+ "skip_if_ja": [
+  "宿の周りで食事や夜の街を楽しみたい：梅田・なんばのほうが向いています",
+  "大阪の街の雰囲気を味わいたい：駅の周りはオフィス街です"
+ ],
+ "skip_if_en": [
+  "Dining and nightlife on the doorstep: Umeda or Namba suit better",
+  "Soaking up Osaka atmosphere: the area around the station is offices"
+ ],
+ "highlights": [
+  {
+   "id": "station",
+   "name_ja": "新大阪駅の店と飲食店街",
+   "name_en": "Shin-Osaka Station shops and restaurants",
+   "type": "dining",
+   "desc_ja": "駅の中と在来線の改札の外に、駅弁・大阪の土産・飲食店の売り場が集まります。新幹線に乗る前に食事と買い物を済ませられます。",
+   "desc_en": "Inside the station and outside the conventional-line gates are ekiben boxed lunches, Osaka souvenirs and restaurants — everything needed before boarding.",
+   "mins": 45,
+   "book": "no",
+   "tip_ja": "新幹線の改札の中にも土産物店と駅弁の店があります。",
+   "tip_en": "There are souvenir and ekiben shops inside the shinkansen gates too.",
+   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "commons_query": "Shin-Osaka Station concourse",
+   "wikipedia_en": "Shin-Ōsaka Station",
+   "lat": 34.7335,
+   "lon": 135.5003,
+   "walk_min_from_base": null
+  }
+ ],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "buy",
+   "name_ja": "豚まん",
+   "name_en": "Pork buns (butaman)",
+   "desc_ja": "大阪の定番の手土産。駅の売店で、冷蔵の持ち帰り用も買えます。",
+   "desc_en": "Osaka's classic take-home gift; station shops sell chilled packs to carry."
+  },
+  {
+   "id": "e2",
+   "kind": "buy",
+   "name_ja": "駅弁",
+   "name_en": "Ekiben (station bento)",
+   "desc_ja": "新幹線の車内で食べる弁当。関西の牛肉や海鮮を使ったものが選べます。",
+   "desc_en": "Boxed lunches for the train, including Kansai beef and seafood options.",
+   "price_ja": "1,000〜2,000円程度",
+   "price_en": "About ¥1,000–2,000"
+  },
+  {
+   "id": "e3",
+   "kind": "eat",
+   "name_ja": "駅の中の飲食店",
+   "name_en": "Station restaurants",
+   "desc_ja": "お好み焼き・串カツ・うどんなど、大阪の味を出す店が駅の中にあります。",
+   "desc_en": "Okonomiyaki, kushikatsu and udon counters inside the station serve Osaka staples."
+  }
+ ],
+ "budget": {
+  "lunch": [900, 2000],
+  "dinner": [2000, 5000],
+  "drink": [500, 900],
+  "cafe": [450, 1000]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "関西空港",
+    "from_en": "Kansai Airport",
+    "min": 50,
+    "how_ja": "JR特急はるか（乗り換えなし）",
+    "how_en": "JR Haruka limited express, no change"
+   },
+   {
+    "from_ja": "伊丹空港",
+    "from_en": "Itami Airport",
+    "min": 25,
+    "how_ja": "空港リムジンバス",
+    "how_en": "Airport limousine bus"
+   }
+  ],
+  "walk_ja": "宿の多くは駅から歩いて5〜10分です。駅の東口・北口・南口のどこに近いかで歩く時間が変わります。",
+  "walk_en": "Most hotels are 5–10 min from the station; which exit (east, north or south) matters for the walk."
+ },
+ "from_here": [
+  {"to_ja": "梅田（大阪駅）", "to_en": "Umeda (Osaka Station)", "min": 5, "how_ja": "JR京都線で1駅、または地下鉄御堂筋線", "how_en": "One stop on the JR Kyoto Line, or the Midosuji Line", "area": "umeda"},
+  {"to_ja": "なんば", "to_en": "Namba", "min": 15, "how_ja": "地下鉄御堂筋線", "how_en": "Midosuji Line", "area": "namba"},
+  {"to_ja": "京都", "to_en": "Kyoto", "min": 15, "how_ja": "新幹線。JR新快速なら約25分", "how_en": "Shinkansen; about 25 min by JR Special Rapid", "area": "kyoto-station"}
+ ],
+ "local_take_ja": "地元の人は、新大阪を「新幹線に乗るための駅」と考えています。食事や観光は梅田・なんばまで出かけます。",
+ "local_take_en": "To locals Shin-Osaka is simply where you catch the shinkansen; for meals and sightseeing they go into Umeda or Namba.",
+ "good_to_know_ja": [
+  "新大阪駅と大阪駅（梅田）は別の駅です。JRで1駅、約4分です",
+  "新幹線の乗り場（JR東海・JR西日本）と在来線の改札は分かれています。乗り換えには数分かかります"
+ ],
+ "good_to_know_en": [
+  "Shin-Osaka and Osaka (Umeda) are different stations, one JR stop (about 4 min) apart",
+  "The shinkansen gates are separate from the conventional-line gates; allow a few minutes to change"
+ ],
+ "sources": [
+  "https://www.kansai-airport.or.jp/en/node/21536",
+  "https://www.jrailpass.com/blog/haruka-express-kansai-airport"
+ ],
+ "checked": "2026-12-29",
+ "status": "verified"
+}

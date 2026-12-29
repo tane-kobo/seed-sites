@@ -1,0 +1,235 @@
+{
+ "tagline_ja": "大阪城と城の公園、駅前の安い立ち飲み。大阪の東の乗り換え駅",
+ "tagline_en": "Osaka Castle, its park, and cheap standing bars by the station",
+ "intro_ja": "京橋は、JR・京阪・地下鉄が集まる大阪の東の乗り換え駅です。西隣に大阪城公園が広がり、天守閣・堀・石垣を歩いて回れます。駅前には昼から開く安い立ち飲みや居酒屋が並び、京阪で京都へ乗り換えなしで行けます。",
+ "intro_en": "An east-Osaka interchange where JR, Keihan and the subway meet. Osaka Castle Park lies just west, with the castle keep, moats and stone walls to explore on foot, while the streets around the station are full of cheap standing bars open from midday. Keihan trains run direct to Kyoto.",
+ "known_for": ["history", "nature", "nightlife", "business"],
+ "feel": {
+  "price": 1,
+  "pace": "lively",
+  "night": "busy",
+  "best_time_ja": "午前の大阪城。梅は2〜3月、桜は3月下旬〜4月上旬",
+  "best_time_en": "Osaka Castle in the morning; plum blossom Feb–Mar, cherry blossom late Mar – early Apr"
+ },
+ "stay_if_ja": [
+  "朝の大阪城公園を散歩したい",
+  "京都の祇園・伏見稲荷へ京阪で乗り換えなしで行きたい"
+ ],
+ "stay_if_en": [
+  "Morning walks in Osaka Castle Park",
+  "Direct Keihan trains to Gion and Fushimi Inari in Kyoto"
+ ],
+ "skip_if_ja": [
+  "新幹線を使う日が多い：新大阪駅へは乗り換えが必要です",
+  "駅前の飲み屋街のにぎやかさが苦手：京橋駅の周りは夜遅くまで酔客が多いです"
+ ],
+ "skip_if_en": [
+  "Frequent shinkansen days: Shin-Osaka needs a change of train",
+  "Avoiding nightlife: the streets around Kyobashi Station are busy with drinkers until late"
+ ],
+ "highlights": [
+  {
+   "id": "castle",
+   "name_ja": "大阪城天守閣",
+   "name_en": "Osaka Castle Main Tower",
+   "type": "sight",
+   "desc_ja": "豊臣秀吉が築いた大阪城の天守を、1931年に再建したものです。内部は秀吉と大坂の陣についての博物館で、最上階の8階は展望台になっています。",
+   "desc_en": "A 1931 reconstruction of the keep of Toyotomi Hideyoshi's castle. Inside is a museum on Hideyoshi and the sieges of Osaka, with an observation deck on the 8th floor.",
+   "mins": 90,
+   "cost_ja": "大人 1,200円（中学生以下無料）",
+   "cost_en": "Adults ¥1,200 (free for junior-high age and under)",
+   "fee": 1200,
+   "when_ja": "9:00〜18:00（最終入館17:30）。開館直後が空いています",
+   "when_en": "9:00–18:00 (last entry 17:30); quietest right after opening",
+   "book": "no",
+   "tip_ja": "外観と石垣を見るだけなら無料です。西の丸庭園からは、天守閣を正面に眺められます。",
+   "tip_en": "The exterior and stone walls are free to see. Nishinomaru Garden gives a front-on view of the keep.",
+   "pitfalls_ja": [
+    "12月28日〜1月1日は休館です",
+    "内部は現代的な博物館で、城の中の部屋が残っているわけではありません"
+   ],
+   "pitfalls_en": [
+    "Closed 28 December to 1 January",
+    "The interior is a modern museum, not preserved castle rooms"
+   ],
+   "tags": ["kids_ok", "rainy_day"],
+   "access_ja": "大阪城公園駅（JR環状線）・森ノ宮駅・谷町四丁目駅から歩いて約15〜20分",
+   "access_en": "About 15–20 min on foot from Osakajokoen (JR Loop Line), Morinomiya or Tanimachi 4-chome",
+   "commons_query": "Osaka Castle main tower",
+   "wikipedia_en": "Osaka Castle",
+   "lat": 34.6873,
+   "lon": 135.5262,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "castlepark",
+   "name_ja": "大阪城公園",
+   "name_en": "Osaka Castle Park",
+   "type": "nature",
+   "desc_ja": "幅の広い堀と高い石垣に囲まれた、市の中心の大きな公園です。2〜3月は梅林、春は桜の名所になります。",
+   "desc_en": "A large central park ringed by wide moats and towering stone walls — the plum grove in Feb–Mar and the cherry trees in spring are among Osaka's best.",
+   "mins": 60,
+   "cost_ja": "公園は無料",
+   "cost_en": "Park free",
+   "fee": 0,
+   "book": "no",
+   "tags": ["kids_ok", "stroller_ok"],
+   "commons_query": "Osaka Castle Park moat stone walls",
+   "wikipedia_en": "Osaka Castle Park",
+   "lat": 34.6862,
+   "lon": 135.5305,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "history",
+   "name_ja": "大阪歴史博物館",
+   "name_en": "Osaka Museum of History",
+   "type": "culture",
+   "desc_ja": "古代の難波宮から近代の大阪まで、実物大の復元や模型で街の歴史をたどる博物館です。上の階の窓から大阪城と難波宮跡を見下ろせます。",
+   "desc_en": "Osaka's story from the 7th-century Naniwa Palace to the modern city, told with life-size reconstructions and models. Upper-floor windows look out over Osaka Castle and the palace site.",
+   "mins": 90,
+   "cost_ja": "大人 600円（特別展は別料金）",
+   "cost_en": "Adults ¥600 (special exhibitions extra)",
+   "fee": 600,
+   "when_ja": "9:30〜17:00。火曜休館（祝日の場合は翌日）",
+   "when_en": "9:30–17:00; closed Tuesdays (Wednesday if Tuesday is a holiday)",
+   "book": "no",
+   "pitfalls_ja": [
+    "12月28日〜1月4日は休館です"
+   ],
+   "pitfalls_en": [
+    "Closed 28 December to 4 January"
+   ],
+   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "access_ja": "谷町四丁目駅（地下鉄）からすぐ",
+   "access_en": "Next to Tanimachi 4-chome Station (subway)",
+   "commons_query": "Osaka Museum of History",
+   "wikipedia_en": "Osaka Museum of History",
+   "lat": 34.6826,
+   "lon": 135.5194,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "joterrace",
+   "name_ja": "ジョー・テラス・オオサカ",
+   "name_en": "JO-TERRACE OSAKA",
+   "type": "dining",
+   "desc_ja": "大阪城公園駅の前の、飲食店とカフェが集まる施設です。城の見物の前後の食事や休憩に便利です。",
+   "desc_en": "Restaurants and cafés by Osakajokoen Station, handy for a meal or a break before or after the castle.",
+   "mins": 45,
+   "book": "no",
+   "tags": ["kids_ok", "stroller_ok"],
+   "commons_query": "JO-TERRACE OSAKA",
+   "wikipedia_en": "Osaka Castle Park",
+   "lat": 34.6884,
+   "lon": 135.5333,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "tachinomi",
+   "name_ja": "京橋の立ち飲み街",
+   "name_en": "Kyobashi standing bars",
+   "type": "nightlife",
+   "desc_ja": "京橋駅の北側に、昼から開く立ち飲みや大衆居酒屋が密集しています。安く、気軽に一杯飲めるのが京橋らしさです。",
+   "desc_en": "North of Kyobashi Station, dense lanes of standing bars and no-frills izakaya open from midday — cheap, casual drinking is what Kyobashi is known for.",
+   "mins": 60,
+   "when_ja": "昼から夜",
+   "when_en": "From midday into the night",
+   "book": "no",
+   "pitfalls_ja": [
+    "現金だけの店が少なくありません"
+   ],
+   "pitfalls_en": [
+    "Quite a few bars are cash-only"
+   ],
+   "tags": ["night"],
+   "commons_query": "Kyobashi Osaka izakaya street",
+   "wikipedia_en": "Kyōbashi Station (Osaka)",
+   "lat": 34.6975,
+   "lon": 135.5333,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [3, 1, 0, 2],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "立ち飲み・大衆居酒屋",
+   "name_en": "Standing bars and izakaya",
+   "desc_ja": "串カツ・どて焼き・刺身を、1品数百円から頼めます。",
+   "desc_en": "Kushikatsu, doteyaki and sashimi from a few hundred yen a dish.",
+   "price_ja": "1人 1,000〜2,500円程度",
+   "price_en": "About ¥1,000–2,500 per person"
+  },
+  {
+   "id": "e2",
+   "kind": "eat",
+   "name_ja": "駅ビルの飲食店",
+   "name_en": "Station-building restaurants",
+   "desc_ja": "京阪モール・京橋駅周辺の商業施設に、家族で入りやすい店が集まります。",
+   "desc_en": "Keihan Mall and the buildings around the station have family-friendly restaurants.",
+   "price_ja": "ランチ 900〜2,000円程度",
+   "price_en": "Lunch about ¥900–2,000"
+  },
+  {
+   "id": "e3",
+   "kind": "buy",
+   "name_ja": "大阪城のお土産",
+   "name_en": "Osaka Castle souvenirs",
+   "desc_ja": "天守閣の売店と公園内の店で、城や豊臣秀吉にちなんだ菓子・小物を売っています。",
+   "desc_en": "Shops in the keep and the park sell castle- and Hideyoshi-themed sweets and small gifts."
+  }
+ ],
+ "budget": {
+  "lunch": [800, 2000],
+  "dinner": [2000, 5000],
+  "drink": [300, 700],
+  "cafe": [450, 1100]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "伊丹空港",
+    "from_en": "Itami Airport",
+    "min": 45,
+    "how_ja": "モノレールで蛍池、阪急で梅田、JR環状線に乗り換え",
+    "how_en": "Monorail to Hotarugaike, Hankyu to Umeda, then the JR Loop Line"
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "新大阪駅（新幹線）",
+    "from_en": "Shin-Osaka (bullet train)",
+    "min": 20,
+    "how_ja": "JRで大阪駅、環状線に乗り換え",
+    "how_en": "JR to Osaka Station, then the Loop Line"
+   }
+  ],
+  "walk_ja": "京橋駅から大阪城公園の入口までは歩いて約10分、天守閣までは約20分。JR大阪城公園駅は天守閣に近い隣の駅です。",
+  "walk_en": "The park's edge is about 10 min on foot from Kyobashi Station and the keep about 20 min. JR Osakajokoen, one stop away, is closer to the keep."
+ },
+ "from_here": [
+  {"to_ja": "梅田（大阪駅）", "to_en": "Umeda (Osaka Station)", "min": 10, "how_ja": "JR環状線", "how_en": "JR Loop Line", "area": "umeda"},
+  {"to_ja": "なんば・心斎橋", "to_en": "Namba & Shinsaibashi", "min": 15, "how_ja": "地下鉄長堀鶴見緑地線で心斎橋", "how_en": "Nagahori Tsurumi-ryokuchi Line to Shinsaibashi", "area": "shinsaibashi"},
+  {"to_ja": "京都（祇園四条）", "to_en": "Kyoto (Gion-Shijo)", "min": 45, "how_ja": "京阪 特急（乗り換えなし）", "how_en": "Keihan limited express, no change", "area": "gion"}
+ ],
+ "local_take_ja": "地元の人にとって京橋は、仕事帰りに安く一杯やる街です。大阪城公園は、朝のジョギングや週末の花見の場所として使われています。",
+ "local_take_en": "For locals Kyobashi is the place for a cheap after-work drink, and Osaka Castle Park is where they jog in the morning and picnic under the blossoms at weekends.",
+ "good_to_know_ja": [
+  "天守閣に一番近い駅は、京橋駅ではなくJR大阪城公園駅・地下鉄の谷町四丁目駅や森ノ宮駅です",
+  "京阪の京橋駅から、京都の祇園四条・清水五条・伏見稲荷へ乗り換えなしで行けます"
+ ],
+ "good_to_know_en": [
+  "The keep is closer to JR Osakajokoen, Tanimachi 4-chome or Morinomiya than to Kyobashi itself",
+  "Keihan trains from Kyobashi run direct to Gion-Shijo, Kiyomizu-Gojo and Fushimi-Inari in Kyoto"
+ ],
+ "sources": [
+  "https://osaka-info.jp/en/spot/osaka-castle-main-keep/",
+  "https://watabi.org/en/articles/osaka-castle-guide",
+  "https://osaka-info.jp/en/spot/osaka-museum-history/",
+  "https://www.westjr.co.jp/global/en/ticket/hokuriku-arch-pass/Explore_Japan/spot/osaka/osaka-museum-history/index.html"
+ ],
+ "checked": "2026-12-29",
+ "status": "verified"
+}

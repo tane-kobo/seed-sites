@@ -1,0 +1,228 @@
+{
+ "tagline_ja": "あべのハルカスの展望台と四天王寺、天王寺動物園。大阪南部の玄関口",
+ "tagline_en": "Abeno Harukas, Shitenno-ji and the zoo — south Osaka's rail gateway",
+ "intro_ja": "天王寺・阿倍野は、大阪の南の玄関口です。駅前に日本有数の高層ビル「あべのハルカス」と百貨店が立ち、歩いて行ける範囲に、日本最古級の寺・四天王寺、天王寺動物園、新世界の通天閣があります。関西空港・奈良・和歌山へ乗り換えなしで行けます。",
+ "intro_en": "South Osaka's main rail gateway. The Abeno Harukas skyscraper and department stores stand over the station, with Shitenno-ji — one of Japan's oldest temples — Tennoji Zoo and Shinsekai's Tsutenkaku tower all within walking distance. Direct trains run to Kansai Airport, Nara and Wakayama.",
+ "known_for": ["views", "temples-shrines", "family", "shopping", "history"],
+ "feel": {
+  "price": 2,
+  "pace": "lively",
+  "night": "moderate",
+  "best_time_ja": "午前は寺と動物園、日没後はハルカスの展望台",
+  "best_time_en": "Temple and zoo in the morning, the Harukas observatory after dark"
+ },
+ "stay_if_ja": [
+  "関西空港へ特急はるかで乗り換えなしで行きたい（約30分）",
+  "奈良・吉野・和歌山・高野山方面へ出かける（JR・近鉄・南海の乗り場が近くにあります）"
+ ],
+ "stay_if_en": [
+  "A direct Haruka express to Kansai Airport, about 30 min",
+  "Trips to Nara, Yoshino, Wakayama or Koyasan (JR, Kintetsu and Nankai are all nearby)"
+ ],
+ "skip_if_ja": [
+  "京都・神戸へ毎日出かける：梅田のほうが便利です",
+  "夜遅くまで飲み歩きたい：深夜まで開く店はなんばほど多くありません"
+ ],
+ "skip_if_en": [
+  "Daily trips to Kyoto or Kobe: Umeda is better connected",
+  "Late-night bar-hopping: fewer places stay open late than in Namba"
+ ],
+ "highlights": [
+  {
+   "id": "harukas300",
+   "name_ja": "あべのハルカス 展望台「ハルカス300」",
+   "name_en": "Harukas 300 observatory",
+   "type": "sight",
+   "desc_ja": "高さ300mのあべのハルカスの最上部（58〜60階）にある展望台です。全面ガラス張りの回廊から、大阪の街と、晴れた日は明石海峡大橋や六甲山まで見渡せます。",
+   "desc_en": "The top three floors (58–60) of the 300 m Abeno Harukas tower. Floor-to-ceiling glass on all sides takes in the whole city — and on clear days the Akashi Kaikyo Bridge and Mt Rokko.",
+   "mins": 60,
+   "when_ja": "9:00〜22:00（最終入場21:30）。夕暮れから夜",
+   "when_en": "9:00–22:00 (last entry 21:30); dusk into night",
+   "book": "no",
+   "tip_ja": "入場券は16階の窓口で買い、そこからエレベーターで上がります。",
+   "tip_en": "Tickets are sold on the 16th floor, where the express lift to the top departs.",
+   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "commons_query": "Abeno Harukas observatory",
+   "wikipedia_en": "Abeno Harukas",
+   "lat": 34.6458,
+   "lon": 135.5136,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "shitennoji",
+   "name_ja": "四天王寺",
+   "name_en": "Shitenno-ji Temple",
+   "type": "culture",
+   "desc_ja": "593年に聖徳太子が建てたとされる、日本で最も古い寺の一つです。門・五重塔・金堂・講堂が南北一直線に並ぶ、飛鳥時代の伽藍の配置を今に伝えています。",
+   "desc_en": "Said to have been founded by Prince Shotoku in 593, one of Japan's oldest temples. Its gate, five-storey pagoda, main hall and lecture hall stand in a single north–south line, the layout of the 6th-century Asuka period.",
+   "mins": 60,
+   "cost_ja": "境内は無料。中心伽藍（五重塔・金堂のある回廊の内側）は大人 300円",
+   "cost_en": "Grounds free; the inner precinct with the pagoda and main hall ¥300",
+   "fee": 300,
+   "when_ja": "中心伽藍 8:30〜16:30（10〜3月は16:00まで）",
+   "when_en": "Inner precinct 8:30–16:30 (to 16:00 Oct–Mar)",
+   "book": "no",
+   "tip_ja": "毎月21日・22日は縁日で、境内に骨董や古着の露店が並びます。",
+   "tip_en": "On the 21st and 22nd of each month, antique and second-hand stalls fill the grounds.",
+   "tags": ["kids_ok"],
+   "access_ja": "四天王寺前夕陽ヶ丘駅（地下鉄谷町線）から歩いて約5分",
+   "access_en": "About 5 min on foot from Shitennoji-mae Yuhigaoka Station (Tanimachi Line)",
+   "commons_query": "Shitennoji five-storied pagoda",
+   "wikipedia_en": "Shitennō-ji",
+   "lat": 34.6536,
+   "lon": 135.5164,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "zoo",
+   "name_ja": "天王寺動物園",
+   "name_en": "Tennoji Zoo",
+   "type": "nature",
+   "desc_ja": "1915年に開園した、大阪市の動物園です。アフリカのサバンナを再現した区域などで、キリン・ゾウ・ホッキョクグマを近くで見られます。",
+   "desc_en": "Osaka's city zoo, opened in 1915, with giraffes, elephants and polar bears in habitats such as a recreated African savanna.",
+   "mins": 120,
+   "when_ja": "9:30〜17:00（入園は16:00まで）。月曜休園（祝日の場合は翌日）",
+   "when_en": "9:30–17:00 (last entry 16:00); closed Mondays (Tuesday if Monday is a holiday)",
+   "book": "no",
+   "pitfalls_ja": [
+    "12月29日〜1月1日は休園です"
+   ],
+   "pitfalls_en": [
+    "Closed 29 December to 1 January"
+   ],
+   "tags": ["kids_ok", "stroller_ok"],
+   "commons_query": "Tennoji Zoo Osaka",
+   "wikipedia_en": "Tennōji Zoo",
+   "lat": 34.6509,
+   "lon": 135.5085,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "tennojipark",
+   "name_ja": "天王寺公園（てんしば）",
+   "name_en": "Tennoji Park (Tenshiba)",
+   "type": "nature",
+   "desc_ja": "駅のすぐ北にある芝生広場で、カフェや子どもの遊び場が囲んでいます。奥には日本庭園「慶沢園」と大阪市立美術館があります。",
+   "desc_en": "A big lawn just north of the station, ringed by cafés and a playground. Keitakuen, a traditional Japanese garden, and the Osaka City Museum of Fine Arts are further in.",
+   "mins": 30,
+   "cost_ja": "芝生広場は無料",
+   "cost_en": "Lawn area free",
+   "book": "no",
+   "tags": ["kids_ok", "stroller_ok"],
+   "commons_query": "Tennoji Park Tenshiba",
+   "wikipedia_en": "Tennōji Park",
+   "lat": 34.6497,
+   "lon": 135.5126,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "kintetsu",
+   "name_ja": "あべのハルカス近鉄本店",
+   "name_en": "Kintetsu Department Store (Abeno Harukas)",
+   "type": "shopping",
+   "desc_ja": "あべのハルカスの下層階に入る、売り場面積が国内最大級の百貨店です。地下の食料品売り場と、上の階の飲食店街が便利です。",
+   "desc_en": "One of Japan's largest department stores, filling the lower floors of Abeno Harukas — useful for its basement food hall and restaurant floors.",
+   "mins": 60,
+   "book": "no",
+   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "commons_query": "Abeno Harukas Kintetsu Main Store",
+   "wikipedia_en": "Kintetsu Department Store",
+   "lat": 34.6461,
+   "lon": 135.5138,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [1, 3, 2, 0],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "串カツ（新世界）",
+   "name_en": "Kushikatsu in Shinsekai",
+   "desc_ja": "天王寺公園の西側の新世界まで歩いて約10分。串カツの店が通りにずらりと並びます。",
+   "desc_en": "Shinsekai, a 10-min walk west across Tennoji Park, is lined with kushikatsu counters.",
+   "price_ja": "1本 100〜300円程度",
+   "price_en": "About ¥100–300 a skewer"
+  },
+  {
+   "id": "e2",
+   "kind": "eat",
+   "name_ja": "どて焼き",
+   "name_en": "Doteyaki",
+   "desc_ja": "牛すじを白味噌で甘辛く煮込んだ、大阪の下町の料理です。串カツの店で一緒に頼めます。",
+   "desc_en": "Beef tendon stewed sweet-savoury in white miso, an old Osaka dish served at most kushikatsu counters."
+  },
+  {
+   "id": "e3",
+   "kind": "eat",
+   "name_ja": "駅ビル・百貨店の飲食店街",
+   "name_en": "Station and department-store restaurants",
+   "desc_ja": "あべのハルカス・天王寺ミオ・あべのキューズモールに、家族で入りやすい飲食店が多くあります。",
+   "desc_en": "Abeno Harukas, Tennoji MIO and Abeno Q's Mall have many family-friendly restaurants.",
+   "price_ja": "ランチ 1,000〜2,500円程度",
+   "price_en": "Lunch about ¥1,000–2,500"
+  },
+  {
+   "id": "e4",
+   "kind": "buy",
+   "name_ja": "日用品・服（あべのキューズモール）",
+   "name_en": "Everyday shopping (Abeno Q's Mall)",
+   "desc_ja": "駅の南西の大型商業施設で、手ごろな服や日用品の店が集まります。",
+   "desc_en": "A big mall south-west of the station with affordable clothing and everyday goods."
+  }
+ ],
+ "budget": {
+  "lunch": [900, 2500],
+  "dinner": [2500, 6000],
+  "drink": [400, 800],
+  "cafe": [500, 1200]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "関西空港",
+    "from_en": "Kansai Airport",
+    "min": 30,
+    "how_ja": "JR特急はるか。関空快速なら約50分",
+    "how_en": "JR Haruka limited express; about 50 min by Kansai Airport Rapid"
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "新大阪駅（新幹線）",
+    "from_en": "Shin-Osaka (bullet train)",
+    "min": 15,
+    "how_ja": "地下鉄御堂筋線（乗り換えなし）。特急はるかでも行けます",
+    "how_en": "Midosuji Line, no change; the Haruka also runs between them"
+   }
+  ],
+  "walk_ja": "ハルカス・天王寺公園・動物園は駅のすぐそば。四天王寺へは約15分、新世界へは公園を抜けて約10分です。",
+  "walk_en": "Harukas, Tennoji Park and the zoo are next to the station. Shitenno-ji is about 15 min on foot and Shinsekai about 10 min through the park."
+ },
+ "from_here": [
+  {"to_ja": "新世界・通天閣", "to_en": "Shinsekai & Tsutenkaku", "min": 10, "how_ja": "徒歩（天王寺公園を抜けて）", "how_en": "On foot through Tennoji Park", "area": "shin-imamiya"},
+  {"to_ja": "なんば", "to_en": "Namba", "min": 5, "how_ja": "地下鉄御堂筋線", "how_en": "Midosuji Line", "area": "namba"},
+  {"to_ja": "梅田（大阪駅）", "to_en": "Umeda (Osaka Station)", "min": 15, "how_ja": "地下鉄御堂筋線", "how_en": "Midosuji Line", "area": "umeda"},
+  {"to_ja": "奈良", "to_en": "Nara", "min": 35, "how_ja": "JR大和路快速（乗り換えなし）", "how_en": "JR Yamatoji Rapid, no change", "area": "nara"}
+ ],
+ "local_take_ja": "地元の人は、天王寺を「乗り換えついでに買い物をする街」として使います。毎月21日の四天王寺の縁日は、古着や骨董の掘り出し物を探す人でにぎわいます。",
+ "local_take_en": "For locals Tennoji is where you shop between trains. The temple fair at Shitenno-ji on the 21st of each month draws bargain hunters looking for antiques and vintage kimono.",
+ "good_to_know_ja": [
+  "JR・地下鉄は「天王寺」、近鉄は「大阪阿部野橋」、阪堺電車は「天王寺駅前」と、同じ場所でも駅名が違います",
+  "大阪で一番高い展望台はハルカス300、昔ながらの塔の展望台は通天閣です。両方は歩いて約15分の距離です"
+ ],
+ "good_to_know_en": [
+  "One hub, three names: JR and the subway use 'Tennoji', Kintetsu uses 'Osaka-Abenobashi', and the Hankai tram 'Tennoji-ekimae'",
+  "Harukas 300 is Osaka's highest observatory; Tsutenkaku is the old-school tower. They are about 15 min apart on foot"
+ ],
+ "sources": [
+  "https://osaka-info.jp/special/dc/event/detail269/",
+  "https://www.gltjp.com/ja/directory/item/12015/",
+  "https://www.osakatourism.org/shitennoji-temple/",
+  "https://en.japantravel.com/places/japan/shitennoji-temple/502",
+  "https://www.walkerplus.com/spot/ar0727s03803/data.html",
+  "https://www.kansai-airport.or.jp/en/node/21536"
+ ],
+ "checked": "2026-12-29",
+ "status": "verified"
+}

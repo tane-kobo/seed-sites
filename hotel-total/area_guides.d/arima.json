@@ -1,0 +1,179 @@
+{
+ "tagline_ja": "金泉・銀泉の2つの湯の古い温泉街。神戸の中心からバスで約30分",
+ "tagline_en": "An old hot-spring town with 'gold' and 'silver' waters, about 30 min from central Kobe",
+ "intro_ja": "有馬温泉は、六甲山の北側の山あいにある、日本で最も古い温泉の一つです。鉄分を含む赤褐色の「金泉」と、透明な「銀泉」の2種類の湯が湧き、坂道と細い路地に旅館・外湯・土産物店が並びます。神戸・大阪から日帰りでも行けます。",
+ "intro_en": "One of Japan's oldest hot-spring towns, tucked into the hills on the north side of Mt Rokko. Two kinds of water rise here — rust-brown, iron-rich 'kinsen' (gold) and clear 'ginsen' (silver) — and ryokan, public baths and shops line its steep lanes. An easy day trip from Kobe or Osaka.",
+ "known_for": ["onsen", "history", "nature"],
+ "feel": {
+  "price": 3,
+  "pace": "calm",
+  "night": "quiet",
+  "best_time_ja": "平日。紅葉は11月",
+  "best_time_en": "Weekdays; autumn colours in November"
+ },
+ "stay_if_ja": [
+  "金泉のある温泉旅館に泊まりたい",
+  "神戸・大阪の観光と温泉の1泊を組み合わせたい"
+ ],
+ "stay_if_en": [
+  "A ryokan with its own kinsen baths",
+  "Combining Kobe or Osaka sightseeing with an onsen night"
+ ],
+ "skip_if_ja": [
+  "夜に外で食べ歩きたい：夜は多くの店が閉まり、夕食は宿で食べるのが基本です",
+  "宿代を抑えたい：温泉旅館は1泊2食付きで高めです"
+ ],
+ "skip_if_en": [
+  "Eating out at night: most shops close in the evening and dinner is usually at the ryokan",
+  "Tight budgets: ryokan rates with dinner and breakfast are on the high side"
+ ],
+ "highlights": [
+  {
+   "id": "kinnoyu",
+   "name_ja": "金の湯",
+   "name_en": "Kin-no-yu (Gold Spring bathhouse)",
+   "type": "experience",
+   "desc_ja": "赤褐色の金泉に入れる外湯（公衆浴場）です。入口の前には無料の足湯があります。",
+   "desc_en": "A public bathhouse with the rust-coloured kinsen water, and a free foot bath out front.",
+   "mins": 60,
+   "cost_ja": "大人 650円",
+   "cost_en": "Adults ¥650",
+   "fee": 650,
+   "when_ja": "8:00〜22:00（受付21:30まで）。第2・第4火曜休み（祝日の場合は翌日）、1月1日休み",
+   "when_en": "8:00–22:00 (last entry 21:30); closed 2nd and 4th Tuesdays (next day if a holiday) and 1 January",
+   "book": "no",
+   "tip_ja": "タオルは持参するか、受付で買えます。",
+   "tip_en": "Bring a towel or buy one at the counter.",
+   "pitfalls_ja": [
+    "週末の午後は混み、入場を待つことがあります",
+    "入れ墨・タトゥーがある場合は入浴を断られることがあります"
+   ],
+   "pitfalls_en": [
+    "Weekend afternoons can mean a wait to get in",
+    "Guests with tattoos may be refused"
+   ],
+   "tags": ["kids_ok", "rainy_day"],
+   "commons_query": "Kin no yu Arima Onsen",
+   "wikipedia_en": "Arima Onsen",
+   "lat": 34.7966,
+   "lon": 135.2475,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "ginnoyu",
+   "name_ja": "銀の湯",
+   "name_en": "Gin-no-yu (Silver Spring bathhouse)",
+   "type": "experience",
+   "desc_ja": "透明な銀泉に入れる外湯です。金の湯から坂を上って歩いて約5分です。",
+   "desc_en": "The public bathhouse for the clear ginsen water, about 5 min uphill from Kin-no-yu.",
+   "mins": 60,
+   "book": "no",
+   "pitfalls_ja": [
+    "金の湯とは休みの日が違います（第1・第3火曜が休み）"
+   ],
+   "pitfalls_en": [
+    "Closed on different days from Kin-no-yu (1st and 3rd Tuesdays)"
+   ],
+   "tags": ["rainy_day"],
+   "commons_query": "Gin no yu Arima Onsen",
+   "wikipedia_en": "Arima Onsen",
+   "lat": 34.7955,
+   "lon": 135.2492,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "yumotozaka",
+   "name_ja": "湯本坂",
+   "name_en": "Yumoto-zaka lane",
+   "type": "sight",
+   "desc_ja": "金の湯の前から延びる、古い木造の店が並ぶ細い坂道です。炭酸せんべいや有馬の竹細工・筆の店があります。",
+   "desc_en": "A narrow slope of old wooden shops leading up from Kin-no-yu, selling tansan senbei crackers, bamboo crafts and Arima brushes.",
+   "mins": 45,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "pitfalls_ja": [
+    "坂と石段が多く、ベビーカーでは歩きにくいです"
+   ],
+   "pitfalls_en": [
+    "Steep slopes and steps — awkward with a stroller"
+   ],
+   "tags": ["kids_ok"],
+   "commons_query": "Arima Onsen street Yumotozaka",
+   "wikipedia_en": "Arima Onsen",
+   "lat": 34.7962,
+   "lon": 135.2482,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [0, 2, 1],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "buy",
+   "name_ja": "炭酸せんべい",
+   "name_en": "Tansan senbei",
+   "desc_ja": "有馬の炭酸泉を使って焼いた、薄くて軽い焼き菓子です。店先で焼きたてを買えます。",
+   "desc_en": "Thin, crisp wafers made with Arima's carbonated spring water, sold warm from the griddle."
+  },
+  {
+   "id": "e2",
+   "kind": "eat",
+   "name_ja": "神戸牛のコロッケ・串",
+   "name_en": "Kobe-beef croquettes and skewers",
+   "desc_ja": "温泉街の店先で、神戸牛を使った揚げたてのコロッケや串焼きを食べ歩けます。",
+   "desc_en": "Street stands sell freshly fried Kobe-beef croquettes and grilled skewers."
+  },
+  {
+   "id": "e3",
+   "kind": "eat",
+   "name_ja": "旅館の会席料理",
+   "name_en": "Ryokan kaiseki dinner",
+   "desc_ja": "泊まる場合は、季節の会席料理か神戸牛を使った夕食が付く宿が多いです。",
+   "desc_en": "Overnight stays usually include a seasonal kaiseki or Kobe-beef dinner."
+  }
+ ],
+ "access": {
+  "terminal": [
+   {
+    "from_ja": "三宮（神戸の中心）",
+    "from_en": "Sannomiya (central Kobe)",
+    "min": 35,
+    "how_ja": "バス。神戸電鉄（谷上・有馬口で乗り換え）でも行けます",
+    "how_en": "Bus; or Kobe Electric Railway, changing at Tanigami and Arimaguchi"
+   },
+   {
+    "from_ja": "大阪（梅田）",
+    "from_en": "Osaka (Umeda)",
+    "min": 60,
+    "how_ja": "高速バス（大阪駅・梅田から）",
+    "how_en": "Highway bus from Osaka/Umeda"
+   }
+  ],
+  "walk_ja": "温泉街は歩いて回れる小さな範囲です。金の湯と銀の湯の間は坂道を約5分。",
+  "walk_en": "The town is small enough to walk around; Kin-no-yu and Gin-no-yu are about 5 min apart uphill."
+ },
+ "from_here": [
+  {"to_ja": "神戸・三宮", "to_en": "Kobe (Sannomiya)", "min": 35, "how_ja": "バス", "how_en": "Bus", "area": "kobe"},
+  {"to_ja": "大阪（梅田）", "to_en": "Osaka (Umeda)", "min": 60, "how_ja": "高速バス", "how_en": "Highway bus", "area": "umeda"}
+ ],
+ "local_take_ja": "関西の人にとって有馬は、思い立ったら日帰りで行ける近場の温泉です。外湯は、金の湯と銀の湯の両方に入れる共通券を使う人が多いです。",
+ "local_take_en": "For people in Kansai, Arima is the spur-of-the-moment day-trip onsen. Many buy the combined ticket that covers both Kin-no-yu and Gin-no-yu.",
+ "good_to_know_ja": [
+  "金の湯と銀の湯は、休みの火曜日が違います。行く前に確かめましょう",
+  "旅館の多くは日帰りでも入浴できます（時間と料金は宿によって違います）"
+ ],
+ "good_to_know_en": [
+  "Kin-no-yu and Gin-no-yu close on different Tuesdays — check before going",
+  "Many ryokan offer day-use bathing (hours and prices vary)"
+ ],
+ "sources": [
+  "https://www.gltjp.com/en/directory/item/14809/",
+  "https://www.hyogo-tourism.jp/world/spot/detail_1028.html",
+  "https://arimaspa-kingin.jp/en-01.htm",
+  "https://visit.arima-onsen.com/directory/do/gin-no-yu"
+ ],
+ "checked": "2026-12-29",
+ "status": "draft"
+}

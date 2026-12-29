@@ -1,7 +1,7 @@
 {
  "id": "yokohama",
- "name_ja": "横浜・みなとみらい",
- "name_en": "Yokohama & Minato Mirai",
+ "name_ja": "横浜駅周辺",
+ "name_en": "Yokohama Station",
  "prefecture_ja": "神奈川県",
  "prefecture_en": "Kanagawa",
  "region": "kanto",
@@ -55,8 +55,8 @@
    "相模鉄道"
   ]
  },
- "stations_within_10min_walk": 3,
- "stations_within_20min_walk": 9,
+ "stations_within_10min_walk": 2,
+ "stations_within_20min_walk": 7,
  "same_name_stations": [],
  "sights": [
   {
