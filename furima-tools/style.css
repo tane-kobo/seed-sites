@@ -97,6 +97,11 @@ footer{max-width:1080px;margin:40px auto 0;padding:24px max(16px,4vw) 40px;font-
 label:has(>input[type=checkbox]) input:not([type=checkbox]){display:inline-block;width:7em;min-height:38px;padding:6px 10px;margin:0 4px}
 label:has(>input[type=checkbox]){display:flex;flex-wrap:wrap;align-items:center;gap:4px 0;color:var(--ink);font-size:14px}
 
+/* 運営者の1行（scripts/operator_site.py がすべてのフッターの最後に足す） */
+footer .op{max-width:var(--maxw,1080px);margin:0 auto;padding:4px var(--gut,max(16px,4vw)) 20px;font-size:12.5px;line-height:1.8;color:inherit;opacity:.85}
+footer .op a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.tb-foot .op{max-width:1160px;padding:14px 0 0}
+
 :root{--ac:#e0412f}
 /* フリマ総額くらべ（furima-tools）だけの見た目。共通は base.css。scripts/build_furima.py のページの部品 */
 :root{--ac:#d8432f;--ink2:light-dark(#2b2f36,#d6dae0)}
