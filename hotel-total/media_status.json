@@ -1,6 +1,0 @@
-{
- "checked": "2026-12-30",
- "note": "scripts/check_media.py が書く。dead はページに出ない（元のデータは書き換えない）。",
- "dead": {},
- "fails": {}
-}
