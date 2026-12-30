@@ -463,3 +463,14 @@ tr.grow th{background:var(--soft);font-size:13px;color:var(--ink2);text-align:le
 .sk-local{font-size:13px;color:var(--sub,#555)}
 @media print{.sk-bar,.sk-fb,.sk-act,.sk-calc,#sk-saved .sk-tools,#sk-saved textarea,#sk-saved .sk-del{display:none!important}#sk-saved .sk-pnote{display:block;white-space:pre-line}}
 @media(max-width:520px){.sk-bar .in{padding:6px 12px;gap:8px}.sk-search input{font-size:16px;padding:8px 10px 8px 32px;background-position:10px 50%}}
+
+/* 押す所は44px以上・薄すぎる文字をなくす（docs/PRINCIPLES.md 6a。全サイト共通。build_pages.py が style.css の最後に足す。
+   tools/ux_check.py が測る）。見た目の大きさは変えず、押せる範囲だけを広げるものは padding と負の margin で */
+.chip,.xchip,button.chip,a.chip{min-height:44px}
+.bar .site,.bar a.site,.bar .brand,.bar a.lang,.sk-savedlink,.rf-lang{min-height:44px;display:inline-flex;align-items:center}
+.bar nav a{min-height:44px;display:inline-flex;align-items:center}
+.crumb a,.crumbs a{display:inline-block;padding:12px 2px;margin:-12px 0}
+.more-link a,a.more,.side-l a,.sh a,h3 > a,.rh a,.sn-a a{display:inline-block;padding-block:12px;margin-block:-12px}
+.fb button,.fb-r button,.sv-act button,.yn button,button.cp,.tabs button,.cq button{min-height:44px}
+.rf-mail a,li > a.ext{display:inline-block;padding-block:10px;margin-block:-10px}
+footer p,footer small,.fine{color:var(--sub,#5b6270)}
