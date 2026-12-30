@@ -1,0 +1,127 @@
+{
+ "tagline_ja": "駅で利き酒、バスセンターでカレー。卵でとじないタレカツ丼とへぎそばの街",
+ "tagline_en": "Sake tasting in the station, curry at the bus terminal — the city of egg-free tare-katsu bowls and hegi soba",
+ "intro_ja": "新潟は信濃川の河口の港町で、上越新幹線の終点です。新潟駅ビルのぽんしゅ館では県内の酒蔵の日本酒を利き酒でき、万代シテイのバスセンターには立ち食いの「万代そば」のカレーがあります。古町には卵でとじないタレかつ丼の発祥店とされるとんかつ太郎、へぎそばの老舗が並びます。",
+ "intro_en": "Niigata is a port city at the mouth of the Shinano River and the terminus of the Joetsu Shinkansen. At Ponshukan in the station building you can taste sake from breweries across the prefecture, and the Bandai City bus terminal is home to Bandai Soba's famous curry. Furumachi has Tonkatsu Taro, credited with the egg-free tare-katsudon, and long-established hegi-soba houses.",
+ "known_for": [
+  "dining",
+  "nightlife",
+  "local-life"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "moderate",
+  "night": "lively",
+  "best_time_ja": "通年。冬は日本酒と鮮魚",
+  "best_time_en": "Year-round; sake and seafood in winter"
+ },
+ "stay_if_ja": "佐渡へのフェリーの前後、新潟の酒と食を目当てにする人",
+ "stay_if_en": "You are taking the ferry to Sado, or here for sake and local food",
+ "skip_if_ja": "名所めぐりが目的の人（見どころより食の街です）",
+ "skip_if_en": "You want landmark sightseeing — this is a food city",
+ "highlights": [
+  {
+   "id": "ponshukan",
+   "name_ja": "ぽんしゅ館 新潟驛店",
+   "name_en": "Ponshukan Niigata Station",
+   "type": "nightlife",
+   "desc_ja": "駅ビルCoCoLo新潟の日本酒の店。唎酒番所でコインを買い、県内の酒を利き酒。",
+   "desc_en": "A sake shop in the CoCoLo station building; buy tokens at the tasting corner to sample sake from across Niigata.",
+   "mins": 45,
+   "cost_ja": "唎酒コイン5枚1,000円（2026年7月から）",
+   "cost_en": "Five tasting tokens ¥1,000 (from July 2026)",
+   "fee": 1000,
+   "when_ja": "店舗9:00〜21:00、唎酒番所9:30〜20:30（コイン購入20:15まで）",
+   "when_en": "Shop 9:00–21:00; tasting 9:30–20:30 (tokens until 20:15)",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Ponshukan Niigata",
+   "wikipedia_en": "Niigata Station",
+   "lat": 37.9122,
+   "lon": 139.0612
+  },
+  {
+   "id": "bandai",
+   "name_ja": "万代そばのバスセンターのカレー",
+   "name_en": "Bandai Soba's bus-terminal curry",
+   "type": "dining",
+   "desc_ja": "万代シテイのバスセンターの立ち食いそば店のカレーライス。売り切れ次第終了。",
+   "desc_en": "Curry rice from the stand-up soba counter in the Bandai City bus terminal; served until sold out.",
+   "mins": 20,
+   "cost_ja": "数百円",
+   "cost_en": "A few hundred yen",
+   "fee": 0,
+   "when_ja": "8:00〜19:00",
+   "when_en": "8:00–19:00",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Bandai City Bus Center Niigata",
+   "wikipedia_en": "Bandai City",
+   "lat": 37.9168,
+   "lon": 139.053
+  },
+  {
+   "id": "tarekatsu",
+   "name_ja": "古町のタレかつ丼とへぎそば",
+   "name_en": "Furumachi tare-katsudon and hegi soba",
+   "type": "dining",
+   "desc_ja": "卵でとじずタレだけで食べるタレかつ丼の発祥店とされる「とんかつ太郎」と、創業150年以上の「そばの山文」。",
+   "desc_en": "Tonkatsu Taro, credited with the egg-free tare-katsudon, and Soba no Yamabun, over 150 years old.",
+   "mins": 60,
+   "cost_ja": "1食 千円台",
+   "cost_en": "Around ¥1,000–2,000",
+   "fee": 0,
+   "when_ja": "昼（とんかつ太郎本店は11:30〜14:30、ネタ切れ終了）",
+   "when_en": "Lunch (Tonkatsu Taro's main shop 11:30–14:30, until sold out)",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Furumachi Niigata",
+   "wikipedia_en": "Furumachi, Niigata",
+   "lat": 37.923,
+   "lon": 139.044
+  }
+ ],
+ "half_day": [
+  0,
+  1
+ ],
+ "budget": {
+  "lunch": [
+   800,
+   2000
+  ],
+  "dinner": [
+   3000,
+   6000
+  ],
+  "drink": [
+   500,
+   1000
+  ],
+  "cafe": [
+   400,
+   800
+  ]
+ },
+ "local_take_ja": "ぽんしゅ館の利き酒は2026年7月にコイン5枚1,000円へ改定。とんかつ太郎の古町本店は昼だけでネタ切れ終了、駅ビルのCoCoLo新潟店は20:30まで営業しています。",
+ "local_take_en": "Ponshukan's tasting rose to ¥1,000 for five tokens in July 2026. Tonkatsu Taro's Furumachi main shop opens only at lunch until sold out, while its CoCoLo branch in the station stays open until 20:30.",
+ "good_to_know_ja": [
+  "とんかつ太郎 古町本店は水・木曜休み（公式）",
+  "万代そばのカレーは売り切れ次第終了"
+ ],
+ "good_to_know_en": [
+  "Tonkatsu Taro's main shop closes Wednesdays and Thursdays (official)",
+  "Bandai Soba's curry ends when sold out"
+ ],
+ "sources": [
+  "https://www.nvcb.or.jp/feature/ponshukan",
+  "https://gata21.jp/archives/97304458.html",
+  "https://www.tonkatsutaro.com/company.html",
+  "https://www.andkomachi.com/spot/gourmet/113432",
+  "https://gatachira.com/local/recommend/182404/"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

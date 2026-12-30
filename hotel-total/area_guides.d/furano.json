@@ -1,0 +1,158 @@
+{
+ "tagline_ja": "ラベンダーの丘と十勝岳の麓。夏の花畑と冬のパウダースノーの町",
+ "tagline_en": "Lavender hills below the Tokachi range — summer flower fields and winter powder snow",
+ "intro_ja": "富良野は北海道のまん中、十勝岳連峰のふもとの盆地の町です。7月はファーム富田のラベンダー、冬はスキー。駅から歩けるフラノマルシェで土産と食事、森の中のニングルテラスの小さな店、チーズ工房。美瑛の青い池へも足をのばせます。",
+ "intro_en": "Furano is a basin town in the middle of Hokkaido at the foot of the Tokachi range: lavender at Farm Tomita in July, skiing in winter. Eat and shop at Furano Marche near the station, browse the tiny forest cabins of Ningle Terrace, visit the cheese factory, and head on to Biei's Blue Pond.",
+ "known_for": [
+  "nature",
+  "dining",
+  "shopping",
+  "views"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "slow",
+  "night": "quiet",
+  "best_time_ja": "ラベンダーの7月上旬〜中旬、雪の1〜2月",
+  "best_time_en": "Lavender in early–mid July; snow in January–February"
+ },
+ "stay_if_ja": "ラベンダーの季節に朝の畑を見たい人、スキーの人",
+ "stay_if_en": "You want lavender fields in the morning in July, or you're skiing",
+ "skip_if_ja": "車なしで多くの花畑を回りたい人（バスは本数が少ない）",
+ "skip_if_en": "You want to hop many flower farms without a car — buses are sparse",
+ "highlights": [
+  {
+   "id": "tomita",
+   "name_ja": "ファーム富田",
+   "name_en": "Farm Tomita",
+   "type": "nature",
+   "desc_ja": "中富良野のラベンダー畑。丘の斜面に紫の帯と色とりどりの花畑が広がります。",
+   "desc_en": "Lavender farm in Naka-Furano, with purple bands and stripes of other flowers on the slope.",
+   "mins": 90,
+   "cost_ja": "入園無料",
+   "cost_en": "Free entry",
+   "fee": 0,
+   "when_ja": "見頃は7月上旬〜中旬。朝が空いています",
+   "when_en": "Peak early–mid July; mornings are quieter",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Farm Tomita lavender",
+   "wikipedia_en": "Farm Tomita",
+   "lat": 43.4185,
+   "lon": 142.4271
+  },
+  {
+   "id": "marche",
+   "name_ja": "フラノマルシェ",
+   "name_en": "Furano Marche",
+   "type": "shopping",
+   "desc_ja": "富良野駅から歩ける土産と食の市場。",
+   "desc_en": "A food and souvenir market walkable from Furano Station.",
+   "mins": 45,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "10:00〜18:00（6月中旬〜8月は19:00まで）",
+   "when_en": "10:00–18:00 (to 19:00 mid-June–August)",
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "rainy_day"
+   ],
+   "commons_query": "Furano Marche",
+   "wikipedia_en": "Furano, Hokkaido",
+   "lat": 43.3429,
+   "lon": 142.3866
+  },
+  {
+   "id": "ningle",
+   "name_ja": "ニングルテラス",
+   "name_en": "Ningle Terrace",
+   "type": "shopping",
+   "desc_ja": "新富良野プリンスホテルの森に、木の小屋の工芸店が並ぶ散策路。夜は灯りがともります。",
+   "desc_en": "Wooden craft cabins along boardwalks in the woods of the New Furano Prince Hotel, lit up after dark.",
+   "mins": 45,
+   "cost_ja": "入場無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "夏 11:00〜19:45、冬 12:00〜20:45",
+   "when_en": "Summer 11:00–19:45; winter 12:00–20:45",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Ningle Terrace Furano",
+   "wikipedia_en": "Furano, Hokkaido",
+   "lat": 43.3236,
+   "lon": 142.3549
+  },
+  {
+   "id": "cheese",
+   "name_ja": "富良野チーズ工房",
+   "name_en": "Furano Cheese Factory",
+   "type": "experience",
+   "desc_ja": "チーズ作りの工程を見学でき、チーズやアイスを味わえる工房。",
+   "desc_en": "Watch cheese being made and try cheese and ice cream.",
+   "mins": 45,
+   "cost_ja": "入館無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "4〜10月 9:00〜17:00、11〜3月 9:00〜16:00",
+   "when_en": "Apr–Oct 9:00–17:00; Nov–Mar 9:00–16:00",
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "rainy_day"
+   ],
+   "commons_query": "Furano Cheese Factory",
+   "wikipedia_en": "Furano, Hokkaido",
+   "lat": 43.3606,
+   "lon": 142.4166
+  }
+ ],
+ "half_day": [
+  1,
+  2,
+  3
+ ],
+ "budget": {
+  "lunch": [
+   1200,
+   2200
+  ],
+  "dinner": [
+   2500,
+   5000
+  ],
+  "drink": [
+   500,
+   800
+  ],
+  "cafe": [
+   450,
+   900
+  ]
+ },
+ "local_take_ja": "地元の人は、ラベンダーは朝9時台に。昼は観光バスで混み、日差しも強くなります。",
+ "local_take_en": "Locals go to the lavender in the 9 o'clock hour, before the buses and the midday sun.",
+ "good_to_know_ja": [
+  "富良野・美瑛ノロッコ号は2026年9月23日で運行を終えました",
+  "車がない人はラベンダー号（旭川〜富良野）と道北バスで"
+ ],
+ "good_to_know_en": [
+  "The Furano–Biei Norokko train made its last run on 23 September 2026",
+  "Without a car, use the Lavender bus (Asahikawa–Furano) and Dohoku buses"
+ ],
+ "sources": [
+  "https://www.farm-tomita.co.jp/east/",
+  "https://rurubu.jp/andmore/spot/80001195",
+  "https://travel.ava-intel.com/feature/domestic/hokkaido/furano-efficient-route/",
+  "https://rtrp.jp/spots/3af1caa6-f296-4cdd-bd1c-164e9bbe5d7f/",
+  "https://news.yahoo.co.jp/expert/articles/5be4a2beb4047f59927301946f1c87cb47b7d571",
+  "https://hotelbank.jp/seasonal-events/furano-lavender-norokko-2026-hotel-pricing/"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

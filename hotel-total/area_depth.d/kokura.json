@@ -1,0 +1,637 @@
+{
+ "town_ja": [
+  "北九州市の中心。山陽新幹線で博多から約16分、門司港へはJRで約12分。小倉駅の南に魚町銀天街などのアーケードが続きます。",
+  "アーケードの先に、焼うどん発祥とされる「だるま堂」のある鳥町食道街、「北九州の台所」旦過市場（2026年11月24日に新施設「旦過市場いちばん館」開業）、紫川を渡って小倉城。",
+  "イワシやサバをぬか床で甘辛く炊く「ぬか炊き」は小倉の郷土料理。旦過市場の宇佐美商店は親子3代60年以上続くぬか炊きの店です。"
+ ],
+ "town_en": [
+  "The heart of Kitakyushu. Hakata is about 16 min away by Sanyo Shinkansen; Mojiko is 12 min by JR. Arcades such as Uomachi Gintengai run south of Kokura Station.",
+  "Beyond them lie the Torimachi food alley with Darumado (credited with inventing yaki-udon), Tanga Market — 'Kitakyushu's kitchen', where the new Ichibankan opened on 24 November 2026 — and, across the Murasaki River, Kokura Castle.",
+  "Nukadaki, sardines or mackerel simmered sweet-savoury with rice-bran paste, is the local dish; Usami Shoten in Tanga Market has made it for three generations and over 60 years."
+ ],
+ "sight_notes": {
+  "castle": {
+   "tip_ja": "西鉄バス「小倉城松本清張記念館」下車すぐ。小倉駅から徒歩でも15分ほど。",
+   "tip_en": "Nishitetsu bus stop 'Kokura-jo Matsumoto Seicho Kinenkan' is right there; about 15 min on foot from the station.",
+   "miss_ja": "開館時間は掲載で差があります（4〜10月は18:00まで、20:00までなど）。",
+   "miss_en": "Listed hours differ (to 18:00 or 20:00 in Apr–Oct).",
+   "src": [
+    "https://www.crossroadfukuoka.jp/feature/kokura-castle",
+    "https://www.trvlogue.com/ja/kokura-castle-kitakyushu-guide",
+    "https://www.funtime.com.tw/blog/?p=118013"
+   ]
+  },
+  "tanga": {
+   "tip_ja": "北九州モノレール「旦過」駅のすぐ前。",
+   "tip_en": "Directly by Tanga monorail station.",
+   "miss_ja": "新施設の各店の営業開始は店ごとに異なります。",
+   "miss_en": "Individual shops in the new building opened on different dates.",
+   "src": [
+    "https://www.city.kitakyushu.lg.jp/contents/p272_00001.html",
+    "https://www.cna.com.tw/business/chinese/452481",
+    "https://www.haveagood-holiday.com/en/articles/tanga-market-ichibankan-opening-kitakyushu"
+   ]
+  },
+  "torimachi": {
+   "tip_ja": "だるま堂の営業時間は掲載で差があり（12:00〜18:00・木曜休みなど）、不定休もあります。",
+   "tip_en": "Darumado's hours vary between listings (12:00–18:00, closed Thursdays) and it closes irregularly.",
+   "src": [
+    "https://tabelog.com/matome/29012/",
+    "https://tabelog.com/en/fukuoka/A4004/A400401/40001172/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "usami",
+   "band": "walk",
+   "name_ja": "宇佐美商店（旦過市場）",
+   "name_en": "Usami Shoten (Tanga Market)",
+   "short_ja": "宇佐美商店",
+   "short_en": "Usami Shoten",
+   "kind_label_ja": "ぬか炊きの老舗",
+   "kind_label_en": "Nukadaki specialist",
+   "lat": 33.8806,
+   "lon": 130.8802,
+   "min": 12,
+   "what_ja": "戦後から親子3代、60年以上続くぬか炊きの店。曾祖母の代からのぬか床「百年床」を使います。",
+   "what_en": "A three-generation nukadaki shop of 60+ years, using a 'hundred-year' bran bed passed down from the owner's great-grandmother.",
+   "do_ja": [
+    "イワシ（1匹200円〜）",
+    "サバ（1切れ250円〜）"
+   ],
+   "do_en": [
+    "Sardine (from ¥200)",
+    "Mackerel (from ¥250)"
+   ],
+   "route_ja": "北九州モノレール「旦過」駅すぐ、小倉駅から徒歩約10分",
+   "route_en": "By Tanga monorail station; about 10 min walk from Kokura Station",
+   "freq_ja": "徒歩圏",
+   "freq_en": "Walkable",
+   "last_ja": "営業時間は店で確認",
+   "last_en": "Check hours with the shop",
+   "cost_ja": "200円〜",
+   "cost_en": "From ¥200",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 500,
+   "src": [
+    "https://www.walkerplus.com/article/133640",
+    "https://www.crossroadfukuoka.jp/spot/10773"
+   ]
+  },
+  {
+   "id": "shiroya",
+   "band": "walk",
+   "name_ja": "シロヤ 小倉店",
+   "name_en": "Shiroya Kokura",
+   "short_ja": "シロヤ",
+   "short_en": "Shiroya",
+   "kind_label_ja": "練乳パンのサニーパン",
+   "kind_label_en": "Condensed-milk 'Sunny Pan'",
+   "lat": 33.8865,
+   "lon": 130.8826,
+   "min": 2,
+   "what_ja": "練乳がたっぷり入った「サニーパン」で知られる小倉駅前のパン店。",
+   "what_en": "A bakery by Kokura Station known for 'Sunny Pan', filled with condensed milk.",
+   "do_ja": [
+    "サニーパン"
+   ],
+   "do_en": [
+    "Sunny Pan"
+   ],
+   "route_ja": "JR小倉駅から徒歩約2分",
+   "route_en": "About 2 min from JR Kokura Station",
+   "freq_ja": "徒歩圏",
+   "freq_en": "Walkable",
+   "last_ja": "10:00〜18:00、売り切れ次第終了",
+   "last_en": "10:00–18:00 or until sold out",
+   "cost_ja": "クレジットカード不可（PayPayは可）",
+   "cost_en": "No credit cards (PayPay accepted)",
+   "season_ja": "不定休",
+   "season_en": "Irregular closures",
+   "yen": 300,
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/16673/",
+    "https://www.gltjp.com/en/directory/item/16673"
+   ]
+  },
+  {
+   "id": "mojiko",
+   "band": "30",
+   "area": "mojiko",
+   "name_ja": "門司港",
+   "name_en": "Mojiko",
+   "short_ja": "門司港",
+   "short_en": "Mojiko",
+   "kind_label_ja": "大正の駅舎と焼きカレー",
+   "kind_label_en": "1914 station and baked curry",
+   "lat": 33.9441,
+   "lon": 130.9605,
+   "min": 12,
+   "what_ja": "門司港駅、焼きカレー、関門トンネル人道。",
+   "what_en": "Mojiko Station, baked curry and the Kanmon pedestrian tunnel.",
+   "do_ja": [
+    "門司港駅",
+    "焼きカレー"
+   ],
+   "do_en": [
+    "Mojiko Station",
+    "Baked curry"
+   ],
+   "route_ja": "JR鹿児島本線で門司港駅",
+   "route_en": "JR Kagoshima Line to Mojiko",
+   "freq_ja": "1時間に数本",
+   "freq_en": "Several trains an hour",
+   "last_ja": "夜まで列車あり",
+   "last_en": "Trains into the evening",
+   "cost_ja": "区間で異なります",
+   "cost_en": "By distance",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 280,
+   "src": [
+    "https://www.city.kitakyushu.lg.jp/moji/w1100456.html"
+   ]
+  },
+  {
+   "id": "dazaifu",
+   "band": "90",
+   "area": "dazaifu",
+   "name_ja": "太宰府",
+   "name_en": "Dazaifu",
+   "short_ja": "太宰府",
+   "short_en": "Dazaifu",
+   "kind_label_ja": "天満宮の門前町",
+   "kind_label_en": "Tenmangu shrine town",
+   "lat": 33.519,
+   "lon": 130.535,
+   "min": 58,
+   "what_ja": "太宰府天満宮と梅ヶ枝餅。",
+   "what_en": "Dazaifu Tenmangu and umegae-mochi.",
+   "do_ja": [
+    "太宰府天満宮"
+   ],
+   "do_en": [
+    "Dazaifu Tenmangu"
+   ],
+   "route_ja": "山陽新幹線で博多、地下鉄と西鉄を乗り継ぎ",
+   "route_en": "Shinkansen to Hakata, then subway and Nishitetsu",
+   "freq_ja": "乗り継ぎ3回",
+   "freq_en": "Three transfers",
+   "last_ja": "夜まで列車あり",
+   "last_en": "Trains into the evening",
+   "cost_ja": "区間で異なります",
+   "cost_en": "By distance",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 2600,
+   "src": [
+    "https://www.veltra.com/jp/guide/domestic/spot-domestic/67344/"
+   ]
+  },
+  {
+   "id": "hakata",
+   "band": "30",
+   "area": "hakata",
+   "name_ja": "博多",
+   "name_en": "Hakata",
+   "short_ja": "博多",
+   "short_en": "Hakata",
+   "kind_label_ja": "新幹線で16分",
+   "kind_label_en": "16 min by Shinkansen",
+   "lat": 33.5897,
+   "lon": 130.4207,
+   "min": 16,
+   "what_ja": "屋台と博多ラーメン。",
+   "what_en": "Yatai and Hakata ramen.",
+   "do_ja": [
+    "屋台"
+   ],
+   "do_en": [
+    "Yatai"
+   ],
+   "route_ja": "山陽新幹線で博多駅",
+   "route_en": "Sanyo Shinkansen to Hakata",
+   "freq_ja": "1時間に数本",
+   "freq_en": "Several an hour",
+   "last_ja": "夜まで列車あり",
+   "last_en": "Trains into the evening",
+   "cost_ja": "区間で異なります（在来線特急も運行）",
+   "cost_en": "By distance (limited expresses also run)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 2100,
+   "src": [
+    "https://www.trvlogue.com/ja/kokura-castle-kitakyushu-guide"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "yakiudon",
+   "name_ja": "焼うどん",
+   "name_en": "Yaki-udon",
+   "what_ja": "1945年、食糧難の時代に「だるま堂」が焼きそばの代わりに乾麺のうどんを使って生まれたとされる料理。",
+   "what_en": "Said to have been born at Darumado in 1945, using dried udon in place of yakisoba noodles amid food shortages.",
+   "order_ja": "焼うどん",
+   "order_en": "Yaki-udon",
+   "where_ja": "鳥町食道街のだるま堂",
+   "where_en": "Darumado, Torimachi Shokudogai",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.walkerplus.com/article/118480/",
+    "https://tabelog.com/matome/29012/"
+   ]
+  },
+  {
+   "id": "nukadaki",
+   "name_ja": "ぬか炊き",
+   "name_en": "Nukadaki",
+   "what_ja": "煮汁にぬか床を入れてイワシやサバを甘辛く炊いた小倉の郷土料理。",
+   "what_en": "Sardines or mackerel simmered sweet-savoury with rice-bran paste — a Kokura home dish.",
+   "order_ja": "イワシ、サバ",
+   "order_en": "Sardine, mackerel",
+   "where_ja": "旦過市場の宇佐美商店",
+   "where_en": "Usami Shoten, Tanga Market",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.walkerplus.com/article/133640",
+    "https://www.crossroadfukuoka.jp/spot/10773"
+   ]
+  },
+  {
+   "id": "sunny",
+   "name_ja": "サニーパン",
+   "name_en": "Sunny Pan",
+   "what_ja": "練乳がたっぷり入ったシロヤのパン。",
+   "what_en": "Shiroya's condensed-milk bun.",
+   "order_ja": "サニーパン",
+   "order_en": "Sunny Pan",
+   "where_ja": "シロヤ 小倉店",
+   "where_en": "Shiroya Kokura",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/16673/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "darumado",
+   "cat": "food",
+   "name_ja": "だるま堂",
+   "name_en": "Darumado",
+   "why_ja": "焼うどん発祥とされる店。",
+   "why_en": "Credited with inventing yaki-udon.",
+   "order_ja": "焼うどん",
+   "order_en": "Yaki-udon",
+   "hours_ja": "12:00〜18:00の掲載（不定休あり）",
+   "hours_en": "Listed 12:00–18:00 (irregular closures)",
+   "closed_ja": "木曜の掲載",
+   "closed_en": "Listed as Thursdays",
+   "station_ja": "魚町（鳥町食道街）、小倉駅から徒歩約8分",
+   "station_en": "Uomachi (Torimachi alley), about 8 min from Kokura Station",
+   "src": [
+    "https://tabelog.com/matome/29012/",
+    "https://tabelog.com/en/fukuoka/A4004/A400401/40001172/",
+    "https://www.walkerplus.com/article/118480/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "usami-shop",
+   "cat": "market",
+   "name_ja": "宇佐美商店",
+   "name_en": "Usami Shoten",
+   "why_ja": "旦過市場で親子3代60年以上続くぬか炊きの店。",
+   "why_en": "Three generations of nukadaki in Tanga Market.",
+   "order_ja": "イワシのぬか炊き",
+   "order_en": "Sardine nukadaki",
+   "station_ja": "北九州モノレール「旦過」駅",
+   "station_en": "Tanga monorail station",
+   "src": [
+    "https://www.walkerplus.com/article/133640"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "shiroya-shop",
+   "cat": "sweets",
+   "name_ja": "シロヤ 小倉店",
+   "name_en": "Shiroya Kokura",
+   "why_ja": "北九州で長く親しまれるサニーパンの店。",
+   "why_en": "The long-loved Sunny Pan bakery.",
+   "order_ja": "サニーパン",
+   "order_en": "Sunny Pan",
+   "hours_ja": "10:00〜18:00（売り切れ次第終了）",
+   "hours_en": "10:00–18:00 (until sold out)",
+   "closed_ja": "不定休",
+   "closed_en": "Irregular",
+   "station_ja": "JR小倉駅から徒歩約2分",
+   "station_en": "About 2 min from JR Kokura",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/16673/",
+    "https://www.gltjp.com/en/directory/item/16673"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  }
+ ],
+ "calendar": [
+  {
+   "id": "gion",
+   "months": [
+    7
+   ],
+   "name_ja": "小倉祇園太鼓",
+   "name_en": "Kokura Gion Daiko",
+   "when_ja": "7月第3金〜日曜（2026年は7月17〜19日）",
+   "when_en": "Third Fri–Sun of July (17–19 July 2026)",
+   "what_ja": "小倉の夏祭り。土曜の「子ども競演会」、最終日の「太鼓総見」。",
+   "what_en": "Kokura's summer drum festival: the children's contest on Saturday and the 'Taiko Soken' on the last day.",
+   "src": [
+    "https://www.pref.fukuoka.lg.jp/press-release/kokuragion-2026.html",
+    "https://tabi-mag.jp/kokura-gion/"
+   ]
+  },
+  {
+   "id": "takeakari",
+   "months": [
+    10,
+    11
+   ],
+   "name_ja": "小倉城竹あかり",
+   "name_en": "Kokura Castle bamboo lanterns",
+   "when_ja": "10月下旬〜11月上旬（2026年は10月23日〜11月3日）",
+   "when_en": "Late Oct–early Nov (23 Oct–3 Nov 2026)",
+   "what_ja": "城の周りを竹灯籠で照らします。観覧料1,000円で当日は小倉城と庭園にも入場可。",
+   "what_en": "Bamboo lanterns around the castle; ¥1,000 includes same-day castle and garden entry.",
+   "src": [
+    "https://activityjapan.com/product/132755?page=2",
+    "https://www.crossroadfukuoka.jp/feature/kokura-castle"
+   ]
+  },
+  {
+   "id": "ichibankan",
+   "months": [
+    11,
+    12
+   ],
+   "name_ja": "旦過市場いちばん館",
+   "name_en": "Tanga Market Ichibankan",
+   "when_ja": "2026年11月24日開業",
+   "when_en": "Opened 24 Nov 2026",
+   "what_ja": "再整備した旦過市場の新施設。",
+   "what_en": "The new building of the redeveloped market.",
+   "src": [
+    "https://www.city.kitakyushu.lg.jp/contents/p272_00001.html",
+    "https://www.cna.com.tw/business/chinese/452481"
+   ]
+  },
+  {
+   "id": "sakura",
+   "months": [
+    3,
+    4
+   ],
+   "name_ja": "小倉城の桜",
+   "name_en": "Kokura Castle cherry blossoms",
+   "when_ja": "3月下旬〜4月上旬",
+   "when_en": "Late March–early April",
+   "what_ja": "天守の周りの桜。",
+   "what_en": "Cherry trees around the keep.",
+   "src": [
+    "https://weathernews.jp/s/sakura/spot/8203/"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "market",
+   "text_ja": "「旦過市場いちばん館」は2026年11月24日開業。新施設の各店の営業開始は店ごとに異なるため、目当ての店は事前に確認します。",
+   "text_en": "Tanga Market Ichibankan opened on 24 Nov 2026, but individual shops opened on different dates; check a specific shop ahead.",
+   "src": [
+    "https://www.city.kitakyushu.lg.jp/contents/p272_00001.html",
+    "https://www.cna.com.tw/business/chinese/452481"
+   ]
+  },
+  {
+   "id": "daruma",
+   "text_ja": "「だるま堂」は不定休があり、営業時間の掲載も一定しません。",
+   "text_en": "Darumado closes irregularly and listed hours vary.",
+   "src": [
+    "https://tabelog.com/matome/29012/",
+    "https://tabelog.com/en/fukuoka/A4004/A400401/40001172/"
+   ]
+  },
+  {
+   "id": "shiroya",
+   "text_ja": "「シロヤ」はクレジットカード不可（PayPayは可）で、売り切れ次第終了（営業は10:00〜18:00）。",
+   "text_en": "Shiroya takes no credit cards (PayPay only) and closes when sold out.",
+   "src": [
+    "https://www.gltjp.com/en/directory/item/16673"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "駅から城まで食べ歩き",
+   "title_en": "Station to castle on foot",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "小倉駅前のシロヤでサニーパン",
+     "x_en": "Sunny Pan at Shiroya by the station"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "魚町銀天街を南へ、旦過市場の宇佐美商店でぬか炊き",
+     "x_en": "South through Uomachi Gintengai to Usami Shoten for nukadaki"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "鳥町食道街のだるま堂で焼うどん",
+     "x_en": "Yaki-udon at Darumado"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "小倉城と庭園",
+     "x_en": "Kokura Castle and garden"
+    }
+   ],
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/16673/",
+    "https://www.walkerplus.com/article/133640",
+    "https://www.walkerplus.com/article/118480/",
+    "https://www.crossroadfukuoka.jp/feature/kokura-castle"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "小倉と門司港",
+   "title_en": "Kokura and Mojiko",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "旦過市場",
+     "x_en": "Tanga Market"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "小倉城",
+     "x_en": "Kokura Castle"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "JR鹿児島本線で門司港へ（約12分）",
+     "x_en": "JR Kagoshima Line to Mojiko (about 12 min)"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "関門トンネル人道を歩いて下関へ",
+     "x_en": "Walk the Kanmon tunnel to Shimonoseki"
+    }
+   ],
+   "src": [
+    "https://www.city.kitakyushu.lg.jp/contents/p272_00001.html",
+    "https://www.crossroadfukuoka.jp/feature/kokura-castle",
+    "https://rurubu.jp/andmore/spot/80037643"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日：アーケードと天守",
+   "title_en": "Rainy day: arcades and the keep",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "魚町銀天街のアーケード",
+     "x_en": "Uomachi Gintengai arcade"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "旦過市場いちばん館",
+     "x_en": "Tanga Market Ichibankan"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "小倉城の天守の展示",
+     "x_en": "Exhibits inside the keep"
+    }
+   ],
+   "src": [
+    "https://www.city.kitakyushu.lg.jp/contents/p272_00001.html",
+    "https://www.crossroadfukuoka.jp/feature/kokura-castle"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-castle",
+   "name_ja": "小倉城の天守",
+   "name_en": "Kokura Castle keep",
+   "text_ja": "小倉城の天守。",
+   "text_en": "The castle keep.",
+   "best_ja": "10〜11月の竹あかり",
+   "best_en": "Bamboo lanterns, Oct–Nov",
+   "src": [
+    "https://www.crossroadfukuoka.jp/feature/kokura-castle",
+    "https://activityjapan.com/product/132755?page=2"
+   ]
+  },
+  {
+   "id": "v-tanga",
+   "name_ja": "旦過市場の通り",
+   "name_en": "Tanga Market lanes",
+   "text_ja": "「北九州の台所」の店先。",
+   "text_en": "Stalls of 'Kitakyushu's kitchen'.",
+   "best_ja": "午前",
+   "best_en": "Morning",
+   "src": [
+    "https://www.crossroadfukuoka.jp/spot/10773"
+   ]
+  },
+  {
+   "id": "v-sakura",
+   "name_ja": "桜と天守",
+   "name_en": "Blossoms and keep",
+   "text_ja": "天守の周りの桜。",
+   "text_en": "Cherry trees around the keep.",
+   "best_ja": "3月下旬〜4月上旬",
+   "best_en": "Late Mar–early Apr",
+   "src": [
+    "https://weathernews.jp/s/sakura/spot/8203/"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "st-uomachi",
+   "name_ja": "魚町銀天街〜鳥町食道街",
+   "name_en": "Uomachi Gintengai to Torimachi",
+   "text_ja": "小倉駅の南に続くアーケードと路地の飲食店街。",
+   "text_en": "The arcade and food alleys south of the station.",
+   "src": [
+    "https://tabelog.com/matome/29012/"
+   ]
+  }
+ ],
+ "baths": [],
+ "more_hour": [
+  {
+   "id": "mh-seicho",
+   "text_ja": "小倉城の隣の松本清張記念館。",
+   "text_en": "The Matsumoto Seicho Memorial Museum beside the castle.",
+   "src": [
+    "https://www.crossroadfukuoka.jp/feature/kokura-castle"
+   ]
+  },
+  {
+   "id": "mh-garden",
+   "text_ja": "小倉城庭園（天守との共通券560円の掲載）。",
+   "text_en": "Kokura Castle Garden (combined ticket listed at ¥560).",
+   "src": [
+    "https://www.trvlogue.com/ja/kokura-castle-kitakyushu-guide"
+   ]
+  },
+  {
+   "id": "mh-ichiban",
+   "text_ja": "2026年11月開業の旦過市場いちばん館。",
+   "text_en": "Tanga Market Ichibankan, opened Nov 2026.",
+   "src": [
+    "https://www.city.kitakyushu.lg.jp/contents/p272_00001.html",
+    "https://www.haveagood-holiday.com/en/articles/tanga-market-ichibankan-opening-kitakyushu"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-bus",
+   "text_ja": "小倉城へは西鉄バス「小倉城松本清張記念館」が最寄り。",
+   "text_en": "The nearest bus stop for the castle is Nishitetsu 'Kokura-jo Matsumoto Seicho Kinenkan'.",
+   "src": [
+    "https://www.crossroadfukuoka.jp/feature/kokura-castle"
+   ]
+  },
+  {
+   "id": "acc-mono",
+   "text_ja": "北九州モノレールで小倉駅から「旦過」駅へ1駅。",
+   "text_en": "Kitakyushu Monorail: one stop from Kokura to Tanga.",
+   "src": [
+    "https://www.haveagood-holiday.com/en/articles/tanga-market-ichibankan-opening-kitakyushu"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

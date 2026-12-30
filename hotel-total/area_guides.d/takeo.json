@@ -1,0 +1,144 @@
+{
+ "tagline_ja": "辰野金吾が設計した朱の楼門と1876年からの元湯。樹齢3000年とされる大楠、御船山楽園の紅葉と夜のライトアップ",
+ "tagline_en": "Tatsuno Kingo's vermilion gate and a bathhouse from 1876; a camphor tree said to be 3,000 years old, and autumn colour and night lighting at Mifuneyama Rakuen",
+ "intro_ja": "武雄温泉は佐賀県西部、温泉町です。東京駅を設計した辰野金吾による朱塗りの楼門（1915年）をくぐると、1876年に建てられた元湯。武雄神社の裏には推定樹齢3000年の大楠、御船山楽園は春のつつじと秋の紅葉。西九州新幹線と特急リレーかもめの乗り換え駅で、博多から約1時間です。",
+ "intro_en": "Takeo Onsen in western Saga is a spa town. Through the vermilion gate (1915) by Tatsuno Kingo — architect of Tokyo Station — stands the Motoyu bathhouse built in 1876. Behind Takeo Shrine is a camphor tree estimated at 3,000 years old, and Mifuneyama Rakuen has spring azaleas and autumn leaves. It's the change between the Nishi-Kyushu Shinkansen and the Relay Kamome, about an hour from Hakata.",
+ "known_for": [
+  "onsen",
+  "heritage",
+  "gardens"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "slow",
+  "night": "quiet",
+  "best_time_ja": "御船山楽園のつつじの春、紅葉まつりの11月上旬〜12月上旬",
+  "best_time_en": "Azaleas at Mifuneyama in spring; the autumn festival from early November to early December"
+ },
+ "stay_if_ja": [
+  "朝6:30から元湯に入りたい",
+  "御船山楽園の夜のライトアップを見たい"
+ ],
+ "stay_if_en": [
+  "Bathing at Motoyu from 6:30 a.m.",
+  "Seeing Mifuneyama Rakuen lit up at night"
+ ],
+ "skip_if_ja": [
+  "大きな歓楽街の温泉を求めている：町は静か"
+ ],
+ "skip_if_en": [
+  "Wanting a big nightlife spa — the town is quiet"
+ ],
+ "highlights": [
+  {
+   "id": "romon",
+   "name_ja": "武雄温泉楼門・元湯",
+   "name_en": "Takeo Onsen gate & Motoyu",
+   "type": "onsen",
+   "desc_ja": "辰野金吾の設計で1915年に建った釘を使わない楼門と、奥の武雄温泉新館は国の重要文化財。元湯は1876年の建物で、今も入れる共同湯です。",
+   "desc_en": "The nail-less gate designed by Tatsuno Kingo in 1915 and the Takeo Onsen Shinkan behind it are Important Cultural Properties. Motoyu, built in 1876, is still a working public bath.",
+   "mins": 60,
+   "cost_ja": "元湯 大人500円・小人250円",
+   "cost_en": "Motoyu ¥500 adults, ¥250 children",
+   "fee": 500,
+   "when_ja": "元湯 6:30〜23:00（閉館23:45）",
+   "when_en": "Motoyu 6:30–23:00 (closes 23:45)",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Takeo Onsen Romon",
+   "wikipedia_en": "Takeo Onsen",
+   "lat": 33.1935,
+   "lon": 130.0165
+  },
+  {
+   "id": "library",
+   "name_ja": "武雄市図書館",
+   "name_en": "Takeo City Library",
+   "type": "culture",
+   "desc_ja": "2013年にカフェを併設して新しくなった市立図書館。吹き抜けの壁一面の本棚。",
+   "desc_en": "The city library, reopened in 2013 with a cafe, its shelves rising the full height of the hall.",
+   "mins": 40,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "開館時間は公式で確かめます",
+   "when_en": "Check opening hours",
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "rain_ok"
+   ],
+   "commons_query": "Takeo City Library",
+   "wikipedia_en": "Takeo, Saga",
+   "lat": 33.1891,
+   "lon": 130.0237
+  },
+  {
+   "id": "mifuneyama",
+   "name_ja": "御船山楽園",
+   "name_en": "Mifuneyama Rakuen",
+   "type": "garden",
+   "desc_ja": "御船山の崖を背にした大庭園。春はつつじ約20万本と樹齢約170年の大藤、秋は紅葉まつりで夜のライトアップ。",
+   "desc_en": "A vast garden below the cliffs of Mt Mifune: around 200,000 azaleas and a 170-year-old wisteria in spring, autumn colours lit up at night during the festival.",
+   "mins": 90,
+   "cost_ja": "平常期500円、春の花まつり700円、紅葉期は昼か夜600円・通し900円（2026年）",
+   "cost_en": "¥500 normally, ¥700 in the spring flower season, ¥600 day or night / ¥900 both in autumn (2026)",
+   "fee": 500,
+   "when_ja": "紅葉まつりは11月6日〜12月6日（2026年、昼8:00〜17:30、夜17:30〜22:00）",
+   "when_en": "Autumn festival 6 November–6 December (2026; day 8:00–17:30, night 17:30–22:00)",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Mifuneyama Rakuen",
+   "wikipedia_en": "Mifuneyama Rakuen",
+   "lat": 33.1814,
+   "lon": 130.0173
+  }
+ ],
+ "half_day": [
+  0,
+  2,
+  1
+ ],
+ "budget": {
+  "lunch": [
+   900,
+   2000
+  ],
+  "dinner": [
+   2000,
+   5000
+  ],
+  "drink": [
+   500,
+   800
+  ],
+  "cafe": [
+   500,
+   900
+  ]
+ },
+ "local_take_ja": "元湯は6:30から入浴できます。昼食は北方町の井手ちゃんぽん本店（野菜を多く盛るちゃんぽん）。秋は御船山楽園の夜の部が加わります。",
+ "local_take_en": "Motoyu opens at 6:30. Ide Champon's main shop in Kitagata, known for vegetable-heaped bowls, is a lunch option; in autumn Mifuneyama Rakuen adds a night session.",
+ "good_to_know_ja": [
+  "元湯・鷺乃湯は6:30〜23:00、蓬莱湯は20:30まで",
+  "楼門2階の干支のレリーフは9:00〜10:00に見学（火曜休み）"
+ ],
+ "good_to_know_en": [
+  "Motoyu and Saginoyu 6:30–23:00; Horaiyu until 20:30",
+  "The zodiac reliefs upstairs in the gate can be seen 9:00–10:00 (closed Tuesdays)"
+ ],
+ "sources": [
+  "https://www.ana.co.jp/ja/in/japan-travel-planner/saga/0000018.html",
+  "https://www.ana.co.jp/ja/gb/japan-travel-planner/travel-to-japanese-architecture/detail9/",
+  "https://www.mapple.net/region/a0702070000_g05050000_s-situation=rain/spot/",
+  "https://www.gltjp.com/ja/directory/item/12999/",
+  "https://watabi.org/articles/mifuneyama-rakuen-guide",
+  "https://www.walkerplus.com/spot/ar1041s225463/"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

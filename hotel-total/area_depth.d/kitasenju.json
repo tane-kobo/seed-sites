@@ -1,0 +1,825 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "JR常磐線・日比谷線・千代田線・東武スカイツリーライン・つくばエクスプレスの北千住駅。浅草へTXで約6分、上野へ日比谷線で約10分、日暮里へ常磐線で約8分。",
+  "千住宿は日本橋から最初の宿場で、日光・奥州・水戸街道の分かれ目。幕末には約1万人が住んだとされる。駅の西に宿場町通り。",
+  "名物は明治10年創業の大はしの煮込み、昭和23年創業の槍かけだんご。足立区の銭湯タカラ湯は「キングオブ縁側」と呼ばれる。"
+ ],
+ "town_en": [
+  "Kita-Senju Station: JR Joban, Hibiya, Chiyoda, Tobu Skytree Line and Tsukuba Express. Asakusa about 6 min by TX, Ueno about 10 on the Hibiya Line, Nippori about 8 on the Joban Line.",
+  "Senju-juku was the first post town from Nihonbashi, where the Nikko, Oshu and Mito roads split; about 10,000 people are said to have lived here by the 1860s. Shukuba-machi Street lies west of the station.",
+  "Local institutions: Ohashi's stew (since 1877) and Yarikake dango (since 1948). The Takarayu bathhouse is nicknamed the 'King of Verandas'."
+ ],
+ "sight_notes": {
+  "shukuba": {
+   "tip_ja": "通りの街灯一本ごとに、千住宿を通った大名の名前と家紋、説明書き。",
+   "tip_en": "Each lamp post names a daimyo who passed through, with crest and note.",
+   "miss_ja": "横山家住宅は紙問屋の建物。棟続きだった土蔵は移築され「千住宿歴史プチテラス」（棟札から1830年築）。旧地の間口が狭く奥に長い短冊形の地割りも残る。",
+   "miss_en": "The Yokoyama house was a paper merchant's; its storehouse was moved to become the Senju-juku History Petit Terrace (dated 1830 by its ridge tag). Narrow, deep plots — taxed by frontage — survive along the road.",
+   "src": [
+    "https://news.mynavi.jp/article/20180111-kitasenju/",
+    "https://san-tatsu.jp/articles/440622/"
+   ]
+  },
+  "nishiarai": {
+   "tip_ja": "東武大師線は西新井〜大師前の1駅（1.0km、約2分）。大師前駅から山門まで徒歩約5分の参道。",
+   "tip_en": "The Tobu Daishi Line is a single 1.0 km stop, Nishiarai to Daishimae (about 2 min); the approach to the gate is about 5 min.",
+   "miss_ja": "山門前で、元禄2年（1689年）創業の清水屋と文化2年（1805年）創業の中田屋が向かい合って草だんごを売る。",
+   "miss_en": "Facing each other at the gate, Shimizuya (1689) and Nakataya (1805) both sell kusa-dango.",
+   "src": [
+    "https://www.sakigake.jp/news/article/20251215EN0001/",
+    "https://tabi-mag.jp/tk1011/",
+    "https://san-tatsu.jp/articles/202329/"
+   ]
+  },
+  "takarayu": {
+   "tip_ja": "大人550円、15:00〜22:45。庭は男湯側から出る造りで、毎週水曜は男女が入れ替わり女性も縁側に出られる。",
+   "tip_en": "¥550, 15:00–22:45. The garden opens off the men's side, but every Wednesday the baths swap so women can use the veranda.",
+   "miss_ja": "錦鯉の池のある日本庭園。駅から離れた千住元町にある。",
+   "miss_en": "A Japanese garden with a koi pond, in Senju-Motomachi away from the station.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/18048/",
+    "https://www.enjoytokyo.jp/article/109986/",
+    "https://rurubu.jp/andmore/spot/80133520"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "ohashi",
+   "band": "walk",
+   "name_ja": "大はし",
+   "name_en": "Ohashi",
+   "kind_label_ja": "明治10年創業の煮込み",
+   "kind_label_en": "Stew since 1877",
+   "lat": 35.751,
+   "lon": 139.8025,
+   "min": 4,
+   "what_ja": "東京の煮込みの名店として知られる老舗居酒屋。",
+   "what_en": "A historic izakaya known for its beef stew.",
+   "do_ja": [
+    "牛煮込み"
+   ],
+   "do_en": [
+    "Beef stew"
+   ],
+   "route_ja": "北千住駅西口から徒歩3〜5分（千住3-46）",
+   "route_en": "3–5 min from Kita-Senju West Exit (Senju 3-46)",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "平日16:30〜22:30",
+   "last_en": "Weekdays 16:30–22:30",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年（土日祝休み）",
+   "season_en": "Year-round (closed weekends/holidays)",
+   "src": [
+    "https://retty.me/restaurant/100000017389/",
+    "https://www.travelbook.co.jp/t-253/topic-21554/?p=3"
+   ]
+  },
+  {
+   "id": "yokoyama",
+   "band": "walk",
+   "name_ja": "横山家住宅と千住宿歴史プチテラス",
+   "name_en": "Yokoyama House and Senju-juku History Petit Terrace",
+   "kind_label_ja": "宿場の紙問屋",
+   "kind_label_en": "Post-town paper merchant",
+   "lat": 35.7535,
+   "lon": 139.8027,
+   "min": 8,
+   "what_ja": "旧日光街道沿いの紙問屋の建物と、移築した1830年築の土蔵。",
+   "what_en": "A paper merchant's house on the old Nikko road and its relocated 1830 storehouse.",
+   "do_ja": [
+    "街道の町割り"
+   ],
+   "do_en": [
+    "The old plot layout"
+   ],
+   "route_ja": "北千住駅西口から宿場町通りを北へ徒歩",
+   "route_en": "Walk north along Shukuba-machi Street from the West Exit",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://news.mynavi.jp/article/20180111-kitasenju/",
+    "https://san-tatsu.jp/articles/440622/"
+   ]
+  },
+  {
+   "id": "kadoya",
+   "band": "walk",
+   "name_ja": "槍かけだんご かどや",
+   "name_en": "Yarikake Dango Kadoya",
+   "kind_label_ja": "昭和23年創業の団子",
+   "kind_label_en": "Dango since 1948",
+   "lat": 35.7468,
+   "lon": 139.802,
+   "min": 8,
+   "what_ja": "水戸黄門一行が槍を立てかけた「槍かけの松」にちなむ店名。夕方には売り切れることがある。",
+   "what_en": "Named after the 'spear-leaning pine' where Mito Komon's party is said to have rested their spears. Often sold out by evening.",
+   "do_ja": [
+    "醤油・あんの団子"
+   ],
+   "do_en": [
+    "Soy-glazed and bean-paste dango"
+   ],
+   "route_ja": "北千住駅から徒歩8〜10分",
+   "route_en": "8–10 min on foot from Kita-Senju",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.tv-tokyo.co.jp/adomachi/backnumber/20040529/32025.html",
+    "https://www.ekiten.jp/shop_46264/review/"
+   ]
+  },
+  {
+   "id": "basho",
+   "band": "walk",
+   "name_ja": "千住宿 奥の細道プチテラス",
+   "name_en": "Senju-juku Oku no Hosomichi Petit Terrace",
+   "kind_label_ja": "芭蕉の旅立ちの地",
+   "kind_label_en": "Where Basho set out",
+   "lat": 35.7445,
+   "lon": 139.799,
+   "min": 15,
+   "what_ja": "松尾芭蕉の像。足元の敷石は、やっちゃ場（青物市場）のせり台に敷かれていたものとされる。",
+   "what_en": "A statue of Basho; the paving is said to come from the vegetable market's auction stand.",
+   "do_ja": [
+    "芭蕉像"
+   ],
+   "do_en": [
+    "Basho statue"
+   ],
+   "route_ja": "北千住駅から南へ徒歩約15分",
+   "route_en": "About 15 min south on foot",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://news.mynavi.jp/article/20180111-kitasenju/"
+   ],
+   "yen": 0
+  },
+  {
+   "id": "takarayu-n",
+   "band": "walk",
+   "name_ja": "タカラ湯",
+   "name_en": "Takarayu",
+   "kind_label_ja": "キングオブ縁側の銭湯",
+   "kind_label_en": "The 'King of Verandas'",
+   "lat": 35.7575,
+   "lon": 139.7975,
+   "min": 20,
+   "what_ja": "日本庭園と錦鯉の池を縁側から眺める銭湯。",
+   "what_en": "A bathhouse whose veranda looks onto a koi garden.",
+   "do_ja": [
+    "縁側",
+    "水曜の男女入れ替え"
+   ],
+   "do_en": [
+    "The veranda",
+    "Wednesday swap"
+   ],
+   "route_ja": "北千住駅から北西へ徒歩（千住元町27-1）",
+   "route_en": "On foot north-west of Kita-Senju (Senju-Motomachi 27-1)",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "15:00〜22:45",
+   "last_en": "15:00–22:45",
+   "cost_ja": "大人550円",
+   "cost_en": "¥550",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/18048/",
+    "https://www.enjoytokyo.jp/article/109986/"
+   ],
+   "yen": 550
+  },
+  {
+   "id": "nishiarai-n",
+   "band": "30",
+   "name_ja": "西新井大師と草だんご",
+   "name_en": "Nishiarai Daishi and kusa-dango",
+   "kind_label_ja": "参道の草だんご",
+   "kind_label_en": "Dango on the approach",
+   "lat": 35.7807,
+   "lon": 139.7927,
+   "min": 15,
+   "what_ja": "山門前で清水屋（1689年）と中田屋（1805年）が向かい合う。",
+   "what_en": "Shimizuya (1689) and Nakataya (1805) face off at the gate.",
+   "do_ja": [
+    "草だんご",
+    "本堂"
+   ],
+   "do_en": [
+    "Kusa-dango",
+    "Main hall"
+   ],
+   "route_ja": "東武スカイツリーラインで西新井、大師線に乗り換え大師前（1駅、約2分）、徒歩約5分",
+   "route_en": "Tobu Skytree Line to Nishiarai, Daishi Line one stop (about 2 min) to Daishimae, then 5 min on foot",
+   "freq_ja": "大師線は日中10分おき前後（時刻表で確かめます）",
+   "freq_en": "Daishi Line roughly every 10 min (check the timetable)",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.sakigake.jp/news/article/20251215EN0001/",
+    "https://tabi-mag.jp/tk1011/",
+    "https://san-tatsu.jp/articles/202329/"
+   ],
+   "yen": 0
+  },
+  {
+   "id": "asakusa-kit",
+   "band": "30",
+   "name_ja": "浅草",
+   "name_en": "Asakusa",
+   "kind_label_ja": "浅草寺",
+   "kind_label_en": "Sensoji",
+   "lat": 35.7148,
+   "lon": 139.7967,
+   "min": 6,
+   "what_ja": "詳しくは浅草のページへ。",
+   "what_en": "See the Asakusa page.",
+   "do_ja": [
+    "浅草寺"
+   ],
+   "do_en": [
+    "Sensoji"
+   ],
+   "route_ja": "つくばエクスプレスで北千住駅から浅草駅",
+   "route_en": "Tsukuba Express from Kita-Senju to Asakusa",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://wwwtb.mlit.go.jp/kanto/kankou/kankou/edokaidoportal/feature/vol_01/index.html"
+   ],
+   "area": "asakusa"
+  },
+  {
+   "id": "ueno-kit",
+   "band": "30",
+   "name_ja": "上野",
+   "name_en": "Ueno",
+   "kind_label_ja": "博物館と公園",
+   "kind_label_en": "Museums and park",
+   "lat": 35.7138,
+   "lon": 139.7773,
+   "min": 10,
+   "what_ja": "詳しくは上野のページへ。",
+   "what_en": "See the Ueno page.",
+   "do_ja": [
+    "博物館と公園"
+   ],
+   "do_en": [
+    "Museums and park"
+   ],
+   "route_ja": "日比谷線で北千住駅から上野駅",
+   "route_en": "Hibiya Line from Kita-Senju to Ueno",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://wwwtb.mlit.go.jp/kanto/kankou/kankou/edokaidoportal/feature/vol_01/index.html"
+   ],
+   "area": "ueno"
+  },
+  {
+   "id": "yanaka-kit",
+   "band": "30",
+   "name_ja": "谷中（日暮里）",
+   "name_en": "Yanaka (Nippori)",
+   "kind_label_ja": "谷中銀座",
+   "kind_label_en": "Yanaka Ginza",
+   "lat": 35.7275,
+   "lon": 139.766,
+   "min": 8,
+   "what_ja": "詳しくは谷中（日暮里）のページへ。",
+   "what_en": "See the Yanaka (Nippori) page.",
+   "do_ja": [
+    "谷中銀座"
+   ],
+   "do_en": [
+    "Yanaka Ginza"
+   ],
+   "route_ja": "JR常磐線で北千住駅から日暮里駅",
+   "route_en": "JR Joban Line from Kita-Senju to Nippori",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://wwwtb.mlit.go.jp/kanto/kankou/kankou/edokaidoportal/feature/vol_01/index.html"
+   ],
+   "area": "yanaka"
+  },
+  {
+   "id": "oshiage-kit",
+   "band": "30",
+   "name_ja": "押上",
+   "name_en": "Oshiage",
+   "kind_label_ja": "東京スカイツリー",
+   "kind_label_en": "Tokyo Skytree",
+   "lat": 35.7101,
+   "lon": 139.8107,
+   "min": 11,
+   "what_ja": "詳しくは押上のページへ。",
+   "what_en": "See the Oshiage page.",
+   "do_ja": [
+    "東京スカイツリー"
+   ],
+   "do_en": [
+    "Tokyo Skytree"
+   ],
+   "route_ja": "東武スカイツリーラインで北千住駅から押上駅",
+   "route_en": "Tobu Skytree Line from Kita-Senju to Oshiage",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://wwwtb.mlit.go.jp/kanto/kankou/kankou/edokaidoportal/feature/vol_01/index.html"
+   ],
+   "area": "oshiage"
+  }
+ ],
+ "food": [
+  {
+   "id": "nikomi",
+   "name_ja": "牛煮込み",
+   "name_en": "Beef stew (nikomi)",
+   "what_ja": "明治10年創業の大はしの煮込み。",
+   "what_en": "The stew at Ohashi, open since 1877.",
+   "order_ja": "牛煮込み、肉豆腐",
+   "order_en": "Beef stew, niku-dofu",
+   "where_ja": "大はし",
+   "where_en": "Ohashi",
+   "season_ja": "通年（平日夜）",
+   "season_en": "Year-round, weekday evenings",
+   "src": [
+    "https://retty.me/restaurant/100000017389/",
+    "https://www.travelbook.co.jp/t-253/topic-21554/?p=3"
+   ]
+  },
+  {
+   "id": "dango",
+   "name_ja": "槍かけだんご",
+   "name_en": "Yarikake dango",
+   "what_ja": "昭和23年創業のかどやの団子。",
+   "what_en": "Dango from Kadoya, founded 1948.",
+   "order_ja": "団子",
+   "order_en": "Dango",
+   "where_ja": "槍かけだんご かどや",
+   "where_en": "Kadoya",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.tv-tokyo.co.jp/adomachi/backnumber/20040529/32025.html"
+   ]
+  },
+  {
+   "id": "kusadango",
+   "name_ja": "草だんご",
+   "name_en": "Kusa-dango",
+   "what_ja": "西新井大師の参道の名物。よもぎの団子にあんをのせる。",
+   "what_en": "The Nishiarai Daishi speciality: mugwort dumplings topped with bean paste.",
+   "order_ja": "草だんご",
+   "order_en": "Kusa-dango",
+   "where_ja": "清水屋・中田屋",
+   "where_en": "Shimizuya, Nakataya",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.sakigake.jp/news/article/20251215EN0001/",
+    "https://tabi-mag.jp/tk1011/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "ohashi-s",
+   "type": "shop",
+   "cat": "izakaya",
+   "name_ja": "大はし",
+   "name_en": "Ohashi",
+   "why_ja": "明治10年（1877年）創業の老舗居酒屋。",
+   "why_en": "An izakaya founded in 1877.",
+   "order_ja": "牛煮込み",
+   "order_en": "Beef stew",
+   "hours_ja": "16:30〜22:30",
+   "hours_en": "16:30–22:30",
+   "closed_ja": "土曜・日曜・祝日",
+   "closed_en": "Sat, Sun, holidays",
+   "station_ja": "北千住駅から徒歩3〜5分（千住3-46）",
+   "station_en": "3–5 min from Kita-Senju (Senju 3-46)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://retty.me/restaurant/100000017389/",
+    "https://www.travelbook.co.jp/t-253/topic-21554/?p=3"
+   ]
+  },
+  {
+   "id": "kadoya-s",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "槍かけだんご かどや",
+   "name_en": "Yarikake Dango Kadoya",
+   "why_ja": "昭和23年（1948年）創業の団子店。",
+   "why_en": "A dango shop founded in 1948.",
+   "order_ja": "団子",
+   "order_en": "Dango",
+   "station_ja": "北千住駅から徒歩8〜10分",
+   "station_en": "8–10 min from Kita-Senju",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.tv-tokyo.co.jp/adomachi/backnumber/20040529/32025.html",
+    "https://www.ekiten.jp/shop_46264/review/"
+   ]
+  },
+  {
+   "id": "shimizuya",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "清水屋（西新井大師）",
+   "name_en": "Shimizuya",
+   "why_ja": "元禄2年（1689年）から山門前で営む草だんごの店。",
+   "why_en": "Selling kusa-dango at the gate since 1689.",
+   "order_ja": "草だんご",
+   "order_en": "Kusa-dango",
+   "station_ja": "東武大師線大師前駅から徒歩約5分",
+   "station_en": "About 5 min from Daishimae (Tobu Daishi Line)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.sakigake.jp/news/article/20251215EN0001/",
+    "https://tabi-mag.jp/tk1011/"
+   ]
+  },
+  {
+   "id": "nakataya",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "中田屋（西新井大師）",
+   "name_en": "Nakataya",
+   "why_ja": "文化2年（1805年）創業、無着色の草だんご。",
+   "why_en": "Since 1805; kusa-dango with no added colouring.",
+   "order_ja": "草だんご",
+   "order_en": "Kusa-dango",
+   "station_ja": "山門の目の前",
+   "station_en": "Right at the gate",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.sakigake.jp/news/article/20251215EN0001/",
+    "https://tabi-mag.jp/tk1011/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "hanabi",
+   "months": [
+    5
+   ],
+   "name_ja": "足立の花火",
+   "name_en": "Adachi Fireworks",
+   "when_ja": "5月末の土曜（2026年は5月30日、19:20〜20:20）",
+   "when_en": "Last Saturday of May (30 May 2026, 19:20–20:20)",
+   "what_ja": "荒川河川敷で約1万3,000発。都内で最も早い大規模花火。荒天は中止、順延なし。",
+   "what_en": "About 13,000 shells over the Arakawa — Tokyo's earliest big display. Cancelled in bad weather, no rain date.",
+   "src": [
+    "https://hanabi.walkerplus.com/detail/ar0313e00857/data.html",
+    "https://sp.jorudan.co.jp/hanabi/news/jrd_260525_5.html"
+   ]
+  },
+  {
+   "id": "takara-wed",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "name_ja": "タカラ湯の男女入れ替え",
+   "name_en": "Takarayu bath swap",
+   "when_ja": "毎週水曜",
+   "when_en": "Every Wednesday",
+   "what_ja": "女性も縁側に出られる日。",
+   "what_en": "Women can use the garden veranda.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/18048/"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "ohashi-days",
+   "text_ja": "大はしは土曜・日曜・祝日休み。平日16:30開店。",
+   "text_en": "Ohashi is closed Saturdays, Sundays and holidays; opens 16:30 on weekdays.",
+   "src": [
+    "https://retty.me/restaurant/100000017389/"
+   ]
+  },
+  {
+   "id": "takara-garden",
+   "text_ja": "タカラ湯の庭は男湯側から出る造り。女性が縁側に出られるのは水曜。定休は金曜など（掲載で異なる）。",
+   "text_en": "Takarayu's garden opens off the men's side; women get it on Wednesdays. Closing days differ by listing (Fridays etc.).",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/18048/",
+    "https://rurubu.jp/andmore/spot/80133520"
+   ]
+  },
+  {
+   "id": "hanabi-cancel",
+   "text_ja": "「足立の花火」は荒天中止で順延なし（2024年は雷、2025年は強風で中止）。",
+   "text_en": "The Adachi Fireworks has no rain date (cancelled for lightning in 2024 and wind in 2025).",
+   "src": [
+    "https://sp.jorudan.co.jp/hanabi/news/jrd_260525_5.html"
+   ]
+  },
+  {
+   "id": "dango-sold",
+   "text_ja": "「槍かけだんご かどや」は夕方に売り切れることがある。",
+   "text_en": "Yarikake dango can sell out by evening.",
+   "src": [
+    "https://www.ekiten.jp/shop_46264/review/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "千住宿を歩く",
+   "title_en": "Walking Senju-juku",
+   "steps": [
+    {
+     "t": "13:00",
+     "x_ja": "北千住駅西口から宿場町通り、街灯の家紋",
+     "x_en": "From the West Exit along Shukuba-machi Street and its crests"
+    },
+    {
+     "t": "13:45",
+     "x_ja": "旧日光街道の横山家住宅",
+     "x_en": "The Yokoyama house on the old Nikko road"
+    },
+    {
+     "t": "14:30",
+     "x_ja": "槍かけだんご",
+     "x_en": "Yarikake dango"
+    },
+    {
+     "t": "15:30",
+     "x_ja": "タカラ湯の縁側（15時開店）",
+     "x_en": "Takarayu's veranda (opens 15:00)"
+    }
+   ],
+   "src": [
+    "https://news.mynavi.jp/article/20180111-kitasenju/",
+    "https://www.tv-tokyo.co.jp/adomachi/backnumber/20040529/32025.html",
+    "https://www.gltjp.com/ja/directory/item/18048/"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "平日の千住の夜",
+   "title_en": "A weekday Senju evening",
+   "steps": [
+    {
+     "t": "16:30",
+     "x_ja": "大はしの開店に合わせて煮込み",
+     "x_en": "Ohashi's stew at opening"
+    },
+    {
+     "t": "18:00",
+     "x_ja": "宿場町通りの路地の酒場",
+     "x_en": "Bars in the lanes off Shukuba-machi"
+    },
+    {
+     "t": "20:00",
+     "x_ja": "タカラ湯で締め（22:45まで）",
+     "x_en": "Finish at Takarayu (to 22:45)"
+    }
+   ],
+   "src": [
+    "https://retty.me/restaurant/100000017389/",
+    "https://www.gltjp.com/ja/directory/item/18048/"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "西新井大師と千住",
+   "title_en": "Nishiarai Daishi and Senju",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "東武で西新井、大師線で大師前、西新井大師",
+     "x_en": "Tobu to Nishiarai, Daishi Line to Daishimae, the temple"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "清水屋と中田屋の草だんご",
+     "x_en": "Kusa-dango at Shimizuya and Nakataya"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "北千住に戻り宿場町通り",
+     "x_en": "Back to Kita-Senju for Shukuba-machi Street"
+    },
+    {
+     "t": "16:30",
+     "x_ja": "大はし（平日）",
+     "x_en": "Ohashi (weekdays)"
+    }
+   ],
+   "src": [
+    "https://www.sakigake.jp/news/article/20251215EN0001/",
+    "https://news.mynavi.jp/article/20180111-kitasenju/",
+    "https://retty.me/restaurant/100000017389/"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "lamp",
+   "name_ja": "宿場町通りの街灯",
+   "name_en": "Shukuba-machi lamp posts",
+   "text_ja": "一本ごとに「千住宿」を通った大名の家紋と説明書き。",
+   "text_en": "A daimyo crest on every post.",
+   "best_ja": "昼",
+   "best_en": "Daytime",
+   "src": [
+    "https://news.mynavi.jp/article/20180111-kitasenju/"
+   ]
+  },
+  {
+   "id": "engawa",
+   "name_ja": "タカラ湯の縁側",
+   "name_en": "Takarayu's veranda",
+   "text_ja": "風呂上がりに日本庭園と錦鯉の池。",
+   "text_en": "Garden and koi pond after the bath.",
+   "best_ja": "夕方の開店直後",
+   "best_en": "Just after the 15:00 opening",
+   "src": [
+    "https://www.enjoytokyo.jp/article/109986/"
+   ]
+  },
+  {
+   "id": "arakawa",
+   "name_ja": "荒川河川敷の花火",
+   "name_en": "Fireworks over the Arakawa",
+   "text_ja": "1万3,000発の花火。",
+   "text_en": "13,000 shells.",
+   "best_ja": "5月末の夜",
+   "best_en": "Late May evening",
+   "src": [
+    "https://hanabi.walkerplus.com/detail/ar0313e00857/data.html"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "shukuba-st",
+   "name_ja": "宿場町通り",
+   "name_en": "Shukuba-machi Street",
+   "text_ja": "北千住駅西口の北の商店街。旧日光街道と交わる。",
+   "text_en": "The shopping street north of the West Exit, crossing the old Nikko road.",
+   "src": [
+    "https://news.mynavi.jp/article/20180111-kitasenju/",
+    "https://san-tatsu.jp/articles/440622/"
+   ]
+  }
+ ],
+ "baths": [
+  {
+   "id": "takarayu-b",
+   "name_ja": "タカラ湯",
+   "name_en": "Takarayu",
+   "text_ja": "日本庭園の縁側の銭湯。",
+   "text_en": "Bathhouse with a garden veranda.",
+   "cost_ja": "大人550円",
+   "cost_en": "¥550",
+   "hours_ja": "15:00〜22:45",
+   "hours_en": "15:00–22:45",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/18048/",
+    "https://rurubu.jp/andmore/spot/80133520"
+   ],
+   "closed_ja": "金曜など（掲載で異なる）",
+   "closed_en": "Fridays etc. (listings differ)"
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-lamp",
+   "text_ja": "宿場町通りの街灯の家紋を見ながら旧日光街道へ。",
+   "text_en": "Follow the crested lamp posts to the old Nikko road.",
+   "src": [
+    "https://news.mynavi.jp/article/20180111-kitasenju/"
+   ]
+  },
+  {
+   "id": "mh-basho",
+   "text_ja": "南へ歩き「奥の細道プチテラス」の芭蕉像。",
+   "text_en": "Walk south to the Basho statue at the Oku no Hosomichi Petit Terrace.",
+   "src": [
+    "https://news.mynavi.jp/article/20180111-kitasenju/"
+   ]
+  },
+  {
+   "id": "mh-asakusa",
+   "text_ja": "TXで浅草へ約6分。",
+   "text_en": "Tsukuba Express to Asakusa, about 6 min.",
+   "src": [
+    "https://wwwtb.mlit.go.jp/kanto/kankou/kankou/edokaidoportal/feature/vol_01/index.html"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-flat",
+   "text_ja": "北千住の宿場町通りと旧日光街道は平坦。",
+   "text_en": "Shukuba-machi Street and the old Nikko road are flat.",
+   "src": [
+    "https://news.mynavi.jp/article/20180111-kitasenju/"
+   ]
+  },
+  {
+   "id": "acc-takara",
+   "text_ja": "「タカラ湯」は駅から離れた千住元町にあり、徒歩では時間がかかる。",
+   "text_en": "Takarayu is in Senju-Motomachi, a fair walk from the station.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/18048/"
+   ]
+  }
+ ],
+ "media": {
+  "articles": [
+   {
+    "url": "https://news.mynavi.jp/article/20180111-kitasenju/",
+    "title": "北千住の宿場町を歩く",
+    "site": "マイナビニュース",
+    "type": "media",
+    "why": "宿場町通りの街灯と千住宿の歴史。",
+    "checked": "2026-12-30"
+   },
+   {
+    "url": "https://www.enjoytokyo.jp/article/109986/",
+    "title": "日本庭園を望む縁側の銭湯 タカラ湯",
+    "site": "レッツエンジョイ東京",
+    "type": "media",
+    "why": "タカラ湯の縁側と庭の写真つき紹介。",
+    "checked": "2026-12-30"
+   }
+  ]
+ }
+}

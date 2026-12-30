@@ -471,6 +471,280 @@
    "shopping",
    "food-nightlife",
    "hotel-hub"
+  ],
+  "nakameguro": [
+   "food-nightlife",
+   "quiet-night"
+  ],
+  "shimokitazawa": [
+   "shopping",
+   "food-nightlife"
+  ],
+  "kagurazaka": [
+   "food-nightlife",
+   "traditional",
+   "quiet-night"
+  ],
+  "yanaka": [
+   "traditional",
+   "quiet-night",
+   "airport",
+   "budget"
+  ],
+  "jimbocho": [
+   "museums",
+   "quiet-night",
+   "business"
+  ],
+  "ochanomizu": [
+   "traditional",
+   "business"
+  ],
+  "ningyocho": [
+   "food-nightlife",
+   "traditional",
+   "quiet-night",
+   "airport"
+  ],
+  "shin-okubo": [
+   "food-nightlife",
+   "budget"
+  ],
+  "omotesando": [
+   "shopping",
+   "upscale",
+   "museums"
+  ],
+  "nakano": [
+   "shopping",
+   "food-nightlife",
+   "budget"
+  ],
+  "meguro": [
+   "quiet-night",
+   "museums"
+  ],
+  "monzen-nakacho": [
+   "traditional",
+   "food-nightlife",
+   "museums"
+  ],
+  "sugamo": [
+   "traditional",
+   "quiet-night",
+   "zoo-park",
+   "budget"
+  ],
+  "tenma": [
+   "food-nightlife",
+   "shopping",
+   "budget"
+  ],
+  "fukushima-osaka": [
+   "food-nightlife",
+   "quiet-night"
+  ],
+  "nakanoshima": [
+   "museums",
+   "business",
+   "waterfront",
+   "hotel-hub"
+  ],
+  "nippombashi": [
+   "food-nightlife",
+   "shopping",
+   "budget"
+  ],
+  "tanimachi": [
+   "museums",
+   "business",
+   "zoo-park"
+  ],
+  "bentencho": [
+   "theme-park",
+   "waterfront",
+   "budget"
+  ],
+  "tsuruhashi": [
+   "food-nightlife",
+   "budget"
+  ],
+  "fushimi-inari": [
+   "traditional",
+   "quiet-night"
+  ],
+  "fushimi": [
+   "traditional",
+   "quiet-night",
+   "waterfront"
+  ],
+  "kinkakuji": [
+   "traditional",
+   "quiet-night"
+  ],
+  "demachiyanagi": [
+   "traditional",
+   "quiet-night",
+   "nature"
+  ],
+  "ohara": [
+   "traditional",
+   "quiet-night",
+   "nature",
+   "far"
+  ],
+  "kurama": [
+   "traditional",
+   "nature",
+   "far"
+  ],
+  "odori": [
+   "shopping",
+   "food-nightlife",
+   "hotel-hub",
+   "zoo-park"
+  ],
+  "nakajima-koen": [
+   "quiet-night",
+   "zoo-park",
+   "hotel-hub"
+  ],
+  "maruyama": [
+   "quiet-night",
+   "nature",
+   "zoo-park"
+  ],
+  "meieki-fushimi": [
+   "business",
+   "museums",
+   "shopping"
+  ],
+  "meijo": [
+   "traditional",
+   "quiet-night",
+   "business"
+  ],
+  "motomachi-kobe": [
+   "food-nightlife",
+   "shopping",
+   "waterfront"
+  ],
+  "harborland": [
+   "shopping",
+   "waterfront"
+  ],
+  "shin-kobe": [
+   "shinkansen",
+   "nature",
+   "quiet-night"
+  ],
+  "nakasu": [
+   "food-nightlife",
+   "hotel-hub"
+  ],
+  "ohori": [
+   "quiet-night",
+   "zoo-park",
+   "museums"
+  ],
+  "momochi": [
+   "waterfront",
+   "quiet-night"
+  ],
+  "korinbo": [
+   "food-nightlife",
+   "shopping",
+   "traditional"
+  ],
+  "kotodai": [
+   "food-nightlife",
+   "shopping"
+  ],
+  "shuri": [
+   "traditional",
+   "quiet-night"
+  ],
+  "omoromachi": [
+   "shopping",
+   "quiet-night"
+  ],
+  "kuramae": [
+   "quiet-night",
+   "airport",
+   "traditional"
+  ],
+  "kitasenju": [
+   "budget",
+   "hotel-hub",
+   "food-nightlife"
+  ],
+  "gotanda": [
+   "business",
+   "airport",
+   "budget"
+  ],
+  "daikanyama": [
+   "shopping",
+   "quiet-night",
+   "upscale"
+  ],
+  "sangenjaya": [
+   "food-nightlife",
+   "quiet-night"
+  ],
+  "koenji": [
+   "food-nightlife",
+   "budget",
+   "shopping"
+  ],
+  "tsukiji": [
+   "food-nightlife",
+   "traditional",
+   "quiet-night"
+  ],
+  "toyosu": [
+   "waterfront",
+   "museums",
+   "quiet-night"
+  ],
+  "kitashinchi": [
+   "food-nightlife",
+   "upscale",
+   "business"
+  ],
+  "hommachi": [
+   "business",
+   "hotel-hub",
+   "budget"
+  ],
+  "gojo": [
+   "traditional",
+   "hotel-hub",
+   "quiet-night"
+  ],
+  "yamashina": [
+   "budget",
+   "nature",
+   "far"
+  ],
+  "ginkakuji": [
+   "traditional",
+   "quiet-night",
+   "nature"
+  ],
+  "higashichaya": [
+   "traditional",
+   "quiet-night"
+  ],
+  "juso": [
+   "food-nightlife",
+   "budget",
+   "hotel-hub"
+  ],
+  "akabane": [
+   "food-nightlife",
+   "budget",
+   "hotel-hub"
   ]
  },
  "explainers_note": "エリア名に添える1行（何がある所か）。地元の知識で、事実だけ。場所（どの方向に何km）は自動で足す。ないエリアは、街の性格と名所から自動で作る。",
@@ -694,6 +968,234 @@
   "hatchobori": {
    "en": "City centre near Peace Memorial Park and Hiroshima Castle",
    "ja": "平和記念公園と広島城に近い街の中心"
+  },
+  "nakameguro": {
+   "en": "Cafés and restaurants along the cherry-lined Meguro River, one stop from Shibuya",
+   "ja": "桜並木の目黒川沿いにカフェと飲食店。渋谷から1駅"
+  },
+  "shimokitazawa": {
+   "en": "Vintage clothing shops, small theatres and live-music bars, a short Odakyu ride from Shinjuku",
+   "ja": "古着店・小劇場・ライブハウスの街。新宿から小田急ですぐ"
+  },
+  "kagurazaka": {
+   "en": "Stone-paved lanes with old-style restaurants and French bistros near Iidabashi",
+   "ja": "石畳の路地に料亭とフランス料理店。飯田橋の近く"
+  },
+  "yanaka": {
+   "en": "Old-town lanes, temples and the Yanaka Ginza shopping street; Skyliner to Narita stops at Nippori",
+   "ja": "下町の路地と寺、谷中銀座の商店街。日暮里に成田行きのスカイライナーが停まる"
+  },
+  "jimbocho": {
+   "en": "Tokyo's second-hand book quarter, known for curry restaurants, near the Imperial Palace",
+   "ja": "古書店街とカレー店の街。皇居にも近い"
+  },
+  "ochanomizu": {
+   "en": "Kanda Myojin shrine, Yushima Seido and the guitar shops street, next to Akihabara",
+   "ja": "神田明神・湯島聖堂と楽器店の通り。秋葉原の隣"
+  },
+  "ningyocho": {
+   "en": "Old merchant quarter of long-running eateries near Suitengu Shrine; Toei Asakusa Line runs through to Haneda and Narita",
+   "ja": "水天宮に近い、老舗の飲食店が残る町。都営浅草線で羽田・成田へ直通"
+  },
+  "shin-okubo": {
+   "en": "Tokyo's Koreatown of restaurants and K-pop shops, one stop north of Shinjuku",
+   "ja": "韓国料理店とK-POPの店が並ぶコリアンタウン。新宿の1駅北"
+  },
+  "omotesando": {
+   "en": "Tree-lined avenue of flagship stores and cafés between Harajuku and Aoyama",
+   "ja": "原宿と青山を結ぶ並木道。ブランド店とカフェ"
+  },
+  "nakano": {
+   "en": "Nakano Broadway's anime and collectibles shops, on the JR Chuo Line just west of Shinjuku",
+   "ja": "アニメ・コレクター向けの店が集まる中野ブロードウェイ。JR中央線で新宿のすぐ西"
+  },
+  "meguro": {
+   "en": "Residential area on the Yamanote Line with the Teien Art Museum and a nature park",
+   "ja": "山手線沿いの住宅地。庭園美術館と自然教育園"
+  },
+  "monzen-nakacho": {
+   "en": "Temple-and-shrine old town near Kiyosumi Gardens and the Museum of Contemporary Art",
+   "ja": "富岡八幡宮と深川不動の下町。清澄庭園と東京都現代美術館も近い"
+  },
+  "sugamo": {
+   "en": "Old-fashioned Jizo-dori shopping street and Rikugien garden, near Ikebukuro",
+   "ja": "昔ながらの地蔵通り商店街と六義園。池袋の近く"
+  },
+  "tenma": {
+   "en": "Japan's longest shopping arcade and izakaya streets, one stop from Osaka Station",
+   "ja": "日本一長い天神橋筋商店街と居酒屋の街。大阪駅から1駅"
+  },
+  "fukushima-osaka": {
+   "en": "Restaurant neighbourhood one stop west of Osaka Station",
+   "ja": "飲食店の多い街。大阪駅の西隣の駅"
+  },
+  "nakanoshima": {
+   "en": "River island of museums, parks and large hotels between Umeda and Yodoyabashi",
+   "ja": "川に挟まれた美術館・公園・大型ホテルの街。梅田と淀屋橋の間"
+  },
+  "nippombashi": {
+   "en": "Kuromon Market and Den Den Town electronics, next to Namba; Kintetsu trains run direct to Nara",
+   "ja": "黒門市場とでんでんタウン。なんばの隣、近鉄で奈良へ直通"
+  },
+  "tanimachi": {
+   "en": "Business district on the west side of Osaka Castle Park, by the Museum of History",
+   "ja": "大阪城公園の西側のオフィス街。大阪歴史博物館の前"
+  },
+  "bentencho": {
+   "en": "Loop Line stop between central Osaka and the bay: Kaiyukan aquarium and USJ are a short ride",
+   "ja": "大阪の中心と湾岸の間。海遊館とUSJへ電車ですぐ"
+  },
+  "tsuruhashi": {
+   "en": "Yakiniku restaurants and Koreatown market; Kintetsu trains run direct to Nara",
+   "ja": "焼肉と市場のコリアタウン。近鉄で奈良へ直通"
+  },
+  "fushimi-inari": {
+   "en": "Home of the thousand torii gates, one JR stop past Tofuku-ji from Kyoto Station",
+   "ja": "千本鳥居の伏見稲荷大社と東福寺。京都駅からJRですぐ"
+  },
+  "fushimi": {
+   "en": "Sake breweries and canal boats; Keihan trains to Gion and Osaka",
+   "ja": "酒蔵と運河の十石舟。京阪で祇園・大阪へ"
+  },
+  "kinkakuji": {
+   "en": "North-west Kyoto temples: Kinkaku-ji, Ryoan-ji and Kitano Tenmangu",
+   "ja": "金閣寺・龍安寺・北野天満宮のある京都の北西"
+  },
+  "demachiyanagi": {
+   "en": "Shimogamo Shrine's forest and the Kamo River delta; Eizan trains to Kurama start here",
+   "ja": "下鴨神社の糺の森と鴨川デルタ。鞍馬への叡山電車の起点"
+  },
+  "ohara": {
+   "en": "Mountain village of Sanzen-in temple, about an hour north of central Kyoto by bus",
+   "ja": "三千院の山里。京都の中心からバスで約1時間"
+  },
+  "kurama": {
+   "en": "Mountain temple and Kifune Shrine's riverside restaurants, at the end of the Eizan Line",
+   "ja": "鞍馬寺と貴船神社の川床。叡山電車の終点"
+  },
+  "odori": {
+   "en": "Central Sapporo around Odori Park and the TV Tower, site of the Snow Festival",
+   "ja": "大通公園とテレビ塔の周り。さっぽろ雪まつりの会場"
+  },
+  "nakajima-koen": {
+   "en": "Hotels by Nakajima Park, a short walk south of Susukino",
+   "ja": "中島公園の周りのホテル街。すすきのの南"
+  },
+  "maruyama": {
+   "en": "Hokkaido Shrine, Maruyama Zoo and cafés in a quiet residential area",
+   "ja": "北海道神宮・円山動物園とカフェ。閑静な住宅地"
+  },
+  "meieki-fushimi": {
+   "en": "Between Nagoya Station and Sakae, near the Science Museum and Osu shopping streets",
+   "ja": "名古屋駅と栄の間。科学館と大須の商店街に近い"
+  },
+  "meijo": {
+   "en": "Nagoya Castle and the government district, with the Tokugawa Art Museum to the east",
+   "ja": "名古屋城と官庁街。東に徳川美術館"
+  },
+  "motomachi-kobe": {
+   "en": "Nankinmachi Chinatown, the old foreign settlement and Meriken Park harbourfront",
+   "ja": "南京町と旧居留地、メリケンパークの港"
+  },
+  "harborland": {
+   "en": "Harbourside shopping complex and hotels at JR Kobe Station",
+   "ja": "JR神戸駅前の港の商業施設とホテル"
+  },
+  "shin-kobe": {
+   "en": "Bullet-train station below Nunobiki Falls, walking distance to the Kitano foreign residences",
+   "ja": "新幹線の駅。布引の滝と北野異人館街へ歩ける"
+  },
+  "nakasu": {
+   "en": "Riverside yatai food stalls and nightlife between Hakata and Tenjin",
+   "ja": "川沿いの屋台と歓楽街。博多と天神の間"
+  },
+  "ohori": {
+   "en": "Lakeside park and Fukuoka Castle ruins, a few minutes west of Tenjin by subway",
+   "ja": "大濠公園と福岡城跡。天神から地下鉄で数分"
+  },
+  "momochi": {
+   "en": "Baseball dome, Fukuoka Tower and the seaside park west of the centre",
+   "ja": "ドーム・福岡タワー・海浜公園のある中心の西側"
+  },
+  "korinbo": {
+   "en": "Kanazawa's downtown, walking distance to Kenroku-en and the 21st Century Museum",
+   "ja": "金沢の繁華街。兼六園と21世紀美術館へ歩ける"
+  },
+  "kotodai": {
+   "en": "Zelkova-lined Jozenji-dori and the Kokubuncho nightlife area in central Sendai",
+   "ja": "けやき並木の定禅寺通と国分町の繁華街。仙台の中心"
+  },
+  "shuri": {
+   "en": "Shurijo Castle and Ryukyu royal sites at the end of the Naha monorail",
+   "ja": "首里城と琉球王国の史跡。ゆいレールの終点近く"
+  },
+  "omoromachi": {
+   "en": "Naha's newer district around DFS T Galleria, on the monorail",
+   "ja": "DFS のある那覇の新都心。ゆいレール沿い"
+  },
+  "kuramae": {
+   "en": "Riverside neighbourhood of craft workshops and coffee roasters, a stop from Asakusa; Toei Asakusa Line runs through to Haneda and Narita",
+   "ja": "隅田川沿いの工房とコーヒー店の街。浅草の隣の駅、都営浅草線で羽田・成田へ直通"
+  },
+  "kitasenju": {
+   "en": "Busy rail junction of five lines with old-town bars and affordable hotels; Tobu express trains to Nikko stop here",
+   "ja": "5路線が集まる乗換駅。下町の飲み屋と手頃な宿、日光行きの東武特急が停まる"
+  },
+  "gotanda": {
+   "en": "Business district on the southern Yamanote Line next to Shinagawa, convenient for Haneda",
+   "ja": "山手線の南側のビジネス街。品川の隣で羽田に近い"
+  },
+  "daikanyama": {
+   "en": "Low-rise streets of boutiques, cafés and the Tsutaya T-Site bookstore, a short walk from Shibuya",
+   "ja": "低い建物の並ぶ店とカフェ、蔦屋書店の街。渋谷から歩ける"
+  },
+  "sangenjaya": {
+   "en": "Lively local bar and restaurant district five minutes from Shibuya, with the Setagaya tram line",
+   "ja": "渋谷から約5分の飲食店の街。世田谷線の路面電車が走る"
+  },
+  "koenji": {
+   "en": "Vintage shops, live houses and izakaya on the Chuo Line, six minutes from Shinjuku",
+   "ja": "古着店・ライブハウス・居酒屋の街。中央線で新宿から約6分"
+  },
+  "tsukiji": {
+   "en": "Outer market stalls for seafood breakfasts and Tsukiji Hongwanji temple, a walk from Ginza",
+   "ja": "朝ごはんの場外市場と築地本願寺。銀座へ歩ける"
+  },
+  "toyosu": {
+   "en": "Waterfront district of Toyosu Market and teamLab Planets",
+   "ja": "豊洲市場とチームラボプラネッツのある湾岸の街"
+  },
+  "kitashinchi": {
+   "en": "Osaka's upscale dining and bar quarter just south of Umeda",
+   "ja": "梅田のすぐ南の高級な飲食店・バーの街"
+  },
+  "hommachi": {
+   "en": "Business district on Midosuji Avenue between Umeda and Namba, with three subway lines",
+   "ja": "梅田となんばの間、御堂筋のビジネス街。地下鉄3路線"
+  },
+  "gojo": {
+   "en": "Quiet streets by the Kamo River between Kyoto Station and Gion, with many newer hotels",
+   "ja": "京都駅と祇園の間、鴨川沿いの静かな街。新しい宿が多い"
+  },
+  "yamashina": {
+   "en": "Residential east side of Kyoto, five minutes by JR from Kyoto Station, near Daigo-ji",
+   "ja": "京都駅からJRで約5分の京都の東側。醍醐寺に近い"
+  },
+  "ginkakuji": {
+   "en": "Northern Higashiyama of the Silver Pavilion and the canal-side Philosopher's Path; buses only",
+   "ja": "銀閣寺と疏水沿いの哲学の道の東山の北側。バスで行く"
+  },
+  "higashichaya": {
+   "en": "Kanazawa's preserved teahouse district of wooden lattice houses, beside the Asano River",
+   "ja": "格子戸の茶屋が並ぶ金沢の茶屋街。浅野川のほとり"
+  },
+  "juso": {
+   "en": "Old drinking and shopping streets where Hankyu's Kyoto, Kobe and Takarazuka lines split, one stop north of Umeda",
+   "ja": "阪急の京都線・神戸線・宝塚線が分かれる駅。梅田の1駅北の、飲み屋と商店街の下町"
+  },
+  "akabane": {
+   "en": "North Tokyo rail junction known for bars that open in the morning; Saikyo and Shonan-Shinjuku lines run direct to Shinjuku and Shibuya",
+   "ja": "朝から開く酒場で知られる都の北の乗換駅。埼京線・湘南新宿ラインで新宿・渋谷へ乗り換えなし"
   }
  }
 }

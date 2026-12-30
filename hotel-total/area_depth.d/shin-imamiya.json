@@ -1,0 +1,1134 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "新今宮・動物園前は、1912年に内国勧業博覧会の跡地に生まれた新世界の入口。今の通天閣は1956年に再建された2代目で、足元に串カツの店が並びます。",
+  "JR・南海・地下鉄が集まり、南海で難波へ2分、関西空港や高野山へは乗り換えなし。阪堺電車の恵美須町からは住吉大社・堺へ路面電車で行けます。",
+  "食は、1929年創業の串かつだるま、どて焼きの八重勝と三代目の衣のてんぐ（ジャンジャン横丁）、1948年にミックスジュースが生まれた千成屋珈琲。湯はスパワールド。"
+ ],
+ "town_en": [
+  "Shin-Imamiya and Dobutsuen-mae are the gateway to Shinsekai, built in 1912 on the site of a national industrial exposition. Today's Tsutenkaku is the second tower, rebuilt in 1956, with kushikatsu shops at its feet.",
+  "JR, Nankai and the subway meet here, and Nankai reaches Namba in 2 minutes. Trains also run direct to the airport at Kansai and to Mt Koya. From Ebisucho, the Hankai tram runs to Sumiyoshi Taisha and Sakai.",
+  "Eat at Kushikatsu Daruma (since 1929), Yaekatsu for doteyaki and Tengu with its third-generation batter on Janjan Yokocho, and Sennariya Coffee, where mixed juice was born in 1948. Bathe at Spa World."
+ ],
+ "sight_notes": {
+  "tsutenkaku": {
+   "tip_ja": "2026年3月から展望台は9:00〜22:00（最終受付21:30）。一般展望台と特別屋外展望台「天望パラダイス」の両方で大人1,500円。",
+   "tip_en": "Since March 2026 the deck is open 9:00–22:00 (last entry 21:30); ¥1,500 covers both the main deck and the open-air 'Tenbo Paradise'.",
+   "miss_ja": "タワーの外側を滑り下りる「TOWER SLIDER」は別料金（大人1,100円、10:00〜20:00）。",
+   "miss_en": "The 'Tower Slider' down the outside of the tower is extra (¥1,100, 10:00–20:00).",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0727s74657/data.html",
+    "https://www.airtrip.jp/travel-column/20649",
+    "https://www.gltjp.com/ja/article/item/20340/"
+   ]
+  },
+  "shinsekai": {
+   "tip_ja": "新世界は1912年、第5回内国勧業博覧会の跡地に生まれ、同じ年に遊園地ルナパークと初代通天閣ができました。",
+   "tip_en": "Shinsekai was born in 1912 on the site of the 5th National Industrial Exposition, along with the Luna Park amusement park and the first Tsutenkaku.",
+   "miss_ja": "巨大なふぐ提灯で知られた「づぼらや」は2020年9月に閉店し、提灯も撤去されています。",
+   "miss_en": "Zuboraya, famous for its giant blowfish lantern, closed in September 2020 and the lantern is gone.",
+   "src": [
+    "https://www.city.osaka.lg.jp/naniwa/cmsfiles/contents/0000626/626042/08006-007.pdf",
+    "https://www.daily.co.jp/gossip/2020/09/03/0013661959.shtml"
+   ]
+  },
+  "janjan": {
+   "tip_ja": "正式名は南陽通商店街。囲碁・将棋のクラブが残り、ガラス戸越しに対局をのぞけます。棋士の坂田三吉ゆかりの土地です。",
+   "tip_en": "Officially Nanyo-dori Shotengai. Go and shogi clubs remain where you can watch games through the glass; it's the home turf of the shogi player Sakata Sankichi.",
+   "miss_ja": "串カツの店は休みがばらばら。八重勝は木曜、てんぐは月曜休みです。",
+   "miss_en": "Kushikatsu shops close on different days: Yaekatsu on Thursdays, Tengu on Mondays.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/11899/",
+    "https://www.mlit.go.jp/tagengo-db/en/R4-00630.html",
+    "https://www.hotpepper.jp/strJ000109277/",
+    "https://www.walkerplus.com/article/217871/"
+   ]
+  },
+  "spaworld": {
+   "tip_ja": "温泉だけなら大人1,500円。プール付きは平日2,000円・土日祝2,700円。0〜5時の入退館は深夜料金1,300円が別にかかります。",
+   "tip_en": "Baths only ¥1,500; with the pool ¥2,000 weekdays, ¥2,700 weekends. Entering or leaving between 0:00 and 5:00 adds a ¥1,300 late-night charge.",
+   "miss_ja": "温泉は10:00から翌朝まで開いています。",
+   "miss_en": "The baths open from 10:00 through to the next morning.",
+   "src": [
+    "https://pricey.jp/web/articles/5199",
+    "https://www.asoview.com/note/117/"
+   ]
+  },
+  "tennojipark": {
+   "tip_ja": "天王寺動物園は大人500円、月曜休園（祝日は翌日）、12月29日〜1月1日休園。",
+   "tip_en": "Tennoji Zoo costs ¥500, closed Mondays (next day after holidays) and 29 Dec–1 Jan.",
+   "miss_ja": "慶沢園はもと住友家の本邸の庭で、9:30〜17:00（入園16:30まで）、月曜休園。2025年3月に新しくなった大阪市立美術館のカフェからも眺められます。",
+   "miss_en": "Keitakuen was the Sumitomo family's garden: 9:30–17:00 (last entry 16:30), closed Mondays; the Osaka City Museum of Fine Arts café, renewed in March 2025, overlooks it.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0727s03803/data.html",
+    "https://jp.trip.com/blog/osakazoo/",
+    "https://www.walkerplus.com/spot/ar0727s62226/map.html",
+    "https://www.fashion-press.net/news/120851"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "harukas-s",
+   "band": "30",
+   "name_ja": "あべのハルカスと天王寺",
+   "name_en": "Abeno Harukas & Tennoji",
+   "short_ja": "高さ300mの展望台",
+   "short_en": "A 300 m observation deck",
+   "kind_label_ja": "展望台・街",
+   "kind_label_en": "Observatory & district",
+   "lat": 34.6459,
+   "lon": 135.514,
+   "min": 2,
+   "what_ja": "天王寺駅の上に建つ高さ300mのビル。最上部の展望台「ハルカス300」は22時まで開いています。",
+   "what_en": "The 300 m tower over Tennoji Station; its Harukas 300 deck stays open until 22:00.",
+   "do_ja": [
+    "ハルカス300で夕景から夜景",
+    "近鉄本店のデパ地下"
+   ],
+   "do_en": [
+    "Harukas 300 from dusk into night",
+    "The Kintetsu department store food hall"
+   ],
+   "route_ja": "JR大和路線で新今宮から天王寺（約2分）",
+   "route_en": "JR Yamatoji Line from Shin-Imamiya to Tennoji (about 2 min)",
+   "freq_ja": "JRは数分おき",
+   "freq_en": "JR every few minutes",
+   "last_ja": "展望台は9:00〜22:00（入場21:30まで）",
+   "last_en": "Deck 9:00–22:00 (last entry 21:30)",
+   "cost_ja": "展望台 大人2,000円",
+   "cost_en": "Deck ¥2,000",
+   "yen": 2000,
+   "season_ja": "晴れた冬の夕方",
+   "season_en": "Clear winter evenings",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0727s75449/data.html",
+    "https://www.trvlogue.com/ja/harukas-300-osaka-tickets-review"
+   ],
+   "area": "tennoji"
+  },
+  {
+   "id": "shitennoji-s",
+   "band": "30",
+   "name_ja": "四天王寺",
+   "name_en": "Shitennoji",
+   "short_ja": "毎月21・22日の骨董市",
+   "short_en": "Antique markets on the 21st and 22nd",
+   "kind_label_ja": "寺",
+   "kind_label_en": "Temple",
+   "lat": 34.654,
+   "lon": 135.5165,
+   "min": 20,
+   "what_ja": "聖徳太子が建てたと伝わる寺。毎月21日の大師会と22日の太子会に骨董市と露店が並び、中心伽藍には高さ39mの五重塔が建ちます。",
+   "what_en": "A temple said to be founded by Prince Shotoku; antique and food stalls fill it on the 21st and 22nd of each month, and its central compound has a 39 m pagoda.",
+   "do_ja": [
+    "21・22日の骨董市",
+    "五重塔の中心伽藍"
+   ],
+   "do_en": [
+    "The 21st/22nd markets",
+    "The central compound and pagoda"
+   ],
+   "route_ja": "JRで天王寺駅、北へ約1km歩く。谷町線なら四天王寺前夕陽ケ丘駅から南へ",
+   "route_en": "JR to Tennoji then about 12 min north on foot, or walk through Tennoji Park",
+   "freq_ja": "JRは数分おき",
+   "freq_en": "JR every few minutes",
+   "last_ja": "中心伽藍 8:30〜16:30（10〜3月は16:00）。21日は8:00から",
+   "last_en": "Central compound 8:30–16:30 (16:00 Oct–Mar); from 8:00 on the 21st",
+   "cost_ja": "中心伽藍 大人500円、庭園300円",
+   "cost_en": "Central compound ¥500, garden ¥300",
+   "yen": 500,
+   "season_ja": "毎月21・22日",
+   "season_en": "21st/22nd monthly",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0727s570221/price.html",
+    "https://www.veltra.com/jp/yokka/article/shitennouji-osaka-market/",
+    "https://www.mlit.go.jp/tagengo-db/R4-00628.html"
+   ],
+   "area": "tennoji"
+  },
+  {
+   "id": "sumiyoshi-s",
+   "band": "30",
+   "name_ja": "住吉大社",
+   "name_en": "Sumiyoshi Taisha",
+   "short_ja": "反橋と阪堺電車",
+   "short_en": "The arched bridge and the tram",
+   "kind_label_ja": "神社",
+   "kind_label_en": "Shrine",
+   "lat": 34.6125,
+   "lon": 135.493,
+   "min": 10,
+   "what_ja": "全国の住吉神社の総本社。最大48度の傾きの太鼓橋「反橋」を渡ってお参りします。門前を阪堺電車が走ります。",
+   "what_en": "Head shrine of all Sumiyoshi shrines, reached over the steep Sorihashi bridge (up to 48 degrees); the Hankai tram runs past the gate.",
+   "do_ja": [
+    "反橋を渡る",
+    "阪堺電車に乗る"
+   ],
+   "do_en": [
+    "Cross the Sorihashi",
+    "Ride the Hankai tram"
+   ],
+   "route_ja": "南海本線の普通で新今宮から住吉大社駅、東へ徒歩約3分。阪堺電車なら天王寺駅前から住吉まで約15分",
+   "route_en": "Nankai Main Line local from Shin-Imamiya to Sumiyoshitaisha, then 3 min east; or the Hankai tram from Tennoji-ekimae to Sumiyoshi in about 15 min",
+   "freq_ja": "南海の普通は1時間に数本",
+   "freq_en": "Several Nankai locals an hour",
+   "last_ja": "境内は夕方に閉まります",
+   "last_en": "The grounds close in the late afternoon",
+   "cost_ja": "参拝無料。阪堺電車は1回240円、1日乗車券「てくてくきっぷ」700円",
+   "cost_en": "Free; Hankai tram ¥240 a ride or ¥700 for the Tekuteku day ticket",
+   "yen": 240,
+   "season_ja": "初詣（1月）、夏祭り（7月末〜8月1日）",
+   "season_en": "New Year, summer festival (late Jul–1 Aug)",
+   "src": [
+    "https://osaka-info.jp/spot/sumiyoshitaisha/",
+    "https://www.gltjp.com/ja/directory/item/18356/",
+    "https://www.nankai.co.jp/lib/groupinfo/news/pdf/231120_1.pdf"
+   ]
+  },
+  {
+   "id": "sakai-s",
+   "band": "30",
+   "name_ja": "堺の刃物",
+   "name_en": "Sakai knives",
+   "short_ja": "阪堺電車で堺へ",
+   "short_en": "To Sakai by tram",
+   "kind_label_ja": "伝統産業",
+   "kind_label_en": "Traditional craft",
+   "lat": 34.581,
+   "lon": 135.472,
+   "min": 35,
+   "what_ja": "料理人の包丁で知られる堺の伝統産業会館。2階に「堺刃物ミュージアム」、1階に売り場があり、刃物の実演があります。",
+   "what_en": "Sakai's traditional crafts hall, famous for chefs' knives: a knife museum upstairs, a shop downstairs and demonstrations.",
+   "do_ja": [
+    "包丁を選ぶ",
+    "刃物の実演"
+   ],
+   "do_en": [
+    "Choose a knife",
+    "Watch a smith at work"
+   ],
+   "route_ja": "阪堺電車阪堺線で恵美須町から妙国寺前、徒歩約3分",
+   "route_en": "Hankai tram (Hankai Line) from Ebisucho to Myokokuji-mae, then 3 min on foot",
+   "freq_ja": "阪堺電車は10分おき程度",
+   "freq_en": "Trams roughly every 10 minutes",
+   "last_ja": "10:00〜17:00。第3火曜（祝日なら翌日）と年末年始は休み",
+   "last_en": "10:00–17:00; closed 3rd Tuesdays (next day after a holiday) and New Year",
+   "cost_ja": "入館無料（電車は「てくてくきっぷ」700円が便利）",
+   "cost_en": "Free (the ¥700 Tekuteku day ticket covers the tram)",
+   "yen": 700,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.city.sakai.lg.jp/yoyakuanai/bunrui/sangyo/dentosangyo.html",
+    "https://osaka-info.jp/experience/ja/osaka/spot/366",
+    "https://www.gltjp.com/ja/directory/item/18356/"
+   ]
+  },
+  {
+   "id": "mozu-s",
+   "band": "30",
+   "name_ja": "百舌鳥古墳群（仁徳天皇陵）",
+   "name_en": "Mozu Kofun (Emperor Nintoku's tomb)",
+   "short_ja": "世界遺産の前方後円墳",
+   "short_en": "World Heritage keyhole tombs",
+   "kind_label_ja": "古墳",
+   "kind_label_en": "Burial mounds",
+   "lat": 34.564,
+   "lon": 135.487,
+   "min": 20,
+   "what_ja": "5世紀ごろの古墳群で2019年に世界遺産。仁徳天皇陵古墳は堀を一周するのに約50分かかります。",
+   "what_en": "5th-century burial mounds listed as World Heritage in 2019; walking round Emperor Nintoku's tomb takes about 50 minutes.",
+   "do_ja": [
+    "拝所から仁徳天皇陵",
+    "堺市役所21階の展望室から古墳を見下ろす"
+   ],
+   "do_en": [
+    "The worship spot at Nintoku's tomb",
+    "Look down from the 21st-floor city hall observatory"
+   ],
+   "route_ja": "南海高野線で新今宮から三国ヶ丘、JR阪和線で百舌鳥、徒歩約10分",
+   "route_en": "Nankai Koya Line from Shin-Imamiya to Mikunigaoka, JR Hanwa Line to Mozu, then about 10 min on foot",
+   "freq_ja": "1時間に数本",
+   "freq_en": "Several trains an hour",
+   "last_ja": "古墳の中には入れません",
+   "last_en": "No entry to the mounds",
+   "cost_ja": "見学無料",
+   "cost_en": "Free",
+   "yen": 500,
+   "season_ja": "秋・冬",
+   "season_en": "Autumn and winter",
+   "src": [
+    "https://www.city.sakai.lg.jp/kanko/rekishi/dkofun/tansaku/nintokutenno.html",
+    "https://www.city.sakai.lg.jp/kanko/rekishi/sei/kohun_otozureru/access.html"
+   ]
+  },
+  {
+   "id": "tsuruhashi-s",
+   "band": "30",
+   "name_ja": "鶴橋の市場",
+   "name_en": "Tsuruhashi markets",
+   "short_ja": "焼肉とキムチの市場",
+   "short_en": "Yakiniku and kimchi markets",
+   "kind_label_ja": "市場",
+   "kind_label_en": "Market",
+   "lat": 34.6655,
+   "lon": 135.53,
+   "min": 8,
+   "what_ja": "鶴橋駅の周りに約800店の「大阪鶴橋市場」があり、焼肉・キムチ・韓国食材の店が集まります。",
+   "what_en": "Around Tsuruhashi Station, the Osaka Tsuruhashi Market's 800-odd shops sell yakiniku, kimchi and Korean groceries.",
+   "do_ja": [
+    "市場で焼肉",
+    "生野コリアタウン"
+   ],
+   "do_en": [
+    "Yakiniku in the market",
+    "Ikuno Koreatown"
+   ],
+   "route_ja": "JR大阪環状線で新今宮から鶴橋（約8分）",
+   "route_en": "JR Osaka Loop Line from Shin-Imamiya to Tsuruhashi (about 8 min)",
+   "freq_ja": "環状線は数分おき",
+   "freq_en": "Loop Line every few minutes",
+   "last_ja": "多くの店は11時ごろ開店。現金を用意します",
+   "last_en": "Most shops open around 11:00; bring cash",
+   "cost_ja": "180円",
+   "cost_en": "¥180",
+   "yen": 180,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/article/14200",
+    "https://www.mapple.net/article/5132/"
+   ],
+   "area": "tsuruhashi"
+  },
+  {
+   "id": "namba-s",
+   "band": "30",
+   "name_ja": "なんば・道頓堀",
+   "name_en": "Namba & Dotonbori",
+   "short_ja": "グリコ看板と食い倒れ",
+   "short_en": "The Glico sign and food streets",
+   "kind_label_ja": "繁華街",
+   "kind_label_en": "Downtown",
+   "lat": 34.6687,
+   "lon": 135.5017,
+   "min": 2,
+   "what_ja": "道頓堀・法善寺横丁・黒門市場。新世界から南海で1駅です。",
+   "what_en": "Dotonbori, Hozenji Yokocho and Kuromon Market, one Nankai stop away.",
+   "do_ja": [
+    "黒門市場",
+    "法善寺横丁の水掛不動"
+   ],
+   "do_en": [
+    "Kuromon Market",
+    "Hozenji's moss-covered Fudo"
+   ],
+   "route_ja": "南海本線で新今宮から難波（約2分）",
+   "route_en": "Nankai Main Line from Shin-Imamiya to Namba (about 2 min)",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "夜遅くまで",
+   "last_en": "Late",
+   "cost_ja": "160円前後",
+   "cost_en": "About ¥160",
+   "yen": 160,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.mec-h.com/town/mh-nanba/140"
+   ],
+   "area": "namba"
+  },
+  {
+   "id": "denden",
+   "band": "walk",
+   "name_ja": "日本橋 でんでんタウン",
+   "name_en": "Nipponbashi Den Den Town",
+   "short_ja": "電気とアニメの街",
+   "short_en": "Electronics and anime street",
+   "kind_label_ja": "街",
+   "kind_label_en": "District",
+   "lat": 34.6596,
+   "lon": 135.5058,
+   "min": 15,
+   "what_ja": "堺筋沿いに電気店・アニメ・ゲームの店が並ぶ大阪の電気街。",
+   "what_en": "Osaka's electronics town along Sakaisuji, with anime and game shops.",
+   "do_ja": [
+    "堺筋の電気店・ホビー店"
+   ],
+   "do_en": [
+    "Electronics and hobby shops on Sakaisuji"
+   ],
+   "route_ja": "Osaka Metro堺筋線で動物園前から恵美須町・日本橋。歩いても行けます",
+   "route_en": "Osaka Metro Sakaisuji Line from Dobutsuen-mae to Ebisucho or Nippombashi, or walk north",
+   "freq_ja": "地下鉄は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "店は夜まで",
+   "last_en": "Shops open into the evening",
+   "cost_ja": "190円",
+   "cost_en": "¥190",
+   "yen": 190,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://earphoneguide.eg-gm.jp/n/n90d849d104a4"
+   ],
+   "area": "nippombashi"
+  },
+  {
+   "id": "osakajo-s",
+   "band": "30",
+   "name_ja": "大阪城",
+   "name_en": "Osaka Castle",
+   "short_ja": "秀吉の城の石垣",
+   "short_en": "The great stone walls",
+   "kind_label_ja": "城",
+   "kind_label_en": "Castle",
+   "lat": 34.6873,
+   "lon": 135.5262,
+   "min": 20,
+   "what_ja": "今の天守は1931年に市民の寄付で復興した3代目。外堀と内堀の石垣の大きさを見ます。",
+   "what_en": "The current keep is a 1931 reconstruction funded by citizens; the real sight is the scale of the moat walls.",
+   "do_ja": [
+    "大手門の巨石",
+    "天守閣の博物館"
+   ],
+   "do_en": [
+    "The giant stones at Otemon",
+    "The keep's museum"
+   ],
+   "route_ja": "JR大阪環状線で新今宮から森ノ宮または大阪城公園",
+   "route_en": "JR Osaka Loop Line from Shin-Imamiya to Morinomiya or Osakajokoen",
+   "freq_ja": "環状線は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "天守閣は9:00〜18:00ごろ、12月28日〜1月1日休み",
+   "last_en": "Keep about 9:00–18:00; closed 28 Dec–1 Jan",
+   "cost_ja": "天守閣 大人1,200円",
+   "cost_en": "Keep ¥1,200",
+   "yen": 1200,
+   "season_ja": "桜（3月下旬〜4月上旬）",
+   "season_en": "Cherry blossom",
+   "src": [
+    "https://www.city.osaka.lg.jp/hodoshiryo/keizaisenryaku/0000687376.html",
+    "https://watabi.org/articles/osaka-castle-guide"
+   ],
+   "area": "kyobashi"
+  },
+  {
+   "id": "kix-s",
+   "band": "90",
+   "name_ja": "関西空港",
+   "name_en": "Kansai Airport",
+   "short_ja": "南海で1本",
+   "short_en": "Direct on Nankai",
+   "kind_label_ja": "空港",
+   "kind_label_en": "Airport",
+   "lat": 34.4347,
+   "lon": 135.2441,
+   "min": 35,
+   "what_ja": "新今宮は南海の空港特急ラピートと空港急行が止まり、関西空港へ乗り換えなしです。",
+   "what_en": "Nankai's Rapi:t airport express and airport expresses stop at Shin-Imamiya, direct to Kansai Airport.",
+   "do_ja": [
+    "ラピートで空港へ"
+   ],
+   "do_en": [
+    "Rapi:t to the airport"
+   ],
+   "route_ja": "南海本線・空港線で新今宮から関西空港（約35分）",
+   "route_en": "Nankai Main and Airport Lines from Shin-Imamiya to Kansai Airport (about 35 min)",
+   "freq_ja": "空港急行は1時間に数本、ラピートは30分おき程度",
+   "freq_en": "Several airport expresses an hour; Rapi:t about every 30 minutes",
+   "last_ja": "終電は深夜",
+   "last_en": "Last trains late evening",
+   "cost_ja": "空港急行 970円前後（ラピートは特急料金が別）",
+   "cost_en": "About ¥970 (Rapi:t needs a surcharge)",
+   "yen": 970,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.trvlogue.com/ja/osaka-rapit-train-ticket",
+    "https://osaka-info.jp/experience/ja/osaka/spot/495"
+   ],
+   "area": "kix"
+  },
+  {
+   "id": "koyasan-s",
+   "band": "day",
+   "name_ja": "高野山",
+   "name_en": "Mt Koya",
+   "short_ja": "南海高野線で山上の寺町へ",
+   "short_en": "To the mountain temple town on the Nankai Koya Line",
+   "kind_label_ja": "寺町・宿坊",
+   "kind_label_en": "Temple town",
+   "lat": 34.213,
+   "lon": 135.585,
+   "min": 95,
+   "what_ja": "弘法大師が開いた真言宗の山上の寺町。奥之院の約2kmの参道に墓所と灯籠が並び、宿坊に泊まれます。",
+   "what_en": "The Shingon mountain temple town founded by Kobo Daishi; 2 km of graves and lanterns line the Okunoin approach, and you can stay in temple lodgings.",
+   "do_ja": [
+    "奥之院の参道",
+    "宿坊の朝の勤行"
+   ],
+   "do_en": [
+    "The Okunoin approach",
+    "Morning prayers at a temple lodging"
+   ],
+   "route_ja": "南海高野線で新今宮から極楽橋、ケーブルカーで高野山駅、南海りんかんバスで山上へ",
+   "route_en": "Nankai Koya Line from Shin-Imamiya to Gokurakubashi, cable car to Koyasan, then Nankai Rinkan bus",
+   "freq_ja": "特急こうやは本数が少なく指定席",
+   "freq_en": "Few Koya limited expresses (reserved seats)",
+   "last_ja": "山上のバスとケーブルの最終を先に確かめます",
+   "last_en": "Check the last bus and cable car first",
+   "cost_ja": "「高野山・世界遺産きっぷ」4,210円（特急付き5,200円）",
+   "cost_en": "Koyasan World Heritage Ticket ¥4,210 (¥5,200 with limited express)",
+   "yen": 4210,
+   "season_ja": "紅葉（10月下旬〜11月上旬）",
+   "season_en": "Autumn colour (late Oct–early Nov)",
+   "src": [
+    "https://monomoney-living.com/koyasan-sekaiisan-kippu-2026/",
+    "https://ekitan.com/zh-tw/article/koya"
+   ],
+   "area": "koyasan"
+  },
+  {
+   "id": "nara-s",
+   "band": "90",
+   "name_ja": "奈良",
+   "name_en": "Nara",
+   "short_ja": "JR大和路線で1本",
+   "short_en": "Direct on the JR Yamatoji Line",
+   "kind_label_ja": "古都",
+   "kind_label_en": "Ancient capital",
+   "lat": 34.6851,
+   "lon": 135.8048,
+   "min": 39,
+   "what_ja": "東大寺の大仏と奈良公園の鹿。新今宮からJR大和路線の快速で乗り換えなし。",
+   "what_en": "Todaiji's Great Buddha and Nara Park's deer, direct from Shin-Imamiya on a JR Yamatoji Line rapid.",
+   "do_ja": [
+    "東大寺の大仏殿",
+    "奈良公園の鹿"
+   ],
+   "do_en": [
+    "Todaiji",
+    "The deer"
+   ],
+   "route_ja": "JR大和路線の大和路快速で新今宮から奈良（約37〜39分）",
+   "route_en": "JR Yamatoji Rapid from Shin-Imamiya to Nara (about 37–39 min)",
+   "freq_ja": "大和路快速は15分おき程度",
+   "freq_en": "Yamatoji Rapid about every 15 minutes",
+   "last_ja": "夜まで電車があります",
+   "last_en": "Trains run into the evening",
+   "cost_ja": "JR 580円",
+   "cost_en": "¥580",
+   "yen": 580,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-5720/st-5427",
+    "https://www.gltjp.com/ja/article/item/20942/"
+   ],
+   "area": "nara"
+  }
+ ],
+ "food": [
+  {
+   "id": "kushikatsu",
+   "name_ja": "串カツ",
+   "name_en": "Kushikatsu",
+   "what_ja": "肉や野菜を細かいパン粉の衣で揚げた串を、共用のソースにつけて食べます。ソースの二度づけは禁止で、キャベツですくってかけます。",
+   "what_en": "Skewers of meat and vegetables in fine breadcrumbs, dipped in a shared sauce pot — no double dipping; use a cabbage leaf to scoop more.",
+   "order_ja": "元祖串かつ、どて焼き",
+   "order_en": "The original kushikatsu and doteyaki",
+   "where_ja": "串かつだるま、八重勝、てんぐ",
+   "where_en": "Kushikatsu Daruma, Yaekatsu, Tengu",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/11883/",
+    "https://s.tabelog.com/en/osaka/A2701/A270206/27000443/"
+   ]
+  },
+  {
+   "id": "doteyaki",
+   "name_ja": "どて焼き",
+   "name_en": "Doteyaki",
+   "what_ja": "牛すじを白味噌で甘辛く煮込んだ串。串カツの店の定番です。",
+   "what_en": "Beef tendon stewed sweet in white miso, served on skewers at kushikatsu shops.",
+   "order_ja": "どて焼き",
+   "order_en": "Doteyaki",
+   "where_ja": "八重勝",
+   "where_en": "Yaekatsu",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://s.tabelog.com/en/osaka/A2701/A270206/27000443/"
+   ]
+  },
+  {
+   "id": "mixjuice",
+   "name_ja": "ミックスジュース",
+   "name_en": "Mixed juice",
+   "what_ja": "完熟の果物と牛乳をミキサーにかけた大阪の喫茶の飲み物。1948年に新世界の果物店で生まれたとされます。",
+   "what_en": "Osaka's café drink of ripe fruit blended with milk, said to have been born at a Shinsekai fruit shop in 1948.",
+   "order_ja": "ミックスジュース",
+   "order_en": "Mixed juice",
+   "where_ja": "千成屋珈琲",
+   "where_en": "Sennariya Coffee",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14725/",
+    "https://intojapanwaraku.com/rock/gourmet-rock/34839/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "daruma-janjan",
+   "type": "shop",
+   "cat": "izakaya",
+   "name_ja": "串かつだるま ジャンジャン店",
+   "name_en": "Kushikatsu Daruma (Janjan)",
+   "why_ja": "1929年に新世界で創業した串カツの店の、ジャンジャン横丁の北の入口の店。",
+   "why_en": "The Janjan Yokocho branch, by the arcade's north entrance, of the kushikatsu house founded in Shinsekai in 1929.",
+   "order_ja": "元祖串かつ、どて焼き、生ビール",
+   "order_en": "Original kushikatsu, doteyaki, draught beer",
+   "hours_ja": "11:00〜22:30（土日祝は10:30から）",
+   "hours_en": "11:00–22:30 (from 10:30 weekends and holidays)",
+   "closed_ja": "無休",
+   "closed_en": "Open daily",
+   "station_ja": "ジャンジャン横丁の北の入口（地下鉄動物園前駅の近く）",
+   "station_en": "At the north entrance of Janjan Yokocho, near Dobutsuen-mae subway station",
+   "lat": 34.6508,
+   "lon": 135.5058,
+   "checked": "2026-12-30",
+   "src": [
+    "https://r.gnavi.co.jp/k471501/",
+    "https://www.gltjp.com/ja/directory/item/11883/"
+   ]
+  },
+  {
+   "id": "yaekatsu",
+   "type": "shop",
+   "cat": "izakaya",
+   "name_ja": "八重勝",
+   "name_en": "Yaekatsu",
+   "why_ja": "新世界の行列の串カツ店。どて焼きが名物で、ソースの二度づけ禁止。",
+   "why_en": "A queue-worthy Shinsekai kushikatsu shop, famous for doteyaki; no double dipping.",
+   "order_ja": "串カツ、どて焼き",
+   "order_en": "Kushikatsu, doteyaki",
+   "hours_ja": "10:30〜20:30ごろ",
+   "hours_en": "About 10:30–20:30",
+   "closed_ja": "木曜（第3水曜も休みとする案内あり）",
+   "closed_en": "Thursdays (some listings add 3rd Wednesdays)",
+   "station_ja": "地下鉄動物園前駅から徒歩約3分",
+   "station_en": "About 3 min on foot from Dobutsuen-mae",
+   "lat": 34.6502,
+   "lon": 135.5058,
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.hotpepper.jp/strJ000109277/",
+    "https://retty.me/restaurant/100000013530/",
+    "https://s.tabelog.com/en/osaka/A2701/A270206/27000443/"
+   ]
+  },
+  {
+   "id": "tengu",
+   "type": "shop",
+   "cat": "izakaya",
+   "name_ja": "串かつ てんぐ",
+   "name_en": "Kushikatsu Tengu",
+   "why_ja": "新世界の老舗。衣の製法は3代目しか知らないといわれます。",
+   "why_en": "An old Shinsekai shop whose batter recipe only the third-generation owner knows.",
+   "order_ja": "串カツ、どて焼き",
+   "order_en": "Kushikatsu, doteyaki",
+   "hours_ja": "10:30〜21:30（ラストオーダー21:00）",
+   "hours_en": "10:30–21:30 (last order 21:00)",
+   "closed_ja": "月曜（祝日なら翌日）",
+   "closed_en": "Mondays (next day after a holiday)",
+   "station_ja": "地下鉄動物園前駅から徒歩約3分",
+   "station_en": "About 3 min on foot from Dobutsuen-mae",
+   "lat": 34.6503,
+   "lon": 135.5059,
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.walkerplus.com/article/217871/"
+   ]
+  },
+  {
+   "id": "sennariya",
+   "type": "shop",
+   "cat": "cafe",
+   "name_ja": "千成屋珈琲",
+   "name_en": "Sennariya Coffee",
+   "why_ja": "1948年にジャンジャン横丁で果物店として始まり、店主の考えたミックスジュースが生まれた店。1960年に喫茶店になりました。",
+   "why_en": "Began as a fruit shop on Janjan Yokocho in 1948, where the owner invented mixed juice; it became a coffee shop in 1960.",
+   "order_ja": "ミックスジュース、冷コー（アイスコーヒー）",
+   "order_en": "Mixed juice, 'reiko' iced coffee",
+   "hours_ja": "平日11:30〜19:00、土日祝9:00〜19:00（掲載により違います）",
+   "hours_en": "Weekdays 11:30–19:00, weekends 9:00–19:00 (listings vary)",
+   "closed_ja": "無休",
+   "closed_en": "Open daily",
+   "station_ja": "地下鉄動物園前駅から徒歩約5分",
+   "station_en": "About 5 min on foot from Dobutsuen-mae",
+   "lat": 34.6515,
+   "lon": 135.5062,
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14725/",
+    "https://intojapanwaraku.com/rock/gourmet-rock/34839/",
+    "https://co-trip.jp/article/166179"
+   ]
+  },
+  {
+   "id": "meijiya-s",
+   "type": "shop",
+   "cat": "izakaya",
+   "name_ja": "明治屋（阿倍野）",
+   "name_en": "Meijiya (Abeno)",
+   "why_ja": "1938年創業の阿倍野の老舗居酒屋。",
+   "why_en": "An Abeno izakaya founded in 1938.",
+   "order_ja": "燗酒と関東煮などの肴",
+   "order_en": "Warm sake with simple snacks",
+   "hours_ja": "15:00〜23:00（土曜13:00から、日祝13:00〜19:00とする案内あり）",
+   "hours_en": "15:00–23:00 (Sat from 13:00; Sun/holidays 13:00–19:00 per one listing)",
+   "station_ja": "天王寺駅の南、ヴィアあべのウォーク1階",
+   "station_en": "Via Abeno Walk 1F, south of Tennoji Station",
+   "lat": 34.6448,
+   "lon": 135.5135,
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.timeout.jp/osaka/ja/%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3/yosozake",
+    "https://www.asahi-net.or.jp/~mh7f-hnjy/shop/osaka01.html"
+   ]
+  }
+ ],
+ "baths": [
+  {
+   "id": "spaworld-b",
+   "name_ja": "スパワールド 世界の大温泉",
+   "name_en": "Spa World",
+   "text_ja": "世界の風呂をテーマにした大型の温浴施設。温泉だけなら大人1,500円、10:00から翌朝まで。",
+   "text_en": "A huge bathhouse themed on baths of the world; baths only ¥1,500, open from 10:00 through the night.",
+   "src": [
+    "https://pricey.jp/web/articles/5199",
+    "https://www.asoview.com/note/117/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "toka-s",
+   "months": [
+    1
+   ],
+   "name_ja": "今宮戎神社の十日戎",
+   "name_en": "Toka Ebisu at Imamiya Ebisu",
+   "when_ja": "1月9〜11日",
+   "when_en": "9–11 January",
+   "what_ja": "商売繁盛の福笹を求める大阪の正月の祭り。新世界から北へ歩けます。",
+   "what_en": "Osaka's New Year festival for lucky bamboo branches, a walk north of Shinsekai.",
+   "src": [
+    "https://osaka-info.jp/event/imamiyaebisu-tokaebisu/"
+   ]
+  },
+  {
+   "id": "doyadoya",
+   "months": [
+    1
+   ],
+   "name_ja": "四天王寺 どやどや",
+   "name_en": "Doyadoya at Shitennoji",
+   "when_ja": "1月14日 14:30から",
+   "when_en": "14 January from 14:30",
+   "what_ja": "天井からまかれる護符「牛王宝印」を奪い合う行事。同日朝はとんど焼き。",
+   "what_en": "Participants scramble for talismans thrown from the hall ceiling; a bonfire of New Year decorations is held that morning.",
+   "src": [
+    "https://tabi-mag.jp/doyadoya/",
+    "https://osaka-info.jp/event/shitennoji-shushoeketsuganhoyo/"
+   ]
+  },
+  {
+   "id": "taishi-s",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "name_ja": "四天王寺の大師会・太子会",
+   "name_en": "Shitennoji monthly markets",
+   "when_ja": "毎月21・22日",
+   "when_en": "21st and 22nd of every month",
+   "what_ja": "骨董・古着・食べ物の露店が境内に並びます。21日は8:00から開門。",
+   "what_en": "Antique, vintage and food stalls fill the grounds; gates open at 8:00 on the 21st.",
+   "src": [
+    "https://www.veltra.com/jp/yokka/article/shitennouji-osaka-market/",
+    "https://www.walkerplus.com/spot/ar0727s570221/price.html"
+   ]
+  },
+  {
+   "id": "sumiyoshi-natsu",
+   "months": [
+    7,
+    8
+   ],
+   "name_ja": "住吉祭",
+   "name_en": "Sumiyoshi summer festival",
+   "when_ja": "7月末〜8月1日",
+   "when_en": "Late July–1 August",
+   "what_ja": "大阪の夏祭りを締めくくる住吉大社の祭り。",
+   "what_en": "Sumiyoshi Taisha's festival that closes Osaka's summer festival season.",
+   "src": [
+    "https://osaka-info.jp/spot/sumiyoshitaisha/"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "double-dip",
+   "text_ja": "串カツのソースは「二度づけ禁止」。もっとかけたいときは、無料のキャベツでソースをすくいます。",
+   "text_en": "No double dipping in the shared sauce; scoop extra with the free cabbage leaves.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/11883/",
+    "https://s.tabelog.com/en/osaka/A2701/A270206/27000443/"
+   ]
+  },
+  {
+   "id": "zuboraya",
+   "text_ja": "ふぐ提灯の「づぼらや」は2020年9月に閉店。古いガイドの写真スポットはもうありません。",
+   "text_en": "Zuboraya, with its blowfish lantern, closed in September 2020 — the old photo spot is gone.",
+   "src": [
+    "https://www.daily.co.jp/gossip/2020/09/03/0013661959.shtml"
+   ]
+  },
+  {
+   "id": "spa-night",
+   "text_ja": "スパワールドは0〜5時に入退館すると深夜料金1,300円と入湯税150円が別にかかります。",
+   "text_en": "At Spa World, entering or leaving between 0:00 and 5:00 adds ¥1,300 late-night and ¥150 bath tax.",
+   "src": [
+    "https://pricey.jp/web/articles/5199"
+   ]
+  },
+  {
+   "id": "closed-s",
+   "text_ja": "八重勝は木曜、てんぐは月曜、天王寺動物園と慶沢園は月曜が休み。",
+   "text_en": "Yaekatsu closes Thursdays, Tengu Mondays; Tennoji Zoo and Keitakuen close Mondays.",
+   "src": [
+    "https://www.hotpepper.jp/strJ000109277/",
+    "https://www.walkerplus.com/article/217871/",
+    "https://www.walkerplus.com/spot/ar0727s03803/data.html"
+   ]
+  },
+  {
+   "id": "tenbo-fee",
+   "text_ja": "通天閣の古い案内の大人1,200円は一般展望台だけの料金。今は天望パラダイス込みで1,500円の掲載が多くなっています。",
+   "text_en": "Older guides' ¥1,200 for Tsutenkaku covers only the main deck; current listings show ¥1,500 including Tenbo Paradise.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0727s74657/data.html",
+    "https://www.airtrip.jp/travel-column/20649"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half-s",
+   "kind": "half",
+   "title_ja": "新世界と天王寺の半日",
+   "title_en": "Half day: Shinsekai and Tennoji",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "通天閣の展望台（9:00から）",
+     "x_en": "Tsutenkaku deck (opens 9:00)"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "ジャンジャン横丁でてんぐか八重勝の串カツ",
+     "x_en": "Kushikatsu at Tengu or Yaekatsu on Janjan Yokocho"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "千成屋珈琲でミックスジュース",
+     "x_en": "Mixed juice at Sennariya"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "天王寺公園を抜けて慶沢園と大阪市立美術館",
+     "x_en": "Through Tennoji Park to Keitakuen and the art museum"
+    },
+    {
+     "t": "15:30",
+     "x_ja": "四天王寺の中心伽藍（16:00または16:30まで）",
+     "x_en": "Shitennoji's central compound (to 16:00 or 16:30)"
+    }
+   ],
+   "src": [
+    "https://www.walkerplus.com/spot/ar0727s74657/data.html",
+    "https://www.walkerplus.com/article/217871/",
+    "https://www.gltjp.com/ja/directory/item/14725/",
+    "https://www.walkerplus.com/spot/ar0727s62226/map.html",
+    "https://www.walkerplus.com/spot/ar0727s570221/price.html"
+   ]
+  },
+  {
+   "id": "full-s",
+   "kind": "full",
+   "title_ja": "阪堺電車で住吉と堺へ",
+   "title_en": "Full day: Hankai tram to Sumiyoshi and Sakai",
+   "steps": [
+    {
+     "t": "9:30",
+     "x_ja": "恵美須町から阪堺電車（てくてくきっぷ700円）",
+     "x_en": "Hankai tram from Ebisucho (Tekuteku day ticket ¥700)"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "住吉大社の反橋",
+     "x_en": "Sumiyoshi Taisha's arched bridge"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "阪堺電車で妙国寺前、堺伝統産業会館で包丁",
+     "x_en": "Tram to Myokokuji-mae for knives at the Sakai crafts hall"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "南海とJRで百舌鳥、仁徳天皇陵の周遊路",
+     "x_en": "Nankai and JR to Mozu, walk round Emperor Nintoku's tomb"
+    },
+    {
+     "t": "17:00",
+     "x_ja": "新今宮に戻り、スパワールドで湯",
+     "x_en": "Back to Shin-Imamiya for a soak at Spa World"
+    },
+    {
+     "t": "19:00",
+     "x_ja": "串かつだるまで夕食",
+     "x_en": "Dinner at Kushikatsu Daruma"
+    }
+   ],
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/18356/",
+    "https://osaka-info.jp/spot/sumiyoshitaisha/",
+    "https://www.city.sakai.lg.jp/yoyakuanai/bunrui/sangyo/dentosangyo.html",
+    "https://www.city.sakai.lg.jp/kanko/rekishi/dkofun/tansaku/nintokutenno.html",
+    "https://pricey.jp/web/articles/5199",
+    "https://r.gnavi.co.jp/k471501/"
+   ]
+  },
+  {
+   "id": "rain-s",
+   "kind": "rain",
+   "title_ja": "雨の日は湯と美術館",
+   "title_en": "Rainy day: baths and art",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "スパワールドの温泉（大人1,500円）",
+     "x_en": "Spa World baths (¥1,500)"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "ジャンジャン横丁（アーケード）で串カツ",
+     "x_en": "Kushikatsu under the Janjan Yokocho arcade"
+    },
+    {
+     "t": "14:30",
+     "x_ja": "大阪市立美術館",
+     "x_en": "Osaka City Museum of Fine Arts"
+    },
+    {
+     "t": "16:30",
+     "x_ja": "あべのハルカス近鉄本店のデパ地下",
+     "x_en": "The Kintetsu food hall in Abeno Harukas"
+    }
+   ],
+   "src": [
+    "https://pricey.jp/web/articles/5199",
+    "https://www.gltjp.com/ja/directory/item/11899/",
+    "https://www.fashion-press.net/news/120851"
+   ]
+  },
+  {
+   "id": "kids-s",
+   "kind": "kids",
+   "title_ja": "子ども連れの天王寺",
+   "title_en": "Tennoji with kids",
+   "steps": [
+    {
+     "t": "9:30",
+     "x_ja": "天王寺動物園（大人500円、月曜休園）",
+     "x_en": "Tennoji Zoo (¥500; closed Mondays)"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "てんしばの芝生で休む",
+     "x_en": "Rest on the Tenshiba lawn"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "通天閣のTOWER SLIDER（10:00〜20:00）",
+     "x_en": "Tsutenkaku's Tower Slider (10:00–20:00)"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "千成屋珈琲でミックスジュース",
+     "x_en": "Mixed juice at Sennariya"
+    }
+   ],
+   "src": [
+    "https://www.walkerplus.com/spot/ar0727s03803/data.html",
+    "https://www.airtrip.jp/travel-column/20649",
+    "https://www.gltjp.com/ja/directory/item/14725/"
+   ]
+  },
+  {
+   "id": "night-s",
+   "kind": "night",
+   "title_ja": "夜景と串カツ",
+   "title_en": "Evening: city lights and kushikatsu",
+   "steps": [
+    {
+     "t": "17:30",
+     "x_ja": "ハルカス300で夕景（21:30入場まで）",
+     "x_en": "Dusk from Harukas 300 (last entry 21:30)"
+    },
+    {
+     "t": "19:00",
+     "x_ja": "JRで新今宮、ネオンの新世界を歩く",
+     "x_en": "JR to Shin-Imamiya and Shinsekai's neon"
+    },
+    {
+     "t": "19:30",
+     "x_ja": "串かつだるま ジャンジャン店（22:30まで）",
+     "x_en": "Kushikatsu Daruma Janjan (to 22:30)"
+    },
+    {
+     "t": "21:00",
+     "x_ja": "通天閣の展望台（22:00まで）",
+     "x_en": "Tsutenkaku deck (to 22:00)"
+    }
+   ],
+   "src": [
+    "https://www.walkerplus.com/spot/ar0727s75449/data.html",
+    "https://r.gnavi.co.jp/k471501/",
+    "https://www.walkerplus.com/spot/ar0727s74657/data.html"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "tenbo",
+   "name_ja": "通天閣の天望パラダイス",
+   "name_en": "Tsutenkaku's Tenbo Paradise",
+   "text_ja": "屋外の特別展望台から、新世界の路地とあべのハルカスを見ます。",
+   "text_en": "From the open-air top deck, look down on Shinsekai's lanes and across to Abeno Harukas.",
+   "best_ja": "夕暮れ",
+   "best_en": "Dusk",
+   "src": [
+    "https://www.airtrip.jp/travel-column/20649"
+   ]
+  },
+  {
+   "id": "harukas-v",
+   "name_ja": "ハルカス300",
+   "name_en": "Harukas 300",
+   "text_ja": "高さ300mから大阪平野と大阪湾を見渡します。",
+   "text_en": "Look over the Osaka plain and bay from 300 m.",
+   "best_ja": "21時前の夜景",
+   "best_en": "Night views before 21:00",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0727s75449/data.html"
+   ]
+  },
+  {
+   "id": "tsutenkaku-street",
+   "name_ja": "新世界本通から見る通天閣",
+   "name_en": "Tsutenkaku from Shinsekai Hondori",
+   "text_ja": "ネオンの看板の先に通天閣が立つ、新世界のいちばん知られた眺め。",
+   "text_en": "Tsutenkaku rising beyond the neon signs — Shinsekai's best-known view.",
+   "best_ja": "日没後",
+   "best_en": "After dark",
+   "src": [
+    "https://www.gltjp.com/ja/article/item/20340/"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "janjan-st",
+   "name_ja": "ジャンジャン横丁（南陽通商店街）",
+   "name_en": "Janjan Yokocho (Nanyo-dori)",
+   "text_ja": "串カツ・どて焼きの店と囲碁・将棋のクラブが並ぶ、新世界と動物園前を結ぶ細い商店街。",
+   "text_en": "A narrow arcade of kushikatsu shops and go and shogi clubs linking Shinsekai and Dobutsuen-mae.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/11899/",
+    "https://www.mlit.go.jp/tagengo-db/en/R4-00630.html"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-juice",
+   "text_ja": "千成屋珈琲でミックスジュース。",
+   "text_en": "Mixed juice at Sennariya Coffee.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14725/"
+   ]
+  },
+  {
+   "id": "mh-keitaku",
+   "text_ja": "慶沢園の池を一周（月曜休園）。",
+   "text_en": "A loop of Keitakuen's pond (closed Mondays).",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0727s62226/map.html"
+   ]
+  },
+  {
+   "id": "mh-spa",
+   "text_ja": "スパワールドで湯につかる（温泉のみ1,500円）。",
+   "text_en": "A soak at Spa World (baths only ¥1,500).",
+   "src": [
+    "https://pricey.jp/web/articles/5199"
+   ]
+  },
+  {
+   "id": "mh-shogi",
+   "text_ja": "ジャンジャン横丁の将棋クラブの対局をガラス越しに見る。",
+   "text_en": "Watch shogi games through the glass on Janjan Yokocho.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/11899/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-park",
+   "text_ja": "天王寺公園の「てんしば」は芝生の広場で、ベビーカーで歩けます。動物園は中学生以下200円。",
+   "text_en": "Tenshiba in Tennoji Park is an open lawn fine for strollers; zoo entry for children is ¥200.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0727s03803/data.html",
+    "https://jp.trip.com/blog/osakazoo/"
+   ]
+  },
+  {
+   "id": "acc-spa",
+   "text_ja": "スパワールドは料金に入湯税がかかり、深夜（0〜5時）の出入りは割増になります。",
+   "text_en": "Spa World adds bath tax, and a surcharge for coming or going between 0:00 and 5:00.",
+   "src": [
+    "https://pricey.jp/web/articles/5199"
+   ]
+  }
+ ]
+}

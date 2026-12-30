@@ -1,0 +1,657 @@
+{
+ "town_ja": [
+  "大分県西部、三隈川（筑後川上流）沿いの盆地の町。江戸時代は幕府直轄の天領で、町人地の豆田町が重要伝統的建造物群保存地区（2004年選定）に残ります。",
+  "豆田町は南北2本・東西5本の通りの町割りで、大火のあとに建てられた居蔵造の町家に酒蔵や羊羹店、約100軒の店が入ります。三隈川沿いの隈町は温泉宿の並ぶ一角で、5〜10月は屋形船の鵜飼。",
+  "名物は、もやしと豚肉を合わせ麺を鉄板で焦げ目がつくまで焼く日田やきそば。山あいの皿山には唐臼で土を砕く小鹿田焼の里があります。"
+ ],
+ "town_en": [
+  "A basin town on the Mikuma (upper Chikugo River) in western Oita. Under the shogunate it was directly administered, and its merchant quarter Mameda survives as a Preservation District (2004).",
+  "Mameda's grid of two north–south and five east–west streets is lined with fireproof igura-zukuri houses built after great fires, now holding breweries, yokan makers and about 100 shops. Kuma, on the river, has the onsen inns and cormorant fishing from May to October.",
+  "The local dish is Hita yakisoba — noodles fried on an iron plate until partly crisp with bean sprouts and pork. Up in the hills at Sarayama is Onta, where clay is crushed by water-driven pestles."
+ ],
+ "sight_notes": {
+  "mameda": {
+   "tip_ja": "JR久大本線日田駅から徒歩約15分。日田市のバス「豆田町」停留所もあります。",
+   "tip_en": "About 15 min on foot from JR Hita Station; a Hita city bus stops at 'Mameda-machi'.",
+   "miss_ja": "市山亭懐古館（江戸時代の料亭を改装）では、ひな人形を一年中展示しています。",
+   "miss_en": "Ichiyamatei Kaikokan, a converted Edo-period ryotei, displays hina dolls all year.",
+   "src": [
+    "https://www.bunka.go.jp/seisaku/bunkazai/shokai/hozonchiku/pdf/94428201_119.pdf",
+    "https://www.ana.co.jp/ja/jp/japan-travel-planner/oita/0000024.html"
+   ]
+  },
+  "ukai": {
+   "tip_ja": "屋形船の予約は日田温泉の旅館を通すのが一般的です。",
+   "tip_en": "Boats are usually booked through Hita Onsen inns.",
+   "src": [
+    "https://tabi-mag.jp/hita-ukai/",
+    "https://tabi-mag.jp/hita-kawabiraki/"
+   ]
+  },
+  "kuncho": {
+   "tip_ja": "所在地は豆田町6-31、JR日田駅から徒歩約20分。",
+   "tip_en": "6-31 Mameda-machi, about 20 min on foot from JR Hita.",
+   "src": [
+    "https://www.ana.co.jp/ja/jp/japan-travel-planner/oita/0000032.html"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "onta",
+   "band": "90",
+   "name_ja": "小鹿田焼の里（皿山）",
+   "name_en": "Onta pottery village (Sarayama)",
+   "short_ja": "小鹿田焼の里",
+   "short_en": "Onta",
+   "kind_label_ja": "唐臼の音が響く窯元の集落",
+   "kind_label_en": "Kiln hamlet with water-driven pestles",
+   "lat": 33.4277,
+   "lon": 130.9119,
+   "min": 45,
+   "what_ja": "川の水で動く唐臼で土を砕き、器を焼き続ける小さな集落。",
+   "what_en": "A small hamlet where water-powered pestles crush clay and families still fire pottery.",
+   "do_ja": [
+    "窯元めぐり",
+    "唐臼の音",
+    "10月の民陶祭"
+   ],
+   "do_en": [
+    "Visit the kilns",
+    "Hear the pestles",
+    "October pottery fair"
+   ],
+   "route_ja": "JR日田駅から日田バス小鹿田行きで約45分、終点「皿山」",
+   "route_en": "Hita Bus for Onta from JR Hita Station, about 45 min to the terminus 'Sarayama'",
+   "freq_ja": "バスは1日数本",
+   "freq_en": "A few buses a day",
+   "last_ja": "帰りのバスの時刻を先に確認",
+   "last_en": "Check the return bus first",
+   "cost_ja": "タクシーなら約30分",
+   "cost_en": "About 30 min by taxi",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 2000,
+   "src": [
+    "https://www.walkerplus.com/article/204933/",
+    "https://tabi-mag.jp/ontayakifes/"
+   ]
+  },
+  {
+   "id": "amagase",
+   "band": "30",
+   "name_ja": "天ヶ瀬温泉",
+   "name_en": "Amagase Onsen",
+   "short_ja": "天ヶ瀬",
+   "short_en": "Amagase",
+   "kind_label_ja": "玖珠川沿いの川湯",
+   "kind_label_en": "Riverside baths",
+   "lat": 33.2548,
+   "lon": 131.0238,
+   "min": 25,
+   "what_ja": "川沿いの共同露天風呂（川湯）で知られる温泉地。日帰り入浴ができる湯があります。",
+   "what_en": "Onsen known for riverside communal open-air baths, some open to day visitors.",
+   "do_ja": [
+    "川湯",
+    "日帰り入浴"
+   ],
+   "do_en": [
+    "Riverside baths",
+    "Day bathing"
+   ],
+   "route_ja": "JR久大本線で天ヶ瀬駅",
+   "route_en": "JR Kyudai Line to Amagase",
+   "freq_ja": "1〜2時間に1本程度",
+   "freq_en": "About every 1–2 hours",
+   "last_ja": "帰りの列車を確認",
+   "last_en": "Check the return train",
+   "cost_ja": "区間で異なります",
+   "cost_en": "By distance",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 300,
+   "src": [
+    "https://www.mapple.net/article/14241/"
+   ]
+  },
+  {
+   "id": "yufuin",
+   "band": "90",
+   "area": "yufuin",
+   "name_ja": "由布院",
+   "name_en": "Yufuin",
+   "short_ja": "由布院",
+   "short_en": "Yufuin",
+   "kind_label_ja": "由布岳の麓の温泉地",
+   "kind_label_en": "Onsen town below Mt Yufu",
+   "lat": 33.2665,
+   "lon": 131.3576,
+   "min": 55,
+   "what_ja": "金鱗湖と湯の坪街道。",
+   "what_en": "Lake Kinrin and Yunotsubo street.",
+   "do_ja": [
+    "金鱗湖"
+   ],
+   "do_en": [
+    "Lake Kinrin"
+   ],
+   "route_ja": "JR久大本線で由布院駅",
+   "route_en": "JR Kyudai Line to Yufuin",
+   "freq_ja": "特急と普通",
+   "freq_en": "Limited express and local trains",
+   "last_ja": "夜まで列車あり",
+   "last_en": "Trains into the evening",
+   "cost_ja": "区間で異なります",
+   "cost_en": "By distance",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 1300,
+   "src": [
+    "https://www.mapple.net/article/14241/"
+   ]
+  },
+  {
+   "id": "beppu",
+   "band": "day",
+   "area": "beppu",
+   "name_ja": "別府",
+   "name_en": "Beppu",
+   "short_ja": "別府",
+   "short_en": "Beppu",
+   "kind_label_ja": "湯けむりの温泉都市",
+   "kind_label_en": "Steaming onsen city",
+   "lat": 33.2794,
+   "lon": 131.5004,
+   "min": 86,
+   "what_ja": "由布院を経て別府へ。地獄めぐりと共同浴場。",
+   "what_en": "Via Yufuin to Beppu: the 'hells' and communal baths.",
+   "do_ja": [
+    "地獄めぐり",
+    "共同浴場"
+   ],
+   "do_en": [
+    "The hells",
+    "Communal baths"
+   ],
+   "route_ja": "JR久大本線で大分方面、日豊本線で別府駅",
+   "route_en": "JR Kyudai Line towards Oita, then the Nippo Line to Beppu",
+   "freq_ja": "特急ゆふ・ゆふいんの森が1日数本",
+   "freq_en": "Several Yufu / Yufuin no Mori expresses a day",
+   "last_ja": "夜まで列車あり",
+   "last_en": "Trains into the evening",
+   "cost_ja": "区間で異なります",
+   "cost_en": "By distance",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 2500,
+   "src": [
+    "https://www.mapple.net/article/14241/"
+   ]
+  },
+  {
+   "id": "hakata",
+   "band": "90",
+   "area": "hakata",
+   "name_ja": "博多",
+   "name_en": "Hakata",
+   "short_ja": "博多",
+   "short_en": "Hakata",
+   "kind_label_ja": "九州の玄関口",
+   "kind_label_en": "Kyushu's gateway",
+   "lat": 33.5897,
+   "lon": 130.4207,
+   "min": 82,
+   "what_ja": "久大本線の特急で博多へ。",
+   "what_en": "Kyudai Line limited express to Hakata.",
+   "do_ja": [
+    "屋台"
+   ],
+   "do_en": [
+    "Yatai"
+   ],
+   "route_ja": "JR久大本線・鹿児島本線で博多駅",
+   "route_en": "JR Kyudai and Kagoshima lines to Hakata",
+   "freq_ja": "特急は1日数本",
+   "freq_en": "Several limited expresses a day",
+   "last_ja": "夜まで列車あり",
+   "last_en": "Trains into the evening",
+   "cost_ja": "区間で異なります",
+   "cost_en": "By distance",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 2500,
+   "src": [
+    "https://www.mapple.net/article/14241/"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "yakisoba",
+   "name_ja": "日田やきそば",
+   "name_en": "Hita yakisoba",
+   "what_ja": "麺の一部が焦げて硬くなるまで鉄板で焼き、もやしと豚肉を合わせるのが基本。",
+   "what_en": "Noodles fried on an iron plate until partly crisp, with bean sprouts and pork.",
+   "order_ja": "やきそば",
+   "order_en": "Yakisoba",
+   "where_ja": "想夫恋総本店ほか市内の店",
+   "where_en": "Sofuren flagship and other shops",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.foodinjapan.org/kyushu/ooita/hita-yakisoba",
+    "https://bunshun.jp/articles/-/66342?page=3",
+    "https://rurubu.jp/andmore/spot/80040701"
+   ]
+  },
+  {
+   "id": "yokan",
+   "name_ja": "日田羊羹",
+   "name_en": "Hita yokan",
+   "what_ja": "豆田町の羊羹。赤司日田羊羹本舗は明治24年（1891年）創業。",
+   "what_en": "Mameda's sweet bean jelly; Akashi Hita Yokan Honpo dates from 1891.",
+   "order_ja": "羊羹",
+   "order_en": "Yokan",
+   "where_ja": "豆田町",
+   "where_en": "Mameda",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.ana.co.jp/ja/jp/japan-travel-planner/oita/0000032.html"
+   ]
+  },
+  {
+   "id": "sake",
+   "name_ja": "日田の地酒",
+   "name_en": "Hita sake",
+   "what_ja": "豆田町の造り酒屋クンチョウ酒造の酒。資料館で試飲できます。",
+   "what_en": "Sake from Kuncho Brewery in Mameda, with tastings at its museum.",
+   "order_ja": "試飲",
+   "order_en": "Tasting",
+   "where_ja": "薫長酒蔵資料館",
+   "where_en": "Kuncho Sake Brewery Museum",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.ana.co.jp/ja/jp/japan-travel-planner/oita/0000032.html"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "sofuren",
+   "cat": "food",
+   "name_ja": "想夫恋総本店",
+   "name_en": "Sofuren flagship",
+   "why_ja": "昭和32年創業とされる日田やきそばの店の総本店。",
+   "why_en": "Flagship of the Hita yakisoba chain said to date from 1957.",
+   "order_ja": "やきそば",
+   "order_en": "Yakisoba",
+   "hours_ja": "11:00〜22:00（L.O.21:30）",
+   "hours_en": "11:00–22:00 (L.O. 21:30)",
+   "closed_ja": "1月1日、社員研修日",
+   "closed_en": "1 January and staff-training days",
+   "station_ja": "日田市若宮町（JR日田駅から車・バス）",
+   "station_en": "Wakamiya-machi (car or bus from JR Hita)",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040701",
+    "https://retty.me/restaurant/100000067164/",
+    "https://bunshun.jp/articles/-/66342?page=3"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "kuncho-shop",
+   "cat": "souvenir",
+   "name_ja": "クンチョウ酒造（薫長酒蔵資料館）",
+   "name_en": "Kuncho Brewery",
+   "why_ja": "豆田町の造り酒屋。試飲・購入ができます。",
+   "why_en": "A Mameda brewery with tasting and sales.",
+   "order_ja": "地酒",
+   "order_en": "Local sake",
+   "station_ja": "JR日田駅から徒歩約20分（豆田町6-31）",
+   "station_en": "About 20 min from JR Hita (6-31 Mameda)",
+   "src": [
+    "https://www.ana.co.jp/ja/jp/japan-travel-planner/oita/0000032.html"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "akashi",
+   "cat": "sweets",
+   "name_ja": "赤司日田羊羹本舗",
+   "name_en": "Akashi Hita Yokan Honpo",
+   "why_ja": "明治24年創業の羊羹専門店。",
+   "why_en": "A yokan specialist since 1891.",
+   "order_ja": "羊羹",
+   "order_en": "Yokan",
+   "station_ja": "豆田町8-15（JR日田駅から徒歩約15分）",
+   "station_en": "8-15 Mameda (about 15 min from JR Hita)",
+   "src": [
+    "https://www.ana.co.jp/ja/jp/japan-travel-planner/oita/0000032.html"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  }
+ ],
+ "calendar": [
+  {
+   "id": "hina",
+   "months": [
+    2,
+    3
+   ],
+   "name_ja": "天領日田おひなまつり",
+   "name_en": "Tenryo Hita Doll Festival",
+   "when_ja": "2月中旬〜3月末（2026年は2月15日〜3月31日）",
+   "when_en": "Mid-Feb–end Mar (15 Feb–31 Mar 2026)",
+   "what_ja": "市内12か所の旧家や資料館でひな人形と道具を公開。2月下旬には桂林荘公園で豆田流しびな。",
+   "what_en": "Hina dolls displayed at 12 old houses and museums; Mameda doll-floating at Keirinso Park in late February.",
+   "src": [
+    "https://tabi-mag.jp/tenryouhita-hinafes/",
+    "https://rurubu.jp/andmore/spot/20001057"
+   ]
+  },
+  {
+   "id": "ukai",
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "name_ja": "三隈川の鵜飼",
+   "name_en": "Mikuma River cormorant fishing",
+   "when_ja": "5月20日〜10月31日",
+   "when_en": "20 May–31 Oct",
+   "what_ja": "屋形船から見物。問い合わせは日田温泉協同組合。",
+   "what_en": "Watched from yakata-bune; contact the Hita Onsen cooperative.",
+   "src": [
+    "https://tabi-mag.jp/hita-ukai/",
+    "https://tabi-mag.jp/hita-kawabiraki/"
+   ]
+  },
+  {
+   "id": "kawabiraki",
+   "months": [
+    5
+   ],
+   "name_ja": "日田川開き観光祭",
+   "name_en": "Hita River-Opening Festival",
+   "when_ja": "5月下旬（2026年は第79回）",
+   "when_en": "Late May (79th in 2026)",
+   "what_ja": "鵜飼のシーズンの始まりを告げる観光祭。",
+   "what_en": "The festival that opens the cormorant-fishing season.",
+   "src": [
+    "https://tabi-mag.jp/hita-kawabiraki/"
+   ]
+  },
+  {
+   "id": "gion",
+   "months": [
+    7
+   ],
+   "name_ja": "日田祇園",
+   "name_en": "Hita Gion",
+   "when_ja": "7月20日過ぎの土日",
+   "when_en": "The weekend after 20 July",
+   "what_ja": "300年の伝統とされ、9基の山鉾が豆田地区などを巡行。夜は提灯が灯ります。",
+   "what_en": "A festival said to be 300 years old: nine floats process through Mameda, lit with lanterns at night.",
+   "src": [
+    "https://www.ana.co.jp/ja/jp/japan-travel-planner/oita/0000024.html"
+   ]
+  },
+  {
+   "id": "onta",
+   "months": [
+    10
+   ],
+   "name_ja": "小鹿田焼民陶祭",
+   "name_en": "Onta Pottery Fair",
+   "when_ja": "10月",
+   "when_en": "October",
+   "what_ja": "皿山の窯元が器を並べる祭り。",
+   "what_en": "Sarayama's kilns show and sell their ware.",
+   "src": [
+    "https://tabi-mag.jp/ontayakifes/"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "onta-bus",
+   "text_ja": "小鹿田行きの日田バスは本数が少なく、終点「皿山」で帰りの便を逃すとタクシー（日田駅まで約30分）になります。",
+   "text_en": "Hita Bus to Onta is infrequent; miss the return from 'Sarayama' and it's a taxi (about 30 min to Hita Station).",
+   "src": [
+    "https://tabi-mag.jp/ontayakifes/",
+    "https://www.walkerplus.com/article/204933/"
+   ]
+  },
+  {
+   "id": "ukai-book",
+   "text_ja": "鵜飼の屋形船は旅館経由の予約が中心。期間（5月20日〜10月31日）外は運航しません。",
+   "text_en": "Yakata-bune for cormorant fishing are booked mainly through inns and run only from 20 May to 31 October.",
+   "src": [
+    "https://tabi-mag.jp/hita-ukai/"
+   ]
+  },
+  {
+   "id": "sofuren",
+   "text_ja": "「想夫恋」の定休日は掲載で異なります（無休、1月1日と研修日休みなど）。",
+   "text_en": "Sofuren's closing days vary between listings.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040701",
+    "https://retty.me/restaurant/100000067164/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "豆田町と日田やきそば",
+   "title_en": "Mameda and Hita yakisoba",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "JR日田駅から豆田町へ（徒歩約15分）",
+     "x_en": "Walk from JR Hita to Mameda (about 15 min)"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "薫長酒蔵資料館（無料、試飲あり）",
+     "x_en": "Kuncho Sake Brewery Museum (free, tasting)"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "赤司日田羊羹本舗",
+     "x_en": "Akashi Hita Yokan Honpo"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "想夫恋で日田やきそば",
+     "x_en": "Hita yakisoba at Sofuren"
+    }
+   ],
+   "src": [
+    "https://www.ana.co.jp/ja/jp/japan-travel-planner/oita/0000024.html",
+    "https://www.ana.co.jp/ja/jp/japan-travel-planner/oita/0000032.html",
+    "https://rurubu.jp/andmore/spot/80040701"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "小鹿田焼の里と豆田町",
+   "title_en": "Onta and Mameda",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "日田バス小鹿田行きで皿山へ（約45分）",
+     "x_en": "Hita Bus to Sarayama (about 45 min)"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "唐臼の音を聞きながら窯元めぐり",
+     "x_en": "Walk the kilns to the sound of the pestles"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "バスで日田へ戻り日田やきそば",
+     "x_en": "Bus back to Hita for yakisoba"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "豆田町の町並み",
+     "x_en": "Mameda's streets"
+    }
+   ],
+   "src": [
+    "https://www.walkerplus.com/article/204933/",
+    "https://tabi-mag.jp/ontayakifes/",
+    "https://www.bunka.go.jp/seisaku/bunkazai/shokai/hozonchiku/pdf/94428201_119.pdf"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "夏の夜：屋形船の鵜飼",
+   "title_en": "Summer night: cormorant fishing",
+   "steps": [
+    {
+     "t": "16:00",
+     "x_ja": "隈町の温泉宿にチェックイン",
+     "x_en": "Check in to a Kuma onsen inn"
+    },
+    {
+     "t": "18:30",
+     "x_ja": "三隈川の屋形船に乗船",
+     "x_en": "Board a yakata-bune on the Mikuma"
+    },
+    {
+     "t": "19:30",
+     "x_ja": "鵜飼を見物（5月20日〜10月31日）",
+     "x_en": "Watch the cormorant fishing (20 May–31 Oct)"
+    }
+   ],
+   "src": [
+    "https://tabi-mag.jp/hita-ukai/",
+    "https://tabi-mag.jp/hita-kawabiraki/",
+    "https://www.mapple.net/article/14241/"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-mameda",
+   "name_ja": "豆田町の居蔵造の町家",
+   "name_en": "Mameda's igura-zukuri houses",
+   "text_ja": "大火のあとに建てられた土蔵造りの町家の通り。",
+   "text_en": "Streets of fireproof storehouse-style townhouses.",
+   "best_ja": "昼",
+   "best_en": "Daytime",
+   "src": [
+    "https://www.bunka.go.jp/seisaku/bunkazai/shokai/hozonchiku/pdf/94428201_119.pdf"
+   ]
+  },
+  {
+   "id": "v-ukai",
+   "name_ja": "屋形船と篝火",
+   "name_en": "Boats and torches",
+   "text_ja": "三隈川の夜の鵜飼。",
+   "text_en": "Night fishing on the Mikuma.",
+   "best_ja": "5〜10月の夜",
+   "best_en": "May–Oct evenings",
+   "src": [
+    "https://tabi-mag.jp/hita-ukai/"
+   ]
+  },
+  {
+   "id": "v-gion",
+   "name_ja": "日田祇園の山鉾",
+   "name_en": "Hita Gion floats",
+   "text_ja": "提灯をともした9基の山鉾。",
+   "text_en": "Nine floats lit with lanterns.",
+   "best_ja": "7月下旬の夜",
+   "best_en": "Late July evenings",
+   "src": [
+    "https://www.ana.co.jp/ja/jp/japan-travel-planner/oita/0000024.html"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "st-mameda",
+   "name_ja": "豆田町",
+   "name_en": "Mameda-machi",
+   "text_ja": "南北2本・東西5本の通りに約100軒の店。",
+   "text_en": "About 100 shops on two north–south and five east–west streets.",
+   "src": [
+    "https://www.bunka.go.jp/seisaku/bunkazai/shokai/hozonchiku/pdf/94428201_119.pdf",
+    "https://www.ana.co.jp/ja/jp/japan-travel-planner/oita/0000024.html"
+   ]
+  }
+ ],
+ "baths": [
+  {
+   "id": "b-amagase",
+   "name_ja": "天ヶ瀬温泉の川湯",
+   "name_en": "Amagase riverside baths",
+   "text_ja": "川沿いの共同露天風呂。日帰り入浴ができる湯があります。",
+   "text_en": "Riverside communal open-air baths, some open to day visitors.",
+   "src": [
+    "https://www.mapple.net/article/14241/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-kaikokan",
+   "text_ja": "市山亭懐古館で一年中展示のひな人形。",
+   "text_en": "Year-round hina dolls at Ichiyamatei Kaikokan.",
+   "src": [
+    "https://www.ana.co.jp/ja/jp/japan-travel-planner/oita/0000024.html"
+   ]
+  },
+  {
+   "id": "mh-kuncho",
+   "text_ja": "薫長酒蔵資料館の試飲（無料）。",
+   "text_en": "Tasting at the Kuncho museum (free entry).",
+   "src": [
+    "https://www.ana.co.jp/ja/jp/japan-travel-planner/oita/0000032.html"
+   ]
+  },
+  {
+   "id": "mh-amagase",
+   "text_ja": "JR久大本線で天ヶ瀬温泉の川湯へ。",
+   "text_en": "JR Kyudai Line to Amagase's riverside baths.",
+   "src": [
+    "https://www.mapple.net/article/14241/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-walk",
+   "text_ja": "JR日田駅から豆田町は徒歩約15分、平坦な道です。",
+   "text_en": "Mameda is about 15 min on flat ground from JR Hita.",
+   "src": [
+    "https://www.ana.co.jp/ja/jp/japan-travel-planner/oita/0000024.html"
+   ]
+  },
+  {
+   "id": "acc-onta",
+   "text_ja": "小鹿田焼の里は山あいの集落で、窯元の間は坂道があります（日田バス終点「皿山」）。",
+   "text_en": "Onta is a hillside hamlet with slopes between kilns (Hita Bus terminus 'Sarayama').",
+   "src": [
+    "https://www.walkerplus.com/article/204933/"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

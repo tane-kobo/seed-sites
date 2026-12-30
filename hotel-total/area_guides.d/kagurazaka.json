@@ -1,0 +1,170 @@
+{
+ "tagline_ja": "花街の石畳の路地、毘沙門天、隈研吾の赤城神社。坂の上下に老舗の甘味と肉まん",
+ "tagline_en": "Cobbled geisha-quarter lanes, Bishamonten temple and Kengo Kuma's Akagi Shrine — with old sweet shops and steamed buns up and down the slope",
+ "intro_ja": "神楽坂は、飯田橋駅から坂を上る神楽坂通りと、その両側の石畳の路地の町です。今も料亭が残る花街で、兵庫横丁や芸者小道（熱海湯階段）に黒塀が続きます。坂の中ほどに毘沙門天の善國寺、上に隈研吾が手がけた赤城神社。甘味の紀の善（2025年に再開）、昭和32年創業の五十番の肉まん。飯田橋から小石川後楽園も歩けます。",
+ "intro_en": "Kagurazaka is the slope of Kagurazaka-dori climbing from Iidabashi Station, plus the cobbled lanes on either side. It is still a working geisha quarter with ryotei restaurants, black fences lining Hyogo Yokocho and the Geisha Lane (Atamiyu steps). Halfway up is Zenkokuji (Bishamonten); at the top, Kengo Kuma's Akagi Shrine. Sweets at Kinozen (reopened 2025) and big steamed buns at Gojuban (since 1957); Koishikawa Korakuen garden is a walk from Iidabashi.",
+ "known_for": [
+  "dining",
+  "culture",
+  "temples-shrines",
+  "local-life"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "calm",
+  "night": "moderate",
+  "best_time_ja": "夕方の路地。7月下旬の神楽坂まつり",
+  "best_time_en": "Lanes at dusk; the Kagurazaka Festival in late July"
+ },
+ "stay_if_ja": [
+  "東西線・大江戸線・JRのそろう静かな町に泊まりたい",
+  "路地の小さな店で夕食を"
+ ],
+ "stay_if_en": [
+  "You want a quiet base with Tozai, Oedo and JR lines",
+  "You want dinner in small lane-side restaurants"
+ ],
+ "skip_if_ja": [
+  "大きな観光名所を見たい"
+ ],
+ "skip_if_en": [
+  "You're after big sights"
+ ],
+ "highlights": [
+  {
+   "id": "bishamon",
+   "name_ja": "善國寺（神楽坂毘沙門天）",
+   "name_en": "Zenkokuji (Kagurazaka Bishamonten)",
+   "type": "culture",
+   "desc_ja": "神楽坂通りの中ほどの朱の寺。7月のほおずき市の会場。",
+   "desc_en": "The vermilion temple halfway up the slope, home to July's lantern-plant fair.",
+   "mins": 15,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [],
+   "commons_query": "Zenkokuji Kagurazaka",
+   "wikipedia_en": "Zenkoku-ji (Tokyo)",
+   "lat": 35.7015,
+   "lon": 139.7378
+  },
+  {
+   "id": "akagi",
+   "name_ja": "赤城神社",
+   "name_en": "Akagi Shrine",
+   "type": "culture",
+   "desc_ja": "牛込の総鎮守。2010年に隈研吾の監修で再建されたガラスの社殿。境内にカフェ。",
+   "desc_en": "Ushigome's guardian shrine, rebuilt in glass under Kengo Kuma in 2010, with a café in the grounds.",
+   "mins": 20,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [],
+   "commons_query": "Akagi Shrine Kagurazaka",
+   "wikipedia_en": "Akagi Shrine",
+   "lat": 35.7046,
+   "lon": 139.7338
+  },
+  {
+   "id": "hyogo",
+   "name_ja": "兵庫横丁と芸者小道",
+   "name_en": "Hyogo Yokocho and Geisha Lane",
+   "type": "culture",
+   "desc_ja": "料亭の黒塀と石畳の路地。新宿区まちなみ景観賞。",
+   "desc_en": "Cobbled lanes with ryotei black fences; winner of a Shinjuku townscape award.",
+   "mins": 30,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [],
+   "commons_query": "Hyogo Yokocho Kagurazaka",
+   "wikipedia_en": "Kagurazaka",
+   "lat": 35.702,
+   "lon": 139.7383
+  },
+  {
+   "id": "korakuen",
+   "name_ja": "小石川後楽園",
+   "name_en": "Koishikawa Korakuen",
+   "type": "nature",
+   "desc_ja": "水戸徳川家の江戸屋敷の大名庭園。",
+   "desc_en": "The Edo-era stroll garden of the Mito Tokugawa residence.",
+   "mins": 60,
+   "cost_ja": "一般300円",
+   "cost_en": "¥300",
+   "fee": 300,
+   "when_ja": "9:00〜17:00（入園16:30まで）、12/29〜1/1休",
+   "when_en": "9:00–17:00 (last entry 16:30); closed 29 Dec–1 Jan",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Koishikawa Korakuen",
+   "wikipedia_en": "Koishikawa Kōrakuen",
+   "lat": 35.7056,
+   "lon": 139.7497
+  },
+  {
+   "id": "street",
+   "name_ja": "神楽坂通り",
+   "name_en": "Kagurazaka-dori",
+   "type": "shopping",
+   "desc_ja": "飯田橋から上る坂の商店街。甘味と和雑貨。",
+   "desc_en": "The shopping slope up from Iidabashi: sweets and Japanese crafts.",
+   "mins": 40,
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Kagurazaka street",
+   "wikipedia_en": "Kagurazaka",
+   "lat": 35.7012,
+   "lon": 139.7395
+  }
+ ],
+ "half_day": [
+  4,
+  0,
+  2,
+  1
+ ],
+ "budget": {
+  "lunch": [
+   1200,
+   3000
+  ],
+  "dinner": [
+   3000,
+   10000
+  ],
+  "drink": [
+   600,
+   1000
+  ],
+  "cafe": [
+   600,
+   1300
+  ]
+ },
+ "local_take_ja": "定番の歩き方は、坂を飯田橋から上り、紀の善で抹茶ババロア、毘沙門天の向かいから兵庫横丁へ入り、芸者小道を抜けて熱海湯の前に出るコースです。帰りは坂上の神楽坂駅から東西線。",
+ "local_take_en": "The classic walk goes up from Iidabashi, stops at Kinozen for matcha bavarois, ducks into Hyogo Yokocho opposite Bishamonten, follows the Geisha Lane down past Atamiyu, and leaves from Kagurazaka station at the top on the Tozai Line.",
+ "good_to_know_ja": [
+  "坂の上の神楽坂駅は東西線だけ。JR・大江戸線は坂下の飯田橋駅",
+  "小石川後楽園は12月29日〜1月1日休園"
+ ],
+ "good_to_know_en": [
+  "Kagurazaka station at the top is Tozai Line only; JR and Oedo are at Iidabashi at the bottom",
+  "Koishikawa Korakuen closes 29 Dec–1 Jan"
+ ],
+ "sources": [
+  "https://www.timeout.jp/tokyo/ja/news/kagurazaka-kinozen-reopen-071625",
+  "https://www.gltjp.com/ja/directory/item/11173/",
+  "https://summer.walkerplus.com/odekake/detail_e/ar0313e71549/data.html",
+  "https://www.city.bunkyo.lg.jp/bunka/kanko/spot/teien/korakuen.html",
+  "https://tabi-mag.jp/tk1718/",
+  "https://www.kanko-shinjuku.jp/pdf/plus_v06_14.pdf"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

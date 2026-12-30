@@ -1,0 +1,107 @@
+{
+ "checked": "2026-12-30",
+ "title_ja": "雪の日本 2027：雪まつり・樹氷・流氷と冬の移動の注意｜Jimoto Japan",
+ "title_en": "Snow in Japan 2027: Festivals, Rime Ice & Drift Ice |",
+ "desc_ja": "さっぽろ雪まつり、小樽雪あかりの路、横手のかまくら、蔵王の樹氷、オホーツクの流氷、地獄谷の猿、白川郷のライトアップ。日程の決まり方と、雪の日の交通の注意。",
+ "desc_en": "Sapporo Snow Festival, Otaru's snow lanterns, Yokote's kamakura huts, Zao's snow monsters, Okhotsk drift ice, Jigokudani's snow monkeys and Shirakawa-go lit up — dates and winter travel cautions.",
+ "h1_ja": "雪の日本（2027年1〜2月）",
+ "h1_en": "Snow in Japan (January–February 2027)",
+ "card_ja": "雪まつり・樹氷・流氷、スキー場、雪の日の交通の注意",
+ "card_en": "Snow festivals, rime ice, drift ice, ski areas and winter travel cautions",
+ "lead_ja": "雪の行事と景色は1月下旬から2月中旬に集中します。さっぽろ雪まつり（2027年は2月4〜11日）と小樽雪あかりの路が同じ週に重なり、東北では横手のかまくら・弘前城雪燈籠まつり・大内宿雪まつりが2月の週末に続きます。蔵王の樹氷とオホーツク海の流氷は自然が相手で、見られる時期は年によって変わります。雪の多い地方への移動は、大雪による欠航・運休を前提に予定を組みます。",
+ "lead_en": "Snow events and scenery peak from late January to mid-February. The Sapporo Snow Festival (4–11 February 2027) overlaps with Otaru's Snow Light Path, and in Tohoku the Yokote kamakura, Hirosaki Castle snow lanterns and Ouchi-juku snow festival follow on February weekends. Zao's rime ice and the Okhotsk drift ice depend on the weather and vary year to year. Plan travel to snowy regions on the assumption that heavy snow can cancel flights and trains.",
+ "sections": [
+  {
+   "id": "fest",
+   "h_ja": "雪と氷の祭り",
+   "h_en": "Snow and ice festivals",
+   "items": [
+    {
+     "mref": "02/snowfes"
+    },
+    {
+     "mref": "02/yukiakari"
+    },
+    {
+     "mref": "02/yokote"
+    },
+    {
+     "mref": "02/hirosaki-snow"
+    },
+    {
+     "mref": "02/ouchi"
+    },
+    {
+     "mref": "01/shirakawago-light"
+    },
+    {
+     "mref": "01/shikotsu-ice"
+    }
+   ],
+   "auto": {
+    "rx": "雪まつり|雪燈籠|雪あかり|雪灯路|雪の灯り|かっちん|冬花火|花火物語",
+    "not": "会場",
+    "cat": "festival"
+   }
+  },
+  {
+   "id": "scene",
+   "h_ja": "雪景色・樹氷・流氷",
+   "h_en": "Snowscapes, rime ice and drift ice",
+   "items": [
+    {
+     "mref": "01/zao-juhyo"
+    },
+    {
+     "mref": "01/drift-ice"
+    },
+    {
+     "mref": "01/snowmonkey"
+    },
+    {
+     "mref": "01/fuji-winter"
+    },
+    {
+     "mref": "01/ginzan-ban"
+    }
+   ],
+   "auto": {
+    "rx": "雪の|冬の富|樹氷|冬の富良野|八甲田|湯けむり",
+    "not": "スキー|雪の大谷",
+    "cat": "nature",
+    "kind": "typical",
+    "skip": [
+     "nagano/snowmonkey"
+    ]
+   }
+  },
+  {
+   "id": "ski",
+   "h_ja": "スキー場（滑らない人の過ごし方も）",
+   "h_en": "Ski areas",
+   "items": [],
+   "auto": {
+    "rx": "スキー",
+    "not": "春スキー",
+    "cat": "event"
+   }
+  },
+  {
+   "id": "caution",
+   "h_ja": "雪の日の移動と冬だけの休み",
+   "h_en": "Getting around in snow and winter-only closures",
+   "items": [
+    {
+     "mref": "01/snow-disruption"
+    },
+    {
+     "mref": "01/icy-sapporo"
+    }
+   ],
+   "auto": {
+    "rx": "マイカー規制|冬の減便|冬の短縮|冬の北風|水曜休み",
+    "cat": "caution"
+   }
+  }
+ ]
+}

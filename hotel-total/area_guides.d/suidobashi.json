@@ -212,8 +212,8 @@
    "area": "ikebukuro"
   }
  ],
- "local_take_ja": "地元の人は、試合の前に神保町でカレーを食べてから球場へ向かいます。終了直後の駅は混むので、少し時間をずらして帰ります。",
- "local_take_en": "Fans grab curry in Jimbocho before the game and linger a while afterwards to avoid the post-game station crush.",
+ "local_take_ja": "試合の前に三田線で1駅の神保町でカレー、という組み合わせが定番です。終演直後の水道橋駅は混むため、後楽園駅を使うか時間をずらすと移動しやすくなります。",
+ "local_take_en": "A classic pairing is curry in Jimbocho, one stop on the Mita Line, before the game. Suidobashi Station jams right after events; Korakuen Station or a later departure is easier.",
  "good_to_know_ja": [
   "水道橋駅（JR・都営三田線）と後楽園駅（丸ノ内線・南北線）は別の駅です",
   "ドームのイベントの日は、終了後のJR水道橋駅に入場規制がかかることがあります"

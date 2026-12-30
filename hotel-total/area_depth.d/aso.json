@@ -1,0 +1,757 @@
+{
+ "town_ja": [
+  "東西約18km・南北約25kmのカルデラの中に町と田畑が広がる土地。中央に阿蘇五岳、周りを外輪山が囲み、JR豊肥本線の阿蘇駅・宮地駅がカルデラの北側にあります。",
+  "中岳は2026年8月14日に噴火警戒レベル3に上がり、9月1日に2に下がりました（12月も2のまま、火口から概ね1kmは立入禁止）。7月28日の熊本地震と重なり、阿蘇広域観光連盟は行ける場所の地図を公開しています。",
+  "食べるのはあか牛（いまきん食堂のあか牛丼）と、門前町の馬ロッケ・あか牛串。湧き水は門前町の水基36か所と、南阿蘇の白川水源（毎分約60トン）。"
+ ],
+ "town_en": [
+  "Towns and fields on the floor of a caldera about 18 km by 25 km, with the Five Peaks in the middle and the rim all around; JR Hohi Line's Aso and Miyaji stations are on the northern side.",
+  "Nakadake went to alert level 3 on 14 August 2026 and back to 2 on 1 September (still 2 in December; no entry within about 1 km). With the 28 July Kumamoto earthquake on top, the Aso tourism federation published a map of what's open.",
+  "Eat akaushi beef (Imakin Shokudo's akaushi bowl), and horse-meat croquettes and akaushi skewers in the shrine town. For spring water: 36 'mizuki' spouts in the shrine town and Shirakawa Spring in Minami-Aso (about 60 tonnes a minute)."
+ ],
+ "sight_notes": {
+  "kusasenri": {
+   "tip_ja": "阿蘇駅前から産交バス「阿蘇登山線」で「草千里阿蘇火山博物館前」（約25分・1,000円）。レベル2の間も草千里までは行けます。",
+   "tip_en": "Sanko Bus 'Aso Tozan Line' from Aso Station to 'Kusasenri Aso Volcano Museum' (about 25 min, ¥1,000). Kusasenri stays open at level 2.",
+   "miss_ja": "バスの途中、右手に円錐形の米塚が見えます。",
+   "miss_en": "On the way up, watch for the perfect cone of Komezuka.",
+   "src": [
+    "https://www.bushikaku.net/article/173318/",
+    "https://www.veltra.com/jp/japan/kumamoto/a/179705"
+   ]
+  },
+  "nakadake": {
+   "tip_ja": "レベル1の時だけ、阿蘇山上ターミナル（阿蘇駅からバス約35分）から火口シャトル（800円・約5分）。2026年8〜12月は閉鎖が続いています。",
+   "tip_en": "Only at level 1 does the crater shuttle (¥800, about 5 min) run from the Asosanjo terminal (about 35 min by bus from Aso Station). It has stayed closed from August to December 2026.",
+   "miss_ja": "火口が開いていても、火山ガス（二酸化硫黄）が多い日は止まります。ぜんそくのある人は近づきません。",
+   "miss_en": "Even when open, it shuts on high-gas days (sulphur dioxide); people with asthma should stay away.",
+   "src": [
+    "https://www.bushikaku.net/article/173318/",
+    "https://www.jma.go.jp/jma/press/2609/01b/asosan_20260901.html",
+    "https://www.data.jma.go.jp/vois/data/report/volinfo/VK20261225160000_503.html"
+   ]
+  },
+  "asojinja": {
+   "tip_ja": "JR宮地駅から徒歩約15〜20分。鳥居前の水基「神之泉」は長寿の水とされます。",
+   "tip_en": "About 15–20 min on foot from JR Miyaji Station. The spout before the torii, 'Kami no Izumi', is said to bring long life.",
+   "miss_ja": "楼門は部材の約7割を再利用し、基礎に鉄骨を入れて同じ規模の地震に耐えるようにしました。",
+   "miss_en": "About 70% of the gate's original timbers were reused, with a steel-reinforced base to withstand a quake of the same size.",
+   "src": [
+    "https://www.city.aso.kumamoto.jp/files/uploads/2024/11/5-6.pdf",
+    "https://sp.m.jiji.com/english/show/29996",
+    "https://www.kumanichi.com/articles/1256221"
+   ]
+  },
+  "daikanbo": {
+   "tip_ja": "JR阿蘇駅から車で約30分。雲海は阿蘇市観光協会の「大観峰 雲海ライブカメラ」で確かめてから。茶店は8:30〜17:00。",
+   "tip_en": "About 30 min by car from JR Aso Station. Check the Aso tourism association's Daikanbo live camera before setting off for the cloud sea; the tea house is open 8:30–17:00.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040111",
+    "https://www.gltjp.com/ja/directory/item/12805/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "monzen",
+   "band": "walk",
+   "name_ja": "門前町商店街の水基巡り",
+   "name_en": "Spring-spout walk in the shrine town",
+   "short_ja": "水基巡り",
+   "short_en": "Mizuki walk",
+   "kind_label_ja": "湧き水の商店街",
+   "kind_label_en": "Spring-water shopping street",
+   "lat": 32.948,
+   "lon": 131.116,
+   "min": 5,
+   "what_ja": "阿蘇神社の横参道の商店街。店ごとに湧き水の「水基」があり、36か所に愛称がついています。",
+   "what_en": "The shopping street on Aso Shrine's side approach, where each shop has its own named spring spout — 36 in all.",
+   "do_ja": [
+    "水基を飲み比べる",
+    "阿蘇とり宮の馬ロッケ",
+    "たのやのシュー"
+   ],
+   "do_en": [
+    "Taste water from different spouts",
+    "Torimiya's horse-meat croquette",
+    "Tanoya's cream puffs"
+   ],
+   "route_ja": "JR豊肥本線の宮地駅から徒歩約15〜20分",
+   "route_en": "About 15–20 min on foot from Miyaji Station (JR Hohi Line)",
+   "freq_ja": "歩いて回れます",
+   "freq_en": "On foot",
+   "last_ja": "店は夕方に閉まります",
+   "last_en": "Shops close by early evening",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 0,
+   "src": [
+    "https://www.city.aso.kumamoto.jp/files/uploads/2024/11/5-6.pdf",
+    "https://www.mlit.go.jp/tagengo-db/R1-02869.html",
+    "https://rurubu.jp/andmore/article/17940"
+   ]
+  },
+  {
+   "id": "uchinomaki",
+   "band": "30",
+   "name_ja": "内牧温泉",
+   "name_en": "Uchinomaki Onsen",
+   "short_ja": "内牧温泉",
+   "short_en": "Uchinomaki",
+   "kind_label_ja": "カルデラの中の温泉街",
+   "kind_label_en": "Spa town on the caldera floor",
+   "lat": 32.9707,
+   "lon": 131.0473,
+   "min": 20,
+   "what_ja": "阿蘇のカルデラの北側にある温泉街。宿の日帰り入浴や共同湯があります。",
+   "what_en": "A spa town on the northern caldera floor with inn day baths and community bathhouses.",
+   "do_ja": [
+    "ホテル角萬の日帰り入浴（500円、15〜21時）",
+    "共同湯（200円程度）"
+   ],
+   "do_en": [
+    "Day bathing at Hotel Kadoman (¥500, 15:00–21:00)",
+    "Community baths (around ¥200)"
+   ],
+   "route_ja": "阿蘇駅から九州産交バス「内牧」方面で「内牧温泉入口」（約20分）",
+   "route_en": "Kyushu Sanko bus from Aso Station toward Uchinomaki to 'Uchinomaki Onsen Iriguchi' (about 20 min)",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "夜のバスは少ない",
+   "last_en": "Few buses at night",
+   "cost_ja": "入浴200〜500円",
+   "cost_en": "¥200–500",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 500,
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040130",
+    "https://onsen.nifty.com/uchinomaki-onsen/"
+   ]
+  },
+  {
+   "id": "shirakawa",
+   "band": "90",
+   "name_ja": "白川水源",
+   "name_en": "Shirakawa Spring",
+   "short_ja": "白川水源",
+   "short_en": "Shirakawa",
+   "kind_label_ja": "毎分60トンの湧き水",
+   "kind_label_en": "Spring of 60 t a minute",
+   "lat": 32.826,
+   "lon": 131.089,
+   "min": 60,
+   "what_ja": "南阿蘇の白川の源流。水温約14度の水が毎分約60トン湧き出します。",
+   "what_en": "The source of the Shirakawa River in Minami-Aso: about 60 tonnes a minute of 14°C water.",
+   "do_ja": [
+    "水底から砂を巻き上げて湧く様子を見る",
+    "ひしゃくで水を汲む（容器を直接入れない）"
+   ],
+   "do_en": [
+    "Watch sand churn where the water wells up",
+    "Fill a bottle with the ladle (don't dip containers in)"
+   ],
+   "route_ja": "南阿蘇鉄道の南阿蘇白川水源駅から徒歩約15分",
+   "route_en": "About 15 min on foot from Minami-Aso Shirakawa-suigen Station (Minami-Aso Railway)",
+   "freq_ja": "南阿蘇鉄道は平日11〜12往復",
+   "freq_en": "Minami-Aso Railway about 11–12 round trips on weekdays",
+   "last_ja": "阿蘇駅側からは車が便利（カルデラの南側）",
+   "last_en": "Easier by car from the Aso Station side (it's on the south side of the caldera)",
+   "cost_ja": "環境保全協力金 高校生以上100円",
+   "cost_en": "¥100 conservation fee (high-school age and up)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 100,
+   "src": [
+    "https://tabi-mag.jp/ku0050/",
+    "https://www.jeepe.jp/ja/articles/shirakawa-spring-guide-1977",
+    "https://tabiris.com/archives/minamiaso20230715/"
+   ]
+  },
+  {
+   "id": "minamiaso",
+   "band": "90",
+   "name_ja": "南阿蘇鉄道",
+   "name_en": "Minami-Aso Railway",
+   "short_ja": "南阿蘇鉄道",
+   "short_en": "Minami-Aso Railway",
+   "kind_label_ja": "カルデラの南を走るトロッコ",
+   "kind_label_en": "Open-car train across the southern caldera",
+   "lat": 32.818,
+   "lon": 131.121,
+   "min": 60,
+   "what_ja": "2016年の地震で被災し、2023年7月15日に7年3か月ぶりに全線再開した立野〜高森の鉄道。土休日はトロッコ列車も走ります。",
+   "what_en": "The Tateno–Takamori line, damaged in 2016 and fully reopened on 15 July 2023 after 7 years and 3 months; open-car trains run on weekends and holidays.",
+   "do_ja": [
+    "トロッコ列車（土休日、2往復）",
+    "第一白川橋梁を渡る"
+   ],
+   "do_en": [
+    "Open-car train (weekends/holidays, 2 round trips)",
+    "Cross the rebuilt First Shirakawa Bridge"
+   ],
+   "route_ja": "JR豊肥本線で立野駅へ出て乗り換え（早朝はJR肥後大津駅への直通が1日2往復）",
+   "route_en": "JR Hohi Line to Tateno and change (two early-morning round trips run through to JR Higo-Ozu)",
+   "freq_ja": "平日11〜12往復、土休日は最大14往復（2023年の再開時）",
+   "freq_en": "11–12 round trips on weekdays, up to 14 on weekends (at the 2023 reopening)",
+   "last_ja": "2026年の地震の後の運行は南阿蘇鉄道の案内で確かめます",
+   "last_en": "Check the railway's notices for service after the 2026 earthquake",
+   "cost_ja": "区間で違います（トロッコは整理券）",
+   "cost_en": "Fare by distance (open car needs a ticket)",
+   "season_ja": "トロッコは春〜秋の土休日",
+   "season_en": "Open cars on weekends spring–autumn",
+   "yen": 1000,
+   "src": [
+    "https://www.kumanichi.com/articles/934373",
+    "https://tabiris.com/archives/minamiaso20230715/"
+   ]
+  },
+  {
+   "id": "kurokawa",
+   "band": "90",
+   "area": "kurokawa",
+   "name_ja": "黒川温泉",
+   "name_en": "Kurokawa Onsen",
+   "short_ja": "黒川温泉",
+   "short_en": "Kurokawa",
+   "kind_label_ja": "入湯手形の温泉地",
+   "kind_label_en": "Bath-pass onsen town",
+   "lat": 33.0757,
+   "lon": 131.1412,
+   "min": 60,
+   "what_ja": "外輪山の北、谷あいの温泉地。木の入湯手形で露天風呂を3つめぐれます。",
+   "what_en": "The valley spa town north of the rim; a wooden pass gets you into three open-air baths.",
+   "do_ja": [
+    "入湯手形で3湯",
+    "冬は湯あかり（17:00〜21:30）"
+   ],
+   "do_en": [
+    "Three baths on the tegata",
+    "Winter lanterns (17:00–21:30)"
+   ],
+   "route_ja": "九州横断バスで阿蘇駅方面から黒川温泉へ",
+   "route_en": "Kyushu Odan Bus from the Aso Station area to Kurokawa",
+   "freq_ja": "1日3便程度",
+   "freq_en": "About 3 a day",
+   "last_ja": "帰りの便が少ないので先に時刻を決めます",
+   "last_en": "Few return buses — fix times first",
+   "cost_ja": "手形1,300円",
+   "cost_en": "Tegata ¥1,300",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 1300,
+   "src": [
+    "https://skyticket.jp/guide/502502/",
+    "https://www.walkerplus.com/article/1265332/"
+   ]
+  },
+  {
+   "id": "kumamoto",
+   "band": "90",
+   "area": "kumamoto",
+   "name_ja": "熊本",
+   "name_en": "Kumamoto",
+   "short_ja": "熊本",
+   "short_en": "Kumamoto",
+   "kind_label_ja": "城下町",
+   "kind_label_en": "Castle town",
+   "lat": 32.7898,
+   "lon": 130.6886,
+   "min": 90,
+   "what_ja": "熊本城と市電の町。阿蘇への玄関口です。",
+   "what_en": "Castle and tram city — the gateway to Aso.",
+   "do_ja": [
+    "熊本城の特別見学通路",
+    "下通・上通のアーケード"
+   ],
+   "do_en": [
+    "Kumamoto Castle's elevated walkway",
+    "Shimotori and Kamitori arcades"
+   ],
+   "route_ja": "JR豊肥本線（2026年の地震の後は区間ごとに再開。JR九州の運行情報で確かめます）",
+   "route_en": "JR Hohi Line (reopened in stages after the 2026 earthquake — check JR Kyushu service info)",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "運休・減便があり得ます",
+   "last_en": "Cancellations or reduced service possible",
+   "cost_ja": "区間で違います",
+   "cost_en": "By distance",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 1300,
+   "src": [
+    "https://www.kumanichi.com/articles/2019723",
+    "https://kumanichi.com/articles/2062581"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "akaushidon",
+   "name_ja": "あか牛丼",
+   "name_en": "Akaushi rice bowl",
+   "what_ja": "阿蘇の草原で育つ褐毛和種のあか牛を、レアに焼いてご飯にのせた丼。",
+   "what_en": "Rare-cooked slices of brown Wagyu raised on the Aso grasslands over rice.",
+   "order_ja": "あか牛丼",
+   "order_en": "Akaushi-don",
+   "where_ja": "いまきん食堂（内牧）",
+   "where_en": "Imakin Shokudo (Uchinomaki)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://digjapan.travel/en/spot/id=8455",
+    "https://yomuno.jp/posts/140936"
+   ]
+  },
+  {
+   "id": "baroke",
+   "name_ja": "馬ロッケ・あか牛串",
+   "name_en": "Horse-meat croquette and akaushi skewer",
+   "what_ja": "門前町の精肉店で揚げる馬肉のコロッケと、あか牛の串焼き。",
+   "what_en": "Horse-meat croquettes and akaushi skewers from a butcher in the shrine town.",
+   "order_ja": "馬ロッケとあか牛串を食べ歩き",
+   "order_en": "One of each, eaten as you walk",
+   "where_ja": "阿蘇とり宮（1955年創業）",
+   "where_en": "Aso Torimiya (founded 1955)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.mobile01.com/tourdetail.php?id=1899",
+    "https://rurubu.jp/andmore/article/17940"
+   ]
+  },
+  {
+   "id": "teppan",
+   "name_ja": "あか牛の鉄板焼き",
+   "name_en": "Akaushi teppanyaki",
+   "what_ja": "あか牛のステーキをガーリックライスにのせた一皿。",
+   "what_en": "Akaushi steak over garlic rice.",
+   "order_ja": "あか牛のガーリックライス",
+   "order_en": "Akaushi garlic rice",
+   "where_ja": "鉄板焼 阿蘇まーぼー（門前町）",
+   "where_en": "Teppanyaki Aso Mabo (shrine town)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/15164/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "imakin",
+   "cat": "food",
+   "name_ja": "いまきん食堂",
+   "name_en": "Imakin Shokudo",
+   "why_ja": "内牧の創業100年余りの食堂。あか牛丼で行列ができます。予約はできず、店頭で名前を書いて番号札を受け取ります。",
+   "why_en": "A diner of over 100 years in Uchinomaki with queues for its akaushi bowl; no reservations — put your name down for a number at the door.",
+   "order_ja": "あか牛丼",
+   "order_en": "Akaushi-don",
+   "hours_ja": "11:00〜15:00（L.O.14:30）",
+   "hours_en": "11:00–15:00 (last order 14:30)",
+   "closed_ja": "水曜",
+   "closed_en": "Wednesdays",
+   "station_ja": "JR内牧駅から徒歩圏。現金のみ",
+   "station_en": "Walkable from JR Uchinomaki Station; cash only",
+   "src": [
+    "https://digjapan.travel/en/spot/id=8455",
+    "https://yomuno.jp/posts/140936"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "torimiya",
+   "cat": "food",
+   "name_ja": "阿蘇とり宮",
+   "name_en": "Aso Torimiya",
+   "why_ja": "1955年創業の門前町の精肉店。揚げたての馬ロッケに行列ができます。",
+   "why_en": "A shrine-town butcher founded in 1955, with queues for freshly fried horse-meat croquettes.",
+   "order_ja": "馬ロッケ、あか牛串",
+   "order_en": "Horse croquette, akaushi skewer",
+   "hours_ja": "8:00〜19:00（掲載による）",
+   "hours_en": "8:00–19:00 (per listings)",
+   "station_ja": "JR宮地駅から徒歩約15分（門前町）",
+   "station_en": "About 15 min from JR Miyaji Station (shrine town)",
+   "src": [
+    "https://www.mobile01.com/tourdetail.php?id=1899",
+    "https://rurubu.jp/andmore/article/17940"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "mabo",
+   "cat": "food",
+   "name_ja": "鉄板焼 阿蘇まーぼー",
+   "name_en": "Teppanyaki Aso Mabo",
+   "why_ja": "門前町商店街のあか牛専門の鉄板焼き。",
+   "why_en": "An akaushi-only teppanyaki on the shrine-town street.",
+   "order_ja": "あか牛のステーキのガーリックライス",
+   "order_en": "Akaushi steak garlic rice",
+   "station_ja": "阿蘇神社の門前町",
+   "station_en": "Aso Shrine town",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/15164/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "tanoya",
+   "cat": "sweets",
+   "name_ja": "阿蘇のお菓子工房 たのや",
+   "name_en": "Tanoya",
+   "why_ja": "門前町の菓子店。看板は「たのシュー」。",
+   "why_en": "A shrine-town sweet shop whose signature is the 'Tano-shu' cream puff.",
+   "order_ja": "たのシュー",
+   "order_en": "Tano-shu",
+   "station_ja": "阿蘇神社の門前町",
+   "station_en": "Aso Shrine town",
+   "src": [
+    "https://rurubu.jp/andmore/article/17940"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  }
+ ],
+ "calendar": [
+  {
+   "id": "noyaki",
+   "months": [
+    3
+   ],
+   "name_ja": "野焼き",
+   "name_en": "Controlled grass burning",
+   "when_ja": "3月ごろ",
+   "when_en": "Around March",
+   "what_ja": "草原を保つために外輪山や山腹の草を焼きます。道路の管制がある日もあります。",
+   "what_en": "Grass on the rim and slopes is burned to keep the grasslands open; some roads are controlled on burning days.",
+   "src": [
+    "https://www.city.aso.kumamoto.jp/files/uploads/2025/01/Road-Closure_ZH-1.pdf"
+   ]
+  },
+  {
+   "id": "green",
+   "months": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "name_ja": "緑の草原",
+   "name_en": "Green grasslands",
+   "when_ja": "5〜8月",
+   "when_en": "May–August",
+   "what_ja": "草千里や外輪山が緑一色になります。",
+   "what_en": "Kusasenri and the rim turn solid green.",
+   "src": [
+    "https://www.bushikaku.net/article/173318/"
+   ]
+  },
+  {
+   "id": "unkai",
+   "months": [
+    10,
+    11,
+    12
+   ],
+   "name_ja": "雲海",
+   "name_en": "Cloud sea",
+   "when_ja": "秋〜冬の早朝",
+   "when_en": "Autumn–winter dawns",
+   "what_ja": "大観峰からカルデラを埋める雲を見ます。",
+   "what_en": "Watch cloud fill the caldera from Daikanbo.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040111"
+   ]
+  },
+  {
+   "id": "level",
+   "months": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "name_ja": "中岳の噴火警戒レベル",
+   "name_en": "Nakadake alert level",
+   "when_ja": "2026年8月14日にレベル3、9月1日にレベル2（12月も継続）",
+   "when_en": "Level 3 from 14 Aug 2026, level 2 from 1 Sep (still in December)",
+   "what_ja": "中岳第一火口から概ね1kmは立入禁止。火口見学はできません。",
+   "what_en": "No entry within about 1 km of Nakadake's first crater; no crater viewing.",
+   "src": [
+    "https://www.jma.go.jp/jma/press/2609/01b/asosan_20260901.html",
+    "https://www.data.jma.go.jp/vois/data/report/volinfo/VK20261225160000_503.html",
+    "https://www.veltra.com/jp/japan/kumamoto/a/179705"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "crater",
+   "text_ja": "2026年12月、中岳は噴火警戒レベル2。火口から概ね1kmは立入禁止で、火口シャトルは走りません。草千里までは行けます。",
+   "text_en": "In December 2026 Nakadake is at alert level 2: no entry within about 1 km and no crater shuttle. Kusasenri is accessible.",
+   "src": [
+    "https://www.jma.go.jp/jma/press/2609/01b/asosan_20260901.html",
+    "https://www.data.jma.go.jp/vois/data/report/volinfo/VK20261225160000_503.html",
+    "https://www.veltra.com/jp/japan/kumamoto/a/179705"
+   ]
+  },
+  {
+   "id": "hohi",
+   "text_ja": "JR豊肥本線は2026年7月の地震の後、区間ごとに再開しました。熊本〜阿蘇の列車は乗る前にJR九州の運行情報で確かめます。",
+   "text_en": "The JR Hohi Line reopened in stages after the July 2026 earthquake — check JR Kyushu service information before relying on Kumamoto–Aso trains.",
+   "src": [
+    "https://www.kumanichi.com/articles/2019723",
+    "https://kumanichi.com/articles/2062581"
+   ]
+  },
+  {
+   "id": "imakin",
+   "text_ja": "いまきん食堂は水曜休みで、1時間以上待つことも。現金のみです。",
+   "text_en": "Imakin Shokudo closes Wednesdays, waits can top an hour, and it's cash only.",
+   "src": [
+    "https://digjapan.travel/en/spot/id=8455",
+    "https://yomuno.jp/posts/140936"
+   ]
+  },
+  {
+   "id": "bus",
+   "text_ja": "阿蘇駅〜草千里の産交バスは本数が少ない。帰りの時刻を先に見ておきます。",
+   "text_en": "Sanko buses between Aso Station and Kusasenri are infrequent — note the return times first.",
+   "src": [
+    "https://www.bushikaku.net/article/173318/"
+   ]
+  },
+  {
+   "id": "map",
+   "text_ja": "地震と火山の影響で、阿蘇広域観光連盟が「行けるよMAP」を公開しています。道路の通行止めはそこで確かめます。",
+   "text_en": "Because of the earthquake and the volcano, the Aso tourism federation publishes an 'Ikeru-yo MAP' of what's open — check road closures there.",
+   "src": [
+    "https://kumanichi.com/articles/2029643"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "バスで草千里と門前町",
+   "title_en": "By bus: Kusasenri and the shrine town",
+   "steps": [
+    {
+     "t": "9:30",
+     "x_ja": "JR阿蘇駅前から産交バス「阿蘇登山線」",
+     "x_en": "Sanko 'Aso Tozan Line' from JR Aso Station"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "草千里ヶ浜を歩く（途中で米塚）",
+     "x_en": "Walk Kusasenri (Komezuka on the way)"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "阿蘇駅へ戻り、JRで宮地駅",
+     "x_en": "Back to Aso Station, JR to Miyaji"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "門前町で馬ロッケとあか牛串、水基を回る",
+     "x_en": "Horse croquette, akaushi skewer and spring spouts in the shrine town"
+    },
+    {
+     "t": "14:30",
+     "x_ja": "阿蘇神社の楼門",
+     "x_en": "Aso Shrine's rebuilt gate"
+    }
+   ],
+   "src": [
+    "https://www.bushikaku.net/article/173318/",
+    "https://www.city.aso.kumamoto.jp/files/uploads/2024/11/5-6.pdf",
+    "https://sp.m.jiji.com/english/show/29996"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "車でカルデラを一周",
+   "title_en": "By car around the caldera",
+   "steps": [
+    {
+     "t": "6:30",
+     "x_ja": "大観峰で雲海（秋〜冬）",
+     "x_en": "Cloud sea at Daikanbo (autumn–winter)"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "内牧のいまきん食堂で名前を書いて待つ",
+     "x_en": "Name down at Imakin Shokudo in Uchinomaki"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "草千里ヶ浜",
+     "x_en": "Kusasenri"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "南阿蘇の白川水源（100円）",
+     "x_en": "Shirakawa Spring, Minami-Aso (¥100)"
+    },
+    {
+     "t": "17:00",
+     "x_ja": "内牧温泉で入浴",
+     "x_en": "Soak at Uchinomaki Onsen"
+    }
+   ],
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040111",
+    "https://digjapan.travel/en/spot/id=8455",
+    "https://tabi-mag.jp/ku0050/",
+    "https://rurubu.jp/andmore/spot/80040130"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日：門前町と温泉",
+   "title_en": "Rainy day: shrine town and hot springs",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "阿蘇神社に参拝",
+     "x_en": "Aso Shrine"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "門前町の店を回る",
+     "x_en": "Browse the shrine-town shops"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "阿蘇まーぼーであか牛のガーリックライス",
+     "x_en": "Akaushi garlic rice at Aso Mabo"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "内牧温泉のホテル角萬で日帰り入浴",
+     "x_en": "Day bath at Hotel Kadoman, Uchinomaki"
+    }
+   ],
+   "src": [
+    "https://www.city.aso.kumamoto.jp/files/uploads/2024/11/5-6.pdf",
+    "https://www.gltjp.com/ja/directory/item/15164/",
+    "https://rurubu.jp/andmore/spot/80040130"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-daikanbo",
+   "name_ja": "大観峰",
+   "name_en": "Daikanbo",
+   "text_ja": "カルデラと阿蘇五岳、雲海。",
+   "text_en": "Caldera, Five Peaks and cloud sea.",
+   "best_ja": "秋〜冬の夜明け",
+   "best_en": "Autumn–winter dawns",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040111"
+   ]
+  },
+  {
+   "id": "v-kusasenri",
+   "name_ja": "草千里ヶ浜",
+   "name_en": "Kusasenri",
+   "text_ja": "草原と池、噴煙を上げる中岳。",
+   "text_en": "Grassland, pond and smoking Nakadake.",
+   "best_ja": "5〜8月の晴れた午前",
+   "best_en": "Clear mornings, May–August",
+   "src": [
+    "https://www.bushikaku.net/article/173318/"
+   ]
+  },
+  {
+   "id": "v-komezuka",
+   "name_ja": "米塚",
+   "name_en": "Komezuka",
+   "text_ja": "草千里へ上る道から見える円錐形の小さな火山。",
+   "text_en": "The small conical volcano seen from the road up to Kusasenri.",
+   "best_ja": "緑の夏",
+   "best_en": "Green summer",
+   "src": [
+    "https://www.bushikaku.net/article/173318/"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "s-monzen",
+   "name_ja": "門前町商店街",
+   "name_en": "Monzenmachi shopping street",
+   "text_ja": "阿蘇神社の横参道。水基36か所と、精肉店・菓子店・鉄板焼き。",
+   "text_en": "Aso Shrine's side approach: 36 spring spouts, butchers, sweet shops and teppanyaki.",
+   "src": [
+    "https://www.city.aso.kumamoto.jp/files/uploads/2024/11/5-6.pdf",
+    "https://rurubu.jp/andmore/article/17940"
+   ]
+  }
+ ],
+ "baths": [
+  {
+   "id": "b-kadoman",
+   "name_ja": "ホテル角萬（内牧温泉）",
+   "name_en": "Hotel Kadoman (Uchinomaki)",
+   "text_ja": "日帰り入浴は予約不要。貸切風呂6つ（60分2,500円）。",
+   "text_en": "Day bathing without booking; six private baths (60 min ¥2,500).",
+   "cost_ja": "大人500円",
+   "cost_en": "¥500",
+   "hours_ja": "15:00〜21:00",
+   "hours_en": "15:00–21:00",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040130"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-mizuki",
+   "text_ja": "門前町の水基をもう3つ飲み比べる。",
+   "text_en": "Taste three more of the shrine town's spring spouts.",
+   "src": [
+    "https://www.city.aso.kumamoto.jp/files/uploads/2024/11/5-6.pdf"
+   ]
+  },
+  {
+   "id": "mh-roumon",
+   "text_ja": "阿蘇神社の楼門を見上げる（1850年建立、2016年に倒壊し7年半で復旧）。",
+   "text_en": "Look up at Aso Shrine's gate (built 1850, felled in 2016, restored over 7½ years).",
+   "src": [
+    "https://sp.m.jiji.com/english/show/29996"
+   ]
+  },
+  {
+   "id": "mh-onsen",
+   "text_ja": "内牧温泉で日帰り入浴（ホテル角萬500円）。",
+   "text_en": "A day bath at Uchinomaki (Hotel Kadoman ¥500).",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040130"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-gas",
+   "text_ja": "中岳の火口周辺は火山ガス（二酸化硫黄、2026年12月22日の観測で1日1,100トン）が出ます。ぜんそく・心臓や呼吸器に持病のある人は、火口見学が再開しても近づきません。",
+   "text_en": "Volcanic gas around Nakadake crater (sulphur dioxide, 1,100 t a day on 22 Dec 2026): people with asthma or heart or lung conditions should keep away even when viewing reopens.",
+   "src": [
+    "https://www.data.jma.go.jp/vois/data/report/volinfo/VK20261225160000_503.html",
+    "https://www.bushikaku.net/article/173318/"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

@@ -1,0 +1,109 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "order": 60,
+ "area": "harborland",
+ "name_ja": "新開地",
+ "name_en": "Shinkaichi",
+ "kind_ja": "「西の浅草」と呼ばれた劇場街",
+ "kind_en": "Kobe's old theatre district",
+ "hook_ja": "付け替えた湊川の跡に生まれ、「東の浅草、西の新開地」と呼ばれた劇場の街。2018年に上方落語の定席「喜楽館」ができました。",
+ "hook_en": "Built on the old bed of the diverted Minato River, Shinkaichi was once called 'the Asakusa of the west' for its theatres; in 2018 the Kirakukan rakugo hall opened here.",
+ "lat": 34.68,
+ "lon": 135.1692,
+ "history": [
+  {
+   "text_ja": "洪水の多い天井川だった湊川は1896年の大水害を機に付け替えられ（1901年完成）、埋め立てた旧流路に新開地の繁華街が生まれました。地名は「新たに開かれた土地」に由来します。",
+   "text_en": "The flood-prone Minato River was diverted after the great flood of 1896 (completed 1901), and the Shinkaichi district grew on its filled-in bed — the name means 'newly opened land'.",
+   "src": [
+    "https://www.city.kobe.lg.jp/e90232/kuyakusho/hyogoku/shoukai/rekishi/history_6.html",
+    "https://smtrc.jp/town-archives/city/kobe/p06.html"
+   ]
+  },
+  {
+   "text_ja": "映画館と芝居小屋が並び「東の浅草・西の新開地」と呼ばれましたが、1945年の神戸空襲と、1960年代の劇場の不振で勢いを失いました。",
+   "text_en": "Lined with cinemas and playhouses, it was called 'Asakusa in the east, Shinkaichi in the west', but lost momentum after the 1945 Kobe air raids and the decline of theatres in the 1960s.",
+   "src": [
+    "https://smtrc.jp/town-archives/city/kobe/p06.html"
+   ]
+  },
+  {
+   "text_ja": "2018年7月、新開地に42年ぶりの上方落語の定席「神戸新開地・喜楽館」が開き、年中毎日落語が上演されます。",
+   "text_en": "In July 2018 the Kobe Shinkaichi Kirakukan opened — the first permanent Kamigata rakugo hall here in 42 years, with shows every day of the year.",
+   "src": [
+    "https://www.city.kobe.lg.jp/e90232/kuyakusho/hyogoku/shoukai/yose.html",
+    "https://www.kobe-np.co.jp/rentoku/keyword/201809/sp/0011619374.shtml?pg=amp"
+   ]
+  }
+ ],
+ "enjoy": [
+  {
+   "text_ja": "喜楽館の昼席で上方落語を聞き、帰りに商店街の食堂や洋食で食べるのが新開地らしい回り方です。昼席の料金は公演により異なります（2023年の例で一般2,300円）。",
+   "text_en": "A daytime show at Kirakukan followed by a meal in the arcade is the classic Shinkaichi outing; afternoon tickets vary by programme (¥2,300 for adults in a 2023 example).",
+   "src": [
+    "https://lp.p.pia.jp/event/stage/285968/index.html",
+    "https://www.city.kobe.lg.jp/e90232/kuyakusho/hyogoku/shoukai/yose.html"
+   ]
+  },
+  {
+   "text_ja": "「グリル一平 新開地本店」は1952年開業の洋食店。1995年の震災で店が全壊したあと再建され、5日かけて煮込む「ドミソース」のビフカツやオムライスで知られます。",
+   "text_en": "Grill Ippei (main shop, opened 1952) was destroyed in the 1995 earthquake and rebuilt; it is known for beef cutlet and omurice with a demi-glace simmered for five days.",
+   "src": [
+    "https://www.gltjp.com/zh-hant/directory/item/16811/"
+   ]
+  }
+ ],
+ "hours": [
+  {
+   "text_ja": "「喜楽館」は365日上演。昼席の後の夕方が、商店街の食堂が開いている時間と重なります。",
+   "text_en": "Kirakukan performs daily; the early evening after the afternoon show is when the arcade eateries are open.",
+   "src": [
+    "https://www.city.kobe.lg.jp/e90232/kuyakusho/hyogoku/shoukai/yose.html",
+    "https://www.kobe-np.co.jp/rentoku/keyword/201809/sp/0011619374.shtml?pg=amp"
+   ]
+  }
+ ],
+ "access": {
+  "text_ja": "神戸高速線の新開地駅（阪急・阪神・山陽・神戸電鉄が乗り入れ）。JR神戸駅からも歩けます。",
+  "text_en": "Shinkaichi Station on the Kobe Rapid Railway (served by Hankyu, Hanshin, Sanyo and Kobe Electric trains); walkable from JR Kobe Station.",
+  "src": [
+   "https://smtrc.jp/town-archives/city/kobe/p06.html",
+   "https://www.city.kobe.lg.jp/e90232/kuyakusho/hyogoku/shoukai/yose.html"
+  ]
+ },
+ "shops": [
+  {
+   "id": "ippei",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "グリル一平 新開地本店",
+   "name_en": "Grill Ippei (Shinkaichi main shop)",
+   "why_ja": "1952年開業の神戸の洋食の老舗。",
+   "why_en": "Kobe yoshoku (Western-style) restaurant founded in 1952.",
+   "order_ja": "ビフカツ、オムライス",
+   "order_en": "Beef cutlet, omurice",
+   "station_ja": "新開地駅の周辺",
+   "station_en": "Near Shinkaichi Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.gltjp.com/zh-hant/directory/item/16811/"
+   ]
+  }
+ ],
+ "etiquette": [
+  {
+   "text_ja": "小さな酒場や食堂では「大人数で押しかけない」「混んだら長居しない」が基本のマナーとされます。",
+   "text_en": "At small taverns and diners, don't arrive as a large group and don't linger when it's busy.",
+   "src": [
+    "https://news.mynavi.jp/premium/article/liquor-4/"
+   ]
+  },
+  {
+   "text_ja": "昔ながらの食堂や酒場は現金のみの店もあり、千円札を用意すると支払いがすみやかです。",
+   "text_en": "Some old diners and taverns are cash-only; carry ¥1,000 notes.",
+   "src": [
+    "https://getnavi.jp/gourmet/889496/"
+   ]
+  }
+ ]
+}

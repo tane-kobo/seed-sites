@@ -1,0 +1,58 @@
+{
+ "id": "arita",
+ "name_ja": "有田",
+ "name_en": "Arita",
+ "prefecture_ja": "佐賀県",
+ "prefecture_en": "Saga",
+ "region": "kyushu",
+ "tags": [
+  "heritage"
+ ],
+ "page_en": "https://tane-kobo.github.io/seed-sites/hotel-total/en/area/arita.html",
+ "page_ja": "https://tane-kobo.github.io/seed-sites/hotel-total/area/arita.html",
+ "generated": "2026-12-30",
+ "lodging_tax": [],
+ "taxi_fare": null,
+ "base_station": {
+  "name_ja": "有田",
+  "name_en": "有田",
+  "lat": 33.18374,
+  "lon": 129.88186,
+  "operators": [
+   "九州旅客鉄道",
+   "松浦鉄道"
+  ]
+ },
+ "stations_within_10min_walk": 1,
+ "stations_within_20min_walk": 1,
+ "same_name_stations": [],
+ "sights": [
+  {
+   "name_en": "Arita Ceramic Museum",
+   "name_ja": "有田陶磁美術館",
+   "nearest_station_ja": "有田",
+   "straight_line_m_from_base": 0
+  },
+  {
+   "name_en": "Izumiyama Quarry",
+   "name_ja": "泉山磁石場",
+   "nearest_station_ja": "上有田",
+   "straight_line_m_from_base": 2305
+  },
+  {
+   "name_en": "Kyushu Ceramic Museum",
+   "name_ja": "九州陶磁文化館",
+   "nearest_station_ja": "有田",
+   "straight_line_m_from_base": 0
+  }
+ ],
+ "walk_assumption": "80 m per minute; straight-line distance between station coordinates",
+ "sources": [
+  {
+   "what": "stations and lines",
+   "name": "Based on National Land Numerical Information (Railway data, N02-24), MLIT Japan",
+   "license": "CC BY 4.0",
+   "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2024.html"
+  }
+ ]
+}

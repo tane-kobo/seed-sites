@@ -1,0 +1,628 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "富良野は北海道のまん中、十勝岳連峰のふもとの盆地の町で、夏は花、冬はスキーの町です。",
+  "JR富良野線で美瑛・旭川へ。旭川空港・旭川駅からはふらのバスの「ラベンダー号」が中富良野・美瑛を経由して来ます。",
+  "食は富良野のチーズ、オムカレーや地元のカレーの店、メロン。土産はフラノマルシェで。"
+ ],
+ "town_en": [
+  "Furano is a basin town in central Hokkaido below the Tokachi range — flowers in summer, skiing in winter.",
+  "The JR Furano Line runs to Biei and Asahikawa; Furano Bus's 'Lavender' service comes from Asahikawa Airport and Asahikawa Station via Naka-Furano and Biei.",
+  "Eat local cheese, omelette curry and long-running curry houses, and melon; shop for souvenirs at Furano Marche."
+ ],
+ "sight_notes": {
+  "tomita": {
+   "tip_ja": "夏の臨時駅「ラベンダー畑」駅から徒歩約7〜8分（2026年は6月6日〜9月23日に開設）。",
+   "tip_en": "7–8 min walk from the summer-only Lavender-Batake station (open 6 Jun–23 Sep in 2026).",
+   "miss_ja": "丘の上の「ラベンダーイースト」は7月だけの営業（2026年は6月20日〜7月20日）。",
+   "miss_en": "The hilltop Lavender East field opens only around July (20 Jun–20 Jul in 2026).",
+   "src": [
+    "https://www.farm-tomita.co.jp/east/",
+    "https://biei-info.jp/farm-tomita/"
+   ]
+  },
+  "marche": {
+   "tip_ja": "富良野駅から徒歩約7分。無料の駐車場131台。",
+   "tip_en": "About 7 min from Furano Station; 131 free parking spaces.",
+   "miss_ja": "11月中旬にメンテナンス休業があります。",
+   "miss_en": "Closed for maintenance in mid-November.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80001195",
+    "https://biei-info.jp/furano-marche/"
+   ]
+  },
+  "ningle": {
+   "tip_ja": "日が暮れて小屋に灯りがともる時間がいちばんの見どころ。夏は19:45、冬は20:45まで。",
+   "tip_en": "Best after dusk, when the cabins glow; open to 19:45 in summer, 20:45 in winter.",
+   "src": [
+    "https://travel.ava-intel.com/feature/domestic/hokkaido/furano-efficient-route/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "aoiike",
+   "band": "90",
+   "area": "biei",
+   "name_ja": "白金青い池（美瑛）",
+   "name_en": "Shirogane Blue Pond (Biei)",
+   "kind_label_ja": "青い池",
+   "kind_label_en": "Blue pond",
+   "lat": 43.4934,
+   "lon": 142.6141,
+   "min": 60,
+   "what_ja": "立ち枯れのカラマツが立つ、青く見える池。冬はライトアップ。",
+   "what_en": "A milky-blue pond with standing dead larches; lit up in winter.",
+   "do_ja": [
+    "池の遊歩道",
+    "白ひげの滝へ足をのばす"
+   ],
+   "do_en": [
+    "Pond-side path",
+    "On to Shirahige Falls"
+   ],
+   "route_ja": "JR富良野線で「美瑛」駅、道北バス（39・42番 白金線）で「白金青い池」",
+   "route_en": "JR Furano Line to Biei, then Dohoku Bus routes 39/42 (Shirogane Line) to Shirogane Aoi-ike",
+   "freq_ja": "バスは1日10往復ほど",
+   "freq_en": "About 10 round trips a day",
+   "last_ja": "美瑛駅前発の最終は17:15（2026年10月改正）",
+   "last_en": "Last bus from Biei Station 17:15 (Oct 2026 timetable)",
+   "cost_ja": "バス片道550円前後",
+   "cost_en": "Bus about ¥550",
+   "season_ja": "通年（冬はライトアップ）",
+   "season_en": "Year-round (winter illumination)",
+   "src": [
+    "https://tripguidespot.com/bieiaoiike/",
+    "https://tabihime.com/spot/shirogane-aoi-ike/"
+   ]
+  },
+  {
+   "id": "tomita-nb",
+   "band": "30",
+   "name_ja": "ファーム富田（中富良野）",
+   "name_en": "Farm Tomita (Naka-Furano)",
+   "kind_label_ja": "ラベンダー畑",
+   "kind_label_en": "Lavender farm",
+   "lat": 43.4185,
+   "lon": 142.4271,
+   "min": 15,
+   "what_ja": "丘一面のラベンダーと花の帯。",
+   "what_en": "Hillsides of lavender and flower stripes.",
+   "do_ja": [
+    "ラベンダー畑",
+    "ラベンダーのソフトクリーム"
+   ],
+   "do_en": [
+    "Lavender fields",
+    "Lavender soft-serve"
+   ],
+   "route_ja": "JR富良野線で「中富良野」駅、または夏の臨時駅「ラベンダー畑」駅から徒歩約7〜8分",
+   "route_en": "JR Furano Line to Naka-Furano, or the summer-only Lavender-Batake station, 7–8 min on foot",
+   "freq_ja": "1時間に1本ほど",
+   "freq_en": "About hourly",
+   "last_ja": "臨時駅は夏だけ",
+   "last_en": "The temporary station opens only in summer",
+   "cost_ja": "入園無料",
+   "cost_en": "Free entry",
+   "season_ja": "7月上旬〜中旬",
+   "season_en": "Early–mid July",
+   "src": [
+    "https://www.farm-tomita.co.jp/east/",
+    "https://biei-info.jp/farm-tomita/"
+   ]
+  },
+  {
+   "id": "marche-nb",
+   "band": "walk",
+   "name_ja": "フラノマルシェ",
+   "name_en": "Furano Marche",
+   "kind_label_ja": "食と土産の市場",
+   "kind_label_en": "Food & souvenir market",
+   "lat": 43.3429,
+   "lon": 142.3866,
+   "min": 7,
+   "what_ja": "富良野の菓子、チーズ、野菜とフードコート。",
+   "what_en": "Local sweets, cheese, vegetables and a food court.",
+   "do_ja": [
+    "土産選び",
+    "フードコート"
+   ],
+   "do_en": [
+    "Souvenirs",
+    "Food court"
+   ],
+   "route_ja": "JR富良野駅から徒歩約7分",
+   "route_en": "About 7 min on foot from JR Furano Station",
+   "freq_ja": "徒歩",
+   "freq_en": "On foot",
+   "last_ja": "18:00まで（6月中旬〜8月は19:00）",
+   "last_en": "Until 18:00 (19:00 mid-June–August)",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80001195",
+    "https://biei-info.jp/furano-marche/"
+   ]
+  },
+  {
+   "id": "cheese-nb",
+   "band": "30",
+   "name_ja": "富良野チーズ工房",
+   "name_en": "Furano Cheese Factory",
+   "kind_label_ja": "チーズの工房",
+   "kind_label_en": "Cheese factory",
+   "lat": 43.3606,
+   "lon": 142.4166,
+   "min": 10,
+   "what_ja": "チーズ作りの見学と試食、手作り体験。",
+   "what_en": "Cheese-making viewing, tasting and hands-on sessions.",
+   "do_ja": [
+    "工程の見学",
+    "チーズのアイス"
+   ],
+   "do_en": [
+    "Watch production",
+    "Cheese ice cream"
+   ],
+   "route_ja": "富良野駅からタクシーで約10分",
+   "route_en": "About 10 min by taxi from Furano Station",
+   "freq_ja": "タクシー・車",
+   "freq_en": "Taxi or car",
+   "last_ja": "4〜10月17:00、11〜3月16:00まで",
+   "last_en": "Until 17:00 Apr–Oct, 16:00 Nov–Mar",
+   "cost_ja": "入館無料",
+   "cost_en": "Free",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rtrp.jp/spots/3af1caa6-f296-4cdd-bd1c-164e9bbe5d7f/"
+   ]
+  },
+  {
+   "id": "asahikawa",
+   "band": "90",
+   "area": "asahikawa",
+   "name_ja": "旭川",
+   "name_en": "Asahikawa",
+   "kind_label_ja": "北海道第2の街",
+   "kind_label_en": "Hokkaido's second city",
+   "lat": 43.7631,
+   "lon": 142.3582,
+   "min": 63,
+   "what_ja": "旭山動物園と旭川ラーメンの街。",
+   "what_en": "City of Asahiyama Zoo and Asahikawa ramen.",
+   "do_ja": [
+    "旭山動物園",
+    "旭川ラーメン"
+   ],
+   "do_en": [
+    "Asahiyama Zoo",
+    "Asahikawa ramen"
+   ],
+   "route_ja": "ふらのバス「ラベンダー号」で旭川駅前（中富良野・美瑛・旭川空港経由）、またはJR富良野線",
+   "route_en": "Furano Bus 'Lavender' to Asahikawa Station (via Naka-Furano, Biei and the airport), or the JR Furano Line",
+   "freq_ja": "ラベンダー号は1日7往復",
+   "freq_en": "Lavender bus: 7 round trips a day",
+   "last_ja": "予約不要、運賃は降りるときに",
+   "last_en": "No booking; pay on exit",
+   "cost_ja": "バス 旭川駅前〜富良野 900円前後",
+   "cost_en": "Bus about ¥900",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://news.yahoo.co.jp/expert/articles/5be4a2beb4047f59927301946f1c87cb47b7d571",
+    "https://www.furanotourism.com/jp/spot/news_D.php?id=2168"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "curry",
+   "name_ja": "富良野のカレー",
+   "name_en": "Furano curry",
+   "what_ja": "地元の野菜と肉を使うカレー。オムカレーは富良野のご当地メニューです。",
+   "what_en": "Curry with local vegetables and meat; 'omu-curry' (omelette curry) is the town's signature.",
+   "order_ja": "オムカレー",
+   "order_en": "Omu-curry",
+   "where_ja": "唯我独尊ほか市内の店",
+   "where_en": "Yuiga Doxon and other local spots",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://shiroishi-cc.com/furano-gourmet/"
+   ]
+  },
+  {
+   "id": "cheese-f",
+   "name_ja": "富良野のチーズ",
+   "name_en": "Furano cheese",
+   "what_ja": "富良野の牛乳で作るチーズ。工房で試食できます。",
+   "what_en": "Cheese from Furano milk, with tastings at the factory.",
+   "order_ja": "チーズの試食、チーズのアイス",
+   "order_en": "Tastings, cheese ice cream",
+   "where_ja": "富良野チーズ工房",
+   "where_en": "Furano Cheese Factory",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rtrp.jp/spots/3af1caa6-f296-4cdd-bd1c-164e9bbe5d7f/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "yuiga",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "唯我独尊",
+   "name_en": "Yuiga Doxon",
+   "why_ja": "富良野で長く続くカレーの店。",
+   "why_en": "Long-running Furano curry house.",
+   "order_ja": "ソーセージ付きのカレー",
+   "order_en": "Curry with house sausage",
+   "hours_ja": "11:00〜15:30・17:00〜21:00（曜日で異なる）",
+   "hours_en": "11:00–15:30 & 17:00–21:00 (varies by day)",
+   "closed_ja": "月曜",
+   "station_ja": "JR富良野駅から徒歩圏",
+   "station_en": "Walkable from JR Furano Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://shiroishi-cc.com/furano-gourmet/",
+    "https://travel.ava-intel.com/feature/domestic/hokkaido/furano-first-visit/"
+   ]
+  },
+  {
+   "id": "marche-shop",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "フラノマルシェ",
+   "name_en": "Furano Marche",
+   "why_ja": "富良野の菓子・チーズ・ワインが揃う駅近の市場。",
+   "why_en": "Market near the station for Furano sweets, cheese and wine.",
+   "order_ja": "富良野の菓子",
+   "order_en": "Local sweets",
+   "hours_ja": "10:00〜18:00（夏は19:00）",
+   "hours_en": "10:00–18:00 (19:00 in summer)",
+   "closed_ja": "無休（11月中旬に休業あり）",
+   "station_ja": "JR富良野駅から徒歩約7分",
+   "station_en": "7 min from JR Furano Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80001195",
+    "https://biei-info.jp/furano-marche/"
+   ]
+  },
+  {
+   "id": "cheese-shop",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "富良野チーズ工房",
+   "name_en": "Furano Cheese Factory",
+   "why_ja": "チーズとアイスの工房。",
+   "why_en": "Cheese and ice cream from the factory.",
+   "order_ja": "チーズのアイス",
+   "order_en": "Cheese ice cream",
+   "hours_ja": "9:00〜17:00（11〜3月は16:00）",
+   "hours_en": "9:00–17:00 (16:00 Nov–Mar)",
+   "station_ja": "富良野駅から車で約10分",
+   "station_en": "About 10 min by car from Furano Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rtrp.jp/spots/3af1caa6-f296-4cdd-bd1c-164e9bbe5d7f/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "lavender",
+   "months": [
+    7
+   ],
+   "name_ja": "ラベンダーの見頃",
+   "name_en": "Lavender peak",
+   "when_ja": "7月上旬〜中旬",
+   "when_en": "Early to mid July",
+   "what_ja": "ファーム富田の丘が紫に。ラベンダーイーストもこの時期だけ。",
+   "what_en": "Farm Tomita turns purple; Lavender East opens only now.",
+   "src": [
+    "https://www.farm-tomita.co.jp/east/",
+    "https://biei-info.jp/farm-tomita/"
+   ]
+  },
+  {
+   "id": "rinji",
+   "months": [
+    6,
+    8,
+    9
+   ],
+   "name_ja": "ラベンダー畑駅（臨時駅）",
+   "name_en": "Lavender-Batake temporary station",
+   "when_ja": "6月上旬〜9月下旬（2026年は6月6日〜9月23日）",
+   "when_en": "Early June to late September (6 Jun–23 Sep 2026)",
+   "what_ja": "ファーム富田への最寄りの臨時駅。",
+   "what_en": "The seasonal station nearest Farm Tomita.",
+   "src": [
+    "https://biei-info.jp/farm-tomita/",
+    "https://hotelbank.jp/seasonal-events/furano-lavender-norokko-2026-hotel-pricing/"
+   ]
+  },
+  {
+   "id": "snow",
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "name_ja": "冬の富良野",
+   "name_en": "Winter Furano",
+   "when_ja": "12〜2月",
+   "when_en": "December–February",
+   "what_ja": "スキーと、灯りのともるニングルテラス、青い池のライトアップ。",
+   "what_en": "Skiing, glowing Ningle Terrace and the Blue Pond illumination.",
+   "src": [
+    "https://travel.ava-intel.com/feature/domestic/hokkaido/furano-efficient-route/",
+    "https://tabihime.com/spot/shirogane-aoi-ike/"
+   ]
+  },
+  {
+   "id": "maint",
+   "months": [
+    11
+   ],
+   "name_ja": "フラノマルシェの休業",
+   "name_en": "Furano Marche maintenance",
+   "when_ja": "11月中旬",
+   "when_en": "Mid-November",
+   "what_ja": "メンテナンス休業があります。",
+   "what_en": "Closed for maintenance.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80001195"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "norokko",
+   "text_ja": "富良野・美瑛ノロッコ号は車両の老朽化で2026年9月23日に最後の運行を終えました。古い案内に注意。",
+   "text_en": "The Furano–Biei Norokko train made its final run on 23 September 2026 — older guides still list it.",
+   "src": [
+    "https://hotelbank.jp/seasonal-events/furano-lavender-norokko-2026-hotel-pricing/",
+    "https://tripguidespot.com/howto-furano-norokko/"
+   ]
+  },
+  {
+   "id": "bus-few",
+   "text_ja": "美瑛駅から青い池へのバスは1日10往復ほどで、最終は17:15。帰りの便を先に決めます。",
+   "text_en": "Biei–Blue Pond buses run about 10 times a day, last at 17:15 — plan your return first.",
+   "src": [
+    "https://tripguidespot.com/bieiaoiike/"
+   ]
+  },
+  {
+   "id": "east-july",
+   "text_ja": "ファーム富田のラベンダーイーストは7月前後しか営業しません。",
+   "text_en": "Farm Tomita's Lavender East field is open only around July.",
+   "src": [
+    "https://www.farm-tomita.co.jp/east/"
+   ]
+  },
+  {
+   "id": "yuiga-mon",
+   "text_ja": "唯我独尊は月曜休み。",
+   "text_en": "Yuiga Doxon closes on Mondays.",
+   "src": [
+    "https://shiroishi-cc.com/furano-gourmet/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "summer",
+   "kind": "full",
+   "title_ja": "ラベンダーの夏の1日",
+   "title_en": "Lavender summer day",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "ラベンダー畑駅からファーム富田",
+     "x_en": "Farm Tomita from Lavender-Batake station"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "富良野に戻り、カレーの昼",
+     "x_en": "Back to Furano for curry"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "フラノマルシェで土産",
+     "x_en": "Souvenirs at Furano Marche"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "富良野チーズ工房",
+     "x_en": "Cheese factory"
+    },
+    {
+     "t": "18:30",
+     "x_ja": "灯りのニングルテラス",
+     "x_en": "Ningle Terrace at dusk"
+    }
+   ],
+   "src": [
+    "https://biei-info.jp/farm-tomita/",
+    "https://shiroishi-cc.com/furano-gourmet/",
+    "https://rurubu.jp/andmore/spot/80001195",
+    "https://rtrp.jp/spots/3af1caa6-f296-4cdd-bd1c-164e9bbe5d7f/",
+    "https://travel.ava-intel.com/feature/domestic/hokkaido/furano-efficient-route/"
+   ]
+  },
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "駅のまわりの半日",
+   "title_en": "Half day near the station",
+   "steps": [
+    {
+     "t": "11:00",
+     "x_ja": "唯我独尊でカレー",
+     "x_en": "Curry at Yuiga Doxon"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "フラノマルシェ",
+     "x_en": "Furano Marche"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "タクシーでチーズ工房",
+     "x_en": "Taxi to the cheese factory"
+    }
+   ],
+   "src": [
+    "https://shiroishi-cc.com/furano-gourmet/",
+    "https://rurubu.jp/andmore/spot/80001195",
+    "https://rtrp.jp/spots/3af1caa6-f296-4cdd-bd1c-164e9bbe5d7f/"
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "子ども連れ",
+   "title_en": "With kids",
+   "steps": [
+    {
+     "t": "9:30",
+     "x_ja": "ファーム富田の花畑とソフトクリーム",
+     "x_en": "Flower fields and soft-serve at Farm Tomita"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "チーズ工房で試食",
+     "x_en": "Tastings at the cheese factory"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "フラノマルシェのフードコート",
+     "x_en": "Furano Marche food court"
+    }
+   ],
+   "src": [
+    "https://www.farm-tomita.co.jp/east/",
+    "https://rtrp.jp/spots/3af1caa6-f296-4cdd-bd1c-164e9bbe5d7f/",
+    "https://rurubu.jp/andmore/spot/80001195"
+   ]
+  },
+  {
+   "id": "winter-night",
+   "kind": "night",
+   "title_ja": "冬の夜",
+   "title_en": "Winter evening",
+   "steps": [
+    {
+     "t": "16:30",
+     "x_ja": "新富良野プリンスホテルへ",
+     "x_en": "To the New Furano Prince Hotel"
+    },
+    {
+     "t": "17:00",
+     "x_ja": "雪のニングルテラス（20:45まで）",
+     "x_en": "Snowy Ningle Terrace (to 20:45)"
+    },
+    {
+     "t": "19:00",
+     "x_ja": "ホテルで夕食",
+     "x_en": "Dinner at the hotel"
+    }
+   ],
+   "src": [
+    "https://travel.ava-intel.com/feature/domestic/hokkaido/furano-efficient-route/"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-tomita",
+   "name_ja": "ファーム富田の彩りの畑",
+   "name_en": "Farm Tomita's flower stripes",
+   "text_ja": "紫・赤・白の帯が斜面に並びます。",
+   "text_en": "Purple, red and white bands down the slope.",
+   "best_ja": "7月上旬〜中旬の朝",
+   "best_en": "Mornings, early–mid July",
+   "src": [
+    "https://www.farm-tomita.co.jp/east/"
+   ]
+  },
+  {
+   "id": "v-aoiike",
+   "name_ja": "白金青い池",
+   "name_en": "Shirogane Blue Pond",
+   "text_ja": "青い水面と立ち枯れの木。",
+   "text_en": "Blue water and dead trees.",
+   "best_ja": "晴れた日の午前、冬の夜",
+   "best_en": "Sunny mornings; winter nights",
+   "src": [
+    "https://tabihime.com/spot/shirogane-aoi-ike/"
+   ]
+  },
+  {
+   "id": "v-ningle",
+   "name_ja": "ニングルテラスの灯り",
+   "name_en": "Ningle Terrace lights",
+   "text_ja": "森の小屋に灯がともります。",
+   "text_en": "Forest cabins aglow.",
+   "best_ja": "日没後",
+   "best_en": "After dark",
+   "src": [
+    "https://travel.ava-intel.com/feature/domestic/hokkaido/furano-efficient-route/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-marche",
+   "text_ja": "駅から徒歩約7分のフラノマルシェで土産。",
+   "text_en": "Souvenirs at Furano Marche, 7 min from the station.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80001195"
+   ]
+  },
+  {
+   "id": "mh-cheese",
+   "text_ja": "富良野チーズ工房で試食（入館無料、17:00まで）。",
+   "text_en": "Tastings at the free cheese factory.",
+   "src": [
+    "https://rtrp.jp/spots/3af1caa6-f296-4cdd-bd1c-164e9bbe5d7f/"
+   ]
+  },
+  {
+   "id": "mh-ningle",
+   "text_ja": "夜のニングルテラス（夏19:45・冬20:45まで）。",
+   "text_en": "Ningle Terrace by night (to 19:45 summer, 20:45 winter).",
+   "src": [
+    "https://travel.ava-intel.com/feature/domestic/hokkaido/furano-efficient-route/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-lav",
+   "text_ja": "ラベンダー号は予約不要で、乗るときに整理券を取り、降りるときに払います。",
+   "text_en": "No booking for the Lavender bus: take a ticket on boarding, pay when you get off.",
+   "src": [
+    "https://news.yahoo.co.jp/expert/articles/5be4a2beb4047f59927301946f1c87cb47b7d571"
+   ]
+  },
+  {
+   "id": "acc-tomita",
+   "text_ja": "ファーム富田は夏の臨時駅「ラベンダー畑」駅から徒歩約7〜8分。",
+   "text_en": "Farm Tomita is a 7–8 min walk from the summer Lavender-Batake station.",
+   "src": [
+    "https://biei-info.jp/farm-tomita/"
+   ]
+  }
+ ]
+}

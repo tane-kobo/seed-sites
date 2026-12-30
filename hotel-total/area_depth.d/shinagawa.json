@@ -1,0 +1,611 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "JR・京急の品川駅。東京駅へ約7分、羽田空港へ京急線で約11分、成田空港へ成田エクスプレスで約58分。",
+  "西の高輪口から泉岳寺（赤穂義士の墓、12月14日の義士祭）、駅前のホテルにマクセル アクアパーク品川（大人2,800円）。",
+  "京急で南へ行くと北品川の旧東海道・品川宿（東海道五十三次の最初の宿場）と1187年創建とされる品川神社の富士塚。"
+ ],
+ "town_en": [
+  "Shinagawa Station (JR and Keikyu). Tokyo Station is about 7 min, Haneda about 11 min on the Keikyu Line, Narita about 58 min on the Narita Express.",
+  "From the west (Takanawa) exit: Sengakuji with the graves of the 47 ronin (festival on 14 December) and Maxell Aqua Park in a station-front hotel (adults ¥2,800).",
+  "South on the Keikyu Line: Kita-Shinagawa's old Tokaido post town — the first of the 53 stations — and Shinagawa Shrine's Fuji mound (the shrine is said to date to 1187)."
+ ],
+ "sight_notes": {
+  "sengakuji": {
+   "tip_ja": "義士祭は毎年12月14日（2026年は12月12〜14日、7時〜20時）。仮装した47人の義士の行列が見どころで、参道に露店が並ぶ。記念館は500円。",
+   "tip_en": "The Gishi-sai is held every 14 December (12–14 Dec in 2026, 7:00–20:00): the highlight is a procession of 47 costumed ronin, with stalls along the approach. The memorial hall costs ¥500.",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/ev111/index.html",
+    "https://rurubu.jp/andmore/spot/20000741",
+    "https://san-tatsu.jp/news/586287/"
+   ]
+  },
+  "aquapark": {
+   "tip_ja": "大人（高校生以上）2,800円、小中学生1,300円、幼児（4歳以上）800円、3歳以下無料。営業時間は日によって変わる。品川区の「しながわ水族館」とは別の施設。",
+   "tip_en": "Adults (high school and up) ¥2,800, ages 6–15 ¥1,300, 4+ ¥800, 3 and under free. Hours vary by day. Not the same as the ward-run Shinagawa Aquarium.",
+   "src": [
+    "https://www.haniseoul.com/ja/travels/japan/maxell-aqua-park-shinagawa-tickets",
+    "https://www.walkerplus.com/trend/matome/article/218911/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "shinagawa-jinja",
+   "band": "30",
+   "name_ja": "品川神社と富士塚",
+   "name_en": "Shinagawa Shrine and Fuji mound",
+   "kind_label_ja": "登れる富士塚",
+   "kind_label_en": "A climbable Fuji mound",
+   "lat": 35.62,
+   "lon": 139.742,
+   "min": 5,
+   "what_ja": "1187年創建とされる。富士塚から品川宿の町と京急線が見える。双龍鳥居は都内に3つしかないと言われる。東海七福神の大黒天。",
+   "what_en": "Said to date to 1187. From the Fuji mound you look over the old post town and the Keikyu tracks. Its twin-dragon torii is said to be one of only three in Tokyo. Home of Daikoku in the Tokai Seven Lucky Gods.",
+   "do_ja": [
+    "富士塚の上",
+    "双龍鳥居"
+   ],
+   "do_en": [
+    "Atop the Fuji mound",
+    "The twin-dragon torii"
+   ],
+   "route_ja": "京急線で品川駅から新馬場駅、徒歩1分",
+   "route_en": "Keikyu Line from Shinagawa to Shin-Bamba, 1 min on foot",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "正月は七福神めぐり",
+   "season_en": "New Year's Seven Lucky Gods pilgrimage",
+   "src": [
+    "https://www.veltra.com/jp/yokka/article/shinagawa-shinsgawajinjya/",
+    "https://aumo.jp/articles/30573"
+   ],
+   "yen": 0
+  },
+  {
+   "id": "shinagawa-juku",
+   "band": "30",
+   "name_ja": "旧東海道 品川宿",
+   "name_en": "Old Tokaido: Shinagawa-shuku",
+   "kind_label_ja": "最初の宿場町",
+   "kind_label_en": "The first post town",
+   "lat": 35.6215,
+   "lon": 139.7395,
+   "min": 3,
+   "what_ja": "東海道五十三次の最初の宿場。北品川商店街から青物横丁商店街へ続く。",
+   "what_en": "The first of the 53 Tokaido stations; the street runs from Kita-Shinagawa's shopping street to Aomono-yokocho.",
+   "do_ja": [
+    "北品川商店街"
+   ],
+   "do_en": [
+    "Kita-Shinagawa shopping street"
+   ],
+   "route_ja": "京急線で品川駅から北品川駅",
+   "route_en": "Keikyu Line from Shinagawa to Kita-Shinagawa",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.mec-h.com/town/mh-shinagawa/314",
+    "https://www.city.shinagawa.tokyo.jp/jigyo/06/historyhp/en/pdf/tagengo_commentary_sheet/tagengo_commentary_sheet_tc/PDF_tc/tc05.pdf",
+    "https://aumo.jp/articles/30573"
+   ]
+  },
+  {
+   "id": "sengakuji-n",
+   "band": "walk",
+   "name_ja": "泉岳寺",
+   "name_en": "Sengakuji",
+   "kind_label_ja": "赤穂義士の墓",
+   "kind_label_en": "Graves of the 47 ronin",
+   "lat": 35.6384,
+   "lon": 139.74,
+   "min": 15,
+   "what_ja": "境内と墓は無料、記念館は500円。",
+   "what_en": "Grounds and graves free; memorial hall ¥500.",
+   "do_ja": [
+    "義士の墓"
+   ],
+   "do_en": [
+    "The ronin graves"
+   ],
+   "route_ja": "品川駅高輪口から歩くか、京急線・都営浅草線の泉岳寺駅",
+   "route_en": "Walk from Shinagawa's Takanawa exit or use Sengakuji Station (Keikyu/Asakusa lines)",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "7:00〜18:00（10〜3月は17:00まで）",
+   "last_en": "7:00–18:00 (to 17:00 Oct–Mar)",
+   "cost_ja": "記念館500円",
+   "cost_en": "Memorial hall ¥500",
+   "season_ja": "12月14日に義士祭",
+   "season_en": "Gishi-sai on 14 December",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/ev111/index.html",
+    "https://rurubu.jp/andmore/spot/20000741"
+   ],
+   "yen": 500
+  },
+  {
+   "id": "aqua-n",
+   "band": "walk",
+   "name_ja": "マクセル アクアパーク品川",
+   "name_en": "Maxell Aqua Park Shinagawa",
+   "kind_label_ja": "光と音の水族館",
+   "kind_label_en": "Aquarium with light and sound",
+   "lat": 35.6268,
+   "lon": 139.7363,
+   "min": 2,
+   "what_ja": "イルカのショーが人気。日付指定のショー付きプランもある（2026年夏は大人4,500円）。",
+   "what_en": "Dolphin shows are the draw; date-specific show plans exist (¥4,500 for adults in summer 2026).",
+   "do_ja": [
+    "イルカのショー"
+   ],
+   "do_en": [
+    "The dolphin show"
+   ],
+   "route_ja": "品川駅高輪口から歩いて（品川プリンスホテル内）",
+   "route_en": "On foot from the Takanawa exit (inside the Shinagawa Prince Hotel)",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "日により違う",
+   "last_en": "Varies by day",
+   "cost_ja": "大人2,800円",
+   "cost_en": "Adults ¥2,800",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.haniseoul.com/ja/travels/japan/maxell-aqua-park-shinagawa-tickets",
+    "https://www.aqua-park.jp/en/aqua/reserveplan2026summer/index.html"
+   ],
+   "yen": 2800
+  },
+  {
+   "id": "tokyo-sh",
+   "band": "30",
+   "name_ja": "東京駅",
+   "name_en": "Tokyo Station",
+   "kind_label_ja": "丸の内",
+   "kind_label_en": "Marunouchi",
+   "lat": 35.6812,
+   "lon": 139.7671,
+   "min": 7,
+   "what_ja": "詳しくは東京駅のページへ。",
+   "what_en": "See the Tokyo Station page.",
+   "do_ja": [
+    "丸の内駅舎"
+   ],
+   "do_en": [
+    "The Marunouchi building"
+   ],
+   "route_ja": "JR山手線・東海道線で品川駅から東京駅",
+   "route_en": "JR Yamanote/Tokaido lines from Shinagawa to Tokyo",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.mec-h.com/town/mh-shinagawa/314"
+   ],
+   "area": "tokyo-station"
+  },
+  {
+   "id": "ebisu-sh",
+   "band": "30",
+   "name_ja": "恵比寿",
+   "name_en": "Ebisu",
+   "kind_label_ja": "ビールと横丁",
+   "kind_label_en": "Beer and alleys",
+   "lat": 35.6467,
+   "lon": 139.7101,
+   "min": 11,
+   "what_ja": "山手線で乗り換えなし。詳しくは恵比寿のページへ。",
+   "what_en": "Direct on the Yamanote Line — see the Ebisu page.",
+   "do_ja": [
+    "恵比寿ガーデンプレイス"
+   ],
+   "do_en": [
+    "Yebisu Garden Place"
+   ],
+   "route_ja": "JR山手線で品川駅から恵比寿駅",
+   "route_en": "JR Yamanote Line from Shinagawa to Ebisu",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.mec-h.com/town/mh-shinagawa/314"
+   ],
+   "area": "ebisu"
+  },
+  {
+   "id": "ginza-sh",
+   "band": "30",
+   "name_ja": "銀座",
+   "name_en": "Ginza",
+   "kind_label_ja": "百貨店と老舗",
+   "kind_label_en": "Department stores and old shops",
+   "lat": 35.6717,
+   "lon": 139.765,
+   "min": 12,
+   "what_ja": "詳しくは銀座のページへ。",
+   "what_en": "See the Ginza page.",
+   "do_ja": [
+    "銀座通り"
+   ],
+   "do_en": [
+    "Ginza-dori"
+   ],
+   "route_ja": "JR山手線と銀座線で品川駅から銀座駅",
+   "route_en": "JR Yamanote and Ginza lines from Shinagawa to Ginza",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.mec-h.com/town/mh-shinagawa/314"
+   ],
+   "area": "ginza"
+  },
+  {
+   "id": "haneda-sh",
+   "band": "90",
+   "name_ja": "羽田空港",
+   "name_en": "Haneda Airport",
+   "kind_label_ja": "空港へ",
+   "kind_label_en": "To the airport",
+   "lat": 35.5494,
+   "lon": 139.7798,
+   "min": 11,
+   "what_ja": "京急線で乗り換えなし。",
+   "what_en": "Direct on the Keikyu Line.",
+   "do_ja": [
+    "空港"
+   ],
+   "do_en": [
+    "The airport"
+   ],
+   "route_ja": "京急線で品川駅から羽田空港へ",
+   "route_en": "Keikyu Line from Shinagawa to Haneda",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.mec-h.com/town/mh-shinagawa/314"
+   ],
+   "area": "haneda"
+  }
+ ],
+ "food": [
+  {
+   "id": "ramen-sh",
+   "name_ja": "ラーメン",
+   "name_en": "Ramen",
+   "what_ja": "駅のまわりにラーメン店が集まる。高輪口のラーメンテーマパーク「品達品川」の人気店はせたが屋。",
+   "what_en": "Ramen shops cluster around the station; the Shinatatsu ramen court by the Takanawa exit includes the popular Setagaya.",
+   "order_ja": "ラーメン",
+   "order_en": "Ramen",
+   "where_ja": "品達品川",
+   "where_en": "Shinatatsu Shinagawa",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tabelog.com/matome/6042/",
+    "https://aumo.jp/articles/24483"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "shinatatsu",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "品達品川",
+   "name_en": "Shinatatsu Shinagawa",
+   "why_ja": "ラーメンのテーマパーク。",
+   "why_en": "A ramen food court.",
+   "order_ja": "せたが屋 品川店",
+   "order_en": "Setagaya Shinagawa",
+   "station_ja": "品川駅高輪口から歩いて",
+   "station_en": "On foot from the Takanawa exit",
+   "checked": "2026-12-30",
+   "src": [
+    "https://tabelog.com/matome/6042/"
+   ]
+  },
+  {
+   "id": "yoshimaru",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "由丸 品川港南店",
+   "name_en": "Yoshimaru Shinagawa Konan",
+   "why_ja": "港南口のラーメン店。",
+   "why_en": "A ramen shop on the Konan side.",
+   "order_ja": "ラーメン",
+   "order_en": "Ramen",
+   "hours_ja": "月〜金11:00〜23:00、土日11:00〜22:00",
+   "hours_en": "Mon–Fri 11:00–23:00, weekends 11:00–22:00",
+   "station_ja": "品川駅港南口",
+   "station_en": "Shinagawa's Konan exit",
+   "checked": "2026-12-30",
+   "src": [
+    "https://aumo.jp/articles/24483"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "gishi-c",
+   "months": [
+    12
+   ],
+   "name_ja": "義士祭（泉岳寺）",
+   "name_en": "Gishi-sai (Sengakuji)",
+   "when_ja": "毎年12月14日（2026年は12月12〜14日）",
+   "when_en": "Every 14 December (12–14 Dec in 2026)",
+   "what_ja": "仮装した47人の義士の行列、参道の露店。",
+   "what_en": "A procession of 47 costumed ronin and stalls on the approach.",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/ev111/index.html",
+    "https://rurubu.jp/andmore/spot/20000741"
+   ]
+  },
+  {
+   "id": "shichifuku",
+   "months": [
+    1
+   ],
+   "name_ja": "東海七福神めぐり",
+   "name_en": "Tokai Seven Lucky Gods pilgrimage",
+   "when_ja": "正月",
+   "when_en": "New Year",
+   "what_ja": "品川神社（大黒天）など旧東海道沿いの社寺。",
+   "what_en": "Shrines and temples along the old Tokaido, including Shinagawa Shrine (Daikoku).",
+   "src": [
+    "https://aumo.jp/articles/30573"
+   ]
+  },
+  {
+   "id": "aqua-summer",
+   "months": [
+    7,
+    8
+   ],
+   "name_ja": "アクアパークの夏のショー付きプラン",
+   "name_en": "Aqua Park summer show plan",
+   "when_ja": "夏休み",
+   "when_en": "Summer holidays",
+   "what_ja": "日付指定のイルカショー付き（2026年夏は大人4,500円）。",
+   "what_en": "Date-specific tickets with a dolphin show (¥4,500 adults, summer 2026).",
+   "src": [
+    "https://www.aqua-park.jp/en/aqua/reserveplan2026summer/index.html"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "two-aquariums",
+   "text_ja": "品川には「マクセル アクアパーク品川」（駅前）と「しながわ水族館」（大井、大人1,350円）の2つがあり、チケットは別。",
+   "text_en": "Shinagawa has two aquariums — Maxell Aqua Park (by the station) and the ward's Shinagawa Aquarium (¥1,350 adults) — with separate tickets.",
+   "src": [
+    "https://www.haniseoul.com/ja/travels/japan/maxell-aqua-park-shinagawa-tickets"
+   ]
+  },
+  {
+   "id": "kita-shinagawa",
+   "text_ja": "北品川駅は品川駅の南。名前に反して「北」へ行かないこと。京急線で1駅。",
+   "text_en": "Kita-Shinagawa ('North Shinagawa') Station is actually south of Shinagawa — one Keikyu stop.",
+   "src": [
+    "https://www.city.shinagawa.tokyo.jp/jigyo/06/historyhp/en/pdf/tagengo_commentary_sheet/tagengo_commentary_sheet_tc/PDF_tc/tc05.pdf"
+   ]
+  },
+  {
+   "id": "aqua-hours",
+   "text_ja": "アクアパークの営業時間は日ごとに違う。公式サイトで当日の時間を確かめる。",
+   "text_en": "Aqua Park's hours change day by day; check the official site.",
+   "src": [
+    "https://www.haniseoul.com/ja/travels/japan/maxell-aqua-park-shinagawa-tickets",
+    "https://www.walkerplus.com/trend/matome/article/218911/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "旧東海道と泉岳寺",
+   "title_en": "The old Tokaido and Sengakuji",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "京急線で新馬場駅、品川神社の富士塚",
+     "x_en": "Keikyu to Shin-Bamba; climb Shinagawa Shrine's Fuji mound"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "旧東海道を北品川駅へ歩く",
+     "x_en": "Walk the old Tokaido to Kita-Shinagawa Station"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "京急線で泉岳寺駅、義士の墓",
+     "x_en": "Keikyu to Sengakuji Station; the ronin graves"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "品川駅で昼（品達のラーメン）",
+     "x_en": "Lunch at Shinagawa (ramen at Shinatatsu)"
+    }
+   ],
+   "src": [
+    "https://www.veltra.com/jp/yokka/article/shinagawa-shinsgawajinjya/",
+    "https://www.mec-h.com/town/mh-shinagawa/314",
+    "https://rurubu.jp/andmore/spot/20000741",
+    "https://tabelog.com/matome/6042/"
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "子ども連れの品川",
+   "title_en": "Shinagawa with kids",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "品川駅高輪口からアクアパークへ",
+     "x_en": "Aqua Park from the Takanawa exit"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "イルカのショー",
+     "x_en": "The dolphin show"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "品川駅で昼",
+     "x_en": "Lunch at the station"
+    }
+   ],
+   "src": [
+    "https://www.haniseoul.com/ja/travels/japan/maxell-aqua-park-shinagawa-tickets",
+    "https://www.walkerplus.com/trend/matome/article/218911/"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日の品川",
+   "title_en": "Shinagawa in the rain",
+   "steps": [
+    {
+     "t": "11:00",
+     "x_ja": "アクアパーク品川",
+     "x_en": "Aqua Park Shinagawa"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "品達でラーメン",
+     "x_en": "Ramen at Shinatatsu"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "山手線で恵比寿へ",
+     "x_en": "Yamanote Line to Ebisu"
+    }
+   ],
+   "src": [
+    "https://www.haniseoul.com/ja/travels/japan/maxell-aqua-park-shinagawa-tickets",
+    "https://tabelog.com/matome/6042/"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "fujizuka-v",
+   "name_ja": "品川神社の富士塚",
+   "name_en": "Shinagawa Shrine's Fuji mound",
+   "text_ja": "品川宿の町並みと京急線を見下ろす。",
+   "text_en": "Look down on the old post town and the Keikyu tracks.",
+   "best_ja": "晴れた午前",
+   "best_en": "A clear morning",
+   "src": [
+    "https://aumo.jp/articles/30573"
+   ]
+  },
+  {
+   "id": "gishi-v",
+   "name_ja": "義士祭の行列",
+   "name_en": "The Gishi-sai procession",
+   "text_ja": "仮装した47人の義士。",
+   "text_en": "47 costumed ronin.",
+   "best_ja": "12月14日",
+   "best_en": "14 December",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/ev111/index.html"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-jinja",
+   "text_ja": "「品川神社」の富士塚は登山口から階段を上る。足の弱い人は境内の下で。",
+   "text_en": "Shinagawa Shrine's Fuji mound is climbed by steps from its trailhead.",
+   "src": [
+    "https://aumo.jp/articles/30573"
+   ]
+  },
+  {
+   "id": "acc-haneda",
+   "text_ja": "羽田空港へは京急線で約11分、乗り換えなし。",
+   "text_en": "Haneda is about 11 min direct on the Keikyu Line.",
+   "src": [
+    "https://www.mec-h.com/town/mh-shinagawa/314"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "tokaido",
+   "name_ja": "旧東海道（北品川〜青物横丁）",
+   "name_en": "Old Tokaido (Kita-Shinagawa to Aomono-yokocho)",
+   "text_ja": "最初の宿場町の通りに商店街が続く。",
+   "text_en": "Shopping streets along the first post town.",
+   "src": [
+    "https://aumo.jp/articles/30573",
+    "https://www.mec-h.com/town/mh-shinagawa/314"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-sengaku",
+   "text_ja": "泉岳寺の義士の墓（無料）。",
+   "text_en": "The ronin graves at Sengakuji (free).",
+   "src": [
+    "https://rurubu.jp/andmore/spot/20000741"
+   ]
+  },
+  {
+   "id": "mh-ramen",
+   "text_ja": "品達でラーメン一杯。",
+   "text_en": "A bowl at Shinatatsu.",
+   "src": [
+    "https://tabelog.com/matome/6042/"
+   ]
+  },
+  {
+   "id": "mh-jinja",
+   "text_ja": "京急線で新馬場駅、品川神社の富士塚へ。",
+   "text_en": "Keikyu to Shin-Bamba for the Fuji mound.",
+   "src": [
+    "https://www.veltra.com/jp/yokka/article/shinagawa-shinsgawajinjya/"
+   ]
+  }
+ ]
+}

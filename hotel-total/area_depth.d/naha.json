@@ -1,0 +1,810 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "沖縄の県都。空港からゆいレールで県庁前・牧志へ乗り換えなし。国際通りの裏に第一牧志公設市場と平和通りの商店街、東の丘に首里城、港の泊港から慶良間諸島へ船が出ます。",
+  "首里城は2019年の火災で焼けた正殿が復元され、2026年11月23日に内部の公開が始まりました。5月3〜5日は那覇ハーリー、10月は長さ160mの綱を引く那覇大綱挽。",
+  "食べ物は市場の「持ち上げ」、1953年創業のジャッキーステーキハウス、首里そばの沖縄そば、ポークたまごおにぎり、ちんすこう。"
+ ],
+ "town_en": [
+  "Okinawa's capital: the Yui Rail runs straight from the airport to Kenchomae and Makishi. Behind Kokusai-dori lie Makishi Public Market and the Heiwa-dori arcades; Shuri Castle crowns the hill to the east, and ferries leave Tomari Port for the Keramas.",
+  "Shuri Castle's main hall, burned in 2019, has been rebuilt and reopened inside on 23 November 2026. Naha Hari dragon-boat races run 3–5 May, and October brings the Naha Tug-of-War with its 160 m rope.",
+  "Eat the market's 'mochiage' fish, steak at Jack's (since 1953), Okinawa soba at Shuri Soba, pork-and-egg onigiri, and chinsuko biscuits."
+ ],
+ "sight_notes": {
+  "makishi": {
+   "tip_ja": "1階の店で魚介を買い、2階の食堂に持ち込んで調理してもらいます（食材代は買った店、調理代は食堂で払います）。1階は75店、2階は12店。",
+   "tip_en": "Buy seafood at a ground-floor stall and take it upstairs to be cooked (pay the stall for the fish, the restaurant for cooking). 75 stalls downstairs, 12 restaurants upstairs.",
+   "miss_ja": "毎月第4日曜（12月を除く）と正月・旧盆は休み。",
+   "miss_en": "Closed the 4th Sunday of each month (not December), at New Year and Obon.",
+   "src": [
+    "https://co-trip.jp/article/613167/",
+    "https://www.mapple.net/article/50808/",
+    "https://serai.jp/gourmet/1291237"
+   ]
+  },
+  "shuri": {
+   "tip_ja": "正殿の内部は混雑を避けるため事前予約制。正殿以外の有料区域は予約なしで入れます。正殿の外壁の赤には「久志間切弁柄」という顔料が使われています。",
+   "tip_en": "Entry to the main hall is by advance reservation to spread crowds; the rest of the paid area needs none. The hall's red uses a pigment called 'Kushi Magiri bengara'.",
+   "combo_ja": "料金は正殿の公開に合わせて大人400円から1,000円に上がりました。",
+   "combo_en": "The adult fee rose from ¥400 to ¥1,000 with the main hall's reopening.",
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/news/shuri-castle-reopen-102126",
+    "https://travel.watch.impress.co.jp/docs/news/2133105.html",
+    "https://ryukyushimpo.jp/national/entry-5605789.html"
+   ]
+  },
+  "naminoue": {
+   "tip_ja": "遊泳期間は4〜10月、監視・救護所は9時〜18時。",
+   "tip_en": "Swimming season April–October, lifeguards 9:00–18:00.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80042429/beach"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "tokashiki",
+   "band": "90",
+   "area": "kerama",
+   "name_ja": "渡嘉敷島（慶良間諸島）",
+   "name_en": "Tokashiki Island (Keramas)",
+   "short_ja": "渡嘉敷島",
+   "short_en": "Tokashiki",
+   "kind_label_ja": "ケラマブルーの島",
+   "kind_label_en": "Kerama-blue island",
+   "lat": 26.1965,
+   "lon": 127.3618,
+   "min": 35,
+   "what_ja": "那覇から高速船35分の島。阿波連ビーチの透明な海でシュノーケルをします。",
+   "what_en": "An island 35 minutes from Naha by fast boat; snorkel the clear water at Aharen Beach.",
+   "do_ja": [
+    "阿波連ビーチで泳ぐ・シュノーケル"
+   ],
+   "do_en": [
+    "Swim and snorkel at Aharen Beach"
+   ],
+   "route_ja": "泊港（とまりん）から高速船「マリンライナーとかしき」（約35分）か「フェリーとかしき」（約1時間10分）",
+   "route_en": "From Tomari Port (Tomarin): fast boat 'Marine Liner Tokashiki' (about 35 min) or 'Ferry Tokashiki' (about 1 h 10 min)",
+   "freq_ja": "高速船1日2〜3便、フェリー1日1便",
+   "freq_en": "Fast boat 2–3 a day; ferry once a day",
+   "last_ja": "悪天候で欠航します。夏は乗船の列ができるので早めに",
+   "last_en": "Cancelled in bad weather; queues in summer, so arrive early",
+   "cost_ja": "高速船 片道2,530円、フェリー1,690円（ほかに環境協力税100円）",
+   "cost_en": "Fast boat ¥2,530, ferry ¥1,690 one way (+¥100 environment tax)",
+   "season_ja": "4〜10月",
+   "season_en": "Apr–Oct",
+   "yen": 5160,
+   "src": [
+    "https://activityjapan.com/feature/kerama-ferry",
+    "https://tabi-mag.jp/on0305/"
+   ]
+  },
+  {
+   "id": "zamami",
+   "band": "90",
+   "area": "kerama",
+   "name_ja": "座間味島（慶良間諸島）",
+   "name_en": "Zamami Island (Keramas)",
+   "short_ja": "座間味島",
+   "short_en": "Zamami",
+   "kind_label_ja": "慶良間の島",
+   "kind_label_en": "Kerama island",
+   "lat": 26.2289,
+   "lon": 127.3036,
+   "min": 50,
+   "what_ja": "高速船で50分の慶良間の島。冬（1〜3月）はザトウクジラが近くの海に来ます。",
+   "what_en": "A Kerama island 50 minutes by fast boat; humpback whales visit nearby waters in winter (Jan–Mar).",
+   "do_ja": [
+    "古座間味ビーチ",
+    "阿嘉島へ村営船で渡る（1日4便）"
+   ],
+   "do_en": [
+    "Furuzamami Beach",
+    "Hop to Aka Island on the village boat (4 a day)"
+   ],
+   "route_ja": "泊港から高速船「クイーンざまみ」（直行約50分、1日2便）か「フェリーざまみ」（約2時間、1日1便）",
+   "route_en": "From Tomari Port: fast boat 'Queen Zamami' (about 50 min direct, twice daily) or 'Ferry Zamami' (about 2 h, once daily)",
+   "freq_ja": "1日1〜3便",
+   "freq_en": "1–3 sailings a day",
+   "last_ja": "日帰りは高速船の往復を先に予約します",
+   "last_en": "For a day trip, book both fast-boat legs first",
+   "cost_ja": "フェリー片道2,150円（高速船は別料金）",
+   "cost_en": "Ferry ¥2,150 one way (fast boat costs more)",
+   "season_ja": "4〜10月の海、1〜3月のクジラ",
+   "season_en": "Sea Apr–Oct; whales Jan–Mar",
+   "yen": 6000,
+   "src": [
+    "https://activityjapan.com/feature/kerama-ferry",
+    "https://tabi-mag.jp/on0410/"
+   ]
+  },
+  {
+   "id": "sefa",
+   "band": "90",
+   "name_ja": "斎場御嶽",
+   "name_en": "Sefa Utaki",
+   "short_ja": "斎場御嶽",
+   "short_en": "Sefa Utaki",
+   "kind_label_ja": "琉球の聖地",
+   "kind_label_en": "Ryukyu sacred site",
+   "lat": 26.1733,
+   "lon": 127.8277,
+   "min": 60,
+   "what_ja": "琉球王国の最高の聖地とされる世界遺産の御嶽。岩の間の三庫理から久高島を望みます。",
+   "what_en": "A World Heritage grove held as the Ryukyu Kingdom's most sacred site; from the rock cleft of Sangui you look out to Kudaka Island.",
+   "do_ja": [
+    "三庫理の岩の間",
+    "入口で物産館のチケット"
+   ],
+   "do_en": [
+    "The Sangui rock cleft",
+    "Buy tickets at the Nanjo products centre by the entrance"
+   ],
+   "route_ja": "那覇バスターミナルから東陽バス（38番志喜屋線など）で「斎場御嶽入口」（約1時間）→ 徒歩7〜8分",
+   "route_en": "Toyo Bus (e.g. route 38 Shikiya Line) from Naha Bus Terminal to 'Sefa Utaki Iriguchi' (about 1 h) → 7–8 min walk",
+   "freq_ja": "本数は少なめ",
+   "freq_en": "Infrequent",
+   "last_ja": "チケットは南城市地域物産館で買います",
+   "last_en": "Tickets are sold at the Nanjo City products centre",
+   "cost_ja": "大人300円、小・中学生150円",
+   "cost_en": "Adults ¥300; children ¥150",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 300,
+   "src": [
+    "https://www.walkerplus.com/spot/ar1047s05558/data.html",
+    "https://www.veltra.com/jp/yokka/article/sefa-utaki/",
+    "https://mb.jorudan.co.jp/os/bus/4720/stop/301082.html"
+   ]
+  },
+  {
+   "id": "chatan",
+   "band": "90",
+   "area": "chatan",
+   "name_ja": "美浜アメリカンビレッジ（北谷）",
+   "name_en": "Mihama American Village (Chatan)",
+   "short_ja": "北谷",
+   "short_en": "Chatan",
+   "kind_label_ja": "海辺の街",
+   "kind_label_en": "Seaside town",
+   "lat": 26.3164,
+   "lon": 127.7577,
+   "min": 60,
+   "what_ja": "海辺に店と観覧車が並ぶ北谷の街。夕日の時間に海沿いを歩きます。",
+   "what_en": "Chatan's waterfront of shops and a Ferris wheel; walk the seawall at sunset.",
+   "do_ja": [
+    "サンセットビーチの夕日",
+    "海沿いの店"
+   ],
+   "do_en": [
+    "Sunset at Sunset Beach",
+    "Waterfront shops"
+   ],
+   "route_ja": "那覇バスターミナルから琉球バス・沖縄バスの20番・28番・120番で「美浜アメリカンビレッジ入口」",
+   "route_en": "Ryukyu or Okinawa Bus routes 20, 28 or 120 from Naha Bus Terminal to 'Mihama American Village Iriguchi'",
+   "freq_ja": "3系統あり本数は多め",
+   "freq_en": "Three routes, fairly frequent",
+   "last_ja": "国道58号は夕方に混みます",
+   "last_en": "Route 58 is congested at rush hour",
+   "cost_ja": "バス運賃（乗換案内で確認）",
+   "cost_en": "Bus fare (check a route planner)",
+   "season_ja": "夕日の時間",
+   "season_en": "Sunset",
+   "yen": 1500,
+   "src": [
+    "https://mb.jorudan.co.jp/os/bus/4701/stop/243002.html",
+    "https://mb.jorudan.co.jp/os/blim/oka/1029/"
+   ]
+  },
+  {
+   "id": "churaumi",
+   "band": "day",
+   "area": "motobu",
+   "name_ja": "沖縄美ら海水族館（本部）",
+   "name_en": "Okinawa Churaumi Aquarium (Motobu)",
+   "short_ja": "美ら海水族館",
+   "short_en": "Churaumi",
+   "kind_label_ja": "ジンベエザメの水族館",
+   "kind_label_en": "Whale-shark aquarium",
+   "lat": 26.6943,
+   "lon": 127.878,
+   "min": 150,
+   "what_ja": "本島北部の本部半島の水族館。ジンベエザメの泳ぐ大水槽「黒潮の海」。",
+   "what_en": "The aquarium on the Motobu Peninsula in the north, with whale sharks in the huge 'Kuroshio Sea' tank.",
+   "do_ja": [
+    "大水槽「黒潮の海」",
+    "外のオキちゃん劇場"
+   ],
+   "do_en": [
+    "The 'Kuroshio Sea' tank",
+    "The outdoor dolphin show"
+   ],
+   "route_ja": "那覇バスターミナルから120番などで名護バスターミナル → 117番高速バスで「記念公園前」（約50分・1,020円）",
+   "route_en": "Route 120 etc. from Naha Bus Terminal to Nago Bus Terminal → highway bus 117 to 'Kinen Koen-mae' (about 50 min, ¥1,020)",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "那覇から片道2時間以上。1泊して回る人も多い",
+   "last_en": "Over two hours each way from Naha; many stay a night up north",
+   "cost_ja": "バス＋入館料（公式で確認）",
+   "cost_en": "Bus + admission (check official)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 6000,
+   "src": [
+    "https://www.veltra.com/jp/guide/domestic/spot-domestic/62/",
+    "https://hoshinoresorts.com/jp/guide/area/okinawa-area/okinawa/okinawa-island/bebseragaki_omonaha_modelcourse_bus/"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "mochiage",
+   "name_ja": "市場の「持ち上げ」",
+   "name_en": "Market 'mochiage'",
+   "what_ja": "第一牧志公設市場の1階で買った魚介を、2階の食堂で刺身・揚げ物・汁物にしてもらう食べ方。",
+   "what_en": "Buy fish at the Makishi Market stalls and have an upstairs restaurant turn it into sashimi, fry or soup.",
+   "order_ja": "夜光貝・イラブチャー（青い魚）を刺身とバター焼きで",
+   "order_en": "Turban shell or blue parrotfish ('irabuchaa') as sashimi and butter-fried",
+   "where_ja": "第一牧志公設市場",
+   "where_en": "Makishi Public Market",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://co-trip.jp/article/613167/",
+    "https://www.mapple.net/article/50808/"
+   ]
+  },
+  {
+   "id": "soba",
+   "name_ja": "沖縄そば",
+   "name_en": "Okinawa soba",
+   "what_ja": "小麦の麺をかつおと豚のだしで食べる沖縄の麺。首里そばは数量限定で、昼過ぎに売り切れます。",
+   "what_en": "Wheat noodles in bonito-and-pork broth; Shuri Soba makes a limited batch that sells out in the early afternoon.",
+   "order_ja": "首里そば（中）",
+   "order_en": "Shuri soba, medium",
+   "where_ja": "首里そば（首里）",
+   "where_en": "Shuri Soba (Shuri)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80042467",
+    "https://serai.jp/tour/106261/3"
+   ]
+  },
+  {
+   "id": "steak",
+   "name_ja": "沖縄のステーキ",
+   "name_en": "Okinawa steak",
+   "what_ja": "戦後の米軍向けの店から広まったステーキ。ジャッキーステーキハウスは1953年に米軍相手に始まりました。",
+   "what_en": "Steak culture born from post-war diners for US servicemen; Jack's Steak House opened for them in 1953.",
+   "order_ja": "テンダーロインステーキ",
+   "order_en": "Tenderloin steak",
+   "where_ja": "ジャッキーステーキハウス（西）",
+   "where_en": "Jack's Steak House (Nishi)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80042587"
+   ]
+  },
+  {
+   "id": "porktama",
+   "name_ja": "ポークたまごおにぎり",
+   "name_en": "Pork-tamago onigiri",
+   "what_ja": "ランチョンミート（ポーク）と卵焼きをご飯と海苔で挟む沖縄の朝ごはん。",
+   "what_en": "Okinawa's breakfast of luncheon meat and omelette pressed between rice and nori.",
+   "order_ja": "定番のポーたま",
+   "order_en": "The classic",
+   "where_ja": "ポーたま 牧志市場店（市場のそば、2014年開業）",
+   "where_en": "Pork Tamago Onigiri, Makishi Market shop (opened 2014)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://news.allabout.co.jp/articles/o/134027/",
+    "https://www.gltjp.com/ja/directory/item/16713/"
+   ]
+  },
+  {
+   "id": "chinsuko",
+   "name_ja": "ちんすこう",
+   "name_en": "Chinsuko",
+   "what_ja": "ラードと小麦粉の琉球王朝以来の焼き菓子。新垣ちんすこう本舗は1908年から続く首里の菓子店とされます。",
+   "what_en": "A lard-and-flour biscuit from Ryukyu court days; Arakaki Chinsuko Honpo in Shuri dates from 1908.",
+   "order_ja": "ちんすこうの箱",
+   "order_en": "A box of chinsuko",
+   "where_ja": "新垣ちんすこう本舗（牧志店など）",
+   "where_en": "Arakaki Chinsuko Honpo (Makishi shop and others)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.onookinawa.com/?p=11972",
+    "https://digjapan.travel/en/spot/id=8523"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "jacks",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "ジャッキーステーキハウス",
+   "name_en": "Jack's Steak House",
+   "why_ja": "1953年に米軍相手に始まった、沖縄のステーキの老舗。",
+   "why_en": "An Okinawa steak institution that opened for US servicemen in 1953.",
+   "order_ja": "テンダーロインステーキ",
+   "order_en": "Tenderloin steak",
+   "hours_ja": "11:00〜22:00（受付終了）",
+   "hours_en": "11:00–22:00 (last seating)",
+   "closed_ja": "水曜、1月1日、旧暦7月15日",
+   "closed_en": "Wednesdays, 1 Jan, and lunar 15 July",
+   "station_ja": "ゆいレール旭橋駅から徒歩約8分（西1丁目）",
+   "station_en": "About 8 min from Asahibashi monorail station (Nishi 1-chome)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80042587",
+    "https://gurunavi.com/en/f159100/rst"
+   ]
+  },
+  {
+   "id": "shurisoba",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "首里そば",
+   "name_en": "Shuri Soba",
+   "why_ja": "首里の沖縄そばの店。麺は数量限定で、売り切れ次第閉店します。",
+   "why_en": "A Shuri Okinawa-soba shop with a limited daily batch — it closes when sold out.",
+   "order_ja": "首里そば",
+   "order_en": "Shuri soba",
+   "hours_ja": "11:30〜14:00ごろ（売り切れ次第）",
+   "hours_en": "About 11:30–14:00 (until sold out)",
+   "closed_ja": "日曜ほか（媒体で違います）",
+   "closed_en": "Sundays and others (sources differ)",
+   "station_ja": "ゆいレール首里駅から徒歩圏",
+   "station_en": "Walkable from Shuri monorail station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80042467",
+    "https://serai.jp/tour/106261/3"
+   ]
+  },
+  {
+   "id": "hanagasa",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "花笠食堂",
+   "name_en": "Hanagasa Shokudo",
+   "why_ja": "平和通り商店街の沖縄家庭料理の食堂。",
+   "why_en": "A home-style Okinawan diner in the Heiwa-dori arcade.",
+   "order_ja": "定食（ゴーヤーチャンプルーなど）",
+   "order_en": "Set meals (e.g. goya champuru)",
+   "hours_ja": "11:00〜14:00、18:00〜19:00",
+   "hours_en": "11:00–14:00, 18:00–19:00",
+   "closed_ja": "木曜",
+   "closed_en": "Thursdays",
+   "station_ja": "牧志3丁目、平和通り",
+   "station_en": "Heiwa-dori, Makishi 3-chome",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80042511"
+   ]
+  },
+  {
+   "id": "porutama",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "ポーたま 牧志市場店",
+   "name_en": "Pork Tamago Onigiri, Makishi Market",
+   "why_ja": "2014年に第一牧志公設市場のそばで開いた、注文を受けてから作るポーク玉子おにぎりの専門店。",
+   "why_en": "Opened beside Makishi Market in 2014, making pork-and-egg onigiri to order.",
+   "order_ja": "ポークたまごおにぎり",
+   "order_en": "Pork-tamago onigiri",
+   "station_ja": "第一牧志公設市場のそば",
+   "station_en": "Beside Makishi Public Market",
+   "checked": "2026-12-30",
+   "src": [
+    "https://news.allabout.co.jp/articles/o/134027/",
+    "https://www.gltjp.com/ja/directory/item/16713/"
+   ]
+  },
+  {
+   "id": "arakaki",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "新垣ちんすこう本舗 牧志店",
+   "name_en": "Arakaki Chinsuko Honpo, Makishi",
+   "why_ja": "1908年から続くとされる首里のちんすこうの店。",
+   "why_en": "A Shuri chinsuko maker said to date from 1908.",
+   "order_ja": "ちんすこう",
+   "order_en": "Chinsuko",
+   "hours_ja": "9:30〜21:00",
+   "hours_en": "9:30–21:00",
+   "closed_ja": "1月1・2日",
+   "closed_en": "1–2 January",
+   "station_ja": "国際通り（ゆいレール牧志駅から徒歩圏）",
+   "station_en": "Kokusai-dori, walkable from Makishi station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://digjapan.travel/en/spot/id=8523",
+    "https://www.onookinawa.com/?p=11972"
+   ]
+  },
+  {
+   "id": "makishi-m",
+   "type": "shop",
+   "cat": "market",
+   "name_ja": "第一牧志公設市場",
+   "name_en": "Makishi Public Market",
+   "why_ja": "2023年3月に建て替えて再開した那覇の台所。",
+   "why_en": "Naha's kitchen, rebuilt and reopened in March 2023.",
+   "order_ja": "1階で魚を選び、2階で持ち上げ",
+   "order_en": "Choose fish downstairs, eat it upstairs",
+   "hours_ja": "8:00〜21:00ごろ（店で違います）",
+   "hours_en": "About 8:00–21:00 (varies)",
+   "closed_ja": "毎月第4日曜（12月を除く）",
+   "closed_en": "4th Sunday (not December)",
+   "station_ja": "ゆいレール牧志駅・美栄橋駅から徒歩圏",
+   "station_en": "Walkable from Makishi or Miebashi stations",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.mapple.net/article/50808/",
+    "https://co-trip.jp/article/613167/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "hari",
+   "months": [
+    5
+   ],
+   "name_ja": "那覇ハーリー",
+   "name_en": "Naha Hari dragon-boat races",
+   "when_ja": "毎年5月3〜5日",
+   "when_en": "3–5 May every year",
+   "what_ja": "那覇港新港ふ頭でハーリー船の競漕。会場は移転が議論されています。",
+   "what_en": "Dragon-boat racing at Naha Port's Shinko pier (a move of venue is under discussion).",
+   "src": [
+    "https://ryukyushimpo.jp/tag/%e9%82%a3%e8%a6%87%e3%83%8f%e3%83%bc%e3%83%aa%e3%83%bc",
+    "https://www.city.naha.okinawa.jp/_res/projects/default_project/_page_/001/011/789/20260428-1_haifusiryou.pdf"
+   ]
+  },
+  {
+   "id": "tsunahiki",
+   "months": [
+    10
+   ],
+   "name_ja": "那覇大綱挽まつり",
+   "name_en": "Naha Tug-of-War Festival",
+   "when_ja": "10月（2026年は10日〜12日、綱挽は11日）",
+   "when_en": "October (10–12 Oct in 2026; the tug on the 11th)",
+   "what_ja": "国道58号で長さ160m・重さ35トンの大綱を引きます。無料。",
+   "what_en": "A 160 m, 35-tonne rope hauled along Route 58; free.",
+   "src": [
+    "https://tabi-mag.jp/naha-tsunahiki/",
+    "https://kumanichi.com/articles/2045619"
+   ]
+  },
+  {
+   "id": "beach",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "name_ja": "波の上ビーチの遊泳期間",
+   "name_en": "Naminoue Beach swimming season",
+   "when_ja": "4〜10月",
+   "when_en": "April–October",
+   "what_ja": "監視・救護所は9時〜18時。",
+   "what_en": "Lifeguards 9:00–18:00.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80042429/beach"
+   ]
+  },
+  {
+   "id": "seiden",
+   "months": [
+    11
+   ],
+   "name_ja": "首里城正殿の公開開始（2026年）",
+   "name_en": "Shuri Castle main hall reopening (2026)",
+   "when_ja": "2026年11月23日から",
+   "when_en": "From 23 November 2026",
+   "what_ja": "復元された正殿の内部を予約制で見られます。",
+   "what_en": "The rebuilt hall's interior is open by reservation.",
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/news/shuri-castle-reopen-102126"
+   ]
+  },
+  {
+   "id": "whale",
+   "months": [
+    1,
+    2,
+    3
+   ],
+   "name_ja": "慶良間のザトウクジラ",
+   "name_en": "Kerama humpback whales",
+   "when_ja": "1〜3月",
+   "when_en": "January–March",
+   "what_ja": "座間味島の周りの海にザトウクジラが来ます。",
+   "what_en": "Humpbacks visit the waters around Zamami.",
+   "src": [
+    "https://tabi-mag.jp/on0410/"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "seiden-res",
+   "text_ja": "首里城正殿の内部は事前予約制（2026年11月23日から）。大人1,000円に値上がりしています。",
+   "text_en": "Shuri Castle's main hall needs an advance reservation (from 23 Nov 2026), and the adult fee is now ¥1,000.",
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/news/shuri-castle-reopen-102126",
+    "https://travel.watch.impress.co.jp/docs/news/2133105.html"
+   ]
+  },
+  {
+   "id": "market-sunday",
+   "text_ja": "第一牧志公設市場は毎月第4日曜（12月を除く）休み。花笠食堂は木曜、ジャッキーステーキハウスは水曜休み。",
+   "text_en": "Makishi Market closes on the 4th Sunday (except December); Hanagasa Shokudo on Thursdays; Jack's on Wednesdays.",
+   "src": [
+    "https://www.mapple.net/article/50808/",
+    "https://rurubu.jp/andmore/spot/80042511",
+    "https://rurubu.jp/andmore/spot/80042587"
+   ]
+  },
+  {
+   "id": "yui-cap",
+   "text_ja": "ゆいレールはクレジットカード等のタッチ決済なら1日800円で頭打ち。1日乗車券（800円）はアプリ「my route」でも買えます。",
+   "text_en": "On the Yui Rail, contactless card fares cap at ¥800 a day; the ¥800 day pass is also sold in the 'my route' app.",
+   "src": [
+    "https://ryukyushimpo.jp/news/economics/entry-4099337.html",
+    "https://san-tatsu.jp/pressrelease/473499/"
+   ]
+  },
+  {
+   "id": "ferry-tax",
+   "text_ja": "慶良間の船は環境協力税100円が別にかかり、夏は乗船の列ができます。悪天候で欠航するので、島の日は旅程の前半に。",
+   "text_en": "Kerama boats add a ¥100 environment tax and draw queues in summer; sailings cancel in bad weather, so put the island day early in your trip.",
+   "src": [
+    "https://activityjapan.com/feature/kerama-ferry"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "市場と国際通りの半日",
+   "title_en": "Market and Kokusai-dori half day",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "ポーたまで朝ごはん",
+     "x_en": "Breakfast at Pork Tamago Onigiri"
+    },
+    {
+     "t": "9:30",
+     "x_ja": "第一牧志公設市場の1階を見て回る",
+     "x_en": "Browse Makishi Market's stalls"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "平和通りの商店街を抜けて壺屋のやちむん通り",
+     "x_en": "Through the Heiwa-dori arcade to Tsuboya pottery street"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "市場に戻って2階で持ち上げの昼食",
+     "x_en": "Back to the market for a mochiage lunch upstairs"
+    }
+   ],
+   "src": [
+    "https://news.allabout.co.jp/articles/o/134027/",
+    "https://co-trip.jp/article/613167/"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "首里城と那覇の夜",
+   "title_en": "Shuri Castle and a Naha evening",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "ゆいレールで首里駅、予約した時間に首里城正殿",
+     "x_en": "Yui Rail to Shuri; main hall at your booked time"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "首里そばで昼（売り切れ前に）",
+     "x_en": "Lunch at Shuri Soba before it sells out"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "波上宮と波の上ビーチ",
+     "x_en": "Naminoue Shrine and beach"
+    },
+    {
+     "t": "17:30",
+     "x_ja": "ジャッキーステーキハウスで夕食（水曜休み）",
+     "x_en": "Dinner at Jack's Steak House (closed Wed)"
+    },
+    {
+     "t": "19:30",
+     "x_ja": "国際通りを歩く",
+     "x_en": "Stroll Kokusai-dori"
+    }
+   ],
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/news/shuri-castle-reopen-102126",
+    "https://rurubu.jp/andmore/spot/80042467",
+    "https://rurubu.jp/andmore/spot/80042587"
+   ]
+  },
+  {
+   "id": "island",
+   "kind": "kids",
+   "title_ja": "子ども連れ：渡嘉敷島の日帰り",
+   "title_en": "With kids: day trip to Tokashiki",
+   "steps": [
+    {
+     "t": "8:30",
+     "x_ja": "泊港（とまりん）で乗船手続き",
+     "x_en": "Check in at Tomari Port (Tomarin)"
+    },
+    {
+     "t": "9:00",
+     "x_ja": "高速船で渡嘉敷島へ（約35分）",
+     "x_en": "Fast boat to Tokashiki (about 35 min)"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "阿波連ビーチで泳ぐ",
+     "x_en": "Swim at Aharen Beach"
+    },
+    {
+     "t": "16:00",
+     "x_ja": "高速船で那覇へ",
+     "x_en": "Fast boat back to Naha"
+    }
+   ],
+   "src": [
+    "https://activityjapan.com/feature/kerama-ferry"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日：屋根の下の那覇",
+   "title_en": "Rainy day under cover",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "第一牧志公設市場",
+     "x_en": "Makishi Public Market"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "アーケードの平和通り・市場本通り",
+     "x_en": "The covered Heiwa-dori and Ichiba-hondori arcades"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "花笠食堂の定食（木曜休み）",
+     "x_en": "Set lunch at Hanagasa Shokudo (closed Thu)"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "新垣ちんすこう本舗で土産",
+     "x_en": "Gifts at Arakaki Chinsuko Honpo"
+    }
+   ],
+   "src": [
+    "https://rurubu.jp/andmore/spot/80042511",
+    "https://digjapan.travel/en/spot/id=8523"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-seiden",
+   "name_ja": "首里城正殿と御庭",
+   "name_en": "Shuri Castle main hall and courtyard",
+   "text_ja": "明治期の写真をもとに彫刻を直した、復元された赤い正殿。",
+   "text_en": "The rebuilt red hall, its carvings corrected from Meiji-era photographs.",
+   "best_ja": "朝の開園直後",
+   "best_en": "Right after opening",
+   "src": [
+    "https://ryukyushimpo.jp/national/entry-5605789.html"
+   ]
+  },
+  {
+   "id": "v-naminoue",
+   "name_ja": "波上宮の崖",
+   "name_en": "Naminoue cliff",
+   "text_ja": "海に突き出た崖の上の社殿を、下のビーチから見上げます。",
+   "text_en": "Look up from the beach at the shrine perched on its sea cliff.",
+   "best_ja": "夕方",
+   "best_en": "Late afternoon",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80042429/beach"
+   ]
+  },
+  {
+   "id": "v-chatan",
+   "name_ja": "北谷サンセットビーチ",
+   "name_en": "Chatan Sunset Beach",
+   "text_ja": "東シナ海に沈む夕日。",
+   "text_en": "Sunset over the East China Sea.",
+   "best_ja": "日没",
+   "best_en": "Sunset",
+   "src": [
+    "https://mb.jorudan.co.jp/os/bus/4701/stop/243002.html"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "heiwa",
+   "name_ja": "平和通り・市場本通り",
+   "name_en": "Heiwa-dori and Ichiba-hondori",
+   "text_ja": "国際通りから市場へ続くアーケード。花笠食堂などの食堂があります。",
+   "text_en": "Arcades leading from Kokusai-dori to the market, with diners like Hanagasa Shokudo.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80042511"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-porutama",
+   "text_ja": "市場のそばでポークたまごおにぎりを1つ。",
+   "text_en": "A pork-tamago onigiri by the market.",
+   "src": [
+    "https://news.allabout.co.jp/articles/o/134027/"
+   ]
+  },
+  {
+   "id": "mh-naminoue",
+   "text_ja": "波上宮と波の上ビーチ（4〜10月は泳げます）。",
+   "text_en": "Naminoue Shrine and beach (swimming Apr–Oct).",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80042429/beach"
+   ]
+  },
+  {
+   "id": "mh-chinsuko",
+   "text_ja": "国際通りの新垣ちんすこう本舗で土産（21時まで）。",
+   "text_en": "Chinsuko from Arakaki on Kokusai-dori (open to 21:00).",
+   "src": [
+    "https://digjapan.travel/en/spot/id=8523"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-yui",
+   "text_ja": "ゆいレールは空港から各駅にエレベーターがあり、スーツケースでも段差なく市内へ入れます。終点は「てだこ浦西」（2019年延伸）。",
+   "text_en": "The Yui Rail has lifts at its stations, so you can roll a suitcase from the airport into town; the line now ends at Tedako-Uranishi (extended 2019).",
+   "src": [
+    "https://www.yui-rail.co.jp/common/uploads/d098e3b54641cb71bd527538262a8dce.pdf",
+    "https://www.city.urasoe.lg.jp/doc/609e7e373d59ae2434bfef65/file_contents/kouhou.pdf"
+   ]
+  },
+  {
+   "id": "acc-sefa",
+   "text_ja": "斎場御嶽はバス停から徒歩7〜8分、中は石畳と坂道です。",
+   "text_en": "Sefa Utaki is a 7–8 min walk from the bus stop, then stone paths and slopes inside.",
+   "src": [
+    "https://www.veltra.com/jp/yokka/article/sefa-utaki/"
+   ]
+  }
+ ]
+}

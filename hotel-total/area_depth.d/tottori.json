@@ -1,0 +1,633 @@
+{
+ "town_ja": [
+  "山陰東部、鳥取県の県都。JR鳥取駅の北に市街、さらに北の日本海沿いに鳥取砂丘が広がります。",
+  "砂丘の第二砂丘列「馬の背」は標高約47m。入口に観光リフト（往復300円）と砂の美術館（2026年は「スペイン編」、2027年1月3日まで）。",
+  "西の賀露港には鮮魚市場かろいち（9:00〜16:00）と入館無料のかにっこ館。駅前のアーケードには、砂丘の砂で焙煎するすなば珈琲があります。"
+ ],
+ "town_en": [
+  "The prefectural capital of eastern San'in: the city spreads north of JR Tottori Station, and the Tottori Sand Dunes lie further north on the Sea of Japan.",
+  "The second dune ridge, 'Umanose', is about 47 m high. At the entrance are a sightseeing lift (¥300 return) and the Sand Museum ('Spain' in 2026, to 3 Jan 2027).",
+  "West at Karo Port are the Karoichi fish market (9:00–16:00) and the free Kanikkokan aquarium; in the station-front arcade, Sunaba Coffee roasts its beans in dune sand."
+ ],
+ "sight_notes": {
+  "sakyu": {
+   "tip_ja": "観光リフトは9:00〜16:30、往復300円。",
+   "tip_en": "The lift runs 9:00–16:30, ¥300 return.",
+   "miss_ja": "第二砂丘列が馬の背に似ていることが名前の由来。",
+   "miss_en": "The name comes from the ridge's resemblance to a horse's back.",
+   "src": [
+    "https://www.pref.tottori.lg.jp/153171.htm",
+    "https://rurubu.jp/andmore/spot/80032681",
+    "https://rurubu.jp/andmore/spot/80032656"
+   ]
+  },
+  "sandmuseum": {
+   "tip_ja": "バス停「砂の美術館前」が最寄り。開館時間は9:00〜17:00、9:00〜18:00など掲載で差があります。",
+   "tip_en": "Nearest stop 'Suna-no-bijutsukan-mae'; listed hours vary (9:00–17:00 or 18:00).",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar0831e594573/data.html",
+    "https://www.walkerplus.com/spot/ar0831s61946/price.html"
+   ]
+  },
+  "karo": {
+   "tip_ja": "かにっこ館は9:00〜17:00（入館16:45まで）、火曜休み（祝日は翌日、春・夏・冬休みは無休）。",
+   "tip_en": "Kanikkokan 9:00–17:00 (last entry 16:45); closed Tuesdays (next day after holidays; open daily in school holidays).",
+   "miss_ja": "市場内の海陽亭では冬季限定で活松葉ガニ。",
+   "miss_en": "Kaiyotei inside the market serves live snow crab in winter only.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80079005",
+    "https://www.gltjp.com/ja/directory/item/17295/",
+    "https://www.mapple.net/article/102564/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "taiki",
+   "band": "30",
+   "name_ja": "鯛喜",
+   "name_en": "Taiki",
+   "short_ja": "鯛喜",
+   "short_en": "Taiki",
+   "kind_label_ja": "砂丘入口の海鮮丼",
+   "kind_label_en": "Seafood bowls at the dunes",
+   "lat": 35.5433,
+   "lon": 134.237,
+   "min": 25,
+   "what_ja": "1日50食限定の海鮮丼。週末は午前中に売り切れることがあります。",
+   "what_en": "Seafood bowls limited to 50 a day; can sell out by late morning at weekends.",
+   "do_ja": [
+    "海鮮丼ちょっと豪華（2,200円）"
+   ],
+   "do_en": [
+    "'Slightly deluxe' seafood bowl (¥2,200)"
+   ],
+   "route_ja": "JR鳥取駅から日ノ丸バス鳥取砂丘行きで約22分、終点から徒歩3分",
+   "route_en": "Hinomaru Bus for Tottori Sakyu, about 22 min, then 3 min on foot",
+   "freq_ja": "日ノ丸バス・ループ麒麟獅子",
+   "freq_en": "Hinomaru Bus / Loop Kirin-jishi",
+   "last_ja": "10:00〜13:30（閉店14:00）",
+   "last_en": "10:00–13:30 (closes 14:00)",
+   "cost_ja": "2,200円",
+   "cost_en": "¥2,200",
+   "season_ja": "木曜休み",
+   "season_en": "Closed Thursdays",
+   "yen": 2200,
+   "src": [
+    "https://www.mapple.net/article/102564/"
+   ]
+  },
+  {
+   "id": "kanikko",
+   "band": "90",
+   "name_ja": "とっとり賀露かにっこ館",
+   "name_en": "Kanikkokan",
+   "short_ja": "かにっこ館",
+   "short_en": "Kanikkokan",
+   "kind_label_ja": "無料のカニの水族館",
+   "kind_label_en": "Free crab aquarium",
+   "lat": 35.5357,
+   "lon": 134.1791,
+   "min": 40,
+   "what_ja": "かろいちに隣接する入館無料の水族館。松葉がに牧場、ふれあい水槽、餌やり体験。",
+   "what_en": "A free aquarium beside Karoichi with a snow-crab ranch, touch pools and feeding.",
+   "do_ja": [
+    "松葉がに牧場",
+    "ふれあい水槽"
+   ],
+   "do_en": [
+    "Snow-crab ranch",
+    "Touch pool"
+   ],
+   "route_ja": "JR鳥取駅から日ノ丸バス賀露循環線で約40分「かにっこ館前」",
+   "route_en": "Hinomaru Bus Karo loop from JR Tottori, about 40 min to 'Kanikkokan-mae'",
+   "freq_ja": "循環線",
+   "freq_en": "Loop line",
+   "last_ja": "9:00〜17:00（入館16:45まで）",
+   "last_en": "9:00–17:00 (last entry 16:45)",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "火曜休み（長期休暇中は無休）",
+   "season_en": "Closed Tue (open in school holidays)",
+   "yen": 0,
+   "src": [
+    "https://rurubu.jp/andmore/spot/80079005",
+    "https://www.gltjp.com/ja/directory/item/17295/",
+    "https://www.mapple.net/article/102564/"
+   ]
+  },
+  {
+   "id": "karoichi",
+   "band": "90",
+   "name_ja": "鳥取港海鮮市場かろいち",
+   "name_en": "Karoichi fish market",
+   "short_ja": "かろいち",
+   "short_en": "Karoichi",
+   "kind_label_ja": "賀露港の鮮魚市場",
+   "kind_label_en": "Karo Port fish market",
+   "lat": 35.5351,
+   "lon": 134.1798,
+   "min": 40,
+   "what_ja": "鮮魚店と食事処の市場。海陽亭では冬季限定の活松葉ガニ。",
+   "what_en": "A market of fishmongers and eateries; Kaiyotei serves live snow crab in winter.",
+   "do_ja": [
+    "カニ・カキをその場で",
+    "海陽亭"
+   ],
+   "do_en": [
+    "Crab and oysters on the spot",
+    "Kaiyotei"
+   ],
+   "route_ja": "日ノ丸バス賀露循環線「かにっこ館前」すぐ",
+   "route_en": "By Hinomaru Bus stop 'Kanikkokan-mae'",
+   "freq_ja": "循環線",
+   "freq_en": "Loop line",
+   "last_ja": "JF店は9:00〜16:00（店ごとに異なる）",
+   "last_en": "JF shop 9:00–16:00 (varies by stall)",
+   "cost_ja": "店ごと",
+   "cost_en": "Per stall",
+   "season_ja": "1月1日休み、不定休",
+   "season_en": "Closed 1 Jan; irregular",
+   "yen": 2000,
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/17311/",
+    "https://www.mapple.net/article/102564/",
+    "https://tabelog.com/en/tottori/A3101/A310101/31005261/"
+   ]
+  },
+  {
+   "id": "sunaba",
+   "band": "walk",
+   "name_ja": "すなば珈琲 “新”鳥取駅前店",
+   "name_en": "Sunaba Coffee Shin Tottori Ekimae",
+   "short_ja": "すなば珈琲",
+   "short_en": "Sunaba Coffee",
+   "kind_label_ja": "砂丘の砂で焙煎",
+   "kind_label_en": "Roasted in dune sand",
+   "lat": 35.4942,
+   "lon": 134.2261,
+   "min": 4,
+   "what_ja": "鳥取砂丘の砂で焙煎したコーヒーの店。朝8時から営業し、開店前に行列ができることもあります。",
+   "what_en": "Coffee roasted in Tottori dune sand; opens at 8:00 and can have a queue before opening.",
+   "do_ja": [
+    "砂焙煎コーヒー"
+   ],
+   "do_en": [
+    "Sand-roasted coffee"
+   ],
+   "route_ja": "JR鳥取駅から徒歩約4分（鳥取市栄町706）",
+   "route_en": "About 4 min on foot from JR Tottori (706 Sakae-machi)",
+   "freq_ja": "徒歩圏",
+   "freq_en": "Walkable",
+   "last_ja": "平日8:00〜16:00、土日祝8:00〜19:00",
+   "last_en": "Weekdays 8:00–16:00; weekends 8:00–19:00",
+   "cost_ja": "持ち帰りは飲み物のみ",
+   "cost_en": "Takeaway drinks only",
+   "season_ja": "水曜休み",
+   "season_en": "Closed Wednesdays",
+   "yen": 600,
+   "src": [
+    "https://www.gltjp.com/en/directory/item/16890",
+    "https://retty.me/restaurant/100001491747/"
+   ]
+  },
+  {
+   "id": "kurayoshi",
+   "band": "90",
+   "area": "kurayoshi",
+   "name_ja": "倉吉",
+   "name_en": "Kurayoshi",
+   "short_ja": "倉吉",
+   "short_en": "Kurayoshi",
+   "kind_label_ja": "白壁土蔵群の町",
+   "kind_label_en": "White-walled storehouse town",
+   "lat": 35.455,
+   "lon": 133.849,
+   "min": 43,
+   "what_ja": "山陰本線で西へ。",
+   "what_en": "West on the San'in Line.",
+   "do_ja": [
+    "白壁土蔵群"
+   ],
+   "do_en": [
+    "White-walled storehouses"
+   ],
+   "route_ja": "JR山陰本線で倉吉駅",
+   "route_en": "JR San'in Line to Kurayoshi",
+   "freq_ja": "特急と普通",
+   "freq_en": "Limited express and local",
+   "last_ja": "夜まで列車あり",
+   "last_en": "Trains into the evening",
+   "cost_ja": "区間で異なります",
+   "cost_en": "By distance",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 1000,
+   "src": [
+    "https://www.mapple.net/spot/31000006/"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "kani",
+   "name_ja": "松葉がに",
+   "name_en": "Matsuba snow crab",
+   "what_ja": "鳥取の冬のズワイガニ。かろいちの海陽亭では冬季限定で活松葉ガニを出します。",
+   "what_en": "Tottori's winter snow crab; Kaiyotei in Karoichi serves it live in winter only.",
+   "order_ja": "活松葉ガニ",
+   "order_en": "Live snow crab",
+   "where_ja": "かろいち（海陽亭）",
+   "where_en": "Karoichi (Kaiyotei)",
+   "season_ja": "冬",
+   "season_en": "Winter",
+   "src": [
+    "https://www.mapple.net/article/102564/",
+    "https://www.pref.tottori.lg.jp/178131.htm"
+   ]
+  },
+  {
+   "id": "kaisendon",
+   "name_ja": "海鮮丼",
+   "name_en": "Seafood bowl",
+   "what_ja": "砂丘入口の鯛喜の海鮮丼（1日50食）。",
+   "what_en": "Taiki's bowls by the dunes (50 a day).",
+   "order_ja": "海鮮丼ちょっと豪華",
+   "order_en": "'Slightly deluxe' bowl",
+   "where_ja": "鯛喜",
+   "where_en": "Taiki",
+   "season_ja": "通年（木曜休み）",
+   "season_en": "Year-round (closed Thu)",
+   "src": [
+    "https://www.mapple.net/article/102564/"
+   ]
+  },
+  {
+   "id": "coffee",
+   "name_ja": "砂焙煎コーヒー",
+   "name_en": "Sand-roasted coffee",
+   "what_ja": "鳥取砂丘の砂で焙煎したコーヒー。",
+   "what_en": "Coffee roasted in dune sand.",
+   "order_ja": "コーヒー",
+   "order_en": "Coffee",
+   "where_ja": "すなば珈琲",
+   "where_en": "Sunaba Coffee",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/en/directory/item/16890"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "taiki-shop",
+   "cat": "food",
+   "name_ja": "鯛喜",
+   "name_en": "Taiki",
+   "why_ja": "砂丘入口の海鮮丼の店（1日50食）。",
+   "why_en": "Seafood bowls by the dunes (50 a day).",
+   "order_ja": "海鮮丼ちょっと豪華（2,200円）",
+   "order_en": "Deluxe bowl (¥2,200)",
+   "hours_ja": "10:00〜13:30",
+   "hours_en": "10:00–13:30",
+   "closed_ja": "木曜",
+   "closed_en": "Thursdays",
+   "station_ja": "日ノ丸バス「鳥取砂丘（砂丘会館）」徒歩3分",
+   "station_en": "3 min from Hinomaru Bus 'Tottori Sakyu'",
+   "src": [
+    "https://www.mapple.net/article/102564/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "sunaba-shop",
+   "cat": "cafe",
+   "name_ja": "すなば珈琲 “新”鳥取駅前店",
+   "name_en": "Sunaba Coffee",
+   "why_ja": "砂丘の砂で焙煎するコーヒー。",
+   "why_en": "Dune-sand-roasted coffee.",
+   "order_ja": "コーヒー",
+   "order_en": "Coffee",
+   "hours_ja": "平日8:00〜16:00、土日祝8:00〜19:00",
+   "hours_en": "Weekdays 8:00–16:00; weekends 8:00–19:00",
+   "closed_ja": "水曜",
+   "closed_en": "Wednesdays",
+   "station_ja": "JR鳥取駅から徒歩約4分",
+   "station_en": "4 min from JR Tottori",
+   "src": [
+    "https://www.gltjp.com/en/directory/item/16890"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "karoichi-shop",
+   "cat": "market",
+   "name_ja": "JF鳥取県漁協 かろいち店",
+   "name_en": "JF Tottori Karoichi shop",
+   "why_ja": "かろいちの漁協直営の鮮魚店。",
+   "why_en": "The fishermen's co-op shop in Karoichi.",
+   "order_ja": "鮮魚、カニ",
+   "order_en": "Fish, crab",
+   "hours_ja": "9:00〜16:00",
+   "hours_en": "9:00–16:00",
+   "closed_ja": "不定休、1月1日",
+   "closed_en": "Irregular; 1 Jan",
+   "station_ja": "日ノ丸バス「かにっこ館前」",
+   "station_en": "Hinomaru Bus 'Kanikkokan-mae'",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/17311/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  }
+ ],
+ "calendar": [
+  {
+   "id": "sandmuseum",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    1
+   ],
+   "name_ja": "砂の美術館の会期",
+   "name_en": "Sand Museum season",
+   "when_ja": "4月下旬〜翌1月初め（第17期は2026年4月24日〜2027年1月3日）",
+   "when_en": "Late April–early January (24 Apr 2026–3 Jan 2027)",
+   "what_ja": "毎年テーマを替えて砂像を制作。2026年はスペイン編。",
+   "what_en": "New sculptures each year; 'Spain' in 2026.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar0831e594573/data.html",
+    "https://www.walkerplus.com/spot/ar0831s61946/price.html"
+   ]
+  },
+  {
+   "id": "kani",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "name_ja": "松葉がにの季節",
+   "name_en": "Snow-crab season",
+   "when_ja": "冬",
+   "when_en": "Winter",
+   "what_ja": "かろいちの海陽亭で冬季限定の活松葉ガニ。",
+   "what_en": "Live snow crab at Kaiyotei in winter.",
+   "src": [
+    "https://www.mapple.net/article/102564/"
+   ]
+  },
+  {
+   "id": "kanikko",
+   "months": [
+    3,
+    7,
+    8,
+    12
+   ],
+   "name_ja": "かにっこ館の長期休暇中の無休",
+   "name_en": "Kanikkokan in school holidays",
+   "when_ja": "春・夏・冬休み",
+   "when_en": "Spring, summer and winter school holidays",
+   "what_ja": "通常の火曜休みがなくなります。",
+   "what_en": "The usual Tuesday closure is suspended.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80079005"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "nifukaku",
+   "text_ja": "「仁風閣」は約50年ぶりの保存修理のため休館中（庭園と茶室は公開）。再開日は市の発表で確認します。",
+   "text_en": "Jinpukaku is closed for its first major restoration in about 50 years (garden and tea house open); check the city for reopening.",
+   "src": [
+    "https://www.city.tottori.lg.jp/www/contents/1671589408244/simple/2312p8-9.pdf"
+   ]
+  },
+  {
+   "id": "taiki",
+   "text_ja": "「鯛喜」の海鮮丼は1日50食で、週末は午前中に売り切れることがあります。木曜休み。",
+   "text_en": "Taiki's bowls are limited to 50 a day and can sell out by late morning at weekends; closed Thursdays.",
+   "src": [
+    "https://www.mapple.net/article/102564/"
+   ]
+  },
+  {
+   "id": "loop",
+   "text_ja": "ループ麒麟獅子バスの1日乗車券は2025年4月5日から700円（旧600円）。古い案内の料金に注意。",
+   "text_en": "The Loop Kirin-jishi day pass rose to ¥700 from 5 Apr 2025 (was ¥600); older guides show the old fare.",
+   "src": [
+    "https://www.city.tottori.lg.jp/www/houdou/contents/1742190569973/simple/202503281158.pdf"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "砂丘と砂の美術館",
+   "title_en": "Dunes and Sand Museum",
+   "steps": [
+    {
+     "t": "8:30",
+     "x_ja": "すなば珈琲（8:00開店）",
+     "x_en": "Sunaba Coffee (opens 8:00)"
+    },
+    {
+     "t": "9:30",
+     "x_ja": "日ノ丸バスで鳥取砂丘へ（約22分）、馬の背に登る",
+     "x_en": "Hinomaru Bus to the dunes (about 22 min); climb Umanose"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "鯛喜で海鮮丼（1日50食）",
+     "x_en": "Seafood bowl at Taiki (50 a day)"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "砂の美術館（800円）",
+     "x_en": "Sand Museum (¥800)"
+    }
+   ],
+   "src": [
+    "https://www.gltjp.com/en/directory/item/16890",
+    "https://www.mapple.net/article/102564/",
+    "https://www.pref.tottori.lg.jp/153171.htm",
+    "https://summer.walkerplus.com/odekake/detail_e/ar0831e594573/data.html"
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "子ども連れ：砂丘とカニの水族館",
+   "title_en": "With children: dunes and crab aquarium",
+   "steps": [
+    {
+     "t": "9:30",
+     "x_ja": "砂丘の観光リフト（往復300円）",
+     "x_en": "Dune lift (¥300 return)"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "砂の美術館（小中高生400円）",
+     "x_en": "Sand Museum (¥400 students)"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "かにっこ館のふれあい水槽（無料）",
+     "x_en": "Kanikkokan touch pool (free)"
+    }
+   ],
+   "src": [
+    "https://rurubu.jp/andmore/spot/80032681",
+    "https://summer.walkerplus.com/odekake/detail_e/ar0831e594573/data.html",
+    "https://rurubu.jp/andmore/spot/80079005"
+   ]
+  },
+  {
+   "id": "winter",
+   "kind": "full",
+   "title_ja": "冬：砂丘と松葉がに",
+   "title_en": "Winter: dunes and snow crab",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "鳥取砂丘",
+     "x_en": "Tottori Sand Dunes"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "ループ麒麟獅子バスで移動（1日券700円）",
+     "x_en": "Loop Kirin-jishi bus (¥700 day pass)"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "かろいちの海陽亭で活松葉ガニ",
+     "x_en": "Live snow crab at Kaiyotei, Karoichi"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "かにっこ館",
+     "x_en": "Kanikkokan"
+    }
+   ],
+   "src": [
+    "https://www.pref.tottori.lg.jp/153171.htm",
+    "https://www.city.tottori.lg.jp/www/houdou/contents/1742190569973/simple/202503281158.pdf",
+    "https://www.mapple.net/article/102564/",
+    "https://rurubu.jp/andmore/spot/80079005"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-umanose",
+   "name_ja": "馬の背",
+   "name_en": "Umanose ridge",
+   "text_ja": "標高約47mの第二砂丘列。",
+   "text_en": "The 47 m second dune ridge.",
+   "best_ja": "朝か夕方",
+   "best_en": "Morning or late afternoon",
+   "src": [
+    "https://www.pref.tottori.lg.jp/153171.htm"
+   ]
+  },
+  {
+   "id": "v-sand",
+   "name_ja": "砂像",
+   "name_en": "Sand sculptures",
+   "text_ja": "2026年は「スペイン編」。",
+   "text_en": "'Spain' in 2026.",
+   "best_ja": "会期中",
+   "best_en": "During the season",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar0831e594573/data.html"
+   ]
+  },
+  {
+   "id": "v-lift",
+   "name_ja": "観光リフトからの砂丘",
+   "name_en": "Dunes from the lift",
+   "text_ja": "往復300円のリフト。",
+   "text_en": "The ¥300 return lift.",
+   "best_ja": "昼",
+   "best_en": "Daytime",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80032681"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "st-ekimae",
+   "name_ja": "鳥取駅前のアーケード",
+   "name_en": "Station-front arcade",
+   "text_ja": "すなば珈琲が並ぶ駅前のアーケード。",
+   "text_en": "The arcade by the station, home to Sunaba Coffee.",
+   "src": [
+    "https://retty.me/restaurant/100001491747/"
+   ]
+  }
+ ],
+ "baths": [],
+ "more_hour": [
+  {
+   "id": "mh-museum",
+   "text_ja": "鳥取県立博物館（常設展180円、月曜休み）。",
+   "text_en": "Tottori Prefectural Museum (¥180; closed Mondays).",
+   "src": [
+    "https://www.pref.tottori.lg.jp/item/1425948.htm"
+   ]
+  },
+  {
+   "id": "mh-sand",
+   "text_ja": "砂の美術館（一般800円）。",
+   "text_en": "Sand Museum (¥800).",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0831s61946/price.html"
+   ]
+  },
+  {
+   "id": "mh-nifukaku",
+   "text_ja": "「仁風閣」の庭園と茶室（建物は保存修理で休館中）。",
+   "text_en": "Jinpukaku's garden and tea house (building closed for restoration).",
+   "src": [
+    "https://www.city.tottori.lg.jp/www/contents/1671589408244/simple/2312p8-9.pdf"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-lift",
+   "text_ja": "砂丘には観光リフト（9:00〜16:30、往復300円）があります。",
+   "text_en": "There is a sightseeing lift at the dunes (9:00–16:30, ¥300 return).",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80032681"
+   ]
+  },
+  {
+   "id": "acc-bus",
+   "text_ja": "ループ麒麟獅子バスは片道大人400円、1日乗車券700円。",
+   "text_en": "Loop Kirin-jishi bus: ¥400 single, ¥700 day pass.",
+   "src": [
+    "https://www.city.tottori.lg.jp/www/houdou/contents/1742190569973/simple/202503281158.pdf",
+    "https://www.mapple.net/spot/31000006/"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

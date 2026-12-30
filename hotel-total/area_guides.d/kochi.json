@@ -1,0 +1,146 @@
+{
+ "tagline_ja": "ひろめ市場の藁焼きのカツオと、日曜の街路市。現存天守の高知城",
+ "tagline_en": "Straw-seared bonito at Hirome Market, the Sunday street market, and Kochi's original castle keep",
+ "intro_ja": "高知は土佐の城下町で、江戸時代の天守が残る高知城の麓に、60以上の店が集まるひろめ市場があります。日曜の朝は城の前の追手筋に街路市「日曜市」が立ち、夜は屋台の餃子。路面電車（とさでん）が東西南北に走り、桂浜へはバスで約40分です。",
+ "intro_en": "Kochi is the old Tosa castle town. Below Kochi Castle, whose Edo keep survives, Hirome Market packs in more than 60 stalls. On Sunday mornings the street market fills Otesuji in front of the castle, and at night there are yatai dumplings. Tosaden trams criss-cross the city, and Katsurahama is about 40 minutes by bus.",
+ "known_for": [
+  "markets",
+  "dining",
+  "history",
+  "nightlife"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "lively",
+  "night": "lively",
+  "best_time_ja": "8月9〜12日のよさこい祭り、日曜の朝",
+  "best_time_en": "Yosakoi festival 9–12 August; Sunday mornings"
+ },
+ "stay_if_ja": [
+  "ひろめ市場や屋台で夜まで飲み食いしたい",
+  "日曜市を朝から歩きたい"
+ ],
+ "stay_if_en": [
+  "Eating and drinking at Hirome Market and the yatai until late",
+  "Walking the Sunday market from early on"
+ ],
+ "skip_if_ja": [
+  "静かな夜を過ごしたい：ひろめ市場は夜まで騒がしいです"
+ ],
+ "skip_if_en": [
+  "Quiet nights — Hirome Market is loud until late"
+ ],
+ "highlights": [
+  {
+   "id": "hirome",
+   "name_ja": "ひろめ市場",
+   "name_en": "Hirome Market",
+   "type": "dining",
+   "desc_ja": "郷土料理から世界の料理、鮮魚・雑貨まで60以上の店が集まる屋根の下の市場。好きな店で買って共用の席で食べます。",
+   "desc_en": "Over 60 food stalls, fishmongers and shops under one roof; buy from any stall and eat at shared tables.",
+   "mins": 90,
+   "cost_ja": "入場無料",
+   "cost_en": "Free entry",
+   "fee": 0,
+   "when_ja": "10:00〜23:00（日曜9:00から）、年6日ほど休み",
+   "when_en": "10:00–23:00 (from 9:00 Sundays); closed about 6 days a year",
+   "book": "no",
+   "tags": [
+    "rainy_day",
+    "night",
+    "kids_ok"
+   ],
+   "commons_query": "Hirome Market Kochi",
+   "wikipedia_en": "Hirome Market",
+   "lat": 33.5615,
+   "lon": 133.5395
+  },
+  {
+   "id": "castle",
+   "name_ja": "高知城",
+   "name_en": "Kochi Castle",
+   "type": "culture",
+   "desc_ja": "現存12天守の一つ。天守から高知の市街を見渡します。",
+   "desc_en": "One of Japan's 12 original keeps, with views over the city.",
+   "mins": 75,
+   "cost_ja": "天守 大人420円、18歳未満無料",
+   "cost_en": "Keep ¥420; free under 18",
+   "fee": 420,
+   "when_ja": "9:00〜17:00（最終入館16:30）、12月26日〜1月1日休み",
+   "when_en": "9:00–17:00 (last entry 16:30); closed 26 Dec–1 Jan",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Kochi Castle",
+   "wikipedia_en": "Kōchi Castle",
+   "lat": 33.5609,
+   "lon": 133.5314
+  },
+  {
+   "id": "nichiyoichi",
+   "name_ja": "日曜市",
+   "name_en": "Sunday Market",
+   "type": "shopping",
+   "desc_ja": "高知城の前の追手筋に約900m、400を超える店が並ぶ街路市。野菜・果物・田舎寿司・芋天。",
+   "desc_en": "About 900 m of Otesuji in front of the castle, with over 400 stalls: vegetables, fruit, inaka-zushi and sweet-potato tempura.",
+   "mins": 60,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "日曜 4〜9月5:00〜17:00、10〜3月5:30〜16:00",
+   "when_en": "Sundays: Apr–Sep 5:00–17:00, Oct–Mar 5:30–16:00",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Kochi Sunday Market",
+   "wikipedia_en": "Kōchi, Kōchi",
+   "lat": 33.5605,
+   "lon": 133.5357
+  }
+ ],
+ "half_day": [
+  2,
+  1,
+  0
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   2000
+  ],
+  "dinner": [
+   2500,
+   5000
+  ],
+  "drink": [
+   500,
+   700
+  ],
+  "cafe": [
+   500,
+   900
+  ]
+ },
+ "local_take_ja": "地元の人は、ひろめ市場でカツオの塩たたきを肴に昼から飲み、締めは屋台の餃子。",
+ "local_take_en": "Locals drink from lunchtime at Hirome Market over salt-seared bonito, and finish with yatai gyoza.",
+ "good_to_know_ja": [
+  "日曜市は1月1・2日と、よさこい祭りの期間（8月10〜12日ごろ）は休み",
+  "桂浜へはとさでん交通の桂浜線（約40分・700円）かMY遊バス"
+ ],
+ "good_to_know_en": [
+  "The Sunday Market skips 1–2 January and the Yosakoi days (around 10–12 August)",
+  "For Katsurahama, take Tosaden's Katsurahama bus (about 40 min, ¥700) or the MY Yu Bus"
+ ],
+ "sources": [
+  "https://www.walkerplus.com/spot/ar0939s388365/data.html",
+  "https://co-trip.jp/spot/60815",
+  "https://www.city.kochi.kochi.jp/uploaded/attachment/160860.pdf",
+  "https://www.mapple.net/article/100900/",
+  "https://www.mapple.net/article/100662/",
+  "https://www.kochi-johaku.jp/wp-content/themes/kochi-johaku/img/guide/schedule2025.pdf"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

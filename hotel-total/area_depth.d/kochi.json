@@ -1,0 +1,636 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "土佐の城下町。現存12天守の高知城の麓に、1998年にできたひろめ市場があり、60以上の店の料理を共用の席で食べます。",
+  "日曜の朝は城の前の追手筋に約900m・400を超える店の日曜市（2024年4月時点）。8月9〜12日のよさこい祭りには4日間で約100万人が集まります。",
+  "食べ物は藁で焼くカツオのたたき（塩で）、1970年に屋台で始まった安兵衛の餃子、日曜市の田舎寿司と芋天、芋けんぴ。"
+ ],
+ "town_en": [
+  "The Tosa castle town: below Kochi Castle, one of 12 original keeps, Hirome Market (opened 1998) lets you eat from 60-plus stalls at shared tables.",
+  "On Sunday mornings, over 400 stalls line about 900 m of Otesuji before the castle (as of April 2024). The Yosakoi festival on 9–12 August draws about a million people over four days.",
+  "Eat straw-seared bonito tataki with salt, gyoza from Yasube (a yatai since 1970), inaka-zushi and sweet-potato tempura at the market, and imo-kenpi."
+ ],
+ "sight_notes": {
+  "hirome": {
+   "tip_ja": "藁焼きの明神丸は春夏の大型連休に2時間以上並ぶことも。並びながら藁でカツオを焼く様子が見えます。",
+   "tip_en": "Myojinmaru's straw-seared bonito can draw two-hour queues in spring and summer holidays; you watch the fish being flamed while you wait.",
+   "miss_ja": "休みは年6日ほど（1月・6月・10月）。店ごとに時間が違います。",
+   "miss_en": "Closed about six days a year (January, June, October); stall hours vary.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0939s388365/data.html",
+    "https://co-trip.jp/spot/60815",
+    "https://news.livedoor.com/article/detail/10528048/",
+    "https://tabelog.com/matome/13551/"
+   ]
+  },
+  "castle": {
+   "tip_ja": "天守は最終入館16:30、12月26日〜1月1日は休み。公園は24時間入れます。",
+   "tip_en": "Last entry to the keep 16:30; closed 26 Dec–1 Jan. The park is open 24 hours.",
+   "src": [
+    "https://www.mapple.net/article/100662/",
+    "https://www.kochi-johaku.jp/wp-content/themes/kochi-johaku/img/guide/schedule2025.pdf"
+   ]
+  },
+  "nichiyoichi": {
+   "tip_ja": "市の資料では2024年4月時点で409店・約900m。1月1・2日とよさこい祭りの期間は休み。",
+   "tip_en": "City figures: 409 stalls over about 900 m as of April 2024. Closed 1–2 January and during Yosakoi.",
+   "src": [
+    "https://www.city.kochi.kochi.jp/uploaded/attachment/160860.pdf",
+    "https://www.mapple.net/article/100900/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "katsurahama",
+   "band": "30",
+   "name_ja": "桂浜",
+   "name_en": "Katsurahama",
+   "short_ja": "桂浜",
+   "short_en": "Katsurahama",
+   "kind_label_ja": "龍馬像の浜",
+   "kind_label_en": "Beach of the Ryoma statue",
+   "lat": 33.4971,
+   "lon": 133.5747,
+   "min": 40,
+   "what_ja": "太平洋に面した弓なりの浜と、坂本龍馬の像。",
+   "what_en": "A curving Pacific beach with the statue of Sakamoto Ryoma.",
+   "do_ja": [
+    "龍馬像",
+    "浜の散歩（遊泳禁止）"
+   ],
+   "do_en": [
+    "Ryoma statue",
+    "Beach walk (no swimming)"
+   ],
+   "route_ja": "高知駅バスターミナルからとさでん交通の桂浜線（約40分）、またはMY遊バス（約52分）",
+   "route_en": "Tosaden Kotsu's Katsurahama bus from Kochi Station terminal (about 40 min), or the MY Yu Bus (about 52 min)",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "MY遊バス1日券は桂浜線も片道使えます",
+   "last_en": "The MY Yu day pass also covers one Katsurahama-line trip",
+   "cost_ja": "桂浜線700円、MY遊バス1日券1,000円",
+   "cost_en": "Katsurahama bus ¥700; MY Yu day pass ¥1,000",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 1400,
+   "src": [
+    "https://travelist.jp/airport_KCZ/guide/posts/p1233",
+    "https://mb.jorudan.co.jp/os/bus/3909/stop/347511.html"
+   ]
+  },
+  {
+   "id": "makino",
+   "band": "30",
+   "name_ja": "高知県立牧野植物園",
+   "name_en": "Makino Botanical Garden",
+   "short_ja": "牧野植物園",
+   "short_en": "Makino Garden",
+   "kind_label_ja": "植物学者の植物園",
+   "kind_label_en": "Botanist's garden",
+   "lat": 33.5466,
+   "lon": 133.5776,
+   "min": 30,
+   "what_ja": "植物学者・牧野富太郎（朝ドラ「らんまん」のモデル）を記念する五台山の植物園。",
+   "what_en": "The Mt Godai garden honouring botanist Makino Tomitaro, model for the TV drama 'Ranman'.",
+   "do_ja": [
+    "山の斜面の植物園",
+    "牧野富太郎の展示"
+   ],
+   "do_en": [
+    "Hillside gardens",
+    "Exhibits on Makino"
+   ],
+   "route_ja": "高知駅からMY遊バスで五台山へ",
+   "route_en": "MY Yu Bus from Kochi Station to Mt Godai",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "9:00〜17:00（最終入園16:30）、年末年始休み",
+   "last_en": "9:00–17:00 (last entry 16:30); closed at New Year",
+   "cost_ja": "一般730円、高校生以下無料",
+   "cost_en": "¥730; free for high school and under",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 730,
+   "src": [
+    "https://www.bepal.net/archives/322895",
+    "https://www.makino.or.jp/img_data/EFILE668_1.pdf",
+    "https://travelist.jp/airport_KCZ/guide/posts/p1233"
+   ]
+  },
+  {
+   "id": "nikobuchi",
+   "band": "day",
+   "name_ja": "にこ淵（仁淀ブルー）",
+   "name_en": "Nikobuchi (Niyodo blue)",
+   "short_ja": "にこ淵",
+   "short_en": "Nikobuchi",
+   "kind_label_ja": "青い滝つぼ",
+   "kind_label_en": "Blue plunge pool",
+   "lat": 33.6478,
+   "lon": 133.2347,
+   "min": 110,
+   "what_ja": "仁淀川の支流の、青く澄んだ滝つぼ。",
+   "what_en": "A startlingly blue plunge pool on a tributary of the Niyodo River.",
+   "do_ja": [
+    "滝つぼの青"
+   ],
+   "do_en": [
+    "The blue pool"
+   ],
+   "route_ja": "JR伊野駅からバスで約50分「程野入口」→ 徒歩約20分",
+   "route_en": "Bus from JR Ino Station, about 50 min to 'Hodono Iriguchi' → about 20 min walk",
+   "freq_ja": "バスは少ない",
+   "freq_en": "Few buses",
+   "last_ja": "滝つぼへは急な階段を下ります",
+   "last_en": "Steep steps down to the pool",
+   "cost_ja": "バス運賃（入域協力金は現地で確認）",
+   "cost_en": "Bus fare (check any entry contribution locally)",
+   "season_ja": "晴れた日の昼",
+   "season_en": "Sunny midday",
+   "yen": 2000,
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/19733/",
+    "https://www.nta.co.jp/media/tripa/articles/24oPr"
+   ]
+  },
+  {
+   "id": "shimanto",
+   "band": "day",
+   "area": "shimanto",
+   "name_ja": "四万十（中村）",
+   "name_en": "Shimanto (Nakamura)",
+   "short_ja": "四万十",
+   "short_en": "Shimanto",
+   "kind_label_ja": "沈下橋の川",
+   "kind_label_en": "River of low bridges",
+   "lat": 32.9919,
+   "lon": 132.9336,
+   "min": 100,
+   "what_ja": "欄干のない沈下橋がかかる四万十川。",
+   "what_en": "The Shimanto River with its railing-less 'sinking bridges'.",
+   "do_ja": [
+    "沈下橋",
+    "川の遊覧船"
+   ],
+   "do_en": [
+    "Sinking bridges",
+    "River boats"
+   ],
+   "route_ja": "特急「あしずり」で高知から中村、約1時間40分",
+   "route_en": "Limited express 'Ashizuri' from Kochi to Nakamura, about 1 h 40 min",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "自由席が中心",
+   "last_en": "Mostly unreserved seats",
+   "cost_ja": "JR運賃・特急料金",
+   "cost_en": "JR fare + express",
+   "season_ja": "春〜秋",
+   "season_en": "Spring–autumn",
+   "yen": 7000,
+   "src": [
+    "https://ekitan.com/zh-tw/article/ashizuri"
+   ]
+  },
+  {
+   "id": "harimaya",
+   "band": "walk",
+   "name_ja": "はりまや橋と帯屋町",
+   "name_en": "Harimaya Bridge and Obiyamachi",
+   "short_ja": "はりまや橋",
+   "short_en": "Harimaya",
+   "kind_label_ja": "街の真ん中",
+   "kind_label_en": "City centre",
+   "lat": 33.5596,
+   "lon": 133.5424,
+   "min": 10,
+   "what_ja": "路面電車が交わるはりまや橋から、アーケードの帯屋町を通ってひろめ市場へ。よさこい祭りの会場の一つです。",
+   "what_en": "From Harimaya, where the tram lines cross, through the Obiyamachi arcade to Hirome Market — one of the Yosakoi venues.",
+   "do_ja": [
+    "アーケード",
+    "夜の屋台"
+   ],
+   "do_en": [
+    "The arcade",
+    "Night yatai"
+   ],
+   "route_ja": "とさでんの路面電車「はりまや橋」",
+   "route_en": "Tosaden tram to Harimaya-bashi",
+   "freq_ja": "路面電車は頻繁",
+   "freq_en": "Frequent trams",
+   "last_ja": "屋台は夜遅くまで",
+   "last_en": "Yatai open late",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 0,
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar0939e04827/data.html",
+    "https://retty.me/restaurant/100000036129/"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "tataki",
+   "name_ja": "藁焼きの鰹のたたき",
+   "name_en": "Straw-seared bonito tataki",
+   "what_ja": "稲藁の強い火でカツオの表面を焼き、厚く切って塩で食べます。",
+   "what_en": "Bonito seared over blazing rice straw, thickly sliced and eaten with salt.",
+   "order_ja": "塩たたき、塩たたき丼",
+   "order_en": "Shio-tataki, or on rice",
+   "where_ja": "明神丸（ひろめ市場）",
+   "where_en": "Myojinmaru (Hirome Market)",
+   "season_ja": "通年（初鰹は春、戻り鰹は秋）",
+   "season_en": "Year-round",
+   "src": [
+    "https://news.livedoor.com/article/detail/10528048/",
+    "https://tabelog.com/matome/13551/"
+   ]
+  },
+  {
+   "id": "gyoza",
+   "name_ja": "屋台餃子",
+   "name_en": "Yatai gyoza",
+   "what_ja": "1970年に屋台で始まった安兵衛の、皮がぱりっとした小ぶりの餃子。",
+   "what_en": "Small, crisp gyoza from Yasube, born as a street stall in 1970.",
+   "order_ja": "焼き餃子",
+   "order_en": "Fried gyoza",
+   "where_ja": "屋台安兵衛、ひろめで安兵衛",
+   "where_en": "Yatai Yasube; Hirome de Yasube",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tabelog.com/kochi/A3901/A390101/39000019/",
+    "https://retty.me/restaurant/100000036129/",
+    "https://r.gnavi.co.jp/h9csaeth0000/"
+   ]
+  },
+  {
+   "id": "nichiyo-food",
+   "name_ja": "日曜市の食べ歩き",
+   "name_en": "Sunday Market snacks",
+   "what_ja": "田舎寿司、芋天など、街路市の屋台の味。",
+   "what_en": "Inaka-zushi, sweet-potato tempura and other stall food.",
+   "order_ja": "芋天",
+   "order_en": "Imo-ten",
+   "where_ja": "日曜市（追手筋）",
+   "where_en": "Sunday Market (Otesuji)",
+   "season_ja": "日曜",
+   "season_en": "Sundays",
+   "src": [
+    "https://www.mapple.net/article/100900/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "myojinmaru",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "藁焼き鰹たたき 明神丸 ひろめ市場店",
+   "name_en": "Myojinmaru, Hirome Market",
+   "why_ja": "高知産の天日塩と国産の稲藁で焼くカツオの専門店。連休は2時間以上並ぶことも。",
+   "why_en": "Bonito specialist searing over domestic straw and serving it with Kochi sun-dried salt; two-hour queues on holidays.",
+   "order_ja": "塩たたき",
+   "order_en": "Shio-tataki",
+   "station_ja": "ひろめ市場の中（とさでん「大橋通」から徒歩圏）",
+   "station_en": "Inside Hirome Market",
+   "checked": "2026-12-30",
+   "src": [
+    "https://news.livedoor.com/article/detail/10528048/",
+    "https://tabelog.com/matome/13551/"
+   ]
+  },
+  {
+   "id": "yasube",
+   "type": "shop",
+   "cat": "izakaya",
+   "name_ja": "屋台安兵衛",
+   "name_en": "Yatai Yasube",
+   "why_ja": "1970年創業、屋台生まれの餃子の店。",
+   "why_en": "A gyoza stall since 1970.",
+   "order_ja": "餃子",
+   "order_en": "Gyoza",
+   "hours_ja": "夜（19時ごろから深夜）",
+   "hours_en": "Evenings (from about 19:00 to late)",
+   "closed_ja": "店舗により違います",
+   "closed_en": "Varies by branch",
+   "station_ja": "蓮池町通",
+   "station_en": "Hasuikemachi-dori",
+   "checked": "2026-12-30",
+   "src": [
+    "https://tabelog.com/kochi/A3901/A390101/39000019/",
+    "https://retty.me/restaurant/100000036129/",
+    "https://r.gnavi.co.jp/h9csaeth0000/"
+   ]
+  },
+  {
+   "id": "hirome-yasube",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "ひろめで安兵衛",
+   "name_en": "Hirome de Yasube",
+   "why_ja": "ひろめ市場の中の安兵衛の店。昼から餃子が食べられます。",
+   "why_en": "Yasube's stall inside Hirome Market — gyoza from midday.",
+   "order_ja": "焼き餃子",
+   "order_en": "Fried gyoza",
+   "station_ja": "ひろめ市場の中",
+   "station_en": "Inside Hirome Market",
+   "checked": "2026-12-30",
+   "src": [
+    "https://tabiiro.jp/gourmet/s/314941-kochi-hiromede-yasube/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "yosakoi",
+   "months": [
+    8
+   ],
+   "name_ja": "よさこい祭り",
+   "name_en": "Yosakoi Festival",
+   "when_ja": "8月9〜12日（9日前夜祭・花火、10・11日本番、12日全国大会）",
+   "when_en": "9–12 August (eve and fireworks on the 9th, main days 10–11, national contest 12)",
+   "what_ja": "追手筋・帯屋町などで踊ります。4日間で約100万人。日曜市はこの期間休み。",
+   "what_en": "Dancing on Otesuji, Obiyamachi and more; about a million people over four days. The Sunday Market pauses.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar0939e04827/data.html",
+    "https://hoshinoresorts.com/jp/guide/area/shikoku/kochi-area/kochi/yosakoi/",
+    "https://www.city.kochi.kochi.jp/uploaded/attachment/160860.pdf"
+   ]
+  },
+  {
+   "id": "newyear",
+   "months": [
+    1,
+    12
+   ],
+   "name_ja": "年末年始の休み",
+   "name_en": "New Year closures",
+   "when_ja": "高知城天守12月26日〜1月1日、日曜市1月1・2日",
+   "when_en": "Castle keep 26 Dec–1 Jan; Sunday Market 1–2 Jan",
+   "what_ja": "年末年始は休みが重なります。",
+   "what_en": "Closures overlap at New Year.",
+   "src": [
+    "https://www.mapple.net/article/100662/",
+    "https://www.city.kochi.kochi.jp/uploaded/attachment/160860.pdf"
+   ]
+  },
+  {
+   "id": "hirome-closed",
+   "months": [
+    1,
+    6,
+    10
+   ],
+   "name_ja": "ひろめ市場の休業日",
+   "name_en": "Hirome Market closures",
+   "when_ja": "年6日ほど（1月・6月・10月）",
+   "when_en": "About 6 days a year (Jan, Jun, Oct)",
+   "what_ja": "行く前に休業日を確かめます。",
+   "what_en": "Check before going.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0939s388365/data.html"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "sunday-only",
+   "text_ja": "日曜市は日曜だけ。土曜に着いたら1泊して日曜の朝に。",
+   "text_en": "The Sunday Market is Sundays only — if you arrive Saturday, stay over.",
+   "src": [
+    "https://www.city.kochi.kochi.jp/uploaded/attachment/160860.pdf",
+    "https://www.mapple.net/article/100900/"
+   ]
+  },
+  {
+   "id": "queue",
+   "text_ja": "明神丸は春夏の大型連休に2時間以上の行列。平日か開店直後に。",
+   "text_en": "Myojinmaru queues top two hours in spring/summer holidays — go on a weekday or at opening.",
+   "src": [
+    "https://news.livedoor.com/article/detail/10528048/"
+   ]
+  },
+  {
+   "id": "castle-yearend",
+   "text_ja": "高知城の天守は12月26日〜1月1日休み、最終入館16:30。",
+   "text_en": "The keep closes 26 Dec–1 Jan; last entry 16:30.",
+   "src": [
+    "https://www.mapple.net/article/100662/",
+    "https://www.kochi-johaku.jp/wp-content/themes/kochi-johaku/img/guide/schedule2025.pdf"
+   ]
+  },
+  {
+   "id": "nikobuchi-steps",
+   "text_ja": "にこ淵の滝つぼへは急な階段。バスも少なく「程野入口」から徒歩約20分。",
+   "text_en": "Nikobuchi involves steep steps and few buses — about 20 min on foot from 'Hodono Iriguchi'.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/19733/",
+    "https://www.nta.co.jp/media/tripa/articles/24oPr"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "日曜の朝の高知",
+   "title_en": "Sunday morning in Kochi",
+   "steps": [
+    {
+     "t": "7:00",
+     "x_ja": "日曜市を追手筋の端から端まで",
+     "x_en": "The Sunday Market end to end"
+    },
+    {
+     "t": "9:00",
+     "x_ja": "高知城の天守",
+     "x_en": "Kochi Castle keep"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "ひろめ市場で明神丸の塩たたき",
+     "x_en": "Shio-tataki at Myojinmaru, Hirome Market"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "ひろめで安兵衛の餃子",
+     "x_en": "Gyoza at Hirome de Yasube"
+    }
+   ],
+   "src": [
+    "https://www.city.kochi.kochi.jp/uploaded/attachment/160860.pdf",
+    "https://www.mapple.net/article/100900/",
+    "https://www.mapple.net/article/100662/",
+    "https://news.livedoor.com/article/detail/10528048/"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "桂浜と五台山",
+   "title_en": "Katsurahama and Mt Godai",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "MY遊バス1日券（1,000円）で牧野植物園",
+     "x_en": "MY Yu day pass (¥1,000) to Makino Garden"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "MY遊バスで桂浜、龍馬像",
+     "x_en": "MY Yu Bus to Katsurahama and Ryoma"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "桂浜線で高知駅へ",
+     "x_en": "Katsurahama bus back to Kochi Station"
+    },
+    {
+     "t": "17:00",
+     "x_ja": "ひろめ市場で夕方から",
+     "x_en": "Hirome Market from late afternoon"
+    },
+    {
+     "t": "21:00",
+     "x_ja": "屋台安兵衛で餃子",
+     "x_en": "Gyoza at Yatai Yasube"
+    }
+   ],
+   "src": [
+    "https://travelist.jp/airport_KCZ/guide/posts/p1233",
+    "https://mb.jorudan.co.jp/os/bus/3909/stop/347511.html",
+    "https://www.bepal.net/archives/322895",
+    "https://www.walkerplus.com/spot/ar0939s388365/data.html",
+    "https://retty.me/restaurant/100000036129/"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "夜の高知",
+   "title_en": "Kochi by night",
+   "steps": [
+    {
+     "t": "18:00",
+     "x_ja": "ひろめ市場で塩たたきとビール",
+     "x_en": "Shio-tataki and beer at Hirome"
+    },
+    {
+     "t": "20:00",
+     "x_ja": "帯屋町のアーケードを歩く",
+     "x_en": "Stroll the Obiyamachi arcade"
+    },
+    {
+     "t": "21:30",
+     "x_ja": "屋台安兵衛の餃子で締め",
+     "x_en": "Finish with Yasube gyoza"
+    }
+   ],
+   "src": [
+    "https://www.walkerplus.com/spot/ar0939s388365/data.html",
+    "https://retty.me/restaurant/100000036129/"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-castle",
+   "name_ja": "高知城の天守",
+   "name_en": "Castle keep",
+   "text_ja": "高知の市街と山並み。",
+   "text_en": "The city and mountains.",
+   "best_ja": "晴れた日",
+   "best_en": "Clear days",
+   "src": [
+    "https://www.mapple.net/article/100662/"
+   ]
+  },
+  {
+   "id": "v-katsura",
+   "name_ja": "桂浜",
+   "name_en": "Katsurahama",
+   "text_ja": "太平洋の弓なりの浜。",
+   "text_en": "A Pacific crescent beach.",
+   "best_ja": "朝",
+   "best_en": "Morning",
+   "src": [
+    "https://travelist.jp/airport_KCZ/guide/posts/p1233"
+   ]
+  },
+  {
+   "id": "v-niko",
+   "name_ja": "にこ淵",
+   "name_en": "Nikobuchi",
+   "text_ja": "「仁淀ブルー」と呼ばれる青い滝つぼ。",
+   "text_en": "The blue plunge pool known as 'Niyodo Blue'.",
+   "best_ja": "晴れた昼",
+   "best_en": "Sunny midday",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/19733/"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "otesuji",
+   "name_ja": "追手筋",
+   "name_en": "Otesuji",
+   "text_ja": "高知城の前の大通り。日曜は日曜市、8月はよさこいの本部競演場。",
+   "text_en": "The avenue before the castle: Sunday Market on Sundays, Yosakoi's main stage in August.",
+   "src": [
+    "https://www.city.kochi.kochi.jp/uploaded/attachment/160860.pdf",
+    "https://summer.walkerplus.com/odekake/detail_e/ar0939e04827/data.html"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-hirome",
+   "text_ja": "ひろめ市場で1皿と1杯。",
+   "text_en": "A plate and a drink at Hirome Market.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0939s388365/data.html"
+   ]
+  },
+  {
+   "id": "mh-castle",
+   "text_ja": "高知城の天守（420円）。",
+   "text_en": "Kochi Castle keep (¥420).",
+   "src": [
+    "https://www.mapple.net/article/100662/"
+   ]
+  },
+  {
+   "id": "mh-arcade",
+   "text_ja": "帯屋町のアーケードを「はりまや橋」まで歩く。",
+   "text_en": "Walk the Obiyamachi arcade to Harimaya-bashi.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar0939e04827/data.html"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-hirome",
+   "text_ja": "ひろめ市場は共用の席で、混む時間は席が取りにくい。日曜は9時から。",
+   "text_en": "Hirome has shared seating that's hard to get at peak times; opens 9:00 on Sundays.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0939s388365/data.html"
+   ]
+  },
+  {
+   "id": "acc-castle",
+   "text_ja": "高知城は天守まで石段の坂が続きます（最終入館16:30）。",
+   "text_en": "Stone steps lead up to the keep (last entry 16:30).",
+   "src": [
+    "https://www.mapple.net/article/100662/"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "tagline_ja": "標高約47mの「馬の背」を越える鳥取砂丘と砂の美術館の町。賀露港の市場と松葉がに、砂丘の砂で焙煎するすなば珈琲",
+ "tagline_en": "Tottori Sand Dunes with the 47 m 'Umanose' ridge and the Sand Museum, Karo Port's fish market and snow crab, and Sunaba Coffee roasted in dune sand",
+ "intro_ja": "鳥取市は山陰東部の県都です。市街の北に日本海に面した鳥取砂丘が広がり、第二砂丘列の「馬の背」は標高約47m。砂丘の入口には毎年テーマを替える砂の美術館があり、2026年は「砂で世界旅行・スペイン編」（2027年1月3日まで）。西の賀露港には鮮魚市場かろいちと、入館無料の水族館かにっこ館があります。",
+ "intro_en": "Tottori is the prefectural capital of eastern San'in. North of the city the Tottori Sand Dunes face the Sea of Japan; the second dune ridge, 'Umanose', rises to about 47 m. At the entrance is the Sand Museum, with a new theme each year — 2026's is 'Spain' (to 3 Jan 2027). West at Karo Port are the Karoichi fish market and the free Kanikkokan aquarium.",
+ "known_for": [
+  "nature",
+  "food",
+  "museums"
+ ],
+ "feel": {
+  "price": 1,
+  "pace": "slow",
+  "night": "quiet",
+  "best_time_ja": "通年。松葉がには冬",
+  "best_time_en": "Year-round; snow crab in winter"
+ },
+ "stay_if_ja": [
+  "砂丘を朝夕の光で見る場合",
+  "倉吉・三朝とあわせて回る場合"
+ ],
+ "stay_if_en": [
+  "Seeing the dunes in morning or evening light",
+  "Combining with Kurayoshi and Misasa"
+ ],
+ "skip_if_ja": [
+  "夜の繁華街を求める場合"
+ ],
+ "skip_if_en": [
+  "Looking for nightlife"
+ ],
+ "highlights": [
+  {
+   "id": "sakyu",
+   "name_ja": "鳥取砂丘",
+   "name_en": "Tottori Sand Dunes",
+   "type": "nature",
+   "desc_ja": "日本海に面した砂丘。第二砂丘列が馬の背に似ていることから「馬の背」と呼ばれ、標高は約47m。",
+   "desc_en": "Dunes on the Sea of Japan; the second ridge resembles a horse's back and is called 'Umanose', about 47 m high.",
+   "mins": 90,
+   "cost_ja": "無料（観光リフトは往復300円）",
+   "cost_en": "Free (sightseeing lift ¥300 return)",
+   "fee": 0,
+   "when_ja": "朝か夕方",
+   "when_en": "Morning or late afternoon",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Tottori Sand Dunes",
+   "wikipedia_en": "Tottori Sand Dunes",
+   "lat": 35.5408,
+   "lon": 134.2292
+  },
+  {
+   "id": "sandmuseum",
+   "name_ja": "鳥取砂丘 砂の美術館",
+   "name_en": "Sand Museum",
+   "type": "museum",
+   "desc_ja": "毎年テーマを替えて砂像を展示する美術館。2026年の第17期は「砂で世界旅行・スペイン編」で、ガウディ没後100年に合わせた内容。会期は2026年4月24日〜2027年1月3日。",
+   "desc_en": "A museum of sand sculptures with a yearly theme; the 17th exhibition (2026) is 'Spain', marking 100 years since Gaudí's death, from 24 Apr 2026 to 3 Jan 2027.",
+   "mins": 60,
+   "cost_ja": "一般800円、小・中・高校生400円",
+   "cost_en": "¥800 adults, ¥400 students",
+   "fee": 800,
+   "when_ja": "9:00〜17:00または18:00（掲載で差あり）",
+   "when_en": "9:00–17:00 or 18:00 (listings vary)",
+   "book": "no",
+   "tags": [
+    "rain_ok",
+    "kids_ok"
+   ],
+   "commons_query": "Sand Museum Tottori",
+   "wikipedia_en": "Sand Museum (Tottori)",
+   "lat": 35.5396,
+   "lon": 134.2384
+  },
+  {
+   "id": "karo",
+   "name_ja": "賀露港（かろいち・かにっこ館）",
+   "name_en": "Karo Port (Karoichi & Kanikkokan)",
+   "type": "market",
+   "desc_ja": "鳥取港の鮮魚市場「かろいち」と、隣接する入館無料の水族館「とっとり賀露かにっこ館」。かにっこ館には松葉がに牧場やふれあい水槽があります。",
+   "desc_en": "Tottori Port's Karoichi fish market and the free Kanikkokan aquarium next door, with a snow-crab 'ranch' and touch pools.",
+   "mins": 90,
+   "cost_ja": "かにっこ館は無料",
+   "cost_en": "Kanikkokan free",
+   "fee": 0,
+   "when_ja": "午前〜昼",
+   "when_en": "Morning to midday",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Karoichi Tottori",
+   "wikipedia_en": "Tottori Port",
+   "lat": 35.5351,
+   "lon": 134.1798
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  2
+ ],
+ "budget": {
+  "lunch": [
+   1200,
+   2500
+  ],
+  "dinner": [
+   2500,
+   8000
+  ],
+  "drink": [
+   500,
+   800
+  ],
+  "cafe": [
+   400,
+   800
+  ]
+ },
+ "local_take_ja": "砂丘の入口近くの鯛喜の海鮮丼は1日50食限定で、週末は午前中に売り切れることがあります。市内の移動は1日乗車券700円のループ麒麟獅子バス（片道大人400円）が砂丘と市街を結びます。",
+ "local_take_en": "Taiki's seafood bowls near the dune entrance are limited to 50 a day and can sell out by late morning at weekends. The Loop Kirin-jishi bus (¥700 day pass, ¥400 single) links the dunes and town.",
+ "good_to_know_ja": [
+  "JR鳥取駅から日ノ丸バス鳥取砂丘行きで約22分、終点「鳥取砂丘（砂丘会館）」",
+  "賀露港へはJR鳥取駅から日ノ丸バス賀露循環線で約40分、「かにっこ館前」下車"
+ ],
+ "good_to_know_en": [
+  "Hinomaru Bus for Tottori Sakyu from JR Tottori, about 22 min to the terminus 'Tottori Sakyu (Sakyu Kaikan)'",
+  "Karo Port: Hinomaru Bus Karo loop from JR Tottori, about 40 min to 'Kanikkokan-mae'"
+ ],
+ "sources": [
+  "https://www.pref.tottori.lg.jp/153171.htm",
+  "https://rurubu.jp/andmore/spot/80032681",
+  "https://summer.walkerplus.com/odekake/detail_e/ar0831e594573/data.html",
+  "https://www.city.tottori.lg.jp/www/houdou/contents/1742190569973/simple/202503281158.pdf",
+  "https://rurubu.jp/andmore/spot/80079005",
+  "https://www.gltjp.com/ja/directory/item/17311/",
+  "https://www.gltjp.com/en/directory/item/16890",
+  "https://www.city.tottori.lg.jp/www/contents/1671589408244/simple/2312p8-9.pdf"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

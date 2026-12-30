@@ -1,0 +1,151 @@
+{
+ "tagline_ja": "深川の門前町。富岡八幡宮と深川不動堂、深川めし、清澄庭園と現代美術館",
+ "tagline_en": "Fukagawa's temple town: Tomioka Hachimangu and Fukagawa Fudo, Fukagawa-meshi, Kiyosumi Gardens and the contemporary art museum",
+ "intro_ja": "門前仲町は、隅田川の東の深川にある門前町です。駅のすぐ東に富岡八幡宮と、成田山の東京別院の深川不動堂。不動堂では毎日5回お護摩が行われ、参道は毎月1・15・28日の縁日でにぎわいます。北の清澄白河には大名庭園の清澄庭園、江戸の町並みを再現した深川江戸資料館、東京都現代美術館。名物はあさりを使った深川めしです。",
+ "intro_en": "Monzen-nakacho is the temple town of Fukagawa, east of the Sumida. Right by the station are Tomioka Hachimangu and Fukagawa Fudodo, the Tokyo branch of Naritasan, where fire rituals are held five times a day and the approach fills on fair days (the 1st, 15th and 28th). To the north, Kiyosumi-shirakawa has Kiyosumi Gardens, the Fukagawa Edo Museum's life-size Edo street and the Museum of Contemporary Art Tokyo. The local dish is Fukagawa-meshi, rice with clams.",
+ "known_for": [
+  "temples-shrines",
+  "local-life",
+  "street-food",
+  "museums"
+ ],
+ "feel": {
+  "price": 1,
+  "pace": "calm",
+  "night": "busy",
+  "best_time_ja": "縁日（1・15・28日）の午前。夕方は駅周辺の酒場",
+  "best_time_en": "Fair-day mornings (1st, 15th, 28th); local bars in the evening"
+ },
+ "stay_if_ja": [
+  "東西線・大江戸線で、東京駅・日本橋に近い下町に泊まりたい"
+ ],
+ "stay_if_en": [
+  "You want an old-town base on the Tozai/Oedo lines close to Nihonbashi"
+ ],
+ "skip_if_ja": [
+  "大きな繁華街や買い物が目当て"
+ ],
+ "skip_if_en": [
+  "You want big shopping districts"
+ ],
+ "highlights": [
+  {
+   "id": "tomioka",
+   "name_ja": "富岡八幡宮",
+   "name_en": "Tomioka Hachimangu",
+   "type": "culture",
+   "desc_ja": "8月の深川八幡祭りは水かけ祭りとして知られる。",
+   "desc_en": "Home of the water-splashing Fukagawa festival in August.",
+   "mins": 30,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [],
+   "commons_query": "Tomioka Hachimangu",
+   "wikipedia_en": "Tomioka Hachiman Shrine",
+   "lat": 35.6718,
+   "lon": 139.7993
+  },
+  {
+   "id": "fudodo",
+   "name_ja": "深川不動堂",
+   "name_en": "Fukagawa Fudodo",
+   "type": "culture",
+   "desc_ja": "成田山の東京別院。毎日5回のお護摩（無料）。",
+   "desc_en": "Naritasan's Tokyo branch; free fire rituals five times daily.",
+   "mins": 30,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [],
+   "commons_query": "Fukagawa Fudodo",
+   "wikipedia_en": "Fukagawa Fudō-dō",
+   "lat": 35.6729,
+   "lon": 139.7984
+  },
+  {
+   "id": "kiyosumi",
+   "name_ja": "清澄庭園",
+   "name_en": "Kiyosumi Gardens",
+   "type": "nature",
+   "desc_ja": "池に磯渡りの石を配した回遊式庭園。",
+   "desc_en": "A strolling garden with stepping stones across the pond.",
+   "mins": 45,
+   "cost_ja": "一般150円",
+   "cost_en": "¥150",
+   "fee": 150,
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Kiyosumi Garden",
+   "wikipedia_en": "Kiyosumi Gardens",
+   "lat": 35.681,
+   "lon": 139.7983
+  },
+  {
+   "id": "edomuseum",
+   "name_ja": "深川江戸資料館",
+   "name_en": "Fukagawa Edo Museum",
+   "type": "culture",
+   "desc_ja": "天保年間の深川佐賀町を実物大で再現。",
+   "desc_en": "A life-size recreation of 1840s Fukagawa Sagacho.",
+   "mins": 60,
+   "cost_ja": "大人400円",
+   "cost_en": "¥400",
+   "fee": 400,
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Fukagawa Edo Museum",
+   "wikipedia_en": "Fukagawa Edo Museum",
+   "lat": 35.681,
+   "lon": 139.8003
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  2
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   2500
+  ],
+  "dinner": [
+   2500,
+   5000
+  ],
+  "drink": [
+   500,
+   800
+  ],
+  "cafe": [
+   500,
+   900
+  ]
+ },
+ "local_take_ja": "縁日の1・15・28日は参道が最もにぎわいます。深川不動堂のお護摩は9・11・13・15・17時。昼は深川めし、夕方は駅周辺の酒場、という回り方が定番です。",
+ "local_take_en": "The approach is liveliest on fair days (1st, 15th, 28th). Fudodo's fire rituals are at 9, 11, 13, 15 and 17:00. A classic day: Fukagawa-meshi for lunch and the bars around the station in the evening.",
+ "good_to_know_ja": [
+  "東京メトロ東西線・都営大江戸線の門前仲町駅",
+  "清澄白河駅は半蔵門線・大江戸線"
+ ],
+ "good_to_know_en": [
+  "Monzen-nakacho Station: Tozai and Oedo lines",
+  "Kiyosumi-shirakawa: Hanzomon and Oedo lines"
+ ],
+ "sources": [
+  "https://www.gotokyo.org/en/spot/ev093/index.html",
+  "https://www.gltjp.com/ja/directory/item/10159/",
+  "https://www.metro.tokyo.lg.jp/documents/d/tosei/20250430_21_01",
+  "https://www.city.koto.lg.jp/promotion/spot/shiryokan.html",
+  "https://co-trip.jp/article/256129/"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

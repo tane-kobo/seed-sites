@@ -1,0 +1,617 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "青森は本州の北の端、陸奥湾に面した県都の港町で、冬は雪の深い街です。",
+  "新幹線は新青森駅、街の中心は在来線の青森駅。八甲田・酸ヶ湯へはJRバス、弘前へはJR奥羽本線で出ます。",
+  "食は古川市場ののっけ丼、ホタテ、煮干しのラーメン。夏はねぶた祭、冬は八甲田の雪と温泉。"
+ ],
+ "town_en": [
+  "Aomori, the prefectural capital and port at Honshu's northern tip on Mutsu Bay, is a deep-snow city in winter.",
+  "Shinkansen stop at Shin-Aomori; the centre is around the conventional Aomori Station. JR buses run to Hakkoda and Sukayu, the JR Ou Line to Hirosaki.",
+  "Eat nokke-don at Furukawa market, scallops and niboshi (dried-sardine) ramen; summer is Nebuta, winter is Hakkoda snow and hot springs."
+ ],
+ "sight_notes": {
+  "warasse": {
+   "tip_ja": "青森駅の目の前。展示のねぶたは祭りのあとに入れ替わります。",
+   "tip_en": "Right in front of Aomori Station; the floats are swapped after each festival.",
+   "miss_ja": "8月9・10日（ねぶたの入れ替え）、12月31日、1月1日は休み。",
+   "miss_en": "Closed 9–10 August (float changeover), 31 December and 1 January.",
+   "src": [
+    "https://aomori-tourism.com/spot/detail_3698.html",
+    "https://www.jalan.net/kankou/spt_guide000000179785/"
+   ]
+  },
+  "nokkedon": {
+   "tip_ja": "まず受付で食事券を買い、ご飯の店で券1〜2枚と引き換えてから具を選びます。",
+   "tip_en": "Buy tickets at the counter, swap one or two for rice, then pick your toppings.",
+   "miss_ja": "火曜休み。ねぶた祭・お盆・年末年始は休みが変わることがあります。",
+   "miss_en": "Closed Tuesdays; days change around Nebuta, Obon and New Year.",
+   "src": [
+    "https://aomori-tourism.com/spot/detail_1891.html",
+    "https://www.atca.info/spot/spot-2804/"
+   ]
+  },
+  "sannai": {
+   "tip_ja": "縄文時遊館から屋外の復元集落へ。県立美術館とは歩いて行き来できます。",
+   "tip_en": "Start at the Jomon Jiyukan building, then the outdoor village; the art museum is a walk away.",
+   "src": [
+    "https://sannaimaruyama.pref.aomori.jp/information/facility/",
+    "https://travel.yahoo.co.jp/kanko/spot-00028599/"
+   ]
+  },
+  "museum": {
+   "tip_ja": "2026年10月31日〜2027年3月14日は企画展「志賀理江子 なぬもかぬも」（一般1,700円、18歳以下無料）。",
+   "tip_en": "Rieko Shiga's 'Nanumo Kanumo' runs 31 Oct 2026–14 Mar 2027 (¥1,700; free 18 and under).",
+   "miss_ja": "展覧会の期間中も休館日が多くあります（12月24日〜1月1日など）。",
+   "miss_en": "Many closed days even during shows (e.g. 24 Dec–1 Jan).",
+   "src": [
+    "https://artscape.jp/exhibitions/77545/",
+    "https://www.museum.or.jp/museum/11180"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "aspam",
+   "band": "walk",
+   "name_ja": "青森ベイエリア（ワ・ラッセとA-FACTORY）",
+   "name_en": "Aomori bay area (Wa Rasse, A-Factory)",
+   "kind_label_ja": "駅前の海辺",
+   "kind_label_en": "Station waterfront",
+   "lat": 40.8296,
+   "lon": 140.7345,
+   "min": 3,
+   "what_ja": "駅の前の海辺に、ねぶたの家ワ・ラッセと、シードル工房のある市場「A-FACTORY」が並びます。",
+   "what_en": "By the station on the waterfront: Wa Rasse and A-Factory, a food hall with a cider workshop.",
+   "do_ja": [
+    "ワ・ラッセ",
+    "A-FACTORYのシードル"
+   ],
+   "do_en": [
+    "Wa Rasse",
+    "Cider at A-Factory"
+   ],
+   "route_ja": "JR青森駅から徒歩すぐ",
+   "route_en": "Steps from JR Aomori Station",
+   "freq_ja": "徒歩",
+   "freq_en": "On foot",
+   "last_ja": "ワ・ラッセは18:00まで（5〜8月は19:00）",
+   "last_en": "Wa Rasse until 18:00 (19:00 May–Aug)",
+   "cost_ja": "ワ・ラッセ大人620円",
+   "cost_en": "Wa Rasse ¥620",
+   "season_ja": "8月（祭り）",
+   "season_en": "August (festival)",
+   "yen": 620,
+   "src": [
+    "https://aomori-tourism.com/spot/detail_3698.html",
+    "https://www.atca.info/spot/a-factory/"
+   ]
+  },
+  {
+   "id": "sannai-nb",
+   "band": "30",
+   "name_ja": "三内丸山遺跡と県立美術館",
+   "name_en": "Sannai-Maruyama and the Aomori Museum of Art",
+   "kind_label_ja": "縄文遺跡と美術館",
+   "kind_label_en": "Jomon site & art",
+   "lat": 40.8116,
+   "lon": 140.6966,
+   "min": 20,
+   "what_ja": "縄文の大集落跡と、隣の県立美術館の「あおもり犬」。",
+   "what_en": "The Jomon settlement and, next door, the museum's 'Aomori-ken'.",
+   "do_ja": [
+    "復元集落",
+    "あおもり犬"
+   ],
+   "do_en": [
+    "Reconstructed village",
+    "Aomori-ken"
+   ],
+   "route_ja": "青森駅から市営バス・ねぶたん号で「三内丸山遺跡前」",
+   "route_en": "City bus or the Nebutan-go loop bus from Aomori Station to Sannai-Maruyama-iseki-mae",
+   "freq_ja": "1時間に1〜2本",
+   "freq_en": "1–2 buses an hour",
+   "last_ja": "遺跡は17:00まで",
+   "last_en": "Site closes 17:00",
+   "cost_ja": "遺跡 一般500円",
+   "cost_en": "Site ¥500",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 500,
+   "src": [
+    "https://sannaimaruyama.pref.aomori.jp/information/facility/",
+    "https://travel.yahoo.co.jp/kanko/spot-00028599/"
+   ]
+  },
+  {
+   "id": "sukayu",
+   "band": "90",
+   "name_ja": "酸ヶ湯温泉（ヒバ千人風呂）",
+   "name_en": "Sukayu Onsen (Hiba Sennin-buro)",
+   "kind_label_ja": "八甲田の湯治場",
+   "kind_label_en": "Hakkoda spa",
+   "lat": 40.6489,
+   "lon": 140.8483,
+   "min": 70,
+   "what_ja": "八甲田山中の一軒宿。総ヒバ造りの大浴場「千人風呂」は混浴で、女性専用の時間があります。",
+   "what_en": "A lone inn in the Hakkoda mountains; its cypress 'thousand-person bath' is mixed, with women-only hours.",
+   "do_ja": [
+    "ヒバ千人風呂",
+    "男女別の玉の湯"
+   ],
+   "do_en": [
+    "The cypress bath",
+    "Separate Tama-no-yu baths"
+   ],
+   "route_ja": "青森駅からJRバス（八甲田・十和田湖方面）で「酸ヶ湯温泉」",
+   "route_en": "JR Bus (for Hakkoda / Lake Towada) from Aomori Station to Sukayu Onsen",
+   "freq_ja": "1日数本",
+   "freq_en": "A few buses a day",
+   "last_ja": "日帰り入浴は9:00〜16:00（2026年12月から）。女性専用は毎日8〜9時",
+   "last_en": "Day bathing 9:00–16:00 (from Dec 2026); women only daily 8–9",
+   "cost_ja": "日帰り入浴 大人1,500円（2026年12月から）",
+   "cost_en": "Day bath ¥1,500 (from Dec 2026)",
+   "season_ja": "冬の雪",
+   "season_en": "Winter snow",
+   "yen": 1500,
+   "src": [
+    "https://sukayu.jp/information5/",
+    "https://kurumin-chi.com/sukayu-onsen-daytrip/"
+   ]
+  },
+  {
+   "id": "hirosaki",
+   "band": "90",
+   "area": "hirosaki",
+   "name_ja": "弘前",
+   "name_en": "Hirosaki",
+   "kind_label_ja": "城下町",
+   "kind_label_en": "Castle town",
+   "lat": 40.6031,
+   "lon": 140.4639,
+   "min": 41,
+   "what_ja": "弘前城のある城下町。りんごの産地です。",
+   "what_en": "Castle town of Hirosaki, in apple country.",
+   "do_ja": [
+    "弘前城",
+    "りんごの菓子"
+   ],
+   "do_en": [
+    "Hirosaki Castle",
+    "Apple sweets"
+   ],
+   "route_ja": "JR奥羽本線で「弘前」駅",
+   "route_en": "JR Ou Line to Hirosaki",
+   "freq_ja": "本数は時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "帰りの電車の時刻を先に",
+   "last_en": "Check the train back first",
+   "cost_ja": "JR 片道（普通運賃）",
+   "cost_en": "JR standard fare",
+   "season_ja": "春",
+   "season_en": "Spring",
+   "src": [
+    "https://aomori-tourism.com/itineraries/detail_65.html"
+   ]
+  },
+  {
+   "id": "oirase",
+   "band": "day",
+   "area": "towada",
+   "name_ja": "奥入瀬渓流と十和田湖",
+   "name_en": "Oirase Gorge and Lake Towada",
+   "kind_label_ja": "渓流と湖",
+   "kind_label_en": "Gorge & lake",
+   "lat": 40.5706,
+   "lon": 140.9497,
+   "min": 130,
+   "what_ja": "苔むした岩と滝の間を流れる渓流沿いの道と、その先の十和田湖。",
+   "what_en": "A streamside path among mossy rocks and waterfalls leading to Lake Towada.",
+   "do_ja": [
+    "渓流沿いの遊歩道",
+    "十和田湖の遊覧船"
+   ],
+   "do_en": [
+    "Streamside trail",
+    "Lake Towada cruise"
+   ],
+   "route_ja": "新青森駅・青森駅からJRバス「みずうみ号」で焼山・奥入瀬方面（新青森から焼山まで約2時間10分）",
+   "route_en": "JR Bus 'Mizuumi' from Shin-Aomori/Aomori toward Yakeyama and Oirase (about 2 h 10 min to Yakeyama)",
+   "freq_ja": "1日数本",
+   "freq_en": "A few runs a day",
+   "last_ja": "2026年は11月12日から冬期運休。冬は予約制の十和田湖アクセスバス（12月25日〜2月28日の週末中心）",
+   "last_en": "Winter suspension from 12 Nov 2026; a reservation-only winter access bus runs mainly weekends 25 Dec–28 Feb",
+   "cost_ja": "片道 数千円",
+   "cost_en": "A few thousand yen one way",
+   "season_ja": "新緑の5〜6月、紅葉の10月下旬",
+   "season_en": "Fresh green May–June, colour late October",
+   "src": [
+    "https://prtimes.jp/main/html/rd/p/000000264.000067262.html",
+    "https://towadako.or.jp/access/"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "nokke",
+   "name_ja": "のっけ丼",
+   "name_en": "Nokke-don",
+   "what_ja": "市場の店を回り、ご飯に好きな刺身をのせていく丼。",
+   "what_en": "A rice bowl you top yourself, stall by stall.",
+   "order_ja": "マグロ・ホタテ・イクラ",
+   "order_en": "Tuna, scallop, salmon roe",
+   "where_ja": "青森魚菜センター（古川市場）",
+   "where_en": "Aomori Gyosai Center (Furukawa market)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://aomori-tourism.com/spot/detail_1891.html",
+    "https://www.atca.info/spot/spot-2804/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "gyosai",
+   "type": "shop",
+   "cat": "market",
+   "name_ja": "青森魚菜センター",
+   "name_en": "Aomori Gyosai Center",
+   "why_ja": "「のっけ丼」の元祖の市場。",
+   "why_en": "The market that started nokke-don.",
+   "order_ja": "のっけ丼",
+   "order_en": "Nokke-don",
+   "hours_ja": "7:00〜16:00（のっけ丼）",
+   "hours_en": "7:00–16:00 (nokke-don)",
+   "closed_ja": "火曜",
+   "station_ja": "JR青森駅から徒歩約5分（古川）",
+   "station_en": "About 5 min from JR Aomori Station (Furukawa)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://aomori-tourism.com/spot/detail_1891.html",
+    "https://www.atca.info/spot/spot-2804/"
+   ]
+  },
+  {
+   "id": "afactory",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "A-FACTORY",
+   "name_en": "A-Factory",
+   "why_ja": "青森駅前のりんごのシードル工房と土産の市場。",
+   "why_en": "Cider workshop and food market by Aomori Station.",
+   "order_ja": "シードルの飲み比べ",
+   "order_en": "Cider tasting",
+   "hours_ja": "10:00〜19:00（店により異なる）",
+   "hours_en": "10:00–19:00 (varies)",
+   "closed_ja": "不定休",
+   "station_ja": "JR青森駅東口から徒歩2分",
+   "station_en": "2 min from Aomori Station east exit",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.atca.info/spot/a-factory/",
+    "https://ekitan.com/local-info/leisure/spot/spid-ba421e18924430219fff6f44072ad2fa"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "nebuta",
+   "months": [
+    8
+   ],
+   "name_ja": "青森ねぶた祭",
+   "name_en": "Aomori Nebuta Festival",
+   "when_ja": "毎年8月2〜7日（2027年は8月2日〜7日、前夜祭8月1日）",
+   "when_en": "2–7 August every year (2–7 Aug 2027, eve event 1 Aug)",
+   "what_ja": "巨大な灯籠の山車が夜の街を運行し、7日は昼の運行と夜の海上運行・花火。",
+   "what_en": "Giant lantern floats parade at night; on the 7th, a daytime parade then floats on the sea with fireworks.",
+   "src": [
+    "https://nagaratabi.com/nebuta-nittei/",
+    "https://japan-event.info/ja/articles/aomori-nebuta-matsuri-2027"
+   ]
+  },
+  {
+   "id": "warasse-change",
+   "months": [
+    9
+   ],
+   "name_ja": "ワ・ラッセのねぶた入れ替え",
+   "name_en": "Wa Rasse float changeover",
+   "when_ja": "8月9・10日の休館のあと",
+   "when_en": "After closure on 9–10 August",
+   "what_ja": "その年の大型ねぶたが新しく展示されます。",
+   "what_en": "The new year's floats go on display.",
+   "src": [
+    "https://aomori-tourism.com/spot/detail_3698.html"
+   ]
+  },
+  {
+   "id": "oirase-cal",
+   "months": [
+    5,
+    6,
+    10
+   ],
+   "name_ja": "奥入瀬の新緑と紅葉",
+   "name_en": "Oirase green and colour",
+   "when_ja": "5〜6月、10月下旬",
+   "when_en": "May–June; late October",
+   "what_ja": "路線バスが走る季節。",
+   "what_en": "When the buses run.",
+   "src": [
+    "https://towadako.or.jp/access/"
+   ]
+  },
+  {
+   "id": "winter",
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "name_ja": "雪の八甲田と冬のバス",
+   "name_en": "Snowy Hakkoda and winter buses",
+   "when_ja": "12〜2月",
+   "when_en": "December–February",
+   "what_ja": "酸ヶ湯の雪見の湯。奥入瀬へは予約制の冬のバスだけ。",
+   "what_en": "Snowy baths at Sukayu; Oirase only by reservation-only winter bus.",
+   "src": [
+    "https://prtimes.jp/main/html/rd/p/000000264.000067262.html",
+    "https://kurumin-chi.com/sukayu-onsen-daytrip/"
+   ]
+  },
+  {
+   "id": "art-cal",
+   "months": [
+    11,
+    3
+   ],
+   "name_ja": "県立美術館の企画展",
+   "name_en": "Museum of Art special show",
+   "when_ja": "2026年10月31日〜2027年3月14日",
+   "when_en": "31 Oct 2026–14 Mar 2027",
+   "what_ja": "「志賀理江子 なぬもかぬも」。",
+   "what_en": "Rieko Shiga, 'Nanumo Kanumo'.",
+   "src": [
+    "https://artscape.jp/exhibitions/77545/"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "oirase-winter",
+   "text_ja": "奥入瀬・十和田湖への路線バス（みずうみ号・おいらせ号）は11月中旬から冬期運休。冬は予約制の十和田湖アクセスバスだけです。",
+   "text_en": "The Mizuumi and Oirase buses stop from mid-November; in winter only the reservation-only Towada access bus runs.",
+   "src": [
+    "https://prtimes.jp/main/html/rd/p/000000264.000067262.html",
+    "https://towadako.or.jp/access/"
+   ]
+  },
+  {
+   "id": "tue",
+   "text_ja": "青森魚菜センターは火曜休み。のっけ丼はご飯がなくなると終わります。",
+   "text_en": "The Gyosai Center closes Tuesdays, and nokke-don ends when the rice runs out.",
+   "src": [
+    "https://aomori-tourism.com/spot/detail_1891.html"
+   ]
+  },
+  {
+   "id": "sukayu-change",
+   "text_ja": "酸ヶ湯の日帰り入浴は2026年12月から9:00〜16:00・大人1,500円に変わりました。古い情報に注意。",
+   "text_en": "Sukayu's day bathing changed in December 2026 to 9:00–16:00, ¥1,500 — beware older info.",
+   "src": [
+    "https://kurumin-chi.com/sukayu-onsen-daytrip/"
+   ]
+  },
+  {
+   "id": "shin-aomori",
+   "text_ja": "新幹線の新青森駅は街の中心から離れています。中心の青森駅へはJR奥羽本線で1駅です。",
+   "text_en": "Shinkansen stop at Shin-Aomori, away from the centre; Aomori Station is one stop on the JR Ou Line.",
+   "src": [
+    "https://towadako.or.jp/access/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "青森の1日",
+   "title_en": "A day in Aomori",
+   "steps": [
+    {
+     "t": "8:00",
+     "x_ja": "古川市場でのっけ丼",
+     "x_en": "Nokke-don at Furukawa market"
+    },
+    {
+     "t": "9:30",
+     "x_ja": "ワ・ラッセで大型ねぶた",
+     "x_en": "Nebuta floats at Wa Rasse"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "バスで三内丸山遺跡",
+     "x_en": "Bus to Sannai-Maruyama"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "県立美術館のあおもり犬",
+     "x_en": "Aomori-ken at the Museum of Art"
+    }
+   ],
+   "src": [
+    "https://aomori-tourism.com/spot/detail_1891.html",
+    "https://aomori-tourism.com/spot/detail_3698.html",
+    "https://sannaimaruyama.pref.aomori.jp/information/facility/",
+    "https://www.museum.or.jp/museum/11180"
+   ]
+  },
+  {
+   "id": "onsen",
+   "kind": "half",
+   "title_ja": "八甲田の湯の半日",
+   "title_en": "Half day at a Hakkoda spa",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "JRバスで酸ヶ湯温泉へ",
+     "x_en": "JR Bus to Sukayu"
+    },
+    {
+     "t": "10:15",
+     "x_ja": "ヒバ千人風呂",
+     "x_en": "The cypress bath"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "宿の食堂で昼、バスで青森へ",
+     "x_en": "Lunch at the inn, bus back"
+    }
+   ],
+   "src": [
+    "https://sukayu.jp/information5/",
+    "https://kurumin-chi.com/sukayu-onsen-daytrip/"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨・雪の日",
+   "title_en": "Rain or snow",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "魚菜センター（屋内）",
+     "x_en": "Gyosai Center (indoors)"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "ワ・ラッセ",
+     "x_en": "Wa Rasse"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "県立美術館",
+     "x_en": "Museum of Art"
+    }
+   ],
+   "src": [
+    "https://aomori-tourism.com/spot/detail_1891.html",
+    "https://aomori-tourism.com/spot/detail_3698.html",
+    "https://www.museum.or.jp/museum/11180"
+   ]
+  },
+  {
+   "id": "nebuta-night",
+   "kind": "night",
+   "title_ja": "ねぶたの夜（8月2〜6日）",
+   "title_en": "Nebuta night (2–6 Aug)",
+   "steps": [
+    {
+     "t": "17:00",
+     "x_ja": "駅前で早めの夕食",
+     "x_en": "Early dinner by the station"
+    },
+    {
+     "t": "18:30",
+     "x_ja": "運行コース沿いで場所を取る",
+     "x_en": "Find a spot on the parade route"
+    },
+    {
+     "t": "19:00",
+     "x_ja": "ねぶたの運行",
+     "x_en": "The floats parade"
+    }
+   ],
+   "src": [
+    "https://nagaratabi.com/nebuta-nittei/",
+    "https://japan-event.info/ja/articles/aomori-nebuta-matsuri-2027"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-nebuta",
+   "name_ja": "夜のねぶた",
+   "name_en": "Nebuta at night",
+   "text_ja": "灯りのともる巨大な山車と跳人。",
+   "text_en": "Glowing floats and haneto dancers.",
+   "best_ja": "8月2〜6日の19時から",
+   "best_en": "From 19:00, 2–6 August",
+   "src": [
+    "https://nagaratabi.com/nebuta-nittei/"
+   ]
+  },
+  {
+   "id": "v-sannai",
+   "name_ja": "三内丸山の大型掘立柱建物",
+   "name_en": "Sannai-Maruyama's tall post building",
+   "text_ja": "復元された6本柱の大きな建物。",
+   "text_en": "The reconstructed six-pillar tower.",
+   "best_ja": "晴れた日の夕方",
+   "best_en": "Clear late afternoons",
+   "src": [
+    "https://sannaimaruyama.pref.aomori.jp/information/facility/"
+   ]
+  },
+  {
+   "id": "v-oirase",
+   "name_ja": "奥入瀬渓流",
+   "name_en": "Oirase Gorge",
+   "text_ja": "苔と滝の渓流。",
+   "text_en": "Moss and waterfalls.",
+   "best_ja": "5〜6月、10月下旬",
+   "best_en": "May–June; late October",
+   "src": [
+    "https://towadako.or.jp/access/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-warasse",
+   "text_ja": "駅前のワ・ラッセ（大人620円）で大型ねぶた。",
+   "text_en": "Wa Rasse's floats (¥620), by the station.",
+   "src": [
+    "https://aomori-tourism.com/spot/detail_3698.html"
+   ]
+  },
+  {
+   "id": "mh-nokke",
+   "text_ja": "朝の古川市場でのっけ丼（食事券12枚2,200円）。",
+   "text_en": "Morning nokke-don (12 tickets ¥2,200).",
+   "src": [
+    "https://aomori-tourism.com/spot/detail_1891.html"
+   ]
+  },
+  {
+   "id": "mh-dog",
+   "text_ja": "県立美術館で奈良美智の「あおもり犬」。",
+   "text_en": "Nara's 'Aomori-ken' at the museum.",
+   "src": [
+    "https://www.museum.or.jp/museum/11180"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-sukayu",
+   "text_ja": "酸ヶ湯の千人風呂には毎日8〜9時の女性専用時間があり、湯あみ着を売店で借りられます。",
+   "text_en": "Sukayu's big bath has women-only time daily 8–9, and bathing wraps can be rented.",
+   "src": [
+    "https://sukayu.jp/information5/"
+   ]
+  },
+  {
+   "id": "acc-warasse",
+   "text_ja": "ワ・ラッセは青森駅から徒歩すぐの屋内施設で、冬でも濡れずに見られます。",
+   "text_en": "Wa Rasse is an indoor hall steps from Aomori Station — fine in winter weather.",
+   "src": [
+    "https://aomori-tourism.com/spot/detail_3698.html"
+   ]
+  }
+ ]
+}

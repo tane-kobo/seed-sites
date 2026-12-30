@@ -1,0 +1,182 @@
+{
+ "tagline_ja": "湯けむりの上がる温泉の町。地獄めぐり、鉄輪の地獄蒸し、明治からの共同浴場",
+ "tagline_en": "A spa city of rising steam: the 'hells', Kannawa's steam cooking and bathhouses from the 1870s",
+ "intro_ja": "別府は、別府八湯と呼ばれる8つの温泉地からなる日本有数の温泉の町です。駅の東の海側に明治12年創設の竹瓦温泉、北西の山手に湯けむりの上がる鉄輪温泉と地獄めぐり、さらに上に明礬温泉の湯の花小屋があります。",
+ "intro_en": "Beppu is one of Japan's great spa towns, made up of eight hot-spring districts known as Beppu Hatto. Near the sea east of the station is Takegawara bathhouse, founded in 1879; up the hill to the north-west lie steaming Kannawa and the 'hells', and higher still Myoban's thatched huts where bath salts are made.",
+ "known_for": [
+  "onsen",
+  "views",
+  "dining",
+  "local-life"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "slow",
+  "night": "quiet",
+  "best_time_ja": "湯けむりがよく見える冬の朝。別府八湯温泉まつりは4月1日前後",
+  "best_time_en": "Winter mornings, when the steam shows best; Beppu Hatto Onsen Festival around 1 April"
+ },
+ "stay_if_ja": [
+  "共同浴場や地獄蒸しなど、温泉の町の暮らしの中に泊まりたい",
+  "由布院・杵築・臼杵へ足をのばしたい"
+ ],
+ "stay_if_en": [
+  "Staying among everyday bathhouses and steam kitchens",
+  "Day trips to Yufuin, Kitsuki or Usuki"
+ ],
+ "skip_if_ja": [
+  "温泉に興味がない：見どころの多くが温泉です"
+ ],
+ "skip_if_en": [
+  "You don't care for hot springs — most of the sights are baths"
+ ],
+ "highlights": [
+  {
+   "id": "jigoku",
+   "name_ja": "別府地獄めぐり",
+   "name_en": "Beppu 'Hells' tour",
+   "type": "sight",
+   "desc_ja": "鉄輪と亀川に点在する、色や噴き方の違う源泉「地獄」をめぐります。青い海地獄、赤い熱泥の血の池地獄（国の名勝）、105℃の熱水が噴く龍巻地獄など。",
+   "desc_en": "A circuit of the 'hells' — springs of different colours and behaviour in Kannawa and Kamegawa: blue Umi Jigoku, red-mud Chinoike Jigoku (a National Place of Scenic Beauty) and Tatsumaki Jigoku, a geyser of 105°C water.",
+   "mins": 150,
+   "cost_ja": "共通観覧券 大人2,400円・小中学生1,200円（掲載による。公式で確認）",
+   "cost_en": "Combined ticket adults ¥2,400, children ¥1,200 (per guides; check official)",
+   "fee": 2400,
+   "when_ja": "8:00〜17:00、無休",
+   "when_en": "8:00–17:00, daily",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Umi Jigoku Beppu",
+   "wikipedia_en": "Hells of Beppu",
+   "lat": 33.3165,
+   "lon": 131.4735
+  },
+  {
+   "id": "kannawa",
+   "name_ja": "鉄輪温泉",
+   "name_en": "Kannawa Onsen",
+   "type": "culture",
+   "desc_ja": "路地のあちこちから湯けむりが上がる温泉地。温泉の蒸気で野菜や魚を蒸す「地獄蒸し」と、石菖を敷いた石室に入る「鉄輪むし湯」があります。",
+   "desc_en": "Lanes with steam pouring from every vent: cook vegetables and seafood in spring steam ('jigoku-mushi'), or lie on sweet-flag leaves in the stone sweat room of Kannawa Mushiyu.",
+   "mins": 90,
+   "cost_ja": "鉄輪むし湯 大人700円",
+   "cost_en": "Kannawa Mushiyu ¥700",
+   "fee": 700,
+   "when_ja": "むし湯 7:30〜19:30ごろ、第4木曜休み（掲載による）",
+   "when_en": "Mushiyu about 7:30–19:30, closed 4th Thursday (per listings)",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Kannawa Onsen steam Beppu",
+   "wikipedia_en": "Kannawa Onsen",
+   "lat": 33.3163,
+   "lon": 131.4802
+  },
+  {
+   "id": "takegawara",
+   "name_ja": "竹瓦温泉",
+   "name_en": "Takegawara Onsen",
+   "type": "culture",
+   "desc_ja": "明治12年（1879年）創設の共同浴場。今の唐破風の建物は昭和13年（1938年）のもので、温泉で温めた砂に埋まる「砂湯」もあります。",
+   "desc_en": "A public bathhouse founded in 1879; the present gabled building dates from 1938, and you can be buried in spring-heated sand in its sand bath.",
+   "mins": 60,
+   "cost_ja": "普通浴 大人300円、砂湯1,500円（6歳未満不可）",
+   "cost_en": "Bath ¥300; sand bath ¥1,500 (not under 6)",
+   "fee": 300,
+   "when_ja": "普通浴6:30〜22:30、砂湯8:00〜22:30（受付21:30まで）。第3水曜休み",
+   "when_en": "Bath 6:30–22:30; sand bath 8:00–22:30 (last 21:30). Closed 3rd Wednesday",
+   "book": "no",
+   "tags": [
+    "rainy_day"
+   ],
+   "commons_query": "Takegawara Onsen",
+   "wikipedia_en": "Takegawara Onsen",
+   "lat": 33.2794,
+   "lon": 131.5017
+  },
+  {
+   "id": "myoban",
+   "name_ja": "明礬温泉の湯の花小屋",
+   "name_en": "Myoban Onsen yunohana huts",
+   "type": "sight",
+   "desc_ja": "山の斜面に並ぶ茅葺きの小屋で、温泉の成分を結晶にした入浴剤「湯の花」を作ります。みょうばん湯の里では製造の小屋を無料で見学できます。",
+   "desc_en": "Thatched huts on the hillside where spring minerals are crystallised into 'yunohana' bath salts; at Myoban Yu-no-Sato you can see inside for free.",
+   "mins": 60,
+   "cost_ja": "見学無料、湯の里の入浴 大人600円",
+   "cost_en": "Viewing free; Yu-no-Sato bath ¥600",
+   "fee": 0,
+   "when_ja": "入浴10:00〜19:00、無休",
+   "when_en": "Bath 10:00–19:00, daily",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Myoban Onsen yunohana huts",
+   "wikipedia_en": "Myōban Onsen",
+   "lat": 33.3135,
+   "lon": 131.4535
+  },
+  {
+   "id": "ropeway",
+   "name_ja": "別府ロープウェイ（鶴見岳）",
+   "name_en": "Beppu Ropeway (Mt Tsurumi)",
+   "type": "nature",
+   "desc_ja": "標高500mの高原駅から1,300mの山上駅まで約10分。別府の町と別府湾を見下ろします。",
+   "desc_en": "About ten minutes from 500 m up to the 1,300 m summit station, looking down on Beppu and its bay.",
+   "mins": 90,
+   "cost_ja": "往復 大人1,800円、4歳〜小学生900円",
+   "cost_en": "Return adults ¥1,800; children ¥900",
+   "fee": 1800,
+   "when_ja": "9:00〜17:30（上り最終17:00。11月15日〜3月14日は上り最終16:30）",
+   "when_en": "9:00–17:30 (last up 17:00; 16:30 from 15 Nov to 14 Mar)",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Beppu Ropeway Tsurumi",
+   "wikipedia_en": "Mount Tsurumi (Ōita)",
+   "lat": 33.2912,
+   "lon": 131.4328
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  2
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   2000
+  ],
+  "dinner": [
+   2500,
+   6000
+  ],
+  "drink": [
+   500,
+   800
+  ],
+  "cafe": [
+   500,
+   900
+  ]
+ },
+ "local_take_ja": "地元の人は、鉄輪で地獄蒸しの昼を食べてから地獄を回り、夕方は駅の近くに戻って竹瓦温泉。夕食はとり天かだんご汁です。",
+ "local_take_en": "Locals lunch on steam-cooked food in Kannawa, tour the hells, then come back down to Takegawara near the station; dinner is toriten or dango-jiru.",
+ "good_to_know_ja": [
+  "鉄輪・明礬へは別府駅前（西口側を含む）の亀の井バスの5番のりばなどから",
+  "大分空港から別府北浜・別府駅前へは空港特急バス「エアライナー」で約45分"
+ ],
+ "good_to_know_en": [
+  "For Kannawa and Myoban, Kamenoi buses leave from stops such as platform 5 at Beppu Station",
+  "From Oita Airport the 'Air Liner' bus reaches Beppu Kitahama and Beppu Station in about 45 min"
+ ],
+ "sources": [
+  "https://rurubu.jp/andmore/spot/80040540",
+  "https://rurubu.jp/andmore/spot/80040534",
+  "https://rurubu.jp/andmore/spot/80040512/",
+  "https://www.funliday.com/posts/?p=49472",
+  "https://www.nap-camp.com/mag/108749",
+  "https://www.gltjp.com/ja/directory/item/12816/"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

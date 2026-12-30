@@ -1,0 +1,593 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "瀬戸内海のアートの島。高松港からフェリーで約50分、宇野港からフェリー約20分・旅客船約15分で宮浦港へ。",
+  "宮浦港から直島町営バス（大人100円、現金のみ・後払い）でつつじ荘、そこから地中美術館まで無料のシャトルバス。本村へは「農協前」で降ります。",
+  "地中美術館は日時指定の予約制で、オンラインが売り切れると当日の窓口販売なし。月曜は多くの施設が休みです。"
+ ],
+ "town_en": [
+  "The Seto Inland Sea's art island: about 50 min by ferry from Takamatsu, or 20 min by ferry / 15 by passenger boat from Uno to Miyanoura.",
+  "From Miyanoura the town bus (¥100, cash, pay on exit) runs to Tsutsujiso, where a free shuttle continues to Chichu. For Honmura get off at 'Nokyo-mae'.",
+  "Chichu is timed-entry only; once online tickets sell out there are no same-day desk sales. Most sites close on Mondays."
+ ],
+ "sight_notes": {
+  "chichu": {
+   "tip_ja": "予約は公式の予約サイトで。オンラインは窓口より300円安く、売り切れると当日の窓口販売はありません。",
+   "tip_en": "Book on the official site; online is ¥300 cheaper, and sold-out days have no desk sales.",
+   "miss_ja": "月曜休み（祝日なら開館して翌日休み）。最終入館16:00。",
+   "miss_en": "Closed Mondays (open on holidays, closed the next day); last entry 16:00.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail/ar0937s388699/data.html",
+    "https://naoshima.net/wp-content/uploads/2026/05/ed3267a7505f9c6324d03264aed7b017.pdf",
+    "https://www.trvlogue.com/ja/naoshima-museum-tickets-booking"
+   ]
+  },
+  "ie": {
+   "tip_ja": "共通チケットはオンライン1,200円・窓口1,400円。南寺は日時指定です。",
+   "tip_en": "Combined ticket ¥1,200 online, ¥1,400 at the desk; Minamidera is timed-entry.",
+   "src": [
+    "https://naoshima.net/wp-content/uploads/2026/04/02a015688bea14862c9394a178c0607f.pdf"
+   ]
+  },
+  "benesse": {
+   "tip_ja": "ベネッセハウス ミュージアムのチケット（オンライン1,500円）でヴァレーギャラリーも見られます。",
+   "tip_en": "The Benesse House Museum ticket (¥1,500 online) also covers the Valley Gallery.",
+   "src": [
+    "https://naoshima.net/wp-content/uploads/2026/05/ed3267a7505f9c6324d03264aed7b017.pdf"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "honmura",
+   "band": "walk",
+   "name_ja": "本村の町並み",
+   "name_en": "Honmura village",
+   "short_ja": "本村",
+   "short_en": "Honmura",
+   "kind_label_ja": "家プロジェクトの集落",
+   "kind_label_en": "Art House village",
+   "lat": 34.4589,
+   "lon": 134.0039,
+   "min": 5,
+   "what_ja": "家プロジェクトの家々と、古民家のカフェが集まる集落。",
+   "what_en": "The village of the Art House Project and old-house cafés.",
+   "do_ja": [
+    "家プロジェクト",
+    "古民家カフェ"
+   ],
+   "do_en": [
+    "Art House Project",
+    "Old-house cafés"
+   ],
+   "route_ja": "宮浦港から直島町営バスつつじ荘行きで約5分「農協前」",
+   "route_en": "Town bus for Tsutsujiso from Miyanoura, about 5 min to 'Nokyo-mae'",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "バスは現金のみ",
+   "last_en": "Cash only on the bus",
+   "cost_ja": "バス100円",
+   "cost_en": "Bus ¥100",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 200,
+   "src": [
+    "https://rurubu.jp/andmore/spot/80036255",
+    "https://naoshima.net/wp-content/uploads/2026/04/02a015688bea14862c9394a178c0607f.pdf"
+   ]
+  },
+  {
+   "id": "teshima",
+   "band": "30",
+   "area": "teshima",
+   "name_ja": "豊島",
+   "name_en": "Teshima",
+   "short_ja": "豊島",
+   "short_en": "Teshima",
+   "kind_label_ja": "隣のアートの島",
+   "kind_label_en": "Neighbouring art island",
+   "lat": 34.4917,
+   "lon": 134.0806,
+   "min": 22,
+   "what_ja": "豊島美術館のある隣の島。",
+   "what_en": "The neighbouring island of the Teshima Art Museum.",
+   "do_ja": [
+    "豊島美術館",
+    "棚田の道"
+   ],
+   "do_en": [
+    "Teshima Art Museum",
+    "Terraced paddies"
+   ],
+   "route_ja": "宮浦港から高速旅客船で家浦港、約22分（1日3便ほど）",
+   "route_en": "Fast passenger boat from Miyanoura to Ieura, about 22 min (about 3 a day)",
+   "freq_ja": "1日3便ほど。休館日や冬は減便",
+   "freq_en": "About 3 a day; fewer on closing days and in winter",
+   "last_ja": "帰りの便を先に確かめます",
+   "last_en": "Check the return boat first",
+   "cost_ja": "片道820円ほど（資料により違う）",
+   "cost_en": "About ¥820 one way (sources differ)",
+   "season_ja": "春〜秋",
+   "season_en": "Spring–autumn",
+   "yen": 1640,
+   "src": [
+    "https://www.nap-camp.com/mag/124740",
+    "https://monomoney-living.com/naoshima-ferry-2026/"
+   ]
+  },
+  {
+   "id": "uno",
+   "band": "30",
+   "area": "uno",
+   "name_ja": "宇野港（岡山側）",
+   "name_en": "Uno Port (Okayama side)",
+   "short_ja": "宇野",
+   "short_en": "Uno",
+   "kind_label_ja": "本州側の港",
+   "kind_label_en": "Honshu-side port",
+   "lat": 34.4925,
+   "lon": 133.9539,
+   "min": 20,
+   "what_ja": "岡山側の港。JR宇野線の宇野駅の前。",
+   "what_en": "The port on the Okayama side, by JR Uno Station.",
+   "do_ja": [
+    "岡山へ戻る"
+   ],
+   "do_en": [
+    "Back to Okayama"
+   ],
+   "route_ja": "宮浦港から四国汽船のフェリー約20分・旅客船約15分",
+   "route_en": "Shikoku Kisen ferry about 20 min / passenger boat about 15 min from Miyanoura",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "最終便を先に",
+   "last_en": "Check the last boat",
+   "cost_ja": "大人片道370円（資料により300円）",
+   "cost_en": "¥370 one way (some sources ¥300)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 740,
+   "src": [
+    "https://www.okayama-kanko.jp/spot/detail_1003091.html",
+    "https://tabi-mag.jp/shikokukisen/"
+   ]
+  },
+  {
+   "id": "takamatsu",
+   "band": "90",
+   "area": "takamatsu",
+   "name_ja": "高松",
+   "name_en": "Takamatsu",
+   "short_ja": "高松",
+   "short_en": "Takamatsu",
+   "kind_label_ja": "四国側の港町",
+   "kind_label_en": "Shikoku port city",
+   "lat": 34.3505,
+   "lon": 134.0477,
+   "min": 50,
+   "what_ja": "讃岐うどんと栗林公園の町。",
+   "what_en": "The city of Sanuki udon and Ritsurin Garden.",
+   "do_ja": [
+    "うどん",
+    "栗林公園"
+   ],
+   "do_en": [
+    "Udon",
+    "Ritsurin"
+   ],
+   "route_ja": "宮浦港から四国汽船のフェリーで高松港、約50分",
+   "route_en": "Shikoku Kisen ferry from Miyanoura to Takamatsu, about 50 min",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "最終便を先に",
+   "last_en": "Check the last boat",
+   "cost_ja": "運賃は四国汽船で確認",
+   "cost_en": "Check fares with Shikoku Kisen",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 1000,
+   "src": [
+    "https://www.veltra.com/jp/guide/?p=86778",
+    "https://www.pref.kagawa.lg.jp/takamatsukokanri/port_takamatsu/kaisou1st1.html"
+   ]
+  },
+  {
+   "id": "miyanoura",
+   "band": "walk",
+   "name_ja": "宮浦港（海の駅なおしま）",
+   "name_en": "Miyanoura Port (Umi no Eki Naoshima)",
+   "short_ja": "宮浦港",
+   "short_en": "Miyanoura",
+   "kind_label_ja": "島の玄関",
+   "kind_label_en": "Island gateway",
+   "lat": 34.4594,
+   "lon": 133.9744,
+   "min": 1,
+   "what_ja": "フェリーが着く島の玄関。ターミナル「海の駅なおしま」。",
+   "what_en": "The island's ferry gateway and its terminal, Umi no Eki Naoshima.",
+   "do_ja": [
+    "船の切符",
+    "町営バスの乗り場"
+   ],
+   "do_en": [
+    "Boat tickets",
+    "Town bus stop"
+   ],
+   "route_ja": "フェリー・旅客船の発着所",
+   "route_en": "Ferry and passenger-boat terminal",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "往復券は現金のみ",
+   "last_en": "Return tickets cash only",
+   "cost_ja": "券売機は2026年1月15日からキャッシュレス対応",
+   "cost_en": "Ticket machines take cashless from 15 Jan 2026",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 0,
+   "src": [
+    "https://tabi-mag.jp/ka0248/",
+    "https://rurubu.jp/andmore/spot/80036254",
+    "https://monomoney-living.com/naoshima-ferry-2026/"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "genmai",
+   "name_ja": "酵素玄米と呉汁",
+   "name_en": "Enzyme brown rice and gojiru",
+   "what_ja": "無農薬玄米のもちもちの酵素玄米と、郷土料理の呉汁。ベジタリアン対応。",
+   "what_en": "Chewy enzyme brown rice from organic rice with gojiru soy soup; vegetarian-friendly.",
+   "order_ja": "玄米の定食",
+   "order_en": "Brown-rice set",
+   "where_ja": "玄米心食 あいすなお（本村）",
+   "where_en": "Aisunao (Honmura)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80036257"
+   ]
+  },
+  {
+   "id": "omurice",
+   "name_ja": "ふわとろオムライス",
+   "name_en": "Fluffy omurice",
+   "what_ja": "本村の古民家カフェの人気メニュー。",
+   "what_en": "The signature dish at an old-house café in Honmura.",
+   "order_ja": "オムライス",
+   "order_en": "Omurice",
+   "where_ja": "カフェサロン中奥",
+   "where_en": "Cafe Salon Naka-Oku",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80036255",
+    "https://kagawan.com/cafesalon-nakaoku"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "aisunao",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "玄米心食 あいすなお",
+   "name_en": "Aisunao",
+   "why_ja": "築100年の古民家で玄米の食事。",
+   "why_en": "Brown-rice meals in a 100-year-old house.",
+   "order_ja": "酵素玄米と呉汁",
+   "order_en": "Enzyme rice and gojiru",
+   "hours_ja": "11:00〜14:30LO",
+   "hours_en": "11:00–14:30 last order",
+   "closed_ja": "月・火曜",
+   "closed_en": "Mon–Tue",
+   "station_ja": "町営バス「農協前」から徒歩3分",
+   "station_en": "3 min from 'Nokyo-mae' bus stop",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80036257"
+   ]
+  },
+  {
+   "id": "nakaoku",
+   "type": "shop",
+   "cat": "cafe",
+   "name_ja": "カフェサロン中奥",
+   "name_en": "Cafe Salon Naka-Oku",
+   "why_ja": "古民家の隠れ家カフェ。昼は行列になることも。",
+   "why_en": "A tucked-away old-house café; queues at lunch.",
+   "order_ja": "ふわとろオムライス",
+   "order_en": "Omurice",
+   "hours_ja": "11:30〜15:00（14:30LO）、17:30〜21:00（20:30LO）",
+   "hours_en": "11:30–15:00 (LO 14:30), 17:30–21:00 (LO 20:30)",
+   "closed_ja": "月・火曜",
+   "closed_en": "Mon–Tue",
+   "station_ja": "町営バス「農協前」から徒歩8分",
+   "station_en": "8 min from 'Nokyo-mae'",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80036255",
+    "https://kagawan.com/cafesalon-nakaoku"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "monday",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "name_ja": "月曜休み",
+   "name_en": "Monday closures",
+   "when_ja": "毎週月曜（祝日なら翌日）",
+   "when_en": "Every Monday (next day after a holiday)",
+   "what_ja": "地中美術館など多くの施設が休み。",
+   "what_en": "Chichu and most sites close.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail/ar0937s388699/data.html",
+    "https://naoshima.net/wp-content/uploads/2026/04/02a015688bea14862c9394a178c0607f.pdf"
+   ]
+  },
+  {
+   "id": "cashless",
+   "months": [
+    1
+   ],
+   "name_ja": "船の券売機キャッシュレス化（2026年）",
+   "name_en": "Cashless ferry machines (2026)",
+   "when_ja": "2026年1月15日から",
+   "when_en": "From 15 January 2026",
+   "what_ja": "往復券は現金のみ。",
+   "what_en": "Return tickets remain cash only.",
+   "src": [
+    "https://monomoney-living.com/naoshima-ferry-2026/"
+   ]
+  },
+  {
+   "id": "winter",
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "name_ja": "冬の減便",
+   "name_en": "Winter timetable",
+   "when_ja": "冬季",
+   "when_en": "Winter",
+   "what_ja": "豊島への高速旅客船は休館日や冬に減便・運休があります。",
+   "what_en": "Boats to Teshima are cut on closing days and in winter.",
+   "src": [
+    "https://www.nap-camp.com/mag/124740"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "soldout",
+   "text_ja": "地中美術館はオンラインが売り切れると当日の窓口販売なし。予約なしで行くと「本日分は完売」が多い。",
+   "text_en": "Chichu has no desk sales once online tickets sell out — turning up unbooked often means 'sold out today'.",
+   "src": [
+    "https://naoshima.net/wp-content/uploads/2026/05/ed3267a7505f9c6324d03264aed7b017.pdf",
+    "https://www.trvlogue.com/ja/naoshima-museum-tickets-booking"
+   ]
+  },
+  {
+   "id": "monday-closed",
+   "text_ja": "月曜は地中美術館も家プロジェクトも休み（祝日なら翌日）。",
+   "text_en": "Chichu and the Art House Project close on Mondays (next day after a holiday).",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail/ar0937s388699/data.html",
+    "https://naoshima.net/wp-content/uploads/2026/04/02a015688bea14862c9394a178c0607f.pdf"
+   ]
+  },
+  {
+   "id": "bus-cash",
+   "text_ja": "直島町営バスは大人100円の現金のみ・後払い。",
+   "text_en": "The town bus is ¥100, cash only, paid on exit.",
+   "src": [
+    "https://naoshima.net/wp-content/uploads/2026/05/ed3267a7505f9c6324d03264aed7b017.pdf"
+   ]
+  },
+  {
+   "id": "cafe-mon-tue",
+   "text_ja": "本村のあいすなお・カフェサロン中奥はどちらも月・火曜休み。",
+   "text_en": "Aisunao and Naka-Oku in Honmura both close Monday and Tuesday.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80036257",
+    "https://rurubu.jp/andmore/spot/80036255"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "直島の一日",
+   "title_en": "A day on Naoshima",
+   "steps": [
+    {
+     "t": "8:00",
+     "x_ja": "宇野港から旅客船（約15分）か高松港からフェリー（約50分）",
+     "x_en": "Passenger boat from Uno (15 min) or ferry from Takamatsu (50 min)"
+    },
+    {
+     "t": "9:30",
+     "x_ja": "町営バスで「農協前」、家プロジェクト",
+     "x_en": "Town bus to 'Nokyo-mae' for the Art House Project"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "あいすなおで玄米の昼（月・火休み）",
+     "x_en": "Brown-rice lunch at Aisunao (closed Mon–Tue)"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "つつじ荘から無料バスで地中美術館（予約の時間）",
+     "x_en": "Free shuttle from Tsutsujiso to Chichu (your slot)"
+    },
+    {
+     "t": "15:30",
+     "x_ja": "ベネッセハウス ミュージアム",
+     "x_en": "Benesse House Museum"
+    }
+   ],
+   "src": [
+    "https://www.okayama-kanko.jp/spot/detail_1003091.html",
+    "https://tabi-mag.jp/shikokukisen/",
+    "https://naoshima.net/wp-content/uploads/2026/04/02a015688bea14862c9394a178c0607f.pdf",
+    "https://rurubu.jp/andmore/spot/80036257",
+    "https://naoshima.net/wp-content/uploads/2026/05/ed3267a7505f9c6324d03264aed7b017.pdf",
+    "https://summer.walkerplus.com/odekake/detail/ar0937s388699/data.html"
+   ]
+  },
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "本村だけの半日",
+   "title_en": "Half day in Honmura",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "家プロジェクトの共通チケット（オンライン1,200円）",
+     "x_en": "Art House combined ticket (¥1,200 online)"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "カフェサロン中奥でオムライス",
+     "x_en": "Omurice at Naka-Oku"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "南寺（日時指定）",
+     "x_en": "Minamidera (timed)"
+    }
+   ],
+   "src": [
+    "https://naoshima.net/wp-content/uploads/2026/04/02a015688bea14862c9394a178c0607f.pdf",
+    "https://rurubu.jp/andmore/spot/80036255"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日",
+   "title_en": "Rainy day",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "地中美術館（自然光の展示室）",
+     "x_en": "Chichu (natural-light galleries)"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "ベネッセハウス ミュージアム",
+     "x_en": "Benesse House Museum"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "本村で古民家カフェ",
+     "x_en": "An old-house café in Honmura"
+    }
+   ],
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail/ar0937s388699/data.html",
+    "https://naoshima.net/wp-content/uploads/2026/05/ed3267a7505f9c6324d03264aed7b017.pdf",
+    "https://rurubu.jp/andmore/spot/80036255"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-boat",
+   "name_ja": "宇野〜直島の船",
+   "name_en": "Uno–Naoshima boat",
+   "text_ja": "約15〜20分、瀬戸内海の島々の間を。",
+   "text_en": "15–20 min between Inland Sea islands.",
+   "best_ja": "朝",
+   "best_en": "Morning",
+   "src": [
+    "https://www.okayama-kanko.jp/spot/detail_1003091.html"
+   ]
+  },
+  {
+   "id": "v-benesse",
+   "name_ja": "ベネッセハウス周辺の海辺",
+   "name_en": "Benesse House shore",
+   "text_ja": "海辺の美術館から瀬戸内海。",
+   "text_en": "The Inland Sea from the seaside museum.",
+   "best_ja": "夕方",
+   "best_en": "Evening",
+   "src": [
+    "https://naoshima.net/wp-content/uploads/2026/05/ed3267a7505f9c6324d03264aed7b017.pdf"
+   ]
+  },
+  {
+   "id": "v-miyanoura",
+   "name_ja": "宮浦港",
+   "name_en": "Miyanoura Port",
+   "text_ja": "船が着く「海の駅なおしま」の港。",
+   "text_en": "The port of 'Umi no Eki Naoshima'.",
+   "best_ja": "昼",
+   "best_en": "Daytime",
+   "src": [
+    "https://tabi-mag.jp/ka0248/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-honmura",
+   "text_ja": "本村の家プロジェクトを1軒（単館600〜700円）。",
+   "text_en": "One Art House (¥600–700).",
+   "src": [
+    "https://naoshima.net/wp-content/uploads/2026/04/02a015688bea14862c9394a178c0607f.pdf"
+   ]
+  },
+  {
+   "id": "mh-cafe",
+   "text_ja": "本村の古民家カフェで一休み。",
+   "text_en": "A break in a Honmura café.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80036255"
+   ]
+  },
+  {
+   "id": "mh-port",
+   "text_ja": "宮浦港の周りを歩いて次の船を待つ。",
+   "text_en": "Stroll around Miyanoura before the next boat.",
+   "src": [
+    "https://tabi-mag.jp/ka0248/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-bus",
+   "text_ja": "宮浦港から町営バスでつつじ荘、そこから地中美術館まで無料のシャトルバス。",
+   "text_en": "Town bus from Miyanoura to Tsutsujiso, then a free shuttle to Chichu.",
+   "src": [
+    "https://naoshima.net/wp-content/uploads/2026/05/ed3267a7505f9c6324d03264aed7b017.pdf"
+   ]
+  },
+  {
+   "id": "acc-tickets",
+   "text_ja": "船の往復券は現金のみ。券売機は2026年1月15日からキャッシュレス対応。",
+   "text_en": "Return boat tickets are cash only; machines take cashless from 15 Jan 2026.",
+   "src": [
+    "https://monomoney-living.com/naoshima-ferry-2026/"
+   ]
+  }
+ ]
+}

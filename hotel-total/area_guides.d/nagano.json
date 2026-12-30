@@ -1,0 +1,127 @@
+{
+ "tagline_ja": "善光寺の門前町。お戒壇巡りと信州そば、2027年は7年に一度の御開帳",
+ "tagline_en": "The temple town of Zenko-ji — the dark kaidan passage, Shinshu soba, and the once-in-seven-years Gokaicho in 2027",
+ "intro_ja": "長野は善光寺の門前町として開けた県庁所在地です。駅から北へ延びる表参道の先に国宝の本堂があり、床下の真っ暗な回廊を手探りで進むお戒壇巡りができます。門前にはそば屋、七味の八幡屋礒五郎、おやきの店が並び、戸隠・松代・小布施・湯田中への起点にもなります。",
+ "intro_en": "Nagano grew up as the temple town of Zenko-ji. At the end of the approach running north from the station stands the National Treasure main hall, where you can grope through a pitch-dark passage beneath the floor. Soba shops, the Yawataya Isogoro spice house and oyaki stalls line the approach, and it's the jumping-off point for Togakushi, Matsushiro, Obuse and Yudanaka.",
+ "known_for": [
+  "temples-shrines",
+  "dining",
+  "history"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "calm",
+  "night": "some",
+  "best_time_ja": "2027年4月4日〜6月19日の御開帳、2月の灯明まつり、10月の戸隠の紅葉",
+  "best_time_en": "The Gokaicho, 4 April–19 June 2027; the lantern festival in February; Togakushi's autumn colour in October"
+ },
+ "stay_if_ja": "早朝のお朝事に参列したい人、戸隠・湯田中へ日帰りで出る人",
+ "stay_if_en": "You want to attend the dawn service, or day-trip to Togakushi and Yudanaka",
+ "skip_if_ja": "スキーが目的の人（白馬・野沢温泉に直接泊まる方が便利）",
+ "skip_if_en": "You're here to ski — stay in Hakuba or Nozawa instead",
+ "highlights": [
+  {
+   "id": "zenkoji",
+   "name_ja": "善光寺とお戒壇巡り",
+   "name_en": "Zenko-ji and the kaidan passage",
+   "type": "culture",
+   "desc_ja": "国宝の本堂と、床下の暗闇を巡るお戒壇巡り、山門。",
+   "desc_en": "A National Treasure main hall, the pitch-dark kaidan passage beneath it, and the great gate.",
+   "mins": 90,
+   "cost_ja": "内陣券 一般800円（2026年4月から）、内陣・山門・経蔵のセット券1,500円",
+   "cost_en": "Inner sanctuary ¥800 (from April 2026); set ticket with gate and sutra hall ¥1,500",
+   "fee": 800,
+   "when_ja": "内陣はお朝事の1時間前から16:00〜16:30まで",
+   "when_en": "Inner sanctuary from an hour before the dawn service until 16:00–16:30",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Zenkoji Nagano",
+   "wikipedia_en": "Zenkō-ji",
+   "lat": 36.6617,
+   "lon": 138.1876
+  },
+  {
+   "id": "omotesando",
+   "name_ja": "表参道と仲見世",
+   "name_en": "Omotesando and Nakamise",
+   "type": "culture",
+   "desc_ja": "駅から善光寺まで続く参道。大門町に七味・そば・おやきの老舗。",
+   "desc_en": "The approach from the station to Zenko-ji, with old spice, soba and oyaki shops around Daimon-cho.",
+   "mins": 60,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "日中",
+   "when_en": "Daytime",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Zenkoji Omotesando Nagano",
+   "wikipedia_en": "Nagano (city)",
+   "lat": 36.659,
+   "lon": 138.188
+  },
+  {
+   "id": "otsuji",
+   "name_ja": "お朝事",
+   "name_en": "Dawn service (O-asaji)",
+   "type": "experience",
+   "desc_ja": "日の出に合わせて毎朝本堂で営まれる法要。約1時間。",
+   "desc_en": "The service held in the main hall every morning at sunrise; about an hour.",
+   "mins": 60,
+   "cost_ja": "内陣券が要ります",
+   "cost_en": "Needs an inner-sanctuary ticket",
+   "fee": 800,
+   "when_ja": "5:30〜7:00の間に始まる（季節で変わる）",
+   "when_en": "Starts between 5:30 and 7:00 depending on season",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Zenkoji morning service",
+   "wikipedia_en": "Zenkō-ji",
+   "lat": 36.6617,
+   "lon": 138.1876
+  }
+ ],
+ "half_day": [
+  0,
+  1
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   2000
+  ],
+  "dinner": [
+   2500,
+   5000
+  ],
+  "drink": [
+   500,
+   800
+  ],
+  "cafe": [
+   400,
+   800
+  ]
+ },
+ "local_take_ja": "大門町の八幡屋礒五郎の七味と、門前の十割そばが善光寺参りの定番です。そば屋は15時閉店の店が多くあります。",
+ "local_take_en": "Shichimi from Yawataya Isogoro in Daimon-cho and 100% buckwheat soba by the gate are the classic pairing with a Zenko-ji visit; many soba shops close at 15:00.",
+ "good_to_know_ja": [
+  "内陣券は2026年4月から一般800円",
+  "2027年4月4日〜6月19日は7年に一度の御開帳で大混雑"
+ ],
+ "good_to_know_en": [
+  "The inner-sanctuary ticket rose to ¥800 in April 2026",
+  "The once-in-seven-years Gokaicho, 4 April–19 June 2027, brings huge crowds"
+ ],
+ "sources": [
+  "https://www.zenkoji.jp/2026/03/30/23736/",
+  "https://tabi-shiori-map.com/spots/zenkoji-temple/",
+  "https://www.nbs-tv.co.jp/news/articles/?cid=21116",
+  "https://rurubu.jp/andmore/spot/80018534",
+  "https://fujikian.co.jp/shopinfo/"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

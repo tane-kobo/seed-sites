@@ -1,0 +1,161 @@
+{
+ "tagline_ja": "昼網の魚が並ぶ魚の棚、だしにつけて食べる明石焼（玉子焼）、日本標準時子午線の天文科学館、重要文化財の三重櫓が残る明石城、船で13分の淡路島",
+ "tagline_en": "The Uonotana fish arcade, Akashi-yaki dumplings dipped in broth, the Japan Standard Time meridian at the planetarium, Akashi Castle's surviving turrets, and Awaji Island 13 minutes by boat",
+ "intro_ja": "明石は神戸の西、明石海峡に面した港町です。JR・山陽明石駅の南に約350mの魚の棚商店街があり、明石鯛や明石だこなど瀬戸内の魚介と、卵の多い生地で作る明石焼（地元では玉子焼）の店が並びます。駅の北は明石城の明石公園で、重要文化財の巽櫓・坤櫓が残ります。東の人丸前には東経135度の子午線上に建つ天文科学館、明石港からは淡路島の岩屋へ高速船が出ます。",
+ "intro_en": "Akashi is a port west of Kobe on the Akashi Strait. South of JR/Sanyo Akashi station runs the Uonotana arcade, lined with Seto Inland Sea seafood such as Akashi sea bream and octopus and with shops making Akashi-yaki — egg-rich dumplings known locally as tamagoyaki. North of the station is Akashi Park, where the castle's Tatsumi and Hitsujisaru turrets, both Important Cultural Properties, survive. To the east the planetarium stands on the 135°E meridian, and fast boats run from Akashi port to Iwaya on Awaji Island.",
+ "known_for": [
+  "food",
+  "history",
+  "seafood",
+  "science"
+ ],
+ "feel": {
+  "price": 1,
+  "pace": "lively",
+  "night": "moderate",
+  "best_time_ja": "魚の棚は午前中。明石公園の桜は春。木曜は魚の棚に休みの店が多い",
+  "best_time_en": "Uonotana in the morning; Akashi Park cherries in spring; many Uonotana shops close Thursdays"
+ },
+ "stay_if_ja": [
+  "神戸・姫路・淡路島の間に安く泊まりたい"
+ ],
+ "stay_if_en": [
+  "An inexpensive base between Kobe, Himeji and Awaji"
+ ],
+ "skip_if_ja": [
+  "観光名所を多く回りたい：見どころは魚の棚・明石焼・明石公園に集中しています"
+ ],
+ "skip_if_en": [
+  "You want many big sights — Akashi centres on its market, dumplings and castle park"
+ ],
+ "highlights": [
+  {
+   "id": "uonotana",
+   "name_ja": "魚の棚商店街",
+   "name_en": "Uonotana arcade",
+   "type": "shopping",
+   "desc_ja": "明石駅の南のアーケード。昼網の鮮魚、干物、明石だこ、明石焼の店が並びます。営業時間・定休日は店ごとに異なり、木曜定休の店が多い。",
+   "desc_en": "An arcade south of Akashi station with fresh fish, dried fish, octopus and Akashi-yaki shops; hours vary by shop and many close on Thursdays.",
+   "mins": 60,
+   "cost_ja": "",
+   "cost_en": "",
+   "fee": 0,
+   "when_ja": "8:00〜18:00ごろ（店により異なります）",
+   "when_en": "About 8:00–18:00 (varies by shop)",
+   "book": "no",
+   "tags": [
+    "rainy_day"
+   ],
+   "commons_query": "Uonotana Akashi",
+   "wikipedia_en": "Uonotana",
+   "lat": 34.6465,
+   "lon": 134.995
+  },
+  {
+   "id": "akashiyaki",
+   "name_ja": "明石焼（玉子焼）",
+   "name_en": "Akashi-yaki (tamagoyaki)",
+   "type": "dining",
+   "desc_ja": "卵の多いやわらかい生地にタコを入れて焼き、だしにつけて食べる明石の名物。魚の棚と周辺に専門店。",
+   "desc_en": "Soft, egg-rich dumplings with octopus, dipped in dashi — Akashi's signature dish, with specialists in and around Uonotana.",
+   "mins": 30,
+   "cost_ja": "",
+   "cost_en": "",
+   "fee": 0,
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Akashiyaki",
+   "wikipedia_en": "Akashiyaki",
+   "lat": 34.6463,
+   "lon": 134.996
+  },
+  {
+   "id": "tenmonkan",
+   "name_ja": "明石市立天文科学館",
+   "name_en": "Akashi Municipal Planetarium",
+   "type": "culture",
+   "desc_ja": "日本標準時の基準、東経135度の子午線上に建つ科学館。プラネタリウムと展望室から明石海峡大橋。",
+   "desc_en": "A science museum on the 135°E meridian that defines Japan Standard Time, with a planetarium and an observation room overlooking the Akashi Kaikyo Bridge.",
+   "mins": 90,
+   "cost_ja": "大人700円、高校生以下無料",
+   "cost_en": "¥700; free for high-school age and under",
+   "fee": 700,
+   "when_ja": "9:30〜17:00（入館16:30まで）。月曜・第2火曜（祝日なら翌日）、12月27日〜1月4日休み",
+   "when_en": "9:30–17:00 (last entry 16:30); closed Mondays, 2nd Tuesdays (next day after a holiday) and 27 Dec–4 Jan",
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "rainy_day"
+   ],
+   "commons_query": "Akashi Municipal Planetarium",
+   "wikipedia_en": "Akashi Municipal Planetarium",
+   "lat": 34.6487,
+   "lon": 135.004
+  },
+  {
+   "id": "akashijo",
+   "name_ja": "明石城と明石公園",
+   "name_en": "Akashi Castle & Park",
+   "type": "sight",
+   "desc_ja": "県立明石公園の城跡。日本に12基しか現存しない三重櫓のうち、巽櫓と代用天守の坤櫓が残り、ともに国の重要文化財。",
+   "desc_en": "The castle site in Akashi Park; its Tatsumi and Hitsujisaru turrets — two of only twelve surviving three-storey turrets in Japan — are Important Cultural Properties.",
+   "mins": 60,
+   "cost_ja": "散策自由（無料）",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [
+    "stroller_ok"
+   ],
+   "commons_query": "Akashi Castle",
+   "wikipedia_en": "Akashi Castle",
+   "lat": 34.653,
+   "lon": 134.992
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  3
+ ],
+ "budget": {
+  "lunch": [
+   800,
+   2500
+  ],
+  "dinner": [
+   2000,
+   5000
+  ],
+  "drink": [
+   500,
+   900
+  ],
+  "cafe": [
+   500,
+   900
+  ]
+ },
+ "local_take_ja": "魚の棚は午前中が品数が多く、木曜は休みの店が多い日です。明石焼の店は昼どきに列ができ、営業時間や定休日が店ごとに異なります。天文科学館は月曜と第2火曜が休館です。",
+ "local_take_en": "Uonotana has the widest choice in the morning, and Thursday is when many shops close. Akashi-yaki shops queue at lunchtime and each keeps its own hours. The planetarium closes Mondays and 2nd Tuesdays.",
+ "good_to_know_ja": [
+  "JR神戸線で三ノ宮から約17分。山陽電車の山陽明石駅も隣接",
+  "淡路島の岩屋へは明石港から高速船「淡路ジェノバライン」で13分"
+ ],
+ "good_to_know_en": [
+  "About 17 min from Sannomiya on the JR Kobe Line; Sanyo Akashi station is adjacent",
+  "The Awaji Genova Line fast boat reaches Iwaya on Awaji in 13 minutes"
+ ],
+ "sources": [
+  "https://www.gltjp.com/ja/directory/item/12932/",
+  "https://www.navitime.co.jp/category/0205/28203/",
+  "https://www.mapple.net/article/107705/",
+  "https://www.museum.or.jp/museum/5462",
+  "https://www.nippon.com/ja/guide-to-japan/castle00128058/",
+  "https://tabi-mag.jp/hg0325/"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

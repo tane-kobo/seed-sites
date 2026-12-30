@@ -1,0 +1,176 @@
+{
+ "tagline_ja": "銀閣寺（2026年4月から1,000円）、疏水沿い約2kmの哲学の道、白砂壇の法然院、橋本関雪の白沙村荘、紅葉の真如堂",
+ "tagline_en": "Ginkaku-ji (¥1,000 from April 2026), the 2 km canal-side Philosopher's Path, Honen-in's sand mounds, Hashimoto Kansetsu's Hakusasonso, and Shinnyo-do's maples",
+ "intro_ja": "銀閣寺・哲学の道は、京都の東山の北端、如意ヶ嶽（大文字山）のふもとの一帯です。鉄道はなく、市バスの「銀閣寺道」が起点。銀閣寺の参道から南へ、琵琶湖疏水の分線に沿って熊野若王子神社まで約2kmの哲学の道が続き、途中の山側に法然院や大豊神社。西の吉田山の東には真如堂があります。",
+ "intro_en": "Ginkaku-ji and the Philosopher's Path lie at the northern end of the Higashiyama hills below Nyoigatake (Daimonji-yama). There is no railway; the Ginkakuji-michi bus stop is the starting point. From the temple approach the Philosopher's Path runs about 2 km south beside a branch of the Lake Biwa Canal to Kumano Nyakuoji Shrine, with Honen-in and Otoyo Shrine on the hillside; Shinnyo-do lies to the west beside Mt Yoshida.",
+ "known_for": [
+  "temples-shrines",
+  "nature",
+  "history",
+  "culture"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "lively",
+  "night": "quiet",
+  "best_time_ja": "桜は4月上旬、紅葉は11月（真如堂は11月下旬〜12月上旬）",
+  "best_time_en": "Cherry blossom early April; autumn colour in November (Shinnyo-do late Nov–early Dec)"
+ },
+ "stay_if_ja": [
+  "哲学の道を朝の空いた時間に歩きたい"
+ ],
+ "stay_if_en": [
+  "Walking the Philosopher's Path early while it's quiet"
+ ],
+ "skip_if_ja": [
+  "鉄道の駅の近くに泊まりたい：最寄りは市バスで、京阪の出町柳駅からも距離があります"
+ ],
+ "skip_if_en": [
+  "You want a rail station nearby — buses serve the area, and Keihan Demachiyanagi is some distance"
+ ],
+ "highlights": [
+  {
+   "id": "ginkaku",
+   "name_ja": "銀閣寺（慈照寺）",
+   "name_en": "Ginkaku-ji (Jisho-ji)",
+   "type": "sight",
+   "desc_ja": "足利義政の山荘に始まる寺。観音殿（銀閣）と白砂の銀沙灘・向月台。2026年4月1日から拝観料が高校生以上1,000円に改定されました。",
+   "desc_en": "Begun as Ashikaga Yoshimasa's villa: the Kannon hall (Silver Pavilion) and the white-sand Ginshadan and Kogetsudai. The fee rose to ¥1,000 on 1 April 2026.",
+   "mins": 50,
+   "cost_ja": "高校生以上1,000円、小中学生500円",
+   "cost_en": "¥1,000; children ¥500",
+   "fee": 1000,
+   "when_ja": "3月15日〜11月30日8:30〜17:00、12月1日〜3月14日9:00〜16:30",
+   "when_en": "15 Mar–30 Nov 8:30–17:00; 1 Dec–14 Mar 9:00–16:30",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Ginkaku-ji",
+   "wikipedia_en": "Ginkaku-ji",
+   "lat": 35.027,
+   "lon": 135.7982
+  },
+  {
+   "id": "tetsugaku",
+   "name_ja": "哲学の道",
+   "name_en": "Philosopher's Path",
+   "type": "nature",
+   "desc_ja": "銀閣寺参道から熊野若王子神社まで約2km、疏水の分線沿いの小道。桜は約400本で、日本画家・橋本関雪が寄贈した「関雪桜」が始まりとされます。",
+   "desc_en": "A 2 km path along a canal branch from the Ginkaku-ji approach to Kumano Nyakuoji Shrine, with about 400 cherry trees descended from the 'Kansetsu cherries' donated by the painter Hashimoto Kansetsu.",
+   "mins": 60,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [
+    "stroller_ok"
+   ],
+   "commons_query": "Philosopher's Walk Kyoto",
+   "wikipedia_en": "Philosopher's Walk",
+   "lat": 35.022,
+   "lon": 135.795
+  },
+  {
+   "id": "honenin",
+   "name_ja": "法然院",
+   "name_en": "Honen-in",
+   "type": "culture",
+   "desc_ja": "茅葺きの山門の内に、季節で模様を変える白砂壇。境内は無料で、本堂などは春（4月1〜7日）と秋の特別公開のみ。",
+   "desc_en": "Inside its thatched gate, two sand mounds whose patterns change with the seasons; grounds free, halls open only in spring (1–7 April) and autumn.",
+   "mins": 30,
+   "cost_ja": "境内無料（伽藍内特別公開は一般800円）",
+   "cost_en": "Grounds free (special opening ¥800)",
+   "fee": 0,
+   "book": "no",
+   "tags": [],
+   "commons_query": "Honen-in",
+   "wikipedia_en": "Hōnen-in",
+   "lat": 35.0222,
+   "lon": 135.7983
+  },
+  {
+   "id": "hakusa",
+   "name_ja": "白沙村荘 橋本関雪記念館",
+   "name_en": "Hakusasonso (Hashimoto Kansetsu Garden & Museum)",
+   "type": "culture",
+   "desc_ja": "日本画家・橋本関雪が自ら造った住まいと庭園、美術館。庭園と美術館は共通の入館。",
+   "desc_en": "The home, garden and museum the painter Hashimoto Kansetsu built for himself; garden and museum share one ticket.",
+   "mins": 60,
+   "cost_ja": "一般1,300円（学生料金は掲載で異なります）、高校生以下無料",
+   "cost_en": "¥1,300 (student rates vary by listing); free under 18",
+   "fee": 1300,
+   "when_ja": "10:00〜17:00（入館16:30まで）、無休",
+   "when_en": "10:00–17:00 (last entry 16:30), open daily",
+   "book": "no",
+   "tags": [
+    "rainy_day"
+   ],
+   "commons_query": "Hakusasonso",
+   "wikipedia_en": "Hakusasonso",
+   "lat": 35.0262,
+   "lon": 135.795
+  },
+  {
+   "id": "shinnyodo",
+   "name_ja": "真如堂（真正極楽寺）",
+   "name_en": "Shinnyo-do",
+   "type": "nature",
+   "desc_ja": "吉田山の東の寺。本堂前から西へ下りる石畳が紅葉のトンネルになり、紅葉は11月下旬〜12月上旬と遅め。",
+   "desc_en": "East of Mt Yoshida; the stone path down from the main hall becomes a tunnel of maples, which peak late (late Nov–early Dec).",
+   "mins": 40,
+   "cost_ja": "境内無料、宝物・庭園500円（特別拝観は800円）",
+   "cost_en": "Grounds free; treasures and garden ¥500 (special opening ¥800)",
+   "fee": 500,
+   "when_ja": "9:00〜16:00（受付15:45まで）",
+   "when_en": "9:00–16:00 (last entry 15:45)",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Shinnyo-do",
+   "wikipedia_en": "Shinnyo-dō",
+   "lat": 35.0222,
+   "lon": 135.7887
+  }
+ ],
+ "half_day": [
+  0,
+  2,
+  1
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   2500
+  ],
+  "dinner": [
+   2000,
+   5000
+  ],
+  "drink": [
+   500,
+   900
+  ],
+  "cafe": [
+   600,
+   1100
+  ]
+ },
+ "local_take_ja": "銀閣寺から南へ哲学の道を下り、法然院を経て南禅寺方面へ抜ける順路が一般的です。桜の4月上旬と紅葉の11月は哲学の道が混雑し、朝の時間帯が比較的空いています。真如堂の紅葉は周辺より遅く、12月上旬まで見られます。",
+ "local_take_en": "The usual route runs south from Ginkaku-ji along the Philosopher's Path via Honen-in toward Nanzen-ji. The path is crowded in early April and November, and mornings are comparatively quiet. Shinnyo-do's maples peak later than the surroundings, into early December.",
+ "good_to_know_ja": [
+  "鉄道はなく、市バスの「銀閣寺道」「銀閣寺前」が起点。京都駅からは市バスで約30〜40分",
+  "銀閣寺の拝観料は2026年4月1日から1,000円（古い案内の500円ではありません）"
+ ],
+ "good_to_know_en": [
+  "No railway: Ginkakuji-michi and Ginkakuji-mae bus stops are the starting points, about 30–40 min by city bus from Kyoto Station",
+  "Ginkaku-ji has cost ¥1,000 since 1 April 2026 (not the ¥500 in older guides)"
+ ],
+ "sources": [
+  "https://matcha-jp.com/jp/26616",
+  "https://ja.kyoto.travel/flower/sakura/single.php?flower_id=1104",
+  "https://ja.kyoto.travel/tourism/single01.php?tourism_id=308",
+  "https://ja.kyoto.travel/event/single.php?event_id=4240",
+  "https://www.museum.or.jp/museum/5282",
+  "https://rurubu.jp/andmore/spot/80026228/koyo"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

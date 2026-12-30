@@ -1,0 +1,604 @@
+{
+ "town_ja": [
+  "白馬村は北アルプスの白馬岳・杓子岳・白馬鑓ヶ岳の麓の村で、八方尾根・岩岳・栂池などのスキー場が並びます。",
+  "長野駅東口から特急バスで白馬八方バスターミナルまで約1時間10分（冬3,500円）。松本からJR大糸線で白馬駅まで約1時間40分（1,230円）。白馬駅から八方へはバスで約5分。",
+  "食は白馬のそば粉のそばとHAKUBAガレット、八方の強アルカリの温泉。"
+ ],
+ "town_en": [
+  "Hakuba village sits beneath Shirouma-dake, Shakushi-dake and Yari-ga-take in the Northern Alps, with ski areas such as Happo-one, Iwatake and Tsugaike.",
+  "The express bus from Nagano Station's east exit runs to Hakuba Happo Bus Terminal (¥3,500 in winter). The JR Oito Line comes up from Matsumoto (¥1,230); Happo is 5 min by bus from the station.",
+  "Eat soba and 'Hakuba galette' from local buckwheat, and soak in Happo's strongly alkaline onsen."
+ ],
+ "sight_notes": {
+  "happoike": {
+   "tip_ja": "白馬駅からバスで約5分の八方、ゴンドラ乗り場まで徒歩約10分。八方池山荘から八方池まで歩いて約1時間。夏の繁忙期（8月中旬など）は6:30から運行。",
+   "tip_en": "Bus 5 min from Hakuba Station to Happo, then 10 min on foot to the gondola; about an hour's walk from Happo-ike Sanso to the pond. In peak summer (mid-August etc.) lifts start at 6:30.",
+   "miss_ja": "2026年の夏季は5月30日〜11月3日。山の上は夏でも寒いので上着と歩ける靴を。",
+   "miss_en": "The 2026 summer season ran 30 May–3 November. It's cold up top even in summer — bring a jacket and walking shoes.",
+   "src": [
+    "https://www.snownavi.com/topics/news_26052401",
+    "https://www.mapple.net/spot/20001389/",
+    "https://travel.yahoo.co.jp/kanko/spot-00017735/"
+   ]
+  },
+  "happoone": {
+   "tip_ja": "白馬八方バスターミナルから歩いて名木山・八方のゲレンデへ。白馬の全山共通券は1日11,100円。",
+   "tip_en": "Walk from Hakuba Happo Bus Terminal to the Nakiyama and Happo base areas; the all-Hakuba Valley pass is ¥11,100 a day.",
+   "miss_ja": "2026-27は1日券9,800円（12月19日〜3月22日）。シーズン初めと春は6,400円。初心者エリア券は4,900円。",
+   "miss_en": "2026–27: ¥9,800 a day (19 Dec–22 Mar), ¥6,400 early and late season; beginner-area pass ¥4,900.",
+   "src": [
+    "https://tabiris.com/archives/happo2027/",
+    "https://thestandardjapan.com/ja/travel/hakuba-valley-ski-guide",
+    "https://dmksnowboard.com/hakuba-lift-ticket-2026-2027/"
+   ]
+  },
+  "mimizuku": {
+   "tip_ja": "八方のバスターミナルから歩いてすぐ。滑った後に。",
+   "tip_en": "A short walk from the Happo bus terminal — perfect after skiing.",
+   "miss_ja": "臨時休業の日があります（2026年11月18〜20日など）。",
+   "miss_en": "Occasional closures (e.g. 18–20 Nov 2026).",
+   "src": [
+    "https://onsen.nifty.com/hakuba-onsen/onsen002240/",
+    "https://onsen-life.com/facility/hakuba-happo-onsen-owl-baths-"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "sobagami",
+   "band": "walk",
+   "name_ja": "そば神 白馬店",
+   "name_en": "Sobagami Hakuba",
+   "kind_label_ja": "地元で40年のそば",
+   "kind_label_en": "A local soba house of 40 years",
+   "lat": 36.6985,
+   "lon": 137.8595,
+   "min": 7,
+   "what_ja": "地元で40年以上続くそば店。",
+   "what_en": "A soba shop locals have loved for over 40 years.",
+   "do_ja": [
+    "ざるそば"
+   ],
+   "do_en": [
+    "Zaru soba"
+   ],
+   "route_ja": "JR白馬駅から徒歩約7分",
+   "route_en": "About 7 min on foot from JR Hakuba Station",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "Walkable",
+   "last_ja": "11:00〜15:00、木曜休み",
+   "last_en": "11:00–15:00; closed Thursdays",
+   "cost_ja": "そば 千円前後から",
+   "cost_en": "Soba from about ¥1,000",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "http://antenna-hakuba.com/en/introduce/soba/",
+    "https://www.nap-camp.com/mag/25052"
+   ]
+  },
+  {
+   "id": "galette",
+   "band": "30",
+   "name_ja": "HAKUBAガレット（白馬東急ホテルなど）",
+   "name_en": "Hakuba galette (Hakuba Tokyu Hotel etc.)",
+   "kind_label_ja": "白馬のそば粉のガレット",
+   "kind_label_en": "Buckwheat galettes",
+   "lat": 36.701,
+   "lon": 137.854,
+   "min": 10,
+   "what_ja": "白馬村のそば粉の生地に白馬豚や信州サーモンを合わせた新名物。",
+   "what_en": "The village's new speciality: local buckwheat crepes with Hakuba pork or Shinshu salmon.",
+   "do_ja": [
+    "ガレットのランチ（前日までに予約）"
+   ],
+   "do_en": [
+    "Galette lunch (book the day before)"
+   ],
+   "route_ja": "白馬駅・八方バスターミナルから車・バスで約5〜10分（和田野）",
+   "route_en": "About 5–10 min by car or bus from Hakuba Station or Happo (Wadano)",
+   "freq_ja": "バスか車で",
+   "freq_en": "By bus or car",
+   "last_ja": "白馬東急ホテルはランチ 11:30〜14:00",
+   "last_en": "Hakuba Tokyu Hotel lunch 11:30–14:00",
+   "cost_ja": "ガレットランチ 1,800円前後（店により異なる）",
+   "cost_en": "Galette lunch about ¥1,800 (varies)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "http://www.hakubagalette.jp/shop/tokyu/",
+    "https://www.hakubaescal.com/shokubutsuen/shop/haru/"
+   ]
+  },
+  {
+   "id": "iwatake",
+   "band": "30",
+   "name_ja": "白馬岩岳マウンテンリゾート",
+   "name_en": "Hakuba Iwatake Mountain Resort",
+   "kind_label_ja": "ゴンドラで山頂のテラス",
+   "kind_label_en": "Gondola to a summit terrace",
+   "lat": 36.717,
+   "lon": 137.87,
+   "min": 15,
+   "what_ja": "ゴンドラで上がる山頂から白馬三山を正面に見るスキー場。夏も営業。",
+   "what_en": "A ski area whose summit, reached by gondola, faces the Hakuba peaks; open in summer too.",
+   "do_ja": [
+    "山頂から白馬三山",
+    "冬のスキー"
+   ],
+   "do_en": [
+    "Hakuba peaks from the summit",
+    "Winter skiing"
+   ],
+   "route_ja": "長野駅東口から特急バスで「白馬岩岳マウンテンリゾート」（冬は直通、3,500円）、または白馬駅から車で約10分",
+   "route_en": "Express bus from Nagano east exit to Hakuba Iwatake Mountain Resort (¥3,500 in winter), or about 10 min by car from Hakuba Station",
+   "freq_ja": "バスは1日数本",
+   "freq_en": "A few buses a day",
+   "last_ja": "ゴンドラの営業時間は季節で変わります",
+   "last_en": "Gondola hours vary by season",
+   "cost_ja": "ゴンドラ・リフト券は公式で確認",
+   "cost_en": "Check gondola prices",
+   "season_ja": "冬のスキー、5〜11月",
+   "season_en": "Winter skiing; May–November",
+   "src": [
+    "https://www.snownavi.com/topics/news_26120501",
+    "https://dmksnowboard.com/hakuba-lift-ticket-2026-2027/"
+   ]
+  },
+  {
+   "id": "matsumoto",
+   "band": "90",
+   "area": "matsumoto",
+   "name_ja": "松本",
+   "name_en": "Matsumoto",
+   "kind_label_ja": "国宝の城",
+   "kind_label_en": "National Treasure castle",
+   "lat": 36.2308,
+   "lon": 137.9644,
+   "min": 100,
+   "what_ja": "黒い天守の松本城と中町通り。",
+   "what_en": "Matsumoto's black castle and Nakamachi-dori.",
+   "do_ja": [
+    "松本城"
+   ],
+   "do_en": [
+    "Matsumoto Castle"
+   ],
+   "route_ja": "JR大糸線で白馬から松本まで約1時間40分",
+   "route_en": "JR Oito Line from Hakuba Station, ¥1,230",
+   "freq_ja": "1時間に1本ほど（信濃大町で乗り換えのことも）",
+   "freq_en": "About hourly (sometimes change at Shinano-Omachi)",
+   "last_ja": "帰りの列車の時刻は要確認",
+   "last_en": "Check the train back",
+   "cost_ja": "JR 片道1,230円",
+   "cost_en": "JR ¥1,230",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 1230,
+   "src": [
+    "https://www.navitime.co.jp/transfer/searchlist?orvStationCode=00003876&dnvStationCode=00288208&defaultCondition=0",
+    "https://ekitan.com/transit/fare/sf-3726/st-3674"
+   ]
+  },
+  {
+   "id": "nagano",
+   "band": "90",
+   "area": "nagano",
+   "name_ja": "長野（善光寺）",
+   "name_en": "Nagano (Zenko-ji)",
+   "kind_label_ja": "善光寺の門前町",
+   "kind_label_en": "Temple town",
+   "lat": 36.6617,
+   "lon": 138.1876,
+   "min": 70,
+   "what_ja": "善光寺のお戒壇巡りと門前のそば。",
+   "what_en": "Zenko-ji's dark passage and soba by the gate.",
+   "do_ja": [
+    "善光寺"
+   ],
+   "do_en": [
+    "Zenko-ji"
+   ],
+   "route_ja": "白馬八方バスターミナルから特急バスで長野駅東口（約1時間10分）",
+   "route_en": "Express bus from Hakuba Happo Bus Terminal to the station's east exit",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "最終バスの時刻は要確認",
+   "last_en": "Check the last bus",
+   "cost_ja": "冬3,500円、春〜秋2,900円",
+   "cost_en": "¥3,500 winter, ¥2,900 spring–autumn",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.snownavi.com/topics/news_260410",
+    "https://www.snownavi.com/topics/news_26120501"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "soba",
+   "name_ja": "白馬のそば",
+   "name_en": "Hakuba soba",
+   "what_ja": "北アルプスの水と白馬のそば粉の信州そば。",
+   "what_en": "Shinshu soba from Hakuba buckwheat and Alps water.",
+   "order_ja": "ざるそば",
+   "order_en": "Zaru soba",
+   "where_ja": "そば神 白馬店、蕎麦処りき",
+   "where_en": "Sobagami; Soba-dokoro Riki",
+   "season_ja": "通年（新そばは秋）",
+   "season_en": "Year-round",
+   "src": [
+    "http://antenna-hakuba.com/en/introduce/soba/",
+    "http://antenna-hakuba.com/introduce/riki/"
+   ]
+  },
+  {
+   "id": "galette",
+   "name_ja": "HAKUBAガレット",
+   "name_en": "Hakuba galette",
+   "what_ja": "白馬のそば粉の生地に地元の食材を合わせた村の新名物。",
+   "what_en": "The village's buckwheat crepe with local ingredients.",
+   "order_ja": "ガレットのランチ",
+   "order_en": "Galette lunch",
+   "where_ja": "白馬東急ホテル、蕎麦&ガレット 緑の食卓（白馬五竜高山植物園内）",
+   "where_en": "Hakuba Tokyu Hotel; Midori no Shokutaku at Goryu Alpine Botanical Garden",
+   "season_ja": "通年（植物園は夏）",
+   "season_en": "Year-round (garden in summer)",
+   "src": [
+    "http://www.hakubagalette.jp/shop/tokyu/",
+    "https://www.hakubaescal.com/shokubutsuen/shop/haru/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "sobagami-shop",
+   "cat": "food",
+   "name_ja": "そば神 白馬店",
+   "name_en": "Sobagami Hakuba",
+   "why_ja": "地元で40年以上続くそば店。",
+   "why_en": "Over 40 years serving locals.",
+   "order_ja": "ざるそば",
+   "order_en": "Zaru soba",
+   "hours_ja": "11:00〜15:00",
+   "hours_en": "11:00–15:00",
+   "closed_ja": "木曜",
+   "station_ja": "JR白馬駅から徒歩約7分",
+   "station_en": "About 7 min from JR Hakuba",
+   "src": [
+    "http://antenna-hakuba.com/en/introduce/soba/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "riki",
+   "cat": "food",
+   "name_ja": "蕎麦処りき",
+   "name_en": "Soba-dokoro Riki",
+   "why_ja": "白馬産の食材にこだわるオリンピック道路沿いのそば店。",
+   "why_en": "Soba with Hakuba-grown ingredients on the Olympic Road.",
+   "order_ja": "手打ちそば",
+   "order_en": "Handmade soba",
+   "hours_ja": "店で確認",
+   "hours_en": "Check hours",
+   "station_ja": "オリンピック道路沿い（白馬八方の近く）",
+   "station_en": "On the Olympic Road near Happo",
+   "src": [
+    "http://antenna-hakuba.com/introduce/riki/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "tokyu-galette",
+   "cat": "cafe",
+   "name_ja": "白馬東急ホテル（HAKUBAガレット）",
+   "name_en": "Hakuba Tokyu Hotel (Hakuba galette)",
+   "why_ja": "老舗ホテルのランチのガレット。",
+   "why_en": "Galette lunch at the long-established hotel.",
+   "order_ja": "HAKUBAガレット（前日までに予約）",
+   "order_en": "Hakuba galette (book by the day before)",
+   "hours_ja": "ランチ 11:30〜14:00",
+   "hours_en": "Lunch 11:30–14:00",
+   "station_ja": "和田野（白馬駅から車で約5分）",
+   "station_en": "Wadano, about 5 min by car from Hakuba Station",
+   "src": [
+    "http://www.hakubagalette.jp/shop/tokyu/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  }
+ ],
+ "calendar": [
+  {
+   "id": "ski",
+   "months": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "name_ja": "スキーのハイシーズン",
+   "name_en": "Ski peak season",
+   "when_ja": "12月19日〜3月22日（2026-27）",
+   "when_en": "19 Dec–22 Mar (2026–27)",
+   "what_ja": "パウダーの季節。八方尾根の1日券9,800円。",
+   "what_en": "Powder season; Happo-one day pass ¥9,800.",
+   "src": [
+    "https://tabiris.com/archives/happo2027/",
+    "https://thestandardjapan.com/ja/travel/hakuba-valley-ski-guide"
+   ]
+  },
+  {
+   "id": "spring-ski",
+   "months": [
+    4,
+    5
+   ],
+   "name_ja": "春スキー",
+   "name_en": "Spring skiing",
+   "when_ja": "3月23日〜5月5日",
+   "when_en": "23 March–5 May",
+   "what_ja": "1日券が6,400円に下がる春の雪。",
+   "what_en": "Spring snow with day passes down to ¥6,400.",
+   "src": [
+    "https://tabiris.com/archives/happo2027/"
+   ]
+  },
+  {
+   "id": "happoike",
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "name_ja": "八方池の季節",
+   "name_en": "Happo Pond season",
+   "when_ja": "6月〜11月3日（7〜8月は高山植物）",
+   "when_en": "June–3 November (alpine flowers July–August)",
+   "what_ja": "アルペンラインの夏季営業。8月中旬は6:30から。",
+   "what_en": "Summer operation of the Alpenline; from 6:30 in mid-August.",
+   "src": [
+    "https://www.snownavi.com/topics/news_26052401",
+    "https://www.mapple.net/spot/20001389/"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "bus-season",
+   "text_ja": "長野〜白馬の特急バスは季節で運賃が違い、冬（2026年12月12日〜2027年3月26日）は3,500円、春〜秋は2,900円。",
+   "text_en": "Nagano–Hakuba express-bus fares change by season: ¥3,500 in winter (12 Dec 2026–26 Mar 2027), ¥2,900 otherwise.",
+   "src": [
+    "https://www.snownavi.com/topics/news_260410",
+    "https://www.snownavi.com/topics/news_26120501"
+   ]
+  },
+  {
+   "id": "lift-price",
+   "text_ja": "2026-27は白馬のリフト券が大きく値上がり（八方尾根1日9,800円、栂池も9,800円）。早割は10〜11月のオンライン限定。",
+   "text_en": "Hakuba lift passes jumped for 2026–27 (Happo-one and Tsugaike ¥9,800 a day); early-bird deals were online-only in Oct–Nov.",
+   "src": [
+    "https://tabiris.com/archives/happo2027/",
+    "https://dmksnowboard.com/hakuba-lift-ticket-2026-2027/"
+   ]
+  },
+  {
+   "id": "alpen-cold",
+   "text_ja": "八方池はアルペンラインで上がる山の上。夏でも風が冷たく、天気が急に変わります。11月3日で夏季営業は終わり。",
+   "text_en": "Happo Pond is high on the mountain — cold and windy even in summer, with sudden weather changes; the summer season ends 3 November.",
+   "src": [
+    "https://www.mapple.net/spot/20001389/"
+   ]
+  },
+  {
+   "id": "oito",
+   "text_ja": "松本〜白馬のJR大糸線は1時間に1本ほどで、信濃大町で乗り換えることがあります。",
+   "text_en": "JR Oito Line trains between Matsumoto and Hakuba run about hourly, sometimes with a change at Shinano-Omachi.",
+   "src": [
+    "https://www.navitime.co.jp/transfer/searchlist?orvStationCode=00003876&dnvStationCode=00288208&defaultCondition=0"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "summer",
+   "kind": "full",
+   "title_ja": "八方池の1日（6〜10月）",
+   "title_en": "Happo Pond day (June–October)",
+   "steps": [
+    {
+     "t": "7:30",
+     "x_ja": "白馬駅からバスで八方（約5分）、ゴンドラ乗り場へ",
+     "x_en": "Bus from Hakuba Station to Happo (5 min), walk to the gondola"
+    },
+    {
+     "t": "8:00",
+     "x_ja": "八方アルペンライン（往復3,500円）で八方池山荘",
+     "x_en": "Happo Alpenline (¥3,500 return) to Happo-ike Sanso"
+    },
+    {
+     "t": "9:00",
+     "x_ja": "歩いて約1時間で八方池、白馬三山",
+     "x_en": "About an hour's walk to Happo Pond and the Hakuba peaks"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "下りてそば神でそば（木曜休み）",
+     "x_en": "Down for soba at Sobagami (closed Thursdays)"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "みみずくの湯（800円）",
+     "x_en": "Mimizuku-no-yu (¥800)"
+    }
+   ],
+   "src": [
+    "https://www.snownavi.com/topics/news_26052401",
+    "https://www.mapple.net/spot/20001389/",
+    "http://antenna-hakuba.com/en/introduce/soba/",
+    "https://onsen.nifty.com/hakuba-onsen/onsen002240/"
+   ]
+  },
+  {
+   "id": "ski",
+   "kind": "kids",
+   "title_ja": "冬のスキー（子ども連れ）",
+   "title_en": "Winter ski day (with kids)",
+   "steps": [
+    {
+     "t": "8:30",
+     "x_ja": "八方の名木山ゲレンデで初心者エリア券（4,900円）",
+     "x_en": "Beginner-area pass (¥4,900) at Nakiyama, Happo"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "八方の店で昼",
+     "x_en": "Lunch in Happo"
+    },
+    {
+     "t": "15:30",
+     "x_ja": "みみずくの湯で温まる",
+     "x_en": "Warm up at Mimizuku-no-yu"
+    }
+   ],
+   "src": [
+    "https://tabiris.com/archives/happo2027/",
+    "https://onsen.nifty.com/hakuba-onsen/onsen002240/"
+   ]
+  },
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "長野から半日",
+   "title_en": "Half day from Nagano",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "長野駅東口から特急バスで白馬八方（約1時間10分）",
+     "x_en": "Express bus from Nagano Station's east exit to Hakuba Happo"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "冬はスキー、夏は八方アルペンライン",
+     "x_en": "Ski in winter, the Alpenline in summer"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "みみずくの湯、特急バスで長野へ",
+     "x_en": "Mimizuku-no-yu, then the bus back"
+    }
+   ],
+   "src": [
+    "https://www.snownavi.com/topics/news_26120501",
+    "https://www.snownavi.com/topics/news_26052401",
+    "https://onsen.nifty.com/hakuba-onsen/onsen002240/"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-happoike",
+   "name_ja": "八方池に映る白馬三山",
+   "name_en": "Hakuba peaks in Happo Pond",
+   "text_ja": "風のない朝、池に白馬三山が映ります。",
+   "text_en": "On still mornings the peaks reflect in the pond.",
+   "best_ja": "7〜8月の晴れた早朝",
+   "best_en": "Clear early mornings July–August",
+   "src": [
+    "https://www.mapple.net/spot/20001389/"
+   ]
+  },
+  {
+   "id": "v-iwatake",
+   "name_ja": "岩岳山頂から白馬三山",
+   "name_en": "Hakuba peaks from Iwatake",
+   "text_ja": "谷越しに正面の白馬三山。",
+   "text_en": "The Hakuba peaks head-on across the valley.",
+   "best_ja": "晴れた朝",
+   "best_en": "Clear mornings",
+   "src": [
+    "https://dmksnowboard.com/hakuba-lift-ticket-2026-2027/"
+   ]
+  },
+  {
+   "id": "v-mimizuku",
+   "name_ja": "みみずくの湯の露天",
+   "name_en": "Mimizuku-no-yu outdoor bath",
+   "text_ja": "露天から北アルプス。",
+   "text_en": "The Northern Alps from the open-air bath.",
+   "best_ja": "雪の日の夕方",
+   "best_en": "Snowy late afternoons",
+   "src": [
+    "https://nhk.shigeyuki.net/?p=40806"
+   ]
+  }
+ ],
+ "baths": [
+  {
+   "id": "b-mimizuku",
+   "name_ja": "白馬八方温泉 みみずくの湯",
+   "name_en": "Mimizuku-no-yu",
+   "text_ja": "pH11を超える強アルカリの湯。",
+   "text_en": "Strongly alkaline water above pH 11.",
+   "cost_ja": "大人800円",
+   "hours_ja": "10:00〜21:00（受付20:30まで）",
+   "closed_ja": "無休（臨時休業あり）",
+   "src": [
+    "https://onsen.nifty.com/hakuba-onsen/onsen002240/",
+    "https://onsen-life.com/facility/hakuba-happo-onsen-owl-baths-",
+    "https://nhk.shigeyuki.net/?p=40806"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-mimi",
+   "text_ja": "バスの前にみみずくの湯（八方バスターミナルのそば）。",
+   "text_en": "Mimizuku-no-yu near the Happo bus terminal before your bus.",
+   "src": [
+    "https://onsen.nifty.com/hakuba-onsen/onsen002240/"
+   ]
+  },
+  {
+   "id": "mh-soba",
+   "text_ja": "白馬駅から歩いて7分のそば神でそば。",
+   "text_en": "Soba at Sobagami, 7 min from Hakuba Station.",
+   "src": [
+    "http://antenna-hakuba.com/en/introduce/soba/"
+   ]
+  },
+  {
+   "id": "mh-galette",
+   "text_ja": "前日に予約して白馬東急ホテルでHAKUBAガレット。",
+   "text_en": "Book a Hakuba galette lunch at the Tokyu the day before.",
+   "src": [
+    "http://www.hakubagalette.jp/shop/tokyu/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-happoike",
+   "text_ja": "八方池山荘から八方池までは石の多い登山道で約1時間。登山靴か歩きやすい靴で。",
+   "text_en": "From Happo-ike Sanso it's about an hour on a rocky trail — wear hiking or sturdy shoes.",
+   "src": [
+    "https://www.mapple.net/spot/20001389/"
+   ]
+  },
+  {
+   "id": "acc-bus",
+   "text_ja": "白馬駅から八方まではアルピコ交通のバスで約5分、ゴンドラ乗り場まで徒歩約10分。",
+   "text_en": "Alpico bus from Hakuba Station to Happo is about 5 min, then 10 min on foot to the gondola.",
+   "src": [
+    "https://travel.yahoo.co.jp/kanko/spot-00017735/"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

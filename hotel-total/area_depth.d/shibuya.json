@@ -1,0 +1,1091 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "スクランブル交差点のある渋谷駅は、JR・東京メトロ・東急・京王の9路線が集まる谷底の駅。坂を北へ上ると原宿・表参道、南西に代官山・中目黒が続きます。",
+  "夜はハチ公口の線路沿いののんべい横丁と道玄坂の老舗、昼は代々木公園と明治神宮の森が地元の息抜きです。",
+  "東急田園都市線・世田谷線、京王井の頭線で、三軒茶屋・豪徳寺・下北沢・吉祥寺といった住宅地の街へ乗り換え1回以内で出られます。"
+ ],
+ "town_en": [
+  "Shibuya Station, home of the Scramble Crossing, sits in a valley where JR, Tokyo Metro, Tokyu and Keio lines meet. Uphill to the north lie Harajuku and Omotesando; to the southwest, Daikanyama and Nakameguro.",
+  "Evenings mean the tiny bars of Nonbei Yokocho beside the tracks and the old restaurants of Dogenzaka; by day, locals unwind in Yoyogi Park and the Meiji Jingu forest.",
+  "The Tokyu Den-en-toshi and Setagaya lines and the Keio Inokashira Line reach residential neighbourhoods like Sangenjaya, Gotokuji, Shimokitazawa and Kichijoji with at most one change."
+ ],
+ "sight_notes": {
+  "scramble": {
+   "tip_ja": "渋谷駅の周りでは、18時から翌朝5時まで、路上や公園など公共の場所での飲酒が通年で禁止されています（2024年10月から）。ごみのポイ捨てには2026年6月から過料2,000円。",
+   "tip_en": "Around Shibuya Station, drinking in streets, parks and other public places is banned year-round from 18:00 to 5:00 (since October 2024), and littering has carried a ¥2,000 fine since June 2026.",
+   "miss_ja": "ハロウィーンの夜は区が来訪の自粛を呼びかけ、警戒態勢になります。",
+   "miss_en": "On Halloween night the city asks people not to come and police the area heavily.",
+   "src": [
+    "https://www.ben54.jp/news/1267",
+    "https://sp.m.jiji.com/english/show/36409"
+   ]
+  },
+  "shibuyasky": {
+   "tip_ja": "11〜12月の夕日なら、日没の約1時間前（15:20か15:40）の枠を取ります。日没前後の枠は早く売り切れ、Webで売り切れると窓口でも買えません。",
+   "tip_en": "For a November–December sunset, book the slot about an hour before sundown (15:20 or 15:40). Sunset slots sell out fast, and when online tickets are gone the counter has none either.",
+   "miss_ja": "屋上のSKY STAGEは悪天候で予告なく閉まることがあります。46階の屋内回廊SKY GALLERYは雨でも入れます。屋上へは荷物や帽子を持って出られず、入場前にロッカーに預けます。",
+   "miss_en": "The open-air SKY STAGE roof can close without notice in bad weather, but the indoor 46th-floor SKY GALLERY stays open. Bags and hats can't go up to the roof — they go in lockers first.",
+   "src": [
+    "https://www.trvlogue.com/ja/shibuya-sky-tickets-booking",
+    "https://www.gotokyo.org/en/spot/1749/index.html",
+    "https://rurubu.jp/andmore/article/9157"
+   ]
+  },
+  "nonbei": {
+   "tip_ja": "線路沿いの約100mに、5〜10人しか入れない店が約40軒並ぶ長屋の飲み屋街。戦後の闇市から生まれ、2021年の時点で71年続いています。",
+   "tip_en": "About 40 bars, each seating five to ten, line a 100 m row of tenements beside the tracks — born from the post-war black market and still going after more than 70 years.",
+   "miss_ja": "店が狭いので、2〜3人で行き、混んでいたら次の店へ。",
+   "miss_en": "The bars are tiny: go in twos or threes and move on if one is full.",
+   "src": [
+    "https://www.businessinsider.jp/post-217134",
+    "https://www.gltjp.com/ja/directory/item/10870/",
+    "https://www.timeout.jp/tokyo/ja/things-to-do/one-question-interview-covid-19-shibuya-nombei-yokocho"
+   ]
+  },
+  "meijijingu": {
+   "tip_ja": "開門・閉門は日の出・日没に合わせて月ごとに変わり、12月は16時台に閉まります。朝の早い時間の参道がいちばん静かです。",
+   "tip_en": "Gate times follow sunrise and sunset and change monthly — in December the gates close in the 4 o'clock hour. The approach is quietest early in the morning.",
+   "miss_ja": "御苑（別料金）は6月の菖蒲がいちばん知られ、3月中旬のヤマブキ、4月のツツジ、6〜9月の蓮もあります。",
+   "miss_en": "The Inner Garden (separate fee) is best known for June irises, with kerria from mid-March, azaleas in April and lotus June–September.",
+   "src": [
+    "https://watabi.org/articles/meiji-jingu-guide",
+    "https://www.gotokyo.org/jp/spot/76/index.html"
+   ]
+  },
+  "omotesando": {
+   "tip_ja": "表参道の突き当たりを右へ進むと根津美術館。毎年4〜5月のカキツバタの季節に国宝「燕子花図屏風」を出します（オンライン日時指定、一般1,800円、月曜休館）。",
+   "tip_en": "Turn right at the end of Omotesando for the Nezu Museum, which shows its National Treasure 'Irises' screens each April–May when the garden's irises bloom (timed online tickets, ¥1,800, closed Mondays).",
+   "miss_ja": "大通りから一本裏の神宮前6丁目には、1981年創業の豆大福の「瑞穂」があります。昼ごろには売り切れることが多いです。",
+   "miss_en": "One street back from the boulevard, in Jingumae 6-chome, Mizuho has sold mame-daifuku since 1981 — often sold out by midday.",
+   "src": [
+    "https://www.museum.or.jp/event/123362",
+    "https://aumo.jp/articles/50818",
+    "https://retty.me/restaurant/100000010408/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "yoyogi",
+   "band": "walk",
+   "name_ja": "代々木公園",
+   "name_en": "Yoyogi Park",
+   "kind_label_ja": "大きな公園",
+   "kind_label_en": "Big city park",
+   "lat": 35.6717,
+   "lon": 139.6949,
+   "min": 15,
+   "what_ja": "約54haの都立公園。原宿門の右のイチョウ並木は例年11月下旬〜12月上旬、ケヤキ→イチョウ→モミジの順に1か月以上色づきます。",
+   "what_en": "A 54-hectare metropolitan park. The ginkgo avenue right of the Harajuku Gate turns gold from late November to early December, part of a month-long sequence from zelkova to ginkgo to maple.",
+   "do_ja": [
+    "原宿門から入ってイチョウ並木",
+    "芝生で休む",
+    "12月はケヤキ並木の「青の洞窟」"
+   ],
+   "do_en": [
+    "Enter by the Harajuku Gate for the ginkgo avenue",
+    "Rest on the lawns",
+    "December's 'Ao no Dokutsu' blue illuminations on the zelkova avenue"
+   ],
+   "route_ja": "JR山手線の原宿駅から徒歩3分（渋谷駅からは公園通りを歩いて約15分）",
+   "route_en": "3 min walk from JR Harajuku Station on the Yamanote Line (about 15 min on foot from Shibuya via Koen-dori)",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "公園はいつでも入れます",
+   "last_en": "Open at all times",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "秋の黄葉（11月下旬〜12月上旬）",
+   "season_en": "Autumn gold (late Nov–early Dec)",
+   "src": [
+    "https://koyo.walkerplus.com/detail/ar0313e12590/",
+    "https://rurubu.jp/andmore/spot/80011792/koyo"
+   ],
+   "yen": 0
+  },
+  {
+   "id": "daikanyama",
+   "band": "walk",
+   "name_ja": "代官山と旧朝倉家住宅",
+   "name_en": "Daikanyama and the Former Asakura House",
+   "kind_label_ja": "大正の邸宅と坂の街",
+   "kind_label_en": "Taisho villa & boutiques",
+   "lat": 35.6497,
+   "lon": 139.7008,
+   "min": 3,
+   "what_ja": "渋谷から東横線で1駅の、小さな店の多い坂の街。駅近くの旧朝倉家住宅は1919年の木造2階建ての邸宅で、国の重要文化財。斜面を生かした回遊式庭園があります。",
+   "what_en": "One stop from Shibuya on the Toyoko Line, a hillside quarter of small shops. Near the station, the Former Asakura House is a 1919 two-storey wooden villa and Important Cultural Property, with a stroll garden on the slope.",
+   "do_ja": [
+    "旧朝倉家住宅と庭園",
+    "中目黒まで歩く"
+   ],
+   "do_en": [
+    "The Asakura House and garden",
+    "Walk on down to Nakameguro"
+   ],
+   "route_ja": "東急東横線で代官山駅まで1駅（渋谷・中目黒からも歩けます）",
+   "route_en": "Tokyu Toyoko Line one stop to Daikanyama (also walkable from Shibuya or Nakameguro)",
+   "freq_ja": "数分ごと",
+   "freq_en": "Every few minutes",
+   "last_ja": "邸宅の時間と料金は渋谷区の案内で確かめます",
+   "last_en": "Check the house's hours and fee with Shibuya City",
+   "cost_ja": "東急の1駅分の運賃",
+   "cost_en": "One-stop Tokyu fare",
+   "season_ja": "秋の庭のモミジ",
+   "season_en": "Autumn maples in the garden",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14056/",
+    "https://www.tokyu.co.jp/area/daikan-yama/article/arti-01JTQAS625JZ767Z06SJCEYTQN/"
+   ]
+  },
+  {
+   "id": "nezu",
+   "band": "30",
+   "name_ja": "根津美術館",
+   "name_en": "Nezu Museum",
+   "kind_label_ja": "美術館と庭園",
+   "kind_label_en": "Museum & garden",
+   "lat": 35.6623,
+   "lon": 139.7173,
+   "min": 10,
+   "what_ja": "表参道の先の美術館で、斜面の日本庭園があります。毎年4〜5月、庭のカキツバタの季節に国宝「燕子花図屏風」を出します（2026年は4月11日〜5月10日）。",
+   "what_en": "A museum beyond Omotesando with a sloping Japanese garden. Each April–May, when its irises bloom, it shows the National Treasure 'Irises' screens by Ogata Korin (11 April–10 May in 2026).",
+   "do_ja": [
+    "国宝の燕子花図屏風（4〜5月）",
+    "庭園を一回り"
+   ],
+   "do_en": [
+    "Korin's 'Irises' screens (Apr–May)",
+    "Loop the garden"
+   ],
+   "route_ja": "東京メトロ銀座線・半蔵門線で渋谷から表参道駅へ、徒歩約8分",
+   "route_en": "Tokyo Metro Ginza or Hanzomon Line one stop to Omotesando, then about 8 min on foot",
+   "freq_ja": "数分ごと",
+   "freq_en": "Every few minutes",
+   "last_ja": "10:00〜17:00（入館は30分前まで）、月曜休館。オンラインの日時指定",
+   "last_en": "10:00–17:00 (enter 30 min before close); closed Mondays; timed online tickets",
+   "cost_ja": "一般1,800円（特別展）、学生800円、高校生以下無料",
+   "cost_en": "¥1,800 for special exhibitions, students ¥800, high-school age and under free",
+   "season_ja": "4〜5月",
+   "season_en": "April–May",
+   "src": [
+    "https://www.museum.or.jp/event/123362",
+    "https://www.museum.or.jp/museum/2542"
+   ],
+   "yen": 1800
+  },
+  {
+   "id": "nakameguro",
+   "band": "30",
+   "name_ja": "中目黒・目黒川の桜",
+   "name_en": "Nakameguro and the Meguro River cherry trees",
+   "kind_label_ja": "川沿いの桜",
+   "kind_label_en": "Riverside cherry blossoms",
+   "lat": 35.644,
+   "lon": 139.6988,
+   "min": 4,
+   "what_ja": "目黒川沿いに約800本のソメイヨシノが並び、桜の時季は夜にライトアップされます。",
+   "what_en": "About 800 Somei-Yoshino cherry trees line the Meguro River, lit up at night in blossom season.",
+   "do_ja": [
+    "川沿いを池尻大橋の方へ歩く",
+    "桜の時季は夜桜"
+   ],
+   "do_en": [
+    "Walk the river upstream toward Ikejiri-Ohashi",
+    "Night blossoms in season"
+   ],
+   "route_ja": "東急東横線で中目黒駅まで2駅",
+   "route_en": "Tokyu Toyoko Line two stops to Nakameguro",
+   "freq_ja": "数分ごと",
+   "freq_en": "Every few minutes",
+   "last_ja": "桜の時季の週末の夜は川沿いが大変混みます。帰りは中目黒駅か池尻大橋駅へ",
+   "last_en": "Blossom-season weekend evenings are very crowded; head back from Nakameguro or Ikejiri-Ohashi",
+   "cost_ja": "東急の運賃のみ",
+   "cost_en": "Tokyu fare only",
+   "season_ja": "3月下旬〜4月上旬",
+   "season_en": "Late March–early April",
+   "src": [
+    "https://www.tokyu.co.jp/area/naka-meguro/article/arti-01JTQ9BHSHR4578V4EN40VKFCH/"
+   ],
+   "area": "nakameguro"
+  },
+  {
+   "id": "sangenjaya",
+   "band": "30",
+   "name_ja": "三軒茶屋",
+   "name_en": "Sangenjaya",
+   "kind_label_ja": "飲み屋街と展望ロビー",
+   "kind_label_en": "Bar district & free view",
+   "lat": 35.6437,
+   "lon": 139.6703,
+   "min": 4,
+   "what_ja": "国道246号と世田谷通りにはさまれた「三角地帯」に、赤提灯の居酒屋とバーが密集。駅直結のキャロットタワー26階には無料の展望ロビーがあります。",
+   "what_en": "The 'Sankaku Chitai' triangle between Route 246 and Setagaya-dori is a warren of lantern-lit izakaya and bars, and the Carrot Tower above the station has a free 26th-floor viewing lobby.",
+   "do_ja": [
+    "キャロットタワー26階の展望ロビー（第2水曜休み）",
+    "夜は三角地帯ではしご酒",
+    "世田谷線に乗り換えて豪徳寺へ"
+   ],
+   "do_en": [
+    "The free 26th-floor lobby in Carrot Tower (closed 2nd Wednesdays)",
+    "Bar-hop the triangle at night",
+    "Change to the Setagaya Line for Gotokuji"
+   ],
+   "route_ja": "東急田園都市線で渋谷から約4分（急行は1駅）",
+   "route_en": "Tokyu Den-en-toshi Line from Shibuya, about 4 min (one stop by express)",
+   "freq_ja": "数分ごと",
+   "freq_en": "Every few minutes",
+   "last_ja": "展望ロビーは第2水曜が休み",
+   "last_en": "The viewing lobby closes on the second Wednesday",
+   "cost_ja": "東急の運賃のみ、展望ロビー無料",
+   "cost_en": "Tokyu fare only; lobby free",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.tokyu.co.jp/area/sangen-jaya/article/arti-01K1YX9GY9GA2E3GFW1VF6T5Y7/",
+    "https://matcha-jp.com/jp/23684",
+    "https://www.knt.co.jp/meito/sp/sangenjaya/"
+   ]
+  },
+  {
+   "id": "gotokuji",
+   "band": "30",
+   "name_ja": "豪徳寺と世田谷線",
+   "name_en": "Gotokuji Temple and the Setagaya Line",
+   "kind_label_ja": "招き猫の寺と路面電車",
+   "kind_label_en": "Beckoning-cat temple & tram",
+   "lat": 35.6484,
+   "lon": 139.6474,
+   "min": 25,
+   "what_ja": "三軒茶屋から2両の路面電車・東急世田谷線に乗り、宮の坂駅で降りると、招き猫の寺・豪徳寺。沿線は松陰神社前などの商店街が続きます。",
+   "what_en": "From Sangenjaya, the two-car Tokyu Setagaya Line tram runs to Miyanosaka for Gotokuji, the temple of beckoning cats; shopping streets like Shoin-jinja-mae line the route.",
+   "do_ja": [
+    "豪徳寺で招き猫を見る",
+    "松陰神社前の商店街",
+    "世田谷線散策きっぷで乗り降り"
+   ],
+   "do_en": [
+    "See the beckoning cats at Gotokuji",
+    "Shopping street at Shoin-jinja-mae",
+    "Hop on and off with the Setagaya Line day ticket"
+   ],
+   "route_ja": "東急田園都市線で三軒茶屋へ、東急世田谷線に乗り換えて宮の坂駅、徒歩すぐ",
+   "route_en": "Tokyu Den-en-toshi Line to Sangenjaya, then the Tokyu Setagaya Line to Miyanosaka",
+   "freq_ja": "世田谷線は数分ごと",
+   "freq_en": "Setagaya Line trams every few minutes",
+   "last_ja": "世田谷線は均一運賃。3回以上乗るなら1日券（世田谷線散策きっぷ）が得",
+   "last_en": "Flat fare on the Setagaya Line; the day ticket pays off from three rides",
+   "cost_ja": "世田谷線は1回150円・1日券330円（記事の掲載。改定に注意）",
+   "cost_en": "Setagaya Line ¥150 a ride, day ticket ¥330 (as reported; check for revisions)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.bring-you.info/?p=63165",
+    "https://rurubu.jp/andmore/article/7121",
+    "https://www.tokyu.co.jp/area/miyanosaka/article/arti-01K5EBJFHFJGS29HMHH48Z9N18/"
+   ]
+  },
+  {
+   "id": "shimokita",
+   "band": "30",
+   "name_ja": "下北沢",
+   "name_en": "Shimokitazawa",
+   "kind_label_ja": "古着と小劇場",
+   "kind_label_en": "Vintage & theatres",
+   "lat": 35.6616,
+   "lon": 139.668,
+   "min": 5,
+   "what_ja": "駅から歩ける範囲に古着屋が50軒以上あり、本多劇場・ザ・スズナリなどの小劇場が集まります。",
+   "what_en": "More than 50 vintage shops within walking distance of the station, plus small theatres like the Honda Gekijo and The Suzunari.",
+   "do_ja": [
+    "古着屋めぐり",
+    "夜は小劇場の芝居"
+   ],
+   "do_en": [
+    "Vintage shopping",
+    "An evening play"
+   ],
+   "route_ja": "京王井の頭線で渋谷から下北沢駅へ（急行で1駅）",
+   "route_en": "Keio Inokashira Line from Shibuya to Shimokitazawa (one stop by express)",
+   "freq_ja": "数分ごと",
+   "freq_en": "Every few minutes",
+   "last_ja": "店は昼すぎに開くところが多いです",
+   "last_en": "Many shops open around noon",
+   "cost_ja": "京王の運賃のみ",
+   "cost_en": "Keio fare only",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gotokyo.org/jp/destinations/western-tokyo/shimokitazawa/index.html",
+    "https://www.knt.co.jp/meito/sp/shimokitazawa/"
+   ],
+   "area": "shimokitazawa"
+  },
+  {
+   "id": "mingeikan",
+   "band": "30",
+   "name_ja": "日本民藝館",
+   "name_en": "Japan Folk Crafts Museum",
+   "kind_label_ja": "民藝の美術館",
+   "kind_label_en": "Folk-craft museum",
+   "lat": 35.6626,
+   "lon": 139.6791,
+   "min": 10,
+   "what_ja": "柳宗悦が1936年に創設した、民藝運動の美術館。陶磁器・染織・木漆工など約17,000点を収蔵します。",
+   "what_en": "Founded in 1936 by Yanagi Soetsu, father of the mingei folk-craft movement; around 17,000 ceramics, textiles, lacquer and woodwork pieces.",
+   "do_ja": [
+    "本館の展示",
+    "向かいの旧柳宗悦邸（公開日のみ）"
+   ],
+   "do_en": [
+    "The main-building galleries",
+    "Yanagi's former house opposite (on open days)"
+   ],
+   "route_ja": "京王井の頭線で駒場東大前駅、西口から徒歩約7分",
+   "route_en": "Keio Inokashira Line to Komaba-todaimae, about 7 min from the west exit",
+   "freq_ja": "数分ごと",
+   "freq_en": "Every few minutes",
+   "last_ja": "10:00〜17:00（入館16:30まで）。月曜（祝日なら翌日）・展示替えの期間は休館",
+   "last_en": "10:00–17:00 (last entry 16:30); closed Mondays (Tuesday after a holiday) and between exhibitions",
+   "cost_ja": "一般1,200円（掲載で1,100円も）",
+   "cost_en": "Adults ¥1,200 (some listings say ¥1,100)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.museum.or.jp/museum/2539",
+    "https://rurubu.jp/andmore/spot/80011635",
+    "https://www.tokyoartbeat.com/venues/-/FA1A270B"
+   ],
+   "yen": 1200
+  },
+  {
+   "id": "todoroki",
+   "band": "30",
+   "name_ja": "等々力渓谷",
+   "name_en": "Todoroki Valley",
+   "kind_label_ja": "23区で唯一の渓谷",
+   "kind_label_en": "Ravine walk",
+   "lat": 35.6074,
+   "lon": 139.6481,
+   "min": 25,
+   "what_ja": "谷沢川に沿って約1km続く、東京23区で唯一の渓谷。赤い「ゴルフ橋」から入り、横穴古墳・日本庭園・等々力不動尊を通ります。",
+   "what_en": "The only ravine in Tokyo's 23 wards: a 1 km path along the Yazawa River from the red Golf Bridge, past ancient tunnel tombs, a Japanese garden and Todoroki Fudo temple.",
+   "do_ja": [
+    "ゴルフ橋から不動尊まで川沿いを歩く",
+    "夏も涼しい"
+   ],
+   "do_en": [
+    "Walk the river path from Golf Bridge to the temple",
+    "Cool even in summer"
+   ],
+   "route_ja": "東急東横線で自由が丘へ、東急大井町線に乗り換えて等々力駅、徒歩3〜6分",
+   "route_en": "Tokyu Toyoko Line to Jiyugaoka, change to the Tokyu Oimachi Line for Todoroki, then 3–6 min on foot",
+   "freq_ja": "どちらも数分ごと",
+   "freq_en": "Both every few minutes",
+   "last_ja": "園路は狭く混むので譲り合って。2026年3月に剪定工事が終わり通れます",
+   "last_en": "Paths are narrow; the March 2026 tree-safety works are finished and the riverside path is open",
+   "cost_ja": "無料（東急の運賃のみ）",
+   "cost_en": "Free (Tokyu fares only)",
+   "season_ja": "新緑と紅葉",
+   "season_en": "Spring greenery and autumn colour",
+   "src": [
+    "https://www.city.setagaya.lg.jp/02075/9082.html",
+    "https://www.tokyu.co.jp/area/todoroki/article/arti-01JV1TBVVPWS0PQT6SSXW3H45C/"
+   ],
+   "yen": 0
+  },
+  {
+   "id": "kichijoji",
+   "band": "30",
+   "name_ja": "吉祥寺と井の頭恩賜公園",
+   "name_en": "Kichijoji and Inokashira Park",
+   "kind_label_ja": "池の公園",
+   "kind_label_en": "Pond park",
+   "lat": 35.6997,
+   "lon": 139.573,
+   "min": 18,
+   "what_ja": "京王井の頭線の終点。池でボートに乗れる井の頭恩賜公園と、駅の北の商店街の街です。",
+   "what_en": "The end of the Keio Inokashira Line: Inokashira Park with boats on the pond, and shopping streets north of the station.",
+   "do_ja": [
+    "池でボート",
+    "井の頭自然文化園（月曜休園）"
+   ],
+   "do_en": [
+    "Boats on the pond",
+    "Inokashira Park Zoo (closed Mondays)"
+   ],
+   "route_ja": "京王井の頭線の急行で渋谷から吉祥寺まで約18〜20分（230円）。公園は井の頭公園駅から徒歩1分",
+   "route_en": "Keio Inokashira Line express from Shibuya to Kichijoji, about 18–20 min (¥230); the park is 1 min from Inokashira-koen Station",
+   "freq_ja": "急行は時刻表で。各駅停車は約27〜29分",
+   "freq_en": "Check expresses on the timetable; locals take 27–29 min",
+   "last_ja": "公園はいつでも入れます",
+   "last_en": "The park never closes",
+   "cost_ja": "片道230円",
+   "cost_en": "¥230 one way",
+   "season_ja": "春の桜",
+   "season_en": "Spring blossoms",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-1978/st-2832",
+    "https://www.gotokyo.org/jp/spot/351/index.html"
+   ],
+   "area": "kichijoji",
+   "yen": 460
+  },
+  {
+   "id": "minatomirai",
+   "band": "90",
+   "name_ja": "横浜みなとみらい・中華街",
+   "name_en": "Yokohama Minatomirai and Chinatown",
+   "kind_label_ja": "港町",
+   "kind_label_en": "Port city",
+   "lat": 35.4578,
+   "lon": 139.6322,
+   "min": 35,
+   "what_ja": "東急東横線がみなとみらい線に乗り入れ、渋谷から乗り換えなしで港の街へ。終点の元町・中華街まで特急で30分前後です。",
+   "what_en": "The Tokyu Toyoko Line runs through onto the Minatomirai Line, so Yokohama's harbour districts are a no-change ride from Shibuya; limited expresses reach Motomachi-Chukagai in around half an hour.",
+   "do_ja": [
+    "山下公園と港",
+    "中華街で昼"
+   ],
+   "do_en": [
+    "Yamashita Park and the waterfront",
+    "Lunch in Chinatown"
+   ],
+   "route_ja": "東急東横線の特急（みなとみらい線直通）で、みなとみらい駅・元町・中華街駅へ",
+   "route_en": "Tokyu Toyoko Line limited express running through onto the Minatomirai Line to Minatomirai or Motomachi-Chukagai",
+   "freq_ja": "特急・急行が数本ずつ（時刻表で確かめます）",
+   "freq_en": "Several expresses an hour (check the timetable)",
+   "last_ja": "夜まで電車があります",
+   "last_en": "Trains run late",
+   "cost_ja": "東急の各駅から横浜駅の往復とみなとみらい線1日乗車券の「東急線みなとみらいチケット」が渋谷から920円",
+   "cost_en": "The 'Tokyu Line Minatomirai Ticket' (return to Yokohama + Minatomirai Line day pass) costs ¥920 from Shibuya",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.welcome.city.yokohama.jp/access/index.php",
+    "https://www.tokyu.co.jp/area/minatomirai-sen/",
+    "https://matcha-jp.com/jp/1950"
+   ],
+   "area": "minatomirai",
+   "yen": 920
+  },
+  {
+   "id": "kamakura",
+   "band": "day",
+   "name_ja": "鎌倉",
+   "name_en": "Kamakura",
+   "kind_label_ja": "古都と海",
+   "kind_label_en": "Old capital by the sea",
+   "lat": 35.319,
+   "lon": 139.5505,
+   "min": 52,
+   "what_ja": "JR湘南新宿ラインで乗り換えなしで行ける古都。鶴岡八幡宮と大仏、江ノ電の海沿いへ。",
+   "what_en": "The old samurai capital, reached without changing on the JR Shonan-Shinjuku Line: Tsurugaoka Hachimangu, the Great Buddha and the seaside Enoden tram.",
+   "do_ja": [
+    "鶴岡八幡宮",
+    "江ノ電で長谷の大仏へ"
+   ],
+   "do_en": [
+    "Tsurugaoka Hachimangu",
+    "Enoden tram to the Great Buddha at Hase"
+   ],
+   "route_ja": "JR湘南新宿ラインで約52分（逗子・横須賀・久里浜行きなら乗り換えなし）",
+   "route_en": "JR Shonan-Shinjuku Line, about 52 min (trains for Zushi, Yokosuka or Kurihama need no change)",
+   "freq_ja": "1時間に数本（時刻表で確かめます）",
+   "freq_en": "Several an hour (check the timetable)",
+   "last_ja": "行き先表示を確かめて乗ります",
+   "last_en": "Check the destination board before boarding",
+   "cost_ja": "片道約920円",
+   "cost_en": "About ¥920 one way",
+   "season_ja": "紫陽花の6月は大変な混雑",
+   "season_en": "Very crowded in hydrangea season (June)",
+   "src": [
+    "https://matcha-jp.com/jp/1938"
+   ],
+   "area": "kamakura",
+   "yen": 1840
+  }
+ ],
+ "food": [
+  {
+   "id": "kiraku",
+   "name_ja": "揚げネギの醤油ラーメン",
+   "name_en": "Soy ramen with fried shallots",
+   "what_ja": "道玄坂の喜楽（1952年創業）は、台湾出身の初代が日本人向けに考えた、揚げネギを浮かべた醤油スープに平打ち麺。",
+   "what_en": "At Kiraku on Dogenzaka (since 1952), the Taiwanese-born founder created a soy broth topped with fried shallots, served over flat noodles.",
+   "order_ja": "「もやしワンタン麺」",
+   "order_en": "Moyashi wantan-men (bean sprouts and wontons)",
+   "where_ja": "喜楽（道玄坂2丁目）",
+   "where_en": "Kiraku, Dogenzaka 2-chome",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/restaurant/shibuyaramen",
+    "https://www.tv-tokyo.co.jp/adomachi/backnumber/20210213/141453.html"
+   ]
+  },
+  {
+   "id": "choshi",
+   "name_ja": "台湾の腸詰",
+   "name_en": "Taiwanese sausage",
+   "what_ja": "道玄坂の路地の麗郷（1955年創業）が創業以来出してきた名物の腸詰。しじみ炒めも知られます。",
+   "what_en": "The house sausage served since 1955 at Reikyo in a Dogenzaka side street; its stir-fried clams are also well known.",
+   "order_ja": "「腸詰」と「しじみ」",
+   "order_en": "Chōzume (sausage) and shijimi clams",
+   "where_ja": "麗郷（道玄坂2丁目）",
+   "where_en": "Reikyo, Dogenzaka 2-chome",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://san-tatsu.jp/articles/414608/",
+    "https://news.livedoor.com/article/detail/29951026/"
+   ]
+  },
+  {
+   "id": "mamedaifuku",
+   "name_ja": "豆大福",
+   "name_en": "Mame-daifuku",
+   "what_ja": "赤えんどう豆の入った餅であんを包む和菓子。原宿の瑞穂（1981年創業）は「東京三大豆大福」の一つに数えられます。",
+   "what_en": "Rice cake studded with red peas around sweet bean paste; Mizuho in Harajuku (since 1981) is counted among Tokyo's three great mame-daifuku makers.",
+   "order_ja": "豆大福（当日中に）",
+   "order_en": "Mame-daifuku, eaten the same day",
+   "where_ja": "瑞穂（神宮前6丁目）",
+   "where_en": "Mizuho, Jingumae 6-chome",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://aumo.jp/articles/50818",
+    "https://www.fashionsnap.com/article/2022-10-18/mizuho/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "kiraku",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "喜楽",
+   "name_en": "Kiraku",
+   "why_ja": "1952年創業。道玄坂の老舗ラーメン店で、焦がしネギの醤油スープ、もやし・煮卵・チャーシュー。",
+   "why_en": "Dogenzaka ramen shop founded in 1952: burnt-shallot soy broth with bean sprouts, seasoned egg and chashu.",
+   "order_ja": "もやしワンタン麺",
+   "order_en": "Moyashi wantan-men",
+   "station_ja": "JR渋谷駅ハチ公口から徒歩6分（道玄坂2-17-6）",
+   "station_en": "6 min from JR Shibuya Hachiko exit",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/restaurant/shibuyaramen",
+    "https://tabelog.com/matome/3177/",
+    "https://www.tv-tokyo.co.jp/adomachi/backnumber/20210213/141453.html"
+   ]
+  },
+  {
+   "id": "reikyo",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "台湾料理 麗郷 渋谷",
+   "name_en": "Reikyo (Taiwanese)",
+   "why_ja": "1955年創業、道玄坂の路地の台湾料理店。創業以来の腸詰が名物。",
+   "why_en": "Taiwanese restaurant in a Dogenzaka lane since 1955, famous for the sausage it has made from the start.",
+   "order_ja": "腸詰・しじみ炒め・肉圓",
+   "order_en": "Sausage, stir-fried clams, ba-wan",
+   "hours_ja": "12:00〜15:00・17:00〜23:00（土日祝は12:00〜23:00）",
+   "hours_en": "12:00–15:00 & 17:00–23:00 (weekends & holidays 12:00–23:00)",
+   "closed_ja": "無休",
+   "closed_en": "Open daily",
+   "station_ja": "渋谷駅から徒歩約5分（道玄坂2-25-18）",
+   "station_en": "About 5 min from Shibuya Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://san-tatsu.jp/articles/414608/",
+    "https://news.livedoor.com/article/detail/29951026/"
+   ]
+  },
+  {
+   "id": "torichiku",
+   "type": "shop",
+   "cat": "izakaya",
+   "name_ja": "鳥竹 総本店",
+   "name_en": "Torichiku (main shop)",
+   "why_ja": "1963年創業の焼き鳥とうなぎの大衆酒場。炭火で焼く大串で知られ、昼は「やき鳥丼」。",
+   "why_en": "A yakitori and eel tavern founded in 1963, known for oversized charcoal-grilled skewers; 'yakitori-don' at lunch.",
+   "order_ja": "大串の焼き鳥、昼はやき鳥丼",
+   "order_en": "Jumbo yakitori skewers; yakitori-don at lunch",
+   "hours_ja": "12:00〜23:00（L.O.22:00）の掲載。年末年始・お盆は休み",
+   "hours_en": "Listed 12:00–23:00 (last order 22:00); closed over New Year and Obon",
+   "station_ja": "渋谷駅ハチ公口から徒歩数分",
+   "station_en": "A few minutes from Shibuya Hachiko exit",
+   "checked": "2026-12-30",
+   "src": [
+    "https://san-tatsu.jp/articles/317119/",
+    "https://www.tokyu.co.jp/area/shibuya/article/arti-01KGK44BY5WEAT8HZVMAE8ESZ7/"
+   ]
+  },
+  {
+   "id": "lion",
+   "type": "shop",
+   "cat": "cafe",
+   "name_ja": "名曲喫茶ライオン",
+   "name_en": "Meikyoku Kissa Lion",
+   "why_ja": "1926年創業の名曲喫茶。空襲で全焼後、同じ造りで建て直されました。3mの特注スピーカーで、15時と19時に約1時間の定時コンサート。",
+   "why_en": "A classical-music coffee house founded in 1926, rebuilt exactly as before after burning in the air raids. Concerts of about an hour at 15:00 and 19:00 on custom 3 m speakers.",
+   "order_ja": "珈琲を1杯、話さず聴く（店内は撮影禁止・私語禁止）",
+   "order_en": "A coffee, in silence (no photos, no talking)",
+   "hours_ja": "11:00〜22:30 L.O.の掲載",
+   "hours_en": "Listed 11:00 to last order 22:30",
+   "station_ja": "渋谷駅から道玄坂を上り徒歩約8分",
+   "station_en": "About 8 min uphill from Shibuya via Dogenzaka",
+   "checked": "2026-12-30",
+   "src": [
+    "https://discoverjapan-web.com/article/25486",
+    "https://serai.jp/hobby/1128271",
+    "https://www.gltjp.com/ja/directory/item/18799/"
+   ]
+  },
+  {
+   "id": "hato",
+   "type": "shop",
+   "cat": "cafe",
+   "name_ja": "茶亭 羽當",
+   "name_en": "Satei Hato",
+   "why_ja": "宮益坂の路地裏で1989年から続く喫茶店。炭火焙煎のブレンドとシフォンケーキで知られ、約50席。",
+   "why_en": "A kissaten behind Miyamasuzaka since 1989, known for charcoal-roasted blends and chiffon cake; about 50 seats.",
+   "order_ja": "羽當オリジナルブレンド（1,000円）とシフォンケーキ",
+   "order_en": "Hato original blend (¥1,000) and chiffon cake",
+   "hours_ja": "11:00〜23:00（L.O.22:00）。カードは使えないとされます",
+   "hours_en": "11:00–23:00 (last order 22:00); reportedly cash only",
+   "station_ja": "渋谷駅から徒歩数分（渋谷1-15-19）",
+   "station_en": "A few minutes from Shibuya Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://san-tatsu.jp/articles/234308/",
+    "https://www.timeout.jp/tokyo/ja/レストラン/茶亭-羽當",
+    "https://retty.me/restaurant/100000005581/"
+   ]
+  },
+  {
+   "id": "mizuho",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "瑞穂",
+   "name_en": "Mizuho",
+   "why_ja": "1981年創業の豆大福の店で、東京三大豆大福の一つとされます。午前中に列ができ、売り切れ次第閉店。",
+   "why_en": "A mame-daifuku shop founded in 1981, counted among Tokyo's big three; queues form in the morning and it shuts when sold out.",
+   "order_ja": "豆大福",
+   "order_en": "Mame-daifuku",
+   "hours_ja": "8:30ごろから売り切れまで",
+   "hours_en": "From about 8:30 until sold out",
+   "closed_ja": "日曜",
+   "closed_en": "Sundays",
+   "station_ja": "明治神宮前駅から徒歩約4分、原宿駅から約6分",
+   "station_en": "About 4 min from Meiji-jingumae, 6 min from Harajuku",
+   "checked": "2026-12-30",
+   "src": [
+    "https://aumo.jp/articles/50818",
+    "https://retty.me/restaurant/100000010408/"
+   ]
+  },
+  {
+   "id": "foodshow",
+   "type": "shop",
+   "cat": "market",
+   "name_ja": "渋谷 東急フードショー",
+   "name_en": "Shibuya Tokyu Food Show",
+   "why_ja": "ハチ公像の真下、渋谷マークシティの1階・地下1階としぶちかにまたがる食品売り場。和洋菓子・惣菜・パンが集まります。",
+   "why_en": "The food hall directly beneath the Hachiko statue, spread over Shibuya Mark City's ground and basement floors and the Shibuchika underground arcade — sweets, deli and bakeries.",
+   "order_ja": "手土産の和洋菓子、ホテルで食べる惣菜",
+   "order_en": "Gift sweets and deli food for the hotel",
+   "station_ja": "渋谷駅ハチ公口の地下",
+   "station_en": "Under Shibuya's Hachiko exit",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/17439/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "sakura",
+   "months": [
+    3,
+    4
+   ],
+   "name_ja": "目黒川の桜",
+   "name_en": "Meguro River cherry blossoms",
+   "when_ja": "3月下旬〜4月上旬",
+   "when_en": "Late March–early April",
+   "what_ja": "中目黒の川沿いの約800本。夜はライトアップ。",
+   "what_en": "Some 800 trees along the river in Nakameguro, lit up at night.",
+   "src": [
+    "https://www.tokyu.co.jp/area/naka-meguro/article/arti-01JTQ9BHSHR4578V4EN40VKFCH/"
+   ]
+  },
+  {
+   "id": "kakitsubata",
+   "months": [
+    4,
+    5
+   ],
+   "name_ja": "根津美術館の燕子花図屏風",
+   "name_en": "Nezu Museum's 'Irises' screens",
+   "when_ja": "毎年4〜5月（2026年は4月11日〜5月10日）",
+   "when_en": "Every April–May (11 Apr–10 May in 2026)",
+   "what_ja": "庭のカキツバタの季節に国宝の屏風を公開。オンラインの日時指定。",
+   "what_en": "The National Treasure screens go on show as the garden irises bloom; timed online tickets.",
+   "src": [
+    "https://www.museum.or.jp/event/123362"
+   ]
+  },
+  {
+   "id": "shobu",
+   "months": [
+    6
+   ],
+   "name_ja": "明治神宮御苑の菖蒲",
+   "name_en": "Meiji Jingu Inner Garden irises",
+   "when_ja": "6月",
+   "when_en": "June",
+   "what_ja": "御苑のいちばんの季節。",
+   "what_en": "The Inner Garden's peak season.",
+   "src": [
+    "https://watabi.org/articles/meiji-jingu-guide"
+   ]
+  },
+  {
+   "id": "yosakoi",
+   "months": [
+    8
+   ],
+   "name_ja": "原宿表参道元氣祭スーパーよさこい",
+   "name_en": "Harajuku Omotesando Super Yosakoi",
+   "when_ja": "8月下旬の土日（2026年は8月29・30日）",
+   "when_en": "A late-August weekend (29–30 Aug 2026)",
+   "what_ja": "明治神宮・表参道・代々木公園などで、全国と海外の100を超えるチームが踊ります。観覧無料、雨天決行。",
+   "what_en": "Over 100 teams from across Japan and abroad dance at Meiji Jingu, Omotesando and Yoyogi Park; free, rain or shine.",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/ev067/index.html",
+    "https://matcha-jp.com/jp/21197"
+   ]
+  },
+  {
+   "id": "halloween",
+   "months": [
+    10
+   ],
+   "name_ja": "ハロウィーンの規制",
+   "name_en": "Halloween restrictions",
+   "when_ja": "10月31日前後",
+   "when_en": "Around 31 October",
+   "what_ja": "渋谷区は来訪の自粛を呼びかけ、駅周辺は警戒態勢。路上飲酒は通年で18時〜5時禁止です。",
+   "what_en": "Shibuya City asks visitors to stay away and the station area is heavily policed; street drinking is banned 18:00–5:00 all year anyway.",
+   "src": [
+    "https://sp.m.jiji.com/english/show/36409",
+    "https://www.ben54.jp/news/1267"
+   ]
+  },
+  {
+   "id": "ginkgo",
+   "months": [
+    11,
+    12
+   ],
+   "name_ja": "代々木公園のイチョウ並木",
+   "name_en": "Yoyogi Park ginkgo avenue",
+   "when_ja": "11月下旬〜12月上旬",
+   "when_en": "Late November–early December",
+   "what_ja": "原宿門の右のイチョウ並木。ケヤキからモミジまで1か月以上色づきます。",
+   "what_en": "The ginkgo avenue right of the Harajuku Gate, part of a month of colour from zelkova to maple.",
+   "src": [
+    "https://koyo.walkerplus.com/detail/ar0313e12590/"
+   ]
+  },
+  {
+   "id": "aonodokutsu",
+   "months": [
+    12
+   ],
+   "name_ja": "青の洞窟 SHIBUYA",
+   "name_en": "Ao no Dokutsu Shibuya illuminations",
+   "when_ja": "12月中旬（2026年は12月11日〜27日、17:00〜22:00）",
+   "when_en": "Mid-December (11–27 Dec 2026, 17:00–22:00)",
+   "what_ja": "渋谷公園通りから代々木公園ケヤキ並木の約900mに、青いLEDが約50万球。",
+   "what_en": "About 500,000 blue LEDs along 900 m from Koen-dori to the Yoyogi Park zelkova avenue.",
+   "src": [
+    "https://www.walkerplus.com/article/1457654/",
+    "https://sp.jorudan.co.jp/illumi/news/jrd_261110_1.html"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "drink",
+   "text_ja": "渋谷駅の周りの路上・公園での飲酒は、通年で18時〜翌5時禁止（2024年10月から）。ポイ捨ては過料2,000円。",
+   "text_en": "Drinking in streets and parks around Shibuya Station is banned 18:00–5:00 all year (since October 2024); littering costs a ¥2,000 fine.",
+   "src": [
+    "https://www.ben54.jp/news/1267",
+    "https://sp.m.jiji.com/english/show/36409"
+   ]
+  },
+  {
+   "id": "sky",
+   "text_ja": "渋谷スカイの日没前後の枠はすぐ売り切れ、Webで売り切れると窓口でも買えません。屋上は悪天候で閉まります。",
+   "text_en": "Shibuya Sky's sunset slots sell out quickly and none are kept for the counter; the roof shuts in bad weather.",
+   "src": [
+    "https://www.trvlogue.com/ja/shibuya-sky-tickets-booking",
+    "https://www.gotokyo.org/en/spot/1749/index.html"
+   ]
+  },
+  {
+   "id": "monday",
+   "text_ja": "根津美術館と日本民藝館は月曜休館。根津美術館はオンラインの日時指定です。",
+   "text_en": "The Nezu Museum and the Japan Folk Crafts Museum both close on Mondays, and the Nezu runs on timed online tickets.",
+   "src": [
+    "https://www.museum.or.jp/event/123362",
+    "https://www.museum.or.jp/museum/2539"
+   ]
+  },
+  {
+   "id": "mizuho",
+   "text_ja": "原宿の瑞穂の豆大福は日曜休みで、昼ごろには売り切れることが多いです。",
+   "text_en": "Mizuho's mame-daifuku in Harajuku: closed Sundays and often sold out by midday.",
+   "src": [
+    "https://aumo.jp/articles/50818"
+   ]
+  },
+  {
+   "id": "kamakura-dest",
+   "text_ja": "湘南新宿ラインで鎌倉へ行くときは、逗子・横須賀・久里浜行きに乗ると乗り換えがいりません。",
+   "text_en": "For Kamakura on the Shonan-Shinjuku Line, board trains bound for Zushi, Yokosuka or Kurihama to avoid changing.",
+   "src": [
+    "https://matcha-jp.com/jp/1938"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "原宿から渋谷へ下る半日",
+   "title_en": "Harajuku down to Shibuya, half day",
+   "steps": [
+    {
+     "t": "8:45",
+     "x_ja": "原宿の瑞穂で豆大福（売り切れ前に）",
+     "x_en": "Mame-daifuku at Mizuho in Harajuku before they sell out"
+    },
+    {
+     "t": "9:15",
+     "x_ja": "明治神宮の森の参道を本殿へ",
+     "x_en": "Walk the Meiji Jingu forest approach to the main hall"
+    },
+    {
+     "t": "10:45",
+     "x_ja": "表参道を下り、根津美術館の庭園（月曜休館）",
+     "x_en": "Down Omotesando to the Nezu Museum garden (closed Mondays)"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "銀座線で渋谷へ。道玄坂の喜楽でもやしワンタン麺",
+     "x_en": "Ginza Line to Shibuya; moyashi wantan-men at Kiraku on Dogenzaka"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "名曲喫茶ライオンで15時のコンサート",
+     "x_en": "The 15:00 concert at Meikyoku Kissa Lion"
+    }
+   ],
+   "src": [
+    "https://aumo.jp/articles/50818",
+    "https://www.museum.or.jp/event/123362",
+    "https://www.timeout.jp/tokyo/ja/restaurant/shibuyaramen",
+    "https://discoverjapan-web.com/article/25486"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "世田谷の路面電車の1日",
+   "title_en": "A day on Setagaya's tram line",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "田園都市線で三軒茶屋へ。キャロットタワー26階の展望ロビー",
+     "x_en": "Den-en-toshi Line to Sangenjaya; free 26th-floor lobby in Carrot Tower"
+    },
+    {
+     "t": "10:45",
+     "x_ja": "世田谷線（1日券）で宮の坂へ。豪徳寺の招き猫",
+     "x_en": "Setagaya Line on a day ticket to Miyanosaka for Gotokuji's beckoning cats"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "松陰神社前の商店街で昼",
+     "x_en": "Lunch on the Shoin-jinja-mae shopping street"
+    },
+    {
+     "t": "14:30",
+     "x_ja": "下北沢で古着屋めぐり",
+     "x_en": "Vintage shops in Shimokitazawa"
+    },
+    {
+     "t": "18:00",
+     "x_ja": "三軒茶屋の三角地帯で飲む",
+     "x_en": "Drinks in Sangenjaya's bar triangle"
+    }
+   ],
+   "src": [
+    "https://www.bring-you.info/?p=63165",
+    "https://www.tokyu.co.jp/area/sangen-jaya/article/arti-01K1YX9GY9GA2E3GFW1VF6T5Y7/",
+    "https://matcha-jp.com/jp/23684"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日の渋谷",
+   "title_en": "Shibuya on a rainy day",
+   "steps": [
+    {
+     "t": "11:00",
+     "x_ja": "茶亭羽當で炭火焙煎のブレンド",
+     "x_en": "Charcoal-roasted blend at Satei Hato"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "麗郷で腸詰としじみ",
+     "x_en": "Sausage and clams at Reikyo"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "井の頭線で日本民藝館（月曜休館）",
+     "x_en": "Inokashira Line to the Japan Folk Crafts Museum (closed Mondays)"
+    },
+    {
+     "t": "16:30",
+     "x_ja": "渋谷スカイの屋内回廊（46階）",
+     "x_en": "The indoor 46th-floor gallery at Shibuya Sky"
+    },
+    {
+     "t": "18:00",
+     "x_ja": "東急フードショーで惣菜を買ってホテルへ",
+     "x_en": "Pick up deli food at Tokyu Food Show for the hotel"
+    }
+   ],
+   "src": [
+    "https://san-tatsu.jp/articles/234308/",
+    "https://san-tatsu.jp/articles/414608/",
+    "https://www.museum.or.jp/museum/2539",
+    "https://www.trvlogue.com/ja/shibuya-sky-tickets-booking",
+    "https://www.gltjp.com/ja/directory/item/17439/"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "渋谷の夜",
+   "title_en": "A Shibuya evening",
+   "steps": [
+    {
+     "t": "15:40",
+     "x_ja": "渋谷スカイの日没前の枠（冬）",
+     "x_en": "Shibuya Sky's pre-sunset slot (winter)"
+    },
+    {
+     "t": "17:30",
+     "x_ja": "鳥竹 総本店で大串の焼き鳥",
+     "x_en": "Jumbo yakitori at Torichiku"
+    },
+    {
+     "t": "19:00",
+     "x_ja": "名曲喫茶ライオンの19時のコンサート",
+     "x_en": "The 19:00 concert at Lion"
+    },
+    {
+     "t": "20:30",
+     "x_ja": "のんべい横丁で小さな店を1軒",
+     "x_en": "One tiny bar in Nonbei Yokocho"
+    }
+   ],
+   "src": [
+    "https://www.trvlogue.com/ja/shibuya-sky-tickets-booking",
+    "https://san-tatsu.jp/articles/317119/",
+    "https://discoverjapan-web.com/article/25486",
+    "https://www.businessinsider.jp/post-217134"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "sky",
+   "name_ja": "渋谷スカイの屋上",
+   "name_en": "Shibuya Sky rooftop",
+   "text_ja": "スクランブル交差点と、晴れた冬の夕方は西に富士山のシルエット。",
+   "text_en": "The Scramble Crossing below and, on clear winter evenings, Fuji's silhouette to the west.",
+   "best_ja": "11〜12月は15:20か15:40の枠（日没の約1時間前）",
+   "best_en": "15:20 or 15:40 slots in November–December, about an hour before sunset",
+   "src": [
+    "https://www.trvlogue.com/ja/shibuya-sky-tickets-booking"
+   ]
+  },
+  {
+   "id": "carrot",
+   "name_ja": "キャロットタワー26階の展望ロビー（三軒茶屋）",
+   "name_en": "Carrot Tower 26th-floor lobby, Sangenjaya",
+   "text_ja": "駅直結のビルの最上階で、無料で都内を見渡せます。",
+   "text_en": "A free top-floor view over Tokyo, directly above Sangenjaya Station.",
+   "best_ja": "夕暮れ。第2水曜は休み",
+   "best_en": "Dusk; closed second Wednesdays",
+   "src": [
+    "https://www.tokyu.co.jp/area/sangen-jaya/article/arti-01K1YX9GY9GA2E3GFW1VF6T5Y7/"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "sankaku",
+   "name_ja": "三軒茶屋の三角地帯",
+   "name_en": "Sangenjaya's Sankaku Chitai",
+   "text_ja": "国道246号と世田谷通りにはさまれた一帯に、赤提灯の居酒屋とバーが軒を連ねます。",
+   "text_en": "Lantern-lit izakaya and bars fill the wedge between Route 246 and Setagaya-dori.",
+   "src": [
+    "https://matcha-jp.com/jp/23684"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-lion",
+   "text_ja": "15時か19時に間に合えば、名曲喫茶ライオンの定時コンサート（約1時間）。",
+   "text_en": "If you can make 15:00 or 19:00, the hour-long concert at Meikyoku Kissa Lion.",
+   "src": [
+    "https://discoverjapan-web.com/article/25486"
+   ]
+  },
+  {
+   "id": "mh-asakura",
+   "text_ja": "東横線で1駅の代官山、旧朝倉家住宅の庭を一回り。",
+   "text_en": "One stop on the Toyoko Line to Daikanyama for the garden of the Former Asakura House.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14056/"
+   ]
+  },
+  {
+   "id": "mh-carrot",
+   "text_ja": "田園都市線で4分の三軒茶屋、キャロットタワー26階から無料の眺め。",
+   "text_en": "Four minutes on the Den-en-toshi Line to Sangenjaya for the free view from Carrot Tower.",
+   "src": [
+    "https://www.tokyu.co.jp/area/sangen-jaya/article/arti-01K1YX9GY9GA2E3GFW1VF6T5Y7/"
+   ]
+  },
+  {
+   "id": "mh-foodshow",
+   "text_ja": "帰る前に、ハチ公の真下の東急フードショーで手土産。",
+   "text_en": "Before you leave, gift sweets from the Tokyu Food Show directly under Hachiko.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/17439/"
+   ]
+  }
+ ]
+}

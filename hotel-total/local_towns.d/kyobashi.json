@@ -1,0 +1,105 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "order": 12,
+ "area": "kyobashi",
+ "is_area": true,
+ "name_ja": "京橋（大阪）",
+ "name_en": "Kyobashi (Osaka)",
+ "kind_ja": "立ち飲みの街",
+ "kind_en": "Osaka's standing-bar quarter",
+ "hook_ja": "JR・京阪・地下鉄の乗換駅で、大阪城公園の北東の入口。駅の北口側に立ち飲みが並び、「立ち呑みの聖地」と紹介されます。",
+ "hook_en": "A JR, Keihan and subway interchange at the north-east gate of Osaka Castle Park, with standing bars lining the streets north of the station — often called Osaka's holy ground of standing bars.",
+ "lat": 34.6966,
+ "lon": 135.5341,
+ "history": [
+  {
+   "text_ja": "1945年8月14日、終戦前日の大阪最後の大空襲で、京橋駅に1トン爆弾4発が落ち、判明しているだけで210人、500〜600人ともいわれる人が亡くなりました。南口の慰霊碑の前で毎年8月14日に慰霊祭が行われます。",
+   "text_en": "On 14 August 1945, the day before the war ended, Osaka's last major air raid dropped four one-ton bombs on Kyobashi Station, killing 210 identified victims and by some estimates 500–600 people. A memorial service is held every 14 August at the monument by the south exit.",
+   "src": [
+    "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/osaka_osaka_city001/index.html"
+   ]
+  },
+  {
+   "text_ja": "京阪電車の沿線情報誌は、京橋を大阪の立ち飲みの名所として毎年のように特集しています。50年以上続く居酒屋や、中島らもの著作に登場した酒屋の立ち飲みもあります。",
+   "text_en": "Keihan Railway's own magazine regularly features Kyobashi as Osaka's standing-bar district; it includes izakaya over 50 years old and a liquor-shop bar that appears in Ramo Nakajima's writing.",
+   "src": [
+    "https://www.keihan.co.jp/k-press/gourmet/202509-standingbar.php",
+    "https://www.walkerplus.com/article/142469/"
+   ]
+  }
+ ],
+ "enjoy": [
+  {
+   "text_ja": "「居酒屋とよ」はテントと机だけの屋台風の立ち飲み。ガスバーナーで炙るまぐろの頬肉が名物で、開店後すぐに満席になります。",
+   "text_en": "Izakaya Toyo is a tent-and-tables stall-style standing bar; its signature is tuna cheek seared with a gas torch, and it fills up soon after opening.",
+   "src": [
+    "https://www.walkerplus.com/article/142469/",
+    "https://ssl.tabelog.com/en/osaka/A2701/A270107/27002949/"
+   ]
+  },
+  {
+   "text_ja": "京橋駅の南口は大阪城公園の京橋口の側。昼に大阪城を歩き、夕方に北口で飲む回り方ができます。",
+   "text_en": "The south exit faces the Kyobashi gate of Osaka Castle Park: walk the castle in the day and drink on the north side in the evening.",
+   "src": [
+    "https://www.soumu.go.jp/main_sosiki/daijinkanbou/sensai/virtual/memorialsite/osaka_osaka_city001/index.html",
+    "https://www.keihan.co.jp/k-press/gourmet/202509-standingbar.php"
+   ]
+  }
+ ],
+ "hours": [
+  {
+   "text_ja": "とよは火・水・金 13〜19時、土 12〜19時と昼から夕方だけで、日・月・木・祝は休み（掲載時点）。ほかの立ち飲みも昼過ぎから開く店があります。",
+   "text_en": "Toyo opens only 13:00–19:00 Tue/Wed/Fri and 12:00–19:00 Sat, closed Sun, Mon, Thu and holidays (as listed); several other standing bars open from early afternoon.",
+   "src": [
+    "https://www.walkerplus.com/article/142469/"
+   ]
+  }
+ ],
+ "access": {
+  "text_ja": "JR大阪環状線・JR東西線・学研都市線、京阪本線、地下鉄長堀鶴見緑地線の京橋駅。立ち飲みはJRの北口の側に集まります。",
+  "text_en": "Kyobashi Station: JR Osaka Loop, Tozai and Gakkentoshi lines, the Keihan Main Line and the Nagahori Tsurumi-ryokuchi subway line. The standing bars cluster on the JR north-exit side.",
+  "src": [
+   "https://www.walkerplus.com/article/142469/",
+   "https://ssl.tabelog.com/en/osaka/A2701/A270107/27002949/"
+  ]
+ },
+ "shops": [
+  {
+   "id": "toyo",
+   "type": "shop",
+   "cat": "izakaya",
+   "name_ja": "居酒屋とよ",
+   "name_en": "Izakaya Toyo",
+   "why_ja": "屋台風の立ち飲み。市場から仕入れる魚介と、炙りのまぐろの頬肉で知られます。",
+   "why_en": "Stall-style standing bar known for market seafood and torch-seared tuna cheek.",
+   "order_ja": "まぐろの頬肉の炙り",
+   "order_en": "Seared tuna cheek",
+   "hours_ja": "火・水・金 13:00〜19:00、土 12:00〜19:00（掲載時点）",
+   "closed_ja": "日・月・木・祝",
+   "station_ja": "JR 京橋駅から徒歩1分",
+   "station_en": "1 min walk from JR Kyobashi Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.walkerplus.com/article/142469/",
+    "https://ssl.tabelog.com/en/osaka/A2701/A270107/27002949/"
+   ]
+  }
+ ],
+ "etiquette": [
+  {
+   "text_ja": "立ち飲みは品と引き換えに払うキャッシュオンの店が多く、千円札を用意しておくと支払いがすみやかです。",
+   "text_en": "Many standing bars are pay-as-you-order; carry ¥1,000 notes.",
+   "src": [
+    "https://getnavi.jp/gourmet/889496/"
+   ]
+  },
+  {
+   "text_ja": "混んできたら会計を済ませて次の人に場所を譲るのが、大阪の立ち飲みの作法とされます。",
+   "text_en": "In Osaka standing bars it is customary to settle up and make room when it gets crowded.",
+   "src": [
+    "https://oceans.tokyo.jp/article/detail/53013?page=3"
+   ]
+  }
+ ]
+}

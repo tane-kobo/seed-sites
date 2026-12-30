@@ -1,0 +1,178 @@
+{
+ "tagline_ja": "江戸時代の商家と造り酒屋が並ぶ、飛騨の山あいの町",
+ "tagline_en": "An Edo-period merchant town of sake breweries in the Hida mountains",
+ "intro_ja": "高山は飛騨の山に囲まれた町で、城下町でありながら商人の町として栄えた頃の古い町並が残ります。朝は宮川と陣屋前の2つの朝市、昼は古い町並の造り酒屋と飛騨牛、春と秋には日本三大美祭の一つ高山祭があります。",
+ "intro_en": "Takayama sits ringed by the Hida mountains, its old merchant quarter preserved from the days when this castle town thrived on trade. Mornings mean two markets, by the Miyagawa River and in front of the Jinya; days mean sake breweries and Hida beef in the old streets; spring and autumn bring the Takayama Festival.",
+ "known_for": [
+  "history",
+  "culture",
+  "dining",
+  "nature"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "slow",
+  "night": "quiet",
+  "best_time_ja": "朝市の始まる朝7〜8時。高山祭は4月14・15日と10月9・10日",
+  "best_time_en": "Early morning when the markets open (7–8am); festival days 14–15 April and 9–10 October"
+ },
+ "stay_if_ja": "朝市から歩き始めたい人、白川郷や奥飛騨へ足をのばす人",
+ "stay_if_en": "You want to start at the morning markets, or use it as a base for Shirakawa-go and Okuhida",
+ "skip_if_ja": "夜遅くまで遊びたい人（店は夕方に閉まります）",
+ "skip_if_en": "You want late nights — the town closes early",
+ "highlights": [
+  {
+   "id": "sanmachi",
+   "name_ja": "古い町並（さんまち）",
+   "name_en": "Old town (Sanmachi)",
+   "type": "culture",
+   "desc_ja": "上三之町を中心に、格子の町家と造り酒屋が続く通り。造り酒屋は古い町並に7軒あり、杉玉を下げた蔵で試飲ができます。",
+   "desc_en": "Latticed merchant houses and sake breweries along Kami-sannomachi; seven breweries in the old town hang cedar balls and offer tastings.",
+   "mins": 90,
+   "cost_ja": "散策は無料",
+   "cost_en": "Free to walk",
+   "fee": 0,
+   "when_ja": "店はおおむね9時〜17時",
+   "when_en": "Shops roughly 9:00–17:00",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Sanmachi Suji Takayama",
+   "wikipedia_en": "Takayama, Gifu",
+   "lat": 36.1415,
+   "lon": 137.26
+  },
+  {
+   "id": "jinya",
+   "name_ja": "高山陣屋",
+   "name_en": "Takayama Jinya",
+   "type": "culture",
+   "desc_ja": "江戸幕府が飛騨を直接治めた役所の建物が残る場所。",
+   "desc_en": "The surviving government office from which the Edo shogunate ruled Hida directly.",
+   "mins": 45,
+   "cost_ja": "大人440円、高校生以下無料",
+   "cost_en": "Adults ¥440; high-school age and under free",
+   "fee": 440,
+   "when_ja": "4〜10月 8:45〜17:00（入場16:30まで）、11〜3月 8:45〜16:30（入場16:00まで）。12月29日〜1月3日休み",
+   "when_en": "Apr–Oct 8:45–17:00 (last entry 16:30); Nov–Mar 8:45–16:30 (last entry 16:00); closed 29 Dec–3 Jan",
+   "book": "no",
+   "tags": [
+    "rainy_day"
+   ],
+   "commons_query": "Takayama Jinya",
+   "wikipedia_en": "Takayama Jin'ya",
+   "lat": 36.1393,
+   "lon": 137.2577
+  },
+  {
+   "id": "asaichi",
+   "name_ja": "宮川朝市・陣屋前朝市",
+   "name_en": "Miyagawa and Jinya-mae morning markets",
+   "type": "shopping",
+   "desc_ja": "宮川の東岸（鍛冶橋〜弥生橋）と陣屋の前の2か所で、毎朝、野菜・漬物・民芸品の店が並びます。",
+   "desc_en": "Every morning stalls of vegetables, pickles and crafts line the Miyagawa's east bank (Kajibashi to Yayoibashi) and the square in front of the Jinya.",
+   "mins": 45,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "7:00〜12:00（冬は8:00から）。無休",
+   "when_en": "7:00–12:00 (from 8:00 in winter); daily",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Miyagawa morning market Takayama",
+   "wikipedia_en": "Takayama, Gifu",
+   "lat": 36.1432,
+   "lon": 137.2603
+  },
+  {
+   "id": "hidanosato",
+   "name_ja": "飛騨の里",
+   "name_en": "Hida Folk Village",
+   "type": "culture",
+   "desc_ja": "合掌造りなど国の重要文化財を含む飛騨の民家を移築した野外博物館。冬の一部の期間は夜にライトアップします。",
+   "desc_en": "An open-air museum of relocated Hida farmhouses, including thatched gassho houses designated Important Cultural Properties; lit up on some winter evenings.",
+   "mins": 90,
+   "cost_ja": "大人700円、小・中学生200円",
+   "cost_en": "Adults ¥700; children ¥200",
+   "fee": 700,
+   "when_ja": "8:30〜17:00、無休",
+   "when_en": "8:30–17:00, open daily",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Hida Folk Village",
+   "wikipedia_en": "Hida Folk Village",
+   "lat": 36.1335,
+   "lon": 137.238
+  },
+  {
+   "id": "yatai",
+   "name_ja": "高山祭屋台会館",
+   "name_en": "Takayama Festival Floats Exhibition Hall",
+   "type": "culture",
+   "desc_ja": "秋の八幡祭の屋台11台のうち4台を、年3回入れ替えて展示しています。",
+   "desc_en": "Shows four of the eleven autumn-festival floats at a time, rotated three times a year.",
+   "mins": 45,
+   "cost_ja": "大人1,000円、高校生600円、小・中学生500円",
+   "cost_en": "Adults ¥1,000; high school ¥600; children ¥500",
+   "fee": 1000,
+   "when_ja": "3〜11月 9:00〜17:00、12〜2月 9:00〜16:30",
+   "when_en": "Mar–Nov 9:00–17:00; Dec–Feb 9:00–16:30",
+   "book": "no",
+   "tags": [
+    "rainy_day"
+   ],
+   "commons_query": "Takayama Festival Floats Exhibition Hall",
+   "wikipedia_en": "Takayama Festival",
+   "lat": 36.1475,
+   "lon": 137.2613
+  }
+ ],
+ "half_day": [
+  2,
+  0,
+  1
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   2500
+  ],
+  "dinner": [
+   3000,
+   6000
+  ],
+  "drink": [
+   500,
+   900
+  ],
+  "cafe": [
+   450,
+   900
+  ]
+ },
+ "local_take_ja": "地元の人は、朝市が開く朝のうちに宮川沿いを歩き、昼前に古い町並の酒蔵へ。夕方は店が早く閉まるので、夕食の店は先に決めます。",
+ "local_take_en": "Locals walk the Miyagawa market early, reach the old-town breweries before noon, and settle dinner plans ahead because the town shuts early.",
+ "good_to_know_ja": [
+  "古い町並の店は17時ごろに閉まります",
+  "高山祭の日は宿が早く埋まります"
+ ],
+ "good_to_know_en": [
+  "Old-town shops close around 17:00",
+  "Rooms sell out early for festival days"
+ ],
+ "sources": [
+  "https://www.pref.gifu.lg.jp/uploaded/attachment/419469.pdf",
+  "https://www.mapple.net/article/48134/",
+  "https://www.mapple.net/spot/21000620/",
+  "https://www.kankou-gifu.jp/spot/detail_1244.html",
+  "https://www.kankou-gifu.jp/spot/detail_1209.html",
+  "https://www.mlit.go.jp/tagengo-db/R3-00664.html"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

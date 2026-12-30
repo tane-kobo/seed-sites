@@ -1,0 +1,129 @@
+{
+ "short_ja": "桜の見頃・高山祭・ゴールデンウィークの始まり",
+ "short_en": "Cherry blossoms, Takayama Festival, Golden Week begins",
+ "lead_ja": "4月上旬は京都・奈良・金沢、中旬から下旬は東北の弘前・角館・盛岡で桜が見頃になり、北海道の函館・札幌は4月末から5月。高山祭（14・15日）、吉野山の桜、京都の都をどりが続きます。29日の昭和の日からゴールデンウィークに入り、宿と交通が一年でもっとも混む時期の一つになります。",
+ "lead_en": "Early April brings peak blossom to Kyoto, Nara and Kanazawa; mid to late April moves north to Hirosaki, Kakunodate and Morioka in Tohoku, with Hakodate and Sapporo from the end of April into May. The Takayama Festival (14–15 April), Yoshino's cherries and Kyoto's Miyako Odori follow. Golden Week starts with Showa Day on the 29th — one of the busiest travel periods of the year.",
+ "wear_ja": "東京・大阪は日中は上着が要らない日もありますが、朝晩と東北・北海道はまだ冷えます。高山・東北の夜は冬の上着が必要なこともあります。",
+ "wear_en": "Tokyo and Osaka can be jacket-free at midday, but mornings, evenings and the north remain cold; nights in Takayama and Tohoku can still call for a winter coat.",
+ "book_ja": "ゴールデンウィーク（2027年は4月29日、5月1〜5日）の宿と新幹線は数か月前から埋まり、例年「のぞみ」は全席指定になります。",
+ "book_en": "Golden Week (29 April and 1–5 May 2027) hotels and shinkansen fill months ahead; Nozomi trains are normally all-reserved.",
+ "items": [
+  {
+   "id": "sakura-north",
+   "cat": "nature",
+   "region": "all",
+   "pick": true,
+   "feature": "sakura",
+   "name_ja": "桜前線（北陸・東北・北海道へ）",
+   "name_en": "The blossom front moves north (Hokuriku, Tohoku, Hokkaido)",
+   "when_ja": "平年の開花：金沢4月3日（満開4月8日）、青森4月22日（満開4月26日）、札幌5月1日（満開5月6日）",
+   "when_en": "Average first bloom: Kanazawa 3 Apr (full 8 Apr), Aomori 22 Apr (full 26 Apr), Sapporo 1 May (full 6 May)",
+   "kind": "typical",
+   "what_ja": "気象庁の平年値。東北の城下町の桜（弘前・角館・盛岡）は4月中旬〜下旬、北海道は5月の連休前後が目安です。",
+   "what_en": "Japan Meteorological Agency averages. Tohoku's castle-town blossoms (Hirosaki, Kakunodate, Morioka) peak in mid to late April, Hokkaido around the early-May holidays.",
+   "src": [
+    "https://www.data.jma.go.jp/sakura/data/sakura003_04.html",
+    "https://weathernews.jp/sakura/news/kaikaforecast/"
+   ]
+  },
+  {
+   "id": "takayama",
+   "cat": "festival",
+   "region": "chubu",
+   "ref": "takayama/calendar/sanno",
+   "kind": "rule",
+   "pick": true
+  },
+  {
+   "id": "furukawa",
+   "cat": "festival",
+   "region": "chubu",
+   "ref": "takayama/calendar/furukawa",
+   "kind": "rule"
+  },
+  {
+   "id": "gokaicho",
+   "cat": "festival",
+   "region": "chubu",
+   "ref": "nagano/calendar/gokaicho",
+   "kind": "announced",
+   "start": "2027-04-04",
+   "end": "2027-06-19",
+   "pick": true,
+   "months": [
+    5,
+    6
+   ]
+  },
+  {
+   "id": "nemophila",
+   "cat": "nature",
+   "region": "kanto",
+   "months": [
+    5
+   ],
+   "name_ja": "ひたち海浜公園のネモフィラ（茨城）",
+   "name_en": "Nemophila at Hitachi Seaside Park (Ibaraki)",
+   "when_ja": "例年4月中旬〜下旬に見頃（2026年は4月16日ごろ満開の予想）。ピークは1週間〜10日ほど",
+   "when_en": "Usually best mid to late April (2026 forecast full bloom around 16 April); the peak lasts about 7–10 days",
+   "kind": "typical",
+   "what_ja": "園内の丘の一面が青い花で覆われます。年により開花が前後し、ゴールデンウィークには終わりかけの年もあります。茨城県・公園の開花情報で確かめてから出かけます。",
+   "what_en": "A hillside in the park turns blue with nemophila. Timing shifts year to year, and in some years the flowers are past their best by Golden Week — check the prefecture's and park's bloom reports first.",
+   "src": [
+    "https://www.pref.ibaraki.jp/soshiki/eigyo/promo/20260522.html",
+    "https://weathernews.jp/news/202404/150165/"
+   ]
+  },
+  {
+   "id": "mint",
+   "cat": "nature",
+   "region": "kansai",
+   "ref": "tenma/calendar/mint"
+  },
+  {
+   "id": "miyako-odori",
+   "cat": "event",
+   "region": "kansai",
+   "ref": "gion/calendar/miyako-odori"
+  },
+  {
+   "id": "gw-start",
+   "cat": "caution",
+   "region": "all",
+   "pick": false,
+   "name_ja": "ゴールデンウィーク（2027年）",
+   "name_en": "Golden Week 2027",
+   "when_ja": "4月29日（木・昭和の日）、5月1日（土）〜5日（水・こどもの日）",
+   "when_en": "Thu 29 April (Showa Day) and Sat 1 – Wed 5 May",
+   "kind": "announced",
+   "start": "2027-04-29",
+   "end": "2027-05-05",
+   "what_ja": "5月3〜5日の祝日が週末に続き、1〜5日が5連休になります。新幹線・高速道路・観光地が一年で最も混む時期の一つで、例年「のぞみ」は全席指定になります。",
+   "what_en": "The 3–5 May holidays join the weekend for a five-day break from 1 to 5 May. Shinkansen, expressways and sights see some of the year's heaviest crowds, and Nozomi trains are normally all-reserved.",
+   "src": [
+    "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+    "https://railway.jr-central.co.jp/nozomi/index.html"
+   ]
+  },
+  {
+   "id": "shibazakura",
+   "cat": "nature",
+   "region": "kanto",
+   "ref": "kawaguchiko/calendar/shibazakura-cal",
+   "months": [
+    5
+   ]
+  },
+  {
+   "id": "yukinootani",
+   "cat": "nature",
+   "region": "chubu",
+   "ref": "toyama/calendar/yukinootani",
+   "months": [
+    5,
+    6
+   ]
+  }
+ ],
+ "checked": "2026-12-30"
+}

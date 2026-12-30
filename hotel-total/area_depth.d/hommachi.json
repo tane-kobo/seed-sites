@@ -1,0 +1,940 @@
+{
+ "town_ja": [
+  "豊臣秀吉が大坂城の城下に堺の商人を集めて作った「船場」の中心。御堂筋の名は、この町の北御堂と南御堂を結ぶ道だったことから。",
+  "北の道修町には江戸時代から薬の問屋が集まり、今も製薬会社と「神農さん」の少彦名神社があります。綿業で栄えた1930年代の綿業会館、1925年の船場ビルディングなどの近代建築が残ります。",
+  "食は、1841年創業の吉野寿司の箱寿司、うどんすき発祥の美々卯、塩鯖のあらと大根の船場汁。1921年創業の平岡珈琲店は2026年7月に堺筋本町へ移って続いています。"
+ ],
+ "town_en": [
+  "The centre of Senba, the merchant quarter Toyotomi Hideyoshi created below Osaka Castle by moving traders from Sakai. Midosuji is named for the road joining its two temples, Kita-Mido and Minami-Mido.",
+  "To the north, Doshomachi has been the medicine wholesalers' street since the Edo period — drug companies and the 'Shinno-san' shrine are still there — and 1920s–30s buildings like the Mengyo Kaikan and Senba Building survive from the cotton boom.",
+  "Eat Yoshino Sushi's pressed sushi (founded 1841), udon-suki at its originator Mimiu, and senba-jiru, salt-mackerel and daikon soup. Hiraoka Coffee, founded 1921, moved to Sakaisuji-Hommachi in July 2026."
+ ],
+ "sight_notes": {
+  "midou": {
+   "tip_ja": "芭蕉は1694年、南御堂の前にあった花屋仁左衛門の屋敷で亡くなりました。分離帯の碑は車道の中にあり近づけないので、南御堂の庭の句碑を見ます。",
+   "tip_en": "Basho died in 1694 at a house that stood in front of Minami-Mido. The median marker sits amid traffic, so see the haiku stone in the temple garden instead.",
+   "miss_ja": "御堂筋の幅は大正の拡幅前は約6m。昭和12年（1937年）に今の幅になりました。",
+   "miss_en": "Before widening began in the 1920s Midosuji was a 6 m lane; it reached its present width in 1937.",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/en/R3-00491.html",
+    "https://osaka-info.jp/experience/ja/osaka/spot/635",
+    "https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000116/116189/013_midousujitte.pdf"
+   ]
+  },
+  "ikasuri": {
+   "tip_ja": "Osaka Metro本町駅15番出口から西へ1つ目の角を左、徒歩約3分。",
+   "tip_en": "From Hommachi Station exit 15, turn left at the first corner west — about 3 min.",
+   "miss_ja": "陶器神社の「大阪せともの祭」（7月23日ごろ）は大阪市指定無形民俗文化財。欠けた器を持って行くと供養してもらえます。",
+   "miss_en": "The Toki shrine's crockery festival (around 23 July) is a city-designated intangible folk property; bring chipped dishes for a blessing.",
+   "src": [
+    "https://tabi-mag.jp/os0193/",
+    "https://osaka-info.jp/event/ikasuri-summerfes-setomono/"
+   ]
+  },
+  "sukunahiko": {
+   "tip_ja": "神農祭は大阪の1年の祭りの「とめの祭り」と呼ばれます（1月の十日戎で始まり、11月の神農祭で終わる）。",
+   "tip_en": "The Shinno festival is called Osaka's 'closing festival' — the city's year of festivals opens with Toka Ebisu in January and ends here in November.",
+   "miss_ja": "資料館は11月20・21・24日も休み。土曜は申し込みが必要です。",
+   "miss_en": "The museum also closes 20, 21 and 24 November; Saturdays need advance booking.",
+   "src": [
+    "https://www.city.osaka.lg.jp/kyoiku/cmsfiles/contents/0000673/673968/13.pdf",
+    "https://osaka-info.jp/experience/ja/osaka/spot/555"
+   ]
+  },
+  "mengyo": {
+   "tip_ja": "見学会の時間と料金は掲載によって違います（第2部の見学のみ500円は共通）。公式サイトで予約します。",
+   "tip_en": "Tour times and prices differ between listings (the ¥500 tour-only session is consistent); book on the official site.",
+   "src": [
+    "https://osaka-info.jp/spot/mengyo-kaikan/",
+    "https://osaka-info.jp/experience/ja/osaka/spot/457"
+   ]
+  },
+  "senbacenter": {
+   "tip_ja": "1〜3号館の地下1階は輸入品の卸の「大阪舶来マート」、2・3号館の地下2階は約50店の飲食街「ジョイ船場50」。",
+   "tip_en": "B1 of buildings 1–3 is the 'Osaka Hakurai Mart' of import wholesalers; B2 of buildings 2–3 is the 50-restaurant 'Joy Senba 50'.",
+   "miss_ja": "屋上を一般道と阪神高速の計12車線が通る、移転交渉と道路建設を一度に解いた建物です。",
+   "miss_en": "Twelve lanes of road and expressway run across the roof — built to settle land acquisition and road construction in one go.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/16992/",
+    "https://www.daily.co.jp/society/life/2021/01/31/0014045284.shtml"
+   ]
+  },
+  "utsubo": {
+   "tip_ja": "Osaka Metro本町駅（中央線・四つ橋線）から徒歩約5分。5月中旬の週末に「靱公園バラ祭」（2026年は5月16・17日）。",
+   "tip_en": "About 5 min from Hommachi Station (Chuo and Yotsubashi lines). The Utsubo Park Rose Festival is on a mid-May weekend (16–17 May in 2026).",
+   "src": [
+    "https://report.iko-yo.net/articles/18551",
+    "https://www.city.osaka.lg.jp/hodoshiryo/kensetsu/0000676979.html"
+   ]
+  },
+  "nanbajinja": {
+   "tip_ja": "本町駅13番出口から徒歩約5分（博労町4-1-3）。",
+   "tip_en": "About 5 min from Hommachi Station exit 13 (Bakuromachi 4-1-3).",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80028499",
+    "https://osaka-info.jp/spot/nanbajinja/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "senba-bldg",
+   "band": "walk",
+   "name_ja": "船場ビルディング",
+   "name_en": "Senba Building",
+   "short_ja": "荷馬車の入った中庭のある1925年のビル",
+   "short_en": "1925 offices built round a cart courtyard",
+   "kind_label_ja": "近代建築",
+   "kind_label_en": "Heritage building",
+   "lat": 34.688,
+   "lon": 135.5055,
+   "min": 8,
+   "what_ja": "1925年完成の4階建てのオフィスビル。入口から木のブロックを敷いた広い通路が明るい中庭に続き、荷馬車を中庭まで引き込めるように作られています。",
+   "what_en": "A four-storey office building completed in 1925. A wide passage floored with wooden blocks leads from the entrance into a bright courtyard, designed so horse carts could drive right in.",
+   "do_ja": [
+    "入口から中庭をのぞく（入居者の迷惑にならないように）"
+   ],
+   "do_en": [
+    "Look into the courtyard from the entrance, quietly — it is a working office"
+   ],
+   "route_ja": "Osaka Metro堺筋線・中央線の堺筋本町駅から北へ徒歩約5分（淡路町2-5-8）",
+   "route_en": "About 5 min north of Sakaisuji-Hommachi Station (Sakaisuji and Chuo lines), at Awajimachi 2-5-8",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "オフィスビルなので平日の昼に外から見ます",
+   "last_en": "A working office — view from the entrance on weekday daytime",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "yen": 0,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.city.osaka.lg.jp/toshiseibi/cmsfiles/contents/0000266/266754/Senba_building.pdf",
+    "https://osaka-info.jp/modelcourse/course-retro-walk/"
+   ]
+  },
+  {
+   "id": "shinsaibashi",
+   "band": "walk",
+   "name_ja": "心斎橋筋商店街とアメリカ村",
+   "name_en": "Shinsaibashi arcade & Amerikamura",
+   "short_ja": "屋根付きの商店街と古着の街",
+   "short_en": "Covered arcade and vintage quarter",
+   "kind_label_ja": "買い物",
+   "kind_label_en": "Shopping",
+   "lat": 34.6735,
+   "lon": 135.5013,
+   "min": 12,
+   "what_ja": "長堀通から道頓堀まで南北約580m、約180店の屋根付きの商店街。西に古着の街アメリカ村。",
+   "what_en": "The 580 m covered arcade of about 180 shops from Nagahori-dori to Dotonbori, with the vintage quarter of Amerikamura to the west.",
+   "do_ja": [
+    "大丸心斎橋店のヴォーリズの外観",
+    "アメリカ村の三角公園でたこ焼き"
+   ],
+   "do_en": [
+    "Daimaru's Vories façade",
+    "Takoyaki at Amerikamura's Triangle Park"
+   ],
+   "route_ja": "御堂筋を南へ歩いて約15分、またはOsaka Metro御堂筋線で本町から心斎橋（1駅）",
+   "route_en": "Walk about 15 min south down Midosuji, or one stop on the Midosuji Line",
+   "freq_ja": "御堂筋線は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "店は11時ごろから",
+   "last_en": "Shops open around 11:00",
+   "cost_ja": "無料（買い物は別）",
+   "cost_en": "Free (shopping extra)",
+   "yen": 0,
+   "season_ja": "通年。イチョウは11月下旬",
+   "season_en": "Year-round; ginkgoes in late November",
+   "src": [
+    "https://osaka-info.jp/spot/shinsaibashi-suji-shopping-street/",
+    "https://www.mec-h.com/town/mh-nanba/75"
+   ],
+   "area": "shinsaibashi"
+  },
+  {
+   "id": "nakanoshima",
+   "band": "30",
+   "name_ja": "中之島（大阪市中央公会堂）",
+   "name_en": "Nakanoshima (Osaka City Central Public Hall)",
+   "short_ja": "川の中洲の赤れんがの公会堂",
+   "short_en": "Red-brick hall on a river island",
+   "kind_label_ja": "近代建築・公園",
+   "kind_label_en": "Modern heritage & park",
+   "lat": 34.6925,
+   "lon": 135.5045,
+   "min": 8,
+   "what_ja": "堂島川と土佐堀川に挟まれた中洲。株の仲買人・岩本栄之助の寄付で1918年に完成した赤れんがの中央公会堂は国の重要文化財で、地下1階は無料で見学できます。",
+   "what_en": "The island between the Dojima and Tosabori rivers. The red-brick Central Public Hall, completed in 1918 with a stockbroker's donation, is an Important Cultural Property; the basement floor is free to visit.",
+   "do_ja": [
+    "公会堂の地下の展示室",
+    "中之島公園のバラ園と川沿いを歩く"
+   ],
+   "do_en": [
+    "The hall's basement exhibition room",
+    "The rose garden and riverside paths of Nakanoshima Park"
+   ],
+   "route_ja": "Osaka Metro御堂筋線で本町から淀屋橋（2駅）、1号出口から東へ徒歩約5分。道修町から歩いても約10分",
+   "route_en": "Midosuji Line two stops to Yodoyabashi, then about 5 min east from exit 1; or walk about 10 min from Doshomachi",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "公会堂は9:30〜21:30。第4火曜と12月28日〜1月4日は休み",
+   "last_en": "Hall 9:30–21:30; closed the fourth Tuesday and 28 Dec–4 Jan",
+   "cost_ja": "見学無料",
+   "cost_en": "Free",
+   "yen": 0,
+   "season_ja": "バラは5月と10月",
+   "season_en": "Roses in May and October",
+   "src": [
+    "https://osaka-info.jp/spot/osaka-central-public-hall/",
+    "https://www.mlit.go.jp/tagengo-db/R4-00631.html"
+   ],
+   "area": "nakanoshima"
+  },
+  {
+   "id": "osakajo",
+   "band": "30",
+   "name_ja": "大阪城",
+   "name_en": "Osaka Castle",
+   "short_ja": "石垣と堀の大きな城跡",
+   "short_en": "Vast walls and moats",
+   "kind_label_ja": "城",
+   "kind_label_en": "Castle",
+   "lat": 34.6873,
+   "lon": 135.5262,
+   "min": 10,
+   "what_ja": "豊臣秀吉が築き、徳川が築き直した城の跡。今の天守は1931年に市民の寄付で復興した3代目で、中は博物館です。",
+   "what_en": "Hideyoshi's castle, rebuilt by the Tokugawa; today's keep (1931, paid for by citizens) is a museum.",
+   "do_ja": [
+    "大手門から入り、外堀と内堀の石垣を歩く",
+    "天守閣と豊臣石垣館（共通の観覧料）"
+   ],
+   "do_en": [
+    "Enter by Otemon gate and walk the moat walls",
+    "The keep and the Toyotomi stone-wall museum (joint ticket)"
+   ],
+   "route_ja": "Osaka Metro中央線で本町から谷町四丁目（2駅）、9号出口から北東へ歩いて大手門",
+   "route_en": "Chuo Line two stops to Tanimachi 4-chome, then walk north-east from exit 9 to Otemon gate",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "天守閣は9:00〜18:00ごろ、12月28日〜1月1日は休み",
+   "last_en": "Keep about 9:00–18:00; closed 28 Dec–1 Jan",
+   "cost_ja": "天守閣・豊臣石垣館 大人1,200円、中学生以下無料",
+   "cost_en": "¥1,200; free for 15 and under",
+   "yen": 1200,
+   "season_ja": "桜は3月下旬〜4月上旬",
+   "season_en": "Cherry blossom late March–early April",
+   "src": [
+    "https://www.city.osaka.lg.jp/hodoshiryo/keizaisenryaku/0000687376.html",
+    "https://www.museum.or.jp/museum/5368"
+   ],
+   "area": "tanimachi"
+  },
+  {
+   "id": "tenmangu",
+   "band": "30",
+   "name_ja": "大阪天満宮と天神橋筋商店街",
+   "name_en": "Osaka Tenmangu & Tenjinbashi-suji",
+   "short_ja": "天神祭の神社と長い商店街",
+   "short_en": "Tenjin Festival shrine and long arcade",
+   "kind_label_ja": "神社・商店街",
+   "kind_label_en": "Shrine & arcade",
+   "lat": 34.6957,
+   "lon": 135.5125,
+   "min": 8,
+   "what_ja": "7月の天神祭の大阪天満宮と、横の落語の定席「天満天神繁昌亭」。北へ天神橋筋の商店街が続きます。",
+   "what_en": "Osaka Tenmangu, home of July's Tenjin Festival, the Hanjotei rakugo theatre beside it, and the long Tenjinbashi-suji arcade to the north.",
+   "do_ja": [
+    "天満宮にお参りしてから天神橋筋を北へ",
+    "繁昌亭の昼席（13:30〜16:10ごろ）"
+   ],
+   "do_en": [
+    "Visit the shrine, then walk north up the arcade",
+    "Hanjotei's afternoon show (13:30–about 16:10)"
+   ],
+   "route_ja": "Osaka Metro堺筋線で堺筋本町から南森町（2駅）、徒歩約3分",
+   "route_en": "Sakaisuji Line two stops from Sakaisuji-Hommachi to Minami-morimachi, then 3 min on foot",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "繁昌亭は全席指定",
+   "last_en": "Hanjotei seats are reserved",
+   "cost_ja": "昼席 2,500〜2,800円",
+   "cost_en": "Afternoon show ¥2,500–2,800",
+   "yen": 2800,
+   "season_ja": "天神祭は7月24・25日",
+   "season_en": "Tenjin Festival 24–25 July",
+   "src": [
+    "https://osaka-info.jp/special/dc/event/detail370/",
+    "https://osaka-info.jp/event/osakatenmangu-tenjinsai/"
+   ],
+   "area": "tenma"
+  },
+  {
+   "id": "karahori",
+   "band": "30",
+   "name_ja": "空堀商店街",
+   "name_en": "Karahori shopping street",
+   "short_ja": "戦災を免れた長屋と坂の商店街",
+   "short_en": "Hillside arcade of pre-war row houses",
+   "kind_label_ja": "商店街・長屋",
+   "kind_label_en": "Old shopping street",
+   "lat": 34.67603,
+   "lon": 135.51813,
+   "min": 12,
+   "what_ja": "上町筋から松屋町筋まで東西約800mの商店街。周りは戦災で焼けず、坂と路地に長屋が残り、2002年に明治の長屋を再生した複合ショップ「惣」が開きました。",
+   "what_en": "An 800 m shopping street that escaped wartime bombing; row houses survive on the slopes, and in 2002 a Meiji row house reopened as the shop complex 'So'.",
+   "do_ja": [
+    "谷町筋から東の坂の上まで歩く",
+    "長屋を再生した店に寄る"
+   ],
+   "do_en": [
+    "Walk up the slope east of Tanimachi-suji",
+    "Stop at row houses turned shops"
+   ],
+   "route_ja": "Osaka Metro中央線で谷町四丁目、谷町線に乗り換えて谷町六丁目（3番出口から徒歩1分）",
+   "route_en": "Chuo Line to Tanimachi 4-chome, change to the Tanimachi Line for Tanimachi 6-chome (1 min from exit 3)",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "個人の店は日曜・祝日に休むところがあります",
+   "last_en": "Small shops may close Sun and holidays",
+   "cost_ja": "電車は片道240円前後",
+   "cost_en": "About ¥240",
+   "yen": 240,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://osaka-info.jp/experience/ja/osaka/spot/520",
+    "https://www.mlit.go.jp/crd/city/mint/pdf/099osaka3.pdf"
+   ],
+   "area": "tanimachi"
+  },
+  {
+   "id": "kaiyukan",
+   "band": "30",
+   "name_ja": "海遊館（大阪港・天保山）",
+   "name_en": "Kaiyukan aquarium (Osaka Port)",
+   "short_ja": "ジンベエザメの水族館",
+   "short_en": "Whale-shark aquarium",
+   "kind_label_ja": "水族館",
+   "kind_label_en": "Aquarium",
+   "lat": 34.6545,
+   "lon": 135.4289,
+   "min": 15,
+   "what_ja": "大阪港の天保山にある大きな水族館。中央の大水槽をジンベエザメが泳ぎます。中央線で乗り換えなし。",
+   "what_en": "The big aquarium at Tempozan on Osaka Bay, with whale sharks in the central tank — direct on the Chuo Line.",
+   "do_ja": [
+    "大水槽のジンベエザメ",
+    "天保山の大観覧車"
+   ],
+   "do_en": [
+    "Whale sharks in the main tank",
+    "The Tempozan Ferris wheel"
+   ],
+   "route_ja": "Osaka Metro中央線で本町から大阪港、1番出口から徒歩約5分",
+   "route_en": "Chuo Line from Hommachi to Osakako, then about 5 min from exit 1",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "10:00〜20:00ごろ（入館は閉館の1時間前まで。日により違います）",
+   "last_en": "About 10:00–20:00 (last entry an hour before; varies by day)",
+   "cost_ja": "大人2,700〜3,500円（日によって変わる料金）",
+   "cost_en": "Adults ¥2,700–3,500 (date-based pricing)",
+   "yen": 3000,
+   "season_ja": "通年。雨の日も",
+   "season_en": "Year-round; rainy days too",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0727s03770/data.html",
+    "https://www.akippa.com/akichan/pickup/kaiyukan-access"
+   ],
+   "area": "bentencho"
+  },
+  {
+   "id": "shinsekai",
+   "band": "30",
+   "name_ja": "新世界・通天閣",
+   "name_en": "Shinsekai & Tsutenkaku",
+   "short_ja": "串カツ発祥の下町",
+   "short_en": "Old downtown where kushikatsu began",
+   "kind_label_ja": "下町・展望塔",
+   "kind_label_en": "Old downtown & tower",
+   "lat": 34.6525,
+   "lon": 135.5063,
+   "min": 10,
+   "what_ja": "通天閣の足元の下町。1929年創業の「串かつだるま」の総本店があり、ソースの二度づけ禁止はここから広まりました。",
+   "what_en": "The old downtown below Tsutenkaku, home of Kushikatsu Daruma (founded 1929), source of the no-double-dipping rule.",
+   "do_ja": [
+    "だるまの総本店で串カツ",
+    "ジャンジャン横丁"
+   ],
+   "do_en": [
+    "Kushikatsu at Daruma's original shop",
+    "Jan-Jan Yokocho"
+   ],
+   "route_ja": "Osaka Metro堺筋線で堺筋本町から恵美須町（4駅）、3番出口から徒歩約3分",
+   "route_en": "Sakaisuji Line from Sakaisuji-Hommachi to Ebisucho (four stops), 3 min from exit 3",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "店は夜まで",
+   "last_en": "Open into the evening",
+   "cost_ja": "電車240円前後",
+   "cost_en": "About ¥240",
+   "yen": 240,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/11883/",
+    "https://macaro-ni.jp/31640"
+   ],
+   "area": "shin-imamiya"
+  }
+ ],
+ "food": [
+  {
+   "id": "hakozushi",
+   "name_ja": "箱寿司（大阪寿司）",
+   "name_en": "Hako-zushi (Osaka pressed sushi)",
+   "what_ja": "鯛・焼き穴子・卵焼き・海老を木の型で押した寿司。1841年創業の吉野寿司が発祥とされ、「二寸六分の懐石」と呼ばれます。",
+   "what_en": "Sea bream, grilled conger, omelette and prawn pressed in a wooden box — 'kaiseki in a 2.6-inch square', credited to Yoshino Sushi (founded 1841).",
+   "order_ja": "箱寿司（持ち帰りもできます）",
+   "order_en": "Hako-zushi, to eat in or take away",
+   "where_ja": "淡路町の吉野寿司",
+   "where_en": "Yoshino Sushi, Awajimachi",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tabiiro.jp/gourmet/s/303286-osaka-yoshino-sushi/",
+    "https://www.timeout.jp/osaka/ja/%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3/yoshino-sushi"
+   ]
+  },
+  {
+   "id": "udonsuki",
+   "name_ja": "うどんすき",
+   "name_en": "Udon-suki",
+   "what_ja": "うどんを魚介や野菜と一緒にだしで煮る鍋。美々卯が発祥とされ、約250年前に堺で料亭「耳卯楼」として始まった店です。",
+   "what_en": "Udon simmered in stock with seafood and vegetables in a hotpot, credited to Mimiu, which began some 250 years ago as the Sakai restaurant Mimiu-ro.",
+   "order_ja": "うどんすき（2人前から）",
+   "order_en": "Udon-suki (from two servings)",
+   "where_ja": "平野町の美々卯 本店",
+   "where_en": "Mimiu main restaurant, Hiranomachi",
+   "season_ja": "冬が中心",
+   "season_en": "Best in winter",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/13439/",
+    "https://www.gltjp.com/ja/directory/item/19287/"
+   ]
+  },
+  {
+   "id": "senbajiru",
+   "name_ja": "船場汁",
+   "name_en": "Senba-jiru",
+   "what_ja": "塩鯖のあらでだしを取り、大根を煮た汁。月に2回ほどしか魚の出ない商家の奉公人の食事で、材料を使い切る船場の「始末」の料理です。",
+   "what_en": "Soup of salt-mackerel bones and daikon — a thrifty dish from merchant households, where apprentices saw fish only about twice a month and nothing was wasted.",
+   "order_ja": "冬の定食や郷土料理の店で「船場汁」",
+   "order_en": "Look for 'senba-jiru' on winter set menus",
+   "where_ja": "船場の和食店（冬が中心）",
+   "where_en": "Japanese restaurants in Senba, mostly in winter",
+   "season_ja": "冬",
+   "season_en": "Winter",
+   "src": [
+    "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/osaka.html"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "yoshino",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "吉野寿司",
+   "name_en": "Yoshino Sushi",
+   "why_ja": "1841年創業。箱寿司の発祥とされる大阪寿司の店です。",
+   "why_en": "Founded 1841; credited with creating hako-zushi.",
+   "order_ja": "箱寿司",
+   "order_en": "Hako-zushi",
+   "hours_ja": "昼11:00〜15:00ごろ（掲載で違います）",
+   "hours_en": "Lunch about 11:00–15:00 (listings vary)",
+   "closed_ja": "土・日曜・祝日",
+   "closed_en": "Sat, Sun and holidays",
+   "station_ja": "御堂筋線の本町駅・淀屋橋駅から徒歩約5分（淡路町3-4-14）",
+   "station_en": "About 5 min from Hommachi or Yodoyabashi (Awajimachi 3-4-14)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://tabiiro.jp/gourmet/s/303286-osaka-yoshino-sushi/",
+    "https://www.timeout.jp/osaka/ja/%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3/yoshino-sushi"
+   ]
+  },
+  {
+   "id": "mimiu",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "美々卯 本店",
+   "name_en": "Mimiu (main restaurant)",
+   "why_ja": "うどんすきの発祥とされる店。約250年前に堺の料亭「耳卯楼」として始まりました。",
+   "why_en": "The originator of udon-suki, which began about 250 years ago as the Sakai restaurant Mimiu-ro.",
+   "order_ja": "うどんすき",
+   "order_en": "Udon-suki",
+   "station_ja": "御堂筋線の淀屋橋駅・本町駅から徒歩約7分（平野町4-6-18）",
+   "station_en": "About 7 min from Yodoyabashi or Hommachi (Hiranomachi 4-6-18)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/13439/",
+    "https://retty.me/restaurant/100000024211"
+   ]
+  },
+  {
+   "id": "hiraoka",
+   "type": "shop",
+   "cat": "cafe",
+   "name_ja": "平岡珈琲店",
+   "name_en": "Hiraoka Coffee",
+   "why_ja": "1921年創業の喫茶店。2025年12月に瓦町の店を閉じ、2026年7月に元スタッフが4代目として堺筋本町で再開しました。",
+   "why_en": "A coffee house founded in 1921; it closed its Kawaramachi premises in December 2025 and reopened in Sakaisuji-Hommachi in July 2026 under a former staff member as fourth owner.",
+   "order_ja": "百年珈琲と百年ドーナツ",
+   "order_en": "'Hundred-year' coffee and doughnut",
+   "price_ja": "1,000円以下",
+   "price_en": "Under ¥1,000",
+   "station_ja": "Osaka Metro堺筋本町駅の近く（新しい住所は店の案内で確かめます）",
+   "station_en": "Near Sakaisuji-Hommachi Station (check the new address with the shop)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/article/25740",
+    "https://metronine.osaka/article_tour/20200306-coffee-shop"
+   ]
+  },
+  {
+   "id": "joysenba",
+   "type": "shop",
+   "cat": "market",
+   "name_ja": "ジョイ船場50（船場センタービル）",
+   "name_en": "Joy Senba 50 (Senba Center Building)",
+   "why_ja": "船場センタービル2・3号館の地下2階に約50店の飲食店が並ぶ食堂街。問屋で働く人の昼の店です。",
+   "why_en": "About 50 eateries on B2 of buildings 2–3 of the Senba Center Building, feeding the wholesale district at lunchtime.",
+   "order_ja": "定食・うどん・カレーの昼",
+   "order_en": "Set lunches, udon and curry",
+   "hours_ja": "9:00〜22:00ごろ（店により違います）",
+   "hours_en": "About 9:00–22:00 (varies by shop)",
+   "closed_ja": "日曜・祝日は休む店が多い",
+   "closed_en": "Many close Sun and holidays",
+   "station_ja": "本町駅・堺筋本町駅から地下で直結",
+   "station_en": "Linked underground with Hommachi and Sakaisuji-Hommachi stations",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/16992/",
+    "https://www.city.osaka.lg.jp/toshiseibi/cmsfiles/contents/0000266/266754/SEMBA_CENTER_BUILDING.pdf"
+   ]
+  },
+  {
+   "id": "ogurayama",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "小倉屋山本",
+   "name_en": "Ogurayama Yamamoto",
+   "why_ja": "1848年ごろ創業の昆布の店。「えびすめ」は塩ふき昆布の元祖とされ、大阪府の大阪産名品です。",
+   "why_en": "Kelp merchant from about 1848; 'Ebisume' is credited as the first salt-dusted kelp and is an Osaka-certified specialty.",
+   "order_ja": "えびすめ",
+   "order_en": "Ebisume",
+   "station_ja": "本社は南船場4丁目（本町駅から南へ徒歩約8分）。百貨店でも買えます",
+   "station_en": "Head office in Minami-Senba 4-chome, about 8 min south of Hommachi; also in department stores",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.pref.osaka.lg.jp/o120110/ryutai/meihin/ogurayayamamoto.html",
+    "https://zaikei.co.jp/releases/3371424/"
+   ]
+  },
+  {
+   "id": "harimaya",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "張子の虎（少彦名神社）",
+   "name_en": "Papier-mâché tiger charm (Sukunahikona Shrine)",
+   "why_ja": "文政年間（1818〜1830年）から授けられているとされる病除けのお守り。神農祭で授与されます。",
+   "why_en": "A charm against illness said to have been given out since the 1820s; handed out at the Shinno festival.",
+   "order_ja": "五葉笹に付けた張子の虎",
+   "order_en": "Paper tiger on a bamboo sprig",
+   "hours_ja": "神農祭は11月22・23日",
+   "hours_en": "Shinno festival, 22–23 November",
+   "station_ja": "堺筋線・京阪の北浜駅から徒歩約5分（道修町2丁目）",
+   "station_en": "About 5 min from Kitahama Station (Doshomachi 2-chome)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.veltra.com/jp/yokka/article/charm-of-sukunahiko-shrine/",
+    "https://www.city.osaka.lg.jp/kyoiku/cmsfiles/contents/0000673/673968/13.pdf"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "ikasuri",
+   "months": [
+    7
+   ],
+   "name_ja": "坐摩神社夏祭と大阪せともの祭",
+   "name_en": "Ikasuri summer festival & Osaka crockery festival",
+   "when_ja": "毎年7月21〜23日（23日が陶器神社）",
+   "when_en": "21–23 July each year (the 23rd at the Toki shrine)",
+   "what_ja": "神楽・太鼓の奉納、落語会。陶器神社の祭りでは割れた器の供養と食器の特売市。",
+   "what_en": "Kagura and drums, a rakugo show; on the 23rd, a blessing for broken dishes and a tableware sale.",
+   "src": [
+    "https://osaka-info.jp/event/ikasuri-summerfes-setomono/",
+    "https://www.nta.co.jp/kokunai/special/eventinfo/10626215.htm"
+   ]
+  },
+  {
+   "id": "himuro",
+   "months": [
+    7
+   ],
+   "name_ja": "難波神社 氷室祭",
+   "name_en": "Nanba Shrine Himuro festival",
+   "when_ja": "毎年7月20日（宵宮）・21日（本宮）",
+   "when_en": "20–21 July each year",
+   "what_ja": "夕方から砕いた氷が配られ、食べると夏ばてしないと言われます。境内に屋台。",
+   "what_en": "Crushed ice is handed out in the evening — said to ward off summer fatigue; stalls in the grounds.",
+   "src": [
+    "https://www.iwafu.com/en/events/1143219",
+    "https://osaka-info.jp/spot/nanbajinja/"
+   ]
+  },
+  {
+   "id": "rose",
+   "months": [
+    5,
+    10
+   ],
+   "name_ja": "靱公園のバラ",
+   "name_en": "Utsubo Park roses",
+   "when_ja": "春5月上旬〜6月上旬、秋10月。バラ祭は5月中旬の週末",
+   "when_en": "Spring early May–early June, autumn in October; rose festival on a mid-May weekend",
+   "what_ja": "約3,400株のバラ。入園無料。",
+   "what_en": "About 3,400 rose bushes; free.",
+   "src": [
+    "https://report.iko-yo.net/articles/18551",
+    "https://www.city.osaka.lg.jp/hodoshiryo/kensetsu/0000676979.html"
+   ]
+  },
+  {
+   "id": "tenjin",
+   "months": [
+    7
+   ],
+   "name_ja": "天神祭",
+   "name_en": "Tenjin Matsuri",
+   "when_ja": "毎年7月24・25日",
+   "when_en": "24–25 July",
+   "what_ja": "大阪天満宮の祭り。25日夕方の船渡御と花火。堺筋線で南森町へ2駅。",
+   "what_en": "Osaka Tenmangu's festival; boat procession and fireworks on the 25th. Two stops on the Sakaisuji Line.",
+   "src": [
+    "https://osaka-info.jp/event/osakatenmangu-tenjinsai/"
+   ]
+  },
+  {
+   "id": "runway",
+   "months": [
+    11
+   ],
+   "name_ja": "御堂筋ランウェイ",
+   "name_en": "Midosuji Runway",
+   "when_ja": "11月下旬の祝日（2026年は11月23日、14:00〜16:00）",
+   "when_en": "A late-November holiday (23 Nov 2026, 14:00–16:00)",
+   "what_ja": "淀屋橋〜船場中央の御堂筋がパレードの会場。11:30ごろ〜19:15ごろ交通規制。",
+   "what_en": "Midosuji from Yodoyabashi to Senba-chuo becomes a parade route; roads closed about 11:30–19:15.",
+   "src": [
+    "https://www.pref.osaka.lg.jp/hodo/fumin/o070080/prs_51249.html"
+   ]
+  },
+  {
+   "id": "shinno",
+   "months": [
+    11
+   ],
+   "name_ja": "神農祭（少彦名神社）",
+   "name_en": "Shinno Festival (Sukunahikona Shrine)",
+   "when_ja": "毎年11月22・23日",
+   "when_en": "22–23 November each year",
+   "what_ja": "大阪の祭りの「とめの祭り」。道修町の通りに露店が並び、病除けの張子の虎を授けます。",
+   "what_en": "Osaka's 'closing festival': stalls fill Doshomachi and paper tigers are given out against illness.",
+   "src": [
+    "https://www.city.osaka.lg.jp/kyoiku/cmsfiles/contents/0000673/673968/13.pdf",
+    "https://www.veltra.com/jp/yokka/article/charm-of-sukunahiko-shrine/"
+   ]
+  },
+  {
+   "id": "illumi",
+   "months": [
+    11,
+    12
+   ],
+   "name_ja": "御堂筋イルミネーション",
+   "name_en": "Midosuji Illumination",
+   "when_ja": "2026年は11月3日〜12月31日、17:00ごろ〜25:00",
+   "when_en": "3 Nov–31 Dec 2026, about 17:00–1:00",
+   "what_ja": "阪神前交差点から難波西口交差点まで。無料。",
+   "what_en": "From Hanshin-mae to Namba Nishiguchi crossing; free.",
+   "src": [
+    "https://www.city.osaka.lg.jp/hodoshiryo/keizaisenryaku/0000678946.html"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "weekend",
+   "text_ja": "船場は問屋とオフィスの町で、吉野寿司（土日祝休み）や船場センタービルの多くの店は週末に閉まります。食べ歩きは平日の昼に。",
+   "text_en": "Senba is an office and wholesale district: Yoshino Sushi (closed Sat, Sun and holidays) and many Senba Center shops shut at weekends — come on a weekday lunchtime.",
+   "src": [
+    "https://tabiiro.jp/gourmet/s/303286-osaka-yoshino-sushi/",
+    "https://www.gltjp.com/ja/directory/item/16992/"
+   ]
+  },
+  {
+   "id": "yotsubashi",
+   "text_ja": "本町駅の四つ橋線のホームは御堂筋線から西に離れ、乗り換えは地下通路を数分歩きます。",
+   "text_en": "Hommachi's Yotsubashi Line platforms are a few minutes' underground walk west of the Midosuji Line.",
+   "src": [
+    "https://osaka-info.jp/experience/ja/osaka/spot/452"
+   ]
+  },
+  {
+   "id": "hiraoka-moved",
+   "text_ja": "平岡珈琲店は瓦町の店を2025年12月に閉じ、2026年7月に堺筋本町へ移りました。古い地図の住所に行っても店はありません。",
+   "text_en": "Hiraoka Coffee left its Kawaramachi address in December 2025 and reopened in Sakaisuji-Hommachi in July 2026 — old map pins are wrong.",
+   "src": [
+    "https://rurubu.jp/andmore/article/25740"
+   ]
+  },
+  {
+   "id": "mengyo-book",
+   "text_ja": "綿業会館は会員制のクラブで、中を見られるのは原則第4土曜の予約制の見学会だけです。",
+   "text_en": "The Mengyo Kaikan is a private club — the interior is open only on booked tours, usually the fourth Saturday.",
+   "src": [
+    "https://osaka-info.jp/spot/mengyo-kaikan/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "船場の商人の町を歩く半日（平日）",
+   "title_en": "Half a day in merchant Senba (weekday)",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "少彦名神社にお参り、社務所3階のくすりの道修町資料館（日曜・祝日休み）",
+     "x_en": "Sukunahikona Shrine and the medicine museum on its office's third floor (closed Sun and holidays)"
+    },
+    {
+     "t": "10:45",
+     "x_ja": "淡路町の船場ビルディングの中庭をのぞく",
+     "x_en": "Peek into the Senba Building courtyard in Awajimachi"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "吉野寿司で箱寿司の昼（土日祝休み）",
+     "x_en": "Hako-zushi lunch at Yoshino Sushi (closed weekends and holidays)"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "船場センタービルを東西に歩き、問屋の店をのぞく",
+     "x_en": "Walk the Senba Center Building and browse the wholesalers"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "南御堂の芭蕉の句碑、坐摩神社へ",
+     "x_en": "Basho's haiku stone at Minami-Mido, then Ikasuri Shrine"
+    }
+   ],
+   "src": [
+    "https://osaka-info.jp/experience/ja/osaka/spot/555",
+    "https://www.city.osaka.lg.jp/toshiseibi/cmsfiles/contents/0000266/266754/Senba_building.pdf",
+    "https://tabiiro.jp/gourmet/s/303286-osaka-yoshino-sushi/"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日：地下と海遊館",
+   "title_en": "Rainy day: underground and the aquarium",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "本町駅から地下で船場センタービルへ。大阪舶来マートと問屋を見る",
+     "x_en": "Underground from Hommachi into the Senba Center Building: the import mart and wholesalers"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "地下2階のジョイ船場50で昼",
+     "x_en": "Lunch in Joy Senba 50 on B2"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "中央線で大阪港へ、海遊館",
+     "x_en": "Chuo Line to Osakako for the Kaiyukan"
+    },
+    {
+     "t": "15:30",
+     "x_ja": "中央線で本町に戻る",
+     "x_en": "Chuo Line back to Hommachi"
+    }
+   ],
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/16992/",
+    "https://www.walkerplus.com/spot/ar0727s03770/data.html"
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "子ども連れ：バラの公園と水族館",
+   "title_en": "With kids: rose park and aquarium",
+   "steps": [
+    {
+     "t": "9:30",
+     "x_ja": "靱公園で遊ぶ（5月・10月はバラ）",
+     "x_en": "Play in Utsubo Park (roses in May and October)"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "本町駅から中央線で大阪港",
+     "x_en": "Chuo Line from Hommachi to Osakako"
+    },
+    {
+     "t": "11:15",
+     "x_ja": "海遊館でジンベエザメ",
+     "x_en": "Whale sharks at the Kaiyukan"
+    },
+    {
+     "t": "14:30",
+     "x_ja": "天保山の大観覧車",
+     "x_en": "The Tempozan Ferris wheel"
+    }
+   ],
+   "src": [
+    "https://report.iko-yo.net/articles/18551",
+    "https://www.walkerplus.com/spot/ar0727s03770/data.html"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "夕方：御堂筋を心斎橋へ",
+   "title_en": "Evening: Midosuji down to Shinsaibashi",
+   "steps": [
+    {
+     "t": "16:30",
+     "x_ja": "北御堂から御堂筋を南へ（11〜12月は17時ごろ点灯）",
+     "x_en": "From Kita-Mido south down Midosuji (lights from about 17:00 in Nov–Dec)"
+    },
+    {
+     "t": "17:00",
+     "x_ja": "本町の分離帯の芭蕉終焉の地の碑を歩道から見る",
+     "x_en": "See Basho's marker on the median from the pavement"
+    },
+    {
+     "t": "17:30",
+     "x_ja": "心斎橋まで歩いて夕食",
+     "x_en": "Walk on to Shinsaibashi for dinner"
+    }
+   ],
+   "src": [
+    "https://www.city.osaka.lg.jp/hodoshiryo/keizaisenryaku/0000678946.html",
+    "https://www.mlit.go.jp/tagengo-db/en/R3-00491.html"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "midosuji",
+   "name_ja": "御堂筋のイチョウ（本町〜心斎橋）",
+   "name_en": "Midosuji ginkgoes (Hommachi–Shinsaibashi)",
+   "text_ja": "広い歩道から4列の並木をまっすぐ見通します。",
+   "text_en": "Look straight down the four rows of trees from the wide pavement.",
+   "best_ja": "11月下旬〜12月上旬の昼",
+   "best_en": "Late Nov–early Dec, daytime",
+   "src": [
+    "https://koyo.walkerplus.com/topics/article/1158419/"
+   ]
+  },
+  {
+   "id": "mengyo-lounge",
+   "name_ja": "綿業会館の談話室",
+   "name_en": "Mengyo Kaikan lounge",
+   "text_ja": "吹き抜けの天井と、壁一面のタイルのタペストリー。",
+   "text_en": "Double-height ceiling and a wall-sized tile tapestry.",
+   "best_ja": "第4土曜の見学会（予約）",
+   "best_en": "Fourth-Saturday tours (booking)",
+   "src": [
+    "https://osaka-info.jp/spot/mengyo-kaikan/"
+   ]
+  },
+  {
+   "id": "senba-court",
+   "name_ja": "船場ビルディングの中庭",
+   "name_en": "Senba Building courtyard",
+   "text_ja": "木のブロックの通路の先の、上から光の入る中庭。",
+   "text_en": "The sky-lit courtyard beyond the wood-block passage.",
+   "best_ja": "平日の昼",
+   "best_en": "Weekday daytime",
+   "src": [
+    "https://www.city.osaka.lg.jp/toshiseibi/cmsfiles/contents/0000266/266754/Senba_building.pdf"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "doshomachi",
+   "name_ja": "道修町通",
+   "name_en": "Doshomachi-dori",
+   "text_ja": "江戸時代から薬の問屋が並んだ通り。今も製薬会社の本社と、武田道修町ビル（1928年）などの近代建築があり、11月22・23日の神農祭で露店が並びます。",
+   "text_en": "The medicine wholesalers' street since the Edo period, still lined with drug-company offices and buildings like the 1928 Takeda Doshomachi Building; stalls fill it for the Shinno festival on 22–23 November.",
+   "src": [
+    "https://www.city.osaka.lg.jp/toshiseibi/cmsfiles/contents/0000266/266754/Takeda_Doshoumachi_Building.pdf",
+    "https://www.city.osaka.lg.jp/kyoiku/cmsfiles/contents/0000673/673968/13.pdf"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-basho",
+   "text_ja": "南御堂の庭で芭蕉の最期の句碑を見る（平日9:00〜17:00）。",
+   "text_en": "See Basho's last-haiku stone in Minami-Mido's garden (weekdays 9:00–17:00).",
+   "src": [
+    "https://osaka-info.jp/experience/ja/osaka/spot/635"
+   ]
+  },
+  {
+   "id": "mh-nanba",
+   "text_ja": "難波神社で「稲荷社文楽座跡」の碑を見る。「文楽」の名の生まれた場所です。",
+   "text_en": "Find the stone marking the Inari-sha Bunraku-za at Nanba Shrine — where the word 'bunraku' was born.",
+   "src": [
+    "https://osaka-info.jp/spot/nanbajinja/"
+   ]
+  },
+  {
+   "id": "mh-utsubo",
+   "text_ja": "本町駅から西へ5分の靱公園のバラ園を一周する（無料）。",
+   "text_en": "A loop of Utsubo Park's rose garden, 5 min west of the station (free).",
+   "src": [
+    "https://report.iko-yo.net/articles/18551"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-underground",
+   "text_ja": "本町駅・堺筋本町駅と「船場センタービル」は地下でつながり、雨でも濡れずに歩けます。",
+   "text_en": "Hommachi and Sakaisuji-Hommachi stations connect underground with the Senba Center Building — dry all the way.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/16992/"
+   ]
+  },
+  {
+   "id": "acc-park",
+   "text_ja": "「靱公園」は平らで、入園無料・常時開放。ベビーカーで回れます。",
+   "text_en": "Utsubo Park is flat, free and always open — easy with a stroller.",
+   "src": [
+    "https://report.iko-yo.net/articles/18551"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

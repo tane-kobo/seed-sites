@@ -1,0 +1,45 @@
+{
+ "id": "gujo",
+ "name_ja": "郡上八幡",
+ "name_en": "Gujo Hachiman",
+ "prefecture_ja": "岐阜県",
+ "prefecture_en": "Gifu",
+ "region": "chubu",
+ "tags": [
+  "heritage"
+ ],
+ "page_en": "https://tane-kobo.github.io/seed-sites/hotel-total/en/area/gujo.html",
+ "page_ja": "https://tane-kobo.github.io/seed-sites/hotel-total/area/gujo.html",
+ "generated": "2026-12-30",
+ "lodging_tax": [],
+ "taxi_fare": null,
+ "base_station": {
+  "name_ja": "郡上八幡",
+  "name_en": "郡上八幡",
+  "lat": 35.74162,
+  "lon": 136.94736,
+  "operators": [
+   "長良川鉄道"
+  ]
+ },
+ "stations_within_10min_walk": 1,
+ "stations_within_20min_walk": 1,
+ "same_name_stations": [],
+ "sights": [
+  {
+   "name_en": "Gujo Hachiman Castle",
+   "name_ja": "郡上八幡城",
+   "nearest_station_ja": "郡上八幡",
+   "straight_line_m_from_base": 0
+  }
+ ],
+ "walk_assumption": "80 m per minute; straight-line distance between station coordinates",
+ "sources": [
+  {
+   "what": "stations and lines",
+   "name": "Based on National Land Numerical Information (Railway data, N02-24), MLIT Japan",
+   "license": "CC BY 4.0",
+   "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2024.html"
+  }
+ ]
+}

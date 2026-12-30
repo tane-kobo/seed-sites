@@ -1,0 +1,596 @@
+{
+ "town_ja": [
+  "北九州市門司区の北端、関門海峡の対岸に山口県下関市を望む港町。明治から昭和初期に国際貿易港として栄え、当時の洋館と1914年築の門司港駅が残ります。",
+  "港の一帯は「門司港レトロ」として整備され、焼きカレーの店が集まります。北の和布刈には関門トンネル人道の入口があり、海峡の下を歩いて下関へ。",
+  "唐戸（下関）へは関門汽船の連絡船で約5分。小倉へはJR鹿児島本線で約12分です。"
+ ],
+ "town_en": [
+  "The port at the northern tip of Moji Ward, Kitakyushu, facing Shimonoseki across the Kanmon Strait. It flourished as an international trade port from Meiji to early Showa, and Western-style buildings and the 1914 station remain.",
+  "The harbour was restored as 'Mojiko Retro', with baked-curry restaurants clustered around it. North at Mekari is the entrance to the pedestrian tunnel under the strait to Shimonoseki.",
+  "Kanmon Kisen ferries reach Karato (Shimonoseki) in about 5 min; Kokura is about 12 min on the JR Kagoshima Line."
+ ],
+ "sight_notes": {
+  "station": {
+   "tip_ja": "正面の大時計は大正7年の取り付けで、歴史的価値から復原後も残されました。",
+   "tip_en": "The front clock, added in 1918, was kept in the restoration for its historical value.",
+   "miss_ja": "1929年に付けられた正面の大きな庇は復原で外されています。",
+   "miss_en": "The large 1929 front canopy was removed in the restoration.",
+   "src": [
+    "https://www.city.kitakyushu.lg.jp/moji/w1100456.html",
+    "https://trafficnews.jp/post/66701",
+    "https://www.traicy.com/?p=106145"
+   ]
+  },
+  "jindo": {
+   "tip_ja": "エレベーターで地下へ降りて通行。両側のスタンプを押して案内所で「関門TOPPA!記念証」がもらえます。",
+   "tip_en": "Take the lift down; stamp at both ends to get the 'Kanmon TOPPA!' certificate.",
+   "src": [
+    "https://www.crossroadfukuoka.jp/spot/11798",
+    "https://matcha-jp.com/jp/1877"
+   ]
+  },
+  "retro": {
+   "tip_ja": "伽哩本舗 門司港レトロ店は門司港駅の目の前。",
+   "tip_en": "Curry Honpo's Mojiko Retro branch faces the station.",
+   "src": [
+    "https://tabelog.com/matome/22370/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "karato",
+   "band": "30",
+   "name_ja": "唐戸（山口県下関市）",
+   "name_en": "Karato (Shimonoseki)",
+   "short_ja": "唐戸",
+   "short_en": "Karato",
+   "kind_label_ja": "連絡船で5分の対岸",
+   "kind_label_en": "Five minutes across by ferry",
+   "lat": 33.9567,
+   "lon": 130.9422,
+   "min": 10,
+   "what_ja": "関門海峡の対岸、下関の港町。唐戸市場があります。",
+   "what_en": "Shimonoseki's harbour across the strait, home to Karato Market.",
+   "do_ja": [
+    "唐戸市場",
+    "連絡船と人道で一周"
+   ],
+   "do_en": [
+    "Karato Market",
+    "Loop by ferry and tunnel"
+   ],
+   "route_ja": "関門汽船の連絡船で門司港から約5分",
+   "route_en": "Kanmon Kisen ferry from Mojiko, about 5 min",
+   "freq_ja": "20分間隔（平日6時台、土日祝7時台〜21時頃）",
+   "freq_en": "Every 20 min (from 6:00 weekdays, 7:00 weekends, to about 21:00)",
+   "last_ja": "最終は21時頃",
+   "last_en": "Last around 21:00",
+   "cost_ja": "運賃は関門汽船で確認",
+   "cost_en": "Check fares with Kanmon Kisen",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 400,
+   "src": [
+    "https://tabi-mag.jp/ya0058",
+    "https://www.mlit.go.jp/tagengo-db/en/R5-00682.html"
+   ]
+  },
+  {
+   "id": "mekari",
+   "band": "30",
+   "name_ja": "和布刈公園・和布刈神社",
+   "name_en": "Mekari Park & Shrine",
+   "short_ja": "和布刈",
+   "short_en": "Mekari",
+   "kind_label_ja": "関門橋の足元",
+   "kind_label_en": "Below the Kanmon Bridge",
+   "lat": 33.9595,
+   "lon": 130.9622,
+   "min": 15,
+   "what_ja": "関門海峡に面した九州の北端の一帯。関門トンネル人道の入口の近く。",
+   "what_en": "Kyushu's northern tip on the strait, by the tunnel entrance.",
+   "do_ja": [
+    "関門橋と海峡",
+    "人道と組み合わせる"
+   ],
+   "do_en": [
+    "Bridge and strait",
+    "Pair with the tunnel"
+   ],
+   "route_ja": "門司港駅から西鉄バス和布刈行き「和布刈神社前」",
+   "route_en": "Nishitetsu bus for Mekari from Mojiko Station to 'Mekari Jinja-mae'",
+   "freq_ja": "バスは1時間に1〜2本",
+   "freq_en": "1–2 buses an hour",
+   "last_ja": "帰りのバスを確認",
+   "last_en": "Check the return bus",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 0,
+   "src": [
+    "https://www.crossroadfukuoka.jp/spot/11798",
+    "https://rurubu.jp/andmore/spot/80037643"
+   ]
+  },
+  {
+   "id": "kokura",
+   "band": "30",
+   "area": "kokura",
+   "name_ja": "小倉",
+   "name_en": "Kokura",
+   "short_ja": "小倉",
+   "short_en": "Kokura",
+   "kind_label_ja": "城と市場の町",
+   "kind_label_en": "Castle and market town",
+   "lat": 33.8869,
+   "lon": 130.8833,
+   "min": 12,
+   "what_ja": "小倉城、旦過市場、焼うどん発祥の店。",
+   "what_en": "Kokura Castle, Tanga Market and the birthplace of yaki-udon.",
+   "do_ja": [
+    "小倉城",
+    "だるま堂の焼うどん"
+   ],
+   "do_en": [
+    "Kokura Castle",
+    "Yaki-udon at Darumado"
+   ],
+   "route_ja": "JR鹿児島本線で小倉駅",
+   "route_en": "JR Kagoshima Line to Kokura",
+   "freq_ja": "1時間に数本",
+   "freq_en": "Several trains an hour",
+   "last_ja": "夜まで列車あり",
+   "last_en": "Trains into the evening",
+   "cost_ja": "区間で異なります",
+   "cost_en": "By distance",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 280,
+   "src": [
+    "https://www.trvlogue.com/ja/kokura-castle-kitakyushu-guide",
+    "https://www.walkerplus.com/article/118480/"
+   ]
+  },
+  {
+   "id": "jindo-mouth",
+   "band": "walk",
+   "name_ja": "関門トンネル人道 門司側入口",
+   "name_en": "Tunnel entrance (Moji side)",
+   "short_ja": "人道口",
+   "short_en": "Tunnel entrance",
+   "kind_label_ja": "海峡の下を歩く入口",
+   "kind_label_en": "Gateway under the strait",
+   "lat": 33.9608,
+   "lon": 130.9626,
+   "min": 15,
+   "what_ja": "エレベーターで地下へ降り、約780mを歩いて下関へ。",
+   "what_en": "Lift down and walk about 780 m to Shimonoseki.",
+   "do_ja": [
+    "県境の表示",
+    "記念証"
+   ],
+   "do_en": [
+    "Prefecture border marker",
+    "Certificate"
+   ],
+   "route_ja": "門司港駅から西鉄バス和布刈行きで約15分「関門トンネル人道口」",
+   "route_en": "Nishitetsu bus for Mekari, about 15 min to 'Kanmon Tunnel Jindo-guchi'",
+   "freq_ja": "バスは1時間に1〜2本",
+   "freq_en": "1–2 buses an hour",
+   "last_ja": "人道は22:00まで",
+   "last_en": "Tunnel open until 22:00",
+   "cost_ja": "歩行者無料",
+   "cost_en": "Free on foot",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 0,
+   "src": [
+    "https://rurubu.jp/andmore/spot/80037643",
+    "https://www.crossroadfukuoka.jp/spot/11798"
+   ]
+  },
+  {
+   "id": "hakata",
+   "band": "90",
+   "area": "hakata",
+   "name_ja": "博多",
+   "name_en": "Hakata",
+   "short_ja": "博多",
+   "short_en": "Hakata",
+   "kind_label_ja": "九州の玄関口",
+   "kind_label_en": "Kyushu's gateway",
+   "lat": 33.5897,
+   "lon": 130.4207,
+   "min": 36,
+   "what_ja": "小倉から新幹線で博多へ。",
+   "what_en": "Shinkansen from Kokura to Hakata.",
+   "do_ja": [
+    "屋台",
+    "博多ラーメン"
+   ],
+   "do_en": [
+    "Yatai",
+    "Hakata ramen"
+   ],
+   "route_ja": "JR鹿児島本線で小倉、山陽新幹線で博多",
+   "route_en": "JR Kagoshima Line to Kokura, then the Sanyo Shinkansen to Hakata",
+   "freq_ja": "新幹線は1時間に数本",
+   "freq_en": "Several Shinkansen an hour",
+   "last_ja": "夜まで列車あり",
+   "last_en": "Trains into the evening",
+   "cost_ja": "区間で異なります",
+   "cost_en": "By distance",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 2500,
+   "src": [
+    "https://trafficnews.jp/post/66701"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "yakicurry",
+   "name_ja": "焼きカレー",
+   "name_en": "Baked curry",
+   "what_ja": "ご飯にカレーとチーズ・卵をのせてオーブンで焼いた門司港の名物。",
+   "what_en": "Curry over rice topped with cheese and egg and baked — Mojiko's speciality.",
+   "order_ja": "伽哩本舗のシーフード焼きカレー、ふくの焼きカレー",
+   "order_en": "Curry Honpo's seafood or fugu baked curry",
+   "where_ja": "伽哩本舗、BEAR FRUITS、こがねむし",
+   "where_en": "Curry Honpo, Bear Fruits, Koganemushi",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tabelog.com/matome/22370/",
+    "https://www.mapple.net/article/7829/",
+    "https://mojiko.info/eat/images/yakicurry.pdf"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "curryhonpo",
+   "cat": "food",
+   "name_ja": "伽哩本舗 門司港レトロ店",
+   "name_en": "Curry Honpo Mojiko Retro",
+   "why_ja": "門司港駅の目の前の焼きカレー専門店。",
+   "why_en": "A baked-curry specialist facing Mojiko Station.",
+   "order_ja": "シーフードの焼きカレー、ふくの焼きカレー",
+   "order_en": "Seafood or fugu baked curry",
+   "station_ja": "門司港駅前",
+   "station_en": "Opposite Mojiko Station",
+   "src": [
+    "https://tabelog.com/matome/22370/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "bearfruits",
+   "cat": "cafe",
+   "name_ja": "BEAR FRUITS（ベアーフルーツ）",
+   "name_en": "Bear Fruits",
+   "why_ja": "門司港センタービル1階のカフェ。チーズの下に卵黄が隠れた「スーパー焼きカレー」。",
+   "why_en": "A cafe in the Mojiko Center Building with the 'Super Baked Curry', an egg yolk hidden under the cheese.",
+   "order_ja": "スーパー焼きカレー",
+   "order_en": "Super baked curry",
+   "station_ja": "門司港駅から徒歩2分",
+   "station_en": "A 2-min walk from the station",
+   "src": [
+    "https://tabelog.com/matome/22370/",
+    "https://www.mapple.net/article/7829/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "koganemushi",
+   "cat": "cafe",
+   "name_ja": "こがねむし",
+   "name_en": "Koganemushi",
+   "why_ja": "14席の小さな喫茶店の焼きカレー。",
+   "why_en": "Baked curry at a 14-seat coffee shop.",
+   "order_ja": "焼きカレー",
+   "order_en": "Baked curry",
+   "station_ja": "門司港駅から徒歩8分",
+   "station_en": "An 8-min walk from the station",
+   "src": [
+    "https://tabelog.com/matome/22370/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  }
+ ],
+ "calendar": [
+  {
+   "id": "night",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "name_ja": "門司港レトロの夜",
+   "name_en": "Mojiko Retro at night",
+   "when_ja": "毎晩",
+   "when_en": "Nightly",
+   "what_ja": "駅舎と洋館の灯り、対岸の下関の夜景。",
+   "what_en": "Lit station and buildings with Shimonoseki across the water.",
+   "src": [
+    "https://www.city.kitakyushu.lg.jp/moji/w1100456.html",
+    "https://www.mapple.net/article/7829/"
+   ]
+  },
+  {
+   "id": "jindo",
+   "months": [
+    12,
+    1
+   ],
+   "name_ja": "関門トンネル人道の年末年始",
+   "name_en": "Tunnel over New Year",
+   "when_ja": "無休（6:00〜22:00）",
+   "when_en": "Open daily (6:00–22:00)",
+   "what_ja": "年末年始も通行できます。",
+   "what_en": "Open through New Year.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80037643"
+   ]
+  },
+  {
+   "id": "boat",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "name_ja": "関門連絡船",
+   "name_en": "Kanmon ferry",
+   "when_ja": "毎日20分間隔",
+   "when_en": "Every 20 min daily",
+   "what_ja": "門司港〜唐戸 約5分。",
+   "what_en": "Mojiko–Karato about 5 min.",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/en/R5-00682.html"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "curry",
+   "text_ja": "「伽哩本舗」など焼きカレーの人気店は昼の時間帯に待ちが出ます。料金の掲載は古いものがあるため、店頭で確認します。",
+   "text_en": "Popular baked-curry shops have lunchtime waits; listed prices may be outdated.",
+   "src": [
+    "https://tabelog.com/matome/22370/",
+    "https://www.mapple.net/article/7829/"
+   ]
+  },
+  {
+   "id": "jindo",
+   "text_ja": "関門トンネル人道は22:00まで。自転車は押して通行し、20円かかります。",
+   "text_en": "The pedestrian tunnel closes at 22:00; bicycles must be walked and cost ¥20.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80037643",
+    "https://matcha-jp.com/jp/1877"
+   ]
+  },
+  {
+   "id": "boat",
+   "text_ja": "連絡船の最終は21時頃。下関側で遅くなる場合は人道（22:00まで）かJRで戻ります。",
+   "text_en": "The last ferry is around 21:00; later, return via the tunnel (until 22:00) or JR.",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/en/R5-00682.html",
+    "https://rurubu.jp/andmore/spot/80037643"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "海峡を歩いて一周",
+   "title_en": "Walking loop across the strait",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "門司港駅の駅舎",
+     "x_en": "Mojiko Station building"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "西鉄バスで「関門トンネル人道口」（約15分）",
+     "x_en": "Nishitetsu bus to 'Kanmon Tunnel Jindo-guchi' (about 15 min)"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "人道を歩いて下関へ（約15分）",
+     "x_en": "Walk the tunnel to Shimonoseki (about 15 min)"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "唐戸から連絡船で門司港へ（約5分）",
+     "x_en": "Ferry from Karato back to Mojiko (about 5 min)"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "伽哩本舗で焼きカレー",
+     "x_en": "Baked curry at Curry Honpo"
+    }
+   ],
+   "src": [
+    "https://www.city.kitakyushu.lg.jp/moji/w1100456.html",
+    "https://rurubu.jp/andmore/spot/80037643",
+    "https://www.crossroadfukuoka.jp/spot/11798",
+    "https://www.mlit.go.jp/tagengo-db/en/R5-00682.html",
+    "https://tabelog.com/matome/22370/"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "夜の門司港レトロ",
+   "title_en": "Mojiko Retro at night",
+   "steps": [
+    {
+     "t": "17:30",
+     "x_ja": "BEAR FRUITSで焼きカレー",
+     "x_en": "Baked curry at Bear Fruits"
+    },
+    {
+     "t": "18:30",
+     "x_ja": "灯りのともる駅舎と洋館",
+     "x_en": "The lit station and buildings"
+    },
+    {
+     "t": "19:30",
+     "x_ja": "JRで小倉へ（約12分）",
+     "x_en": "JR to Kokura (about 12 min)"
+    }
+   ],
+   "src": [
+    "https://tabelog.com/matome/22370/",
+    "https://www.city.kitakyushu.lg.jp/moji/w1100456.html"
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "子ども連れ：海の下と船",
+   "title_en": "With children: under the sea and on a boat",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "関門トンネル人道で県境をまたぐ",
+     "x_en": "Straddle the prefecture border in the tunnel"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "スタンプを集めて記念証",
+     "x_en": "Collect stamps for the certificate"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "連絡船で門司港へ",
+     "x_en": "Ferry back to Mojiko"
+    }
+   ],
+   "src": [
+    "https://www.crossroadfukuoka.jp/spot/11798",
+    "https://matcha-jp.com/jp/1877",
+    "https://www.mlit.go.jp/tagengo-db/en/R5-00682.html"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-station",
+   "name_ja": "門司港駅の正面",
+   "name_en": "Mojiko Station facade",
+   "text_ja": "1914年の姿に復原した駅舎と大正7年の大時計。",
+   "text_en": "The station restored to 1914 with its 1918 clock.",
+   "best_ja": "夜のライトアップ",
+   "best_en": "Lit at night",
+   "src": [
+    "https://www.city.kitakyushu.lg.jp/moji/w1100456.html",
+    "https://trafficnews.jp/post/66701"
+   ]
+  },
+  {
+   "id": "v-border",
+   "name_ja": "人道の県境",
+   "name_en": "Tunnel border",
+   "text_ja": "「福岡県｜山口県」の境の表示。",
+   "text_en": "The 'Fukuoka | Yamaguchi' line.",
+   "best_ja": "いつでも",
+   "best_en": "Any time",
+   "src": [
+    "https://matcha-jp.com/jp/1877"
+   ]
+  },
+  {
+   "id": "v-strait",
+   "name_ja": "連絡船から見る関門海峡",
+   "name_en": "Strait from the ferry",
+   "text_ja": "門司港と唐戸を結ぶ5分の船上。",
+   "text_en": "Five minutes on the water between Mojiko and Karato.",
+   "best_ja": "夕方",
+   "best_en": "Dusk",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/en/R5-00682.html"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "st-retro",
+   "name_ja": "門司港レトロ",
+   "name_en": "Mojiko Retro",
+   "text_ja": "門司港駅から海峡プラザにかけての港の一帯。",
+   "text_en": "The harbourfront from the station to Kaikyo Plaza.",
+   "src": [
+    "https://www.mapple.net/article/7829/",
+    "https://www.city.kitakyushu.lg.jp/moji/w1100456.html"
+   ]
+  }
+ ],
+ "baths": [],
+ "more_hour": [
+  {
+   "id": "mh-jindo",
+   "text_ja": "関門トンネル人道で県境をまたぐ（往復約30分、無料）。",
+   "text_en": "Cross the border in the tunnel (about 30 min return, free).",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80037643"
+   ]
+  },
+  {
+   "id": "mh-boat",
+   "text_ja": "連絡船で唐戸へ往復（片道約5分）。",
+   "text_en": "Round trip to Karato by ferry (5 min each way).",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/en/R5-00682.html"
+   ]
+  },
+  {
+   "id": "mh-station",
+   "text_ja": "門司港駅の駅舎の大時計と復原の跡を見る。",
+   "text_en": "Look at the station's clock and restoration details.",
+   "src": [
+    "https://trafficnews.jp/post/66701"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-lift",
+   "text_ja": "関門トンネル人道は両側ともエレベーターで地下へ降ります。全長約780m、徒歩約15分。",
+   "text_en": "Both ends of the tunnel have lifts; it's about 780 m, 15 min on foot.",
+   "src": [
+    "https://www.crossroadfukuoka.jp/spot/11798",
+    "https://matcha-jp.com/jp/1877"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

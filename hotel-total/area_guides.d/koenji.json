@@ -1,0 +1,128 @@
+{
+ "tagline_ja": "古着の聖地、1933年の銭湯 小杉湯、8月末に延べ100万人が集まる阿波おどり",
+ "tagline_en": "A vintage-clothing mecca, the 1933 bathhouse Kosugiyu, and an Awa Odori that draws a million in late August",
+ "intro_ja": "高円寺は、新宿からJR中央線で約7分の、古着とライブハウスと飲み屋の町です。下北沢・三軒茶屋と並ぶ「古着の聖地」ですが、店は一本の通りに固まらず駅の南北に散らばっていて、初めてだと見つけにくいほど。北口の純情商店街と庚申通りを抜けると、1933年創業で国の登録有形文化財の銭湯、小杉湯。8月最後の週末は東京高円寺阿波おどりで、延べ100万人を超える人が集まります。",
+ "intro_en": "Koenji, about 7 min from Shinjuku on the JR Chuo Line, is a town of vintage clothes, live houses and bars. It's called a vintage mecca alongside Shimokitazawa and Sangenjaya, but the shops are scattered north and south of the station rather than in one strip, so first-timers often struggle to find them. Through the Junjo and Koshin-dori shopping streets north of the station is Kosugiyu, a 1933 bathhouse registered as a national cultural property. On the last weekend of August, the Tokyo Koenji Awa Odori draws over a million visits.",
+ "known_for": [
+  "shopping",
+  "local-life",
+  "nightlife",
+  "festivals"
+ ],
+ "feel": {
+  "price": 1,
+  "pace": "lively",
+  "night": "lively",
+  "best_time_ja": "週末の午後〜夜。8月最後の週末の阿波おどり",
+  "best_time_en": "Weekend afternoons into night; the Awa Odori on the last weekend of August"
+ },
+ "stay_if_ja": [
+  "新宿に近い、飾らない町に泊まりたい"
+ ],
+ "stay_if_en": [
+  "You want an unpolished neighbourhood close to Shinjuku"
+ ],
+ "skip_if_ja": [
+  "分かりやすい名所や新しい店を探している"
+ ],
+ "skip_if_en": [
+  "You want obvious sights or new, polished shops"
+ ],
+ "highlights": [
+  {
+   "id": "furugi",
+   "name_ja": "高円寺の古着屋",
+   "name_en": "Koenji vintage shops",
+   "type": "shopping",
+   "desc_ja": "駅の南北に散らばる古着屋。上質な大人向けの店が多い印象。",
+   "desc_en": "Vintage shops scattered north and south of the station, many leaning to quality, grown-up pieces.",
+   "mins": 120,
+   "book": "no",
+   "tags": [
+    "rainy_day"
+   ],
+   "commons_query": "Koenji vintage",
+   "wikipedia_en": "Kōenji",
+   "lat": 35.7045,
+   "lon": 139.65
+  },
+  {
+   "id": "kosugiyu",
+   "name_ja": "小杉湯",
+   "name_en": "Kosugiyu",
+   "type": "onsen",
+   "desc_ja": "1933年創業の銭湯。2021年に国の登録有形文化財。",
+   "desc_en": "A bathhouse from 1933, registered as a national tangible cultural property in 2021.",
+   "mins": 60,
+   "cost_ja": "600円から",
+   "cost_en": "From ¥600",
+   "fee": 600,
+   "book": "no",
+   "tags": [],
+   "commons_query": "Kosugiyu Koenji",
+   "wikipedia_en": "Kōenji",
+   "lat": 35.7075,
+   "lon": 139.6505
+  },
+  {
+   "id": "awaodori",
+   "name_ja": "東京高円寺阿波おどり",
+   "name_en": "Tokyo Koenji Awa Odori",
+   "type": "culture",
+   "desc_ja": "8月最後の週末。駅周辺の商店街と高南通りの9演舞場。",
+   "desc_en": "Last weekend of August, on nine stages along the shopping streets and Konan-dori.",
+   "mins": 180,
+   "cost_ja": "屋外は無料、舞台公演2,500円",
+   "cost_en": "Street dancing free; stage show ¥2,500",
+   "fee": 0,
+   "when_ja": "8月下旬の土日 17:00〜20:00",
+   "when_en": "A late-August weekend, 17:00–20:00",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Koenji Awa Odori",
+   "wikipedia_en": "Kōenji Awa Odori",
+   "lat": 35.705,
+   "lon": 139.6496
+  }
+ ],
+ "half_day": [
+  0,
+  1
+ ],
+ "budget": {
+  "lunch": [
+   800,
+   1500
+  ],
+  "dinner": [
+   2000,
+   4000
+  ],
+  "drink": [
+   400,
+   700
+  ],
+  "cafe": [
+   500,
+   900
+  ]
+ },
+ "local_take_ja": "古着屋は駅の南北に散らばっているため、南のパル商店街を起点に地図を見ながら回ると効率的です。締めは小杉湯。阿波おどりの週末は延べ100万人超の人出となります。",
+ "local_take_en": "Vintage shops are scattered north and south of the station; starting from Pal street in the south with a map is the efficient approach. Finish at Kosugiyu. Awa Odori weekend draws over a million visits.",
+ "good_to_know_ja": [
+  "新宿へJR中央線で約7分",
+  "小杉湯の隣に「小杉湯となり」（9:00〜22:00、木曜休）"
+ ],
+ "good_to_know_en": [
+  "About 7 min to Shinjuku on the JR Chuo Line",
+  "Next door, 'Kosugiyu Tonari' (9:00–22:00, closed Thu) offers coworking and a café"
+ ],
+ "sources": [
+  "https://www.timeout.jp/tokyo/ja/ショッピング/高円寺-古着屋20選",
+  "https://www.timeout.jp/tokyo/ja/things-to-do/kosugiyu",
+  "https://www.city.suginami.tokyo.jp/documents/26419/r080818kouenjiawaodori.pdf",
+  "https://rurubu.jp/andmore/spot/20003057"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

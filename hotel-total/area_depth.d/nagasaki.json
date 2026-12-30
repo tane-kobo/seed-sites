@@ -1,0 +1,898 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "港を山が囲む坂の町。北の浦上（平和公園・原爆資料館）、港の出島と新地中華街、南の丘の洋館（グラバー園・大浦天主堂）、東の中島川（眼鏡橋）を路面電車がつなぎます。",
+  "1945年8月9日の原爆の記憶と、鎖国の時代にオランダ・中国と交易した港の歴史が、町の中で隣り合っています。",
+  "食べ物は四海樓が始めたとされるちゃんぽんと皿うどん、寛永元年創業の福砂屋のカステラ、ツル茶んのトルコライスとミルクセーキ、角煮まんじゅう。"
+ ],
+ "town_en": [
+  "A hillside city wrapped round its harbour. The streetcar links Urakami in the north (Peace Park, Atomic Bomb Museum), Dejima and Shinchi Chinatown by the port, the western houses on the southern hill (Glover Garden, Oura Cathedral) and the Nakashima River with Megane-bashi to the east.",
+  "The memory of the atomic bomb of 9 August 1945 sits beside the history of a port that traded with the Dutch and Chinese through the closed-country centuries.",
+  "Eat champon and sara-udon (credited to Shikairo), castella from Fukusaya (founded 1624), Turkish rice and milkshake at Tsuru-chan, and braised-pork kakuni buns."
+ ],
+ "sight_notes": {
+  "peace": {
+   "tip_ja": "資料館は8:30開館。8月7〜9日は20:00まで開いています。平和公園と資料館は路面電車で隣の電停（平和公園・原爆資料館）です。",
+   "tip_en": "The museum opens at 8:30 and stays open to 20:00 on 7–9 August. The park and museum are on neighbouring streetcar stops (Heiwa Koen and Genbaku Shiryokan).",
+   "miss_ja": "料金は2026年4月に改定が告知されています。窓口で確かめます。",
+   "miss_en": "A fee revision was announced from April 2026 — confirm at the counter.",
+   "src": [
+    "https://www.city.nagasaki.lg.jp/sisetsu/5090000/p031566.html"
+   ]
+  },
+  "glover": {
+   "tip_ja": "8:00開園なので、朝のうちに入ると団体より先に回れます。土曜・祝前日・7月中旬〜10月上旬・クリスマスの時期は夜まで延長があります。",
+   "tip_en": "It opens at 8:00 — go early to beat the tour groups. Hours extend into the evening on Saturdays, pre-holidays, mid-July to early October and over Christmas.",
+   "combo_ja": "大浦天主堂は入口のすぐ下。2つで約2時間です。",
+   "combo_en": "Oura Cathedral is just below the entrance; allow about two hours for both.",
+   "src": [
+    "https://www.mapple.net/region/a0702010104_g04000000_s-situation=couple/spot/"
+   ]
+  },
+  "dejima": {
+   "tip_ja": "21:00まで開いているので、夕方から入って夜の出島を歩けます。路面電車1系統の出島電停の前です。",
+   "tip_en": "Open until 21:00, so you can go in late afternoon and see it after dark; it's right by Dejima stop on streetcar line 1.",
+   "miss_ja": "再入場はできません。一周で短くても45分、じっくりなら2〜3時間。",
+   "miss_en": "No re-entry. A loop takes at least 45 min, two to three hours if you read everything.",
+   "src": [
+    "https://nagasakidejima.jp/en/",
+    "https://www.walkerplus.com/article/1006262/amp/"
+   ]
+  },
+  "inasayama": {
+   "tip_ja": "長崎駅前から長崎バス3・4番系統で「ロープウェイ前」（徒歩約2分）。上りの最終は21:00。",
+   "tip_en": "Nagasaki Bus routes 3 or 4 from the station to 'Ropeway-mae' (2 min walk); last ropeway up is 21:00.",
+   "miss_ja": "6月上旬〜7月上旬は定期整備で運休する期間があり、強風でも止まります。",
+   "miss_en": "It closes for maintenance for a stretch between early June and early July, and stops in strong wind.",
+   "src": [
+    "https://www.jtb.co.jp/leisure/fg/qKS006373",
+    "https://rurubu.jp/andmore/spot/80039322"
+   ]
+  },
+  "megane": {
+   "tip_ja": "護岸の石の中にハートの形の石が20個前後あるとされます。",
+   "tip_en": "About twenty heart-shaped stones are said to be set into the river walls — locals hunt for them.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/12785",
+    "https://tabi-mag.jp/ns0090"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "urakami",
+   "band": "walk",
+   "name_ja": "浦上天主堂",
+   "name_en": "Urakami Cathedral",
+   "short_ja": "浦上天主堂",
+   "short_en": "Urakami",
+   "kind_label_ja": "被爆した教会",
+   "kind_label_en": "Bombed cathedral",
+   "lat": 32.7795,
+   "lon": 129.8679,
+   "min": 10,
+   "what_ja": "爆心地から約500mでほぼ全壊した教会。前庭には焼け焦げた石像が残り、吹き飛ばされた北の鐘楼の残骸が脇の小川に今もあります。今の建物は1959年の再建です。",
+   "what_en": "About 500 m from the hypocentre and almost completely destroyed; scorched statues still stand in the forecourt and the blown-off north bell tower lies in the stream beside it. The present church dates from 1959.",
+   "do_ja": [
+    "前庭の焼けた石像",
+    "脇の小川の鐘楼の残骸"
+   ],
+   "do_en": [
+    "The scorched statues in the forecourt",
+    "The fallen bell tower in the stream"
+   ],
+   "route_ja": "路面電車の平和公園電停から徒歩約10分",
+   "route_en": "About 10 min on foot from Heiwa Koen streetcar stop",
+   "freq_ja": "路面電車は数分おき",
+   "freq_en": "Streetcars every few minutes",
+   "last_ja": "ミサの時間は見学を控えます",
+   "last_en": "Avoid visiting during Mass",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 0,
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/common/001541682.docx",
+    "https://www.gltjp.com/en/directory/item/11503/"
+   ]
+  },
+  {
+   "id": "sofukuji",
+   "band": "walk",
+   "name_ja": "崇福寺",
+   "name_en": "Sofuku-ji",
+   "short_ja": "崇福寺",
+   "short_en": "Sofuku-ji",
+   "kind_label_ja": "国宝2件の唐寺",
+   "kind_label_en": "Chinese-style temple",
+   "lat": 32.7405,
+   "lon": 129.8833,
+   "min": 5,
+   "what_ja": "長崎の華僑が建てた黄檗宗の唐寺。朱色の第一峰門（1695年再建）と大雄宝殿の2つが国宝で、九州の国宝建造物5件のうち2件がここにあります。",
+   "what_en": "An Obaku Zen temple built by Nagasaki's Chinese community; the vermilion Daiippo Gate (rebuilt 1695) and the main hall are both National Treasures — two of Kyushu's five.",
+   "do_ja": [
+    "朱色の第一峰門",
+    "大雄宝殿"
+   ],
+   "do_en": [
+    "The vermilion Daiippo Gate",
+    "The main Buddha hall"
+   ],
+   "route_ja": "長崎駅前から路面電車で終点の正覚寺下（約15分）→ 徒歩5分",
+   "route_en": "Streetcar from Nagasaki Ekimae to the Shokakuji-shita terminus (about 15 min) → 5 min walk",
+   "freq_ja": "路面電車は数分おき",
+   "freq_en": "Streetcars every few minutes",
+   "last_ja": "拝観は8:00〜17:00",
+   "last_en": "Open 8:00–17:00",
+   "cost_ja": "大人300円、中高生200円、小学生100円",
+   "cost_en": "Adults ¥300; secondary ¥200; children ¥100",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 300,
+   "src": [
+    "https://www.city.nagasaki.lg.jp/nagazine/hakken0111/03/index.html",
+    "https://rurubu.jp/andmore/spot/80039230"
+   ]
+  },
+  {
+   "id": "sotome",
+   "band": "day",
+   "name_ja": "外海（遠藤周作文学館・出津教会堂）",
+   "name_en": "Sotome (Endo Shusaku Museum, Shitsu Church)",
+   "short_ja": "外海",
+   "short_en": "Sotome",
+   "kind_label_ja": "『沈黙』の海辺",
+   "kind_label_en": "Coast of 'Silence'",
+   "lat": 32.8236,
+   "lon": 129.6942,
+   "min": 70,
+   "what_ja": "遠藤周作『沈黙』の舞台。角力灘を見下ろす遠藤周作文学館と、世界遺産の構成資産の出津集落・出津教会堂があります。",
+   "what_en": "The setting of Endo Shusaku's novel 'Silence': the Endo Shusaku Literary Museum above the Sumo-nada sea, and the World Heritage village and church of Shitsu.",
+   "do_ja": [
+    "遠藤周作文学館",
+    "出津教会堂（見学は事前連絡）",
+    "道の駅 夕陽が丘そとめの夕日"
+   ],
+   "do_en": [
+    "Endo Shusaku Literary Museum",
+    "Shitsu Church (contact in advance)",
+    "Sunset from Michi-no-eki Yuhigaoka Sotome"
+   ],
+   "route_ja": "長崎駅前から長崎バスの外海方面行き（板の浦行きなど。時刻表で確かめます）",
+   "route_en": "Nagasaki Bus toward Sotome (e.g. for Itanoura) from Nagasaki Station — check the timetable",
+   "freq_ja": "本数は少なめ",
+   "freq_en": "Infrequent",
+   "last_ja": "出津教会堂の見学は「長崎の教会群インフォメーションセンター」へ事前に連絡します",
+   "last_en": "Visits to Shitsu Church must be arranged in advance through the Nagasaki Churches Information Center",
+   "cost_ja": "バス運賃＋文学館の入館料",
+   "cost_en": "Bus fare + museum entry",
+   "season_ja": "夕日の季節",
+   "season_en": "Any season for sunsets",
+   "yen": 2000,
+   "src": [
+    "https://www.ana.co.jp/ja/jp/domestic/area/kyushu/local_tabishite_kyushu/christian/",
+    "https://www.city.nagasaki.lg.jp/uploaded/life/92907_625434_misc.pdf",
+    "https://allabout.co.jp/gm/gc/177793/"
+   ]
+  },
+  {
+   "id": "gunkanjima",
+   "band": "90",
+   "name_ja": "軍艦島（端島）上陸クルーズ",
+   "name_en": "Gunkanjima (Hashima) landing cruise",
+   "short_ja": "軍艦島",
+   "short_en": "Gunkanjima",
+   "kind_label_ja": "廃墟の炭鉱の島",
+   "kind_label_en": "Abandoned mining island",
+   "lat": 32.6278,
+   "lon": 129.7386,
+   "min": 50,
+   "what_ja": "海底炭鉱で栄え、1974年に無人になった島。世界遺産「明治日本の産業革命遺産」の一つで、船会社のツアーで上陸して見学通路を歩きます。",
+   "what_en": "A coal-mining island abandoned in 1974 and part of the 'Meiji Industrial Revolution' World Heritage sites; tour boats land you on its viewing walkway.",
+   "do_ja": [
+    "上陸して見学通路から高層アパートの跡を見る",
+    "船上で島を一周"
+   ],
+   "do_en": [
+    "Land and view the ruined apartment blocks from the walkway",
+    "Circle the island by boat"
+   ],
+   "route_ja": "長崎港の常盤ターミナル・元船町などから各社のクルーズ（やまさ海運は所要3時間10分）。出航の30分前に集合",
+   "route_en": "Cruises by several operators from Tokiwa Terminal or Motofune-machi in Nagasaki Port (Yamasa Kaiun about 3 h 10 min); check in 30 min before sailing",
+   "freq_ja": "午前・午後の便。予約がおすすめ",
+   "freq_en": "Morning and afternoon sailings; book ahead",
+   "last_ja": "風速5m/秒・波高0.5mを超えると上陸できず、周遊だけになることがあります",
+   "last_en": "If wind exceeds 5 m/s or waves 0.5 m, landing is cancelled and the boat only circles",
+   "cost_ja": "やまさ海運 3,910円（上陸料込み）",
+   "cost_en": "Yamasa Kaiun ¥3,910 (landing fee included)",
+   "season_ja": "波の穏やかな春・秋",
+   "season_en": "Calmer seas in spring and autumn",
+   "yen": 3910,
+   "src": [
+    "https://www.mapple.net/article/237002/",
+    "https://pricey.jp/web/articles/3961",
+    "https://activityjapan.com/product/103057"
+   ]
+  },
+  {
+   "id": "penguin",
+   "band": "30",
+   "name_ja": "長崎ペンギン水族館",
+   "name_en": "Nagasaki Penguin Aquarium",
+   "short_ja": "ペンギン水族館",
+   "short_en": "Penguin Aquarium",
+   "kind_label_ja": "子ども連れ",
+   "kind_label_en": "With kids",
+   "lat": 32.7853,
+   "lon": 129.9283,
+   "min": 30,
+   "what_ja": "橘湾に面した、9種180羽のペンギンを飼う水族館。",
+   "what_en": "An aquarium on Tachibana Bay with about 180 penguins of nine species.",
+   "do_ja": [
+    "ペンギンの散歩や給餌",
+    "浜辺の自然の海の区画"
+   ],
+   "do_en": [
+    "Penguin walks and feeding",
+    "The natural seashore enclosure"
+   ],
+   "route_ja": "長崎駅から長崎バスで「ペンギン水族館前」（約30分）。タクシーなら約20分",
+   "route_en": "Nagasaki Bus from the station to 'Penguin Suizokukan-mae' (about 30 min); about 20 min by taxi",
+   "freq_ja": "バスの時刻表で確かめます",
+   "freq_en": "Check the bus timetable",
+   "last_ja": "閉館は夕方",
+   "last_en": "Closes late afternoon",
+   "cost_ja": "一般800円、小学生〜高校生400円、未就学児無料",
+   "cost_en": "Adults ¥800; school-age ¥400; preschoolers free",
+   "season_ja": "通年（雨の日も）",
+   "season_en": "Year-round (good in rain)",
+   "yen": 800,
+   "src": [
+    "https://www.walkerplus.com/spot/ar1042s16401/price.html",
+    "https://sp.jorudan.co.jp/zoo_aqua/spot_3428.html"
+   ]
+  },
+  {
+   "id": "huistenbosch",
+   "band": "day",
+   "area": "huistenbosch",
+   "name_ja": "ハウステンボス",
+   "name_en": "Huis Ten Bosch",
+   "short_ja": "ハウステンボス",
+   "short_en": "Huis Ten Bosch",
+   "kind_label_ja": "オランダの街並みのテーマパーク",
+   "kind_label_en": "Dutch-style theme park",
+   "lat": 33.0853,
+   "lon": 129.7881,
+   "min": 90,
+   "what_ja": "オランダの街並みを再現した大村湾のテーマパーク。冬は光の街になります。",
+   "what_en": "A theme park recreating Dutch streets on Omura Bay, lit up for winter.",
+   "do_ja": [
+    "運河と花の街並み",
+    "夜のイルミネーション"
+   ],
+   "do_en": [
+    "Canals and flower streets",
+    "Evening illuminations"
+   ],
+   "route_ja": "JR長崎駅から大村線の快速「シーサイドライナー」でハウステンボス駅（約1時間30分）。西肥バスの高速バスは約1時間15分",
+   "route_en": "JR rapid 'Seaside Liner' on the Omura Line from Nagasaki to Huis Ten Bosch (about 1 h 30 min); Saihi highway bus about 1 h 15 min",
+   "freq_ja": "快速は1時間に1本程度",
+   "freq_en": "Roughly one rapid an hour",
+   "last_ja": "帰りの列車の時刻を先に確かめます",
+   "last_en": "Check the return train first",
+   "cost_ja": "JR運賃＋入場料（公式で確認）",
+   "cost_en": "JR fare + park admission (check official)",
+   "season_ja": "冬の光の街、春のチューリップ",
+   "season_en": "Winter lights, spring tulips",
+   "yen": 9000,
+   "src": [
+    "https://www.nap-camp.com/mag/124909",
+    "https://mb.jorudan.co.jp/os/bexp/line/1879/"
+   ]
+  },
+  {
+   "id": "unzen",
+   "band": "day",
+   "area": "unzen",
+   "name_ja": "雲仙温泉",
+   "name_en": "Unzen Onsen",
+   "short_ja": "雲仙",
+   "short_en": "Unzen",
+   "kind_label_ja": "地獄の湯けむり",
+   "kind_label_en": "Steaming 'hells' spa",
+   "lat": 32.7447,
+   "lon": 130.2626,
+   "min": 100,
+   "what_ja": "雲仙岳の中腹の温泉町。硫黄の湯けむりが噴き出す「雲仙地獄」を歩き、日帰り入浴をします。",
+   "what_en": "A spa town on the slopes of Mt Unzen; walk the sulphurous steaming 'Unzen Jigoku' and take a day bath.",
+   "do_ja": [
+    "雲仙地獄の遊歩道",
+    "日帰り入浴"
+   ],
+   "do_en": [
+    "The Unzen Jigoku boardwalks",
+    "A day bath"
+   ],
+   "route_ja": "長崎駅前から長崎県営バスの雲仙行き特急（時刻表で確かめます）。諫早駅から島鉄バスの雲仙行きも",
+   "route_en": "Nagasaki Prefectural Bus limited-express service to Unzen from Nagasaki Station (check the timetable); also Shimatetsu buses from Isahaya Station",
+   "freq_ja": "1日数本",
+   "freq_en": "A few a day",
+   "last_ja": "帰りの最終バスが早いので先に確かめます",
+   "last_en": "The last bus back leaves early — check first",
+   "cost_ja": "バス運賃（県営バスで確認）",
+   "cost_en": "Bus fare (check with Kenei Bus)",
+   "season_ja": "秋の紅葉、冬の霧氷",
+   "season_en": "Autumn leaves, winter rime ice",
+   "yen": 4000,
+   "src": [
+    "https://keneibus.jp/fs/7/8/5/8/_/nagasaki-obama_unzen_v2.pdf",
+    "https://travelist.jp/airport_NGS/guide/posts/p1050"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "champon",
+   "name_ja": "ちゃんぽん・皿うどん",
+   "name_en": "Champon and sara-udon",
+   "what_ja": "豚骨と鶏がらのスープに太い麺と野菜・魚介を入れたちゃんぽん。明治32年（1899年）創業の四海樓の陳平順が、貧しい留学生のために考えたとされます。皿うどんはその炒め麺の変わり種から生まれました。",
+   "what_en": "Thick noodles with vegetables and seafood in a pork-and-chicken broth, said to have been devised by Chen Pingshun of Shikairo (founded 1899) to feed poor Chinese students; sara-udon grew out of his fried-noodle variation.",
+   "order_ja": "ちゃんぽん、皿うどん",
+   "order_en": "Champon; sara-udon",
+   "where_ja": "四海樓（グラバー園の下）、新地中華街",
+   "where_en": "Shikairo (below Glover Garden); Shinchi Chinatown",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/12448/",
+    "https://rurubu.jp/andmore/spot/80039253"
+   ]
+  },
+  {
+   "id": "castella",
+   "name_ja": "カステラ",
+   "name_en": "Castella",
+   "what_ja": "ポルトガルから伝わった焼き菓子が長崎で育ったもの。福砂屋（寛永元年＝1624年）、松翁軒（天和元年＝1681年）などの老舗があります。",
+   "what_en": "A sponge cake brought by the Portuguese and perfected in Nagasaki; old houses include Fukusaya (1624) and Shooken (1681).",
+   "order_ja": "1号（1本）か切り分けの小箱",
+   "order_en": "A whole loaf or a small sliced box",
+   "where_ja": "福砂屋本店（船大工町）、松翁軒本店",
+   "where_en": "Fukusaya main shop (Funadaiku-machi), Shooken main shop",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80039146",
+    "https://tabelog.com/nagasaki/A4201/A420101/42000209"
+   ]
+  },
+  {
+   "id": "turkish",
+   "name_ja": "トルコライス",
+   "name_en": "Turkish rice",
+   "what_ja": "ピラフ・ナポリタン・豚カツを1皿に盛り、カレーソースをかけた長崎の洋食。",
+   "what_en": "Nagasaki's diner plate of pilaf, spaghetti napolitan and a pork cutlet with curry sauce.",
+   "order_ja": "昔なつかしトルコライス",
+   "order_en": "The 'old-fashioned' Turkish rice",
+   "where_ja": "ツル茶ん（思案橋）",
+   "where_en": "Tsuru-chan (Shianbashi)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80039346",
+    "https://rurubu.jp/andmore/article/24471"
+   ]
+  },
+  {
+   "id": "milkshake",
+   "name_ja": "長崎のミルクセーキ",
+   "name_en": "Nagasaki milkshake",
+   "what_ja": "飲み物ではなく、スプーンで食べるかき氷のようなミルクセーキ。ツル茶んが元祖とされます。",
+   "what_en": "Not a drink but a spoonable, shaved-ice-like dessert; Tsuru-chan is credited with the original.",
+   "order_ja": "元祖長崎風ミルクセーキ",
+   "order_en": "The original Nagasaki-style milkshake",
+   "where_ja": "ツル茶ん",
+   "where_en": "Tsuru-chan",
+   "season_ja": "通年（夏が人気）",
+   "season_en": "Year-round (best in summer)",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80039346"
+   ]
+  },
+  {
+   "id": "kakuni",
+   "name_ja": "角煮まんじゅう",
+   "name_en": "Kakuni manju",
+   "what_ja": "卓袱料理の東坡煮（とうばに）をもとに、岩崎本舗の初代が考えた豚の角煮を挟んだ蒸しパン。",
+   "what_en": "Braised pork belly in a fluffy steamed bun, created by Iwasaki Honpo's founder from the 'tobani' dish of Nagasaki's shippoku cuisine.",
+   "order_ja": "角煮まんじゅう1個",
+   "order_en": "One bun",
+   "where_ja": "岩崎本舗の店（中華街・駅など）",
+   "where_en": "Iwasaki Honpo shops (Chinatown, station and others)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.furusato-tax.jp/feature/detail/42307/17244"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "shikairo",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "中華料理 四海樓",
+   "name_en": "Shikairo",
+   "why_ja": "明治32年（1899年）創業、ちゃんぽんと皿うどんの発祥の店とされます。",
+   "why_en": "Founded in 1899 and credited as the birthplace of champon and sara-udon.",
+   "order_ja": "ちゃんぽん",
+   "order_en": "Champon",
+   "hours_ja": "11:30〜15:00（入店14:30まで）、17:00〜20:00（入店19:30まで）",
+   "hours_en": "11:30–15:00 (last entry 14:30), 17:00–20:00 (last entry 19:30)",
+   "closed_ja": "不定休",
+   "closed_en": "Irregular",
+   "station_ja": "路面電車の大浦天主堂電停の近く（グラバー園の下）",
+   "station_en": "Near Oura Tenshudo streetcar stop, below Glover Garden",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80039253",
+    "https://www.gltjp.com/ja/directory/item/12448/"
+   ]
+  },
+  {
+   "id": "fukusaya",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "福砂屋 本店",
+   "name_en": "Fukusaya main shop",
+   "why_ja": "寛永元年（1624年）創業のカステラの老舗。",
+   "why_en": "Castella maker founded in 1624.",
+   "order_ja": "カステラ",
+   "order_en": "Castella",
+   "hours_ja": "9:30〜17:00",
+   "hours_en": "9:30–17:00",
+   "closed_ja": "水曜",
+   "closed_en": "Wednesdays",
+   "station_ja": "船大工町。路面電車の思案橋電停から徒歩約5分",
+   "station_en": "Funadaiku-machi; about 5 min from Shianbashi streetcar stop",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80039146",
+    "https://www.gltjp.com/ja/directory/item/13257/"
+   ]
+  },
+  {
+   "id": "shooken",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "松翁軒 本店",
+   "name_en": "Shooken main shop",
+   "why_ja": "天和元年（1681年）創業のカステラの店。2階に喫茶「セヴィリヤ」があります。",
+   "why_en": "Castella maker founded in 1681, with the Sevilla tearoom upstairs.",
+   "order_ja": "カステラ、喫茶でカステラとコーヒー",
+   "order_en": "Castella; castella and coffee in the tearoom",
+   "hours_ja": "店頭9:00〜19:30ごろ、喫茶10:00〜19:00（掲載による）",
+   "hours_en": "Shop about 9:00–19:30; tearoom 10:00–19:00 (per listings)",
+   "closed_ja": "年末年始を除き無休",
+   "closed_en": "Open daily except New Year",
+   "station_ja": "路面電車の市役所電停の近く",
+   "station_en": "Near Shiyakusho streetcar stop",
+   "checked": "2026-12-30",
+   "src": [
+    "https://tabelog.com/nagasaki/A4201/A420101/42000209"
+   ]
+  },
+  {
+   "id": "tsuruchan",
+   "type": "shop",
+   "cat": "cafe",
+   "name_ja": "ツル茶ん",
+   "name_en": "Tsuru-chan",
+   "why_ja": "大正14年（1925年）創業、九州最古の喫茶店とされます。トルコライスは11種、長崎風ミルクセーキの元祖とされます。",
+   "why_en": "Founded in 1925 and regarded as Kyushu's oldest coffee shop; eleven kinds of Turkish rice and the original Nagasaki-style milkshake.",
+   "order_ja": "トルコライス、ミルクセーキ",
+   "order_en": "Turkish rice; milkshake",
+   "hours_ja": "10:00〜21:00ごろ（媒体で違います）",
+   "hours_en": "About 10:00–21:00 (sources differ)",
+   "station_ja": "路面電車の思案橋電停から徒歩1分",
+   "station_en": "1 min from Shianbashi streetcar stop",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80039346",
+    "https://www.gltjp.com/ja/directory/item/12314/"
+   ]
+  },
+  {
+   "id": "iwasaki",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "岩崎本舗",
+   "name_en": "Iwasaki Honpo",
+   "why_ja": "角煮まんじゅうを考えた店（1965年創業）。1997年の長崎県特産品新作展で最優秀賞。",
+   "why_en": "The originator of kakuni manju (company founded 1965); top prize at the 1997 Nagasaki new local products show.",
+   "order_ja": "角煮まんじゅう",
+   "order_en": "Kakuni manju",
+   "station_ja": "中華街・長崎駅などに店",
+   "station_en": "Shops in Chinatown, Nagasaki Station and elsewhere",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.furusato-tax.jp/feature/detail/42307/17244",
+    "https://san-tatsu.jp/pressrelease/478517/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "lantern",
+   "months": [
+    2
+   ],
+   "name_ja": "長崎ランタンフェスティバル",
+   "name_en": "Nagasaki Lantern Festival",
+   "when_ja": "旧正月に合わせ毎年2月の第1金曜から17日間（2027年は2月5〜21日）",
+   "when_en": "17 days from the first Friday of February for Chinese New Year (5–21 February 2027)",
+   "what_ja": "新地中華街・浜町・観光通りなど町の中心に約1万5千個のランタンが灯ります。",
+   "what_en": "About 15,000 lanterns light Shinchi Chinatown, Hamanomachi and the central streets.",
+   "src": [
+    "https://www.knt.co.jp/meito/sp/nagasaki_lantern_festival/",
+    "https://hoshinoresorts.com/jp/guide/area/kyushu/nagasaki/lantern-festival/"
+   ]
+  },
+  {
+   "id": "aug9",
+   "months": [
+    8
+   ],
+   "name_ja": "原爆の日（8月9日）",
+   "name_en": "Nagasaki atomic bomb day (9 August)",
+   "when_ja": "毎年8月9日",
+   "when_en": "9 August every year",
+   "what_ja": "平和公園で平和祈念式典。原爆資料館は8月7〜9日は20:00まで開いています。",
+   "what_en": "The Peace Memorial Ceremony in the Peace Park; the museum stays open until 20:00 on 7–9 August.",
+   "src": [
+    "https://www.city.nagasaki.lg.jp/sisetsu/5090000/p031566.html"
+   ]
+  },
+  {
+   "id": "kunchi",
+   "months": [
+    10
+   ],
+   "name_ja": "長崎くんち",
+   "name_en": "Nagasaki Kunchi",
+   "when_ja": "毎年10月7〜9日",
+   "when_en": "7–9 October every year",
+   "what_ja": "諏訪神社の秋の大祭。7年に1度出番が回る踊町が奉納踊を披露します（国の重要無形民俗文化財）。桟敷は事前購入で売り切れやすい。",
+   "what_en": "Suwa Shrine's autumn festival; neighbourhoods, each performing once every seven years, present dances (an Important Intangible Folk Cultural Property). Grandstand seats sell out in advance.",
+   "src": [
+    "https://www.nta.co.jp/media/tripa/articles/jDGjj",
+    "https://matcha-jp.com/jp/4163"
+   ]
+  },
+  {
+   "id": "glover-night",
+   "months": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "name_ja": "グラバー園の夜間開園",
+   "name_en": "Glover Garden late opening",
+   "when_ja": "7月中旬〜10月上旬（ほか土曜・祝前日・GW）",
+   "when_en": "Mid-July to early October (plus Saturdays, pre-holidays and Golden Week)",
+   "what_ja": "閉園を延長し、夜の港を見下ろせます。",
+   "what_en": "Extended hours let you look down on the harbour after dark.",
+   "src": [
+    "https://www.mapple.net/region/a0702010104_g04000000_s-situation=couple/spot/"
+   ]
+  },
+  {
+   "id": "glover-xmas",
+   "months": [
+    12
+   ],
+   "name_ja": "クリスマスの時期のグラバー園",
+   "name_en": "Glover Garden at Christmas",
+   "when_ja": "12月のクリスマスの時期",
+   "when_en": "Christmas season in December",
+   "what_ja": "開園時間が延長されます。",
+   "what_en": "Opening hours are extended.",
+   "src": [
+    "https://www.mapple.net/region/a0702010104_g04000000_s-situation=couple/spot/"
+   ]
+  },
+  {
+   "id": "ropeway-maint",
+   "months": [
+    6
+   ],
+   "name_ja": "稲佐山ロープウェイの整備運休",
+   "name_en": "Mt Inasa ropeway maintenance",
+   "when_ja": "6月上旬〜7月上旬のうちの期間",
+   "when_en": "A period between early June and early July",
+   "what_ja": "定期整備で運休します。夜景はバスかタクシーで山頂へ。",
+   "what_en": "Closed for maintenance — reach the summit by bus or taxi instead.",
+   "src": [
+    "https://www.jtb.co.jp/leisure/fg/qKS006373"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "museum-fee",
+   "text_ja": "原爆資料館は12月29〜31日休み。料金は2026年4月に改定が告知されているので、窓口で確かめます。",
+   "text_en": "The Atomic Bomb Museum closes 29–31 December, and a fee revision was announced for April 2026 — confirm at the desk.",
+   "src": [
+    "https://www.city.nagasaki.lg.jp/sisetsu/5090000/p031566.html"
+   ]
+  },
+  {
+   "id": "gunkan-weather",
+   "text_ja": "軍艦島は風速5m/秒・波高0.5mを超えると上陸できません。旅の初めの日に予約して、だめなら別の日に回せるようにします。",
+   "text_en": "Gunkanjima landings are cancelled if wind exceeds 5 m/s or waves 0.5 m — book it early in your trip so you can switch days.",
+   "src": [
+    "https://activityjapan.com/product/103057"
+   ]
+  },
+  {
+   "id": "kamome",
+   "text_ja": "博多から長崎は、武雄温泉駅で在来線特急「リレーかもめ」から西九州新幹線「かもめ」へ同じホームで乗り換えます（最速1時間20分、1日片道22本）。",
+   "text_en": "Hakata to Nagasaki means changing at Takeo-Onsen from the 'Relay Kamome' limited express to the Nishi-Kyushu Shinkansen 'Kamome' across the same platform (fastest 1 h 20 min; 22 trains a day each way).",
+   "src": [
+    "https://www.jrkyushu.co.jp/railway/netyoyaku/route/nagasaki/"
+   ]
+  },
+  {
+   "id": "fukusaya-wed",
+   "text_ja": "福砂屋本店は水曜休み。",
+   "text_en": "Fukusaya's main shop closes on Wednesdays.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80039146"
+   ]
+  },
+  {
+   "id": "tram-pass",
+   "text_ja": "路面電車は1日乗車券600円。4回乗れば元が取れます（子ども用の1日券はありません）。",
+   "text_en": "The streetcar day pass costs ¥600 and pays for itself in four rides (there's no child day pass).",
+   "src": [
+    "https://www.smbc-card.com/camp/passcase/naga-den/index.html",
+    "https://monomoney-living.com/nagasaki-tram-1day-2026/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "平和公園から出島・眼鏡橋の半日",
+   "title_en": "Peace Park to Dejima and Megane-bashi",
+   "steps": [
+    {
+     "t": "8:30",
+     "x_ja": "開館と同時に原爆資料館",
+     "x_en": "Atomic Bomb Museum at opening"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "平和公園の平和祈念像",
+     "x_en": "The Peace Statue in the Peace Park"
+    },
+    {
+     "t": "10:45",
+     "x_ja": "路面電車1系統で出島へ",
+     "x_en": "Streetcar line 1 to Dejima"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "思案橋のツル茶んでトルコライス",
+     "x_en": "Turkish rice at Tsuru-chan, Shianbashi"
+    },
+    {
+     "t": "13:15",
+     "x_ja": "中島川の眼鏡橋とハートの石",
+     "x_en": "Megane-bashi and the heart stones on the Nakashima River"
+    }
+   ],
+   "src": [
+    "https://www.city.nagasaki.lg.jp/sisetsu/5090000/p031566.html",
+    "https://nagasakidejima.jp/en/",
+    "https://rurubu.jp/andmore/spot/80039346"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "軍艦島と南山手、夜は稲佐山",
+   "title_en": "Gunkanjima, Minamiyamate and the night view",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "常盤ターミナルなどから軍艦島クルーズ（約3時間）",
+     "x_en": "Gunkanjima cruise from Tokiwa Terminal (about 3 h)"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "四海樓でちゃんぽん",
+     "x_en": "Champon at Shikairo"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "大浦天主堂とグラバー園",
+     "x_en": "Oura Cathedral and Glover Garden"
+    },
+    {
+     "t": "16:30",
+     "x_ja": "新地中華街で角煮まんじゅう",
+     "x_en": "Kakuni manju in Shinchi Chinatown"
+    },
+    {
+     "t": "18:30",
+     "x_ja": "長崎バス3・4番系統で稲佐山ロープウェイへ、夜景",
+     "x_en": "Nagasaki Bus 3 or 4 to the Mt Inasa ropeway for the night view"
+    }
+   ],
+   "src": [
+    "https://www.mapple.net/article/237002/",
+    "https://rurubu.jp/andmore/spot/80039253",
+    "https://www.jtb.co.jp/leisure/fg/qKS006373"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日：資料館と出島",
+   "title_en": "Rainy day: museums and Dejima",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "原爆資料館",
+     "x_en": "Atomic Bomb Museum"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "出島の復元された建物の中を見る",
+     "x_en": "The restored buildings at Dejima"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "松翁軒2階の喫茶でカステラ",
+     "x_en": "Castella in Shooken's upstairs tearoom"
+    },
+    {
+     "t": "14:30",
+     "x_ja": "長崎ペンギン水族館（バス約30分）",
+     "x_en": "Nagasaki Penguin Aquarium (about 30 min by bus)"
+    }
+   ],
+   "src": [
+    "https://nagasakidejima.jp/en/",
+    "https://tabelog.com/nagasaki/A4201/A420101/42000209",
+    "https://sp.jorudan.co.jp/zoo_aqua/spot_3428.html"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "夜の長崎",
+   "title_en": "Nagasaki after dark",
+   "steps": [
+    {
+     "t": "17:30",
+     "x_ja": "夕方の出島（21:00まで）",
+     "x_en": "Dejima in the evening (open to 21:00)"
+    },
+    {
+     "t": "19:00",
+     "x_ja": "思案橋で夕食",
+     "x_en": "Dinner around Shianbashi"
+    },
+    {
+     "t": "20:15",
+     "x_ja": "稲佐山へ（上り最終21:00）",
+     "x_en": "Up Mt Inasa (last ropeway up 21:00)"
+    }
+   ],
+   "src": [
+    "https://nagasakidejima.jp/en/",
+    "https://www.jtb.co.jp/leisure/fg/qKS006373"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-inasa",
+   "name_ja": "稲佐山の山頂展望台",
+   "name_en": "Mt Inasa summit deck",
+   "text_ja": "港を囲むすり鉢の町の明かり。「世界新三大夜景」に選ばれています。",
+   "text_en": "City lights filling the bowl around the harbour — one of the 'new three great night views'.",
+   "best_ja": "日没後30分ごろ",
+   "best_en": "About half an hour after sunset",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80039322"
+   ]
+  },
+  {
+   "id": "v-glover",
+   "name_ja": "グラバー園の上の庭",
+   "name_en": "Upper terrace of Glover Garden",
+   "text_ja": "洋館の屋根越しに港と造船所のクレーンが見えます。",
+   "text_en": "The harbour and shipyard cranes beyond the old western roofs.",
+   "best_ja": "朝（8:00開園）か夜間開園の日",
+   "best_en": "Early morning (opens 8:00) or on late-opening nights",
+   "src": [
+    "https://www.mapple.net/region/a0702010104_g04000000_s-situation=couple/spot/"
+   ]
+  },
+  {
+   "id": "v-megane",
+   "name_ja": "眼鏡橋の川面",
+   "name_en": "Megane-bashi reflection",
+   "text_ja": "水面に映ったアーチが眼鏡の形になります。",
+   "text_en": "The arch and its reflection form a pair of spectacles.",
+   "best_ja": "風のない日の昼",
+   "best_en": "A still day",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/12785"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "shinchi",
+   "name_ja": "新地中華街と浜町",
+   "name_en": "Shinchi Chinatown and Hamanomachi",
+   "text_ja": "港の近くの中華街と、隣の浜町のアーケード。ランタンフェスティバルの中心の会場です。",
+   "text_en": "The harbourside Chinatown and the neighbouring Hamanomachi arcades — the heart of the Lantern Festival.",
+   "src": [
+    "https://www.knt.co.jp/meito/sp/nagasaki_lantern_festival/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-megane",
+   "text_ja": "思案橋から歩いて眼鏡橋へ、ハートの石を探す。",
+   "text_en": "Walk from Shianbashi to Megane-bashi and hunt for the heart stones.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/12785"
+   ]
+  },
+  {
+   "id": "mh-dejima",
+   "text_ja": "夕方の空いた時間に出島へ（21:00まで、入場20:40まで）。",
+   "text_en": "A spare evening hour? Dejima stays open until 21:00 (last entry 20:40).",
+   "src": [
+    "https://nagasakidejima.jp/en/"
+   ]
+  },
+  {
+   "id": "mh-milkshake",
+   "text_ja": "ツル茶んで食べるミルクセーキ。",
+   "text_en": "A spoonable milkshake at Tsuru-chan.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80039346"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-hills",
+   "text_ja": "グラバー園・大浦天主堂のある南山手は坂と階段が続きます。障がい者手帳でグラバー園の入園料は半額です。",
+   "text_en": "Minamiyamate, home to Glover Garden and Oura Cathedral, is all slopes and steps; Glover Garden admission is half price with a disability certificate.",
+   "src": [
+    "https://www.mapple.net/region/a0702010104_g04000000_s-situation=couple/spot/"
+   ]
+  },
+  {
+   "id": "acc-gunkan",
+   "text_ja": "軍艦島は桟橋から船を乗り降りし、島では決められた見学通路だけを歩きます。",
+   "text_en": "Gunkanjima means stepping on and off the boat at a pier and walking only the designated viewing walkway.",
+   "src": [
+    "https://activityjapan.com/product/103057"
+   ]
+  }
+ ]
+}

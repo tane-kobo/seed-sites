@@ -1,0 +1,144 @@
+{
+ "tagline_ja": "天領の町並み・豆田町と三隈川の温泉町。鉄板で焦げ目をつける日田やきそば、屋形船の鵜飼、春の天領日田おひなまつり",
+ "tagline_en": "A former shogunate town: the Mameda merchant quarter, riverside onsen on the Mikuma, Hita-style crisp-fried yakisoba, cormorant fishing from yakata-bune and the spring doll festival",
+ "intro_ja": "日田は大分県西部、筑後川上流の三隈川沿いの盆地の町です。江戸時代は幕府直轄の天領として栄え、町人地の豆田町は重要伝統的建造物群保存地区（2004年選定）。三隈川沿いの隈町には温泉宿が並び、5月20日〜10月31日には屋形船から鵜飼を見物できます。名物は麺を鉄板で焦げるまで焼く日田やきそば。JR久大本線で博多から約1時間20分です。",
+ "intro_en": "Hita lies in a basin on the Mikuma, the upper Chikugo River, in western Oita. In the Edo period it prospered as a shogunate-administered town, and its merchant quarter Mameda is a Preservation District (selected 2004). Onsen inns line the river in Kuma, and from 20 May to 31 October cormorant fishing can be watched from yakata-bune boats. Hita yakisoba is fried on an iron plate until partly crisp. About 1 hr 20 min from Hakata on the JR Kyudai Line.",
+ "known_for": [
+  "heritage",
+  "food",
+  "onsen"
+ ],
+ "feel": {
+  "price": 1,
+  "pace": "slow",
+  "night": "quiet",
+  "best_time_ja": "おひなまつりの2〜3月、鵜飼の5月下旬〜10月、日田祇園の7月下旬",
+  "best_time_en": "Doll festival Feb–Mar, cormorant fishing late May–Oct, Hita Gion in late July"
+ },
+ "stay_if_ja": [
+  "三隈川の屋形船と鵜飼を見る場合（夜）",
+  "小鹿田焼の里まで足を延ばす場合"
+ ],
+ "stay_if_en": [
+  "Watching cormorant fishing from a yakata-bune (evening)",
+  "Adding a trip to the Onta pottery village"
+ ],
+ "skip_if_ja": [
+  "夜の繁華街を求める場合"
+ ],
+ "skip_if_en": [
+  "Looking for nightlife"
+ ],
+ "highlights": [
+  {
+   "id": "mameda",
+   "name_ja": "豆田町",
+   "name_en": "Mameda-machi",
+   "type": "culture",
+   "desc_ja": "天領時代に発展した町人地。南北2本・東西5本の通りの町割りが江戸初期の城下町の形を伝え、大火を機に茅葺きから居蔵造（いぐらづくり）の町家に変わりました。飲食店や雑貨店が約100軒。",
+   "desc_en": "The merchant quarter of the shogunate era: two north–south and five east–west streets keep an early-Edo plan, and after great fires thatched houses gave way to fireproof 'igura-zukuri' townhouses. About 100 shops and restaurants.",
+   "mins": 90,
+   "cost_ja": "散策無料",
+   "cost_en": "Free to walk",
+   "fee": 0,
+   "when_ja": "昼",
+   "when_en": "Daytime",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Mameda-machi Hita",
+   "wikipedia_en": "Hita, Ōita",
+   "lat": 33.3268,
+   "lon": 130.9359
+  },
+  {
+   "id": "ukai",
+   "name_ja": "三隈川の鵜飼と屋形船",
+   "name_en": "Cormorant fishing on the Mikuma",
+   "type": "experience",
+   "desc_ja": "大分県重要無形文化財の三隈川の鵜飼。200年の伝統とされる屋形船から見物します。",
+   "desc_en": "Cormorant fishing on the Mikuma River, an Oita Intangible Cultural Property, watched from yakata-bune with a tradition said to span 200 years.",
+   "mins": 120,
+   "cost_ja": "日田温泉の旅館・組合で確認",
+   "cost_en": "Check with Hita Onsen inns",
+   "fee": 5000,
+   "when_ja": "5月20日〜10月31日の夜",
+   "when_en": "Evenings, 20 May–31 Oct",
+   "book": "yes",
+   "tags": [],
+   "commons_query": "Hita cormorant fishing",
+   "wikipedia_en": "Cormorant fishing",
+   "lat": 33.3168,
+   "lon": 130.9121
+  },
+  {
+   "id": "kuncho",
+   "name_ja": "薫長酒蔵資料館",
+   "name_en": "Kuncho Sake Brewery Museum",
+   "type": "museum",
+   "desc_ja": "豆田町の造り酒屋クンチョウ酒造の酒蔵を使った資料館。入館無料で、見学後に試飲・購入ができます。",
+   "desc_en": "A museum in the storehouses of Kuncho Brewery in Mameda; free entry with tasting and sales afterwards.",
+   "mins": 30,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "昼",
+   "when_en": "Daytime",
+   "book": "no",
+   "tags": [
+    "rain_ok"
+   ],
+   "commons_query": "Kuncho Sake Brewery",
+   "wikipedia_en": "Hita, Ōita",
+   "lat": 33.3268,
+   "lon": 130.9359
+  }
+ ],
+ "half_day": [
+  0,
+  2,
+  1
+ ],
+ "budget": {
+  "lunch": [
+   900,
+   1800
+  ],
+  "dinner": [
+   2500,
+   6000
+  ],
+  "drink": [
+   500,
+   800
+  ],
+  "cafe": [
+   500,
+   900
+  ]
+ },
+ "local_take_ja": "豆田町はJR日田駅から徒歩約15分、温泉宿の並ぶ隈町は駅の南西側にあり、両地区は性格が異なります。日田やきそばは想夫恋が昭和32年創業とされ、市内に複数の店があります。",
+ "local_take_en": "Mameda is about 15 min on foot from JR Hita Station; Kuma, with its onsen inns, lies to the south-west, and the two districts differ in character. Sofuren, said to date from 1957, and other shops serve Hita yakisoba around town.",
+ "good_to_know_ja": [
+  "小鹿田焼の里へはJR日田駅から日田バス小鹿田行きで約45分（終点「皿山」）、タクシーで約30分",
+  "鵜飼の詳細は日田温泉協同組合（0973-22-2062）"
+ ],
+ "good_to_know_en": [
+  "Onta pottery village: Hita Bus for Onta from JR Hita Station, about 45 min to the terminus 'Sarayama', or 30 min by taxi",
+  "Cormorant fishing: Hita Onsen cooperative, 0973-22-2062"
+ ],
+ "sources": [
+  "https://www.bunka.go.jp/seisaku/bunkazai/shokai/hozonchiku/pdf/94428201_119.pdf",
+  "https://www.ana.co.jp/ja/jp/japan-travel-planner/oita/0000024.html",
+  "https://www.mapple.net/article/14241/",
+  "https://www.ana.co.jp/ja/jp/japan-travel-planner/oita/0000032.html",
+  "https://rurubu.jp/andmore/spot/80040701",
+  "https://www.foodinjapan.org/kyushu/ooita/hita-yakisoba",
+  "https://tabi-mag.jp/tenryouhita-hinafes/",
+  "https://tabi-mag.jp/hita-ukai/",
+  "https://www.walkerplus.com/article/204933/"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

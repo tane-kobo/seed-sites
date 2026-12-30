@@ -1,0 +1,756 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "小田原駅は新幹線・JR東海道線・小田急線・箱根登山鉄道・大雄山線が集まる箱根の玄関口。小田原城は駅から歩いて約10分。",
+  "旧東海道沿いに、室町時代から続くとされる外郎家のういろう本店、1814年創業とされる籠清などかまぼこの老舗、1893年創業のだるま料理店。",
+  "箱根登山鉄道の風祭駅に鈴廣かまぼこの里。2月は曽我梅林の梅まつり。早川・根府川側に相模湾と江之浦測候所。"
+ ],
+ "town_en": [
+  "Odawara Station gathers the shinkansen, JR Tokaido Line, Odakyu, the Hakone Tozan Railway and the Daiyuzan Line — the gateway to Hakone. The castle is about 10 min on foot.",
+  "Along the old Tokaido: the Uiro family shop (said to date from the Muromachi era), kamaboko makers such as Kagosei (said to be founded 1814) and Daruma restaurant (1893).",
+  "Suzuhiro Kamaboko Village is at Kazamatsuri on the Hakone Tozan line; February brings the Soga plum festival; out toward Nebukawa lie Sagami Bay and the Enoura Observatory."
+ ],
+ "sight_notes": {
+  "castle": {
+   "tip_ja": "9:00〜17:00（入館16:30まで）、休みは12月第2水曜だけ。最上階の展望デッキは標高約60mで、晴れれば房総半島まで。",
+   "tip_en": "9:00–17:00 (last entry 16:30), closed only on the 2nd Wednesday of December. The top deck is about 60 m up — on clear days you can see the Boso Peninsula.",
+   "miss_ja": "入館料は改定されています（神奈川県観光協会の掲載は一般1,000円・小中学生300円）。古い記事の510円は使えません。",
+   "miss_en": "Entry fees have been revised (the Kanagawa tourism site lists ¥1,000 adults, ¥300 children); the old ¥510 in older articles no longer applies.",
+   "src": [
+    "https://kanagawa-kankou.or.jp/spot/188",
+    "https://rurubu.jp/andmore/spot/80014105",
+    "https://www.city.odawara.kanagawa.jp/global-image/units/711831/1-20251226113919_b694df557e3cbd.pdf"
+   ]
+  },
+  "uiro": {
+   "tip_ja": "菓子のういろうは、薬を買いに来た客をもてなすために生まれたとされます。店内に喫茶室。薬の透頂香は相談のうえで購入。小田原駅から歩いて約12〜15分。",
+   "tip_en": "The sweet is said to have started as a treat for customers who came for the medicine. There's a tea room inside; the medicine Tochinko is sold after consultation. 12–15 min on foot from the station.",
+   "src": [
+    "https://co-trip.jp/article/623752",
+    "https://tabiiro.jp/gourmet/s/303610-odawara-uirou/"
+   ]
+  },
+  "suzuhiro": {
+   "tip_ja": "かまぼこ・ちくわの手づくり体験は1人1,760円の掲載、予約が基本（空きがあれば当日も可）。水曜はちくわだけの体験（770円）。",
+   "tip_en": "The kamaboko-and-chikuwa workshop is listed at ¥1,760; book ahead (walk-ins if there's space). On Wednesdays only the chikuwa class (¥770) runs.",
+   "src": [
+    "https://kids.rurubu.jp/article/83654/",
+    "https://rurubu.jp/andmore/spot/80014084",
+    "https://iko-yo.net/facilities/452"
+   ]
+  },
+  "soga": {
+   "tip_ja": "JR御殿場線の下曽我駅から徒歩約20分。下曽我駅はTOICAのエリアで、Suica・PASMOでは改札を通れないと観光協会が案内しています。国府津できっぷを。",
+   "tip_en": "About 20 min on foot from Shimo-Soga on the JR Gotemba Line. The tourism association warns that Shimo-Soga is in the TOICA area, so Suica/PASMO won't open the gates — buy a paper ticket.",
+   "src": [
+    "https://tabi-mag.jp/odawara-umefes/",
+    "https://kaibutsu-blog.com/soga-bairin-odawara-ume-matsuri-2027/"
+   ]
+  },
+  "enoura": {
+   "tip_ja": "日時指定の完全予約制で入替制。根府川駅から送迎があり、予約のときに申し込みます。火・水曜と年末年始は休館。",
+   "tip_en": "Timed-entry booking only, in sessions. A shuttle runs from Nebukawa station — request it when booking. Closed Tuesdays, Wednesdays and over New Year.",
+   "src": [
+    "https://aumo.jp/articles/4921880",
+    "https://www.pref.kanagawa.jp/osirase/0602/feelshonan/sightseeing/2218/index.html"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "castle-park",
+   "band": "walk",
+   "name_ja": "小田原城址公園の堀と銅門",
+   "name_en": "Castle park moats and Akagane-mon",
+   "kind_label_ja": "堀の桜と復元の門",
+   "kind_label_en": "Moat cherry trees and a rebuilt gate",
+   "lat": 35.25,
+   "lon": 139.1545,
+   "min": 10,
+   "what_ja": "天守閣に入らなくても、堀ばたと復元された銅門・常盤木門のまわりが歩けます。",
+   "what_en": "Even without entering the keep, you can walk the moats and the rebuilt Akagane-mon and Tokiwagi-mon gates.",
+   "do_ja": [
+    "堀の桜",
+    "復元の城門"
+   ],
+   "do_en": [
+    "Cherry trees on the moat",
+    "Rebuilt castle gates"
+   ],
+   "route_ja": "小田原駅から徒歩約10分",
+   "route_en": "About 10 min on foot from Odawara Station",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "公園は無料",
+   "cost_en": "Park free",
+   "season_ja": "3月下旬〜4月上旬の桜",
+   "season_en": "Cherry blossom late Mar–early Apr",
+   "src": [
+    "https://kanagawa-kankou.or.jp/spot/188"
+   ],
+   "yen": 0
+  },
+  {
+   "id": "daruma",
+   "band": "walk",
+   "name_ja": "だるま料理店",
+   "name_en": "Daruma",
+   "kind_label_ja": "明治26年創業の料理店",
+   "kind_label_en": "Restaurant founded in 1893",
+   "lat": 35.2545,
+   "lon": 139.1567,
+   "min": 5,
+   "what_ja": "1893年（明治26年）創業。建物は国の登録有形文化財。名物は天丼と地魚。",
+   "what_en": "Founded in 1893, in a registered tangible cultural property; famous for tempura-don and local fish.",
+   "do_ja": [
+    "天丼",
+    "相模湾の地魚"
+   ],
+   "do_en": [
+    "Tempura-don",
+    "Sagami Bay fish"
+   ],
+   "route_ja": "小田原駅東口から徒歩約5分",
+   "route_en": "About 5 min on foot from the east exit",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://r.gnavi.co.jp/gct9501/",
+    "https://rurubu.jp/andmore/spot/80014124"
+   ]
+  },
+  {
+   "id": "kagosei",
+   "band": "walk",
+   "name_ja": "籠清 本店",
+   "name_en": "Kagosei",
+   "kind_label_ja": "かまぼこの老舗",
+   "kind_label_en": "Long-established kamaboko maker",
+   "lat": 35.247,
+   "lon": 139.158,
+   "min": 15,
+   "what_ja": "旧東海道沿いの、1814年創業とされるかまぼこ店。",
+   "what_en": "A kamaboko maker on the old Tokaido, said to date from 1814.",
+   "do_ja": [
+    "かまぼこ・揚げかま"
+   ],
+   "do_en": [
+    "Kamaboko and fried fishcakes"
+   ],
+   "route_ja": "小田原駅から徒歩約15分",
+   "route_en": "About 15 min on foot from Odawara Station",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80014083",
+    "https://www.furusato-tax.jp/product/detail/14206/6980544/43"
+   ]
+  },
+  {
+   "id": "suzuhiro-n",
+   "band": "30",
+   "name_ja": "鈴廣かまぼこの里",
+   "name_en": "Suzuhiro Kamaboko Village",
+   "kind_label_ja": "かまぼこ博物館と体験",
+   "kind_label_en": "Kamaboko museum and workshop",
+   "lat": 35.2441,
+   "lon": 139.1295,
+   "min": 5,
+   "what_ja": "箱根登山鉄道で2駅の風祭駅すぐ。博物館は無料。",
+   "what_en": "Beside Kazamatsuri, two stops up the Hakone Tozan line; museum free.",
+   "do_ja": [
+    "かまぼこ手づくり体験",
+    "職人見学"
+   ],
+   "do_en": [
+    "Make your own kamaboko",
+    "Watch the craftsmen"
+   ],
+   "route_ja": "箱根登山鉄道線で小田原駅から風祭駅、駅から徒歩約2分",
+   "route_en": "Hakone Tozan Railway from Odawara to Kazamatsuri, then about 2 min on foot",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "体験1,760円の掲載",
+   "cost_en": "Workshop listed ¥1,760",
+   "season_ja": "通年（体験は水曜はちくわのみ）",
+   "season_en": "Year-round (Wednesdays chikuwa only)",
+   "src": [
+    "https://kids.rurubu.jp/article/83654/",
+    "https://iko-yo.net/facilities/452"
+   ]
+  },
+  {
+   "id": "hakone-o",
+   "band": "30",
+   "name_ja": "箱根湯本",
+   "name_en": "Hakone-Yumoto",
+   "kind_label_ja": "箱根の温泉の入口",
+   "kind_label_en": "Gateway to Hakone's hot springs",
+   "lat": 35.2329,
+   "lon": 139.1048,
+   "min": 15,
+   "what_ja": "箱根登山鉄道で山へ。詳しくは箱根のページへ。",
+   "what_en": "Up the Hakone Tozan line into the mountains — see the Hakone page.",
+   "do_ja": [
+    "日帰り温泉",
+    "箱根湯本の商店街"
+   ],
+   "do_en": [
+    "Day-use onsen",
+    "Yumoto's shopping street"
+   ],
+   "route_ja": "箱根登山鉄道線で小田原駅から箱根湯本駅まで約15分",
+   "route_en": "Hakone Tozan Railway from Odawara to Hakone-Yumoto, about 15 min",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://kids.rurubu.jp/article/83654/"
+   ],
+   "area": "hakone"
+  },
+  {
+   "id": "soga-n",
+   "band": "30",
+   "name_ja": "曽我梅林",
+   "name_en": "Soga Plum Groves",
+   "kind_label_ja": "約3万5千本の梅",
+   "kind_label_en": "About 35,000 plum trees",
+   "lat": 35.3036,
+   "lon": 139.188,
+   "min": 20,
+   "what_ja": "2月の小田原梅まつりの会場。富士山と箱根の山を背に十郎・白加賀・南高などの梅。",
+   "what_en": "Venue of the February plum festival — Juro, Shirokaga, Nanko and weeping plums with Fuji and the Hakone hills behind.",
+   "do_ja": [
+    "梅と富士山"
+   ],
+   "do_en": [
+    "Plum blossom with Fuji"
+   ],
+   "route_ja": "JR御殿場線で下曽我駅、駅から徒歩約20分",
+   "route_en": "JR Gotemba Line to Shimo-Soga, then about 20 min on foot",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "Suica・PASMOは下曽我駅で使えない",
+   "last_en": "Suica/PASMO don't work at Shimo-Soga",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "2月（見ごろは例年中旬）",
+   "season_en": "February (best mid-month)",
+   "src": [
+    "https://tabi-mag.jp/odawara-umefes/",
+    "https://kaibutsu-blog.com/soga-bairin-odawara-ume-matsuri-2027/",
+    "https://rurubu.jp/andmore/spot/20001041"
+   ],
+   "yen": 0
+  },
+  {
+   "id": "yugawara-o",
+   "band": "30",
+   "name_ja": "湯河原",
+   "name_en": "Yugawara",
+   "kind_label_ja": "万葉の温泉",
+   "kind_label_en": "Spa town of the Man'yoshu",
+   "lat": 35.1458,
+   "lon": 139.1071,
+   "min": 17,
+   "what_ja": "JR東海道線で西へ。詳しくは湯河原のページへ。",
+   "what_en": "West on the JR Tokaido Line — see the Yugawara page.",
+   "do_ja": [
+    "温泉"
+   ],
+   "do_en": [
+    "Hot springs"
+   ],
+   "route_ja": "JR東海道線で小田原駅から湯河原駅まで約17分",
+   "route_en": "JR Tokaido Line from Odawara to Yugawara, about 17 min",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://shinkansen.tabiris.com/tokyo_odawara.html"
+   ],
+   "area": "yugawara"
+  },
+  {
+   "id": "enoura-n",
+   "band": "90",
+   "name_ja": "江之浦測候所",
+   "name_en": "Enoura Observatory",
+   "kind_label_ja": "杉本博司の美術施設",
+   "kind_label_en": "Hiroshi Sugimoto's art site",
+   "lat": 35.2034,
+   "lon": 139.1353,
+   "min": 10,
+   "what_ja": "相模湾の上の斜面に、光学ガラスの舞台や夏至・冬至の光の通路。",
+   "what_en": "A slope above Sagami Bay with an optical-glass stage and passages aligned to the solstice sun.",
+   "do_ja": [
+    "冬至の朝の光の通路",
+    "相模湾の眺め"
+   ],
+   "do_en": [
+    "The winter-solstice light tunnel",
+    "Sagami Bay views"
+   ],
+   "route_ja": "JR東海道線で根府川駅、予約時に申し込む送迎で約10分",
+   "route_en": "JR Tokaido Line to Nebukawa, then the shuttle requested when booking (about 10 min)",
+   "freq_ja": "送迎は便が限られる",
+   "freq_en": "Limited shuttles",
+   "last_ja": "午前・午後の入替制",
+   "last_en": "Morning and afternoon sessions",
+   "cost_ja": "事前購入3,300円の掲載",
+   "cost_en": "Listed ¥3,300 in advance",
+   "season_ja": "通年（火・水曜休）",
+   "season_en": "Year-round (closed Tue–Wed)",
+   "src": [
+    "https://aumo.jp/articles/4921880",
+    "https://www.pref.kanagawa.jp/osirase/0602/feelshonan/sightseeing/2218/index.html"
+   ],
+   "yen": 3300
+  }
+ ],
+ "food": [
+  {
+   "id": "kamaboko",
+   "name_ja": "小田原かまぼこ",
+   "name_en": "Odawara kamaboko",
+   "what_ja": "相模湾の魚で作る板かまぼこ。籠清・鈴廣など老舗が旧東海道と箱根の入口に。",
+   "what_en": "Board-mounted fishcake from Sagami Bay fish; old makers like Kagosei and Suzuhiro line the old Tokaido and the road to Hakone.",
+   "order_ja": "板かまぼこ、揚げかま",
+   "order_en": "Itakamaboko, fried fishcake",
+   "where_ja": "籠清 本店、鈴廣かまぼこの里",
+   "where_en": "Kagosei, Suzuhiro Kamaboko Village",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80014083",
+    "https://rurubu.jp/andmore/spot/80014084"
+   ]
+  },
+  {
+   "id": "uiro-f",
+   "name_ja": "ういろう",
+   "name_en": "Uiro",
+   "what_ja": "外郎家の家伝薬「透頂香」を求める客へのもてなしから生まれたとされる蒸し菓子。",
+   "what_en": "A steamed sweet said to have begun as hospitality for buyers of the family medicine.",
+   "order_ja": "白・黒糖・抹茶などのういろう",
+   "order_en": "White, brown-sugar and matcha uiro",
+   "where_ja": "ういろう本店",
+   "where_en": "Uiro main shop",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://co-trip.jp/article/623752",
+    "https://tabiiro.jp/gourmet/s/303610-odawara-uirou/"
+   ]
+  },
+  {
+   "id": "tendon",
+   "name_ja": "だるまの天丼",
+   "name_en": "Daruma's tempura-don",
+   "what_ja": "明治26年創業、登録有形文化財の建物で食べる天丼と地魚料理。",
+   "what_en": "Tempura-don and local fish in an 1893 building that's a registered cultural property.",
+   "order_ja": "天丼",
+   "order_en": "Tendon",
+   "where_ja": "だるま料理店（駅東口から約5分）",
+   "where_en": "Daruma, 5 min from the east exit",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://r.gnavi.co.jp/gct9501/",
+    "https://rurubu.jp/andmore/spot/80014124"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "uiro-s",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "ういろう本店",
+   "name_en": "Uiro",
+   "why_ja": "室町時代からとされる外郎家の店。神奈川県最古の商家。",
+   "why_en": "The Uiro family shop, said to date from the Muromachi era — Kanagawa's oldest merchant house.",
+   "order_ja": "ういろう（菓子）",
+   "order_en": "Uiro sweets",
+   "station_ja": "小田原駅から徒歩約12〜15分",
+   "station_en": "12–15 min on foot from Odawara Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://co-trip.jp/article/623752",
+    "https://tabiiro.jp/gourmet/s/303610-odawara-uirou/"
+   ]
+  },
+  {
+   "id": "kagosei-s",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "籠清 本店",
+   "name_en": "Kagosei Honten",
+   "why_ja": "1814年創業とされるかまぼこの老舗。",
+   "why_en": "A kamaboko maker said to be founded in 1814.",
+   "order_ja": "板かまぼこ",
+   "order_en": "Itakamaboko",
+   "station_ja": "小田原駅から徒歩約15分",
+   "station_en": "About 15 min on foot from the station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80014083",
+    "https://www.furusato-tax.jp/product/detail/14206/6980544/43"
+   ]
+  },
+  {
+   "id": "suzuhiro-s",
+   "type": "shop",
+   "cat": "market",
+   "name_ja": "鈴廣かまぼこの里",
+   "name_en": "Suzuhiro Kamaboko Village",
+   "why_ja": "かまぼこ博物館と売店・食事処のある鈴廣の本拠。",
+   "why_en": "Suzuhiro's home base with a museum, shops and restaurants.",
+   "order_ja": "かまぼこ、揚げかま",
+   "order_en": "Kamaboko, fried fishcake",
+   "station_ja": "箱根登山鉄道 風祭駅から徒歩約2分",
+   "station_en": "About 2 min from Kazamatsuri station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80014084",
+    "https://iko-yo.net/facilities/452"
+   ]
+  },
+  {
+   "id": "daruma-s",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "だるま料理店",
+   "name_en": "Daruma",
+   "why_ja": "1893年（明治26年）創業。建物は国の登録有形文化財。",
+   "why_en": "Founded in 1893, in a building registered as a tangible cultural property.",
+   "order_ja": "天丼",
+   "order_en": "Tendon",
+   "station_ja": "小田原駅東口から徒歩約5分",
+   "station_en": "About 5 min from the east exit",
+   "checked": "2026-12-30",
+   "src": [
+    "https://r.gnavi.co.jp/gct9501/",
+    "https://rurubu.jp/andmore/spot/80014124"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "ume",
+   "months": [
+    2
+   ],
+   "name_ja": "小田原梅まつり",
+   "name_en": "Odawara Plum Festival",
+   "when_ja": "2月上旬〜3月初め（2026年は2月7日〜3月1日）",
+   "when_en": "Early February to early March (7 Feb–1 Mar in 2026)",
+   "what_ja": "曽我梅林と小田原城址公園。2027年の日程は12月時点で未発表。",
+   "what_en": "At Soga and the castle park; 2027 dates not yet announced as of December.",
+   "src": [
+    "https://tabi-mag.jp/odawara-umefes/",
+    "https://rurubu.jp/andmore/spot/20001041"
+   ]
+  },
+  {
+   "id": "sakura",
+   "months": [
+    3,
+    4
+   ],
+   "name_ja": "小田原城址公園の桜",
+   "name_en": "Castle park cherry blossom",
+   "when_ja": "3月下旬〜4月上旬",
+   "when_en": "Late March–early April",
+   "what_ja": "天守閣と堀ばたの桜。",
+   "what_en": "Cherry trees around the keep and moats.",
+   "src": [
+    "https://kanagawa-kankou.or.jp/spot/188"
+   ]
+  },
+  {
+   "id": "dec-closed",
+   "months": [
+    12
+   ],
+   "name_ja": "天守閣の休館日",
+   "name_en": "Keep closing day",
+   "when_ja": "12月第2水曜",
+   "when_en": "2nd Wednesday of December",
+   "what_ja": "天守閣が閉まる年に1日だけの日。",
+   "what_en": "The keep's only closing day of the year.",
+   "src": [
+    "https://kanagawa-kankou.or.jp/spot/188"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "toica",
+   "text_ja": "曽我梅林の下曽我駅（JR御殿場線）はJR東海のTOICAのエリアで、Suica・PASMOで改札を通れません。国府津駅でいったん出てきっぷを買うのが確実。",
+   "text_en": "Shimo-Soga (JR Gotemba Line, for the plum groves) is in JR Central's TOICA area — Suica/PASMO won't open the gates. Buy a paper ticket, e.g. at Kozu.",
+   "src": [
+    "https://tabi-mag.jp/odawara-umefes/",
+    "https://kaibutsu-blog.com/soga-bairin-odawara-ume-matsuri-2027/"
+   ]
+  },
+  {
+   "id": "fee",
+   "text_ja": "天守閣の入館料は改定されています。古い記事の「大人510円」は過去の料金。",
+   "text_en": "The keep's fee has been revised; the '¥510' in older articles is out of date.",
+   "src": [
+    "https://kanagawa-kankou.or.jp/spot/188",
+    "https://www.city.odawara.kanagawa.jp/global-image/units/711831/1-20251226113919_b694df557e3cbd.pdf"
+   ]
+  },
+  {
+   "id": "enoura-book",
+   "text_ja": "江之浦測候所は完全予約制。当日券は空きがあるときだけ。火・水曜は休館。",
+   "text_en": "Enoura Observatory is booking-only; walk-in tickets only if there's space. Closed Tuesdays and Wednesdays.",
+   "src": [
+    "https://aumo.jp/articles/4921880",
+    "https://www.pref.kanagawa.jp/osirase/0602/feelshonan/sightseeing/2218/index.html"
+   ]
+  },
+  {
+   "id": "suzu-wed",
+   "text_ja": "鈴廣のかまぼこ体験は水曜はちくわだけ。職人見学コーナーも水曜は休み。",
+   "text_en": "Suzuhiro's kamaboko class doesn't run on Wednesdays (chikuwa only), and the craftsmen's viewing corner is closed then too.",
+   "src": [
+    "https://kids.rurubu.jp/article/83654/",
+    "https://rurubu.jp/andmore/spot/80014084"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "城とういろうの半日",
+   "title_en": "Castle and uiro in half a day",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "小田原駅から歩いて小田原城（9時開館）",
+     "x_en": "Walk from the station to the castle (opens 9:00)"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "城址公園の堀と銅門",
+     "x_en": "The moats and Akagane-mon"
+    },
+    {
+     "t": "11:15",
+     "x_ja": "旧東海道を歩いてういろう本店",
+     "x_en": "Along the old Tokaido to the Uiro shop"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "籠清でかまぼこ、駅に戻ってだるまで天丼",
+     "x_en": "Kamaboko at Kagosei, then tendon at Daruma near the station"
+    }
+   ],
+   "src": [
+    "https://kanagawa-kankou.or.jp/spot/188",
+    "https://co-trip.jp/article/623752",
+    "https://rurubu.jp/andmore/spot/80014083",
+    "https://r.gnavi.co.jp/gct9501/"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "小田原から箱根の入口まで",
+   "title_en": "Odawara up to the edge of Hakone",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "小田原城",
+     "x_en": "Odawara Castle"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "ういろう本店と籠清",
+     "x_en": "The Uiro shop and Kagosei"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "だるま料理店で天丼",
+     "x_en": "Tendon at Daruma"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "箱根登山鉄道で風祭駅、鈴廣でかまぼこ手づくり体験（予約）",
+     "x_en": "Hakone Tozan line to Kazamatsuri for the Suzuhiro workshop (booked)"
+    },
+    {
+     "t": "16:00",
+     "x_ja": "箱根湯本へ上って日帰り温泉",
+     "x_en": "On up to Hakone-Yumoto for a day-use onsen"
+    }
+   ],
+   "src": [
+    "https://kanagawa-kankou.or.jp/spot/188",
+    "https://co-trip.jp/article/623752",
+    "https://r.gnavi.co.jp/gct9501/",
+    "https://kids.rurubu.jp/article/83654/"
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "子ども連れの小田原",
+   "title_en": "Odawara with kids",
+   "steps": [
+    {
+     "t": "9:30",
+     "x_ja": "小田原城の天守閣で甲冑や刀の展示",
+     "x_en": "Armour and swords in the castle keep"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "箱根登山鉄道で風祭駅へ",
+     "x_en": "Hakone Tozan line to Kazamatsuri"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "鈴廣でちくわ・かまぼこを手作り",
+     "x_en": "Make chikuwa or kamaboko at Suzuhiro"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "かまぼこ博物館（無料）",
+     "x_en": "The free kamaboko museum"
+    }
+   ],
+   "src": [
+    "https://kanagawa-kankou.or.jp/spot/188",
+    "https://kids.rurubu.jp/article/83654/",
+    "https://iko-yo.net/facilities/452"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "tenshu-v",
+   "name_ja": "天守閣の最上階",
+   "name_en": "Top of the castle keep",
+   "text_ja": "標高約60mの展望デッキから相模湾、晴れれば房総半島。",
+   "text_en": "From the deck about 60 m up: Sagami Bay, and the Boso Peninsula on clear days.",
+   "best_ja": "冬の晴れた朝",
+   "best_en": "Clear winter mornings",
+   "src": [
+    "https://kanagawa-kankou.or.jp/spot/188"
+   ]
+  },
+  {
+   "id": "soga-v",
+   "name_ja": "曽我梅林から富士山",
+   "name_en": "Fuji from the Soga plum groves",
+   "text_ja": "梅の向こうに富士山と箱根の山。",
+   "text_en": "Fuji and the Hakone hills behind the blossom.",
+   "best_ja": "2月中旬の晴れた朝",
+   "best_en": "Clear mornings in mid-February",
+   "src": [
+    "https://tabi-mag.jp/odawara-umefes/"
+   ]
+  },
+  {
+   "id": "enoura-v",
+   "name_ja": "江之浦測候所の光学硝子舞台",
+   "name_en": "Enoura's optical-glass stage",
+   "text_ja": "相模湾を正面に見る舞台。",
+   "text_en": "A stage facing straight out over Sagami Bay.",
+   "best_ja": "午前の部",
+   "best_en": "The morning session",
+   "src": [
+    "https://aumo.jp/articles/4921880"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-castle",
+   "text_ja": "天守閣は内部が階段。城址公園は坂があるが、駅から約10分で歩ける。",
+   "text_en": "The keep is all stairs inside; the park has slopes but is about 10 min from the station.",
+   "src": [
+    "https://kanagawa-kankou.or.jp/spot/188"
+   ]
+  },
+  {
+   "id": "acc-suzu",
+   "text_ja": "鈴廣かまぼこの里は箱根登山鉄道の風祭駅から徒歩約2分で、駅から近い。",
+   "text_en": "Suzuhiro is about 2 min from Kazamatsuri station.",
+   "src": [
+    "https://kids.rurubu.jp/article/83654/"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "tokaido-st",
+   "name_ja": "旧東海道（国道1号）の老舗通り",
+   "name_en": "Old Tokaido shops",
+   "text_ja": "ういろう本店、籠清などの老舗が並ぶ宿場の通り。",
+   "text_en": "The post-town road lined by old shops such as Uiro and Kagosei.",
+   "src": [
+    "https://co-trip.jp/article/623752",
+    "https://rurubu.jp/andmore/spot/80014083"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-suzu",
+   "text_ja": "箱根登山鉄道で風祭駅の鈴廣かまぼこ博物館（無料）。",
+   "text_en": "The free Suzuhiro kamaboko museum at Kazamatsuri.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80014084"
+   ]
+  },
+  {
+   "id": "mh-uiro",
+   "text_ja": "ういろう本店の喫茶室でひと休み。",
+   "text_en": "A break in the Uiro shop's tea room.",
+   "src": [
+    "https://co-trip.jp/article/623752"
+   ]
+  },
+  {
+   "id": "mh-park",
+   "text_ja": "天守閣に入らず城址公園の堀を一周。",
+   "text_en": "Skip the keep and walk around the castle moats.",
+   "src": [
+    "https://kanagawa-kankou.or.jp/spot/188"
+   ]
+  }
+ ]
+}

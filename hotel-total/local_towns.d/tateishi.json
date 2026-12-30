@@ -1,0 +1,77 @@
+{
+ "checked": "2026-12-30", "status": "verified", "order": 30,
+ "area": "oshiage",
+ "name_ja": "京成立石（葛飾区）", "name_en": "Keisei-Tateishi (Katsushika)",
+ "kind_ja": "昼から開くもつ焼きと仲見世", "kind_en": "Afternoon offal skewers and an old market lane",
+ "hook_ja": "戦後の闇市から始まった約120mの立石仲見世に、もつ焼きと立ち食い寿司の老舗。駅の周りは高架化と再開発の工事が進み、街並みが変わりつつあります。",
+ "hook_en": "A 120 m market lane born from the post-war black market, with long-running offal-skewer bars and a standing sushi counter — while elevated tracks and redevelopment are changing the streets around the station.",
+ "lat": 35.7385, "lon": 139.8484,
+ "history": [
+  {"text_ja": "立石は1932年に葛飾区ができたときから区役所が置かれた、区の中心地です。",
+   "text_en": "Tateishi has been the seat of the Katsushika ward office since the ward was created in 1932.",
+   "src": ["https://www.city.katsushika.lg.jp/history/ayumi/files/tateishi/編さんだより（立石）.pdf"]},
+  {"text_ja": "駅の南の立石仲見世商店街は戦後の闇市から生まれ、1954年に設立。全長約120mに食べ物の店が並びます。",
+   "text_en": "The Tateishi Nakamise arcade south of the station grew from the post-war black market and was formally set up in 1954; food shops line its roughly 120 m.",
+   "src": ["https://www.tv-tokyo.co.jp/adomachi/backnumber/20080531/32567.html"]},
+  {"text_ja": "駅の北口の「呑んべ横丁」一帯は再開発のため2023年9月から解体が始まり、2025年11月に再開発ビルの工事に着手しました（竣工は2029年度の予定）。京成押上線は四ツ木〜青砥間の約2.2kmで高架化の工事中で、11の踏切がなくなります。",
+   "text_en": "Demolition of the Nombe Yokocho alleys on the north side began in September 2023 and construction of the redevelopment building started in November 2025 (due in fiscal 2029). The Keisei Oshiage Line is being elevated over about 2.2 km between Yotsugi and Aoto, removing 11 level crossings.",
+   "src": ["https://news.allabout.co.jp/articles/o/101959/", "https://trafficnews.jp/post/602913", "https://trafficnews.jp/post/135866"]}
+ ],
+ "enjoy": [
+  {"text_ja": "仲見世のもつ焼き「宇ち多゛」は平日14時開店、土曜は11〜13時と短く、日曜・祝日は休み。開店前から列ができます。",
+   "text_en": "Uchida, the offal-skewer bar in the Nakamise lane, opens at 14:00 on weekdays and only 11:00–13:00 on Saturdays; closed Sundays and holidays. A queue forms before opening.",
+   "src": ["https://retty.me/restaurant/100000007510/"]},
+  {"text_ja": "仲見世の入口の立ち食い寿司「栄寿司」はL字のカウンターだけで十数人。宇ち多゛とはしごする「立石ツアー」が定番として紹介されています。",
+   "text_en": "Sakae-zushi, a standing sushi counter at the lane entrance, holds a dozen or so people at an L-shaped counter; pairing it with Uchida is the well-known 'Tateishi tour'.",
+   "src": ["https://tabelog.com/matome/1777/"]},
+  {"text_ja": "玩具メーカーのタカラトミーの本社が近く、駅前通りには昔からのおもちゃ屋も残ります。",
+   "text_en": "Toy maker Takara Tomy has its head office nearby, and old toy shops remain on the station-front street.",
+   "src": ["https://tetsudo-ch.com/12880027.html"]}
+ ],
+ "hours": [
+  {"text_ja": "平日の午後が中心の街です。土曜は昼だけの店があり、日曜・祝日は休む店が多くあります。",
+   "text_en": "Weekday afternoons are the heart of it; some places open only at Saturday lunchtime and many close on Sundays and holidays.",
+   "src": ["https://retty.me/restaurant/100000007510/", "https://tabelog.com/matome/1777/"]}
+ ],
+ "access": {"text_ja": "押上から京成押上線の普通で4駅目（京成曳舟・八広・四ツ木の次）。立石は普通列車だけが停まり、快速特急などは通過します。",
+   "text_en": "Fourth stop from Oshiage on the Keisei Oshiage Line local (after Keisei-Hikifune, Yahiro and Yotsugi). Only local trains stop at Tateishi; rapid limited expresses pass through.",
+   "src": ["https://trafficnews.jp/post/602913"]},
+ "streets": [
+  {"name_ja": "立石仲見世商店街", "name_en": "Tateishi Nakamise arcade",
+   "text_ja": "駅の南口から続く約120mの屋根つきの通り。総菜・もつ焼き・寿司の店が並びます。",
+   "text_en": "Covered lane of about 120 m from the south exit, with deli, offal-skewer and sushi shops.",
+   "src": ["https://www.tv-tokyo.co.jp/adomachi/backnumber/20080531/32567.html"]}
+ ],
+ "shops": [
+  {"id": "uchida", "type": "shop", "cat": "izakaya", "name_ja": "宇ち多゛", "name_en": "Uchida",
+   "why_ja": "仲見世のもつ焼きの店。立石を代表する酒場として紹介され、開店前から列ができます。",
+   "why_en": "The offal-skewer bar of the Nakamise lane, the best-known drinking spot in Tateishi; queues form before opening.",
+   "order_ja": "もつ焼き（煮込み・焼き物）と梅割り", "order_en": "Grilled and stewed offal; shochu with ume syrup",
+   "hours_ja": "月〜金 14:00〜19:30、土 11:00〜13:00", "closed_ja": "日曜・祝日",
+   "station_ja": "京成立石駅 南口から徒歩1分（仲見世の中）", "station_en": "1 min walk from the south exit of Keisei-Tateishi Station, inside the Nakamise lane",
+   "checked": "2026-12-30", "src": ["https://retty.me/restaurant/100000007510/", "https://getnavi.jp/gourmet/1069395/"]},
+  {"id": "sakaezushi", "type": "shop", "cat": "food", "name_ja": "栄寿司", "name_en": "Sakae-zushi",
+   "why_ja": "仲見世の入口の立ち食い寿司。L字のカウンターだけの店で、週末は開店前後に列ができます。",
+   "why_en": "Standing sushi bar at the entrance to the Nakamise lane, an L-shaped counter only; weekend queues form around opening time.",
+   "order_ja": "握りを1貫ずつ", "order_en": "Nigiri one piece at a time",
+   "station_ja": "京成立石駅 南口から徒歩1分", "station_en": "1 min walk from the south exit of Keisei-Tateishi Station",
+   "checked": "2026-12-30", "src": ["https://tabelog.com/matome/1777/"]}
+ ],
+ "routes": [
+  {"id": "tateishi-afternoon", "kind": "half", "title_ja": "平日の午後に立石を歩く", "title_en": "A weekday afternoon in Tateishi",
+   "steps": [
+    {"t": "13:00", "x_ja": "押上から京成押上線の普通で京成立石へ", "x_en": "Keisei Oshiage Line local from Oshiage to Keisei-Tateishi"},
+    {"t": "13:20", "x_ja": "南口の立石仲見世を端から端まで歩き、栄寿司で握りを数貫", "x_en": "Walk the Nakamise lane end to end; a few pieces at Sakae-zushi"},
+    {"t": "14:00", "x_ja": "宇ち多゛の開店（列に並ぶ）", "x_en": "Uchida opens — join the queue"},
+    {"t": "15:30", "x_ja": "駅前通りのおもちゃ屋をのぞき、北口の工事中の一帯を外から見る", "x_en": "Look into the old toy shops; see the redevelopment site on the north side from outside"}
+   ], "src": ["https://retty.me/restaurant/100000007510/", "https://tabelog.com/matome/1777/", "https://tetsudo-ch.com/12880027.html"]}
+ ],
+ "etiquette": [
+  {"text_ja": "小さな店は満席が早く、席は詰めて使います。キャッシュオンや現金のみの店が多いので、千円札を用意すると支払いがすみやかです。",
+   "text_en": "Small places fill fast and seats are shared closely. Many are cash-only or pay-as-you-order, so carry ¥1,000 notes.",
+   "src": ["https://getnavi.jp/gourmet/889496/"]},
+  {"text_ja": "「栄寿司」と「宇ち多゛」のはしごでは、すでに酒の入った客を断る店があるとして、寿司では飲まない人が多いと紹介されています。",
+   "text_en": "On the Sakae-zushi–Uchida circuit, many people skip alcohol at the sushi counter, since a place may turn away customers who have already been drinking.",
+   "src": ["https://tabelog.com/matome/1777/"]}
+ ]
+}

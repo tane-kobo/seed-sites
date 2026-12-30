@@ -1,0 +1,81 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "order": 41,
+ "area": "kawasaki",
+ "name_ja": "鶴見（横浜）",
+ "name_en": "Tsurumi (Yokohama)",
+ "kind_ja": "沖縄と南米の人が暮らす工業地帯の街",
+ "kind_en": "Okinawan and Latin American community town",
+ "hook_ja": "京浜工業地帯の一角で、大正末期から沖縄出身の人が、1990年以降は南米の日系の人が暮らしてきた街。仲通商店街に沖縄とブラジルの食材店や料理店が並びます。",
+ "hook_en": "In the Keihin industrial belt, Tsurumi has been home to Okinawan migrants since the 1920s and to Latin Americans of Japanese descent since 1990; Okinawan and Brazilian grocers and restaurants line the Nakadori shopping street.",
+ "lat": 35.498,
+ "lon": 139.679,
+ "history": [
+  {
+   "text_ja": "京浜工業地帯の労働者として大正末期から沖縄出身の人が多く移り住み、「沖縄タウン」と呼ばれるようになりました。横浜・鶴見沖縄県人会は1953年に設立されています。",
+   "text_en": "From the 1920s many Okinawans came to work in the Keihin industrial belt and the area became known as 'Okinawa Town'; the Yokohama Tsurumi Okinawa association was founded in 1953.",
+   "src": [
+    "https://www.city.yokohama.lg.jp/city-info/koho-kocho/koho/insatsubutsu/koyoko/shiban/kohoyokohamaplus/2022/202204.html",
+    "https://ryukyushimpo.jp/news/entry-1512227.html"
+   ]
+  },
+  {
+   "text_ja": "1990年の入管法改正の後、南米の日系二世・三世が日本で暮らし始め、沖縄出身者のつながりが鶴見への移住を支えたとされます。",
+   "text_en": "After the 1990 immigration law reform, second- and third-generation Latin Americans of Japanese descent began living in Japan, and Tsurumi's Okinawan network helped them settle here.",
+   "src": [
+    "https://www.kanagawa-kankou.or.jp/features/foods-guide02"
+   ]
+  }
+ ],
+ "enjoy": [
+  {
+   "text_ja": "県人会の会館の1階に「おきなわ物産センター」と沖縄料理店があり、仲通商店街には沖縄やブラジルの食材店・料理店が点在します。",
+   "text_en": "The ground floor of the Okinawan association hall houses the Okinawa Bussan Center and an Okinawan restaurant; Okinawan and Brazilian grocers and eateries dot the Nakadori arcade.",
+   "src": [
+    "https://ryukyushimpo.jp/news/entry-1512227.html",
+    "https://www.kanagawa-kankou.or.jp/features/foods-guide02"
+   ]
+  },
+  {
+   "text_ja": "横浜市鶴見区は「沖縄タウン鶴見マップ」を出しており、店や見どころを歩いて回れます。",
+   "text_en": "Tsurumi ward publishes an 'Okinawa Town Tsurumi' map for walking the shops and sights.",
+   "src": [
+    "https://www.city.yokohama.lg.jp/tsurumi/shokai/odekake/okinawa-map.html"
+   ]
+  }
+ ],
+ "hours": [
+  {
+   "text_ja": "食材店と料理店は昼から。区の「沖縄タウン鶴見マップ」に各店が載っています。",
+   "text_en": "Grocers and restaurants open from midday; Tsurumi ward's 'Okinawa Town' map lists them.",
+   "src": [
+    "https://www.city.yokohama.lg.jp/tsurumi/shokai/odekake/okinawa-map.html"
+   ]
+  }
+ ],
+ "access": {
+  "text_ja": "JR鶴見線・京急の駅から仲通商店街へ。JR鶴見駅からはバスも使えます（区のマップに経路があります）。",
+  "text_en": "Reach the Nakadori arcade from JR Tsurumi Line or Keikyu stations, or by bus from JR Tsurumi Station (routes are on the ward map).",
+  "src": [
+   "https://www.city.yokohama.lg.jp/tsurumi/shokai/odekake/okinawa-map.html"
+  ]
+ },
+ "etiquette": [
+  {
+   "text_ja": "仲通は住宅と店が混ざる暮らしの商店街です。「住まいを撮らない」「大人数で道をふさがない」ようにします。",
+   "text_en": "Nakadori mixes homes and shops: don't photograph houses and don't block the street as a group.",
+   "src": [
+    "https://www.city.yokohama.lg.jp/tsurumi/shokai/odekake/okinawa-map.html",
+    "https://news.mynavi.jp/premium/article/liquor-4/"
+   ]
+  },
+  {
+   "text_ja": "小さな食材店や食堂は現金のみのことがあり、千円札を用意すると支払いがすみやかです。",
+   "text_en": "Small grocers and diners may be cash-only; carry ¥1,000 notes.",
+   "src": [
+    "https://getnavi.jp/gourmet/889496/"
+   ]
+  }
+ ]
+}

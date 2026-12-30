@@ -1,0 +1,698 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "千代田線の赤坂駅、銀座線・丸ノ内線の赤坂見附駅、南北線・銀座線の溜池山王駅。表参道へは千代田線で約5分。",
+  "山王の丘の日枝神社（2年に1度の山王祭）、平日に予約なしで見学できる参議院、狐の像の豊川稲荷東京別院。",
+  "菓子は室町時代創業で1879年から赤坂にあるとらや、明治32年創業の赤坂青野、昭和51年創業のしろたえのレアチーズケーキ。"
+ ],
+ "town_en": [
+  "Stations: Akasaka (Chiyoda Line), Akasaka-mitsuke (Ginza and Marunouchi lines) and Tameike-Sanno (Namboku and Ginza lines). Omotesando is about 5 min on the Chiyoda Line.",
+  "Hie Shrine on Sanno hill (with the biennial Sanno Festival), the House of Councillors (weekday tours without booking) and Toyokawa Inari with its fox statues.",
+  "Sweets: Toraya (founded in Kyoto in the late Muromachi era, in Akasaka since 1879), Akasaka Aono (1899) and Shirotae's rare cheesecake (1976)."
+ ],
+ "sight_notes": {
+  "hie": {
+   "tip_ja": "山王祭は2年に1度の本祭（2026年は6月7日〜17日、神幸祭は6月12日）。約500人の行列が皇居・東京駅・銀座・日本橋を1日かけて巡る。次の本祭は2028年。",
+   "tip_en": "The Sanno Festival's grand version is held every two years (7–17 June 2026, with the procession on 12 June): about 500 people in court dress parade past the Imperial Palace, Tokyo Station, Ginza and Nihonbashi. Next grand festival: 2028.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar0313e595018/data.html",
+    "https://san-tatsu.jp/news/528284/",
+    "https://kaibutsu-blog.com/?p=1940"
+   ]
+  },
+  "diet": {
+   "tip_ja": "参議院の参観は月〜金（休日・年末年始を除く）の9時〜16時の毎正時、約60分。9名以下は予約不要で当日窓口へ。本会議の日は開会の1時間前から散会まで中止。",
+   "tip_en": "House of Councillors tours run Mon–Fri (except holidays and New Year) on the hour 9:00–16:00, about 60 min. Groups of up to 9 need no booking — go to the visitor window. Suspended from an hour before a plenary session until it ends.",
+   "src": [
+    "https://www.sangiin.go.jp/japanese/taiken/bochou/kengaku.html",
+    "https://www.sangiin.go.jp/japanese/taiken/bochou/kengaku_faq.html"
+   ]
+  },
+  "toyokawa": {
+   "tip_ja": "境内に「子だき狐」などの像。開門は5時または6時〜20時の掲載。",
+   "tip_en": "Statues include the 'fox cradling its cub'. Gates open 5:00 or 6:00 to 20:00, per listings.",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/329/index.html",
+    "https://rurubu.jp/andmore/article/22532"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "toraya",
+   "band": "walk",
+   "name_ja": "とらや 赤坂店・虎屋菓寮",
+   "name_en": "Toraya Akasaka",
+   "kind_label_ja": "羊羹の老舗の本店",
+   "kind_label_en": "The yokan maker's flagship",
+   "lat": 35.677,
+   "lon": 139.733,
+   "min": 7,
+   "what_ja": "室町時代後期に京都で創業、1879年から赤坂。2018年に全面改築。店限定の羊羹「千里の風」。喫茶はあんみつ、お汁粉、夏のかき氷。",
+   "what_en": "Founded in Kyoto in the late Muromachi era, in Akasaka since 1879, rebuilt in 2018. Shop-only yokan 'Senri no Kaze'; the café serves anmitsu, oshiruko and summer shaved ice.",
+   "do_ja": [
+    "店限定の羊羹",
+    "虎屋菓寮のあんみつ"
+   ],
+   "do_en": [
+    "Shop-only yokan",
+    "Anmitsu in the café"
+   ],
+   "route_ja": "赤坂見附駅から歩いて",
+   "route_en": "On foot from Akasaka-mitsuke",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "売場9:00〜18:00、喫茶11:00〜17:30",
+   "last_en": "Shop 9:00–18:00, café 11:00–17:30",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "毎月6日休（12月は営業）",
+   "season_en": "Closed on the 6th of each month (open in December)",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80010891",
+    "https://www.timeout.jp/tokyo/ja/レストラン/toraya-karyo-akasaka",
+    "https://allabout.co.jp/gm/gc/386402/2/"
+   ]
+  },
+  {
+   "id": "aono",
+   "band": "walk",
+   "name_ja": "赤坂青野",
+   "name_en": "Akasaka Aono",
+   "kind_label_ja": "明治32年創業の和菓子",
+   "kind_label_en": "Wagashi since 1899",
+   "lat": 35.672,
+   "lon": 139.737,
+   "min": 5,
+   "what_ja": "小さな風呂敷に包んだきな粉餅「赤坂もち」が名物。",
+   "what_en": "Known for 'Akasaka mochi' — kinako rice cakes wrapped in a tiny furoshiki.",
+   "do_ja": [
+    "赤坂もち"
+   ],
+   "do_en": [
+    "Akasaka mochi"
+   ],
+   "route_ja": "赤坂駅から歩いて",
+   "route_en": "On foot from Akasaka Station",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "平日9:00〜18:00、土9:00〜17:00",
+   "last_en": "Weekdays 9:00–18:00, Sat 9:00–17:00",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "日・祝休",
+   "season_en": "Closed Sun & holidays",
+   "src": [
+    "https://www.tv-tokyo.co.jp/adomachi/backnumber/20190119/138754.html",
+    "https://san-tatsu.jp/articles/239898/"
+   ]
+  },
+  {
+   "id": "shirotae",
+   "band": "walk",
+   "name_ja": "西洋菓子 しろたえ",
+   "name_en": "Shirotae",
+   "kind_label_ja": "昭和51年創業のレアチーズケーキ",
+   "kind_label_en": "Rare cheesecake since 1976",
+   "lat": 35.6755,
+   "lon": 139.7345,
+   "min": 5,
+   "what_ja": "真っ白なレアチーズケーキ。1日500個売れることもある。昼から夕方は店内が満席になりやすい。",
+   "what_en": "A snow-white rare cheesecake that can sell 500 a day; the tiny café fills from midday to evening.",
+   "do_ja": [
+    "レアチーズケーキ"
+   ],
+   "do_en": [
+    "Rare cheesecake"
+   ],
+   "route_ja": "赤坂駅から歩いて",
+   "route_en": "On foot from Akasaka Station",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/article/12881",
+    "https://co-trip.jp/article/141315/"
+   ]
+  },
+  {
+   "id": "omotesando-a",
+   "band": "30",
+   "name_ja": "表参道",
+   "name_en": "Omotesando",
+   "kind_label_ja": "ケヤキ並木と建築",
+   "kind_label_en": "Zelkova avenue and architecture",
+   "lat": 35.6652,
+   "lon": 139.7123,
+   "min": 5,
+   "what_ja": "千代田線で乗り換えなし。詳しくは表参道のページへ。",
+   "what_en": "Direct on the Chiyoda Line — see the Omotesando page.",
+   "do_ja": [
+    "表参道のケヤキ並木"
+   ],
+   "do_en": [
+    "The zelkova avenue"
+   ],
+   "route_ja": "千代田線で赤坂駅から表参道駅",
+   "route_en": "Chiyoda Line from Akasaka to Omotesando",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/329/index.html"
+   ],
+   "area": "omotesando"
+  },
+  {
+   "id": "roppongi-a",
+   "band": "30",
+   "name_ja": "六本木",
+   "name_en": "Roppongi",
+   "kind_label_ja": "美術館と展望台",
+   "kind_label_en": "Museums and observation decks",
+   "lat": 35.6628,
+   "lon": 139.7314,
+   "min": 16,
+   "what_ja": "詳しくは六本木のページへ。",
+   "what_en": "See the Roppongi page.",
+   "do_ja": [
+    "六本木ヒルズ"
+   ],
+   "do_en": [
+    "Roppongi Hills"
+   ],
+   "route_ja": "千代田線と日比谷線で赤坂駅から六本木駅",
+   "route_en": "Chiyoda and Hibiya lines from Akasaka to Roppongi",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/329/index.html"
+   ],
+   "area": "roppongi"
+  },
+  {
+   "id": "ginza-a",
+   "band": "30",
+   "name_ja": "銀座",
+   "name_en": "Ginza",
+   "kind_label_ja": "百貨店と老舗",
+   "kind_label_en": "Department stores and old shops",
+   "lat": 35.6717,
+   "lon": 139.765,
+   "min": 13,
+   "what_ja": "赤坂見附から銀座線・丸ノ内線で。詳しくは銀座のページへ。",
+   "what_en": "Ginza or Marunouchi line from Akasaka-mitsuke — see the Ginza page.",
+   "do_ja": [
+    "銀座通り"
+   ],
+   "do_en": [
+    "Ginza-dori"
+   ],
+   "route_ja": "千代田線と丸ノ内線で赤坂駅から銀座駅",
+   "route_en": "Chiyoda and Marunouchi lines from Akasaka to Ginza",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/329/index.html"
+   ],
+   "area": "ginza"
+  },
+  {
+   "id": "shibuya-a",
+   "band": "30",
+   "name_ja": "渋谷",
+   "name_en": "Shibuya",
+   "kind_label_ja": "スクランブル交差点",
+   "kind_label_en": "The Scramble",
+   "lat": 35.658,
+   "lon": 139.7016,
+   "min": 13,
+   "what_ja": "詳しくは渋谷のページへ。",
+   "what_en": "See the Shibuya page.",
+   "do_ja": [
+    "スクランブル交差点"
+   ],
+   "do_en": [
+    "The Scramble"
+   ],
+   "route_ja": "千代田線と銀座線で赤坂駅から渋谷駅",
+   "route_en": "Chiyoda and Ginza lines from Akasaka to Shibuya",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/329/index.html"
+   ],
+   "area": "shibuya"
+  },
+  {
+   "id": "tokyo-a",
+   "band": "90",
+   "name_ja": "東京駅",
+   "name_en": "Tokyo Station",
+   "kind_label_ja": "丸の内",
+   "kind_label_en": "Marunouchi",
+   "lat": 35.6812,
+   "lon": 139.7671,
+   "min": 15,
+   "what_ja": "詳しくは東京駅のページへ。",
+   "what_en": "See the Tokyo Station page.",
+   "do_ja": [
+    "丸の内駅舎"
+   ],
+   "do_en": [
+    "The Marunouchi building"
+   ],
+   "route_ja": "千代田線と丸ノ内線で赤坂駅から東京駅",
+   "route_en": "Chiyoda and Marunouchi lines from Akasaka to Tokyo",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/329/index.html"
+   ],
+   "area": "tokyo-station"
+  }
+ ],
+ "food": [
+  {
+   "id": "yokan",
+   "name_ja": "とらやの羊羹",
+   "name_en": "Toraya yokan",
+   "what_ja": "赤坂店限定の「千里の風」。喫茶ではあんみつ、お汁粉、季節のうどん。",
+   "what_en": "The Akasaka-only 'Senri no Kaze'; in the café, anmitsu, oshiruko and seasonal udon.",
+   "order_ja": "千里の風、あんみつ",
+   "order_en": "Senri no Kaze, anmitsu",
+   "where_ja": "とらや 赤坂店",
+   "where_en": "Toraya Akasaka",
+   "season_ja": "通年（夏はかき氷）",
+   "season_en": "Year-round (shaved ice in summer)",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80010891",
+    "https://allabout.co.jp/gm/gc/386402/2/"
+   ]
+  },
+  {
+   "id": "akasakamochi",
+   "name_ja": "赤坂もち",
+   "name_en": "Akasaka mochi",
+   "what_ja": "風呂敷に包んだきな粉餅。",
+   "what_en": "Kinako mochi wrapped in a tiny furoshiki.",
+   "order_ja": "赤坂もち",
+   "order_en": "Akasaka mochi",
+   "where_ja": "赤坂青野",
+   "where_en": "Akasaka Aono",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.tv-tokyo.co.jp/adomachi/backnumber/20190119/138754.html"
+   ]
+  },
+  {
+   "id": "cheesecake",
+   "name_ja": "しろたえのレアチーズケーキ",
+   "name_en": "Shirotae rare cheesecake",
+   "what_ja": "昭和51年からの真っ白なレアチーズケーキ。",
+   "what_en": "A pure-white rare cheesecake since 1976.",
+   "order_ja": "レアチーズケーキ",
+   "order_en": "Rare cheesecake",
+   "where_ja": "西洋菓子 しろたえ",
+   "where_en": "Shirotae",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/article/12881",
+    "https://co-trip.jp/article/141315/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "toraya-s",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "とらや 赤坂店",
+   "name_en": "Toraya Akasaka",
+   "why_ja": "室町後期創業、1879年から赤坂。",
+   "why_en": "Founded in the late Muromachi era, in Akasaka since 1879.",
+   "order_ja": "千里の風（赤坂店限定）",
+   "order_en": "Senri no Kaze (shop-only)",
+   "hours_ja": "9:00〜18:00（土日祝9:30〜）",
+   "hours_en": "9:00–18:00 (from 9:30 weekends)",
+   "closed_ja": "毎月6日（12月は営業）",
+   "closed_en": "6th of each month (open in Dec)",
+   "station_ja": "赤坂見附駅から歩いて",
+   "station_en": "On foot from Akasaka-mitsuke",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80010891",
+    "https://allabout.co.jp/gm/gc/386402/2/"
+   ]
+  },
+  {
+   "id": "toraya-cafe",
+   "type": "shop",
+   "cat": "cafe",
+   "name_ja": "虎屋菓寮 赤坂店",
+   "name_en": "Toraya Karyo Akasaka",
+   "why_ja": "とらや赤坂店の喫茶。公式サイトで当日の順番受付。",
+   "why_en": "Toraya's café; join the day's queue online.",
+   "order_ja": "あんみつ、お汁粉",
+   "order_en": "Anmitsu, oshiruko",
+   "hours_ja": "11:00〜17:30（17:00LO）",
+   "hours_en": "11:00–17:30 (LO 17:00)",
+   "station_ja": "とらや 赤坂店の中",
+   "station_en": "Inside Toraya Akasaka",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80010891",
+    "https://www.timeout.jp/tokyo/ja/レストラン/toraya-karyo-akasaka"
+   ]
+  },
+  {
+   "id": "aono-s",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "赤坂青野",
+   "name_en": "Akasaka Aono",
+   "why_ja": "明治32年創業の和菓子店。",
+   "why_en": "A confectioner since 1899.",
+   "order_ja": "赤坂もち",
+   "order_en": "Akasaka mochi",
+   "hours_ja": "平日9:00〜18:00、土9:00〜17:00",
+   "hours_en": "Weekdays 9:00–18:00, Sat 9:00–17:00",
+   "closed_ja": "日・祝",
+   "closed_en": "Sun & holidays",
+   "station_ja": "赤坂駅から歩いて",
+   "station_en": "On foot from Akasaka",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.tv-tokyo.co.jp/adomachi/backnumber/20190119/138754.html",
+    "https://san-tatsu.jp/articles/239898/"
+   ]
+  },
+  {
+   "id": "shirotae-s",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "西洋菓子 しろたえ",
+   "name_en": "Shirotae",
+   "why_ja": "昭和51年創業の洋菓子店。",
+   "why_en": "A Western-style patisserie since 1976.",
+   "order_ja": "レアチーズケーキ",
+   "order_en": "Rare cheesecake",
+   "station_ja": "赤坂駅から歩いて",
+   "station_en": "On foot from Akasaka",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/article/12881",
+    "https://co-trip.jp/article/141315/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "sanno",
+   "months": [
+    6
+   ],
+   "name_ja": "山王祭（日枝神社）",
+   "name_en": "Sanno Festival (Hie Shrine)",
+   "when_ja": "6月中旬。神幸祭のある本祭は2年に1度（2026年の次は2028年）",
+   "when_en": "Mid-June; the grand procession year is every other year (after 2026, next in 2028)",
+   "what_ja": "約500人の行列が都心を1日かけて巡る。",
+   "what_en": "About 500 people process through central Tokyo for a day.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar0313e595018/data.html",
+    "https://kaibutsu-blog.com/?p=1940"
+   ]
+  },
+  {
+   "id": "toraya-6",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "name_ja": "とらや赤坂店の休み",
+   "name_en": "Toraya closing day",
+   "when_ja": "毎月6日（12月は営業）",
+   "when_en": "The 6th of each month (open in December)",
+   "what_ja": "喫茶の虎屋菓寮も同じ。",
+   "what_en": "Same for the café.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80010891"
+   ]
+  },
+  {
+   "id": "kakigori-a",
+   "months": [
+    7,
+    8
+   ],
+   "name_ja": "虎屋菓寮のかき氷",
+   "name_en": "Toraya shaved ice",
+   "when_ja": "夏",
+   "when_en": "Summer",
+   "what_ja": "週末は長い順番待ち。",
+   "what_en": "Long weekend queues.",
+   "src": [
+    "https://allabout.co.jp/gm/gc/386402/2/"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "toraya-wait",
+   "text_ja": "虎屋菓寮は週末の昼に60組以上待つことも。公式サイトで当日の順番受付をして、呼ばれたときに店にいないと無効。",
+   "text_en": "Toraya's café can have 60+ groups waiting at weekend lunchtime. Join the queue on the official site — if you're not there when called, you lose your place.",
+   "src": [
+    "https://allabout.co.jp/gm/gc/386402/2/"
+   ]
+  },
+  {
+   "id": "diet-plenary",
+   "text_ja": "参議院の参観は本会議の日は開会1時間前から散会まで中止。土日・祝日は参観なし。",
+   "text_en": "House of Councillors tours stop from an hour before a plenary until it ends, and don't run on weekends or holidays.",
+   "src": [
+    "https://www.sangiin.go.jp/japanese/taiken/bochou/kengaku.html"
+   ]
+  },
+  {
+   "id": "aono-sun",
+   "text_ja": "赤坂青野は日・祝休。週末に行くなら土曜（17時まで）。",
+   "text_en": "Akasaka Aono is closed Sundays and holidays — on weekends, go Saturday (till 17:00).",
+   "src": [
+    "https://www.tv-tokyo.co.jp/adomachi/backnumber/20190119/138754.html"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "平日の赤坂・永田町",
+   "title_en": "A weekday in Akasaka and Nagatacho",
+   "steps": [
+    {
+     "t": "9:30",
+     "x_ja": "日枝神社の稲荷参道の鳥居",
+     "x_en": "Hie Shrine's torii-lined Inari path"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "参議院の参観（毎正時、約60分）",
+     "x_en": "House of Councillors tour (on the hour, about 60 min)"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "赤坂の路地で昼",
+     "x_en": "Lunch in Akasaka's lanes"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "豊川稲荷東京別院の狐の像",
+     "x_en": "Toyokawa Inari's fox statues"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "とらや赤坂店で羊羹",
+     "x_en": "Yokan at Toraya Akasaka"
+    }
+   ],
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar0313e595018/data.html",
+    "https://www.sangiin.go.jp/japanese/taiken/bochou/kengaku.html",
+    "https://www.gotokyo.org/jp/spot/329/index.html",
+    "https://rurubu.jp/andmore/spot/80010891"
+   ]
+  },
+  {
+   "id": "sweets",
+   "kind": "rain",
+   "title_ja": "雨の日の赤坂の菓子めぐり",
+   "title_en": "A rainy-day sweets crawl",
+   "steps": [
+    {
+     "t": "11:00",
+     "x_ja": "虎屋菓寮であんみつ（順番受付を先に）",
+     "x_en": "Anmitsu at Toraya Karyo (queue online first)"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "しろたえのレアチーズケーキ",
+     "x_en": "Shirotae's rare cheesecake"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "赤坂青野で赤坂もちを土産に",
+     "x_en": "Akasaka mochi from Aono to take home"
+    }
+   ],
+   "src": [
+    "https://rurubu.jp/andmore/spot/80010891",
+    "https://rurubu.jp/andmore/article/12881",
+    "https://www.tv-tokyo.co.jp/adomachi/backnumber/20190119/138754.html"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "赤坂の夜",
+   "title_en": "Akasaka at night",
+   "steps": [
+    {
+     "t": "17:00",
+     "x_ja": "日枝神社の参道を夕方に",
+     "x_en": "Hie Shrine's path in the late afternoon"
+    },
+    {
+     "t": "18:00",
+     "x_ja": "赤坂駅のまわりで夕食",
+     "x_en": "Dinner around Akasaka Station"
+    },
+    {
+     "t": "20:00",
+     "x_ja": "千代田線で表参道へ約5分",
+     "x_en": "Chiyoda Line to Omotesando, about 5 min"
+    }
+   ],
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar0313e595018/data.html",
+    "https://www.gotokyo.org/jp/spot/329/index.html"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "hie-v",
+   "name_ja": "日枝神社の稲荷参道",
+   "name_en": "Hie Shrine's torii path",
+   "text_ja": "朱色の鳥居が連なる参道。",
+   "text_en": "A tunnel of vermilion torii.",
+   "best_ja": "朝9時前の人の少ない時間",
+   "best_en": "Before 9:00",
+   "src": [
+    "https://san-tatsu.jp/news/528284/"
+   ]
+  },
+  {
+   "id": "diet-v",
+   "name_ja": "国会議事堂の正面",
+   "name_en": "The National Diet Building's façade",
+   "text_ja": "1936年完成の議事堂。",
+   "text_en": "The Diet Building, completed in 1936.",
+   "best_ja": "平日の参観の前後",
+   "best_en": "Before or after a weekday tour",
+   "src": [
+    "https://www.sangiin.go.jp/japanese/taiken/bochou/kengaku.html"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-diet",
+   "text_ja": "「参議院」の参観は個人9名以下なら予約不要で、参観窓口で当日に手続き。",
+   "text_en": "House of Councillors tours need no booking for up to 9 people — register at the visitor window on the day.",
+   "src": [
+    "https://www.sangiin.go.jp/japanese/taiken/bochou/kengaku.html",
+    "https://www.sangiin.go.jp/japanese/taiken/bochou/kengaku_faq.html"
+   ]
+  },
+  {
+   "id": "acc-hie",
+   "text_ja": "「日枝神社」は丘の上。溜池山王駅・赤坂駅から歩いて、丘の上まで上る。",
+   "text_en": "Hie Shrine sits on a hill — walk from Tameike-Sanno or Akasaka station and climb to the top of the hill.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar0313e595018/data.html"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-toyo",
+   "text_ja": "豊川稲荷東京別院の「子だき狐」。",
+   "text_en": "Toyokawa Inari's 'fox cradling its cub'.",
+   "src": [
+    "https://rurubu.jp/andmore/article/22532"
+   ]
+  },
+  {
+   "id": "mh-shirotae",
+   "text_ja": "しろたえでレアチーズケーキ（昭和51年創業）。",
+   "text_en": "Rare cheesecake at Shirotae (since 1976).",
+   "src": [
+    "https://rurubu.jp/andmore/article/12881"
+   ]
+  },
+  {
+   "id": "mh-omote",
+   "text_ja": "千代田線で表参道へ約5分。",
+   "text_en": "Chiyoda Line to Omotesando, about 5 min.",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/329/index.html"
+   ]
+  }
+ ]
+}

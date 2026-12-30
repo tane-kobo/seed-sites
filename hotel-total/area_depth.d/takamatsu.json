@@ -1,0 +1,597 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "香川県の県都で、本州から四国への玄関。海に面した高松城の堀には海水が流れ込み、タイが泳ぎます。",
+  "朝からセルフのうどん店に行列ができ、市の南に栗林公園。高松港から女木島・男木島・直島・小豆島へ、ことでんで屋島や琴平へ。",
+  "食べ物は讃岐うどん（さか枝・上原屋本店）と、丸亀発祥の骨付鳥（一鶴）。うどん店は日曜休み・昼過ぎ閉店が多いです。"
+ ],
+ "town_en": [
+  "Kagawa's capital and Shikoku's gateway from Honshu; seawater flows into Takamatsu Castle's moats, where sea bream swim.",
+  "Self-service udon shops queue from breakfast; Ritsurin Garden lies to the south. Boats leave for Megijima, Ogijima, Naoshima and Shodoshima, and the Kotoden railway runs to Yashima and Kotohira.",
+  "Eat Sanuki udon (Sakaeda, Ueharaya Honten) and Marugame-born honetsukidori roast chicken (Ichikaku). Many udon shops close Sundays and by mid-afternoon."
+ ],
+ "sight_notes": {
+  "ritsurin": {
+   "tip_ja": "和船は9:00〜16:00の運航で大人約920円（公式で確かめます）。向かいにうどんの上原屋本店。",
+   "tip_en": "Boats run 9:00–16:00, about ¥920 adults (check officially). Ueharaya Honten udon is across the road.",
+   "miss_ja": "船頭体験（一人400円、入園料別）を募集する時期があります。",
+   "miss_en": "At times you can try poling the boat yourself (¥400 plus entry).",
+   "src": [
+    "https://kagawan.com/ritsurin-garden",
+    "https://www.trvlogue.com/ja/takamatsu-ritsurin-garden",
+    "https://www.pref.kagawa.lg.jp/ritsurin/sendoutaiken.html",
+    "https://kagawan.com/ueharayahonten"
+   ]
+  },
+  "tamamo": {
+   "tip_ja": "入園時間は西門と東門で違い、月ごとに変わります。5月5日は無料開放（1955年の公開記念）。",
+   "tip_en": "Entry hours differ between the west and east gates and change monthly. Free on 5 May, marking its 1955 opening.",
+   "src": [
+    "https://kagawan.com/takamatsucastle-tamamopark/",
+    "https://www.japan47go.travel/en/detail/599d248f-99c1-4c7b-a21f-7278ceaf68cc"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "megijima",
+   "band": "30",
+   "name_ja": "女木島",
+   "name_en": "Megijima",
+   "short_ja": "女木島",
+   "short_en": "Megijima",
+   "kind_label_ja": "鬼ヶ島の島",
+   "kind_label_en": "'Ogre Island'",
+   "lat": 34.3956,
+   "lon": 134.0489,
+   "min": 20,
+   "what_ja": "桃太郎の鬼ヶ島とされる島。山の上に鬼ヶ島大洞窟があります。",
+   "what_en": "The island identified with Momotaro's Ogre Island, with a large cave on its hilltop.",
+   "do_ja": [
+    "鬼ヶ島大洞窟",
+    "港の瀬戸内国際芸術祭の作品"
+   ],
+   "do_en": [
+    "The ogre cave",
+    "Setouchi Triennale art at the port"
+   ],
+   "route_ja": "高松港3番乗り場からフェリー「めおん」で約20分",
+   "route_en": "Ferry 'Meon' from pier 3, Takamatsu Port, about 20 min",
+   "freq_ja": "通常1日6便（8/1〜8/20は増便）、始発8:00",
+   "freq_en": "6 a day normally (more 1–20 Aug); first 8:00",
+   "last_ja": "最終便を先に確かめます",
+   "last_en": "Check the last boat first",
+   "cost_ja": "運賃は雌雄島海運で確認",
+   "cost_en": "Fare: check with Shiyuto Kaiun",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 1000,
+   "src": [
+    "https://kagawan.com/megijima-ogijima-ferry/",
+    "https://www.pref.kagawa.lg.jp/takamatsukokanri/port_takamatsu/kaisou1st1.html"
+   ]
+  },
+  {
+   "id": "ogijima",
+   "band": "90",
+   "name_ja": "男木島",
+   "name_en": "Ogijima",
+   "short_ja": "男木島",
+   "short_en": "Ogijima",
+   "kind_label_ja": "坂と路地の島",
+   "kind_label_en": "Island of slopes and lanes",
+   "lat": 34.4285,
+   "lon": 134.0592,
+   "min": 40,
+   "what_ja": "斜面に家が重なる小さな島。",
+   "what_en": "A small island of houses stacked up a hillside.",
+   "do_ja": [
+    "坂の路地を歩く"
+   ],
+   "do_en": [
+    "Climb the lanes"
+   ],
+   "route_ja": "フェリー「めおん」で女木島経由（女木島から約20分）",
+   "route_en": "Ferry 'Meon' via Megijima (about 20 min beyond it)",
+   "freq_ja": "通常1日6便",
+   "freq_en": "6 a day normally",
+   "last_ja": "便が少ないので帰りを先に決めます",
+   "last_en": "Few boats — fix your return first",
+   "cost_ja": "運賃は雌雄島海運で確認",
+   "cost_en": "Fare: check with Shiyuto Kaiun",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 1500,
+   "src": [
+    "https://kagawan.com/megijima-ogijima-ferry/",
+    "https://www.pref.kagawa.lg.jp/takamatsukokanri/port_takamatsu/kaisou1st1.html"
+   ]
+  },
+  {
+   "id": "yashima",
+   "band": "30",
+   "name_ja": "屋島",
+   "name_en": "Yashima",
+   "short_ja": "屋島",
+   "short_en": "Yashima",
+   "kind_label_ja": "源平の古戦場の台地",
+   "kind_label_en": "Mesa of the Genpei battle",
+   "lat": 34.3577,
+   "lon": 134.1011,
+   "min": 40,
+   "what_ja": "源平合戦の舞台の台地。山上から高松の街と瀬戸内の島々を見下ろします。2022年8月に交流拠点「やしまーる」ができました。",
+   "what_en": "The flat-topped hill of the Genpei War battle, overlooking the city and islands; the 'Yashimaru' visitor hub opened in August 2022.",
+   "do_ja": [
+    "山上からの眺め",
+    "やしまーる"
+   ],
+   "do_en": [
+    "Views from the top",
+    "Yashimaru"
+   ],
+   "route_ja": "ことでん（瓦町で志度線に乗り換え）で琴電屋島駅 → 屋島山上シャトルバス約10〜18分。高松駅から直通便もあります",
+   "route_en": "Kotoden (change to the Shido Line at Kawaramachi) to Kotoden-Yashima → Yashima summit shuttle bus about 10–18 min; some buses run direct from Takamatsu Station",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "シャトルバスの最終を確かめます",
+   "last_en": "Check the last shuttle",
+   "cost_ja": "運賃（ことでんバスで確認）",
+   "cost_en": "Fares (check with Kotoden Bus)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 1000,
+   "src": [
+    "https://www.nta.co.jp/media/tripa/articles/cnzNs",
+    "https://kagawan.com/yashima-access/"
+   ]
+  },
+  {
+   "id": "kotohira",
+   "band": "90",
+   "area": "kotohira",
+   "name_ja": "金刀比羅宮（琴平）",
+   "name_en": "Kotohira-gu",
+   "short_ja": "こんぴらさん",
+   "short_en": "Konpira-san",
+   "kind_label_ja": "石段の神社",
+   "kind_label_en": "Shrine up stone steps",
+   "lat": 34.1838,
+   "lon": 133.8094,
+   "min": 35,
+   "what_ja": "御本宮まで785段・約40分、奥社まではさらに上って1,368段の石段の神社。",
+   "what_en": "A shrine up 785 steps (about 40 min) to the main hall, 1,368 to the inner shrine.",
+   "do_ja": [
+    "御本宮まで石段を上る",
+    "表参道の店"
+   ],
+   "do_en": [
+    "Climb to the main hall",
+    "Shops on the approach"
+   ],
+   "route_ja": "JR特急で琴平駅、またはことでん琴平線で高松築港から琴電琴平まで約1時間",
+   "route_en": "JR limited express to Kotohira, or the Kotoden Kotohira Line from Takamatsu-Chikko to Kotoden-Kotohira, about an hour",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "石段は往復で1時間半以上みます",
+   "last_en": "Allow over 90 min for the steps",
+   "cost_ja": "JR・ことでん運賃",
+   "cost_en": "JR or Kotoden fare",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 2000,
+   "src": [
+    "https://www.gltjp.com/ja/article/item/20810/",
+    "https://skyticket.jp/guide/406461/"
+   ]
+  },
+  {
+   "id": "naoshima",
+   "band": "day",
+   "area": "naoshima",
+   "name_ja": "直島",
+   "name_en": "Naoshima",
+   "short_ja": "直島",
+   "short_en": "Naoshima",
+   "kind_label_ja": "アートの島",
+   "kind_label_en": "Art island",
+   "lat": 34.4586,
+   "lon": 133.9958,
+   "min": 60,
+   "what_ja": "美術館と屋外の作品の島。",
+   "what_en": "The island of museums and outdoor art.",
+   "do_ja": [
+    "島の美術館"
+   ],
+   "do_en": [
+    "The museums"
+   ],
+   "route_ja": "高松港から四国汽船のフェリー・高速旅客船で宮浦港",
+   "route_en": "Shikoku Kisen ferry or fast boat from Takamatsu Port to Miyanoura",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "帰りの最終便を先に確かめます",
+   "last_en": "Check the last boat back",
+   "cost_ja": "運賃は四国汽船で確認",
+   "cost_en": "Fare: check with Shikoku Kisen",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 3000,
+   "src": [
+    "https://www.pref.kagawa.lg.jp/takamatsukokanri/port_takamatsu/kaisou1st1.html"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "udon",
+   "name_ja": "讃岐うどん",
+   "name_en": "Sanuki udon",
+   "what_ja": "コシの強い香川のうどん。セルフの店では麺を受け取り、天ぷらを自分で取って会計します。",
+   "what_en": "Kagawa's firm udon; at self-service shops you take your noodles, add tempura yourself and pay at the end.",
+   "order_ja": "かけ（小）にちくわ天",
+   "order_en": "Small kake udon with a chikuwa tempura",
+   "where_ja": "さか枝（番町）、上原屋本店（栗林公園の向かい）",
+   "where_en": "Sakaeda (Bancho); Ueharaya Honten (opposite Ritsurin)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/17502/",
+    "https://kagawan.com/ueharayahonten"
+   ]
+  },
+  {
+   "id": "honetsuki",
+   "name_ja": "骨付鳥",
+   "name_en": "Honetsukidori",
+   "what_ja": "骨付きの鶏もも肉をスパイスで焼く丸亀発祥の料理。歯ごたえの「おや」と柔らかい「ひな」。",
+   "what_en": "Marugame-born spiced roast chicken leg — chewy 'oya' (hen) or tender 'hina' (young bird).",
+   "order_ja": "ひな、またはおや",
+   "order_en": "Hina or oya",
+   "where_ja": "一鶴 高松店",
+   "where_en": "Ichikaku Takamatsu",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://retty.me/restaurant/100000008957/",
+    "https://www.ekiten.jp/shop_2703995/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "sakaeda",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "さか枝うどん 本店",
+   "name_en": "Sakaeda Udon",
+   "why_ja": "朝7時から開くセルフの店。回転が速く、朝から地元客と観光客で混みます。",
+   "why_en": "Self-service from 7:00, fast-moving and busy with locals and visitors from early morning.",
+   "order_ja": "かけうどん",
+   "order_en": "Kake udon",
+   "hours_ja": "7:00〜15:00",
+   "hours_en": "7:00–15:00",
+   "closed_ja": "日曜（土曜は不定休）",
+   "closed_en": "Sundays (Saturdays irregular)",
+   "station_ja": "番町5-2-23（県庁の近く）",
+   "station_en": "5-2-23 Bancho, near the prefectural office",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/17502/"
+   ]
+  },
+  {
+   "id": "ueharaya",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "讃岐うどん 上原屋本店",
+   "name_en": "Ueharaya Honten",
+   "why_ja": "栗林公園の向かいのセルフの店。現金のみ。",
+   "why_en": "Self-service udon opposite Ritsurin Garden; cash only.",
+   "order_ja": "ぶっかけ、かけ",
+   "order_en": "Bukkake or kake",
+   "hours_ja": "9:30〜14:30ごろ（麺がなくなり次第終了）",
+   "hours_en": "About 9:30–14:30 (until noodles run out)",
+   "closed_ja": "日曜",
+   "closed_en": "Sundays",
+   "station_ja": "ことでん栗林公園駅から徒歩圏（栗林町）",
+   "station_en": "Walkable from Kotoden Ritsurin-koen Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://kagawan.com/ueharayahonten",
+    "https://www.gltjp.com/ja/directory/item/17502/"
+   ]
+  },
+  {
+   "id": "ichikaku",
+   "type": "shop",
+   "cat": "izakaya",
+   "name_ja": "骨付鳥 一鶴 高松店",
+   "name_en": "Ichikaku Takamatsu",
+   "why_ja": "丸亀に本店がある骨付鳥の専門店。",
+   "why_en": "Honetsukidori specialist with its main shop in Marugame.",
+   "order_ja": "ひな、おや、とりめし",
+   "order_en": "Hina, oya, chicken rice",
+   "hours_ja": "平日17:00〜23:00、土日祝11:00〜23:00",
+   "hours_en": "Weekdays 17:00–23:00; weekends & holidays 11:00–23:00",
+   "closed_ja": "火曜",
+   "closed_en": "Tuesdays",
+   "station_ja": "高松市中心部",
+   "station_en": "Central Takamatsu",
+   "checked": "2026-12-30",
+   "src": [
+    "https://retty.me/restaurant/100000008957/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "meon-summer",
+   "months": [
+    8
+   ],
+   "name_ja": "女木島・男木島フェリーの夏ダイヤ",
+   "name_en": "Summer ferry timetable to Megijima/Ogijima",
+   "when_ja": "8月1〜20日",
+   "when_en": "1–20 August",
+   "what_ja": "フェリー「めおん」が増便します。",
+   "what_en": "The 'Meon' ferry adds sailings.",
+   "src": [
+    "https://kagawan.com/megijima-ogijima-ferry/"
+   ]
+  },
+  {
+   "id": "tamamo-free",
+   "months": [
+    5
+   ],
+   "name_ja": "玉藻公園の無料開放",
+   "name_en": "Free day at Tamamo Park",
+   "when_ja": "5月5日",
+   "when_en": "5 May",
+   "what_ja": "1955年の公開を記念して入園無料。",
+   "what_en": "Free entry marking its opening in 1955.",
+   "src": [
+    "https://kagawan.com/takamatsucastle-tamamopark/"
+   ]
+  },
+  {
+   "id": "yearend",
+   "months": [
+    12
+   ],
+   "name_ja": "年末の休み",
+   "name_en": "Year-end closures",
+   "when_ja": "12月29〜31日",
+   "when_en": "29–31 December",
+   "what_ja": "玉藻公園が休園します。",
+   "what_en": "Tamamo Park closes.",
+   "src": [
+    "https://kagawan.com/takamatsucastle-tamamopark/"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "sunday",
+   "text_ja": "うどん店は日曜休みが多く（さか枝・上原屋本店とも日曜休み）、麺がなくなり次第閉店。日曜はうどんの予定を立てにくい日です。",
+   "text_en": "Many udon shops close on Sundays (Sakaeda and Ueharaya both do) and shut when the noodles run out — Sunday is a hard udon day.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/17502/",
+    "https://kagawan.com/ueharayahonten"
+   ]
+  },
+  {
+   "id": "cash",
+   "text_ja": "上原屋本店など現金のみの店があります。小銭を用意します。",
+   "text_en": "Some shops, like Ueharaya Honten, are cash only — carry coins.",
+   "src": [
+    "https://kagawan.com/ueharayahonten"
+   ]
+  },
+  {
+   "id": "ichikaku-tue",
+   "text_ja": "一鶴 高松店は火曜休み、平日は17時から。",
+   "text_en": "Ichikaku Takamatsu closes Tuesdays and opens at 17:00 on weekdays.",
+   "src": [
+    "https://retty.me/restaurant/100000008957/"
+   ]
+  },
+  {
+   "id": "tamamo-gates",
+   "text_ja": "玉藻公園は西門と東門で入園時間が違い、月ごとに変わります。",
+   "text_en": "Tamamo Park's entry hours differ between west and east gates and change monthly.",
+   "src": [
+    "https://kagawan.com/takamatsucastle-tamamopark/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "うどんと栗林公園の朝",
+   "title_en": "Udon and Ritsurin morning",
+   "steps": [
+    {
+     "t": "7:30",
+     "x_ja": "さか枝でかけうどん",
+     "x_en": "Kake udon at Sakaeda"
+    },
+    {
+     "t": "9:00",
+     "x_ja": "栗林公園、和船で池をめぐる",
+     "x_en": "Ritsurin Garden and a boat ride"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "向かいの上原屋本店で2杯目",
+     "x_en": "A second bowl at Ueharaya opposite"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "玉藻公園の海水の堀",
+     "x_en": "Tamamo Park's seawater moats"
+    }
+   ],
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/17502/",
+    "https://kagawan.com/ueharayahonten",
+    "https://kagawan.com/ritsurin-garden"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "島と屋島の1日",
+   "title_en": "Island and Yashima day",
+   "steps": [
+    {
+     "t": "8:00",
+     "x_ja": "フェリー「めおん」で女木島（約20分）",
+     "x_en": "Ferry 'Meon' to Megijima (about 20 min)"
+    },
+    {
+     "t": "8:30",
+     "x_ja": "鬼ヶ島大洞窟",
+     "x_en": "The ogre cave"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "高松に戻ってうどん",
+     "x_en": "Back for udon"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "ことでんとシャトルバスで屋島の山上",
+     "x_en": "Kotoden and shuttle to Yashima summit"
+    },
+    {
+     "t": "18:00",
+     "x_ja": "一鶴で骨付鳥",
+     "x_en": "Honetsukidori at Ichikaku"
+    }
+   ],
+   "src": [
+    "https://kagawan.com/megijima-ogijima-ferry/",
+    "https://www.pref.kagawa.lg.jp/takamatsukokanri/port_takamatsu/kaisou1st1.html",
+    "https://www.nta.co.jp/media/tripa/articles/cnzNs",
+    "https://retty.me/restaurant/100000008957/"
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "子ども連れ：お城の魚と鬼ヶ島",
+   "title_en": "With kids: castle fish and Ogre Island",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "玉藻公園の堀のタイ",
+     "x_en": "Sea bream in Tamamo's moats"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "フェリーで女木島",
+     "x_en": "Ferry to Megijima"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "鬼ヶ島大洞窟",
+     "x_en": "The ogre cave"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "高松でうどん",
+     "x_en": "Udon in Takamatsu"
+    }
+   ],
+   "src": [
+    "https://kagawan.com/takamatsucastle-tamamopark/",
+    "https://kagawan.com/megijima-ogijima-ferry/"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-ritsurin",
+   "name_ja": "栗林公園の飛来峰",
+   "name_en": "Hiraiho, Ritsurin",
+   "text_ja": "紫雲山を背にした池と橋。",
+   "text_en": "Ponds and bridge against Mt Shiun.",
+   "best_ja": "朝",
+   "best_en": "Morning",
+   "src": [
+    "https://kagawan.com/ritsurin-garden"
+   ]
+  },
+  {
+   "id": "v-yashima",
+   "name_ja": "屋島山上",
+   "name_en": "Yashima summit",
+   "text_ja": "高松の街と瀬戸内の島々。",
+   "text_en": "The city and Inland Sea islands.",
+   "best_ja": "夕方",
+   "best_en": "Evening",
+   "src": [
+    "https://www.nta.co.jp/media/tripa/articles/cnzNs"
+   ]
+  },
+  {
+   "id": "v-port",
+   "name_ja": "高松港",
+   "name_en": "Takamatsu Port",
+   "text_ja": "島へ向かう船と海。",
+   "text_en": "Boats heading out to the islands.",
+   "best_ja": "朝",
+   "best_en": "Morning",
+   "src": [
+    "https://www.pref.kagawa.lg.jp/takamatsukokanri/port_takamatsu/kaisou1st1.html"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-udon",
+   "text_ja": "開いているうどん店でかけを1杯（さか枝は7時から）。",
+   "text_en": "A bowl of kake at whichever udon shop is open (Sakaeda from 7:00).",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/17502/"
+   ]
+  },
+  {
+   "id": "mh-tamamo",
+   "text_ja": "港の近くの玉藻公園で堀の魚を見る。",
+   "text_en": "Watch the fish in Tamamo Park's moats near the port.",
+   "src": [
+    "https://kagawan.com/takamatsucastle-tamamopark/"
+   ]
+  },
+  {
+   "id": "mh-port",
+   "text_ja": "高松港から女木島へ往復（片道約20分）。",
+   "text_en": "Round trip to Megijima (about 20 min each way).",
+   "src": [
+    "https://kagawan.com/megijima-ogijima-ferry/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-ritsurin",
+   "text_ja": "栗林公園は平らな園路が多く、和船は9:00〜16:00。",
+   "text_en": "Ritsurin's paths are largely flat; boats run 9:00–16:00.",
+   "src": [
+    "https://www.trvlogue.com/ja/takamatsu-ritsurin-garden"
+   ]
+  },
+  {
+   "id": "acc-kotohira",
+   "text_ja": "金刀比羅宮は御本宮まで785段の石段です。",
+   "text_en": "Kotohira-gu is 785 stone steps to the main hall.",
+   "src": [
+    "https://www.gltjp.com/ja/article/item/20810/"
+   ]
+  }
+ ]
+}

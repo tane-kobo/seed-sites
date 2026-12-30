@@ -1,0 +1,707 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "山と海に挟まれた港町で、三宮・元町を中心に北の坂の上に異人館、南に港と中華街の南京町があります。",
+  "東へ電車で約15分の灘は日本一の酒どころ、北は六甲山・摩耶山の夜景と有馬温泉、西は長田の下町と明石へ。",
+  "食べ物は神戸牛、南京町の豚まん、長田のそばめしとぼっかけ、灘の酒、明石焼。"
+ ],
+ "town_en": [
+  "A port squeezed between mountains and sea: around Sannomiya and Motomachi, the foreign merchants' houses climb the slopes to the north while the harbour and Nankinmachi Chinatown lie to the south.",
+  "About 15 min east by train is Nada, Japan's biggest sake district; north are the Rokko and Maya night views and Arima Onsen; west, old Nagata and Akashi.",
+  "Eat Kobe beef, Nankinmachi pork buns, Nagata's sobameshi and bokkake, Nada sake and Akashi-yaki."
+ ],
+ "sight_notes": {
+  "nankinmachi": {
+   "tip_ja": "老祥記の豚饅頭は1個120円で、週末は開店と同時に行列ができ、1時間並ぶこともあります。平日の10〜11時と17時半ごろが比較的すいています。",
+   "tip_en": "Roshoki's pork buns are ¥120 each; weekend queues form at opening and can reach an hour. Weekdays 10:00–11:00 and around 17:30 are quieter.",
+   "src": [
+    "https://pricey.jp/web/articles/3374",
+    "https://serai.jp/gourmet/1216390"
+   ]
+  },
+  "meriken": {
+   "tip_ja": "冬の神戸ルミナリエ（2027年は1月29日〜2月7日）では、メリケンパークの会場の一部が有料です（当日 平日1,000円・土日1,500円）。東遊園地と旧居留地は無料。",
+   "tip_en": "During Kobe Luminarie (29 Jan–7 Feb 2027) part of the Meriken Park venue is ticketed (¥1,000 weekdays, ¥1,500 weekends on the day); Higashi Yuenchi and the old Foreign Settlement are free.",
+   "src": [
+    "https://www.zaikei.co.jp/releases/3454628/",
+    "https://www.kobe-np.co.jp/news/society/202605/0020412692.shtml"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "nada",
+   "band": "30",
+   "name_ja": "灘の酒蔵（白鶴・菊正宗）",
+   "name_en": "Nada sake breweries (Hakutsuru, Kikumasamune)",
+   "short_ja": "灘の酒蔵",
+   "short_en": "Nada",
+   "kind_label_ja": "酒蔵の資料館（無料）",
+   "kind_label_en": "Free sake-brewery museums",
+   "lat": 34.715,
+   "lon": 135.272,
+   "min": 15,
+   "what_ja": "灘五郷は日本一の酒どころで、大手の酒蔵が昔の蔵を資料館として無料で公開しています。白鶴は人形で昔の酒造りを再現し、菊正宗は国の重要有形民俗文化財の酒造用具を展示しています。",
+   "what_en": "The Nada Gogo district is Japan's largest sake-producing area, and the big brewers open their old storehouses as free museums: Hakutsuru recreates traditional brewing with life-size figures, Kikumasamune shows tools designated Important Tangible Folk Cultural Properties.",
+   "do_ja": [
+    "白鶴酒造資料館（無料、試飲あり、9:30〜16:30）",
+    "菊正宗酒造記念館（無料、利き酒コーナー）",
+    "蔵の売店で限定の酒"
+   ],
+   "do_en": [
+    "Hakutsuru Sake Brewery Museum (free, tasting, 9:30–16:30)",
+    "Kikumasamune Sake Brewery Museum (free, tasting corner)",
+    "Brewery-only bottles at the shops"
+   ],
+   "route_ja": "阪神神戸三宮駅から阪神本線の普通で住吉駅（約15分）→ 白鶴へ徒歩約5分。菊正宗は阪神魚崎駅から徒歩約10分、または六甲ライナー南魚崎駅から徒歩約2分",
+   "route_en": "Hanshin Main Line local from Kobe-Sannomiya to Sumiyoshi (about 15 min) → 5 min to Hakutsuru. Kikumasamune is 10 min from Hanshin Uozaki or 2 min from Minami-Uozaki on the Rokko Liner",
+   "freq_ja": "阪神の普通は日中も多く走ります",
+   "freq_en": "Frequent Hanshin locals",
+   "last_ja": "資料館は16:30まで（入館16:00）。夏季休業と年末年始は休み",
+   "last_en": "Museums close at 16:30 (last entry 16:00) and over a summer break and New Year",
+   "cost_ja": "入館無料 ＋ 阪神往復 約500円",
+   "cost_en": "Free entry + Hanshin about ¥500 return",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 500,
+   "src": [
+    "https://www.airtrip.jp/travel-column/7922",
+    "https://travel.rakuten.co.jp/mytrip/howto/sakagura-nada",
+    "https://enjoy-osaka-kyoto-kobe.com/ja/article/sake-tasting-nadagogo/",
+    "https://www.city.kobe.lg.jp/documents/79966/kakusyasyoukai.pdf"
+   ]
+  },
+  {
+   "id": "maya",
+   "band": "30",
+   "name_ja": "摩耶山 掬星台（夜景）",
+   "name_en": "Mt Maya Kikuseidai (night view)",
+   "short_ja": "摩耶山",
+   "short_en": "Mt Maya",
+   "kind_label_ja": "夜景",
+   "kind_label_en": "Night view",
+   "lat": 34.7347,
+   "lon": 135.211,
+   "min": 45,
+   "what_ja": "標高約700mの展望広場で、神戸・大阪湾の夜景が「手で星をすくえる」ほどと名付けられた場所です。",
+   "what_en": "A 700 m summit plaza whose name means 'scooping up stars by hand' — the panorama over Kobe and Osaka Bay at night.",
+   "do_ja": [
+    "夕暮れから夜景",
+    "ケーブルとロープウェーを乗り継ぐ"
+   ],
+   "do_en": [
+    "Dusk into night views",
+    "Ride the cable car then the ropeway"
+   ],
+   "route_ja": "三宮から神戸市バス18系統で「摩耶ケーブル下」（約25分）→ まやケーブル → まやロープウェーで星の駅",
+   "route_en": "Kobe City Bus 18 from Sannomiya to 'Maya Cable-shita' (about 25 min) → Maya Cable → Maya Ropeway to Hoshi-no-eki",
+   "freq_ja": "市バス18系統の時刻表で確かめます",
+   "freq_en": "Check the route 18 timetable",
+   "last_ja": "火曜休み。冬（11〜3月）の月・水・木はロープウェーの最終が17:30と早く、金土日祝は19:50。冬に約3週間の点検運休あり",
+   "last_en": "Closed Tuesdays. In winter (Nov–Mar) the last ropeway is 17:30 Mon/Wed/Thu and 19:50 Fri–Sun and holidays; about three weeks' inspection closure each winter",
+   "cost_ja": "ケーブル・ロープウェー往復 大人1,560円 ＋ バス",
+   "cost_en": "Cable + ropeway ¥1,560 return + bus",
+   "season_ja": "通年・夜（金土日）",
+   "season_en": "Year-round, evenings (Fri–Sun)",
+   "yen": 2000,
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/10732/",
+    "https://kotsu.city.kobe.lg.jp/wp-content/uploads/20260401-buspdf/023701.pdf",
+    "https://www.kobe-rma.or.jp/wp/wp-content/uploads/2017/07/press20170718.pdf"
+   ]
+  },
+  {
+   "id": "nagata",
+   "band": "30",
+   "name_ja": "新長田（そばめしとぼっかけの下町）",
+   "name_en": "Shin-Nagata (sobameshi and bokkake)",
+   "short_ja": "新長田",
+   "short_en": "Shin-Nagata",
+   "kind_label_ja": "粉もんの下町",
+   "kind_label_en": "Old-town comfort food",
+   "lat": 34.6577,
+   "lon": 135.1447,
+   "min": 15,
+   "what_ja": "靴工場の町だった長田は、焼きそばとご飯を鉄板で炒める「そばめし」（1955年ごろ発祥）と、牛すじとこんにゃくの甘辛煮「ぼっかけ」の町です。",
+   "what_en": "Once a town of shoe factories, Nagata gave Japan 'sobameshi' — fried noodles and rice on the griddle, from around 1955 — and 'bokkake', sweet-savoury beef tendon with konnyaku.",
+   "do_ja": [
+    "お好み焼き店でそばめし、ぼっかけ入りのお好み焼き",
+    "長田発祥の地ソースを味わう",
+    "駅の南の大きな鉄人28号の像"
+   ],
+   "do_en": [
+    "Sobameshi and bokkake okonomiyaki at a local griddle shop",
+    "Taste the local Nagata sauces",
+    "The giant Tetsujin 28 statue south of the station"
+   ],
+   "route_ja": "JR三ノ宮駅からJR神戸線で新長田駅（約10分）",
+   "route_en": "JR Kobe Line from Sannomiya to Shin-Nagata (about 10 min)",
+   "freq_ja": "JR神戸線は日中も多く走ります",
+   "freq_en": "Frequent JR Kobe Line trains",
+   "last_ja": "小さな店は昼と夕方だけの営業が多く、定休日も店ごとです",
+   "last_en": "Small griddle shops often open only for lunch and early evening, each with its own closing day",
+   "cost_ja": "JR往復 約400円 ＋ そばめし 1皿 約700〜900円",
+   "cost_en": "JR about ¥400 return + sobameshi about ¥700–900",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 1300,
+   "src": [
+    "https://www.kobe-np.co.jp/rentoku/nagatamonthly/201812/0011887669.shtml",
+    "https://www.city.kobe.lg.jp/h53961/kuyakusho/nagataku/jyouhou/syokunomachi.html",
+    "https://www.kobe-np.co.jp/rentoku/nagatamonthly/201812/sp/0011882289.shtml?pg=amp"
+   ]
+  },
+  {
+   "id": "arima",
+   "band": "90",
+   "area": "arima",
+   "name_ja": "有馬温泉",
+   "name_en": "Arima Onsen",
+   "short_ja": "有馬",
+   "short_en": "Arima",
+   "kind_label_ja": "温泉",
+   "kind_label_en": "Hot spring",
+   "lat": 34.7975,
+   "lon": 135.2475,
+   "min": 39,
+   "what_ja": "日本最古級の温泉の一つで、空気に触れて赤褐色になる鉄分と塩分の多い「金泉」と、透明な炭酸泉・ラジウム泉の「銀泉」があります。駅から温泉街は坂道です。",
+   "what_en": "One of Japan's oldest spas, with iron- and salt-rich 'kinsen' that turns rust-red in the air and clear carbonated/radium 'ginsen'. The town climbs uphill from the station.",
+   "do_ja": [
+    "金の湯（平日650円・土日祝800円、第2・4火曜休み）",
+    "銀の湯（700円、第1・3火曜休み）。2館券1,200円",
+    "温泉街の炭酸せんべい"
+   ],
+   "do_en": [
+    "Kin-no-yu (¥650 weekdays, ¥800 weekends; closed 2nd and 4th Tuesdays)",
+    "Gin-no-yu (¥700; closed 1st and 3rd Tuesdays); two-bath ticket ¥1,200",
+    "Tansan senbei crackers in the old streets"
+   ],
+   "route_ja": "三宮から神戸市営地下鉄西神・山手線で谷上、神戸電鉄で有馬温泉駅（乗り換えを含め約40分）",
+   "route_en": "Kobe Subway Seishin-Yamate Line from Sannomiya to Tanigami, then Kobe Electric Railway to Arima Onsen (about 40 min including the change)",
+   "freq_ja": "神戸電鉄は谷上・有馬口での乗り換えがあります",
+   "freq_en": "Kobe Electric Railway needs changes at Tanigami and Arimaguchi",
+   "last_ja": "外湯は火曜に休みがあります（金の湯は第2・4、銀の湯は第1・3）。金の湯は21:30受付終了",
+   "last_en": "The public baths close on some Tuesdays (Kin-no-yu 2nd/4th, Gin-no-yu 1st/3rd); Kin-no-yu's last entry is 21:30",
+   "cost_ja": "電車往復 約1,400円 ＋ 外湯 650〜800円",
+   "cost_en": "Trains about ¥1,400 return + baths ¥650–800",
+   "season_ja": "秋〜冬",
+   "season_en": "Autumn to winter",
+   "yen": 2500,
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14809/",
+    "https://rurubu.jp/andmore/spot/80029265",
+    "https://tabiiro.jp/onsen/article/arimaonsen/"
+   ]
+  },
+  {
+   "id": "akashi",
+   "band": "30",
+   "area": "akashi",
+   "name_ja": "明石（魚の棚と明石焼）",
+   "name_en": "Akashi (Uonotana and Akashi-yaki)",
+   "short_ja": "明石",
+   "short_en": "Akashi",
+   "kind_label_ja": "魚の市場",
+   "kind_label_en": "Fish market street",
+   "lat": 34.6478,
+   "lon": 134.9925,
+   "min": 15,
+   "what_ja": "明石海峡の魚が並ぶ「魚の棚」と、地元で「玉子焼」と呼ぶ明石焼の街。1952年創業のよこ井などがあります。",
+   "what_en": "Home of the Uonotana market street and of Akashi-yaki — locals say 'tamagoyaki' — with shops such as Yokoi, founded in 1952.",
+   "do_ja": [
+    "魚の棚で干しだこ・焼き穴子",
+    "明石焼をだしで"
+   ],
+   "do_en": [
+    "Dried octopus and grilled conger eel at Uonotana",
+    "Akashi-yaki dipped in dashi"
+   ],
+   "route_ja": "JR三ノ宮駅から新快速で明石駅（約15分）→ 魚の棚へ徒歩約5分",
+   "route_en": "JR special rapid from Sannomiya to Akashi (about 15 min) → 5 min walk to Uonotana",
+   "freq_ja": "新快速・快速が日中も多く走ります",
+   "freq_en": "Frequent special rapids and rapids",
+   "last_ja": "木曜休みの店が多く、18時ごろから閉まります",
+   "last_en": "Many shops close on Thursdays and from about 18:00",
+   "cost_ja": "JR往復 約900円 ＋ 明石焼 約700〜1,000円",
+   "cost_en": "JR about ¥900 return + Akashi-yaki about ¥700–1,000",
+   "season_ja": "通年（木曜以外）",
+   "season_en": "Year-round (not Thursdays)",
+   "yen": 1800,
+   "src": [
+    "https://www.navitime.co.jp/category/0205/28203/",
+    "https://aumo.jp/articles/67161"
+   ]
+  },
+  {
+   "id": "himeji",
+   "band": "90",
+   "area": "himeji",
+   "name_ja": "姫路城",
+   "name_en": "Himeji Castle",
+   "short_ja": "姫路",
+   "short_en": "Himeji",
+   "kind_label_ja": "国宝の城",
+   "kind_label_en": "National Treasure castle",
+   "lat": 34.8394,
+   "lon": 134.6939,
+   "min": 42,
+   "what_ja": "白い天守が1609年から残る世界遺産の城。2026年3月から市外の18歳以上は入城2,500円です。",
+   "what_en": "The World Heritage castle whose white keep has stood since 1609; from March 2026 entry is ¥2,500 for non-residents aged 18+.",
+   "do_ja": [
+    "開城の9:00に入り、天守と西の丸",
+    "駅のホームのえきそば"
+   ],
+   "do_en": [
+    "In at 9:00 for the keep and West Bailey",
+    "Ekisoba on the station platform"
+   ],
+   "route_ja": "JR三ノ宮駅から新快速で姫路駅（約40分）→ 城まで徒歩約20分",
+   "route_en": "JR special rapid from Sannomiya to Himeji (about 40 min) → 20 min walk to the castle",
+   "freq_ja": "新快速が日中も多く走ります",
+   "freq_en": "Frequent special rapids",
+   "last_ja": "入城は16:00まで。12月29・30日は休み",
+   "last_en": "Last entry 16:00; closed 29–30 December",
+   "cost_ja": "JR往復 約2,000円 ＋ 入城料",
+   "cost_en": "JR about ¥2,000 return + entry",
+   "season_ja": "通年（桜は4月上旬）",
+   "season_en": "Year-round (blossom early April)",
+   "yen": 4500,
+   "src": [
+    "https://www.kobe-np.co.jp/news/society/202603/0020075418.shtml",
+    "https://watabi.org/articles/himeji-castle-guide"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "kobebeef",
+   "name_ja": "神戸ビーフ",
+   "name_en": "Kobe beef",
+   "what_ja": "兵庫県の但馬牛を素牛に県内で肥育し、生後28〜60か月の未経産雌牛か去勢牛で、決められた肉質の基準を満たしたものだけが「神戸ビーフ」と名乗れます。地理的表示（GI）に登録されています。",
+   "what_en": "Only Tajima cattle raised in Hyogo, heifers or steers aged 28–60 months that pass the grading rules, may be sold as Kobe beef — a registered Geographical Indication.",
+   "order_ja": "昼の鉄板焼きのランチコースが夜より手頃です",
+   "order_en": "A teppanyaki lunch course is far cheaper than dinner",
+   "where_ja": "三宮・北野の鉄板焼き店",
+   "where_en": "Teppanyaki restaurants in Sannomiya and Kitano",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.maff.go.jp/j/shokusan/gi_act/register/0003/pdf/0003_register.pdf",
+    "https://web.pref.hyogo.lg.jp/kk25/documents/2026ryuizikou.pdf"
+   ]
+  },
+  {
+   "id": "butaman",
+   "name_ja": "南京町の豚まん",
+   "name_en": "Nankinmachi pork buns",
+   "what_ja": "1915年に南京町で日本初の豚饅専門店として始まった老祥記が、天津包子を日本向けにした「豚饅頭」が始まりです。",
+   "what_en": "The 'butaman' began in 1915 when Roshoki opened Japan's first pork-bun shop in Nankinmachi, adapting Tianjin baozi for Japanese tastes.",
+   "order_ja": "小ぶりなので2〜3個。からしをつけて",
+   "order_en": "They're small — get two or three, with mustard",
+   "where_ja": "南京町（元町駅から徒歩約5分）",
+   "where_en": "Nankinmachi, about 5 min from Motomachi Station",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://serai.jp/gourmet/1216390",
+    "https://pricey.jp/web/articles/3374"
+   ]
+  },
+  {
+   "id": "sobameshi",
+   "name_ja": "そばめし・ぼっかけ",
+   "name_en": "Sobameshi and bokkake",
+   "what_ja": "長田の靴工場の人が持ってきた冷や飯を焼きそばと炒めたのが「そばめし」の始まり（1955年ごろ）。ぼっかけは牛すじとこんにゃくの甘辛煮で、お好み焼きや焼きそばに入れます。",
+   "what_en": "Sobameshi started around 1955 when Nagata shoe-factory workers had their leftover rice fried with yakisoba; bokkake, sweet-savoury tendon and konnyaku, goes into okonomiyaki and noodles.",
+   "order_ja": "そばめし、ぼっかけ入りのお好み焼き",
+   "order_en": "Sobameshi, or okonomiyaki with bokkake",
+   "where_ja": "新長田の駅の周りのお好み焼き店",
+   "where_en": "Griddle shops around Shin-Nagata Station",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.kobe-np.co.jp/rentoku/nagatamonthly/201812/0011887669.shtml",
+    "https://www.city.kobe.lg.jp/h53961/kuyakusho/nagataku/jyouhou/syokunomachi.html"
+   ]
+  },
+  {
+   "id": "sake",
+   "name_ja": "灘の酒",
+   "name_en": "Nada sake",
+   "what_ja": "灘五郷は日本一の酒どころで、酒蔵の資料館では試飲もできます。",
+   "what_en": "Nada Gogo is Japan's largest sake district; the brewery museums offer tastings.",
+   "order_ja": "蔵だけで売る限定の酒、冬〜春は搾りたての新酒",
+   "order_en": "Brewery-only bottlings",
+   "where_ja": "住吉・魚崎の酒蔵の資料館と売店",
+   "where_en": "Brewery museums and shops in Sumiyoshi and Uozaki",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://travel.rakuten.co.jp/mytrip/howto/sakagura-nada",
+    "https://www.airtrip.jp/travel-column/7922"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "roshoki",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "老祥記",
+   "name_en": "Roshoki",
+   "why_ja": "1915年創業の日本初の豚饅専門店。「豚饅頭」という名前もこの店が付けました。",
+   "why_en": "Japan's first pork-bun shop, founded in 1915 — it coined the word 'butaman'.",
+   "order_ja": "豚饅頭（1個120円、5個600円）",
+   "order_en": "Pork buns (¥120 each, five for ¥600)",
+   "closed_ja": "不定休（公式の掲示で確認）。休みの日は姉妹店の曹家包子館で買えます",
+   "closed_en": "Irregular (check the official notice board); sister shop Sokapaozukan sells them on closing days",
+   "station_ja": "元町駅から徒歩約5分（南京町）。本店の改装中は仮店舗で営業",
+   "station_en": "About 5 min from Motomachi (Nankinmachi); a temporary shop operates during the main shop's renovation",
+   "checked": "2026-12-30",
+   "src": [
+    "https://pricey.jp/web/articles/3374",
+    "https://serai.jp/gourmet/1216390",
+    "https://www.gltjp.com/ja/directory/item/11364/"
+   ]
+  },
+  {
+   "id": "hakutsuru",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "白鶴酒造資料館",
+   "name_en": "Hakutsuru Sake Brewery Museum",
+   "why_ja": "大手の酒蔵が昔の蔵を無料で公開し、人形で酒造りを再現しています。試飲と蔵の売店があります。",
+   "why_en": "A major brewer's old storehouse, free to visit, with life-size figures showing traditional brewing, plus tasting and a shop.",
+   "order_ja": "試飲（無料）、蔵限定の酒",
+   "order_en": "Free tasting; brewery-only sake",
+   "hours_ja": "9:30〜16:30（入館16:00まで）",
+   "hours_en": "9:30–16:30 (last entry 16:00)",
+   "closed_ja": "夏季休業・年末年始",
+   "closed_en": "Summer break, New Year",
+   "station_ja": "阪神住吉駅から徒歩約5分",
+   "station_en": "About 5 min from Hanshin Sumiyoshi",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.airtrip.jp/travel-column/7922",
+    "https://enjoy-osaka-kyoto-kobe.com/ja/article/sake-tasting-nadagogo/"
+   ]
+  },
+  {
+   "id": "kikumasamune",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "菊正宗酒造記念館",
+   "name_en": "Kikumasamune Sake Brewery Museum",
+   "why_ja": "国の重要有形民俗文化財の酒造用具を無料で展示し、利き酒コーナーがあります。",
+   "why_en": "Free museum of brewing tools designated Important Tangible Folk Cultural Properties, with a tasting corner.",
+   "order_ja": "利き酒、樽酒",
+   "order_en": "Tasting; cask sake",
+   "hours_ja": "9:30〜16:30",
+   "hours_en": "9:30–16:30",
+   "closed_ja": "年末年始",
+   "closed_en": "New Year",
+   "station_ja": "六甲ライナー南魚崎駅から徒歩約2分、阪神魚崎駅から徒歩約10分",
+   "station_en": "2 min from Minami-Uozaki (Rokko Liner), 10 min from Hanshin Uozaki",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/12588/",
+    "https://travel.rakuten.co.jp/mytrip/howto/sakagura-nada"
+   ]
+  },
+  {
+   "id": "aomori",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "青森（新長田）",
+   "name_en": "Aomori (Shin-Nagata)",
+   "why_ja": "1957年創業で、そばめしの発祥の店として知られます。メニューに「そばめし」と名付けたのは2代目（1985年ごろ）で、今は3代目。",
+   "why_en": "Founded in 1957 and known as the birthplace of sobameshi; the second-generation owner named it on the menu around 1985, and the third generation runs it now.",
+   "order_ja": "そばめし",
+   "order_en": "Sobameshi",
+   "station_ja": "JR新長田駅の周り",
+   "station_en": "Near JR Shin-Nagata",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.kobe-np.co.jp/rentoku/nagatamonthly/201812/0011887669.shtml"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "luminarie",
+   "months": [
+    1,
+    2
+   ],
+   "name_ja": "神戸ルミナリエ",
+   "name_en": "Kobe Luminarie",
+   "when_ja": "2027年は1月29日〜2月7日、薄暮〜21:30",
+   "when_en": "29 January – 7 February 2027, dusk to 21:30",
+   "what_ja": "阪神・淡路大震災の記憶を伝える光の催し。メリケンパークは一部有料（当日 平日1,000円・土日1,500円）、東遊園地と旧居留地は無料。",
+   "what_en": "Light sculptures remembering the 1995 earthquake. Part of Meriken Park is ticketed (on the day ¥1,000 weekdays, ¥1,500 weekends); Higashi Yuenchi and the old Foreign Settlement are free.",
+   "src": [
+    "https://www.zaikei.co.jp/releases/3454628/",
+    "https://www.kobe-np.co.jp/news/society/202605/0020412692.shtml"
+   ]
+  },
+  {
+   "id": "shunsetsu",
+   "months": [
+    2
+   ],
+   "name_ja": "南京町 春節祭",
+   "name_en": "Nankinmachi Spring Festival",
+   "when_ja": "旧正月のころ（2026年は2月17日と21〜23日）",
+   "when_en": "Around Lunar New Year (17 and 21–23 February in 2026)",
+   "what_ja": "龍や獅子の舞と行列。入場無料、買い物は現金を用意。",
+   "what_en": "Dragon and lion dances and processions; free, bring cash for the stalls.",
+   "src": [
+    "https://en.jal.japantravel.com/hyogo/nankinmachi-spring-festival-2027/70566",
+    "https://watabi.org/articles/japan-lunar-new-year-trip-guide"
+   ]
+  },
+  {
+   "id": "kobematsuri",
+   "months": [
+    5
+   ],
+   "name_ja": "神戸まつり",
+   "name_en": "Kobe Festival",
+   "when_ja": "5月中旬の日曜（2027年は5月16日）",
+   "when_en": "A Sunday in mid-May (16 May 2027)",
+   "what_ja": "東遊園地・旧居留地を中心に、京町筋〜三宮中央通りでパレードがあります。",
+   "what_en": "Centred on Higashi Yuenchi and the old Foreign Settlement, with a parade from Kyomachi-suji to Sannomiya Chuo-dori.",
+   "src": [
+    "https://www.city.kobe.lg.jp/a36708/581642213181.html",
+    "https://www.city.kobe.lg.jp/documents/67953/kobematsuri2026.pdf"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "sannomiya",
+   "text_ja": "「三宮」はJR三ノ宮・阪急神戸三宮・阪神神戸三宮・地下鉄の三宮など別々の駅の集まりです。灘の酒蔵は阪神、有馬は地下鉄、明石・姫路はJRから。",
+   "text_en": "'Sannomiya' is a cluster of separate stations — JR Sannomiya, Hankyu and Hanshin Kobe-Sannomiya, and the subway. Nada's breweries are on Hanshin, Arima via the subway, Akashi and Himeji on JR.",
+   "src": [
+    "https://travel.rakuten.co.jp/mytrip/howto/sakagura-nada"
+   ]
+  },
+  {
+   "id": "maya",
+   "text_ja": "摩耶山のケーブル・ロープウェーは火曜休み、冬の平日は夕方17:30で終わり、冬に約3週間の点検運休があります。",
+   "text_en": "Maya's cable car and ropeway close on Tuesdays, stop at 17:30 on winter weekdays, and shut for about three weeks of inspection each winter.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/10732/"
+   ]
+  },
+  {
+   "id": "roshoki",
+   "text_ja": "老祥記は週末、開店と同時に行列ができ、1時間待つこともあります。",
+   "text_en": "Roshoki's weekend queue starts at opening and can take an hour.",
+   "src": [
+    "https://pricey.jp/web/articles/3374"
+   ]
+  },
+  {
+   "id": "sakagura",
+   "text_ja": "酒蔵の資料館は16:30で閉まり、夏季と年末年始は休みです。",
+   "text_en": "The brewery museums close at 16:30 and shut for a summer break and at New Year.",
+   "src": [
+    "https://www.airtrip.jp/travel-column/7922"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "港と南京町の半日",
+   "title_en": "Harbour and Chinatown half day",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "元町駅から南京町で老祥記の豚饅頭（平日の開店直後）",
+     "x_en": "From Motomachi to Nankinmachi for Roshoki buns (weekday, just after opening)"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "旧居留地を通ってメリケンパーク",
+     "x_en": "Through the old Foreign Settlement to Meriken Park"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "三宮で神戸ビーフの鉄板焼きランチ",
+     "x_en": "Kobe beef teppanyaki lunch in Sannomiya"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "坂を上って北野異人館街",
+     "x_en": "Up the hill to the Kitano foreign houses"
+    }
+   ],
+   "src": [
+    "https://pricey.jp/web/articles/3374"
+   ]
+  },
+  {
+   "id": "sake",
+   "kind": "full",
+   "title_ja": "灘の酒蔵と夜景の1日",
+   "title_en": "Nada sake and night view",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "阪神で住吉へ、白鶴酒造資料館（無料）",
+     "x_en": "Hanshin to Sumiyoshi; Hakutsuru museum (free)"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "魚崎へ移り菊正宗酒造記念館",
+     "x_en": "On to Uozaki for Kikumasamune"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "三宮へ戻って昼食、南京町",
+     "x_en": "Back to Sannomiya for lunch and Nankinmachi"
+    },
+    {
+     "t": "16:30",
+     "x_ja": "市バス18系統で摩耶ケーブル下へ（火曜は休み）",
+     "x_en": "City bus 18 to Maya Cable-shita (closed Tuesdays)"
+    },
+    {
+     "t": "17:30",
+     "x_ja": "掬星台で日没から夜景、最終のロープウェーを確かめる",
+     "x_en": "Sunset into night at Kikuseidai — check the last ropeway"
+    }
+   ],
+   "src": [
+    "https://www.airtrip.jp/travel-column/7922",
+    "https://www.gltjp.com/ja/directory/item/10732/"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日の神戸",
+   "title_en": "Kobe on a rainy day",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "灘の酒蔵の資料館（屋内、無料）",
+     "x_en": "Nada brewery museums (indoors, free)"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "JRで新長田へ、そばめしの昼食",
+     "x_en": "JR to Shin-Nagata for sobameshi"
+    },
+    {
+     "t": "14:30",
+     "x_ja": "三宮へ戻り、地下街と元町の商店街（アーケード）",
+     "x_en": "Back to Sannomiya's underground malls and the covered Motomachi arcade"
+    }
+   ],
+   "src": [
+    "https://www.kobe-np.co.jp/rentoku/nagatamonthly/201812/0011887669.shtml"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-kikusei",
+   "name_ja": "摩耶山 掬星台",
+   "name_en": "Kikuseidai, Mt Maya",
+   "text_ja": "神戸から大阪湾まで一望する夜景。",
+   "text_en": "Night panorama from Kobe across Osaka Bay.",
+   "best_ja": "日没〜夜（冬の金土日祝は19:50まで）",
+   "best_en": "Sunset onward (until 19:50 Fri–Sun in winter)",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/10732/"
+   ]
+  },
+  {
+   "id": "v-meriken",
+   "name_ja": "メリケンパーク",
+   "name_en": "Meriken Park",
+   "text_ja": "ポートタワーと海の博物館の港の景色。ルミナリエの会場にもなります。",
+   "text_en": "Port Tower and the harbourfront; a Luminarie venue.",
+   "best_ja": "夕方〜夜",
+   "best_en": "Dusk and evening",
+   "src": [
+    "https://www.zaikei.co.jp/releases/3454628/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-roshoki",
+   "text_ja": "元町駅から南京町へ歩き、老祥記の豚饅頭（1個120円）。",
+   "text_en": "Walk from Motomachi to Nankinmachi for a ¥120 Roshoki bun.",
+   "src": [
+    "https://pricey.jp/web/articles/3374"
+   ]
+  },
+  {
+   "id": "mh-hakutsuru",
+   "text_ja": "阪神で約15分の住吉へ、白鶴酒造資料館で無料の試飲。",
+   "text_en": "Hanshin 15 min to Sumiyoshi for free tasting at Hakutsuru.",
+   "src": [
+    "https://www.airtrip.jp/travel-column/7922"
+   ]
+  },
+  {
+   "id": "mh-nagata",
+   "text_ja": "JRで約10分の新長田でそばめし。",
+   "text_en": "JR 10 min to Shin-Nagata for sobameshi.",
+   "src": [
+    "https://www.kobe-np.co.jp/rentoku/nagatamonthly/201812/0011887669.shtml"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-maya",
+   "text_ja": "摩耶山はケーブルとロープウェーを乗り継ぎ、駅の間に段差があります。",
+   "text_en": "Mt Maya means changing between cable car and ropeway, with steps between stations.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/10732/"
+   ]
+  }
+ ],
+ "baths": [
+  {
+   "id": "b-kin",
+   "name_ja": "金の湯（有馬）",
+   "name_en": "Kin-no-yu (Arima)",
+   "text_ja": "赤褐色の金泉の外湯。駅から坂を少し上ります。",
+   "text_en": "Public bath with rust-red kinsen water, a short walk up from the station.",
+   "cost_ja": "平日650円・土日祝800円（金の湯・銀の湯の2館券1,200円）",
+   "cost_en": "¥650 weekdays, ¥800 weekends (two-bath ticket ¥1,200)",
+   "hours_ja": "8:00〜22:00（受付21:30まで）",
+   "hours_en": "8:00–22:00 (last entry 21:30)",
+   "closed_ja": "第2・第4火曜（祝日は翌日）、1月1日",
+   "closed_en": "2nd and 4th Tuesdays (next day after a holiday), 1 January",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14809/"
+   ]
+  },
+  {
+   "id": "b-gin",
+   "name_ja": "銀の湯（有馬）",
+   "name_en": "Gin-no-yu (Arima)",
+   "text_ja": "透明な銀泉（炭酸泉・ラジウム泉）の外湯。金の湯よりさらに坂の上。",
+   "text_en": "Public bath with clear ginsen (carbonated and radium) water, further up the hill than Kin-no-yu.",
+   "cost_ja": "大人700円",
+   "cost_en": "Adults ¥700",
+   "hours_ja": "9:00〜21:00（受付20:30まで）",
+   "hours_en": "9:00–21:00 (last entry 20:30)",
+   "closed_ja": "第1・第3火曜（祝日は翌日）、1月1日",
+   "closed_en": "1st and 3rd Tuesdays (next day after a holiday), 1 January",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80029265"
+   ]
+  }
+ ]
+}

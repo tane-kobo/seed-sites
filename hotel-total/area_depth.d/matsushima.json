@@ -1,0 +1,648 @@
+{
+ "town_ja": [
+  "松島は大小の島が浮かぶ松島湾の町で、日本三景の一つ。伊達政宗ゆかりの瑞巌寺・五大堂・円通院が海沿いに並びます。",
+  "仙台からJR仙石線で松島海岸駅まで約40分（440円、1時間に2〜3本）。駅から遊覧船の乗り場・瑞巌寺・五大堂はいずれも徒歩圏です。",
+  "食は湾の牡蠣（11月〜3月のかき小屋）、穴子丼、手焼きの笹かまぼこ。"
+ ],
+ "town_en": [
+  "Matsushima sits on a bay of countless islands, one of Japan's Three Views, with Date Masamune's Zuigan-ji, Godaido and Entsu-in along the shore.",
+  "The JR Senseki Line serves Matsushima-Kaigan (¥440, 2–3 trains an hour). The cruise pier, Zuigan-ji and Godaido are all within walking distance.",
+  "Eat bay oysters (oyster huts November–March), conger-eel rice bowls and sasakama fish cakes you grill yourself."
+ ],
+ "sight_notes": {
+  "zuiganji": {
+   "tip_ja": "松島海岸駅から歩いて約10分。参道右手の洞窟群、国宝の本堂、宝物館の順に回ります。",
+   "tip_en": "About 10 min on foot from Matsushima-Kaigan; see the caves along the approach, the National Treasure hall, then the museum.",
+   "miss_ja": "2026年4月から拝観料が大人1,000円に。閉門は冬ほど早く、1・12月は15:30ごろ。",
+   "miss_en": "From April 2026 entry is ¥1,000; closing is earlier in winter (about 15:30 in Jan and Dec).",
+   "src": [
+    "https://tabi-hikaku.com/article-matsushima-zuiganji-haikanryo.html",
+    "https://rurubu.jp/andmore/spot/80003789"
+   ]
+  },
+  "cruise": {
+   "tip_ja": "松島海岸駅から歩いて約6分の乗り場から。仁王丸コースは約50分。2階のグリーン席（＋600円）は眺めがよく。",
+   "tip_en": "From the pier about 6 min from the station; the Nio-maru course takes about 50 min. The upper Green deck (+¥600) has the views.",
+   "miss_ja": "冬の甲板は風が冷たいので上着を。",
+   "miss_en": "The deck is windy and cold in winter — bring a jacket.",
+   "src": [
+    "https://matsushima.miyaginavi.jp/experience_leisure/724.html",
+    "https://www.matsushima-kankousen.com/"
+   ]
+  },
+  "godaido": {
+   "tip_ja": "松島海岸駅から歩いて約7分。すかし橋を渡って堂の前へ。福浦橋は福浦島へ渡る赤い橋。",
+   "tip_en": "About 7 min from the station, crossing the open-slatted bridges to the hall; Fukuura bridge is the red span to Fukuura-jima.",
+   "miss_ja": "五大堂は夕方に閉門。福浦橋は11〜2月は8:30〜16:30。",
+   "miss_en": "Godaido closes in the late afternoon; Fukuura bridge is open 8:30–16:30 November–February.",
+   "src": [
+    "https://www.matsushima-kanko.com/miru/detail.php?id=141",
+    "https://4travel.jp/dm_shisetsu/10007472",
+    "https://www.nippon.com/ja/guide-to-japan/gu900006/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "entsuin",
+   "band": "walk",
+   "name_ja": "円通院",
+   "name_en": "Entsu-in",
+   "kind_label_ja": "伊達家の霊廟と庭",
+   "kind_label_en": "Date mausoleum & gardens",
+   "lat": 38.3725,
+   "lon": 141.059,
+   "min": 8,
+   "what_ja": "伊達政宗の孫・光宗の霊廟（三慧殿）と、石庭・バラ園・紅葉の庭。",
+   "what_en": "The mausoleum of Masamune's grandson Mitsumune and gardens of stone, roses and autumn maples.",
+   "do_ja": [
+    "三慧殿の厨子",
+    "数珠づくり"
+   ],
+   "do_en": [
+    "The Sankeiden shrine",
+    "Make prayer beads"
+   ],
+   "route_ja": "JR松島海岸駅から歩いて約8分（瑞巌寺の隣）",
+   "route_en": "About 8 min on foot from JR Matsushima-Kaigan (next to Zuigan-ji)",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "Walkable",
+   "last_ja": "閉門時刻は寺で確かめます",
+   "last_en": "Check closing time",
+   "cost_ja": "大人300円（掲載より、公式で確認）",
+   "cost_en": "About ¥300 (check)",
+   "season_ja": "10月下旬〜11月の紅葉",
+   "season_en": "Autumn colour late Oct–November",
+   "src": [
+    "https://www.entuuin.or.jp/",
+    "https://www.nap-camp.com/mag/4329"
+   ]
+  },
+  {
+   "id": "kanrantei",
+   "band": "walk",
+   "name_ja": "観瀾亭",
+   "name_en": "Kanrantei",
+   "kind_label_ja": "海辺の茶室",
+   "kind_label_en": "Seaside tea house",
+   "lat": 38.369,
+   "lon": 141.062,
+   "min": 5,
+   "what_ja": "伊達家の月見の茶室。縁側から湾の島々を見てお茶とお菓子。",
+   "what_en": "The Date family's moon-viewing tea house; tea and a sweet looking out over the islands.",
+   "do_ja": [
+    "お茶とお菓子（別料金）"
+   ],
+   "do_en": [
+    "Tea and sweets (extra)"
+   ],
+   "route_ja": "JR松島海岸駅から歩いて約5分",
+   "route_en": "About 5 min on foot from JR Matsushima-Kaigan",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "Walkable",
+   "last_ja": "日中",
+   "last_en": "Daytime",
+   "cost_ja": "大人200円、お茶とお菓子は＋400円",
+   "cost_en": "¥200; tea and sweets +¥400",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 200,
+   "src": [
+    "https://www.nap-camp.com/mag/4329"
+   ]
+  },
+  {
+   "id": "ogitani",
+   "band": "30",
+   "name_ja": "扇谷（四大観の幽観）",
+   "name_en": "Ogitani lookout (Yukan)",
+   "kind_label_ja": "湾の展望台",
+   "kind_label_en": "Bay lookout",
+   "lat": 38.382,
+   "lon": 141.042,
+   "min": 25,
+   "what_ja": "松島四大観の一つ。扇を広げたような湾の島々を高台から見ます。",
+   "what_en": "One of Matsushima's four great views: the islands fanned out across the bay from a hilltop.",
+   "do_ja": [
+    "湾を見下ろす"
+   ],
+   "do_en": [
+    "Look over the bay"
+   ],
+   "route_ja": "JR松島海岸駅から登り口まで歩いて約25分（車なら約5分）、駐車場から山頂まで約3分",
+   "route_en": "About 25 min on foot from JR Matsushima-Kaigan to the trailhead (5 min by car), then 3 min to the top",
+   "freq_ja": "歩きかタクシー",
+   "freq_en": "On foot or by taxi",
+   "last_ja": "日没まで",
+   "last_en": "Until dusk",
+   "cost_ja": "無料（駐車場は数台）",
+   "cost_en": "Free (tiny car park)",
+   "season_ja": "通年（夕方）",
+   "season_en": "Year-round, late afternoon",
+   "src": [
+    "https://www.matsushima-kanko.com/miru/detail.php?id=135",
+    "https://matsushima.miyaginavi.jp/tourist_attractions/1137.html"
+   ]
+  },
+  {
+   "id": "sasakama",
+   "band": "walk",
+   "name_ja": "阿部蒲鉾店 松島寺町店（笹かま手焼き）",
+   "name_en": "Abe Kamaboko, Matsushima (grill-your-own sasakama)",
+   "kind_label_ja": "笹かま手焼き",
+   "kind_label_en": "Grill your own fish cake",
+   "lat": 38.3725,
+   "lon": 141.0612,
+   "min": 8,
+   "what_ja": "笹かまぼこの名付け親とされる阿部蒲鉾店で、自分で笹かまを焼いて食べます。予約不要、約10分。",
+   "what_en": "At Abe Kamaboko, said to have named sasakama, grill your own fish cake; no booking, about 10 min.",
+   "do_ja": [
+    "笹かま手焼き体験"
+   ],
+   "do_en": [
+    "Grill a sasakama"
+   ],
+   "route_ja": "JR松島海岸駅から歩いて約8分（瑞巌寺の参道近く）",
+   "route_en": "About 8 min on foot from the station, near Zuigan-ji",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "Walkable",
+   "last_ja": "店の営業時間を確かめます",
+   "last_en": "Check shop hours",
+   "cost_ja": "1枚250円前後（店で確認）",
+   "cost_en": "About ¥250 a piece (check)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://matsushima.miyaginavi.jp/shopping/907.html",
+    "https://www.abekama.co.jp/information/notice/466/"
+   ]
+  },
+  {
+   "id": "sendai",
+   "band": "90",
+   "area": "sendai",
+   "name_ja": "仙台",
+   "name_en": "Sendai",
+   "kind_label_ja": "杜の都",
+   "kind_label_en": "City of trees",
+   "lat": 38.2601,
+   "lon": 140.8822,
+   "min": 40,
+   "what_ja": "牛タンと青葉城址、定禅寺通。",
+   "what_en": "Beef tongue, Aoba Castle ruins and Jozenji-dori.",
+   "do_ja": [
+    "牛タン",
+    "青葉城址"
+   ],
+   "do_en": [
+    "Beef tongue",
+    "Aoba Castle ruins"
+   ],
+   "route_ja": "JR仙石線で松島海岸から仙台まで約40分",
+   "route_en": "JR Senseki Line from Matsushima-Kaigan",
+   "freq_ja": "1時間に2〜3本",
+   "freq_en": "2–3 trains an hour",
+   "last_ja": "夜まであります",
+   "last_en": "Trains into the night",
+   "cost_ja": "JR 片道440円",
+   "cost_en": "JR ¥440 one way",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 440,
+   "src": [
+    "https://sendaikawaraban.jp/sendai-station-matsushima-access/",
+    "https://nichijo-kun.com/sendai-station-to-matsushima-kaigan-access/"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "kaki",
+   "name_ja": "松島の牡蠣",
+   "name_en": "Matsushima oysters",
+   "what_ja": "湾で育つ小ぶりで味の濃い牡蠣。11月〜3月は松島観光協会のかき小屋で焼がきの食べ放題。",
+   "what_en": "Small, rich bay oysters; from November to March the tourist association's oyster hut serves all-you-can-eat grilled oysters.",
+   "order_ja": "焼がき食べ放題（3,800円）",
+   "order_en": "All-you-can-eat grilled oysters (¥3,800)",
+   "where_ja": "松島観光協会 かき小屋、松島さかな市場の焼がきハウス",
+   "where_en": "Tourist association oyster hut; Matsushima Fish Market's oyster house",
+   "season_ja": "11月〜3月",
+   "season_en": "November–March",
+   "src": [
+    "https://www.palace-matsushima.jp/topics/tourism/61765/",
+    "https://matsushima.miyaginavi.jp/gourmet/835.html",
+    "https://www.hotpepper.jp/strJ004060002/course_cnod02/"
+   ]
+  },
+  {
+   "id": "anago",
+   "name_ja": "穴子丼",
+   "name_en": "Conger-eel rice bowl",
+   "what_ja": "煮穴子を丼にのせた松島の昼の定番。",
+   "what_en": "Simmered conger eel over rice — the classic Matsushima lunch.",
+   "order_ja": "穴子丼",
+   "order_en": "Anago-don",
+   "where_ja": "さんとり茶屋、丼松島",
+   "where_en": "Santori Chaya; Don Matsushima",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.santorichaya.com/",
+    "https://www.matsushima-kanko.com/taberu/detail.php?id=274"
+   ]
+  },
+  {
+   "id": "sasakama-f",
+   "name_ja": "笹かまぼこ",
+   "name_en": "Sasakama",
+   "what_ja": "笹の葉の形の焼きかまぼこ。松島では自分で焼いて熱々を食べられます。",
+   "what_en": "Leaf-shaped grilled fish cake — in Matsushima you can grill it yourself and eat it hot.",
+   "order_ja": "手焼き笹かま",
+   "order_en": "Self-grilled sasakama",
+   "where_ja": "阿部蒲鉾店 松島寺町店、松かま総本店",
+   "where_en": "Abe Kamaboko; Matsukama main shop",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://matsushima.miyaginavi.jp/shopping/907.html",
+    "https://olsyuhu.net/sasakama/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "santori",
+   "cat": "food",
+   "name_ja": "さんとり茶屋",
+   "name_en": "Santori Chaya",
+   "why_ja": "穴子丼と牡蠣の店として知られる海沿いの食事処。",
+   "why_en": "A seaside restaurant known for anago-don and oysters.",
+   "order_ja": "穴子丼、牡蠣料理",
+   "order_en": "Anago-don; oyster dishes",
+   "hours_ja": "昼 11:00〜14:00（土日祝は14:30まで）、夜 17:00〜20:00L.O.",
+   "hours_en": "Lunch 11:00–14:00 (14:30 weekends), dinner 17:00–20:00 last order",
+   "closed_ja": "水曜、火曜の夜",
+   "station_ja": "JR松島海岸駅から徒歩約10分",
+   "station_en": "About 10 min on foot from JR Matsushima-Kaigan",
+   "src": [
+    "https://www.santorichaya.com/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "kakigoya",
+   "cat": "food",
+   "name_ja": "松島観光協会 かき小屋",
+   "name_en": "Matsushima Tourist Association Oyster Hut",
+   "why_ja": "冬だけ開く焼がきの食べ放題の小屋。",
+   "why_en": "The winter-only all-you-can-eat grilled oyster hut.",
+   "order_ja": "焼がき食べ放題（中学生以上3,800円）",
+   "order_en": "Grilled oysters, all you can eat (¥3,800)",
+   "hours_ja": "10:45（土日祝10:30）〜受付分終了",
+   "hours_en": "From 10:45 (10:30 weekends) until sold out",
+   "closed_ja": "火曜・木曜（2026-27シーズン）、年末年始",
+   "station_ja": "松島海岸駅から車で数分（観光協会で確認）",
+   "station_en": "A few minutes by car from Matsushima-Kaigan (check with the association)",
+   "src": [
+    "https://www.palace-matsushima.jp/topics/tourism/61765/",
+    "https://www.matsushima-kanko.com/uploads/Image/files/2025-2026kakigoya212.pdf",
+    "https://matsushima.miyaginavi.jp/gourmet/835.html"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "abekama",
+   "cat": "souvenir",
+   "name_ja": "阿部蒲鉾店 松島寺町店",
+   "name_en": "Abe Kamaboko, Matsushima Teramachi",
+   "why_ja": "笹かまの手焼きと仙台の笹かまの土産。",
+   "why_en": "Grill-your-own sasakama and Sendai fish-cake gifts.",
+   "order_ja": "手焼き笹かま、阿部の笹かまぼこ",
+   "order_en": "Self-grilled sasakama; Abe's sasakama",
+   "hours_ja": "店で確認",
+   "hours_en": "Check hours",
+   "station_ja": "JR松島海岸駅から徒歩約8分",
+   "station_en": "About 8 min on foot from the station",
+   "src": [
+    "https://matsushima.miyaginavi.jp/shopping/907.html",
+    "https://www.abekama.co.jp/information/notice/466/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "don",
+   "cat": "food",
+   "name_ja": "丼松島",
+   "name_en": "Don Matsushima",
+   "why_ja": "駅前の穴子丼・海鮮丼の店。",
+   "why_en": "Anago and seafood bowls by the station.",
+   "order_ja": "穴子丼",
+   "order_en": "Anago-don",
+   "hours_ja": "10:30〜16:00（掲載で差あり）",
+   "hours_en": "10:30–16:00 (sources vary)",
+   "closed_ja": "月曜・不定休",
+   "station_ja": "JR松島海岸駅前",
+   "station_en": "By JR Matsushima-Kaigan",
+   "src": [
+    "https://www.matsushima-kanko.com/taberu/detail.php?id=274"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  }
+ ],
+ "calendar": [
+  {
+   "id": "kakigoya",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "name_ja": "かき小屋の季節",
+   "name_en": "Oyster-hut season",
+   "when_ja": "11月上旬〜3月（2026-27年は11月6日から、金土日月水と祝日）",
+   "when_en": "Early November–March (from 6 Nov in 2026–27; Fri–Mon, Wed and holidays)",
+   "what_ja": "焼がきの食べ放題。貝毒などで休むことがあります。",
+   "what_en": "All-you-can-eat grilled oysters; may close for shellfish toxins.",
+   "src": [
+    "https://www.palace-matsushima.jp/topics/tourism/61765/",
+    "https://www.matsushima-kanko.com/uploads/Image/files/2025-2026kakigoya212.pdf"
+   ]
+  },
+  {
+   "id": "kakimatsuri",
+   "months": [
+    11
+   ],
+   "name_ja": "松島大漁かきまつり in 磯島",
+   "name_en": "Matsushima Oyster Festival at Isojima",
+   "when_ja": "11月下旬（2026年は11月23日）",
+   "when_en": "Late November (23 Nov 2026)",
+   "what_ja": "地元の牡蠣の販売と振る舞い。",
+   "what_en": "Local oysters sold and served.",
+   "src": [
+    "https://www.palace-matsushima.jp/topics/tourism/events/61708/"
+   ]
+  },
+  {
+   "id": "momiji",
+   "months": [
+    11
+   ],
+   "name_ja": "円通院・瑞巌寺の紅葉",
+   "name_en": "Autumn colour at Entsu-in and Zuigan-ji",
+   "when_ja": "10月下旬〜11月",
+   "when_en": "Late October–November",
+   "what_ja": "円通院の庭の紅葉。",
+   "what_en": "Maples in Entsu-in's gardens.",
+   "src": [
+    "https://www.entuuin.or.jp/"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "senseki",
+   "text_ja": "仙台からの仙石東北ラインは松島海岸駅に止まりません。仙石線の各駅停車か快速に乗ります。",
+   "text_en": "Senseki-Tohoku Line trains from Sendai skip Matsushima-Kaigan — take the Senseki Line.",
+   "src": [
+    "https://sendaikawaraban.jp/sendai-station-matsushima-access/",
+    "https://nichijo-kun.com/sendai-station-to-matsushima-kaigan-access/"
+   ]
+  },
+  {
+   "id": "matsushima-st",
+   "text_ja": "東北本線の「松島」駅は松島海岸駅と別の駅で、五大堂まで歩いて約16分あります。",
+   "text_en": "JR Tohoku Line 'Matsushima' station is a different station, about 16 min on foot from Godaido.",
+   "src": [
+    "https://4travel.jp/dm_shisetsu/10007472"
+   ]
+  },
+  {
+   "id": "zui-fee",
+   "text_ja": "瑞巌寺の拝観料は2026年4月から大人1,000円。古い案内の700円は改定前の額です。",
+   "text_en": "Zuigan-ji has charged ¥1,000 since April 2026; the ¥700 in older guides is outdated.",
+   "src": [
+    "https://tabi-hikaku.com/article-matsushima-zuiganji-haikanryo.html"
+   ]
+  },
+  {
+   "id": "kaki-closed",
+   "text_ja": "かき小屋は2026-27シーズンは火曜・木曜休み。年末年始も休業があり、貝毒や天候で急に休むこともあります。",
+   "text_en": "In 2026–27 the oyster hut closes Tuesdays and Thursdays, over New Year, and without notice for toxins or weather.",
+   "src": [
+    "https://www.palace-matsushima.jp/topics/tourism/61765/",
+    "https://www.matsushima-kanko.com/uploads/Image/files/2025-2026kakigoya212.pdf"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "島と寺と牡蠣の1日",
+   "title_en": "Islands, temples and oysters",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "仙台から仙石線で松島海岸（約40分）",
+     "x_en": "Senseki Line to Matsushima-Kaigan"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "島巡り観光船の仁王丸コース（約50分、1,500円）",
+     "x_en": "Nio-maru island cruise (about 50 min, ¥1,500)"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "五大堂と観瀾亭でお茶",
+     "x_en": "Godaido, then tea at Kanrantei"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "さんとり茶屋で穴子丼か、冬はかき小屋",
+     "x_en": "Anago-don at Santori Chaya, or the oyster hut in winter"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "瑞巌寺（1,000円）と円通院",
+     "x_en": "Zuigan-ji (¥1,000) and Entsu-in"
+    },
+    {
+     "t": "15:30",
+     "x_ja": "福浦橋を渡って福浦島を一周",
+     "x_en": "Cross Fukuura bridge and walk round the island"
+    }
+   ],
+   "src": [
+    "https://sendaikawaraban.jp/sendai-station-matsushima-access/",
+    "https://matsushima.miyaginavi.jp/experience_leisure/724.html",
+    "https://www.matsushima-kanko.com/miru/detail.php?id=141",
+    "https://www.nap-camp.com/mag/4329",
+    "https://www.santorichaya.com/",
+    "https://tabi-hikaku.com/article-matsushima-zuiganji-haikanryo.html",
+    "https://www.entuuin.or.jp/",
+    "https://4travel.jp/dm_shisetsu/10007472"
+   ]
+  },
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "仙台から半日",
+   "title_en": "Half day from Sendai",
+   "steps": [
+    {
+     "t": "13:00",
+     "x_ja": "仙石線で松島海岸",
+     "x_en": "Senseki Line to Matsushima-Kaigan"
+    },
+    {
+     "t": "13:45",
+     "x_ja": "瑞巌寺と阿部蒲鉾店の笹かま手焼き",
+     "x_en": "Zuigan-ji and grill-your-own sasakama at Abe"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "五大堂、遊覧船（約50分）",
+     "x_en": "Godaido and the cruise (about 50 min)"
+    }
+   ],
+   "src": [
+    "https://sendaikawaraban.jp/sendai-station-matsushima-access/",
+    "https://tabi-hikaku.com/article-matsushima-zuiganji-haikanryo.html",
+    "https://matsushima.miyaginavi.jp/shopping/907.html",
+    "https://matsushima.miyaginavi.jp/experience_leisure/724.html"
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "子ども連れ",
+   "title_en": "With kids",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "遊覧船で島を巡る",
+     "x_en": "Island cruise"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "笹かまを自分で焼く（約10分）",
+     "x_en": "Grill a sasakama (about 10 min)"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "福浦橋を渡って島を歩く（200円）",
+     "x_en": "Walk across Fukuura bridge (¥200)"
+    }
+   ],
+   "src": [
+    "https://matsushima.miyaginavi.jp/experience_leisure/724.html",
+    "https://matsushima.miyaginavi.jp/shopping/907.html",
+    "https://4travel.jp/dm_shisetsu/10007472"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-ogitani",
+   "name_ja": "扇谷",
+   "name_en": "Ogitani",
+   "text_ja": "扇を広げたような湾と島々。",
+   "text_en": "Islands fanned out across the bay.",
+   "best_ja": "晴れた日の夕方",
+   "best_en": "Clear late afternoons",
+   "src": [
+    "https://www.matsushima-kanko.com/miru/detail.php?id=135",
+    "https://matsushima.miyaginavi.jp/tourist_attractions/1137.html"
+   ]
+  },
+  {
+   "id": "v-godai",
+   "name_ja": "五大堂と湾",
+   "name_en": "Godaido against the bay",
+   "text_ja": "海に浮かぶ小さな堂と島々。",
+   "text_en": "The tiny hall with the islands behind.",
+   "best_ja": "朝",
+   "best_en": "Morning",
+   "src": [
+    "https://www.matsushima-kanko.com/miru/detail.php?id=141"
+   ]
+  },
+  {
+   "id": "v-kanran",
+   "name_ja": "観瀾亭の縁側",
+   "name_en": "Kanrantei veranda",
+   "text_ja": "茶室の縁側から湾の島。",
+   "text_en": "Islands from the tea-house veranda.",
+   "best_ja": "穏やかな日の昼",
+   "best_en": "Calm midday",
+   "src": [
+    "https://www.nap-camp.com/mag/4329"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "st-sando",
+   "name_ja": "瑞巌寺の参道",
+   "name_en": "Zuigan-ji approach",
+   "text_ja": "杉並木と洞窟群の参道。",
+   "text_en": "Cedars and memorial caves along the approach.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80003789"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-godai",
+   "text_ja": "列車の前に駅から歩いて約7分の五大堂。",
+   "text_en": "Godaido, 7 min from the station, before your train.",
+   "src": [
+    "https://www.matsushima-kanko.com/miru/detail.php?id=141"
+   ]
+  },
+  {
+   "id": "mh-sasa",
+   "text_ja": "阿部蒲鉾店で笹かまを焼く（約10分）。",
+   "text_en": "Grill a sasakama at Abe (about 10 min).",
+   "src": [
+    "https://matsushima.miyaginavi.jp/shopping/907.html"
+   ]
+  },
+  {
+   "id": "mh-kanran",
+   "text_ja": "観瀾亭で湾を見ながらお茶（＋400円）。",
+   "text_en": "Tea over the bay at Kanrantei (+¥400).",
+   "src": [
+    "https://www.nap-camp.com/mag/4329"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-godai",
+   "text_ja": "五大堂へ渡る「すかし橋」は板の間から海が見え、段差があります。",
+   "text_en": "The open-slatted bridges to Godaido show the sea between boards and have steps.",
+   "src": [
+    "https://www.nippon.com/ja/guide-to-japan/gu900006/"
+   ]
+  },
+  {
+   "id": "acc-ogitani",
+   "text_ja": "扇谷の駐車場は数台分。そこから山頂まで約3分の上り。",
+   "text_en": "Ogitani's car park holds only a few cars; then a 3-minute climb.",
+   "src": [
+    "https://www.matsushima-kanko.com/miru/detail.php?id=135"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

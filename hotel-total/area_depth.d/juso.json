@@ -1,0 +1,479 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "阪急の十三駅に京都線・神戸線・宝塚線がすべて停まり、大阪梅田駅から1駅。西口に喜八洲総本舗としょんべん横丁、東口にも商店街。",
+  "名物はねぎ焼（ねぎ焼やまもと、1965年創業）、注文してから焼くみたらし団子（喜八洲総本舗、10〜20時・火曜休み）、トリスハイボール（十三トリス、1956年創業）。",
+  "十三駅の南の淀川の河川敷は、なにわ淀川花火大会の会場（2025年は10月18日）。"
+ ],
+ "town_en": [
+  "Hankyu Juso Station serves the Kyoto, Kobe and Takarazuka lines, one stop from Osaka-umeda; Kiyasu and the Shomben Yokocho alleys are by the west exit, with more arcades on the east side.",
+  "Specialities: negiyaki (Negiyaki Yamamoto, since 1965), dango grilled to order (Kiyasu Sohonpo, 10:00–20:00, closed Tuesdays) and Torys highballs (Juso Torys, since 1956).",
+  "The Yodo River banks south of the station host the Naniwa Yodogawa Fireworks (18 October in 2025)."
+ ],
+ "nearby": [
+  {
+   "id": "shomben-n",
+   "band": "walk",
+   "name_ja": "しょんべん横丁",
+   "name_en": "Shomben Yokocho",
+   "kind_label_ja": "飲み屋の路地",
+   "kind_label_en": "Drinking alleys",
+   "lat": 34.7203,
+   "lon": 135.4819,
+   "min": 1,
+   "what_ja": "西口すぐの小さな飲み屋の路地。",
+   "what_en": "Tiny bars by the west exit.",
+   "do_ja": [
+    "立ち飲み"
+   ],
+   "do_en": [
+    "Standing bars"
+   ],
+   "route_ja": "阪急十三駅の西口から徒歩すぐ",
+   "route_en": "Steps from the west exit of Hankyu Juso",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "店ごと（昼過ぎ〜）",
+   "last_en": "Varies (from early afternoon)",
+   "cost_ja": "1軒1,000〜2,000円ほど",
+   "cost_en": "About ¥1,000–2,000",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://kansaiscene.com/?p=13981",
+    "https://www.hotpepper.jp/strJ003432425/"
+   ]
+  },
+  {
+   "id": "kozu-n",
+   "band": "walk",
+   "name_ja": "神津神社（十三戎）",
+   "name_en": "Kozu Shrine",
+   "kind_label_ja": "街の神社",
+   "kind_label_en": "Neighbourhood shrine",
+   "lat": 34.7224,
+   "lon": 135.4846,
+   "min": 5,
+   "what_ja": "商店街に接する神社。手づくり市が開かれます。",
+   "what_en": "Shrine by the arcade; hosts a craft market.",
+   "do_ja": [
+    "参拝",
+    "手づくり市"
+   ],
+   "do_en": [
+    "Visit",
+    "Craft market"
+   ],
+   "route_ja": "阪急十三駅から商店街を通って徒歩",
+   "route_en": "On foot from Hankyu Juso via the arcade",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "手づくり市は10〜16時",
+   "last_en": "Craft market 10:00–16:00",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "手づくり市は2026年6月・12月に開催",
+   "season_en": "Craft market held June and December 2026",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar0727e590339/data.html",
+    "https://www.enjoytokyo.jp/event/2085506/"
+   ],
+   "yen": 0
+  },
+  {
+   "id": "yodo-n",
+   "band": "walk",
+   "name_ja": "淀川の河川敷",
+   "name_en": "Yodo River banks",
+   "kind_label_ja": "川辺・花火会場",
+   "kind_label_en": "Riverside, fireworks venue",
+   "lat": 34.7135,
+   "lon": 135.4835,
+   "min": 15,
+   "what_ja": "広い河川敷。秋の花火大会の会場。",
+   "what_en": "Wide riverbanks; venue of the autumn fireworks.",
+   "do_ja": [
+    "散歩",
+    "花火大会"
+   ],
+   "do_en": [
+    "Walk",
+    "Fireworks"
+   ],
+   "route_ja": "阪急十三駅から南へ徒歩",
+   "route_en": "On foot south from Hankyu Juso",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "終日",
+   "last_en": "All day",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "花火大会は2025年10月18日",
+   "season_en": "Fireworks 18 October 2025",
+   "src": [
+    "https://tetsudo-ch.com/13012833.html",
+    "https://hanabi.walkerplus.com/topics/article/1268982/"
+   ],
+   "yen": 0
+  },
+  {
+   "id": "cupnoodle",
+   "band": "30",
+   "name_ja": "カップヌードルミュージアム 大阪池田",
+   "name_en": "Cupnoodles Museum Osaka Ikeda",
+   "kind_label_ja": "即席めんの博物館",
+   "kind_label_en": "Instant-noodle museum",
+   "lat": 34.818,
+   "lon": 135.4255,
+   "min": 20,
+   "what_ja": "インスタントラーメン発祥の地にある博物館。オリジナルのカップヌードルを作れます。",
+   "what_en": "Museum at the birthplace of instant ramen; make your own Cup Noodle.",
+   "do_ja": [
+    "マイカップヌードルファクトリー"
+   ],
+   "do_en": [
+    "My Cup Noodle Factory"
+   ],
+   "route_ja": "阪急宝塚線の急行で池田駅（十三から石橋阪大前まで約12分）、徒歩5分",
+   "route_en": "Hankyu Takarazuka Line express to Ikeda (about 12 min from Juso to Ishibashi-handai-mae), then 5 min walk",
+   "freq_ja": "急行が停車",
+   "freq_en": "Express trains stop",
+   "last_ja": "9:30〜16:30（入館は15:30まで）",
+   "last_en": "9:30–16:30 (last entry 15:30)",
+   "cost_ja": "入館無料",
+   "cost_en": "Free entry",
+   "season_ja": "火曜休館（祝日の場合は翌日）",
+   "season_en": "Closed Tuesdays (next day if holiday)",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0727s06438/data.html",
+    "https://www.ana.co.jp/ja/jp/japan-travel-planner/osaka/0000015.html",
+    "https://dic.nicovideo.jp/t/a/%E5%AE%9D%E5%A1%9A%E6%9C%AC%E7%B7%9A"
+   ],
+   "yen": 0
+  },
+  {
+   "id": "nakayamadera",
+   "band": "30",
+   "name_ja": "中山寺",
+   "name_en": "Nakayama-dera",
+   "kind_label_ja": "安産祈願の寺",
+   "kind_label_en": "Temple for safe childbirth",
+   "lat": 34.8215,
+   "lon": 135.372,
+   "min": 30,
+   "what_ja": "聖徳太子創建と伝わる西国三十三所の第24番。毎月の戌の日は腹帯を授かる人で賑わいます。",
+   "what_en": "Said to have been founded by Prince Shotoku; No. 24 of the Saigoku pilgrimage, busy on each month's Day of the Dog with expectant parents.",
+   "do_ja": [
+    "本堂",
+    "戌の日の安産祈祷"
+   ],
+   "do_en": [
+    "Main hall",
+    "Day-of-the-Dog blessings"
+   ],
+   "route_ja": "阪急宝塚線の急行で中山観音駅、徒歩1分",
+   "route_en": "Hankyu Takarazuka Line express to Nakayama-kannon, 1 min walk",
+   "freq_ja": "急行が停車",
+   "freq_en": "Express trains stop",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "境内自由",
+   "cost_en": "Free to enter",
+   "season_ja": "毎月の戌の日に安産祈祷会",
+   "season_en": "Childbirth blessings on each Day of the Dog",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80030596",
+    "https://tabi-mag.jp/hg0263/",
+    "https://dic.nicovideo.jp/t/a/%E5%AE%9D%E5%A1%9A%E6%9C%AC%E7%B7%9A"
+   ],
+   "yen": 0
+  }
+ ],
+ "food": [
+  {
+   "id": "negiyaki-f",
+   "name_ja": "ねぎ焼",
+   "name_en": "Negiyaki",
+   "what_ja": "ねぎをたっぷり入れて焼く薄い生地のお好み焼き。",
+   "what_en": "Thin okonomiyaki packed with green onion.",
+   "order_ja": "すじねぎ",
+   "order_en": "Suji-negi",
+   "where_ja": "ねぎ焼やまもと 本店",
+   "where_en": "Negiyaki Yamamoto",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3/negiyakiyamamoto-honten",
+    "https://rurubu.jp/andmore/spot/80028056"
+   ]
+  },
+  {
+   "id": "mitarashi-f",
+   "name_ja": "喜八洲のみたらし団子",
+   "name_en": "Kiyasu mitarashi dango",
+   "what_ja": "注文を受けてから焼くみたらし団子。",
+   "what_en": "Soy-glazed dango grilled to order.",
+   "order_ja": "みたらし団子（焼き加減を選べる）",
+   "order_en": "Mitarashi dango (choose how well grilled)",
+   "where_ja": "喜八洲総本舗 本店",
+   "where_en": "Kiyasu Sohonpo",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80028052",
+    "https://serai.jp/gourmet/314654"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "yamamoto-s",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "ねぎ焼やまもと 本店",
+   "name_en": "Negiyaki Yamamoto (main shop)",
+   "why_ja": "1965年に「お好み焼 やまもと」として創業した、ねぎ焼の発祥とされる店。「ねぎ焼」は商標登録されています。",
+   "why_en": "Founded in 1965 as an okonomiyaki shop and credited with inventing negiyaki; the name is a registered trademark.",
+   "order_ja": "すじねぎ（1,400円）",
+   "order_en": "Suji-negi (¥1,400)",
+   "price_ja": "1,400円〜",
+   "hours_ja": "11:30〜21:00（ラストオーダー）",
+   "closed_ja": "不定休",
+   "station_ja": "阪急 十三駅 西口から徒歩約3分",
+   "station_en": "About 3 min walk from the west exit of Hankyu Juso Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3/negiyakiyamamoto-honten",
+    "https://rurubu.jp/andmore/spot/80028056"
+   ]
+  },
+  {
+   "id": "kiyasu-s",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "喜八洲総本舗 本店",
+   "name_en": "Kiyasu Sohonpo (main shop)",
+   "why_ja": "1948年創業の和菓子店。みたらし団子は注文してから焼き、酒饅頭も名物です。",
+   "why_en": "Sweet shop founded in 1948; mitarashi dango grilled to order, and sake-steamed buns.",
+   "order_ja": "みたらし団子（焼き加減を選べる）",
+   "order_en": "Mitarashi dango, grilled to your liking",
+   "hours_ja": "10:00〜20:00",
+   "closed_ja": "火曜",
+   "station_ja": "阪急 十三駅 西口すぐ",
+   "station_en": "By the west exit of Hankyu Juso Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80028052",
+    "https://serai.jp/gourmet/314654"
+   ]
+  },
+  {
+   "id": "juso-torys-s",
+   "type": "shop",
+   "cat": "izakaya",
+   "name_ja": "十三トリス",
+   "name_en": "Juso Torys",
+   "why_ja": "1956年創業のトリスバー。サントリーによると当時のトリスバーで残るのは十数軒です。",
+   "why_en": "Torys whisky bar founded in 1956 — according to Suntory, one of only a dozen or so 1950s Torys bars still open.",
+   "order_ja": "トリスハイボールといか焼き",
+   "order_en": "Torys highball and grilled squid",
+   "station_ja": "阪急 十三駅から徒歩数分",
+   "station_en": "A few minutes' walk from Hankyu Juso Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://s.tabelog.com/en/osaka/A2701/A270101/27080887/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "hanabi-c",
+   "months": [
+    10
+   ],
+   "name_ja": "なにわ淀川花火大会",
+   "name_en": "Naniwa Yodogawa Fireworks",
+   "when_ja": "2025年は10月18日",
+   "when_en": "18 October in 2025",
+   "what_ja": "淀川の河川敷で約2万発。十三側に有料席。",
+   "what_en": "About 20,000 shells over the Yodo; paid seats on the Juso side.",
+   "src": [
+    "https://tetsudo-ch.com/13012833.html",
+    "https://hanabi.walkerplus.com/topics/article/1268982/"
+   ]
+  },
+  {
+   "id": "craft-c",
+   "months": [
+    6,
+    12
+   ],
+   "name_ja": "百貨創作祭 神津神社手づくり市",
+   "name_en": "Kozu Shrine craft market",
+   "when_ja": "2026年は6月20日・12月19日（土）10〜16時",
+   "when_en": "Saturdays 20 June and 19 December 2026, 10:00–16:00",
+   "what_ja": "境内に手づくりの品の店が並びます。",
+   "what_en": "Handmade goods stalls in the shrine grounds.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar0727e590339/data.html",
+    "https://www.enjoytokyo.jp/event/2085506/"
+   ]
+  },
+  {
+   "id": "inu-c",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "name_ja": "中山寺の戌の日",
+   "name_en": "Day of the Dog at Nakayama-dera",
+   "when_ja": "毎月の戌の日",
+   "when_en": "Each month's Day of the Dog",
+   "what_ja": "腹帯を授かる安産祈祷会。阪急宝塚線で中山観音駅。",
+   "what_en": "Safe-childbirth blessings; Hankyu Takarazuka Line to Nakayama-kannon.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80030596",
+    "https://tabi-mag.jp/hg0263/"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "etiquette1",
+   "text_ja": "西口の飲み屋街は木造の小さな店が密集し、2014年の火事はたばこの不始末からと報じられています。路地での喫煙や吸い殻の放置はしないこと。",
+   "text_en": "The west-exit alleys are packed with small wooden bars, and the 2014 fire was reported to have started from a carelessly discarded cigarette — don't smoke or drop butts in the lanes.",
+   "src": [
+    "https://kansaiscene.com/?p=13981"
+   ]
+  },
+  {
+   "id": "etiquette2",
+   "text_ja": "立ち飲みは混んできたら会計を済ませて場所を譲るのが作法とされます。キャッシュオンの店では千円札を用意します。",
+   "text_en": "At standing bars it is customary to settle up and give way when it gets busy; at pay-as-you-order places, have ¥1,000 notes ready.",
+   "src": [
+    "https://oceans.tokyo.jp/article/detail/53013?page=3",
+    "https://getnavi.jp/gourmet/889496/"
+   ]
+  },
+  {
+   "id": "hours1",
+   "text_ja": "駅前には朝9時から開く大衆酒場もあり、立ち飲みは昼過ぎから。花火大会の日は駅と河川敷が夕方から非常に混みます。",
+   "text_en": "Some taverns by the station open at 9:00, and standing bars from early afternoon. On fireworks day the station and riverbank are packed from late afternoon.",
+   "src": [
+    "https://www.hotpepper.jp/strJ003432425/",
+    "https://tetsudo-ch.com/13012833.html"
+   ]
+  },
+  {
+   "id": "kiyasu-tue",
+   "text_ja": "喜八洲総本舗は火曜休み。10〜20時の営業です。",
+   "text_en": "Kiyasu Sohonpo is closed Tuesdays; open 10:00–20:00.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80028052"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "juso-evening",
+   "kind": "night",
+   "title_ja": "十三の夕方から夜",
+   "title_en": "Juso from late afternoon",
+   "steps": [
+    {
+     "t": "16:30",
+     "x_ja": "喜八洲総本舗でみたらし団子（火曜休み）",
+     "x_en": "Mitarashi dango at Kiyasu (closed Tuesdays)"
+    },
+    {
+     "t": "17:00",
+     "x_ja": "ねぎ焼やまもとで、すじねぎ",
+     "x_en": "Suji-negi at Negiyaki Yamamoto"
+    },
+    {
+     "t": "18:30",
+     "x_ja": "西口のしょんべん横丁の立ち飲み",
+     "x_en": "A standing bar in the Shomben Yokocho alleys"
+    },
+    {
+     "t": "19:30",
+     "x_ja": "十三トリスでトリスハイボール",
+     "x_en": "A Torys highball at Juso Torys"
+    }
+   ],
+   "src": [
+    "https://rurubu.jp/andmore/spot/80028052",
+    "https://rurubu.jp/andmore/spot/80028056",
+    "https://s.tabelog.com/en/osaka/A2701/A270101/27080887/"
+   ]
+  },
+  {
+   "id": "juso-half",
+   "kind": "half",
+   "title_ja": "十三から阪急宝塚線で半日",
+   "title_en": "Half a day up the Hankyu Takarazuka Line",
+   "steps": [
+    {
+     "t": "9:30",
+     "x_ja": "阪急宝塚線で池田駅、カップヌードルミュージアム（火曜休館）",
+     "x_en": "Hankyu Takarazuka Line to Ikeda for the Cupnoodles Museum (closed Tuesdays)"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "中山観音駅で降りて中山寺",
+     "x_en": "Nakayama-dera from Nakayama-kannon Station"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "十三に戻り、ねぎ焼やまもとで遅い昼",
+     "x_en": "Back to Juso for a late lunch at Negiyaki Yamamoto"
+    },
+    {
+     "t": "15:30",
+     "x_ja": "喜八洲総本舗のみたらし団子",
+     "x_en": "Mitarashi dango at Kiyasu"
+    }
+   ],
+   "src": [
+    "https://www.walkerplus.com/spot/ar0727s06438/data.html",
+    "https://rurubu.jp/andmore/spot/80030596",
+    "https://rurubu.jp/andmore/spot/80028056",
+    "https://rurubu.jp/andmore/spot/80028052"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "juso-arcades",
+   "name_ja": "十三の商店街（十三東駅前・サカエマチ・十三本町）",
+   "name_en": "Juso's arcades (Higashi-ekimae, Sakaemachi, Juso Honmachi)",
+   "text_ja": "駅を中心に東西へ商店街が広がり、居酒屋と食堂が並びます。",
+   "text_en": "Arcades spread east and west of the station, lined with izakaya and diners.",
+   "src": [
+    "https://www.inshokuten.com/bukken/media/274"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-lines",
+   "text_ja": "阪急十三駅に京都線・神戸線・宝塚線が停まり、大阪梅田駅から1駅。",
+   "text_en": "Hankyu Juso Station serves the Kyoto, Kobe and Takarazuka lines, one stop from Osaka-umeda.",
+   "src": [
+    "https://tetsudo-ch.com/13012833.html",
+    "https://www.inshokuten.com/bukken/media/274"
+   ]
+  }
+ ]
+}

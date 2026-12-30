@@ -1,0 +1,733 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "日比谷線・浅草線の人形町駅と半蔵門線の水天宮前駅。浅草・上野へ約7分、銀座へ約9分、乗り換えなし。",
+  "明治座から人形町駅まで約400mの甘酒横丁。森乃園（大正3年）、柳屋（大正5年）、重盛永信堂（大正6年から人形焼）、今半の惣菜。",
+  "親子丼は1760年創業の玉ひで（2025年10月に再開）。北に安産の水天宮。"
+ ],
+ "town_en": [
+  "Ningyocho Station (Hibiya and Asakusa lines) and Suitengumae (Hanzomon Line). Asakusa and Ueno are about 7 min away, Ginza about 9, all direct.",
+  "Amazake Yokocho runs about 400 m from the Meijiza to the station: Morinoen (1914), Yanagiya (1916), Shigemori Eishindo (ningyo-yaki since 1917) and Imahan's deli.",
+  "Oyakodon at Tamahide (founded 1760, reopened October 2025). To the north, Suitengu, the shrine for safe childbirth."
+ ],
+ "sight_notes": {
+  "amazake": {
+   "tip_ja": "名前は横丁の入口で甘酒を売っていたことから。今も新川屋佐々木酒店でその場で飲める甘酒を売る。",
+   "tip_en": "Named for the amazake once sold at the entrance; Shinkawaya Sasaki sake shop still sells it to drink on the spot.",
+   "src": [
+    "https://www.veltra.com/jp/yokka/article/tokyo-amazake-yokocho/",
+    "https://www.tv-tokyo.co.jp/adomachi/smp/backnumber/20161126/128344.html"
+   ]
+  },
+  "tamahide": {
+   "tip_ja": "昼は連日長い行列。人気は「三昧親子丼」。2022年からの改修を終え2025年10月19日に再開。",
+   "tip_en": "Long lunch queues every day; the favourite is the 'zanmai oyakodon'. Reopened 19 October 2025 after renovations begun in 2022.",
+   "src": [
+    "https://aumo.jp/articles/30225",
+    "https://news.mynavi.jp/article/20251017-3559542/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "yanagiya",
+   "band": "walk",
+   "name_ja": "柳屋",
+   "name_en": "Yanagiya",
+   "kind_label_ja": "大正5年創業のたい焼き",
+   "kind_label_en": "Taiyaki since 1916",
+   "lat": 35.6865,
+   "lon": 139.783,
+   "min": 2,
+   "what_ja": "薄皮にたっぷりの餡。東京の三大たい焼きの一つと言われる。",
+   "what_en": "Thin skin and plenty of bean paste — called one of Tokyo's big three taiyaki shops.",
+   "do_ja": [
+    "焼きたてのたい焼き"
+   ],
+   "do_en": [
+    "Fresh taiyaki"
+   ],
+   "route_ja": "人形町駅から甘酒横丁を歩いて（人形町2-11-3）",
+   "route_en": "Walk along Amazake Yokocho from Ningyocho (Ningyocho 2-11-3)",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "12:30〜18:00",
+   "last_en": "12:30–18:00",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tabelog.com/matome/8029/"
+   ]
+  },
+  {
+   "id": "shigemori",
+   "band": "walk",
+   "name_ja": "重盛永信堂",
+   "name_en": "Shigemori Eishindo",
+   "kind_label_ja": "大正6年からの人形焼",
+   "kind_label_en": "Ningyo-yaki since 1917",
+   "lat": 35.684,
+   "lon": 139.785,
+   "min": 3,
+   "what_ja": "人形焼のほか壺焼き・鮎焼き。",
+   "what_en": "Ningyo-yaki, plus tsubo-yaki and ayu-yaki.",
+   "do_ja": [
+    "人形焼"
+   ],
+   "do_en": [
+    "Ningyo-yaki"
+   ],
+   "route_ja": "水天宮前駅から歩いてすぐ",
+   "route_en": "A short walk from Suitengumae",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "日曜・第2・4月曜・祝日休",
+   "last_en": "Closed Sun, 2nd & 4th Mon and holidays",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tabelog.com/tokyo/A1302/A130204/13003054/",
+    "https://kinarino.jp/cat8/16265"
+   ]
+  },
+  {
+   "id": "morinoen",
+   "band": "walk",
+   "name_ja": "森乃園",
+   "name_en": "Morinoen",
+   "kind_label_ja": "大正3年創業のほうじ茶",
+   "kind_label_en": "Hojicha since 1914",
+   "lat": 35.6867,
+   "lon": 139.7835,
+   "min": 2,
+   "what_ja": "ほうじ茶専門店。濃いほうじ茶のソフトクリーム。",
+   "what_en": "A hojicha specialist with rich hojicha soft-serve.",
+   "do_ja": [
+    "ほうじ茶ソフト"
+   ],
+   "do_en": [
+    "Hojicha soft-serve"
+   ],
+   "route_ja": "人形町駅から甘酒横丁を歩いて",
+   "route_en": "Walk along Amazake Yokocho from Ningyocho",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://aumo.jp/articles/53214",
+    "https://www.veltra.com/jp/yokka/article/tokyo-amazake-yokocho/"
+   ]
+  },
+  {
+   "id": "imahan",
+   "band": "walk",
+   "name_ja": "人形町今半 惣菜本店",
+   "name_en": "Ningyocho Imahan deli",
+   "kind_label_ja": "すき焼きコロッケ",
+   "kind_label_en": "Sukiyaki croquette",
+   "lat": 35.6868,
+   "lon": 139.7832,
+   "min": 2,
+   "what_ja": "秘伝の割下のすき焼きコロッケ。",
+   "what_en": "Sukiyaki croquettes made with the house warishita sauce.",
+   "do_ja": [
+    "すき焼きコロッケ"
+   ],
+   "do_en": [
+    "Sukiyaki croquette"
+   ],
+   "route_ja": "人形町駅から甘酒横丁を歩いて",
+   "route_en": "Walk along Amazake Yokocho from Ningyocho",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://aumo.jp/articles/21753",
+    "https://www.veltra.com/jp/yokka/article/tokyo-amazake-yokocho/"
+   ]
+  },
+  {
+   "id": "nihonbashi-n",
+   "band": "30",
+   "name_ja": "日本橋",
+   "name_en": "Nihonbashi",
+   "kind_label_ja": "日本の道の起点",
+   "kind_label_en": "Japan's road zero point",
+   "lat": 35.684,
+   "lon": 139.7745,
+   "min": 2,
+   "what_ja": "浅草線で1駅。詳しくは日本橋のページへ。",
+   "what_en": "One Asakusa Line stop — see the Nihonbashi page.",
+   "do_ja": [
+    "日本橋"
+   ],
+   "do_en": [
+    "The bridge"
+   ],
+   "route_ja": "都営浅草線で人形町駅から日本橋駅",
+   "route_en": "Toei Asakusa Line from Ningyocho to Nihonbashi",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.veltra.com/jp/yokka/article/tokyo-amazake-yokocho/"
+   ],
+   "area": "nihonbashi"
+  },
+  {
+   "id": "asakusa-n",
+   "band": "30",
+   "name_ja": "浅草",
+   "name_en": "Asakusa",
+   "kind_label_ja": "浅草寺",
+   "kind_label_en": "Sensoji",
+   "lat": 35.7148,
+   "lon": 139.7967,
+   "min": 7,
+   "what_ja": "浅草線で乗り換えなし。詳しくは浅草のページへ。",
+   "what_en": "Direct on the Asakusa Line — see the Asakusa page.",
+   "do_ja": [
+    "浅草寺"
+   ],
+   "do_en": [
+    "Sensoji"
+   ],
+   "route_ja": "都営浅草線で人形町駅から浅草駅",
+   "route_en": "Toei Asakusa Line from Ningyocho to Asakusa",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.veltra.com/jp/yokka/article/tokyo-amazake-yokocho/"
+   ],
+   "area": "asakusa"
+  },
+  {
+   "id": "ginza-n",
+   "band": "30",
+   "name_ja": "銀座",
+   "name_en": "Ginza",
+   "kind_label_ja": "百貨店と老舗",
+   "kind_label_en": "Department stores and old shops",
+   "lat": 35.6717,
+   "lon": 139.765,
+   "min": 9,
+   "what_ja": "日比谷線で乗り換えなし。詳しくは銀座のページへ。",
+   "what_en": "Direct on the Hibiya Line — see the Ginza page.",
+   "do_ja": [
+    "銀座通り"
+   ],
+   "do_en": [
+    "Ginza-dori"
+   ],
+   "route_ja": "日比谷線で人形町駅から銀座駅",
+   "route_en": "Hibiya Line from Ningyocho to Ginza",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.veltra.com/jp/yokka/article/tokyo-amazake-yokocho/"
+   ],
+   "area": "ginza"
+  },
+  {
+   "id": "ueno-n",
+   "band": "30",
+   "name_ja": "上野",
+   "name_en": "Ueno",
+   "kind_label_ja": "美術館と動物園",
+   "kind_label_en": "Museums and the zoo",
+   "lat": 35.7138,
+   "lon": 139.7773,
+   "min": 7,
+   "what_ja": "日比谷線で乗り換えなし。詳しくは上野のページへ。",
+   "what_en": "Direct on the Hibiya Line — see the Ueno page.",
+   "do_ja": [
+    "上野公園"
+   ],
+   "do_en": [
+    "Ueno Park"
+   ],
+   "route_ja": "日比谷線で人形町駅から上野駅",
+   "route_en": "Hibiya Line from Ningyocho to Ueno",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.veltra.com/jp/yokka/article/tokyo-amazake-yokocho/"
+   ],
+   "area": "ueno"
+  },
+  {
+   "id": "monnaka-n",
+   "band": "90",
+   "name_ja": "門前仲町",
+   "name_en": "Monzen-nakacho",
+   "kind_label_ja": "深川の下町",
+   "kind_label_en": "Fukagawa old town",
+   "lat": 35.6717,
+   "lon": 139.796,
+   "min": 11,
+   "what_ja": "詳しくは門前仲町のページへ。",
+   "what_en": "See the Monzen-nakacho page.",
+   "do_ja": [
+    "富岡八幡宮"
+   ],
+   "do_en": [
+    "Tomioka Hachimangu"
+   ],
+   "route_ja": "日比谷線と東西線で人形町駅から門前仲町駅",
+   "route_en": "Hibiya and Tozai lines from Ningyocho to Monzen-nakacho",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.veltra.com/jp/yokka/article/tokyo-amazake-yokocho/"
+   ],
+   "area": "monzen-nakacho"
+  }
+ ],
+ "food": [
+  {
+   "id": "oyako",
+   "name_ja": "親子丼",
+   "name_en": "Oyakodon",
+   "what_ja": "玉ひでの東京軍鶏の親子丼。1891年に5代目女将が考案したとされる。",
+   "what_en": "Tamahide's oyakodon with Tokyo shamo chicken, said to have been created by the fifth-generation proprietress in 1891.",
+   "order_ja": "三昧親子丼",
+   "order_en": "Zanmai oyakodon",
+   "where_ja": "玉ひで",
+   "where_en": "Tamahide",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://aumo.jp/articles/30225"
+   ]
+  },
+  {
+   "id": "taiyaki",
+   "name_ja": "たい焼き",
+   "name_en": "Taiyaki",
+   "what_ja": "柳屋の薄皮のたい焼き。",
+   "what_en": "Yanagiya's thin-skinned taiyaki.",
+   "order_ja": "たい焼き",
+   "order_en": "Taiyaki",
+   "where_ja": "柳屋",
+   "where_en": "Yanagiya",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tabelog.com/matome/8029/"
+   ]
+  },
+  {
+   "id": "ningyoyaki",
+   "name_ja": "人形焼",
+   "name_en": "Ningyo-yaki",
+   "what_ja": "町の名の人形焼。重盛永信堂は大正6年から。",
+   "what_en": "The cake that shares the town's name; Shigemori has made it since 1917.",
+   "order_ja": "人形焼",
+   "order_en": "Ningyo-yaki",
+   "where_ja": "重盛永信堂",
+   "where_en": "Shigemori Eishindo",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tabelog.com/tokyo/A1302/A130204/13003054/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "tama-s",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "玉ひで",
+   "name_en": "Tamahide",
+   "why_ja": "1760年創業、親子丼の発祥の店。",
+   "why_en": "Founded 1760; birthplace of oyakodon.",
+   "order_ja": "三昧親子丼（昼1,500円から）",
+   "order_en": "Zanmai oyakodon (lunch from ¥1,500)",
+   "station_ja": "人形町駅から歩いて",
+   "station_en": "On foot from Ningyocho",
+   "checked": "2026-12-30",
+   "src": [
+    "https://aumo.jp/articles/30225",
+    "https://news.mynavi.jp/article/20251017-3559542/"
+   ]
+  },
+  {
+   "id": "yanagi-s",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "柳屋",
+   "name_en": "Yanagiya",
+   "why_ja": "大正5年創業のたい焼き。",
+   "why_en": "Taiyaki since 1916.",
+   "order_ja": "たい焼き",
+   "order_en": "Taiyaki",
+   "hours_ja": "12:30〜18:00",
+   "hours_en": "12:30–18:00",
+   "station_ja": "人形町2-11-3",
+   "station_en": "Ningyocho 2-11-3",
+   "checked": "2026-12-30",
+   "src": [
+    "https://tabelog.com/matome/8029/"
+   ]
+  },
+  {
+   "id": "shige-s",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "重盛永信堂",
+   "name_en": "Shigemori Eishindo",
+   "why_ja": "大正6年から人形焼。",
+   "why_en": "Ningyo-yaki since 1917.",
+   "order_ja": "人形焼",
+   "order_en": "Ningyo-yaki",
+   "closed_ja": "日曜・第2・4月曜・祝日",
+   "closed_en": "Sun, 2nd & 4th Mon, holidays",
+   "station_ja": "水天宮前駅から歩いてすぐ",
+   "station_en": "By Suitengumae",
+   "checked": "2026-12-30",
+   "src": [
+    "https://tabelog.com/tokyo/A1302/A130204/13003054/"
+   ]
+  },
+  {
+   "id": "morinoen-s",
+   "type": "shop",
+   "cat": "cafe",
+   "name_ja": "森乃園",
+   "name_en": "Morinoen",
+   "why_ja": "大正3年創業のほうじ茶専門店。",
+   "why_en": "A hojicha specialist since 1914.",
+   "order_ja": "ほうじ茶ソフト",
+   "order_en": "Hojicha soft-serve",
+   "station_ja": "甘酒横丁",
+   "station_en": "On Amazake Yokocho",
+   "checked": "2026-12-30",
+   "src": [
+    "https://aumo.jp/articles/53214"
+   ]
+  },
+  {
+   "id": "imahan-s",
+   "type": "shop",
+   "cat": "market",
+   "name_ja": "人形町今半 惣菜本店",
+   "name_en": "Ningyocho Imahan deli",
+   "why_ja": "すき焼きの今半の惣菜店。",
+   "why_en": "The sukiyaki house's deli.",
+   "order_ja": "すき焼きコロッケ",
+   "order_en": "Sukiyaki croquette",
+   "station_ja": "甘酒横丁",
+   "station_en": "On Amazake Yokocho",
+   "checked": "2026-12-30",
+   "src": [
+    "https://aumo.jp/articles/21753"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "tama-reopen",
+   "months": [
+    10
+   ],
+   "name_ja": "玉ひでの再開",
+   "name_en": "Tamahide reopening",
+   "when_ja": "2025年10月19日",
+   "when_en": "19 October 2025",
+   "what_ja": "2022年からの改修を終えて再開。",
+   "what_en": "Reopened after renovations begun in 2022.",
+   "src": [
+    "https://news.mynavi.jp/article/20251017-3559542/"
+   ]
+  },
+  {
+   "id": "shige-close",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "name_ja": "重盛永信堂の休み",
+   "name_en": "Shigemori closing days",
+   "when_ja": "日曜・第2・4月曜・祝日",
+   "when_en": "Sundays, 2nd & 4th Mondays, holidays",
+   "what_ja": "週末は土曜に。",
+   "what_en": "On weekends, go Saturday.",
+   "src": [
+    "https://tabelog.com/tokyo/A1302/A130204/13003054/"
+   ]
+  },
+  {
+   "id": "bettara",
+   "months": [
+    10
+   ],
+   "name_ja": "べったら市（宝田恵比寿神社）",
+   "name_en": "Bettara-ichi (Takarada Ebisu Shrine)",
+   "when_ja": "毎年10月19日・20日",
+   "when_en": "19–20 October every year",
+   "what_ja": "江戸時代からの市。露店が堀留町・小伝馬町まで並び、約10万人。人形町から歩ける。",
+   "what_en": "A market dating from the Edo period; stalls spread to Horidomecho and Kodenmacho and draw about 100,000 people. Walkable from Ningyocho.",
+   "src": [
+    "https://www.gotokyo.org/it/spot/ev137/index.html",
+    "https://www.walkerplus.com/article/1291235/"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "yanagi-time",
+   "text_ja": "柳屋は12:30開店。朝の散歩では買えません。",
+   "text_en": "Yanagiya opens at 12:30 — you can't get taiyaki on a morning walk.",
+   "src": [
+    "https://tabelog.com/matome/8029/"
+   ]
+  },
+  {
+   "id": "tama-queue",
+   "text_ja": "「玉ひで」の昼は連日長蛇の列。開店前から並ぶつもりで。",
+   "text_en": "Tamahide's lunch queue is long every day — plan to line up before opening.",
+   "src": [
+    "https://aumo.jp/articles/30225"
+   ]
+  },
+  {
+   "id": "shige-sun",
+   "text_ja": "重盛永信堂は日曜と第2・4月曜、祝日休み。",
+   "text_en": "Shigemori Eishindo closes Sundays, the 2nd and 4th Mondays, and holidays.",
+   "src": [
+    "https://tabelog.com/tokyo/A1302/A130204/13003054/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "甘酒横丁の昼",
+   "title_en": "Amazake Yokocho at midday",
+   "steps": [
+    {
+     "t": "11:00",
+     "x_ja": "玉ひでの行列に並び親子丼",
+     "x_en": "Queue for oyakodon at Tamahide"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "柳屋のたい焼き（12:30開店）",
+     "x_en": "Taiyaki at Yanagiya (opens 12:30)"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "今半のすき焼きコロッケと森乃園のほうじ茶ソフト",
+     "x_en": "Imahan's sukiyaki croquette and Morinoen's hojicha soft-serve"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "水天宮に参り、重盛永信堂で人形焼",
+     "x_en": "Suitengu, then ningyo-yaki from Shigemori"
+    }
+   ],
+   "src": [
+    "https://aumo.jp/articles/30225",
+    "https://tabelog.com/matome/8029/",
+    "https://aumo.jp/articles/21753",
+    "https://aumo.jp/articles/53214",
+    "https://tabelog.com/tokyo/A1302/A130204/13003054/"
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "子ども連れの人形町",
+   "title_en": "Ningyocho with kids",
+   "steps": [
+    {
+     "t": "12:30",
+     "x_ja": "柳屋のたい焼き",
+     "x_en": "Taiyaki at Yanagiya"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "森乃園のほうじ茶ソフト",
+     "x_en": "Hojicha soft-serve at Morinoen"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "浅草線で浅草へ約7分",
+     "x_en": "Asakusa Line to Asakusa, about 7 min"
+    }
+   ],
+   "src": [
+    "https://tabelog.com/matome/8029/",
+    "https://aumo.jp/articles/53214",
+    "https://www.veltra.com/jp/yokka/article/tokyo-amazake-yokocho/"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日の人形町",
+   "title_en": "Ningyocho in the rain",
+   "steps": [
+    {
+     "t": "11:30",
+     "x_ja": "玉ひでで親子丼",
+     "x_en": "Oyakodon at Tamahide"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "甘酒横丁で土産（人形焼・すき焼きコロッケ）",
+     "x_en": "Souvenirs on Amazake Yokocho"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "日比谷線で銀座へ",
+     "x_en": "Hibiya Line to Ginza"
+    }
+   ],
+   "src": [
+    "https://aumo.jp/articles/30225",
+    "https://tabelog.com/tokyo/A1302/A130204/13003054/",
+    "https://aumo.jp/articles/21753"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "amazake-v",
+   "name_ja": "甘酒横丁の通り",
+   "name_en": "Amazake Yokocho",
+   "text_ja": "明治座へ続く約400mの老舗の並び。",
+   "text_en": "About 400 m of old shops leading to the Meijiza.",
+   "best_ja": "平日の13時ごろ",
+   "best_en": "Weekdays around 13:00",
+   "src": [
+    "https://www.tv-tokyo.co.jp/adomachi/smp/backnumber/20161126/128344.html"
+   ]
+  },
+  {
+   "id": "yanagi-v",
+   "name_ja": "柳屋の焼き台",
+   "name_en": "Yanagiya's griddle",
+   "text_ja": "一丁焼きのたい焼きが焼き上がる店先。",
+   "text_en": "Taiyaki coming off the irons at the shopfront.",
+   "best_ja": "12:30の開店直後",
+   "best_en": "Right at 12:30 opening",
+   "src": [
+    "https://tabelog.com/matome/8029/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-street",
+   "text_ja": "「甘酒横丁」は平らな通り。人形町駅から明治座まで約400m。",
+   "text_en": "Amazake Yokocho is flat — about 400 m from Ningyocho Station to the Meijiza.",
+   "src": [
+    "https://www.tv-tokyo.co.jp/adomachi/smp/backnumber/20161126/128344.html"
+   ]
+  },
+  {
+   "id": "acc-tama",
+   "text_ja": "「玉ひで」の行列は屋外。夏冬は暑さ・寒さへの備えが必要です。",
+   "text_en": "Tamahide's queue is outdoors — prepare for heat or cold.",
+   "src": [
+    "https://aumo.jp/articles/30225"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "amazake-st",
+   "name_ja": "甘酒横丁",
+   "name_en": "Amazake Yokocho",
+   "text_ja": "明治座から人形町駅まで約400m。",
+   "text_en": "About 400 m from the Meijiza to Ningyocho Station.",
+   "src": [
+    "https://www.tv-tokyo.co.jp/adomachi/smp/backnumber/20161126/128344.html",
+    "https://www.veltra.com/jp/yokka/article/tokyo-amazake-yokocho/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-shige",
+   "text_ja": "重盛永信堂の人形焼を土産に（日曜休）。",
+   "text_en": "Ningyo-yaki from Shigemori (closed Sundays).",
+   "src": [
+    "https://tabelog.com/tokyo/A1302/A130204/13003054/"
+   ]
+  },
+  {
+   "id": "mh-amazake",
+   "text_ja": "新川屋佐々木酒店で甘酒を一杯。",
+   "text_en": "A cup of amazake at Shinkawaya Sasaki.",
+   "src": [
+    "https://www.veltra.com/jp/yokka/article/tokyo-amazake-yokocho/"
+   ]
+  },
+  {
+   "id": "mh-asakusa",
+   "text_ja": "浅草線で浅草へ約7分。",
+   "text_en": "Asakusa Line to Asakusa, about 7 min.",
+   "src": [
+    "https://www.veltra.com/jp/yokka/article/tokyo-amazake-yokocho/"
+   ]
+  }
+ ]
+}

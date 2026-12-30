@@ -1,0 +1,101 @@
+{
+ "short_ja": "秋祭り・長崎くんち・時代祭・北と山の紅葉",
+ "short_en": "Autumn festivals, Nagasaki Kunchi, Jidai Matsuri, northern foliage",
+ "lead_ja": "10月は秋祭りの月で、長崎くんち（7〜9日）、高山祭の秋の八幡祭、灘のけんか祭り（14・15日）、京都の時代祭（22日）が続きます。紅葉は北海道・東北・日光・立山などの山から始まり、月末に平地へ下りてきます。台風の影響が残る時期でもあります。",
+ "lead_en": "October is festival month: Nagasaki Kunchi (7–9), Takayama's autumn Hachiman Festival, the Nada Fighting Festival (14–15) and Kyoto's Jidai Matsuri (22nd). Autumn colour starts in the mountains of Hokkaido, Tohoku, Nikko and Tateyama and reaches the lowlands at the end of the month. Typhoons can still strike.",
+ "wear_ja": "平地は過ごしやすい気温の日が多く、山・北日本は朝晩が冷えます。紅葉の山へは冬に近い上着を。",
+ "wear_en": "Lowlands are mostly comfortable; the mountains and the north are cold morning and evening. Take a near-winter jacket to the foliage areas.",
+ "book_ja": "スポーツの日の3連休（2027年は10月9〜11日）と日光・奥入瀬など紅葉の名所の週末は宿が早く埋まります。",
+ "book_en": "The Sports Day long weekend (9–11 October 2027) and foliage weekends in places like Nikko and Oirase fill early.",
+ "items": [
+  {
+   "id": "kunchi",
+   "cat": "festival",
+   "region": "kyushu",
+   "ref": "nagasaki/calendar/kunchi",
+   "kind": "rule",
+   "pick": true
+  },
+  {
+   "id": "hachiman",
+   "cat": "festival",
+   "region": "chubu",
+   "ref": "takayama/calendar/hachiman",
+   "kind": "rule",
+   "pick": true
+  },
+  {
+   "id": "nada",
+   "cat": "festival",
+   "region": "kansai",
+   "ref": "himeji/calendar/nada",
+   "kind": "rule"
+  },
+  {
+   "id": "jidai",
+   "cat": "festival",
+   "region": "kansai",
+   "ref": "higashiyama/calendar/jidai",
+   "kind": "rule",
+   "pick": true
+  },
+  {
+   "id": "bettara",
+   "cat": "food",
+   "region": "kanto",
+   "ref": "nihonbashi/calendar/bettara-c",
+   "kind": "rule"
+  },
+  {
+   "id": "sakoshi",
+   "cat": "festival",
+   "region": "kansai",
+   "ref": "himeji/calendar/sakoshi-fune",
+   "kind": "rule"
+  },
+  {
+   "id": "jimbocho",
+   "cat": "event",
+   "region": "kanto",
+   "ref": "jimbocho/calendar/furuhon"
+  },
+  {
+   "id": "nikko-koyo",
+   "cat": "nature",
+   "region": "kanto",
+   "ref": "nikko/calendar/koyo",
+   "feature": "autumn-leaves",
+   "pick": true
+  },
+  {
+   "id": "oirase",
+   "cat": "nature",
+   "region": "tohoku",
+   "ref": "aomori/calendar/oirase-cal"
+  },
+  {
+   "id": "sports",
+   "cat": "caution",
+   "region": "all",
+   "name_ja": "スポーツの日の3連休",
+   "name_en": "Sports Day long weekend",
+   "when_ja": "2027年は10月9日（土）〜11日（月・スポーツの日）",
+   "when_en": "Sat 9 – Mon 11 October 2027",
+   "kind": "announced",
+   "start": "2027-10-09",
+   "end": "2027-10-11",
+   "what_ja": "山の紅葉の始まりと重なり、日光のいろは坂など紅葉の名所へ向かう道路が渋滞します。",
+   "what_en": "Coincides with the start of mountain foliage; roads to spots like Nikko's Irohazaka jam.",
+   "src": [
+    "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
+   ]
+  },
+  {
+   "id": "ukai-end",
+   "cat": "event",
+   "region": "chubu",
+   "ref": "gifu/calendar/ukai"
+  }
+ ],
+ "checked": "2026-12-30"
+}

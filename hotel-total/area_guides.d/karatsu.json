@@ -1,0 +1,146 @@
+{
+ "tagline_ja": "玄界灘に面した城下町。11月の唐津くんちの曳山14台、呼子の朝市とイカの活き造り、虹の松原の松林",
+ "tagline_en": "A castle town on the Genkai Sea: fourteen giant floats at Karatsu Kunchi in November, Yobuko's morning market and live squid sashimi, and the pines of Niji-no-Matsubara",
+ "intro_ja": "唐津は佐賀県の北、玄界灘に面した城下町です。海に突き出た唐津城、11月の唐津くんちで町を巡る14台の曳山、松林・虹の松原。北へバスで行くと、朝市とイカの活き造りの港町・呼子、秀吉の名護屋城跡。博多から地下鉄直通のJR筑肥線で約1時間半です。",
+ "intro_en": "Karatsu is a castle town in northern Saga on the Genkai Sea: a castle jutting into the water, fourteen floats that roll through town at Karatsu Kunchi in November, and the pine belt of Niji-no-Matsubara. North by bus are Yobuko, a fishing port of morning markets and live squid sashimi, and the ruins of Hideyoshi's Nagoya Castle. About 1½ hours from Hakata on the JR Chikuhi Line, which runs through from the subway.",
+ "known_for": [
+  "castle",
+  "festival",
+  "seafood",
+  "heritage"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "slow",
+  "night": "quiet",
+  "best_time_ja": "唐津くんちの11月2〜4日、鏡山の桜の3月下旬〜4月上旬",
+  "best_time_en": "Karatsu Kunchi on 2–4 November; cherry blossom on Mt Kagami in late March–early April"
+ },
+ "stay_if_ja": [
+  "唐津くんちの宵曳山（夜）を見たい",
+  "朝7:30の呼子朝市に行きたい"
+ ],
+ "stay_if_en": [
+  "Seeing the night float parade at Kunchi",
+  "Being at Yobuko's 7:30 morning market"
+ ],
+ "skip_if_ja": [
+  "唐津くんちの時期に直前で宿を探す：町の宿はすぐ埋まります"
+ ],
+ "skip_if_en": [
+  "Booking last-minute during Kunchi — rooms in town go fast"
+ ],
+ "highlights": [
+  {
+   "id": "castle",
+   "name_ja": "唐津城",
+   "name_en": "Karatsu Castle",
+   "type": "culture",
+   "desc_ja": "松浦川の河口、海に突き出た満島山の上の城。天守閣は1966年完成（2026年で60周年）。5階の展望台から玄界灘と虹の松原を見渡します。",
+   "desc_en": "A castle on Mitsushima hill jutting into the sea at the mouth of the Matsuura River. The keep was completed in 1966 (60 years in 2026); the 5th-floor lookout surveys the Genkai Sea and Niji-no-Matsubara.",
+   "mins": 60,
+   "cost_ja": "天守閣 一般500円・小中学生250円（エレベーター片道100円）",
+   "cost_en": "Keep ¥500 adults, ¥250 children (lift ¥100 one way)",
+   "fee": 500,
+   "when_ja": "9:00〜17:00（入館16:40まで）、12月29〜31日休み",
+   "when_en": "9:00–17:00 (last entry 16:40); closed 29–31 December",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Karatsu Castle",
+   "wikipedia_en": "Karatsu Castle",
+   "lat": 33.4535,
+   "lon": 129.9785
+  },
+  {
+   "id": "niji",
+   "name_ja": "虹の松原",
+   "name_en": "Niji-no-Matsubara",
+   "type": "nature",
+   "desc_ja": "唐津湾に沿って続く松林。JR虹ノ松原駅の近くで、林の中にバーガーの店があります。",
+   "desc_en": "A pine forest along Karatsu Bay near JR Nijinomatsubara Station, with a burger shop among the trees.",
+   "mins": 45,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "いつでも",
+   "when_en": "Any time",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Niji no Matsubara",
+   "wikipedia_en": "Niji no Matsubara",
+   "lat": 33.441,
+   "lon": 130.0163
+  },
+  {
+   "id": "yobuko",
+   "name_ja": "呼子朝市",
+   "name_en": "Yobuko Morning Market",
+   "type": "food",
+   "desc_ja": "港沿いの通りに干物や野菜の露店が並ぶ朝市（日本三大朝市とされる）。元日を除く毎日7:30〜12:00。",
+   "desc_en": "Stalls of dried fish and vegetables along a harbour street — billed as one of Japan's three great morning markets. Daily except 1 January, 7:30–12:00.",
+   "mins": 60,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "7:30〜12:00（元日休み）",
+   "when_en": "7:30–12:00 (closed 1 January)",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Yobuko morning market",
+   "wikipedia_en": "Yobuko, Saga",
+   "lat": 33.5372,
+   "lon": 129.8939
+  }
+ ],
+ "half_day": [
+  0,
+  1
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   3500
+  ],
+  "dinner": [
+   2500,
+   6000
+  ],
+  "drink": [
+   500,
+   800
+  ],
+  "cafe": [
+   500,
+   900
+  ]
+ },
+ "local_take_ja": "11月2〜4日の唐津くんちの期間は宿が早く埋まり、それ以外の時期の城下町は落ち着いています。イカは呼子の活き造りの店で、ゲソを天ぷらなどに仕立てる「後造り」があります。うなぎは中町の竹屋（1923年築の店舗）。",
+ "local_take_en": "Rooms fill early for Karatsu Kunchi on 2–4 November; outside it the castle town is quiet. Yobuko's live-squid restaurants offer 'atozukuri', cooking the tentacles as tempura after the sashimi. For eel, Takeya on Naka-machi occupies a 1923 building.",
+ "good_to_know_ja": [
+  "唐津〜博多はJR筑肥線と地下鉄空港線の直通で約1時間半",
+  "呼子へは唐津大手口バスセンターから昭和バスで約30〜40分"
+ ],
+ "good_to_know_en": [
+  "Karatsu–Hakata about 1½ hours on the JR Chikuhi Line through-running onto the subway",
+  "Yobuko is about 30–40 min by Showa Bus from Karatsu Otemachi bus centre"
+ ],
+ "sources": [
+  "https://www.airtrip.jp/travel-column/21934",
+  "https://odekake7.net/karatsu-15539/",
+  "https://rurubu.jp/andmore/spot/20000337",
+  "https://kumanichi.com/articles/2053724",
+  "https://rurubu.jp/andmore/spot/80038801",
+  "https://www.mapple.net/article/100046/",
+  "https://rurubu.jp/andmore/spot/80038809",
+  "https://www.mapple.net/original/495978/",
+  "https://aumo.jp/articles/32968"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

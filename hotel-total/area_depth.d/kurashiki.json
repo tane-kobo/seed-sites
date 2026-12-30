@@ -1,0 +1,636 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "江戸時代の天領の商人町。倉敷駅から南へ徒歩15分ほどの美観地区に、倉敷川沿いの白壁の蔵と町家が並びます。",
+  "大原美術館（月曜休み）、明治の紡績工場を改修した倉敷アイビースクエア、1971年創業の倉敷珈琲館。昼は団体客で混み、朝夕と夜は静かです。",
+  "名物は1877年に生まれた橘香堂の「むらすゞめ」、甘辛いタレのぶっかけうどん、瀬戸内の小魚ままかり。南の児島は国産ジーンズ発祥の地です。"
+ ],
+ "town_en": [
+  "An Edo-period shogunate merchant town; 15 minutes' walk south of the station, the Bikan district lines the Kurashiki River with white storehouses and townhouses.",
+  "The Ohara Museum (closed Mondays), Ivy Square in a converted Meiji spinning mill, and Kurashiki Coffee-kan, roasting since 1971. Midday brings tour groups; mornings, evenings and nights are quiet.",
+  "Local tastes: Kikkodo's 'Murasuzume' (born 1877), bukkake udon in a sweet-savoury sauce, and mamakari, a small Inland Sea fish. Kojima to the south is the birthplace of Japanese jeans."
+ ],
+ "sight_notes": {
+  "bikan": {
+   "tip_ja": "川舟は今橋と高砂橋の間から出る約20分の舟で、1日14便・各6人。30日前からWEB予約できます。",
+   "tip_en": "Boats leave between Imabashi and Takasagobashi for a 20-minute ride; 14 a day, 6 seats each, bookable online 30 days ahead.",
+   "miss_ja": "川舟は第2月曜と、12〜2月の平日は休み。",
+   "miss_en": "No boats on the 2nd Monday, or on weekdays December–February.",
+   "src": [
+    "https://www.okayama-kanko.jp/spot/detail_10397.html",
+    "https://www.mapple.net/article/10019/"
+   ]
+  },
+  "ohara": {
+   "tip_ja": "12〜2月は15時閉館（入館14:30まで）。分館は休館中の時期があります。",
+   "tip_en": "December–February it closes at 15:00 (last entry 14:30); the annex has been closed at times.",
+   "src": [
+    "https://www.museum.or.jp/museum/6129",
+    "https://www.walkerplus.com/spot/ar0833s48267/price.html"
+   ]
+  },
+  "ivy": {
+   "tip_ja": "敷地内に倉紡記念館と陶芸工房があります。",
+   "tip_en": "The grounds include the Kurabo memorial hall and a pottery studio.",
+   "src": [
+    "https://www.okayama-kanko.jp/business/restaurant/10438"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "oharahontei",
+   "band": "walk",
+   "name_ja": "語らい座 大原本邸",
+   "name_en": "Ohara Family Residence (Kataraiza)",
+   "short_ja": "大原本邸",
+   "short_en": "Ohara residence",
+   "kind_label_ja": "大原家の屋敷",
+   "kind_label_en": "Ohara family home",
+   "lat": 34.5958,
+   "lon": 133.7712,
+   "min": 15,
+   "what_ja": "大原美術館の向かいの、倉敷を代表する商家・大原家の屋敷。",
+   "what_en": "The home of the Ohara merchant family, opposite the museum.",
+   "do_ja": [
+    "屋敷と庭",
+    "大原家の歴史の展示"
+   ],
+   "do_en": [
+    "House and garden",
+    "Exhibits on the family"
+   ],
+   "route_ja": "JR倉敷駅から徒歩15分",
+   "route_en": "15 min walk from JR Kurashiki Station",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "開館時間は公式で確かめます",
+   "last_en": "Check opening hours officially",
+   "cost_ja": "入館料（公式で確認）",
+   "cost_en": "Admission (check official)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 500,
+   "src": [
+    "https://www.okayama-kanko.jp/spot/detail_10249.html",
+    "https://rurubu.jp/andmore/article/16729"
+   ]
+  },
+  {
+   "id": "okayama",
+   "band": "30",
+   "area": "okayama",
+   "name_ja": "岡山（後楽園・岡山城）",
+   "name_en": "Okayama (Korakuen, castle)",
+   "short_ja": "岡山",
+   "short_en": "Okayama",
+   "kind_label_ja": "大名庭園と黒い城",
+   "kind_label_en": "Lord's garden and black castle",
+   "lat": 34.6666,
+   "lon": 133.9351,
+   "min": 18,
+   "what_ja": "日本三名園の後楽園と、黒い岡山城。",
+   "what_en": "Korakuen, one of Japan's three great gardens, and the black Okayama Castle.",
+   "do_ja": [
+    "後楽園",
+    "岡山城"
+   ],
+   "do_en": [
+    "Korakuen",
+    "Okayama Castle"
+   ],
+   "route_ja": "JR山陽線で岡山駅（乗り換えなし）",
+   "route_en": "JR Sanyo Line to Okayama (no change)",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "夜まで本数があります",
+   "last_en": "Trains run into the night",
+   "cost_ja": "JR運賃",
+   "cost_en": "JR fare",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 700,
+   "src": [
+    "https://www.okayama-kanko.jp/feature/kurashiki-bikan-historical-quarter"
+   ]
+  },
+  {
+   "id": "kojima",
+   "band": "90",
+   "name_ja": "児島ジーンズストリート",
+   "name_en": "Kojima Jeans Street",
+   "short_ja": "児島ジーンズストリート",
+   "short_en": "Kojima Jeans Street",
+   "kind_label_ja": "国産ジーンズの町",
+   "kind_label_en": "Japan's jeans town",
+   "lat": 34.4752,
+   "lon": 133.8086,
+   "min": 45,
+   "what_ja": "国産ジーンズ発祥の児島の商店街に、ジーンズの工房と店が集まります。",
+   "what_en": "Kojima, birthplace of Japanese jeans, with denim makers and shops along its old shopping street.",
+   "do_ja": [
+    "工房のジーンズを見る",
+    "デニム一色の「児島ジーンズバス」"
+   ],
+   "do_en": [
+    "Browse workshop-made jeans",
+    "Ride the all-denim 'Kojima Jeans Bus'"
+   ],
+   "route_ja": "JRで児島駅 → 徒歩約15分、または下電バスで「児島文化センター前」など",
+   "route_en": "JR to Kojima → 15 min walk, or a Shimoden bus to e.g. 'Kojima Bunka Center-mae'",
+   "freq_ja": "児島ジーンズバスは金〜日曜・祝日",
+   "freq_en": "Jeans Bus runs Fri–Sun and holidays",
+   "last_ja": "平日は路線バスかタクシー",
+   "last_en": "On weekdays use regular buses or a taxi",
+   "cost_ja": "ジーンズバス1日乗車券620円",
+   "cost_en": "Jeans Bus day pass ¥620",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 1500,
+   "src": [
+    "https://www.okayama-kanko.jp/spot/10327",
+    "https://www.bushikaku.net/article/90731/",
+    "https://rurubu.jp/andmore/spot/80097094"
+   ]
+  },
+  {
+   "id": "washuzan",
+   "band": "90",
+   "name_ja": "鷲羽山",
+   "name_en": "Washuzan",
+   "short_ja": "鷲羽山",
+   "short_en": "Washuzan",
+   "kind_label_ja": "瀬戸大橋の展望",
+   "kind_label_en": "Seto Ohashi lookout",
+   "lat": 34.4384,
+   "lon": 133.8136,
+   "min": 60,
+   "what_ja": "児島の先の山から、瀬戸大橋と多島海を見下ろします。",
+   "what_en": "A hill beyond Kojima looking down on the Seto Ohashi bridges and the island-studded sea.",
+   "do_ja": [
+    "夕日の瀬戸大橋"
+   ],
+   "do_en": [
+    "Sunset over the Seto Ohashi"
+   ],
+   "route_ja": "児島駅から「鷲羽山夕景鑑賞バス」（金・土・祝前日運行）",
+   "route_en": "The 'Washuzan sunset bus' from Kojima Station (Fri, Sat and holiday eves)",
+   "freq_ja": "夕景バスは金・土・祝前日",
+   "freq_en": "Sunset bus Fri, Sat, holiday eves",
+   "last_ja": "ほかの日はタクシー",
+   "last_en": "Taxi on other days",
+   "cost_ja": "夕景バス540円",
+   "cost_en": "Sunset bus ¥540",
+   "season_ja": "夕方",
+   "season_en": "Evenings",
+   "yen": 1500,
+   "src": [
+    "https://www.okayama-kanko.jp/spot/10327"
+   ]
+  },
+  {
+   "id": "tenryo",
+   "band": "walk",
+   "name_ja": "倉敷中央通り（天領夏祭りの会場）",
+   "name_en": "Kurashiki Chuo-dori",
+   "short_ja": "倉敷中央通り",
+   "short_en": "Chuo-dori",
+   "kind_label_ja": "駅と美観地区を結ぶ通り",
+   "kind_label_en": "Station-to-Bikan avenue",
+   "lat": 34.5985,
+   "lon": 133.7705,
+   "min": 10,
+   "what_ja": "倉敷駅前から倉敷市立美術館まで続く大通り。7月下旬の天領夏祭りのメイン会場です。",
+   "what_en": "The avenue from the station to the City Art Museum, main stage of the late-July Tenryo summer festival.",
+   "do_ja": [
+    "夏祭りの夜",
+    "駅から美観地区へ歩く"
+   ],
+   "do_en": [
+    "Festival night",
+    "Walk from the station to Bikan"
+   ],
+   "route_ja": "倉敷駅前から",
+   "route_en": "From the station",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "夏祭りの日は交通規制、駐車場なし",
+   "last_en": "Roads close on festival day; no parking",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "7月下旬",
+   "season_en": "Late July",
+   "yen": 0,
+   "src": [
+    "https://www.okayama-kanko.jp/event/12563"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "bukkake",
+   "name_ja": "ぶっかけうどん",
+   "name_en": "Bukkake udon",
+   "what_ja": "茹でた麺にネギ・天かす・海苔・うずらの卵をのせ、甘辛いタレをかける倉敷の名物。",
+   "what_en": "Kurashiki's udon topped with spring onion, tempura bits, nori and a quail egg, doused in sweet-savoury sauce.",
+   "order_ja": "ぶっかけうどん",
+   "order_en": "Bukkake udon",
+   "where_ja": "ふるいち 仲店（倉敷駅から徒歩圏）",
+   "where_en": "Furuichi Nakamise (walkable from the station)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.okayama-kanko.jp/gourmet/detail_10260.html"
+   ]
+  },
+  {
+   "id": "murasuzume",
+   "name_ja": "むらすゞめ",
+   "name_en": "Murasuzume",
+   "what_ja": "薄く焼いた生地で粒あんを包む、1877年に倉敷で生まれた菓子。",
+   "what_en": "A thin crêpe folded around red-bean paste, created in Kurashiki in 1877.",
+   "order_ja": "むらすゞめ（手焼き体験もできます）",
+   "order_en": "Murasuzume (you can also bake your own)",
+   "where_ja": "橘香堂 美観地区店",
+   "where_en": "Kikkodo, Bikan shop",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80033809",
+    "https://www.okayama-kanko.jp/okatabi/1457/page"
+   ]
+  },
+  {
+   "id": "coffee",
+   "name_ja": "倉敷珈琲館のコーヒー",
+   "name_en": "Kurashiki Coffee-kan",
+   "what_ja": "1971年創業の自家焙煎の店。内装は倉敷の建築家・浦辺鎮太郎の設計で、創業時からほぼ変わりません。",
+   "what_en": "A house-roasting café since 1971, its interior by Kurashiki architect Urabe Shizutaro, largely unchanged.",
+   "order_ja": "ネルドリップのコーヒー",
+   "order_en": "Flannel-drip coffee",
+   "where_ja": "美観地区の川沿い",
+   "where_en": "On the river in Bikan",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://co-trip.jp/article/684926"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "kikkodo",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "橘香堂 美観地区店",
+   "name_en": "Kikkodo, Bikan",
+   "why_ja": "1877年創業、むらすゞめの元祖の店。美観地区の入口にあり、喫茶と手焼き体験もあります。",
+   "why_en": "Founded 1877, the originator of Murasuzume, at the entrance to Bikan, with a tearoom and bake-your-own sessions.",
+   "order_ja": "むらすゞめ",
+   "order_en": "Murasuzume",
+   "hours_ja": "9:30〜18:00（手焼き体験10:00〜16:00）",
+   "hours_en": "9:30–18:00 (baking 10:00–16:00)",
+   "closed_ja": "元日",
+   "closed_en": "1 January",
+   "station_ja": "美観地区入口（倉敷駅から徒歩約10分）",
+   "station_en": "Bikan entrance (about 10 min from the station)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80033809",
+    "https://www.okayama-kanko.jp/okatabi/1457/page"
+   ]
+  },
+  {
+   "id": "coffeekan",
+   "type": "shop",
+   "cat": "cafe",
+   "name_ja": "倉敷珈琲館",
+   "name_en": "Kurashiki Coffee-kan",
+   "why_ja": "1971年創業の自家焙煎コーヒー専門店。3代目の焙煎士。",
+   "why_en": "Specialist house-roaster since 1971, now on its third roaster.",
+   "order_ja": "コーヒー",
+   "order_en": "Coffee",
+   "station_ja": "美観地区の倉敷川沿い",
+   "station_en": "On the Kurashiki River in Bikan",
+   "checked": "2026-12-30",
+   "src": [
+    "https://co-trip.jp/article/684926"
+   ]
+  },
+  {
+   "id": "furuichi",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "ふるいち 仲店",
+   "name_en": "Furuichi Nakamise",
+   "why_ja": "倉敷名物ぶっかけうどんの店。",
+   "why_en": "The shop behind Kurashiki's bukkake udon.",
+   "order_ja": "ぶっかけうどん",
+   "order_en": "Bukkake udon",
+   "station_ja": "倉敷駅から徒歩圏",
+   "station_en": "Walkable from Kurashiki Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.okayama-kanko.jp/gourmet/detail_10260.html",
+    "https://retty.me/restaurant/100000008283/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "shunsho",
+   "months": [
+    3
+   ],
+   "name_ja": "倉敷春宵あかり",
+   "name_en": "Kurashiki Shunsho Akari",
+   "when_ja": "3月（2026年は3月7〜29日、18:00〜21:00）",
+   "when_en": "March (7–29 March 2026, 18:00–21:00)",
+   "what_ja": "和傘・影絵・インディゴのあかりで美観地区を照らします。夕方以降は春宵川船も。",
+   "what_en": "Paper umbrellas, shadow pictures and indigo lights illuminate Bikan; evening boats run too.",
+   "src": [
+    "https://www.okayama-kanko.jp/event/detail_12875.html",
+    "https://www.okayama-kanko.jp/okatabi/detail_1730.html"
+   ]
+  },
+  {
+   "id": "tenryo",
+   "months": [
+    7
+   ],
+   "name_ja": "倉敷天領夏祭り",
+   "name_en": "Kurashiki Tenryo Summer Festival",
+   "when_ja": "7月下旬の土曜（2026年は7月25日）",
+   "when_en": "A Saturday in late July (25 July 2026)",
+   "what_ja": "倉敷中央通りがメイン会場。約12万6,000人が訪れます。無料。",
+   "what_en": "Centred on Chuo-dori, drawing about 126,000 people; free.",
+   "src": [
+    "https://www.okayama-kanko.jp/event/12563",
+    "https://rurubu.jp/andmore/spot/20002666"
+   ]
+  },
+  {
+   "id": "ohara-summer",
+   "months": [
+    7,
+    8
+   ],
+   "name_ja": "大原美術館の夏の無休期間",
+   "name_en": "Ohara Museum open daily",
+   "when_ja": "7月下旬〜8月",
+   "when_en": "Late July–August",
+   "what_ja": "通常月曜休みの美術館が毎日開きます。",
+   "what_en": "The usually Monday-closed museum opens every day.",
+   "src": [
+    "https://www.museum.or.jp/museum/6129"
+   ]
+  },
+  {
+   "id": "winter",
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "name_ja": "冬の短縮",
+   "name_en": "Winter short hours",
+   "when_ja": "12〜2月",
+   "when_en": "December–February",
+   "what_ja": "大原美術館は15時閉館、川舟は平日運休。",
+   "what_en": "Ohara Museum closes at 15:00; boats don't run on weekdays.",
+   "src": [
+    "https://www.museum.or.jp/museum/6129",
+    "https://www.okayama-kanko.jp/spot/detail_10397.html"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "monday",
+   "text_ja": "大原美術館は月曜休み（祝日は開館）。川舟は第2月曜が休み。月曜に来ると両方とも外れることがあります。",
+   "text_en": "The Ohara Museum closes Mondays (open on holidays) and the boats skip the 2nd Monday — a Monday visit can miss both.",
+   "src": [
+    "https://www.museum.or.jp/museum/6129",
+    "https://www.okayama-kanko.jp/spot/detail_10397.html"
+   ]
+  },
+  {
+   "id": "boat-seats",
+   "text_ja": "川舟は1便6人・1日14便だけ。当日は売り切れやすいので30日前からのWEB予約を使います。",
+   "text_en": "Only 14 boats a day with 6 seats each; they sell out, so book online up to 30 days ahead.",
+   "src": [
+    "https://www.okayama-kanko.jp/spot/detail_10397.html"
+   ]
+  },
+  {
+   "id": "festival-parking",
+   "text_ja": "天領夏祭りの日は会場周辺に来場者用の駐車場がなく、交通規制もあります。",
+   "text_en": "On Tenryo festival day there is no visitor parking near the venue and roads close.",
+   "src": [
+    "https://www.okayama-kanko.jp/event/12563"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "朝の美観地区",
+   "title_en": "Bikan in the morning",
+   "steps": [
+    {
+     "t": "8:30",
+     "x_ja": "人の少ない倉敷川沿いを歩く",
+     "x_en": "Walk the quiet riverside"
+    },
+    {
+     "t": "9:00",
+     "x_ja": "大原美術館",
+     "x_en": "Ohara Museum of Art"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "川舟流し（予約した便）",
+     "x_en": "River boat (your booked slot)"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "橘香堂でむらすゞめ",
+     "x_en": "Murasuzume at Kikkodo"
+    }
+   ],
+   "src": [
+    "https://www.museum.or.jp/museum/6129",
+    "https://www.okayama-kanko.jp/spot/detail_10397.html",
+    "https://rurubu.jp/andmore/spot/80033809"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "美観地区と児島",
+   "title_en": "Bikan and Kojima",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "大原美術館",
+     "x_en": "Ohara Museum"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "倉敷アイビースクエア",
+     "x_en": "Ivy Square"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "ふるいちでぶっかけうどん",
+     "x_en": "Bukkake udon at Furuichi"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "JRで児島、ジーンズストリート",
+     "x_en": "JR to Kojima; Jeans Street"
+    },
+    {
+     "t": "17:30",
+     "x_ja": "金・土なら夕景バスで鷲羽山",
+     "x_en": "Fri/Sat: sunset bus to Washuzan"
+    }
+   ],
+   "src": [
+    "https://www.okayama-kanko.jp/gourmet/detail_10260.html",
+    "https://www.okayama-kanko.jp/spot/10327"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日",
+   "title_en": "Rainy day",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "大原美術館（本館・工芸館）",
+     "x_en": "Ohara Museum"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "倉敷珈琲館",
+     "x_en": "Kurashiki Coffee-kan"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "橘香堂でむらすゞめの手焼き体験",
+     "x_en": "Bake murasuzume at Kikkodo"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "アイビースクエアの倉紡記念館",
+     "x_en": "Kurabo memorial hall at Ivy Square"
+    }
+   ],
+   "src": [
+    "https://www.museum.or.jp/museum/6129",
+    "https://co-trip.jp/article/684926",
+    "https://www.okayama-kanko.jp/okatabi/1457/page"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-river",
+   "name_ja": "倉敷川と中橋",
+   "name_en": "Kurashiki River at Nakabashi",
+   "text_ja": "柳と白壁の蔵が水面に映ります。",
+   "text_en": "Willows and white storehouses reflected in the water.",
+   "best_ja": "早朝と日没後",
+   "best_en": "Early morning and after dusk",
+   "src": [
+    "https://www.mapple.net/article/10019/"
+   ]
+  },
+  {
+   "id": "v-washuzan",
+   "name_ja": "鷲羽山",
+   "name_en": "Washuzan",
+   "text_ja": "瀬戸大橋と多島海の夕日。",
+   "text_en": "Sunset over the Seto Ohashi and islands.",
+   "best_ja": "夕方",
+   "best_en": "Sunset",
+   "src": [
+    "https://www.okayama-kanko.jp/spot/10327"
+   ]
+  },
+  {
+   "id": "v-ivy",
+   "name_ja": "アイビースクエアの蔦",
+   "name_en": "Ivy Square walls",
+   "text_ja": "赤れんがを覆う蔦。",
+   "text_en": "Ivy over red brick.",
+   "best_ja": "夏の緑、秋の紅葉",
+   "best_en": "Green in summer, red in autumn",
+   "src": [
+    "https://www.okayama-kanko.jp/business/restaurant/10438"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "s-bikan",
+   "name_ja": "美観地区の倉敷川沿い",
+   "name_en": "Bikan riverside",
+   "text_ja": "今橋〜高砂橋の間に川舟の乗り場、川沿いに倉敷珈琲館。",
+   "text_en": "Boat landing between Imabashi and Takasagobashi; Kurashiki Coffee-kan on the bank.",
+   "src": [
+    "https://www.okayama-kanko.jp/spot/detail_10397.html",
+    "https://co-trip.jp/article/684926"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-boat",
+   "text_ja": "空きがあれば川舟（約20分・700円）。",
+   "text_en": "A river boat if one has seats (20 min, ¥700).",
+   "src": [
+    "https://www.okayama-kanko.jp/spot/detail_10397.html"
+   ]
+  },
+  {
+   "id": "mh-murasuzume",
+   "text_ja": "橘香堂の喫茶でむらすゞめとお茶。",
+   "text_en": "Murasuzume and tea at Kikkodo's tearoom.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80033809"
+   ]
+  },
+  {
+   "id": "mh-ivy",
+   "text_ja": "アイビースクエアの中庭を抜ける。",
+   "text_en": "Cut through Ivy Square's courtyard.",
+   "src": [
+    "https://www.okayama-kanko.jp/business/restaurant/10438"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-boat",
+   "text_ja": "川舟は小さな舟で、乗り降りに段差があります。5歳未満は無料。",
+   "text_en": "The boats are small with a step to board; under-5s ride free.",
+   "src": [
+    "https://www.okayama-kanko.jp/spot/detail_10397.html"
+   ]
+  },
+  {
+   "id": "acc-walk",
+   "text_ja": "倉敷駅から美観地区まで徒歩15〜20分、平らな道です。",
+   "text_en": "15–20 min flat walk from the station to Bikan.",
+   "src": [
+    "https://www.museum.or.jp/museum/6129",
+    "https://www.mapple.net/article/10019/"
+   ]
+  }
+ ]
+}

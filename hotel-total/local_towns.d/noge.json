@@ -1,0 +1,72 @@
+{
+ "checked": "2026-12-30", "status": "verified", "order": 40,
+ "area": "kannai",
+ "name_ja": "野毛（桜木町・日ノ出町）", "name_en": "Noge (Sakuragicho, Hinodecho)",
+ "kind_ja": "闇市から続く横浜の飲み屋街", "kind_en": "Yokohama's drinking quarter, born in the black market",
+ "hook_ja": "みなとみらいの対岸、大岡川沿いの細い路地に数百の飲食店。1938年からの洋食店、1959年からの台湾料理、東京五輪の年に露店を収めた都橋商店街。",
+ "hook_en": "Across the tracks from Minato Mirai, hundreds of eateries in narrow lanes by the Ooka River — a yoshoku diner from 1938, a Taiwanese kitchen from 1959 and a 1964 arcade built to house street stalls.",
+ "lat": 35.4482, "lon": 139.6288,
+ "history": [
+  {"text_ja": "野毛は戦後の闇市から始まり、商店街を経て飲食店の街になりました。野毛仲通り・野毛中央通り・野毛柳通り・野毛小路などの細い路地に数百の店が集まります。",
+   "text_en": "Noge began as a post-war black market, became a shopping street and then an eating-and-drinking quarter; hundreds of places crowd lanes such as Naka-dori, Chuo-dori, Yanagi-dori and Noge Koji.",
+   "src": ["https://hoshinoresorts.com/guide/area/kanto/kanagawa/yokohama/noge_osusume/", "https://ascii.jp/elem/000/004/248/4248433/"]},
+  {"text_ja": "大岡川沿いの「野毛都橋商店街ビル」は、1964年の東京五輪に合わせて路上の露店を収めるために建てられた2階建ての長屋で、約60店が入ります。",
+   "text_en": "The two-storey Miyakobashi arcade along the Ooka River was built for the 1964 Tokyo Olympics to house the street stalls; about 60 tiny bars occupy it.",
+   "src": ["https://toyokeizai.net/articles/-/231051?display=b"]},
+  {"text_ja": "東急東横線の桜木町駅がなくなった後は客足が落ちましたが、若いバーテンダーが空き店舗にバーを開き、客層が若返ったと報じられています。",
+   "text_en": "Custom fell after the Tokyu Toyoko Line stopped serving Sakuragicho, but young bartenders opening bars in empty units have since brought in a younger crowd.",
+   "src": ["https://www.kanaloco.jp/news/life/entry-39956.html"]}
+ ],
+ "enjoy": [
+  {"text_ja": "「洋食キムラ」は1938年の「ランチカウンター」が前身で、今は3代目。名物のハンバーグを毎日約300個作ると紹介されています。",
+   "text_en": "Yoshoku Kimura began as a 'lunch counter' in 1938 and is now run by the third generation; it is reported to make about 300 hamburg steaks a day.",
+   "src": ["https://co-trip.jp/article/729365", "https://livejapan.com/ja/in-tokyo/in-pref-kanagawa/in-yokohama/article-a0000619/"]},
+  {"text_ja": "日ノ出町駅近くの台湾料理「第一亭」（1959年創業）は、ニンニクの効いた混ぜ麺「パタン」と豚の胃袋の「チート」が名物。パタンはメニューに載らない料理として知られてきました。",
+   "text_en": "Daiichitei near Hinodecho Station (since 1959) is known for 'patan', garlic-laden mixed noodles long served off the menu, and 'chiito', braised pork stomach.",
+   "src": ["https://www.mapple.net/article/19429/", "https://www.tv-tokyo.co.jp/adomachi/backnumber/20121201/81974.html"]},
+  {"text_ja": "都橋商店街の2階は8席ほどの小さなバーが並び、「ハマのハーモニカ横丁」とも呼ばれます。",
+   "text_en": "The upper floor of the Miyakobashi arcade is a row of eight-seat bars, nicknamed Yokohama's 'harmonica alley'.",
+   "src": ["https://toyokeizai.net/articles/-/231051?display=b"]}
+ ],
+ "hours": [
+  {"text_ja": "洋食店は昼と夕方、飲み屋は夕方から。洋食キムラは月曜休み（祝日なら翌日）、土日祝は昼から通しで開きます。",
+   "text_en": "Diners serve lunch and early dinner; bars open from evening. Yoshoku Kimura closes Mondays (the next day if Monday is a holiday) and opens straight through from lunchtime at weekends and holidays.",
+   "src": ["https://retty.me/restaurant/100000034619/"]}
+ ],
+ "access": {"text_ja": "JR・地下鉄の桜木町駅、京急の日ノ出町駅の間。桜木町駅からは線路の西側（みなとみらいと反対側）へ歩きます。",
+   "text_en": "Between JR/subway Sakuragicho and Keikyu Hinodecho stations; from Sakuragicho walk to the west side of the tracks, away from Minato Mirai.",
+   "src": ["https://www.kanaloco.jp/news/life/entry-60133.html", "https://hoshinoresorts.com/guide/area/kanto/kanagawa/yokohama/noge_osusume/"]},
+ "streets": [
+  {"name_ja": "野毛都橋商店街", "name_en": "Noge Miyakobashi arcade",
+   "text_ja": "大岡川に沿ってゆるく曲がる2階建ての長屋。1964年建築、約60店。",
+   "text_en": "Gently curving two-storey row along the Ooka River, built in 1964, about 60 bars.",
+   "src": ["https://toyokeizai.net/articles/-/231051?display=b"]},
+  {"name_ja": "野毛小路・野毛仲通り", "name_en": "Noge Koji and Noge Naka-dori",
+   "text_ja": "居酒屋・焼き鳥・バーが並ぶ細い路地。",
+   "text_en": "Narrow lanes of izakaya, yakitori counters and bars.",
+   "src": ["https://hoshinoresorts.com/guide/area/kanto/kanagawa/yokohama/noge_osusume/"]}
+ ],
+ "shops": [
+  {"id": "kimura", "type": "shop", "cat": "food", "name_ja": "洋食キムラ 野毛店", "name_en": "Yoshoku Kimura (Noge)",
+   "why_ja": "1938年の「ランチカウンター」から続く洋食店。3代目が営みます。",
+   "why_en": "Western-style diner descended from a 1938 'lunch counter', now in its third generation.",
+   "order_ja": "ハンバーグ", "order_en": "Hamburg steak",
+   "hours_ja": "火〜金 夜 17:00〜21:30、土日祝 11:30〜20:30（掲載時点）", "closed_ja": "月曜（祝日なら翌日）",
+   "station_ja": "JR 桜木町駅から徒歩約3〜9分", "station_en": "About 3–9 min walk from JR Sakuragicho",
+   "checked": "2026-12-30", "src": ["https://retty.me/restaurant/100000034619/", "https://co-trip.jp/article/729365"]},
+  {"id": "daiichitei", "type": "shop", "cat": "food", "name_ja": "第一亭", "name_en": "Daiichitei",
+   "why_ja": "1959年創業の台湾料理店。混ぜ麺「パタン」と胃袋の「チート」で知られます。",
+   "why_en": "Taiwanese restaurant founded in 1959, known for patan noodles and chiito pork stomach.",
+   "order_ja": "パタン、チート", "order_en": "Patan, chiito",
+   "station_ja": "京急 日ノ出町駅から徒歩数分", "station_en": "A few minutes' walk from Keikyu Hinodecho",
+   "checked": "2026-12-30", "src": ["https://www.mapple.net/article/19429/", "https://retty.me/restaurant/100000008971/"]}
+ ],
+ "etiquette": [
+  {"text_ja": "都橋商店街の2階の店は8席ほどで、大人数では入れません。2〜3人までで訪ねます。",
+   "text_en": "The bars upstairs in the Miyakobashi arcade seat about eight; go in twos or threes, not as a large group.",
+   "src": ["https://toyokeizai.net/articles/-/231051?display=b"]},
+  {"text_ja": "小さなバーでは「大人数で押しかけない」「カウンターの店の物に勝手に触れない」が基本のマナーとされます。",
+   "text_en": "At small bars, basic manners are not to arrive in a big group and not to touch things on the counter.",
+   "src": ["https://news.mynavi.jp/premium/article/liquor-4/"]}
+ ]
+}

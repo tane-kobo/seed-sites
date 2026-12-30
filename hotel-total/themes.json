@@ -1,0 +1,16 @@
+{
+ "_note": "テーマで探す（scripts/trip_themes.py）。テーマの中身は themes.d/<id>.json。groups の並びが入口の並び、order がまとまりの中の並び。",
+ "groups": [
+  {"id": "industry", "ja": "工場・ダム・地下", "en": "Industry, dams & underground"},
+  {"id": "rail", "ja": "鉄道・船", "en": "Rail & sea"},
+  {"id": "bath", "ja": "風呂", "en": "Baths & saunas"},
+  {"id": "festival", "ja": "祭り・信仰", "en": "Festivals & faith"},
+  {"id": "history", "ja": "歴史・建築", "en": "History & architecture"},
+  {"id": "town", "ja": "街の文化", "en": "Urban subculture"},
+  {"id": "watch", "ja": "観る", "en": "Spectator events"},
+  {"id": "craft", "ja": "手仕事・見学", "en": "Crafts & tours"},
+  {"id": "curio", "ja": "珍しいもの", "en": "Curiosities"},
+  {"id": "route", "ja": "旅の型", "en": "Ways to travel"}
+ ],
+ "order": []
+}

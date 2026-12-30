@@ -1,0 +1,261 @@
+{
+ "id": "reijo",
+ "group": "festival",
+ "checked": "2026-12-30",
+ "name_ja": "霊場・修験・即身仏",
+ "name_en": "Sacred mountains, ascetic sites & self-mummified monks",
+ "short_en": "Sacred Sites & Ascetic Traditions",
+ "sub_ja": "下北の霊場とイタコの口寄せ、2,446段の石段、即身仏を拝む湯殿山の寺、断崖の投入堂、毎日二度続く大師への食事",
+ "sub_en": "A Shimokita sacred site and its mediums, 2,446 stone steps, Yudono temples enshrining self-mummified monks, a cliff-face hall and a twice-daily meal offered for 1,200 years",
+ "intro_ja": [
+  "いずれも現在も信仰が続く寺社・霊場です。見学ではなく参拝として訪れ、各寺社の作法と決まりに従います。",
+  "即身仏は、厳しい修行の末に入定した僧の遺体を仏として祀ったものです。撮影は禁止されています。",
+  "山岳の霊場は冬に閉山・入山禁止になる所があります。"
+ ],
+ "intro_en": [
+  "All are places of living faith. Visit as a worshipper rather than a sightseer and follow each temple's or shrine's customs.",
+  "Sokushinbutsu are monks who entered death through extreme ascetic practice and are venerated as Buddhas; photography is forbidden.",
+  "Mountain sites may close in winter."
+ ],
+ "rules_ja": [
+  "本堂・堂内・即身仏は撮影禁止の所が多い。掲示に従います。",
+  "読経・法要の最中は静かにし、前を横切らない。",
+  "投入堂など険しい参道は、登山靴と両手が空く装備で。単独での入山は禁止されています。",
+  "イタコの口寄せなど宗教行為を、興味本位で撮影・録音しない。"
+ ],
+ "rules_en": [
+  "Photography is banned in many halls and before the mummified monks; follow the signs.",
+  "Keep quiet during sutra chanting and services, and do not walk in front of worshippers.",
+  "On steep paths such as Nageire-do wear hiking boots and keep both hands free; solo climbing is prohibited.",
+  "Do not film or record religious acts such as the itako mediums' rites out of curiosity."
+ ],
+ "spots": [
+  {
+   "id": "osorezan",
+   "name_ja": "恐山（霊場恐山・菩提寺）",
+   "name_en": "Osorezan",
+   "pref_ja": "青森県むつ市",
+   "pref_en": "Mutsu, Aomori",
+   "kind_ja": "火山の霊場",
+   "kind_en": "Volcanic sacred ground",
+   "area": "aomori",
+   "what_ja": "下北半島の火山地帯にある、菩提寺の霊場。",
+   "what_en": "The sacred ground of Bodaiji temple in the volcanic uplands of the Shimokita Peninsula.",
+   "why_ja": "夏（7月20日〜24日）と秋の大祭にはイタコが集まり、死者の霊を呼び戻す「口寄せ」を行います。",
+   "why_en": "During the summer (20–24 July) and autumn festivals, itako mediums gather to perform kuchiyose, calling back the spirits of the dead.",
+   "how_ja": "JR大湊線の下北駅から下北交通バス恐山行きで約43分、終点すぐ。",
+   "how_en": "Shimokita Kotsu bus from JR Shimokita Station (Ominato Line), about 43 minutes to the terminus.",
+   "when_ja": "5〜10月の開山期間のみ。夏の例大祭7月20日〜24日、秋の大祭は10月の3連休。",
+   "when_en": "Open May–October only. Summer festival 20–24 July; autumn festival over a three-day weekend in October.",
+   "months": [
+    7,
+    10
+   ],
+   "cost_ja": "入山料 大人500円・小人200円。",
+   "cost_en": "¥500 adults, ¥200 children.",
+   "src": [
+    "https://www.tohokukanko.jp/attractions/detail_1250.html",
+    "https://www.tohokukanko.jp/festivals/detail_10020.html",
+    "https://tabi-mag.jp/osorezan-taisai/"
+   ]
+  },
+  {
+   "id": "haguro",
+   "name_ja": "羽黒山（出羽三山神社）",
+   "name_en": "Mt Haguro (Dewa Sanzan Shrine)",
+   "pref_ja": "山形県鶴岡市",
+   "pref_en": "Tsuruoka, Yamagata",
+   "kind_ja": "修験道の山",
+   "kind_en": "Shugendo mountain",
+   "area": "tsuruoka",
+   "what_ja": "山岳修験の伝統を伝える出羽三山の一つ。山頂の三神合祭殿に月山・湯殿山・羽黒山の三山の神を合わせて祀ります。",
+   "what_en": "One of the three Dewa mountains of Shugendo; the summit hall enshrines the deities of Gassan, Yudono and Haguro together.",
+   "why_ja": "随神門から2,446段の石段が樹齢350年以上の杉並木の中を続き、途中に高さ29mの国宝の五重塔が立ちます。",
+   "why_en": "From the Zuishinmon gate, 2,446 stone steps climb through cedars over 350 years old, passing a 29 m five-storey pagoda that is a National Treasure.",
+   "how_ja": "鶴岡駅から庄内交通バス羽黒山行きで約50分、終点下車。",
+   "how_en": "Shonai Kotsu bus from Tsuruoka, about 50 minutes to the Haguro-san terminus.",
+   "when_ja": "通年（冬は雪の石段に注意）。",
+   "when_en": "All year (snowy steps in winter).",
+   "cost_ja": "参拝無料。",
+   "cost_en": "Free.",
+   "src": [
+    "https://www.nippon.com/ja/guide-to-japan/gu009001/",
+    "https://www.gltjp.com/ja/directory/item/12607/"
+   ]
+  },
+  {
+   "id": "yudono-sokushinbutsu",
+   "name_ja": "湯殿山 注連寺・大日坊（即身仏）",
+   "name_en": "Churenji & Dainichibo (Yudono self-mummified monks)",
+   "pref_ja": "山形県鶴岡市",
+   "pref_en": "Tsuruoka, Yamagata",
+   "kind_ja": "即身仏を祀る寺",
+   "kind_en": "Temples of the sokushinbutsu",
+   "area": "tsuruoka",
+   "what_ja": "湯殿山の別当寺。注連寺は鉄門海上人、大日坊（瀧水寺）は天明3年（1783年）に96歳で即身仏となった真如海上人を祀ります。",
+   "what_en": "Temples of the Yudono cult: Churenji enshrines Tetsumonkai Shonin, and Dainichibo (Ryusuiji) Shinnyokai Shonin, who became a sokushinbutsu in 1783 at the age of 96.",
+   "why_ja": "国内に十数体現存するといわれる即身仏のうち2体を、隣り合う地区で拝めます。注連寺は森敦の小説『月山』の舞台で、本堂の天井絵でも知られます。",
+   "why_en": "Two of the dozen or so surviving sokushinbutsu in Japan are close together here. Churenji is the setting of Atsushi Mori's novel 'Gassan' and is known for its ceiling paintings.",
+   "how_ja": "公共交通では最寄り駅（鶴岡）からタクシー。",
+   "how_en": "By taxi from Tsuruoka.",
+   "when_ja": "通年（冬季の拝観は各寺に確かめます）。",
+   "when_en": "All year (check winter visiting with each temple).",
+   "cost_ja": "拝観料は各寺で確かめます。",
+   "cost_en": "Check admission with each temple.",
+   "caution_ja": "即身仏は撮影禁止です。",
+   "caution_en": "No photography of the sokushinbutsu.",
+   "src": [
+    "https://tabi-mag.jp/yg0225/",
+    "https://www.gltjp.com/ja/directory/item/12614/",
+    "https://mokkedano.net/box/file/123/19/f07862522e9585ffd7ca6a6138ec262480b0d91f"
+   ]
+  },
+  {
+   "id": "zenkoji",
+   "name_ja": "善光寺（お戒壇めぐり・お朝事）",
+   "name_en": "Zenkoji (Okaidan & morning service)",
+   "pref_ja": "長野県長野市",
+   "pref_en": "Nagano",
+   "kind_ja": "暗闇の回廊と朝の法要",
+   "kind_en": "Dark corridor & dawn service",
+   "area": "nagano",
+   "what_ja": "長野の善光寺。本堂の床下の暗い回廊をめぐる「お戒壇めぐり」と、内陣の参拝ができます。",
+   "what_en": "Zenkoji in Nagano, where you can walk the dark Okaidan corridor beneath the main hall and enter the inner sanctuary.",
+   "why_ja": "「お朝事」は日の出とともに本堂で始まる全山の僧侶による法要で、365日欠かさず行われます（約1時間）。",
+   "why_en": "The O-asaji service, led by all the temple's priests, begins in the main hall at sunrise every day of the year (about an hour).",
+   "how_ja": "長野駅善光寺口からバスで約15分「善光寺大門」、徒歩約5分。",
+   "how_en": "Bus from Nagano Station's Zenkoji exit, about 15 minutes to Zenkoji-Daimon, then 5 minutes' walk.",
+   "when_ja": "通年。2027年4月4日〜6月19日は御開帳。",
+   "when_en": "All year. The Gokaicho unveiling runs 4 April–19 June 2027.",
+   "months": [
+    4,
+    5,
+    6
+   ],
+   "cost_ja": "内陣券（内陣・お戒壇めぐり・史料館）一般500円。境内・外陣は無料。",
+   "cost_en": "Inner-sanctuary ticket (inner hall, Okaidan, archives) ¥500; grounds and outer hall free.",
+   "src": [
+    "https://www.airtrip.jp/travel-column/15422",
+    "https://www.his-j.com/kokunai/koshinetsu/nagano/feature/zenkoji/",
+    "https://rurubu.jp/andmore/spot/80018575/hatsumode"
+   ],
+   "lat": 36.6617,
+   "lon": 138.1876,
+   "geo": "depth:nozawa"
+  },
+  {
+   "id": "eiheiji",
+   "name_ja": "永平寺",
+   "name_en": "Eiheiji",
+   "pref_ja": "福井県永平寺町",
+   "pref_en": "Eiheiji, Fukui",
+   "kind_ja": "禅の修行道場",
+   "kind_en": "Zen training monastery",
+   "area": "eiheiji",
+   "what_ja": "道元禅師が寛元2年（1244年）に開いた曹洞宗の大本山。100人を超える修行僧が日々修行する道場です。",
+   "what_en": "Head temple of the Soto Zen school, founded by Dogen in 1244, where over a hundred monks train daily.",
+   "why_ja": "修行の場を参拝者が回れるように公開しています。傘松閣の「絵天井の間」には230枚の天井画があります。",
+   "why_en": "Parts of the working monastery are open to visitors; the Sanshokaku hall's ceiling holds 230 painted panels.",
+   "how_ja": "えちぜん鉄道の永平寺口駅から京福バスで13分「永平寺」、徒歩5分。福井駅から直行バスもあり。",
+   "how_en": "Keifuku bus from Eiheijiguchi Station (Echizen Railway), 13 minutes, then 5 minutes' walk; direct buses from Fukui.",
+   "when_ja": "8:30〜16:30（受付16:00まで）。山内の状況で参拝を停止することがあります。",
+   "when_en": "8:30–16:30 (last entry 16:00); visits may be suspended depending on monastery activities.",
+   "cost_ja": "高校生以上700円・小中学生300円。",
+   "cost_en": "¥700 high school and up, ¥300 children.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/12729/",
+    "https://rurubu.jp/andmore/spot/80017591/hatsumode",
+    "https://www.mlit.go.jp/tagengo-db/common/001557394.pdf"
+   ]
+  },
+  {
+   "id": "enryakuji",
+   "name_ja": "比叡山延暦寺（不滅の法灯）",
+   "name_en": "Enryakuji on Mt Hiei",
+   "pref_ja": "滋賀県大津市",
+   "pref_en": "Otsu, Shiga",
+   "kind_ja": "天台宗の総本山",
+   "kind_en": "Head temple of Tendai",
+   "area": "otsu",
+   "what_ja": "比叡山の天台宗総本山。根本中堂に1,200年前に灯された「不滅の法灯」が受け継がれています。",
+   "what_en": "Head temple of the Tendai school on Mt Hiei, keeping alight the 'Inextinguishable Dharma Lamp' first lit some 1,200 years ago in the Konponchudo.",
+   "why_ja": "根本中堂は大規模な改修中で、法灯は萬拝堂で拝めます。改修の様子を屋根の高さから見る「修学ステージ」がありました（2026年12月頃まで）。",
+   "why_en": "The Konponchudo is under major restoration; the lamp can be seen at the Manpaido. A viewing stage at roof level showed the works (until around December 2026).",
+   "how_ja": "坂本ケーブル・叡山ケーブルなどで比叡山へ。",
+   "how_en": "Up Mt Hiei by the Sakamoto or Eizan cable cars.",
+   "when_ja": "通年。根本中堂の改修完了時期は延暦寺の発表で確かめます。",
+   "when_en": "All year; check when the Konponchudo restoration ends.",
+   "cost_ja": "巡拝料は公式で確かめます。",
+   "cost_en": "Check fees officially.",
+   "src": [
+    "https://www.walkerplus.com/article/221980/",
+    "https://ja.kyoto.travel/event/single.php?event_id=14608",
+    "https://www.mlit.go.jp/tagengo-db/H30-00753.html"
+   ],
+   "lat": 35.0706,
+   "lon": 135.841,
+   "geo": "depth:kyoto-station"
+  },
+  {
+   "id": "nageiredo",
+   "name_ja": "三徳山三佛寺 投入堂",
+   "name_en": "Mitokusan Sanbutsuji Nageire-do",
+   "pref_ja": "鳥取県三朝町",
+   "pref_en": "Misasa, Tottori",
+   "kind_ja": "断崖の国宝",
+   "kind_en": "Cliff-face National Treasure",
+   "area": "kurayoshi",
+   "what_ja": "修験道の聖地・三徳山の断崖のくぼみに建つ国宝の投入堂。本堂の先、険しい山道を登って参拝します（入山修行）。",
+   "what_en": "Nageire-do, a National Treasure built into a hollow in the cliffs of Mt Mitoku, a Shugendo holy site. It is reached by a steep climb beyond the main hall, treated as ascetic practice.",
+   "why_ja": "険しい山道のため、受付で靴などの装備の確認があります。",
+   "why_en": "Because the path is steep, footwear and gear are checked at registration.",
+   "how_ja": "倉吉駅からバスで三徳山参道入口へ。",
+   "how_en": "Bus from Kurayoshi Station to the Mitokusan entrance.",
+   "when_ja": "8:00〜17:00（投入堂参拝登山の受付15:00まで、最終下山16:30）。雨天・積雪（12〜3月頃）は入山禁止。",
+   "when_en": "8:00–17:00 (climb registration until 15:00, off the mountain by 16:30). Closed in rain and snow (about December–March).",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "cost_ja": "志納金 大人400円＋投入堂の入山料（800〜1,200円の掲載あり）。",
+   "cost_en": "¥400 temple contribution plus the Nageire-do climbing fee (listed as ¥800–1,200).",
+   "caution_ja": "単独での入山は禁止。登山靴で。",
+   "caution_en": "No solo climbing; wear hiking boots.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/12361/",
+    "https://rurubu.jp/andmore/spot/80032950",
+    "https://www.ana.co.jp/ja/jp/japan-travel-planner/tottori/0000008.html"
+   ]
+  },
+  {
+   "id": "okunoin",
+   "name_ja": "高野山 奥之院（生身供）",
+   "name_en": "Koyasan Okunoin",
+   "pref_ja": "和歌山県高野町",
+   "pref_en": "Koya, Wakayama",
+   "kind_ja": "弘法大師の御廟",
+   "kind_en": "Kobo Daishi's mausoleum",
+   "area": "koyasan",
+   "what_ja": "弘法大師空海の御廟がある高野山の奥之院。",
+   "what_en": "The inner sanctuary of Koyasan, site of the mausoleum of Kobo Daishi (Kukai).",
+   "why_ja": "1,200年以上続く「生身供（しょうじんぐ）」は、どんな天候でも毎日二度、大師に食事を運ぶ儀式です。高野山の117寺院のうち52寺院が宿坊を営み、朝の勤行に参加できる所が多くあります。",
+   "why_en": "For over 1,200 years, the shojingu meal has been carried to the Daishi twice a day in all weathers. 52 of Koyasan's 117 temples run temple lodgings, many with morning services guests can join.",
+   "how_ja": "南海高野線・ケーブルで高野山へ、バスで奥之院前。",
+   "how_en": "Nankai Koya Line and cable car to Koyasan, then bus to Okunoin-mae.",
+   "when_ja": "通年。生身供の時刻は奥之院で確かめます。",
+   "when_en": "All year; check shojingu times at Okunoin.",
+   "cost_ja": "参拝無料。宿坊は各寺で。",
+   "cost_en": "Free; temple lodging priced by each temple.",
+   "src": [
+    "https://www.pref.wakayama.lg.jp/prefg/000200/nagomi/p39/p08_09.pdf",
+    "https://www.ana.co.jp/ja/ph/japan-travel-planner/wakayama/0000023.html"
+   ]
+  }
+ ]
+}

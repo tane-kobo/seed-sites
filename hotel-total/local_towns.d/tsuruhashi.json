@@ -1,0 +1,89 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "order": 13,
+ "area": "tsuruhashi",
+ "name_ja": "鶴橋・生野コリアタウン",
+ "name_en": "Tsuruhashi and Ikuno Koreatown",
+ "kind_ja": "闇市から続く市場と焼肉の街",
+ "kind_en": "Postwar-market alleys and yakiniku smoke",
+ "hook_ja": "駅を降りると焼肉の匂いがする街。戦後の闇市から始まった約800店の市場の迷路と、「朝鮮市場」と呼ばれた生活の市場から育った生野コリアタウンが続きます。",
+ "hook_en": "Step off the train and smell the grills: a maze of about 800 market shops that grew from a postwar black market, leading on to Ikuno Koreatown, once a neighbourhood market known as the 'Korean market'.",
+ "lat": 34.6655,
+ "lon": 135.5303,
+ "history": [
+  {
+   "text_ja": "終戦直後、焼け野原になった一帯に闇市ができ、露天商約3,000人が集まったとされます。1947年に鶴橋国際商店街連盟が結成されました。",
+   "text_en": "Right after the war a black market sprang up in the burned-out area, said to have drawn about 3,000 street vendors; the Tsuruhashi International Shopping Street Federation was formed in 1947.",
+   "src": [
+    "https://osaka-info.jp/spot/osaka-tsuruhashi-market",
+    "https://osaka-info.jp/experience/ja/osaka/spot/287"
+   ]
+  },
+  {
+   "text_ja": "市場は天王寺・東成・生野の3区にまたがり、甲子園球場2個分の敷地に約800店、6つの市場と商店街があります。焼肉の街は、闇市で人気を集めたホルモン焼きが起源とされます。",
+   "text_en": "The market spans Tennoji, Higashinari and Ikuno wards — about 800 shops in six markets and arcades over an area twice the size of Koshien Stadium. The yakiniku quarter is traced to offal grills that were popular at the black market.",
+   "src": [
+    "https://osaka-info.jp/spot/osaka-tsuruhashi-market",
+    "https://www.walkerplus.com/article/217892/"
+   ]
+  },
+  {
+   "text_ja": "生野コリアタウンは、もとは「朝鮮市場」と呼ばれ、食材や日用品を買う暮らしの市場でした。",
+   "text_en": "Ikuno Koreatown was originally known as the 'Korean market', a neighbourhood market for groceries and daily goods.",
+   "src": [
+    "https://kansai-u.repo.nii.ac.jp/record/21432/files/KU-0700-20210831-05.pdf"
+   ]
+  }
+ ],
+ "enjoy": [
+  {
+   "text_ja": "鶴橋の市場ではキムチ・チヂミ・韓国のりなどの店と、鮮魚・乾物・衣料の店が狭い路地に混ざります。",
+   "text_en": "In the Tsuruhashi market, kimchi, pancake and seaweed shops mix with fishmongers, dried-goods and clothing stalls along narrow lanes.",
+   "src": [
+    "https://osaka-info.jp/spot/osaka-tsuruhashi-market"
+   ]
+  },
+  {
+   "text_ja": "駅前の焼肉店は行列ができる店が多く、旅行雑誌が定番の店を毎年紹介しています。",
+   "text_en": "Many yakiniku restaurants by the station have queues; travel media list the standards every year.",
+   "src": [
+    "https://www.walkerplus.com/article/217892/"
+   ]
+  }
+ ],
+ "hours": [
+  {
+   "text_ja": "「大阪鶴橋市場」の店は昼が中心で、夕方には閉まる店が多くあります。焼肉店は夜まで。",
+   "text_en": "Market stalls are mainly daytime and many close by early evening; yakiniku restaurants run into the night.",
+   "src": [
+    "https://osaka-info.jp/spot/osaka-tsuruhashi-market",
+    "https://www.walkerplus.com/article/217892/"
+   ]
+  }
+ ],
+ "access": {
+  "text_ja": "JR大阪環状線・近鉄・地下鉄千日前線の鶴橋駅。生野コリアタウンへは駅から南東へ歩きます。",
+  "text_en": "Tsuruhashi Station on the JR Loop Line, Kintetsu and the Sennichimae subway line; Ikuno Koreatown is a walk south-east of the station.",
+  "src": [
+   "https://osaka-info.jp/spot/osaka-tsuruhashi-market"
+  ]
+ },
+ "etiquette": [
+  {
+   "text_ja": "市場の路地は狭く、買い物の地元客が通ります。「立ち止まるときは脇へ」「店の人や客を撮らない」が基本です。",
+   "text_en": "The market lanes are narrow and used by local shoppers: step aside to stop, and don't photograph stallholders or customers.",
+   "src": [
+    "https://osaka-info.jp/spot/osaka-tsuruhashi-market",
+    "https://news.mynavi.jp/premium/article/liquor-4/"
+   ]
+  },
+  {
+   "text_ja": "市場の小さな店は現金のみのことが多く、千円札を用意すると支払いがすみやかです。",
+   "text_en": "Small market stalls are often cash-only; carry ¥1,000 notes.",
+   "src": [
+    "https://getnavi.jp/gourmet/889496/"
+   ]
+  }
+ ]
+}

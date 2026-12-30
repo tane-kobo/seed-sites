@@ -1,0 +1,602 @@
+{
+ "town_ja": [
+  "和歌山県南部、太平洋に突き出た半島の温泉地。中央に白良浜、南の海岸に千畳敷と三段壁、北に円月島、内陸にJR白浜駅とアドベンチャーワールド。",
+  "古くから湯治場として知られ、崎の湯は歴史ある湯として紹介されます。粘菌研究で知られる南方熊楠の記念館が臨海の番所山にあります。",
+  "とれとれ市場で紀州の魚介、温泉街の海鮮料理。"
+ ],
+ "town_en": [
+  "A hot-spring resort on a peninsula jutting into the Pacific in southern Wakayama: Shirarahama in the middle, Senjojiki and Sandanbeki on the southern coast, Engetsu island to the north, JR Shirahama station and Adventure World inland.",
+  "Long known as a spa, with Saki-no-yu introduced as a bath of great age. A museum to the naturalist Minakata Kumagusu stands on Banshoyama at Rinkai.",
+  "Kishu seafood at the Toretore market and in the resort's restaurants."
+ ],
+ "sight_notes": {
+  "sakinoyu": {
+   "tip_ja": "7〜8月は7:00から19:00まで。",
+   "tip_en": "In July and August it opens 7:00–19:00.",
+   "miss_ja": "台風接近時などは臨時休業（2026年6月26〜29日の例）。",
+   "miss_en": "Closes when typhoons approach (e.g. 26–29 June 2026).",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80032418",
+    "https://sp.jorudan.co.jp/onsen/details/466/"
+   ]
+  },
+  "shirarahama": {
+   "tip_ja": "全長約650m、年間約60万人が訪れます。",
+   "tip_en": "About 650 m long, with some 600,000 visitors a year.",
+   "src": [
+    "https://www.nta.co.jp/media/tripa/articles/RWEZn"
+   ]
+  },
+  "sandanbeki": {
+   "tip_ja": "エレベーターで36m（24秒）下り、見学に時間制限はありません。",
+   "tip_en": "The lift drops 36 m in 24 seconds; there's no time limit inside.",
+   "miss_ja": "12月に数日の点検休館があります。",
+   "miss_en": "Closed a few days in December for inspection.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80032416",
+    "https://kids.rurubu.jp/article/80948",
+    "https://www.yukoyuko.net/onsen/spot/s0000442"
+   ]
+  },
+  "engetsuto": {
+   "tip_ja": "国の名勝。上陸はできず、陸地から常時眺められます。",
+   "tip_en": "A national Place of Scenic Beauty; no landing, but visible from shore at all times.",
+   "src": [
+    "https://skywardplus.jal.co.jp/hanto/plus_one/engetsuto/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "senjojiki",
+   "band": "30",
+   "name_ja": "千畳敷",
+   "name_en": "Senjojiki",
+   "short_ja": "海に張り出した岩棚",
+   "short_en": "Rock shelves over the sea",
+   "kind_label_ja": "海岸",
+   "kind_label_en": "Coast",
+   "lat": 33.668,
+   "lon": 135.378,
+   "min": 21,
+   "what_ja": "柔らかい砂岩が波に削られてできた広い岩畳。",
+   "what_en": "Broad rock terraces of soft sandstone carved by waves.",
+   "do_ja": [
+    "岩畳",
+    "夕日"
+   ],
+   "do_en": [
+    "Rock terraces",
+    "Sunset"
+   ],
+   "route_ja": "JR白浜駅から明光バス三段壁行きで約21分、千畳口下車すぐ",
+   "route_en": "Meiko bus from JR Shirahama towards Sandanbeki, about 21 min to Senjoguchi",
+   "freq_ja": "1時間に1〜2本",
+   "freq_en": "1–2 an hour",
+   "last_ja": "通年",
+   "last_en": "Year-round",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "yen": 0,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.nta.co.jp/media/tripa/articles/RWEZn",
+    "https://www.mapple.net/article/86830/"
+   ]
+  },
+  {
+   "id": "toretore",
+   "band": "30",
+   "name_ja": "とれとれ市場 南紀白浜",
+   "name_en": "Toretore Ichiba",
+   "short_ja": "白浜の海鮮市場",
+   "short_en": "Shirahama's seafood market",
+   "kind_label_ja": "市場",
+   "kind_label_en": "Market",
+   "lat": 33.674,
+   "lon": 135.372,
+   "min": 10,
+   "what_ja": "鮮魚、干物、マグロの解体、市場内の食事処。",
+   "what_en": "Fresh and dried fish, tuna cutting and in-market restaurants.",
+   "do_ja": [
+    "海鮮丼",
+    "マグロ"
+   ],
+   "do_en": [
+    "Seafood bowls",
+    "Tuna"
+   ],
+   "route_ja": "JR白浜駅から明光バスで「とれとれ市場前」",
+   "route_en": "Meiko bus from JR Shirahama to Toretore-ichiba-mae",
+   "freq_ja": "1時間に数本",
+   "freq_en": "Several an hour",
+   "last_ja": "8:30〜18:30（食事LO17:30）、不定休",
+   "last_en": "8:30–18:30 (food LO 17:30); irregular closures",
+   "cost_ja": "店で確認",
+   "cost_en": "Check on site",
+   "yen": 0,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80032440",
+    "https://iko-yo.net/facilities/20699"
+   ]
+  },
+  {
+   "id": "kumagusu",
+   "band": "30",
+   "name_ja": "南方熊楠記念館",
+   "name_en": "Minakata Kumagusu Museum",
+   "short_ja": "博物学者の記念館",
+   "short_en": "Museum of the naturalist",
+   "kind_label_ja": "博物館",
+   "kind_label_en": "Museum",
+   "lat": 33.693,
+   "lon": 135.337,
+   "min": 16,
+   "what_ja": "粘菌研究で知られる南方熊楠の資料と。",
+   "what_en": "Collections on the slime-mould researcher Minakata Kumagusu.",
+   "do_ja": [
+    "展示"
+   ],
+   "do_en": [
+    "Exhibits"
+   ],
+   "route_ja": "JR白浜駅から明光バス（臨海経由）で約16分、「臨海」から徒歩8分",
+   "route_en": "Meiko bus via Rinkai from JR Shirahama (about 16 min), then 8 min on foot",
+   "freq_ja": "1時間に1〜2本",
+   "freq_en": "1–2 an hour",
+   "last_ja": "9:00〜17:00（入館16:30まで）、木曜休み（夏休みは無休）",
+   "last_en": "9:00–17:00 (last entry 16:30); closed Thursdays (open daily in summer holidays)",
+   "cost_ja": "大人600円",
+   "cost_en": "¥600",
+   "yen": 600,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80032405",
+    "https://www.pref.wakayama.lg.jp/prefg/130600/d00219933_d/fil/0307_omote.pdf"
+   ]
+  },
+  {
+   "id": "adventureworld",
+   "band": "30",
+   "name_ja": "アドベンチャーワールド",
+   "name_en": "Adventure World",
+   "short_ja": "動物園・水族館・遊園地",
+   "short_en": "Zoo, aquarium and amusement park",
+   "kind_label_ja": "テーマパーク",
+   "kind_label_en": "Theme park",
+   "lat": 33.67,
+   "lon": 135.364,
+   "min": 10,
+   "what_ja": "動物、海獣、遊園地の複合施設。ジャイアントパンダは2025年6月に全頭返還。",
+   "what_en": "A combined zoo, marine-mammal park and amusement park; its giant pandas all returned to China in June 2025.",
+   "do_ja": [
+    "サファリ",
+    "マリンワールド"
+   ],
+   "do_en": [
+    "Safari",
+    "Marine World"
+   ],
+   "route_ja": "JR白浜駅から明光バスで約10分",
+   "route_en": "About 10 min by Meiko bus from JR Shirahama",
+   "freq_ja": "1時間に数本",
+   "freq_en": "Several an hour",
+   "last_ja": "季節で異なります",
+   "last_en": "Varies by season",
+   "cost_ja": "4〜11歳3,300円、12〜17歳4,300円の掲載",
+   "cost_en": "Listed ¥3,300 (4–11) / ¥4,300 (12–17)",
+   "yen": 4800,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://iko-yo.net/facilities/641/news/125902",
+    "https://www.cnn.co.jp/travel/35235447.html"
+   ]
+  },
+  {
+   "id": "katsuura-sh",
+   "band": "day",
+   "name_ja": "紀伊勝浦",
+   "name_en": "Kii-Katsuura",
+   "short_ja": "マグロの港と那智の滝",
+   "short_en": "Tuna port and Nachi Falls",
+   "kind_label_ja": "港町",
+   "kind_label_en": "Port town",
+   "lat": 33.629,
+   "lon": 135.944,
+   "min": 88,
+   "what_ja": "生鮮まぐろの水揚量日本一とされる漁港の町。那智の滝（落差133m）へは電車とバスで約20分。",
+   "what_en": "A port claiming Japan's largest landings of fresh tuna; Nachi Falls (133 m) is about 20 min away by train and bus.",
+   "do_ja": [
+    "生マグロ",
+    "那智の滝"
+   ],
+   "do_en": [
+    "Fresh tuna",
+    "Nachi Falls"
+   ],
+   "route_ja": "JR紀勢本線（特急くろしお）で白浜から紀伊勝浦（約88分）",
+   "route_en": "JR Kisei Line (Ltd Exp Kuroshio) from Shirahama to Kii-Katsuura (about 88 min)",
+   "freq_ja": "特急は1日数本",
+   "freq_en": "A few limited expresses a day",
+   "last_ja": "昼",
+   "last_en": "Daytime",
+   "cost_ja": "JRで数千円",
+   "cost_en": "A few thousand yen",
+   "yen": 3000,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.pref.wakayama.lg.jp/prefg/000200/nagomi/p54/p10_11.pdf",
+    "https://www.ana.co.jp/ja/fr/japan-travel-planner/wakayama/0000016.html"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "kaisen",
+   "name_ja": "海鮮丼",
+   "name_en": "Kaisen-don",
+   "what_ja": "紀州の魚介をのせた丼。",
+   "what_en": "Bowls of Kishu seafood.",
+   "order_ja": "海鮮丼",
+   "order_en": "Kaisen-don",
+   "where_ja": "とれとれ市場",
+   "where_en": "Toretore Ichiba",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80032440"
+   ]
+  },
+  {
+   "id": "maguro",
+   "name_ja": "マグロ",
+   "name_en": "Tuna",
+   "what_ja": "とれとれ市場ではマグロの解体ショーも行われます。",
+   "what_en": "Toretore market holds tuna-cutting shows.",
+   "order_ja": "マグロ丼",
+   "order_en": "Tuna bowl",
+   "where_ja": "とれとれ市場",
+   "where_en": "Toretore Ichiba",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80032440",
+    "https://www.mapple.net/article/86321/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "toretore",
+   "type": "shop",
+   "cat": "market",
+   "name_ja": "とれとれ市場 南紀白浜",
+   "name_en": "Toretore Ichiba",
+   "why_ja": "鮮魚・干物・土産の大型市場と食事処。",
+   "why_en": "A large market for fish, dried goods and souvenirs, with restaurants.",
+   "order_ja": "海鮮丼、干物",
+   "order_en": "Seafood bowls, dried fish",
+   "hours_ja": "8:30〜18:30（食事LO17:30）",
+   "hours_en": "8:30–18:30 (food LO 17:30)",
+   "closed_ja": "不定休",
+   "closed_en": "Irregular",
+   "station_ja": "JR白浜駅から明光バス「とれとれ市場前」",
+   "station_en": "Meiko bus from JR Shirahama to Toretore-ichiba-mae",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80032440",
+    "https://iko-yo.net/facilities/20699"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "summer-sh",
+   "months": [
+    7,
+    8
+   ],
+   "name_ja": "崎の湯の夏時間",
+   "name_en": "Saki-no-yu summer hours",
+   "when_ja": "7〜8月",
+   "when_en": "July–August",
+   "what_ja": "7:00〜19:00に延長。",
+   "what_en": "Extended to 7:00–19:00.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80032418"
+   ]
+  },
+  {
+   "id": "kumagusu-summer",
+   "months": [
+    7,
+    8
+   ],
+   "name_ja": "南方熊楠記念館 夏休み無休",
+   "name_en": "Kumagusu Museum open daily in summer",
+   "when_ja": "夏休み期間",
+   "when_en": "Summer holidays",
+   "what_ja": "通常の木曜休館がなくなります。",
+   "what_en": "No Thursday closures.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80032405"
+   ]
+  },
+  {
+   "id": "sandanbeki-dec",
+   "months": [
+    12
+   ],
+   "name_ja": "三段壁の点検休館",
+   "name_en": "Sandanbeki inspection closure",
+   "when_ja": "12月に数日",
+   "when_en": "A few days in December",
+   "what_ja": "エレベーターの点検で休館。",
+   "what_en": "Closed for inspection.",
+   "src": [
+    "https://www.yukoyuko.net/onsen/spot/s0000442"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "panda",
+   "text_ja": "「アドベンチャーワールド」のジャイアントパンダは2025年6月に全頭が中国へ返還され、現在はいません。",
+   "text_en": "Adventure World's giant pandas all returned to China in June 2025.",
+   "src": [
+    "https://www.cnn.co.jp/travel/35235447.html",
+    "https://aumo.jp/articles/52509"
+   ]
+  },
+  {
+   "id": "sakinoyu-early",
+   "text_ja": "「崎の湯」は冬季17:00で閉まり、台風時は臨時休業。",
+   "text_en": "Saki-no-yu closes at 17:00 in winter and during typhoons.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80032418"
+   ]
+  },
+  {
+   "id": "kumagusu-thu",
+   "text_ja": "「南方熊楠記念館」は木曜休館（夏休みを除く）。",
+   "text_en": "The Kumagusu Museum closes Thursdays outside the summer holidays.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80032405"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "海岸の名所と崎の湯",
+   "title_en": "Coastal sights and Saki-no-yu",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "明光バスで三段壁、洞窟へ",
+     "x_en": "Meiko bus to Sandanbeki cave"
+    },
+    {
+     "t": "10:15",
+     "x_ja": "千畳敷",
+     "x_en": "Senjojiki"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "崎の湯",
+     "x_en": "Saki-no-yu"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "白良浜",
+     "x_en": "Shirarahama"
+    }
+   ],
+   "src": [
+    "https://rurubu.jp/andmore/spot/80032416",
+    "https://www.nta.co.jp/media/tripa/articles/RWEZn",
+    "https://rurubu.jp/andmore/spot/80032418"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "白浜の一日",
+   "title_en": "A day in Shirahama",
+   "steps": [
+    {
+     "t": "8:30",
+     "x_ja": "とれとれ市場",
+     "x_en": "Toretore market"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "三段壁と千畳敷",
+     "x_en": "Sandanbeki and Senjojiki"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "南方熊楠記念館",
+     "x_en": "Kumagusu Museum"
+    },
+    {
+     "t": "15:30",
+     "x_ja": "崎の湯",
+     "x_en": "Saki-no-yu"
+    },
+    {
+     "t": "17:00",
+     "x_ja": "円月島の夕景",
+     "x_en": "Engetsu at sunset"
+    }
+   ],
+   "src": [
+    "https://rurubu.jp/andmore/spot/80032440",
+    "https://rurubu.jp/andmore/spot/80032416",
+    "https://www.nta.co.jp/media/tripa/articles/RWEZn",
+    "https://rurubu.jp/andmore/spot/80032405",
+    "https://rurubu.jp/andmore/spot/80032418",
+    "https://skywardplus.jal.co.jp/hanto/plus_one/engetsuto/"
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "子ども連れ",
+   "title_en": "With kids",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "アドベンチャーワールド",
+     "x_en": "Adventure World"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "白良浜",
+     "x_en": "Shirarahama"
+    },
+    {
+     "t": "17:00",
+     "x_ja": "とれとれ市場で夕食",
+     "x_en": "Dinner at Toretore"
+    }
+   ],
+   "src": [
+    "https://iko-yo.net/facilities/641/news/125902",
+    "https://www.nta.co.jp/media/tripa/articles/RWEZn",
+    "https://rurubu.jp/andmore/spot/80032440"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日",
+   "title_en": "Rainy day",
+   "steps": [
+    {
+     "t": "9:30",
+     "x_ja": "三段壁洞窟（屋内）",
+     "x_en": "Sandanbeki cave (indoors)"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "とれとれ市場",
+     "x_en": "Toretore market"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "南方熊楠記念館",
+     "x_en": "Kumagusu Museum"
+    }
+   ],
+   "src": [
+    "https://rurubu.jp/andmore/spot/80032416",
+    "https://rurubu.jp/andmore/spot/80032440",
+    "https://rurubu.jp/andmore/spot/80032405"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "engetsu-v",
+   "name_ja": "円月島",
+   "name_en": "Engetsu island",
+   "text_ja": "穴の開いた島の向こうに沈む夕日。",
+   "text_en": "Sunset beyond the arched islet.",
+   "best_ja": "夕方",
+   "best_en": "Sunset",
+   "src": [
+    "https://skywardplus.jal.co.jp/hanto/plus_one/engetsuto/"
+   ]
+  },
+  {
+   "id": "senjojiki-v",
+   "name_ja": "千畳敷",
+   "name_en": "Senjojiki",
+   "text_ja": "太平洋に張り出した岩畳。",
+   "text_en": "Rock terraces over the Pacific.",
+   "best_ja": "夕方",
+   "best_en": "Evening",
+   "src": [
+    "https://www.nta.co.jp/media/tripa/articles/RWEZn"
+   ]
+  },
+  {
+   "id": "sandanbeki-v",
+   "name_ja": "三段壁",
+   "name_en": "Sandanbeki",
+   "text_ja": "断崖と打ち寄せる波。",
+   "text_en": "Cliffs and breaking waves.",
+   "best_ja": "昼",
+   "best_en": "Daytime",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80032416"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "shirarahama-st",
+   "name_ja": "白良浜沿い",
+   "name_en": "Along Shirarahama",
+   "text_ja": "浜に沿ってホテルと飲食店が並ぶ通り。",
+   "text_en": "Hotels and restaurants along the beach.",
+   "src": [
+    "https://www.nta.co.jp/media/tripa/articles/RWEZn"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-saki",
+   "text_ja": "崎の湯で太平洋際の露天風呂（500円）。",
+   "text_en": "Bathe at Saki-no-yu (¥500).",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80032418"
+   ]
+  },
+  {
+   "id": "mh-engetsu",
+   "text_ja": "円月島の夕景を見る。",
+   "text_en": "Watch sunset at Engetsu island.",
+   "src": [
+    "https://skywardplus.jal.co.jp/hanto/plus_one/engetsuto/"
+   ]
+  },
+  {
+   "id": "mh-toretore",
+   "text_ja": "「とれとれ市場」で海鮮丼。",
+   "text_en": "Seafood bowl at Toretore market.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80032440"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-bus",
+   "text_ja": "JR白浜駅から各名所へは「明光バス」。",
+   "text_en": "Meiko buses run from JR Shirahama to the sights.",
+   "src": [
+    "https://www.nta.co.jp/media/tripa/articles/RWEZn"
+   ]
+  },
+  {
+   "id": "acc-lift",
+   "text_ja": "「三段壁洞窟」へはエレベーターで降ります。",
+   "text_en": "Sandanbeki cave is reached by lift.",
+   "src": [
+    "https://kids.rurubu.jp/article/80948"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

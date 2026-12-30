@@ -1,0 +1,741 @@
+{
+ "town_ja": [
+  "谷町四丁目は大阪城の南西の角にあるオフィス街。上町台地の北の端で、東に大阪城、南に難波宮跡、その南に空堀と玉造が続きます。",
+  "7世紀に難波宮が置かれた土地で、16世紀に豊臣秀吉が大坂城を築き、1614〜1615年の大坂の陣で落城しました。玉造には冬の陣の真田丸の跡と伝わる場所が残ります。",
+  "食は空堀商店街の長屋の店。2011年に始まった旧ヤム邸 空堀店のカレー、谷四の洋食屋ふじ家のハンバーグ。"
+ ],
+ "town_en": [
+  "An office district at the south-west corner of Osaka Castle, on the north tip of the Uemachi plateau: the castle to the east, Naniwa Palace site to the south, then Karahori and Tamatsukuri.",
+  "The 7th-century Naniwa Palace stood here; Hideyoshi built his castle in the 16th century and it fell in the 1614–15 sieges. Tamatsukuri keeps a site said to be Sanada's Winter Siege fortification.",
+  "Eat in Karahori's row houses — curry at Kyu Yamu-tei (since 2011) — or a hamburg steak at Yoshokuya Fujiya near Tanimachi 4-chome."
+ ],
+ "sight_notes": {
+  "osakajo": {
+   "tip_ja": "大手門から入り、桜門、天守へ。天守は8階が展望台で、エレベーターは混む時間があります。",
+   "tip_en": "Enter by Otemon, through Sakuramon to the keep; the 8th floor is the lookout and lifts queue at busy times.",
+   "miss_ja": "豊臣時代の石垣を見せる「豊臣石垣館」は天守閣の入館料が必要（9:00〜18:00）。",
+   "miss_en": "The Toyotomi Stone Wall Museum needs a keep ticket (9:00–18:00).",
+   "combo_ja": "西の丸庭園は別料金（2026年4月から300円の掲載）で、桜の時期に天守を望めます。",
+   "combo_en": "Nishinomaru Garden is separate (¥300 from April 2026 per listing), framing the keep in cherry season.",
+   "src": [
+    "https://watabi.org/articles/osaka-castle-guide",
+    "https://osaka-info.jp/special/dc/event/detail604/",
+    "https://www.city.osaka.lg.jp/seisakukikakushitsu/cmsfiles/contents/0000623/623696/flip01.pdf"
+   ]
+  },
+  "museum": {
+   "tip_ja": "谷町四丁目駅から徒歩約3分。エレベーターで10階へ上がり、下の階へ順に下ります。",
+   "tip_en": "About 3 min from Tanimachi 4-chome; take the lift to the 10th floor and work down.",
+   "miss_ja": "特別展は別料金。",
+   "miss_en": "Special exhibitions cost extra.",
+   "src": [
+    "https://www.museum.or.jp/museum/10620",
+    "https://www.jalan.net/kankou/spt_guide000000171303/"
+   ]
+  },
+  "naniwanomiya": {
+   "tip_ja": "2050年の難波宮遷都1400年に向けて整備が進められ、発掘現場が一般公開される日があります（2026年12月19日など）。",
+   "tip_en": "Works continue toward the 1,400th anniversary in 2050; excavations are sometimes opened to the public (e.g. 19 December 2026).",
+   "src": [
+    "https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000537/537939/gaiyou.pdf",
+    "https://www.city.osaka.lg.jp/hodoshiryo/kyoiku/0000693828.html"
+   ]
+  },
+  "plum": {
+   "tip_ja": "梅林は大阪城の東、JR森ノ宮駅・大阪城公園駅からの方が近い。",
+   "tip_en": "The grove is on the castle's east side, nearer JR Morinomiya and Osakajokoen stations.",
+   "src": [
+    "https://matcha-jp.com/jp/23913",
+    "https://www.newotani.co.jp/osaka/event/plumgrove/"
+   ]
+  },
+  "karahori": {
+   "tip_ja": "谷町六丁目駅から東西どちらへも歩けます。路地の長屋を改装した店も回れます。",
+   "tip_en": "Walk either way from Tanimachi 6-chome; duck into alleys for converted row-house complexes.",
+   "src": [
+    "https://osaka-info.jp/experience/ja/osaka/spot/520"
+   ]
+  },
+  "sanko": {
+   "tip_ja": "長堀鶴見緑地線の玉造駅から徒歩2分、JR玉造駅から「幸村ロード」を通って徒歩5分。",
+   "tip_en": "2 min from Tamatsukuri on the Nagahori Tsurumi-ryokuchi Line, 5 min from JR Tamatsukuri via 'Yukimura Road'.",
+   "miss_ja": "近くの心眼寺と真田山公園も真田丸の古戦場とされます。",
+   "miss_en": "Nearby Shingan-ji and Sanadayama Park are also counted as Sanada-maru battlefield.",
+   "src": [
+    "https://osaka-info.jp/spot/sankojinja/",
+    "https://osaka-info.jp/modelcourse/course-sanada-yukimura-walk/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "tenmabashi",
+   "band": "walk",
+   "name_ja": "天満橋と八軒家浜",
+   "name_en": "Tenmabashi & Hachikenyahama",
+   "short_ja": "川の船着き場",
+   "short_en": "Riverside pier",
+   "kind_label_ja": "水辺",
+   "kind_label_en": "Riverside",
+   "lat": 34.6905,
+   "lon": 135.516,
+   "min": 10,
+   "what_ja": "大川沿いの船着き場・八軒家浜。江戸時代は京と大坂を結ぶ三十石船の港でした。水上バスの発着もあります。",
+   "what_en": "Hachikenyahama pier on the Okawa, once the port for the Kyoto–Osaka riverboats; some water buses stop here.",
+   "do_ja": [
+    "川沿いの遊歩道",
+    "水上バス"
+   ],
+   "do_en": [
+    "Riverside promenade",
+    "Water bus"
+   ],
+   "route_ja": "谷町四丁目から谷町筋を北へ徒歩約10分。谷町線で1駅",
+   "route_en": "About 10 min north along Tanimachi-suji, or one stop on the Tanimachi Line",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "遊歩道はいつでも歩けます",
+   "last_en": "Always open",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "yen": 0,
+   "season_ja": "桜は3月下旬〜4月上旬",
+   "season_en": "Cherry blossom late March–early April",
+   "src": [
+    "https://osaka-info.jp/spot/suijo-bus-aqua-liner2022/",
+    "https://www.atpress.ne.jp/news/6663280"
+   ],
+   "area": "kyobashi"
+  },
+  {
+   "id": "tamatsukuri",
+   "band": "walk",
+   "name_ja": "玉造（真田丸の跡）",
+   "name_en": "Tamatsukuri (Sanada-maru)",
+   "short_ja": "幸村ロードと三光神社",
+   "short_en": "Yukimura Road and Sanko Shrine",
+   "kind_label_ja": "史跡",
+   "kind_label_en": "Historic site",
+   "lat": 34.6727,
+   "lon": 135.5292,
+   "min": 20,
+   "what_ja": "大坂冬の陣の出城・真田丸の跡と伝わる一帯。三光神社の抜け穴、心眼寺、真田山公園。",
+   "what_en": "The area said to be the Sanada-maru outwork: Sanko Shrine's tunnel, Shingan-ji, Sanadayama Park.",
+   "do_ja": [
+    "真田の抜け穴",
+    "幸村の像"
+   ],
+   "do_en": [
+    "The Sanada tunnel",
+    "Yukimura's statue"
+   ],
+   "route_ja": "長堀鶴見緑地線で谷町六丁目から玉造（2駅）、徒歩2分",
+   "route_en": "Nagahori Tsurumi-ryokuchi Line two stops from Tanimachi 6-chome to Tamatsukuri, then 2 min",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "境内は日中",
+   "last_en": "Daytime",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "yen": 0,
+   "season_ja": "中風除祈願大祭は6月1日から7日間",
+   "season_en": "Prayer festival from 1 June for 7 days",
+   "src": [
+    "https://osaka-info.jp/spot/sankojinja/",
+    "https://www.travel.co.jp/guide/article/14958/"
+   ]
+  },
+  {
+   "id": "nakanoshima",
+   "band": "30",
+   "name_ja": "中之島と北浜",
+   "name_en": "Nakanoshima & Kitahama",
+   "short_ja": "赤れんがの公会堂と美術館",
+   "short_en": "Red-brick hall and museums",
+   "kind_label_ja": "近代建築",
+   "kind_label_en": "Heritage",
+   "lat": 34.6925,
+   "lon": 135.5045,
+   "min": 15,
+   "what_ja": "1918年の中央公会堂、東洋陶磁美術館、北浜レトロ。",
+   "what_en": "The 1918 Public Hall, ceramics museum and Kitahama Retro.",
+   "do_ja": [
+    "中央公会堂",
+    "北浜レトロでアフタヌーンティー"
+   ],
+   "do_en": [
+    "Public Hall",
+    "Afternoon tea at Kitahama Retro"
+   ],
+   "route_ja": "天満橋から京阪で北浜（1駅）、または大川沿いを西へ徒歩約20分",
+   "route_en": "Keihan one stop from Tenmabashi to Kitahama, or 20 min along the river",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "美術館は月曜休み",
+   "last_en": "Museums close Mondays",
+   "cost_ja": "京阪で170円前後",
+   "cost_en": "About ¥170 on Keihan",
+   "yen": 170,
+   "season_ja": "バラは5月と10月",
+   "season_en": "Roses in May and October",
+   "src": [
+    "https://osaka-info.jp/spot/osaka-central-public-hall/",
+    "https://osaka-info.jp/spot/kitahama-retro-building/"
+   ],
+   "area": "nakanoshima"
+  },
+  {
+   "id": "tenmangu",
+   "band": "30",
+   "name_ja": "大阪天満宮と天神橋筋",
+   "name_en": "Osaka Tenmangu & Tenjinbashi-suji",
+   "short_ja": "天神祭の神社と長い商店街",
+   "short_en": "Tenjin Festival shrine and long arcade",
+   "kind_label_ja": "神社・商店街",
+   "kind_label_en": "Shrine & arcade",
+   "lat": 34.6957,
+   "lon": 135.5125,
+   "min": 10,
+   "what_ja": "949年創建の大阪天満宮と、北へ約2.6kmの天神橋筋商店街。",
+   "what_en": "Osaka Tenmangu (949) and the 2.6 km arcade north.",
+   "do_ja": [
+    "天満宮",
+    "天神橋筋の食べ歩き"
+   ],
+   "do_en": [
+    "The shrine",
+    "Grazing up the arcade"
+   ],
+   "route_ja": "谷町線で谷町四丁目から南森町（2駅）",
+   "route_en": "Tanimachi Line two stops to Minami-morimachi",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "商店街の店は夜まで",
+   "last_en": "Shops open into the evening",
+   "cost_ja": "Osaka Metroで190円",
+   "cost_en": "¥190 on Osaka Metro",
+   "yen": 190,
+   "season_ja": "天神祭は7月24・25日",
+   "season_en": "Tenjin Festival 24–25 July",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/12016/",
+    "https://osaka-info.jp/event/osakatenmangu-tenjinsai/"
+   ],
+   "area": "tenma"
+  },
+  {
+   "id": "shitennoji",
+   "band": "30",
+   "name_ja": "四天王寺",
+   "name_en": "Shitennoji",
+   "short_ja": "593年の聖徳太子の寺",
+   "short_en": "Prince Shotoku's temple of 593",
+   "kind_label_ja": "寺",
+   "kind_label_en": "Temple",
+   "lat": 34.654,
+   "lon": 135.5165,
+   "min": 10,
+   "what_ja": "593年に聖徳太子が建てたとされる寺。毎月21・22日の縁日。",
+   "what_en": "Said to be founded in 593; fairs on the 21st and 22nd.",
+   "do_ja": [
+    "中心伽藍",
+    "21日の縁日"
+   ],
+   "do_en": [
+    "The central precinct",
+    "The 21st-day fair"
+   ],
+   "route_ja": "谷町線で谷町四丁目から四天王寺前夕陽ケ丘（3駅）",
+   "route_en": "Tanimachi Line three stops to Shitennoji-mae Yuhigaoka",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "中心伽藍は8:30〜16:30ごろ",
+   "last_en": "Central precinct about 8:30–16:30",
+   "cost_ja": "中心伽藍は大人300円",
+   "cost_en": "Central precinct ¥300",
+   "yen": 300,
+   "season_ja": "縁日は毎月21・22日",
+   "season_en": "Fairs on the 21st and 22nd",
+   "src": [
+    "https://www.shitennoji.or.jp/",
+    "https://osaka-info.jp/spot/shitennoji/"
+   ],
+   "area": "tennoji"
+  },
+  {
+   "id": "tsuruhashi",
+   "band": "30",
+   "name_ja": "鶴橋の市場",
+   "name_en": "Tsuruhashi markets",
+   "short_ja": "焼肉とキムチ",
+   "short_en": "Yakiniku and kimchi",
+   "kind_label_ja": "市場",
+   "kind_label_en": "Market",
+   "lat": 34.6655,
+   "lon": 135.53,
+   "min": 10,
+   "what_ja": "駅の高架下から広がる韓国の食材と焼肉の市場。",
+   "what_en": "Korean groceries and yakiniku from under the tracks.",
+   "do_ja": [
+    "キムチの量り売り",
+    "焼肉の昼"
+   ],
+   "do_en": [
+    "Kimchi by weight",
+    "Yakiniku lunch"
+   ],
+   "route_ja": "JR大阪環状線で森ノ宮から鶴橋（2駅）、または千日前線で谷町九丁目から鶴橋",
+   "route_en": "JR Loop Line two stops from Morinomiya, or Sennichimae Line from Tanimachi 9-chome",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "市場の多くは夕方まで",
+   "last_en": "Most stalls until early evening",
+   "cost_ja": "JRで160円前後",
+   "cost_en": "About ¥160 on JR",
+   "yen": 160,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://osaka-info.jp/spot/tsuruhashi-shopping-district/"
+   ],
+   "area": "tsuruhashi"
+  },
+  {
+   "id": "nara",
+   "band": "90",
+   "name_ja": "奈良公園",
+   "name_en": "Nara Park",
+   "short_ja": "鶴橋から近鉄で",
+   "short_en": "Kintetsu from Tsuruhashi",
+   "kind_label_ja": "古都",
+   "kind_label_en": "Old capital",
+   "lat": 34.685,
+   "lon": 135.843,
+   "min": 45,
+   "what_ja": "東大寺の大仏、春日大社、鹿。",
+   "what_en": "Todaiji's Great Buddha, Kasuga Taisha and the deer.",
+   "do_ja": [
+    "東大寺の大仏殿",
+    "鹿せんべい"
+   ],
+   "do_en": [
+    "Todaiji's Great Buddha Hall",
+    "Deer crackers"
+   ],
+   "route_ja": "環状線で鶴橋へ出て、近鉄奈良線の快速急行で近鉄奈良（鶴橋から約35分）",
+   "route_en": "Loop Line to Tsuruhashi, then Kintetsu rapid express to Kintetsu-Nara (about 35 min)",
+   "freq_ja": "快速急行は1時間に数本",
+   "freq_en": "Several rapid expresses an hour",
+   "last_ja": "夜まで本数があります",
+   "last_en": "Trains run late",
+   "cost_ja": "鶴橋から片道680円前後",
+   "cost_en": "About ¥680 from Tsuruhashi",
+   "yen": 680,
+   "season_ja": "紅葉は11月",
+   "season_en": "Autumn colour in November",
+   "src": [
+    "https://www.kintetsu.co.jp/",
+    "https://www.visitnara.jp/venues/A00405/"
+   ],
+   "area": "nara"
+  }
+ ],
+ "food": [
+  {
+   "id": "curry",
+   "name_ja": "長屋のスパイスカレー",
+   "name_en": "Spice curry in a row house",
+   "what_ja": "大阪はスパイスカレーの店が多い町。空堀の旧ヤム邸は築130年の家を改装した店で、昼は日替わりの3種類。",
+   "what_en": "Osaka is a spice-curry town; Kyu Yamu-tei in Karahori serves three daily curries in a 130-year-old house.",
+   "order_ja": "日替わりのカレー（あいがけ）",
+   "order_en": "Daily curry combination",
+   "where_ja": "旧ヤム邸 空堀店",
+   "where_en": "Kyu Yamu-tei Karahori",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tabelog.com/osaka/A2701/A270204/27060944/",
+    "https://www.timeout.jp/osaka/ja/レストラン/kyu-yamu-tei-karahori"
+   ]
+  },
+  {
+   "id": "yoshoku",
+   "name_ja": "洋食のハンバーグ定食",
+   "name_en": "Yoshoku hamburg steak set",
+   "what_ja": "谷四のオフィス街の昼の定番。洋食屋ふじ家は厚いハンバーグで知られます。",
+   "what_en": "An office-district lunch staple; Yoshokuya Fujiya is known for its thick hamburg steak.",
+   "order_ja": "ハンバーグ定食",
+   "order_en": "Hamburg steak set",
+   "where_ja": "洋食屋 ふじ家",
+   "where_en": "Yoshokuya Fujiya",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tabelog.com/matome/17221/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "yamutei",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "旧ヤム邸 空堀店",
+   "name_en": "Kyu Yamu-tei (Karahori)",
+   "why_ja": "築130年の日本家屋を改装し、2011年に空堀で始まったカレーの店。昼は料理人が決める日替わりの3種類。",
+   "why_en": "A curry house opened in 2011 in a 130-year-old Karahori house; three daily curries chosen by the cook.",
+   "order_ja": "カレーのあいがけ",
+   "order_en": "Curry combination",
+   "hours_ja": "昼11:30〜14:30、夜18:00〜21:30（水〜土の掲載）",
+   "hours_en": "Lunch 11:30–14:30, dinner 18:00–21:30 (Wed–Sat per listing)",
+   "station_ja": "谷町六丁目駅4番出口から徒歩約4分（谷町6-4-23）",
+   "station_en": "About 4 min from Tanimachi 6-chome exit 4 (Tanimachi 6-4-23)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://tabelog.com/osaka/A2701/A270204/27060944/",
+    "https://www.timeout.jp/osaka/ja/レストラン/kyu-yamu-tei-karahori"
+   ]
+  },
+  {
+   "id": "fujiya",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "洋食屋 ふじ家",
+   "name_en": "Yoshokuya Fujiya",
+   "why_ja": "谷町四丁目の洋食屋。厚いハンバーグの定食、クリームコロッケ、とんかつ。",
+   "why_en": "A yoshoku diner near Tanimachi 4-chome: thick hamburg steak sets, cream croquettes, tonkatsu.",
+   "order_ja": "ハンバーグ定食",
+   "order_en": "Hamburg steak set",
+   "station_ja": "谷町四丁目駅から徒歩約6分",
+   "station_en": "About 6 min from Tanimachi 4-chome",
+   "checked": "2026-12-30",
+   "src": [
+    "https://tabelog.com/matome/17221/",
+    "https://retty.me/restaurant/100000026880/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "plum",
+   "months": [
+    2,
+    3
+   ],
+   "name_ja": "大阪城公園の梅林",
+   "name_en": "Osaka Castle plum grove",
+   "when_ja": "2月上旬〜3月中旬",
+   "when_en": "Early February–mid-March",
+   "what_ja": "約100品種・1,200本以上が順に咲きます。",
+   "what_en": "About 100 varieties, over 1,200 trees, blooming in turn.",
+   "src": [
+    "https://www.newotani.co.jp/osaka/event/plumgrove/",
+    "https://matcha-jp.com/jp/23913"
+   ]
+  },
+  {
+   "id": "sakura",
+   "months": [
+    3,
+    4
+   ],
+   "name_ja": "大阪城の桜",
+   "name_en": "Cherry blossom at Osaka Castle",
+   "when_ja": "3月下旬〜4月上旬",
+   "when_en": "Late March–early April",
+   "what_ja": "西の丸庭園や堀沿いの桜。天守閣は開館時間を延ばす日があります。",
+   "what_en": "Cherries in Nishinomaru Garden and along the moats; the keep extends hours on some days.",
+   "src": [
+    "https://www.museum.or.jp/museum/5368",
+    "https://www.atpress.ne.jp/news/6663280"
+   ]
+  },
+  {
+   "id": "sanko",
+   "months": [
+    6
+   ],
+   "name_ja": "三光神社の中風除祈願大祭",
+   "name_en": "Sanko Shrine prayer festival",
+   "when_ja": "毎年6月1日から7日間",
+   "when_en": "From 1 June for 7 days",
+   "what_ja": "全国で唯一の中風除けの神をまつる神社の大祭。",
+   "what_en": "The festival of the only shrine in Japan dedicated to protection from stroke.",
+   "src": [
+    "https://osaka-info.jp/spot/sankojinja/"
+   ]
+  },
+  {
+   "id": "naniwa-dig",
+   "months": [
+    12
+   ],
+   "name_ja": "難波宮跡の発掘現場の公開",
+   "name_en": "Naniwa Palace excavation open day",
+   "when_ja": "不定期（2026年は12月19日）",
+   "when_en": "Occasional (19 December 2026)",
+   "what_ja": "大阪市教育委員会が発掘調査の現場を一般に公開する日。",
+   "what_en": "The city board of education opens a current dig to the public.",
+   "src": [
+    "https://www.city.osaka.lg.jp/hodoshiryo/kyoiku/0000693828.html"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "tuesday",
+   "text_ja": "「大阪歴史博物館」は火曜休み（祝日なら翌日）。月曜休みの多い中之島の美術館と逆です。",
+   "text_en": "The Osaka Museum of History closes on Tuesdays (next day after a holiday) — the opposite of Nakanoshima's Monday-closing museums.",
+   "src": [
+    "https://www.museum.or.jp/museum/10620"
+   ]
+  },
+  {
+   "id": "price",
+   "text_ja": "天守閣の入館料は2025年4月に600円から1,200円に上がりました。古いガイドの600円は今は違います。",
+   "text_en": "The keep's fee doubled from ¥600 to ¥1,200 in April 2025 — older guides are out of date.",
+   "src": [
+    "https://watabi.org/articles/osaka-castle-guide",
+    "https://osaka-info.jp/special/dc/event/detail604/"
+   ]
+  },
+  {
+   "id": "walk",
+   "text_ja": "谷町四丁目から天守までは大手門経由で徒歩約20分、坂と階段があります。天守だけなら森ノ宮・大阪城公園から入る道も同じくらいです。",
+   "text_en": "From Tanimachi 4-chome to the keep is about 20 min via Otemon with slopes and steps; it's similar from Morinomiya or Osakajokoen.",
+   "src": [
+    "https://www.museum.or.jp/museum/5368"
+   ]
+  },
+  {
+   "id": "tunnel",
+   "text_ja": "三光神社の「真田の抜け穴」は鉄の門で閉じていて、中には入れません。",
+   "text_en": "Sanko Shrine's 'Sanada tunnel' is gated shut — you can't go in.",
+   "src": [
+    "https://osaka-info.jp/spot/sankojinja/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "大阪城を上から、それから中へ",
+   "title_en": "Osaka Castle from above, then inside",
+   "steps": [
+    {
+     "t": "9:30",
+     "x_ja": "大阪歴史博物館の10階から大阪城と難波宮跡を見る",
+     "x_en": "See the castle and palace site from the history museum's 10th floor"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "難波宮跡の大極殿の基壇に立つ",
+     "x_en": "Stand on the Naniwa Palace hall platform"
+    },
+    {
+     "t": "11:40",
+     "x_ja": "大手門から天守閣へ",
+     "x_en": "Otemon gate to the keep"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "空堀商店街で昼",
+     "x_en": "Lunch on Karahori"
+    }
+   ],
+   "src": [
+    "https://www.museum.or.jp/museum/10620",
+    "https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000537/537939/gaiyou.pdf",
+    "https://osaka-info.jp/experience/ja/osaka/spot/520"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "豊臣と真田の1日",
+   "title_en": "A day of Toyotomi and Sanada",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "天守閣と豊臣石垣館",
+     "x_en": "The keep and Toyotomi Stone Wall Museum"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "梅林（2月）か西の丸庭園（桜の時期）",
+     "x_en": "Plum grove (Feb) or Nishinomaru Garden (cherry season)"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "空堀で昼",
+     "x_en": "Lunch in Karahori"
+    },
+    {
+     "t": "14:30",
+     "x_ja": "玉造の三光神社、真田の抜け穴",
+     "x_en": "Sanko Shrine and the Sanada tunnel in Tamatsukuri"
+    },
+    {
+     "t": "15:30",
+     "x_ja": "心眼寺と真田山公園",
+     "x_en": "Shingan-ji and Sanadayama Park"
+    }
+   ],
+   "src": [
+    "https://www.city.osaka.lg.jp/seisakukikakushitsu/cmsfiles/contents/0000623/623696/flip01.pdf",
+    "https://osaka-info.jp/modelcourse/course-sanada-yukimura-walk/"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日：博物館と天守の中",
+   "title_en": "Rainy day: museum and the keep",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "大阪歴史博物館（火曜休み）",
+     "x_en": "Osaka Museum of History (closed Tue)"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "谷四で洋食の昼",
+     "x_en": "Yoshoku lunch in Tanimachi"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "タクシーで天守閣へ、中の展示",
+     "x_en": "Taxi to the keep for its galleries"
+    }
+   ],
+   "src": [
+    "https://www.museum.or.jp/museum/10620",
+    "https://tabelog.com/matome/17221/"
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "子ども連れ：城と公園",
+   "title_en": "With kids: castle and park",
+   "steps": [
+    {
+     "t": "9:30",
+     "x_ja": "天守閣（中学生以下無料）",
+     "x_en": "The keep (free for 15 and under)"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "大阪城公園で遊ぶ",
+     "x_en": "Play in Osaka Castle Park"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "歴史博物館の9階の江戸の大坂の模型",
+     "x_en": "Edo-Osaka models on the museum's 9th floor"
+    }
+   ],
+   "src": [
+    "https://osaka-info.jp/special/dc/event/detail604/",
+    "https://www.museum.or.jp/museum/10620"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "museum10",
+   "name_ja": "大阪歴史博物館の10階の窓",
+   "name_en": "History museum 10th-floor windows",
+   "text_ja": "難波宮跡の向こうに大阪城の天守と森。",
+   "text_en": "Osaka Castle's keep and woods beyond the palace site.",
+   "best_ja": "昼",
+   "best_en": "Daytime",
+   "src": [
+    "https://www.museum.or.jp/museum/10620"
+   ]
+  },
+  {
+   "id": "nishinomaru",
+   "name_ja": "西の丸庭園からの天守",
+   "name_en": "Keep from Nishinomaru Garden",
+   "text_ja": "芝生と桜越しに天守を見ます。",
+   "text_en": "The keep over lawn and cherry trees.",
+   "best_ja": "3月下旬〜4月上旬",
+   "best_en": "Late March–early April",
+   "src": [
+    "https://watabi.org/articles/osaka-castle-guide"
+   ]
+  },
+  {
+   "id": "tenshu8",
+   "name_ja": "天守閣8階の展望台",
+   "name_en": "Keep's 8th-floor lookout",
+   "text_ja": "石垣と堀、周りのビル街を見下ろします。",
+   "text_en": "Over the walls, moats and surrounding towers.",
+   "best_ja": "開館直後",
+   "best_en": "Right at opening",
+   "src": [
+    "https://www.museum.or.jp/museum/5368"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "karahori-st",
+   "name_ja": "空堀商店街",
+   "name_en": "Karahori shopping street",
+   "text_ja": "上町筋から谷町筋をまたいで松屋町筋まで約800m。明治の終わりに始まり、戦後すぐ復興した商店街。",
+   "text_en": "About 800 m from Uemachi-suji across Tanimachi-suji to Matsuyamachi-suji, begun in the late Meiji era and quickly rebuilt after the war.",
+   "src": [
+    "https://osaka-info.jp/experience/ja/osaka/spot/520"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-daigokuden",
+   "text_ja": "難波宮跡の大極殿の基壇に上る（無料）。",
+   "text_en": "Climb the Naniwa Palace hall platform (free).",
+   "src": [
+    "https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000537/537939/gaiyou.pdf"
+   ]
+  },
+  {
+   "id": "mh-ishigaki",
+   "text_ja": "豊臣石垣館で地下に眠る秀吉時代の石垣を見る（天守閣の入館料が必要）。",
+   "text_en": "See Hideyoshi-era walls in the Toyotomi Stone Wall Museum (keep ticket needed).",
+   "src": [
+    "https://www.city.osaka.lg.jp/seisakukikakushitsu/cmsfiles/contents/0000623/623696/flip01.pdf"
+   ]
+  },
+  {
+   "id": "mh-sanko",
+   "text_ja": "玉造の三光神社で「真田の抜け穴」の入口を見る。",
+   "text_en": "See the entrance of the 'Sanada tunnel' at Sanko Shrine.",
+   "src": [
+    "https://osaka-info.jp/spot/sankojinja/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-museum",
+   "text_ja": "「大阪歴史博物館」はエレベーターで各階へ。ベビーカーや車いすで回れます。",
+   "text_en": "The Osaka Museum of History has lifts to every floor, fine for strollers and wheelchairs.",
+   "src": [
+    "https://www.museum.or.jp/museum/10620"
+   ]
+  },
+  {
+   "id": "acc-castle",
+   "text_ja": "大阪城の天守までは坂と石段があり、天守の中はエレベーターがあっても8階の展望台へは階段の部分があります。",
+   "text_en": "Reaching the keep involves slopes and steps; inside there is a lift but the 8th-floor lookout needs some stairs.",
+   "src": [
+    "https://www.museum.or.jp/museum/5368"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

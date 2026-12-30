@@ -1,0 +1,129 @@
+{
+ "tagline_ja": "1966年開業の中野ブロードウェイとまんだらけ、8段ソフト、Wスープ発祥とされる青葉、新井薬師と哲学堂",
+ "tagline_en": "Nakano Broadway (1966) and Mandarake, the 8-layer soft serve, Aoba's 'double soup' ramen, Arai Yakushi and Tetsugakudo",
+ "intro_ja": "中野は新宿からJR中央線で約4分の街です。北口のアーケード「中野サンモール」の先に、1966年に日本初の商業住宅複合ビルとして開業した中野ブロードウェイがあり、1980年にここで始まった古書店まんだらけをはじめ、漫画・フィギュア・時計・カメラの専門店が200店以上入ります。地下1階のデイリーチコの8段ソフト、1996年創業でWスープ発祥とされる青葉。北へ歩くと目の薬師として知られる新井薬師、井上円了がつくった哲学堂公園。",
+ "intro_en": "Nakano is about 4 min from Shinjuku on the JR Chuo Line. Beyond the Nakano Sun Mall arcade north of the station stands Nakano Broadway, opened in 1966 as Japan's first mixed retail-residential building, with 200+ specialist shops — manga, figures, watches, cameras — led by Mandarake, which started here in 1980. Daily Chiko's 8-layer soft serve is in the basement, and Aoba (1996) is credited with the 'double soup' ramen. Further north are Arai Yakushi, known for eye ailments, and Tetsugakudo Park, created by the philosopher Inoue Enryo.",
+ "known_for": [
+  "anime-pop",
+  "shopping",
+  "street-food",
+  "local-life"
+ ],
+ "feel": {
+  "price": 1,
+  "pace": "lively",
+  "night": "busy",
+  "best_time_ja": "ブロードウェイは昼過ぎ〜夕方（多くの店は昼から）",
+  "best_time_en": "Broadway from early afternoon (most shops open around noon)"
+ },
+ "stay_if_ja": [
+  "新宿へ中央線で数分、宿代を抑えたい"
+ ],
+ "stay_if_en": [
+  "You want a cheaper base a few minutes from Shinjuku"
+ ],
+ "skip_if_ja": [
+  "寺社や庭園を中心に回りたい"
+ ],
+ "skip_if_en": [
+  "Temples and gardens are your focus"
+ ],
+ "highlights": [
+  {
+   "id": "broadway",
+   "name_ja": "中野ブロードウェイ",
+   "name_en": "Nakano Broadway",
+   "type": "shopping",
+   "desc_ja": "1966年開業。まんだらけなど200以上の専門店。",
+   "desc_en": "Opened 1966; 200+ specialist shops including Mandarake.",
+   "mins": 120,
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Nakano Broadway",
+   "wikipedia_en": "Nakano Broadway",
+   "lat": 35.7088,
+   "lon": 139.666
+  },
+  {
+   "id": "araiyakushi",
+   "name_ja": "新井薬師（梅照院）",
+   "name_en": "Arai Yakushi (Baishoin)",
+   "type": "culture",
+   "desc_ja": "目の薬師。8のつく日に縁日「八の市」。",
+   "desc_en": "The 'eye Yakushi'; fairs on days ending in 8.",
+   "mins": 30,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [],
+   "commons_query": "Arai Yakushi",
+   "wikipedia_en": "Arai Yakushi",
+   "lat": 35.7155,
+   "lon": 139.6693
+  },
+  {
+   "id": "tetsugakudo",
+   "name_ja": "哲学堂公園",
+   "name_en": "Tetsugakudo Park",
+   "type": "nature",
+   "desc_ja": "井上円了の哲学の公園。77か所の建物・石像。国の名勝。",
+   "desc_en": "Inoue Enryo's 'philosophy park' with 77 features; a national Place of Scenic Beauty.",
+   "mins": 60,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Tetsugakudo Park",
+   "wikipedia_en": "Tetsugakudō Park",
+   "lat": 35.719,
+   "lon": 139.6767
+  }
+ ],
+ "half_day": [
+  0,
+  1
+ ],
+ "budget": {
+  "lunch": [
+   900,
+   1500
+  ],
+  "dinner": [
+   2000,
+   4000
+  ],
+  "drink": [
+   400,
+   700
+  ],
+  "cafe": [
+   400,
+   800
+  ]
+ },
+ "local_take_ja": "ブロードウェイの店の多くは昼頃に開くため、午前は新井薬師や哲学堂、午後にブロードウェイ、という順が効率的です。",
+ "local_take_en": "Most Broadway shops open around noon, so mornings suit Arai Yakushi or Tetsugakudo, with Broadway in the afternoon.",
+ "good_to_know_ja": [
+  "JR中央線・総武線、東西線の中野駅",
+  "新井薬師へは西武新宿線の新井薬師前駅も近い"
+ ],
+ "good_to_know_en": [
+  "Nakano Station: JR Chuo/Sobu, Tozai Line",
+  "Arai-yakushi-mae on the Seibu Shinjuku Line is close to the temple"
+ ],
+ "sources": [
+  "https://www.gotokyo.org/jp/spot/72/index.html",
+  "https://fun-japan.jp/jp/articles/13370",
+  "https://www.city.tokyo-nakano.lg.jp/kanko/category-search/taberu.files/07.pdf",
+  "https://www.gotokyo.org/en/spot/398/index.html",
+  "https://www.gotokyo.org/jp/spot/1147/index.html"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

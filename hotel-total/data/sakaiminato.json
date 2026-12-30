@@ -1,0 +1,51 @@
+{
+ "id": "sakaiminato",
+ "name_ja": "境港",
+ "name_en": "Sakaiminato",
+ "prefecture_ja": "鳥取県",
+ "prefecture_en": "Tottori",
+ "region": "chugoku",
+ "tags": [
+  "heritage"
+ ],
+ "page_en": "https://tane-kobo.github.io/seed-sites/hotel-total/en/area/sakaiminato.html",
+ "page_ja": "https://tane-kobo.github.io/seed-sites/hotel-total/area/sakaiminato.html",
+ "generated": "2026-12-30",
+ "lodging_tax": [],
+ "taxi_fare": null,
+ "base_station": {
+  "name_ja": "境港",
+  "name_en": "境港",
+  "lat": 35.54469,
+  "lon": 133.22301,
+  "operators": [
+   "西日本旅客鉄道"
+  ]
+ },
+ "stations_within_10min_walk": 1,
+ "stations_within_20min_walk": 2,
+ "same_name_stations": [],
+ "sights": [
+  {
+   "name_en": "Mizuki Shigeru Road",
+   "name_ja": "水木しげるロード",
+   "nearest_station_ja": "境港",
+   "straight_line_m_from_base": 0
+  },
+  {
+   "name_en": "Mizuki Shigeru Museum",
+   "name_ja": "水木しげる記念館",
+   "nearest_station_ja": "境港",
+   "straight_line_m_from_base": 0
+  }
+ ],
+ "walk_assumption": "80 m per minute; straight-line distance between station coordinates",
+ "sources": [
+  {
+   "what": "stations and lines",
+   "name": "Based on National Land Numerical Information (Railway data, N02-24), MLIT Japan",
+   "license": "CC BY 4.0",
+   "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2024.html"
+  }
+ ]
+}

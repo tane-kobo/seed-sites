@@ -1,0 +1,83 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "order": 80,
+ "area": "omoromachi",
+ "name_ja": "栄町市場（那覇）",
+ "name_en": "Sakaemachi Market (Naha)",
+ "kind_ja": "戦後の市場と夜の飲み屋",
+ "kind_en": "Postwar market by day, tiny bars by night",
+ "hook_ja": "ゆいレール安里駅のすぐ前、戦後の復興期に生まれた約150店の市場。昼は惣菜と生鮮、夜は小さな居酒屋とバーに灯りがともります。",
+ "hook_en": "Right by Asato monorail station, a market of about 150 shops born in the postwar rebuilding: groceries and deli food by day, tiny izakaya and bars by night.",
+ "lat": 26.219,
+ "lon": 127.695,
+ "history": [
+  {
+   "text_ja": "「ひめゆり学徒隊」で知られる沖縄県立第一高等女学校と県師範学校女子部の跡地に、戦後の復興期に生まれた商店街です。1950年代に最も栄えました。",
+   "text_en": "The market grew in the postwar rebuilding on the site of the Okinawa First Prefectural Girls' High School and the women's normal school — the schools of the Himeyuri student corps — and peaked in the 1950s.",
+   "src": [
+    "https://www.mapple.net/article/51445/",
+    "https://www.chusho.meti.go.jp/keiei/sapoin/monozukuri300sha/shoutengai30/2014/S30.pdf"
+   ]
+  },
+  {
+   "text_ja": "老朽化や再開発計画の問題を経て、2007年から毎年6〜10月の最終土曜日に「栄町市場屋台祭り」が開かれています。",
+   "text_en": "Having weathered ageing buildings and redevelopment plans, it has held the Sakaemachi Market stall festival on the last Saturday of each month from June to October since 2007.",
+   "src": [
+    "https://ryukyushimpo.jp/news/region/entry-4044960.html"
+   ]
+  }
+ ],
+ "enjoy": [
+  {
+   "text_ja": "市場のすぐ外の「おでん東大」は、平日でも開店前に行列ができる店。沖縄のおでんの主役はテビチ（豚足）です。",
+   "text_en": "Oden Todai, just outside the market, has queues before opening even on weekdays; in Okinawan oden the star is tebichi (pig's trotter).",
+   "src": [
+    "https://www.mapple.net/article/51445/",
+    "https://tabelog.com/matome/32303/"
+   ]
+  },
+  {
+   "text_ja": "市場内には山羊料理の店（17〜23時、日曜休み）もあり、夜は路地の小さな店をはしごする人で賑わいます。",
+   "text_en": "Inside there is even a goat-meat restaurant (17:00–23:00, closed Sunday); at night the lanes fill with people hopping between tiny bars.",
+   "src": [
+    "https://tabelog.com/matome/18917/",
+    "https://www.mapple.net/article/51445/"
+   ]
+  }
+ ],
+ "hours": [
+  {
+   "text_ja": "昼の店は13〜17時ごろが中心（店により異なる）、居酒屋とバーは夕方から。屋台祭りは6〜10月の最終土曜日。",
+   "text_en": "Daytime shops trade mainly around 13:00–17:00 (varies), bars from evening; the stall festival is the last Saturday of each month, June–October.",
+   "src": [
+    "https://www.chusho.meti.go.jp/keiei/sapoin/monozukuri300sha/shoutengai30/2014/S30.pdf",
+    "https://ryukyushimpo.jp/news/region/entry-4044960.html"
+   ]
+  }
+ ],
+ "access": {
+  "text_ja": "ゆいレール安里駅から徒歩約2分。",
+  "text_en": "About 2 minutes' walk from Asato Station on the Yui Rail monorail.",
+  "src": [
+   "https://www.mapple.net/article/51445/"
+  ]
+ },
+ "etiquette": [
+  {
+   "text_ja": "夜の路地では「大声を出さない」「大人数で押しかけない」ことが基本です。",
+   "text_en": "At night keep voices down and don't arrive as a large group.",
+   "src": [
+    "https://news.mynavi.jp/premium/article/liquor-4/",
+    "https://www.mapple.net/article/51445/"
+   ]
+  },
+  {
+   "text_ja": "小さな店は現金のみのことが多く、千円札を用意すると支払いがすみやかです。",
+   "text_en": "Small bars are often cash-only; carry ¥1,000 notes.",
+   "src": [
+    "https://getnavi.jp/gourmet/889496/"
+   ]
+  }
+ ]
+}

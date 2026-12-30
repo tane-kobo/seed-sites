@@ -1,0 +1,145 @@
+{
+ "tagline_ja": "靖国通りの古書店街、100年続くカレーと冷やし中華、昭和の喫茶とビヤホール",
+ "tagline_en": "The Yasukuni-dori bookshop strip, century-old curry and cold noodles, Showa cafés and a 1909 beer hall",
+ "intro_ja": "神保町は、靖国通り沿いに約130の古書店が並ぶ世界有数の古本の町です。本を読みながら食べられるカレー店が多く、1924年創業の共栄堂は現存する最古の店。冷やし中華の元祖とも言われる揚子江菜館（明治39年創業）、1955年創業の喫茶さぼうる、1909年創業のビヤホール ランチョン。10月末から11月初めの神田古本まつりで町じゅうが本棚になります。",
+ "intro_en": "Jimbocho is one of the world's great secondhand-book towns, with about 130 bookshops along Yasukuni-dori. It's also a curry town — Kyoeido (1924) is the oldest survivor — plus Yosuko Saikan, said to have invented hiyashi chuka (founded 1906), the café Sabouru (1955) and the beer hall Luncheon (1909). In late October the Kanda Used Book Festival turns the whole street into one long bookshelf.",
+ "known_for": [
+  "culture",
+  "dining",
+  "shopping",
+  "local-life"
+ ],
+ "feel": {
+  "price": 1,
+  "pace": "calm",
+  "night": "quiet",
+  "best_time_ja": "平日の昼。10月下旬〜11月初めの神田古本まつり",
+  "best_time_en": "Weekday daytime; the Kanda Used Book Festival in late Oct–early Nov"
+ },
+ "stay_if_ja": [
+  "半蔵門線・新宿線・三田線の交わる便利で静かな町に泊まりたい"
+ ],
+ "stay_if_en": [
+  "You want a quiet, well-connected base (Hanzomon, Shinjuku and Mita lines)"
+ ],
+ "skip_if_ja": [
+  "本にも食べ歩きにも興味がない"
+ ],
+ "skip_if_en": [
+  "Neither books nor old-school food interest you"
+ ],
+ "highlights": [
+  {
+   "id": "books",
+   "name_ja": "神田古書店街",
+   "name_en": "Kanda used-book district",
+   "type": "shopping",
+   "desc_ja": "靖国通り沿いに約130店。専門分野ごとの古書店。",
+   "desc_en": "About 130 shops along Yasukuni-dori, each with its own specialism.",
+   "mins": 90,
+   "book": "no",
+   "tags": [
+    "rainy_day"
+   ],
+   "commons_query": "Jimbocho book town",
+   "wikipedia_en": "Jimbōchō",
+   "lat": 35.6959,
+   "lon": 139.7577
+  },
+  {
+   "id": "curry",
+   "name_ja": "神保町のカレー",
+   "name_en": "Jimbocho curry",
+   "type": "culture",
+   "desc_ja": "1924年創業の共栄堂のスマトラカレー、欧風カレーのボンディ。",
+   "desc_en": "Kyoeido's Sumatra curry (since 1924) and Bondy's European-style curry.",
+   "mins": 45,
+   "book": "no",
+   "tags": [],
+   "commons_query": "Jimbocho curry",
+   "wikipedia_en": "Jimbōchō",
+   "lat": 35.6955,
+   "lon": 139.759
+  },
+  {
+   "id": "sabouru",
+   "name_ja": "喫茶 さぼうる",
+   "name_en": "Sabouru",
+   "type": "culture",
+   "desc_ja": "1955年創業の喫茶。クリームソーダとピザトースト。",
+   "desc_en": "A café since 1955, known for cream soda and pizza toast.",
+   "mins": 45,
+   "book": "no",
+   "tags": [],
+   "commons_query": "Sabouru Jimbocho",
+   "wikipedia_en": "Jimbōchō",
+   "lat": 35.6963,
+   "lon": 139.759
+  },
+  {
+   "id": "eastgarden",
+   "name_ja": "皇居東御苑",
+   "name_en": "East Gardens of the Imperial Palace",
+   "type": "nature",
+   "desc_ja": "江戸城の本丸跡の庭園。入園無料、予約不要。",
+   "desc_en": "Gardens on the site of Edo Castle's main keep; free, no booking.",
+   "mins": 90,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "月・金曜休（祝日は公開、12/28〜1/3休）",
+   "when_en": "Closed Mon & Fri (open on holidays) and 28 Dec–3 Jan",
+   "book": "no",
+   "tags": [
+    "stroller_ok"
+   ],
+   "commons_query": "East Gardens Imperial Palace",
+   "wikipedia_en": "East Gardens of the Imperial Palace",
+   "lat": 35.6873,
+   "lon": 139.7556
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  2
+ ],
+ "budget": {
+  "lunch": [
+   900,
+   1800
+  ],
+  "dinner": [
+   1500,
+   4000
+  ],
+  "drink": [
+   500,
+   900
+  ],
+  "cafe": [
+   500,
+   900
+  ]
+ },
+ "local_take_ja": "平日の昼に共栄堂かボンディでカレー、午後に専門の古書店を数軒、さぼうるでクリームソーダ、夕方はランチョンでビール、という回り方が定番です。",
+ "local_take_en": "A classic weekday: curry at Kyoeido or Bondy, a few specialist bookshops, cream soda at Sabouru and beer at Luncheon to finish.",
+ "good_to_know_ja": [
+  "神田古本まつりは毎年10月下旬〜11月初め（2026年は10/23〜11/1）",
+  "皇居東御苑は月・金曜と年末年始（12/28〜1/3）が休み"
+ ],
+ "good_to_know_en": [
+  "The Kanda Used Book Festival runs late Oct–early Nov (23 Oct–1 Nov in 2026)",
+  "The East Gardens close Mondays, Fridays and 28 Dec–3 Jan"
+ ],
+ "sources": [
+  "https://visit-chiyoda.tokyo/app/spot/detail/50",
+  "https://san-tatsu.jp/collects/48152/",
+  "https://visit-chiyoda.tokyo/app/event/detail/957",
+  "https://www.timeout.jp/tokyo/ja/%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3/sabouru",
+  "https://www.timeout.jp/tokyo/ja/バー/ビヤホール-ランチョン",
+  "https://www.gltjp.com/ja/directory/item/18846/"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

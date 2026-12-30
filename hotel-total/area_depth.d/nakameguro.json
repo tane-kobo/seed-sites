@@ -1,0 +1,750 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "東急東横線と日比谷線の中目黒駅。正面改札を出て西へ2分で目黒川。駅の高架下が約700mの商業施設。",
+  "目黒川の桜は約800本。3月末の中目黒桜まつり、冬は「目黒川みんなのイルミネーション」（約41万球）。",
+  "川を下流へ歩くとスターバックス リザーブ ロースタリー 東京。甘味は1946年に寒天工場で始まった目黒東山こくぼ。"
+ ],
+ "town_en": [
+  "Nakameguro Station is on the Tokyu Toyoko and Hibiya lines. The Meguro River is 2 min west of the main gate; under the tracks is a 700 m strip of shops.",
+  "About 800 cherry trees line the river; the Nakameguro Sakura Festival is in late March, and in winter the 'Minna no Illumination' lights some 410,000 LEDs.",
+  "Downstream is the Starbucks Reserve Roastery Tokyo; for sweets, Meguro Higashiyama Kokubo began as an agar factory in 1946."
+ ],
+ "sight_notes": {
+  "river": {
+   "tip_ja": "中目黒桜まつりは目黒川と蛇崩川の合流点が会場（2026年は3月28・29日）。夜桜のライトアップは東京の開花から約2週間。",
+   "tip_en": "The Sakura Festival centres on the Meguro–Jakuzure confluence (28–29 March in 2026); night lighting runs about two weeks from Tokyo's first bloom.",
+   "miss_ja": "冬の「目黒川みんなのイルミネーション2026」は12月4日〜1月31日、両岸約2.2km。",
+   "miss_en": "Winter's 'Minna no Illumination 2026' runs 4 Dec–31 Jan along 2.2 km of both banks.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/20004621",
+    "https://activityjapan.com/feature/nakameguro-flower-viewing/",
+    "https://www.timeout.jp/tokyo/ja/news/meguro-river-minna-no-illumination-110626"
+   ]
+  },
+  "roastery": {
+   "tip_ja": "巨大な焙煎機の背後に生豆のサイロ。営業は7:00〜22:00の掲載だが臨時の変更があり、公式で確認。",
+   "tip_en": "Green-bean silos tower behind the roaster. Listed 7:00–22:00, but hours change occasionally — check the official site.",
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3/starbucks-reserve-roastery-tokyo",
+    "https://san-tatsu.jp/spots/389029/",
+    "https://starbucks.co.jp/reserve/roastery/"
+   ]
+  },
+  "koukashita": {
+   "tip_ja": "代官山側から祐天寺側までA〜Kの11ゾーン。蔦屋書店は正面改札側のA・Bゾーン、駅から徒歩1分。",
+   "tip_en": "Eleven zones, A–K, from the Daikanyama end to the Yutenji end; Tsutaya is in zones A–B by the main gate, 1 min from the station.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/16052/",
+    "https://www.timeout.jp/tokyo/ja/ショッピング/tsutayasyoten-nakameguro"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "kokubo",
+   "band": "walk",
+   "name_ja": "目黒東山こくぼ",
+   "name_en": "Meguro Higashiyama Kokubo",
+   "kind_label_ja": "寒天工場のあんみつ",
+   "kind_label_en": "Anmitsu from an agar factory",
+   "lat": 35.648,
+   "lon": 139.693,
+   "min": 9,
+   "what_ja": "1946年に寒天の製造工場として創業。伊豆の天草の寒天と甘さ控えめの餡。",
+   "what_en": "Founded in 1946 as an agar factory; Izu tengusa agar with lightly sweetened bean paste.",
+   "do_ja": [
+    "あんみつ"
+   ],
+   "do_en": [
+    "Anmitsu"
+   ],
+   "route_ja": "中目黒駅から徒歩約9分",
+   "route_en": "About 9 min on foot from Nakameguro",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.tokyu.co.jp/area/naka-meguro/article/arti-01K5GEY8RS4VAXHWH48HND55WC/"
+   ]
+  },
+  {
+   "id": "teppen",
+   "band": "walk",
+   "name_ja": "なかめのてっぺん 本店",
+   "name_en": "Nakame no Teppen",
+   "kind_label_ja": "威勢のいい居酒屋",
+   "kind_label_en": "Lively izakaya",
+   "lat": 35.6436,
+   "lon": 139.6985,
+   "min": 2,
+   "what_ja": "55席の居酒屋。2023年1月から完全キャッシュレス。",
+   "what_en": "A 55-seat izakaya; fully cashless since January 2023.",
+   "do_ja": [
+    "炉端と一杯"
+   ],
+   "do_en": [
+    "Grill and a drink"
+   ],
+   "route_ja": "中目黒駅から徒歩約2分",
+   "route_en": "About 2 min on foot from the station",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "現金不可",
+   "cost_en": "No cash",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tabelog.com/tokyo/A1317/A131701/13031351/"
+   ]
+  },
+  {
+   "id": "daikanyama-n",
+   "band": "walk",
+   "name_ja": "代官山",
+   "name_en": "Daikanyama",
+   "kind_label_ja": "坂の上の店とカフェ",
+   "kind_label_en": "Hilltop boutiques and cafés",
+   "lat": 35.6484,
+   "lon": 139.7032,
+   "min": 10,
+   "what_ja": "東横線で1駅、歩いても行けます。詳しくは代官山のページへ。",
+   "what_en": "One stop on the Toyoko Line or a walk — see the Daikanyama page.",
+   "do_ja": [
+    "代官山の小さな店"
+   ],
+   "do_en": [
+    "Small shops"
+   ],
+   "route_ja": "東急東横線で中目黒駅から代官山駅、または徒歩",
+   "route_en": "Tokyu Toyoko Line from Nakameguro to Daikanyama, or on foot",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/16052/"
+   ],
+   "area": "daikanyama"
+  },
+  {
+   "id": "ebisu-n",
+   "band": "walk",
+   "name_ja": "恵比寿",
+   "name_en": "Ebisu",
+   "kind_label_ja": "恵比寿ガーデンプレイス",
+   "kind_label_en": "Yebisu Garden Place",
+   "lat": 35.6467,
+   "lon": 139.7101,
+   "min": 15,
+   "what_ja": "日比谷線で1駅。詳しくは恵比寿のページへ。",
+   "what_en": "One stop on the Hibiya Line — see the Ebisu page.",
+   "do_ja": [
+    "ガーデンプレイス"
+   ],
+   "do_en": [
+    "Garden Place"
+   ],
+   "route_ja": "日比谷線で中目黒駅から恵比寿駅",
+   "route_en": "Hibiya Line from Nakameguro to Ebisu",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/16052/"
+   ],
+   "area": "ebisu"
+  },
+  {
+   "id": "shibuya-n",
+   "band": "30",
+   "name_ja": "渋谷",
+   "name_en": "Shibuya",
+   "kind_label_ja": "スクランブル交差点",
+   "kind_label_en": "The Scramble",
+   "lat": 35.658,
+   "lon": 139.7016,
+   "min": 3,
+   "what_ja": "東横線で。詳しくは渋谷のページへ。",
+   "what_en": "By Toyoko Line — see the Shibuya page.",
+   "do_ja": [
+    "スクランブル交差点"
+   ],
+   "do_en": [
+    "The Scramble"
+   ],
+   "route_ja": "東急東横線で中目黒駅から渋谷駅",
+   "route_en": "Tokyu Toyoko Line from Nakameguro to Shibuya",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/16052/"
+   ],
+   "area": "shibuya"
+  },
+  {
+   "id": "roppongi-n",
+   "band": "30",
+   "name_ja": "六本木",
+   "name_en": "Roppongi",
+   "kind_label_ja": "美術館と展望台",
+   "kind_label_en": "Museums and observation decks",
+   "lat": 35.6628,
+   "lon": 139.7314,
+   "min": 8,
+   "what_ja": "日比谷線で。詳しくは六本木のページへ。",
+   "what_en": "By Hibiya Line — see the Roppongi page.",
+   "do_ja": [
+    "六本木ヒルズ"
+   ],
+   "do_en": [
+    "Roppongi Hills"
+   ],
+   "route_ja": "日比谷線で中目黒駅から六本木駅",
+   "route_en": "Hibiya Line from Nakameguro to Roppongi",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/16052/"
+   ],
+   "area": "roppongi"
+  },
+  {
+   "id": "ginza-n",
+   "band": "90",
+   "name_ja": "銀座",
+   "name_en": "Ginza",
+   "kind_label_ja": "百貨店と老舗",
+   "kind_label_en": "Department stores and old shops",
+   "lat": 35.6717,
+   "lon": 139.765,
+   "min": 18,
+   "what_ja": "日比谷線で乗り換えなし。詳しくは銀座のページへ。",
+   "what_en": "Direct on the Hibiya Line — see the Ginza page.",
+   "do_ja": [
+    "銀座通り"
+   ],
+   "do_en": [
+    "Ginza-dori"
+   ],
+   "route_ja": "日比谷線で中目黒駅から銀座駅",
+   "route_en": "Hibiya Line from Nakameguro to Ginza",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/16052/"
+   ],
+   "area": "ginza"
+  },
+  {
+   "id": "sangenjaya-n",
+   "band": "30",
+   "name_ja": "三軒茶屋",
+   "name_en": "Sangenjaya",
+   "kind_label_ja": "三角地帯の飲み屋街",
+   "kind_label_en": "Triangle of bars",
+   "lat": 35.6436,
+   "lon": 139.671,
+   "min": 13,
+   "what_ja": "東横線と田園都市線で。詳しくは三軒茶屋のページへ。",
+   "what_en": "Toyoko and Den-en-toshi lines — see the Sangenjaya page.",
+   "do_ja": [
+    "三角地帯"
+   ],
+   "do_en": [
+    "The bar triangle"
+   ],
+   "route_ja": "東急東横線と東急田園都市線で中目黒駅から三軒茶屋駅",
+   "route_en": "Tokyu Toyoko and Den-en-toshi lines from Nakameguro to Sangenjaya",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/16052/"
+   ],
+   "area": "sangenjaya"
+  },
+  {
+   "id": "meguro-n",
+   "band": "30",
+   "name_ja": "目黒",
+   "name_en": "Meguro",
+   "kind_label_ja": "目黒駅のまわり",
+   "kind_label_en": "Around Meguro Station",
+   "lat": 35.6339,
+   "lon": 139.7157,
+   "min": 11,
+   "what_ja": "日比谷線と山手線で。詳しくは目黒のページへ。",
+   "what_en": "Hibiya and Yamanote lines — see the Meguro page.",
+   "do_ja": [
+    "目黒駅周辺"
+   ],
+   "do_en": [
+    "Around the station"
+   ],
+   "route_ja": "日比谷線とJR山手線で中目黒駅から目黒駅",
+   "route_en": "Hibiya Line and JR Yamanote Line from Nakameguro to Meguro",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/16052/"
+   ],
+   "area": "meguro"
+  },
+  {
+   "id": "haneda-n",
+   "band": "90",
+   "name_ja": "羽田空港",
+   "name_en": "Haneda Airport",
+   "kind_label_ja": "空港へ",
+   "kind_label_en": "To the airport",
+   "lat": 35.5494,
+   "lon": 139.7798,
+   "min": 37,
+   "what_ja": "日比谷線・山手線・京急線を乗り継いで。",
+   "what_en": "Hibiya, Yamanote and Keikyu lines.",
+   "do_ja": [
+    "空港"
+   ],
+   "do_en": [
+    "The airport"
+   ],
+   "route_ja": "日比谷線・JR山手線・京急線で中目黒駅から羽田空港へ",
+   "route_en": "Hibiya Line, JR Yamanote Line and Keikyu Line from Nakameguro to Haneda",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/16052/"
+   ],
+   "area": "haneda"
+  }
+ ],
+ "food": [
+  {
+   "id": "anmitsu",
+   "name_ja": "こくぼのあんみつ",
+   "name_en": "Kokubo anmitsu",
+   "what_ja": "寒天工場が作るあんみつ。",
+   "what_en": "Anmitsu made by an agar maker.",
+   "order_ja": "あんみつ",
+   "order_en": "Anmitsu",
+   "where_ja": "目黒東山こくぼ",
+   "where_en": "Meguro Higashiyama Kokubo",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.tokyu.co.jp/area/naka-meguro/article/arti-01K5GEY8RS4VAXHWH48HND55WC/"
+   ]
+  },
+  {
+   "id": "coffee",
+   "name_ja": "ロースタリーのコーヒー",
+   "name_en": "Roastery coffee",
+   "what_ja": "店内で焙煎した豆。",
+   "what_en": "Beans roasted on site.",
+   "order_ja": "リザーブのコーヒー",
+   "order_en": "Reserve coffee",
+   "where_ja": "スターバックス リザーブ ロースタリー 東京",
+   "where_en": "Starbucks Reserve Roastery Tokyo",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3/starbucks-reserve-roastery-tokyo",
+    "https://san-tatsu.jp/spots/389029/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "kokubo-s",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "目黒東山こくぼ",
+   "name_en": "Meguro Higashiyama Kokubo",
+   "why_ja": "1946年創業の寒天工場の直売所とあんみつ。",
+   "why_en": "An agar maker since 1946 with its own anmitsu counter.",
+   "order_ja": "あんみつ、寒天",
+   "order_en": "Anmitsu, agar",
+   "station_ja": "中目黒駅から徒歩約9分",
+   "station_en": "About 9 min from the station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.tokyu.co.jp/area/naka-meguro/article/arti-01K5GEY8RS4VAXHWH48HND55WC/"
+   ]
+  },
+  {
+   "id": "sbr-s",
+   "type": "shop",
+   "cat": "cafe",
+   "name_ja": "スターバックス リザーブ ロースタリー 東京",
+   "name_en": "Starbucks Reserve Roastery Tokyo",
+   "why_ja": "焙煎所を併設した店。",
+   "why_en": "A store with its own roastery.",
+   "order_ja": "店内焙煎のコーヒー",
+   "order_en": "Coffee roasted on site",
+   "hours_ja": "7:00〜22:00の掲載",
+   "hours_en": "Listed 7:00–22:00",
+   "station_ja": "目黒川沿い、中目黒駅から下流へ",
+   "station_en": "On the river, downstream from the station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3/starbucks-reserve-roastery-tokyo",
+    "https://san-tatsu.jp/spots/389029/"
+   ]
+  },
+  {
+   "id": "teppen-s",
+   "type": "shop",
+   "cat": "izakaya",
+   "name_ja": "なかめのてっぺん 本店",
+   "name_en": "Nakame no Teppen",
+   "why_ja": "55席の居酒屋、完全キャッシュレス。",
+   "why_en": "A 55-seat cashless izakaya.",
+   "order_ja": "炉端",
+   "order_en": "Robata grill",
+   "station_ja": "中目黒駅から徒歩約2分",
+   "station_en": "About 2 min from the station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://tabelog.com/tokyo/A1317/A131701/13031351/"
+   ]
+  },
+  {
+   "id": "onibus",
+   "type": "shop",
+   "cat": "cafe",
+   "name_ja": "ONIBUS COFFEE 中目黒店",
+   "name_en": "Onibus Coffee Nakameguro",
+   "why_ja": "古民家を改装した2階建て。1階がコーヒースタンドと焙煎所、2階が席。",
+   "why_en": "A two-storey renovated old house: coffee stand and roaster downstairs, seats upstairs.",
+   "order_ja": "ハンドドリップ、ラテ",
+   "order_en": "Hand drip, latte",
+   "hours_ja": "9:00〜18:00の掲載",
+   "hours_en": "Listed 9:00–18:00",
+   "closed_ja": "不定休",
+   "closed_en": "Irregular closures",
+   "station_ja": "中目黒駅から徒歩約3分",
+   "station_en": "About 3 min on foot from the station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/レストラン/オニバスコーヒー-中目黒店",
+    "https://www.enjoytokyo.jp/article/109989/",
+    "https://rurubu.jp/andmore/article/25390"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "sakura",
+   "months": [
+    3,
+    4
+   ],
+   "name_ja": "目黒川の桜と中目黒桜まつり",
+   "name_en": "Meguro River cherry blossom and festival",
+   "when_ja": "3月下旬〜4月上旬（まつりは2026年3月28・29日）",
+   "when_en": "Late March–early April (festival 28–29 March 2026)",
+   "what_ja": "約800本。夜桜は開花から約2週間。",
+   "what_en": "About 800 trees; night lighting for roughly two weeks.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/20004621",
+    "https://activityjapan.com/feature/nakameguro-flower-viewing/"
+   ]
+  },
+  {
+   "id": "illumi",
+   "months": [
+    12,
+    1
+   ],
+   "name_ja": "目黒川みんなのイルミネーション",
+   "name_en": "Meguro River Minna no Illumination",
+   "when_ja": "12月4日〜1月31日（2026〜27年）",
+   "when_en": "4 Dec–31 Jan (2026–27)",
+   "what_ja": "約41万球、両岸約2.2km。",
+   "what_en": "About 410,000 LEDs along 2.2 km of both banks.",
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/news/meguro-river-minna-no-illumination-110626"
+   ]
+  },
+  {
+   "id": "yozakura",
+   "months": [
+    3,
+    4
+   ],
+   "name_ja": "目黒川の夜桜ライトアップ（ぼんぼり）",
+   "name_en": "Night lighting with paper lanterns",
+   "when_ja": "東京の開花から約2週間",
+   "when_en": "About two weeks from Tokyo's first bloom",
+   "what_ja": "ぼんぼりは一般募集で1個5,000円で協賛を集めて灯されます。",
+   "what_en": "The lanterns are sponsored by the public at ¥5,000 each.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/20004621"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "peak",
+   "text_ja": "満開の土日の目黒川沿いは身動きが取れないほど混みます。平日の朝か夜に。",
+   "text_en": "Peak-blossom weekends on the Meguro River are gridlocked — go on weekday mornings or evenings.",
+   "src": [
+    "https://activityjapan.com/feature/nakameguro-flower-viewing/"
+   ]
+  },
+  {
+   "id": "cashless",
+   "text_ja": "なかめのてっぺんは2023年1月から完全キャッシュレス。現金は使えません。",
+   "text_en": "Nakame no Teppen has been fully cashless since January 2023 — no cash.",
+   "src": [
+    "https://tabelog.com/tokyo/A1317/A131701/13031351/"
+   ]
+  },
+  {
+   "id": "roast-hours",
+   "text_ja": "ロースタリーは消防訓練などで開店時間を変えることがあります（公式に告知）。",
+   "text_en": "The Roastery occasionally changes opening hours (e.g. for fire drills) — notices on the official site.",
+   "src": [
+    "https://starbucks.co.jp/reserve/roastery/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "中目黒の川沿いの半日",
+   "title_en": "Half a day along the river",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "中目黒駅正面改札から目黒川へ",
+     "x_en": "From the main gate to the Meguro River"
+    },
+    {
+     "t": "10:15",
+     "x_ja": "川沿いを下流へ歩く",
+     "x_en": "Walk downstream along the river"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "スターバックス リザーブ ロースタリー 東京",
+     "x_en": "Starbucks Reserve Roastery Tokyo"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "駅に戻って高架下の蔦屋書店",
+     "x_en": "Back to the station for Tsutaya under the tracks"
+    }
+   ],
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/16052/",
+    "https://www.timeout.jp/tokyo/ja/%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3/starbucks-reserve-roastery-tokyo",
+    "https://www.timeout.jp/tokyo/ja/ショッピング/tsutayasyoten-nakameguro"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "夜桜と高架下",
+   "title_en": "Night blossom and the arches",
+   "steps": [
+    {
+     "t": "18:00",
+     "x_ja": "目黒川の夜桜（3月下旬〜4月上旬）またはイルミネーション（12〜1月）",
+     "x_en": "Night blossom (late Mar–early Apr) or the lights (Dec–Jan)"
+    },
+    {
+     "t": "19:30",
+     "x_ja": "なかめのてっぺんで一杯（現金不可）",
+     "x_en": "Drinks at Nakame no Teppen (no cash)"
+    },
+    {
+     "t": "21:00",
+     "x_ja": "東横線で渋谷へ",
+     "x_en": "Toyoko Line to Shibuya"
+    }
+   ],
+   "src": [
+    "https://activityjapan.com/feature/nakameguro-flower-viewing/",
+    "https://www.timeout.jp/tokyo/ja/news/meguro-river-minna-no-illumination-110626",
+    "https://tabelog.com/tokyo/A1317/A131701/13031351/"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日の中目黒",
+   "title_en": "Nakameguro in the rain",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "高架下の蔦屋書店",
+     "x_en": "Tsutaya under the tracks"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "ロースタリーで昼",
+     "x_en": "Lunch at the Roastery"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "日比谷線で恵比寿へ",
+     "x_en": "Hibiya Line to Ebisu"
+    }
+   ],
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/ショッピング/tsutayasyoten-nakameguro",
+    "https://www.timeout.jp/tokyo/ja/%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3/starbucks-reserve-roastery-tokyo"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "river-v",
+   "name_ja": "目黒川の橋の上から",
+   "name_en": "From the Meguro River bridges",
+   "text_ja": "川面に張り出す桜のトンネル。",
+   "text_en": "Cherry branches meeting over the water.",
+   "best_ja": "3月下旬〜4月上旬の平日の朝",
+   "best_en": "Weekday mornings, late Mar–early Apr",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80011632/sakura"
+   ]
+  },
+  {
+   "id": "illumi-v",
+   "name_ja": "冬の青い桜並木",
+   "name_en": "Winter lights on the river",
+   "text_ja": "約41万球のLED。",
+   "text_en": "About 410,000 LEDs.",
+   "best_ja": "12〜1月の夕方17時以降",
+   "best_en": "After 17:00, Dec–Jan",
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/news/meguro-river-minna-no-illumination-110626"
+   ]
+  },
+  {
+   "id": "roast-v",
+   "name_ja": "ロースタリーの焙煎機とサイロ",
+   "name_en": "The Roastery's roaster and silos",
+   "text_ja": "巨大な焙煎機の背後に生豆のサイロが並ぶ吹き抜け。",
+   "text_en": "Green-bean silos rising behind a giant roaster.",
+   "best_ja": "朝7時の開店直後",
+   "best_en": "Right at 7:00 opening",
+   "src": [
+    "https://san-tatsu.jp/spots/389029/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-koka",
+   "text_ja": "「中目黒高架下」は平らで、駅の正面改札からすぐ。",
+   "text_en": "The Koukashita strip is flat and right by the main gate.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/16052/",
+    "https://www.timeout.jp/tokyo/ja/ショッピング/tsutayasyoten-nakameguro"
+   ]
+  },
+  {
+   "id": "acc-river",
+   "text_ja": "「目黒川」沿いの道は狭く、桜の時期の土日はベビーカーで進めないほど混みます。",
+   "text_en": "The riverside path is narrow; on blossom weekends it's too crowded for strollers.",
+   "src": [
+    "https://activityjapan.com/feature/nakameguro-flower-viewing/"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "koka-st",
+   "name_ja": "中目黒高架下",
+   "name_en": "Nakameguro Koukashita",
+   "text_ja": "約700m、A〜Kの11ゾーン。",
+   "text_en": "About 700 m in 11 zones, A–K.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/16052/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-kokubo",
+   "text_ja": "目黒東山こくぼのあんみつ（駅から約9分）。",
+   "text_en": "Anmitsu at Kokubo (9 min from the station).",
+   "src": [
+    "https://www.tokyu.co.jp/area/naka-meguro/article/arti-01K5GEY8RS4VAXHWH48HND55WC/"
+   ]
+  },
+  {
+   "id": "mh-daikan",
+   "text_ja": "歩いて代官山へ。",
+   "text_en": "Walk up to Daikanyama.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/16052/"
+   ]
+  },
+  {
+   "id": "mh-tsutaya",
+   "text_ja": "高架下の蔦屋書店（2016年開業）。",
+   "text_en": "Tsutaya under the tracks (opened 2016).",
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/ショッピング/tsutayasyoten-nakameguro"
+   ]
+  }
+ ]
+}

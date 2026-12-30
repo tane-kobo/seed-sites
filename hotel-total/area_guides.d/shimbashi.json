@@ -3,7 +3,13 @@
  "tagline_en": "Yakitori under the tracks, after-work bars, and night views from Shiodome",
  "intro_ja": "新橋は、日本で最初の鉄道の駅が置かれた街で、いまは会社員が仕事帰りに集まる飲み屋街として知られます。駅の周りの高架下や路地に焼き鳥・居酒屋が並び、東側の汐留には高層ビルと無料の展望スペースがあります。銀座と築地場外市場へ歩いて行けます。",
  "intro_en": "Shimbashi was the site of Japan's first railway terminus and is now known as the place where office workers drink after work. Yakitori joints and izakaya fill the railway arches and lanes around the station, while the Shiodome towers to the east have a free observation floor. Ginza and Tsukiji Outer Market are walkable.",
- "known_for": ["nightlife", "dining", "business", "views", "local-life"],
+ "known_for": [
+  "nightlife",
+  "dining",
+  "business",
+  "views",
+  "local-life"
+ ],
  "feel": {
   "price": 2,
   "pace": "lively",
@@ -69,7 +75,10 @@
    "cost_en": "Free",
    "fee": 0,
    "book": "no",
-   "tags": ["kids_ok", "stroller_ok"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
    "commons_query": "Shimbashi SL Square steam locomotive",
    "wikipedia_en": "Shimbashi Station",
    "lat": 35.6664,
@@ -92,7 +101,11 @@
    "book": "no",
    "tip_ja": "地下2階から46階への直通エレベーターで上がります。",
    "tip_en": "Take the express elevator from the 2nd basement straight to the 46th floor.",
-   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
    "commons_query": "Caretta Shiodome",
    "wikipedia_en": "Caretta Shiodome",
    "lat": 35.6645,
@@ -119,7 +132,10 @@
    "pitfalls_en": [
     "Closed on Sundays and Mondays"
    ],
-   "tags": ["rainy_day", "stroller_ok"],
+   "tags": [
+    "rainy_day",
+    "stroller_ok"
+   ],
    "access_ja": "カレッタ汐留の地下",
    "access_en": "In the basement of Caretta Shiodome",
    "commons_query": "Advertising Museum Tokyo",
@@ -145,7 +161,9 @@
    "pitfalls_en": [
     "Many shops close on Sundays, holidays and some Wednesdays"
    ],
-   "tags": ["kids_ok"],
+   "tags": [
+    "kids_ok"
+   ],
    "access_ja": "新橋駅から徒歩約15分",
    "access_en": "About 15 min on foot from Shimbashi Station",
    "commons_query": "Tsukiji Outer Market",
@@ -155,7 +173,12 @@
    "walk_min_from_base": null
   }
  ],
- "half_day": [4, 2, 3, 0],
+ "half_day": [
+  4,
+  2,
+  3,
+  0
+ ],
  "eat_buy": [
   {
    "id": "e1",
@@ -189,10 +212,22 @@
   }
  ],
  "budget": {
-  "lunch": [800, 1500],
-  "dinner": [2500, 5000],
-  "drink": [400, 900],
-  "cafe": [500, 1000]
+  "lunch": [
+   800,
+   1500
+  ],
+  "dinner": [
+   2500,
+   5000
+  ],
+  "drink": [
+   400,
+   900
+  ],
+  "cafe": [
+   500,
+   1000
+  ]
  },
  "access": {
   "airports": [
@@ -257,8 +292,8 @@
    "area": "yokohama"
   }
  ],
- "local_take_ja": "地元の会社員は、仕事帰りに高架下で1杯目を飲み、路地の店をはしごします。朝は築地場外市場まで歩いて朝食をとることもあります。",
- "local_take_en": "Office workers start under the arches after work and hop through the lanes from there; in the morning some walk to Tsukiji for breakfast.",
+ "local_take_ja": "高架下の1軒目から路地の店へはしごするのが新橋の夜の定番です。朝は築地場外市場まで歩いて15分ほど。",
+ "local_take_en": "The classic Shimbashi evening starts under the tracks and moves on through the alleys. Tsukiji Outer Market is about a 15-min walk for breakfast.",
  "good_to_know_ja": [
   "汐留側のビル群は地下通路でつながっていて、雨の日も濡れずに歩けます",
   "会社員向けの店は土日・祝日に休むことがあります"

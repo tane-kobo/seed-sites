@@ -1,0 +1,166 @@
+{
+ "tagline_ja": "朝5時から参拝できる伊勢神宮。外宮から内宮へ参る順路、5時開店の赤福本店、おはらい町とおかげ横丁の食べ歩き、極太麺に黒いタレの伊勢うどん、二見浦の夫婦岩",
+ "tagline_en": "Ise Jingu, open for worship from 5 a.m.: the Outer-then-Inner Shrine route, Akafuku's main shop opening at 5, eating along Oharaimachi and Okage Yokocho, thick Ise udon in black sauce, and the Wedded Rocks at Futami",
+ "intro_ja": "伊勢神宮は外宮（豊受大神宮）と内宮（皇大神宮）を中心とする125の宮社の総称で、参拝は朝5時から。外宮から内宮へ参るのが昔からのならわしです。外宮はJR・近鉄伊勢市駅から徒歩約5分、内宮へは三重交通51系統などのバスで約10分。内宮の宇治橋の手前におはらい町が続き、その中ほどに赤福本店とおかげ横丁があります。",
+ "intro_en": "Ise Jingu is the collective name for 125 shrines centred on the Outer Shrine (Geku) and Inner Shrine (Naiku); worship begins at 5 a.m., and tradition is to visit Geku first. Geku is about 5 minutes on foot from JR/Kintetsu Iseshi station, and buses such as Mie Kotsu route 51 reach Naiku in about 10 minutes. Before Naiku's Uji Bridge runs the Oharaimachi street, with Akafuku's main shop and Okage Yokocho halfway along.",
+ "known_for": [
+  "shrines",
+  "food",
+  "history",
+  "culture"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "lively",
+  "night": "quiet",
+  "best_time_ja": "早朝（5時から参拝、赤福本店も5時開店）。年末年始は終日参拝",
+  "best_time_en": "Early morning (worship and Akafuku from 5:00); open all night over New Year"
+ },
+ "stay_if_ja": [
+  "早朝の内宮を参拝したい",
+  "伊勢・鳥羽・志摩を回る"
+ ],
+ "stay_if_en": [
+  "Early-morning worship at Naiku",
+  "Touring Ise, Toba and Shima"
+ ],
+ "skip_if_ja": [
+  "夜の街歩き：おはらい町・おかげ横丁は17時ごろに閉まる店が大半です"
+ ],
+ "skip_if_en": [
+  "Night-time strolling — most of Oharaimachi and Okage Yokocho closes around 17:00"
+ ],
+ "highlights": [
+  {
+   "id": "geku",
+   "name_ja": "外宮（豊受大神宮）",
+   "name_en": "Geku (Outer Shrine)",
+   "type": "shrine",
+   "desc_ja": "衣食住の守り神・豊受大御神をまつる宮。入口の火除橋から正宮まで約10分。",
+   "desc_en": "Shrine to Toyouke, deity of food, clothing and shelter; about 10 minutes from the Hiyoke Bridge entrance to the main sanctuary.",
+   "mins": 45,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "1〜4月・9月 5:00〜18:00、5〜8月 5:00〜19:00、10〜12月 5:00〜17:00",
+   "when_en": "Jan–Apr & Sep 5:00–18:00; May–Aug 5:00–19:00; Oct–Dec 5:00–17:00",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Toyouke Daijingu",
+   "wikipedia_en": "Ise Grand Shrine",
+   "lat": 34.487,
+   "lon": 136.7032,
+   "official_url": "https://www.isejingu.or.jp/visit/"
+  },
+  {
+   "id": "naiku",
+   "name_ja": "内宮（皇大神宮）",
+   "name_en": "Naiku (Inner Shrine)",
+   "type": "shrine",
+   "desc_ja": "天照大御神をまつる宮。宇治橋で五十鈴川を渡り、正宮まで約20分。",
+   "desc_en": "Shrine to Amaterasu; cross the Isuzu river on the Uji Bridge, then about 20 minutes to the main sanctuary.",
+   "mins": 75,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "外宮と同じ（季節により5:00〜17:00/18:00/19:00）",
+   "when_en": "Same as Geku (5:00 to 17:00/18:00/19:00 by season)",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Kotai Jingu",
+   "wikipedia_en": "Ise Grand Shrine",
+   "lat": 34.455,
+   "lon": 136.725,
+   "official_url": "https://www.isejingu.or.jp/visit/"
+  },
+  {
+   "id": "okage",
+   "name_ja": "おはらい町とおかげ横丁",
+   "name_en": "Oharaimachi & Okage Yokocho",
+   "type": "street",
+   "desc_ja": "内宮の宇治橋から歩いて5分、おはらい町の中ほどに江戸〜明治の町並みを再現したおかげ横丁。赤福本店はその向かい。",
+   "desc_en": "Five minutes from Naiku's Uji Bridge; Okage Yokocho, recreating Edo–Meiji streetscapes, sits halfway along Oharaimachi, opposite Akafuku's main shop.",
+   "mins": 90,
+   "cost_ja": "",
+   "cost_en": "",
+   "fee": 0,
+   "when_ja": "9:00〜17:00（季節により異なります）",
+   "when_en": "9:00–17:00 (varies by season)",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Okage Yokocho",
+   "wikipedia_en": "",
+   "lat": 34.4625,
+   "lon": 136.723,
+   "official_url": "https://okageyokocho.co.jp/"
+  },
+  {
+   "id": "akafuku",
+   "name_ja": "赤福本店",
+   "name_en": "Akafuku main shop",
+   "type": "dining",
+   "desc_ja": "宝永4年（1707）創業の赤福の本店。明治10年（1877）の建物で、毎朝5時に開店。店内で赤福餅を食べられます。",
+   "desc_en": "Main shop of Akafuku, founded in 1707, in an 1877 building; opens at 5 a.m. every day, with seating to eat akafuku-mochi.",
+   "mins": 20,
+   "cost_ja": "",
+   "cost_en": "",
+   "fee": 0,
+   "when_ja": "毎朝5:00開店",
+   "when_en": "Opens 5:00 daily",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Akafuku",
+   "wikipedia_en": "Akafuku",
+   "lat": 34.4628,
+   "lon": 136.7232,
+   "official_url": "https://www.akafuku.co.jp/ise/honten/"
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  2
+ ],
+ "budget": {
+  "lunch": [
+   800,
+   2500
+  ],
+  "dinner": [
+   2000,
+   6000
+  ],
+  "drink": [
+   500,
+   900
+  ],
+  "cafe": [
+   400,
+   900
+  ]
+ },
+ "local_take_ja": "参拝は朝5時からで、赤福本店も5時に開くため、早朝の内宮と朝の赤福を組み合わせられます。参拝時間の終わりは10〜12月が17時、5〜8月が19時と季節で変わります。外宮と内宮の間はバス・タクシーで約10分です。",
+ "local_take_en": "Worship and Akafuku's main shop both open at 5:00, so early Naiku and breakfast akafuku pair well. Closing time varies: 17:00 in Oct–Dec, 19:00 in May–Aug. Geku to Naiku is about 10 minutes by bus or taxi.",
+ "good_to_know_ja": [
+  "路線バスは三重交通51系統（外宮内宮線）と周遊バス「CANばす」",
+  "授与所は6:00〜18:00（10〜12月は17:00まで）"
+ ],
+ "good_to_know_en": [
+  "Buses: Mie Kotsu route 51 (Geku–Naiku) and the CAN bus loop",
+  "Amulet counters 6:00–18:00 (to 17:00 Oct–Dec)"
+ ],
+ "sources": [
+  "https://www.isejingu.or.jp/visit/",
+  "https://www.isejingu.or.jp/first/beginner_visit.html",
+  "https://www.akafuku.co.jp/ise/honten/",
+  "https://okageyokocho.co.jp/about",
+  "https://www.kankomie.or.jp/season/article/176",
+  "https://www.kankomie.or.jp/spot/3973",
+  "https://www.kankomie.or.jp/sp/spot/detail_2937.html",
+  "https://www.mapple.net/article/31404/"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

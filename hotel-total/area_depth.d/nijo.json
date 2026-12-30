@@ -1,0 +1,711 @@
+{
+ "town_ja": [
+  "二条城の周りは京都の中心の西側の住宅と商店の町。東西線の二条城前駅の南に神泉苑、二条城の南を東西に約800mのアーケードの三条会商店街が延び、西のJR二条駅から嵯峨野線で嵐山へ出られます。",
+  "神泉苑は平安京を造ったときの天皇の庭で、二条城は1603年に徳川家康が築き、1867年に大政奉還が行われた城です。三条会は1914年に油小路から大宮までの商家72軒が集まって始まりました。",
+  "食は1917年創業の二條若狭屋の「家喜芋」、1804年創業で二条城と御所に菓子を納めた亀末廣、三条会の「パンダ焼き」。"
+ ],
+ "town_en": [
+  "The area round Nijo Castle is a residential and shopping district west of central Kyoto: Shinsen-en south of Nijojo-mae station, the 800 m covered Sanjokai arcade running east–west below the castle, and JR Nijo to the west for the line to Arashiyama.",
+  "Shinsen-en was the emperor's garden when the capital was laid out; Nijo Castle was built by Ieyasu in 1603 and saw the return of power to the emperor in 1867. Sanjokai began in 1914 when 72 merchants formed an association.",
+  "Eat Nijo Wakasaya's 'yakiimo'-style sweet (since 1917), Kamesuehiro's dry sweets (since 1804, once supplied to the castle and palace) and Sanjokai's panda-shaped cakes."
+ ],
+ "sight_notes": {
+  "nijojo": {
+   "tip_ja": "東西線の二条城前駅から東大手門まですぐ。8:45〜17:00（最終入城16:00）、入城と二の丸御殿で一般1,300円。",
+   "tip_en": "Nijojo-mae station is right by the East Gate; 8:45–17:00 (last entry 16:00), ¥1,300 with Ninomaru Palace.",
+   "miss_ja": "本丸御殿は2024年9月から通年公開。15人ほどの少人数で、事前予約・時間指定のWEBチケット（一般1,000円が別に）。",
+   "miss_en": "The Honmaru Palace has opened year-round since September 2024 in groups of about 15, by timed web booking (¥1,000 extra).",
+   "combo_ja": "春の夜間公開（2026年は3月19日〜4月19日、18:00〜22:00）は昼と入れ替え制で別のチケット。2027年は1月下旬に発表予定。",
+   "combo_en": "Spring night openings (19 Mar–19 Apr 2026, 18:00–22:00) need a separate ticket; 2027 details due late January.",
+   "src": [
+    "https://www.city.kyoto.lg.jp/bunshi/cmsfiles/contents/0000355/355022/hodo.pdf",
+    "https://www.keihan.co.jp/sakura/kyoto/spot/nijojo.html",
+    "https://ja.kyoto.travel/event/single.php?event_id=13772",
+    "https://dc.watch.impress.co.jp/docs/news/event/2166927.html"
+   ]
+  },
+  "shinsenen": {
+   "tip_ja": "二条城前駅から徒歩2分。庭園は6:30〜20:00で無料。",
+   "tip_en": "2 min from Nijojo-mae; garden open 6:30–20:00, free.",
+   "miss_ja": "11月上旬に、池の東の明治の狂言堂で大念仏狂言（2026年は11月7・8日）。",
+   "miss_en": "Dainenbutsu kyogen in the Meiji-era stage east of the pond in early November (7–8 Nov 2026).",
+   "src": [
+    "https://www.walkerplus.com/event/ar0726e382554/data.html",
+    "https://ja.kyoto.travel/event/single.php?event_id=4996"
+   ]
+  },
+  "sanjokai": {
+   "tip_ja": "堀川三条から千本三条まで約800m、約180〜189店。大衆食堂「玉屋」の先代が描いた絵の型で焼く「パンダ焼き」。",
+   "tip_en": "About 800 m from Horikawa-Sanjo to Senbon-Sanjo with 180–189 shops; try the panda cakes baked in moulds drawn by the late owner of diner Tamaya.",
+   "src": [
+    "https://www.walkerplus.com/article/126554/",
+    "https://www.ritsumei.ac.jp/file.jsp?id=714656"
+   ]
+  },
+  "gosho": {
+   "tip_ja": "二条城から丸太町通を東へ徒歩約20分、または東西線で烏丸御池、烏丸線で今出川。",
+   "tip_en": "About 20 min east along Marutamachi-dori, or Tozai Line to Karasuma-Oike then Karasuma Line to Imadegawa.",
+   "src": [
+    "https://www.city.kyoto.lg.jp/kotsu/cmsfiles/contents/0000078/78335/2014-5-1.pdf"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "kamesuehiro",
+   "band": "walk",
+   "name_ja": "亀末廣",
+   "name_en": "Kamesuehiro",
+   "short_ja": "1804年創業の干菓子の店",
+   "short_en": "Dry-sweet maker since 1804",
+   "kind_label_ja": "和菓子",
+   "kind_label_en": "Confectioner",
+   "lat": 35.0112,
+   "lon": 135.7586,
+   "min": 12,
+   "what_ja": "伏見醍醐の釜師だった亀屋源助が1804年に始めた京菓子の店。江戸時代は二条城や御所にも菓子を納めました。干菓子で知られ、店頭販売が基本。",
+   "what_en": "Founded in 1804 by a Fushimi kettle-maker, it supplied sweets to Nijo Castle and the Imperial Palace; known for dry sweets, sold at the shop.",
+   "do_ja": [
+    "干菓子を店で買う"
+   ],
+   "do_en": [
+    "Buy dry sweets at the shop"
+   ],
+   "route_ja": "二条城前から東西線で烏丸御池（1駅）、徒歩約3分。二条城から歩いて約15分",
+   "route_en": "Tozai Line one stop to Karasuma-Oike then 3 min; about 15 min on foot from the castle",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "日曜・祝日は休む店（店で確かめます）",
+   "last_en": "Check opening days with the shop",
+   "cost_ja": "干菓子は数百円から",
+   "cost_en": "Dry sweets from a few hundred yen",
+   "yen": 0,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.mapple.net/region/a0502010102_g02060500/spot/"
+   ]
+  },
+  {
+   "id": "bunpaku-n",
+   "band": "walk",
+   "name_ja": "京都文化博物館",
+   "name_en": "Museum of Kyoto",
+   "short_ja": "旧日本銀行の赤れんがの別館",
+   "short_en": "Red-brick former Bank of Japan annex",
+   "kind_label_ja": "博物館",
+   "kind_label_en": "Museum",
+   "lat": 35.0088,
+   "lon": 135.7638,
+   "min": 15,
+   "what_ja": "三条高倉の博物館。重要文化財の別館は無料。",
+   "what_en": "The museum at Sanjo-Takakura; its Important Cultural Property annex is free.",
+   "do_ja": [
+    "別館のれんがのホール"
+   ],
+   "do_en": [
+    "The annex's brick hall"
+   ],
+   "route_ja": "東西線で烏丸御池（1駅）、5番出口から約3分",
+   "route_en": "Tozai Line one stop to Karasuma-Oike, then 3 min from exit 5",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "総合展示10:00〜19:30、月曜休み",
+   "last_en": "Galleries 10:00–19:30; closed Mondays",
+   "cost_ja": "総合展示 一般500円、別館は無料",
+   "cost_en": "Galleries ¥500; annex free",
+   "yen": 500,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.museum.or.jp/museum/5167"
+   ],
+   "area": "karasuma"
+  },
+  {
+   "id": "nishiki-n",
+   "band": "30",
+   "name_ja": "錦市場",
+   "name_en": "Nishiki Market",
+   "short_ja": "京の台所",
+   "short_en": "Kyoto's kitchen",
+   "kind_label_ja": "市場",
+   "kind_label_en": "Market",
+   "lat": 35.005,
+   "lon": 135.7649,
+   "min": 15,
+   "what_ja": "麩嘉の麩まんじゅう、有次の包丁、漬物と京野菜の店が並ぶ通り。",
+   "what_en": "Fuka's fu-manju, Aritsugu knives, pickles and Kyoto vegetables along a narrow street.",
+   "do_ja": [
+    "麩まんじゅう",
+    "包丁の名入れ"
+   ],
+   "do_en": [
+    "Fu-manju",
+    "Knife engraving"
+   ],
+   "route_ja": "東西線で烏丸御池、烏丸線で四条、徒歩約7分",
+   "route_en": "Tozai Line to Karasuma-Oike, Karasuma Line to Shijo, then about 7 min",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "多くの店は夕方まで",
+   "last_en": "Most stalls until early evening",
+   "cost_ja": "地下鉄220円〜",
+   "cost_en": "From ¥220 by subway",
+   "yen": 220,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026361",
+    "https://matcha-jp.com/jp/4178"
+   ],
+   "area": "karasuma"
+  },
+  {
+   "id": "arashiyama-n",
+   "band": "30",
+   "name_ja": "嵐山",
+   "name_en": "Arashiyama",
+   "short_ja": "JR二条から嵯峨野線",
+   "short_en": "JR Sagano Line from Nijo",
+   "kind_label_ja": "名所",
+   "kind_label_en": "Scenic area",
+   "lat": 35.0094,
+   "lon": 135.6668,
+   "min": 30,
+   "what_ja": "渡月橋、竹林の小径、天龍寺。",
+   "what_en": "Togetsukyo, the bamboo grove and Tenryu-ji.",
+   "do_ja": [
+    "竹林の小径",
+    "天龍寺の庭"
+   ],
+   "do_en": [
+    "Bamboo grove",
+    "Tenryu-ji garden"
+   ],
+   "route_ja": "東西線で二条城前から二条（1駅）、JR嵯峨野線に乗り換えて嵯峨嵐山、渡月橋まで歩いて約30分",
+   "route_en": "Tozai Line one stop to Nijo, JR Sagano Line to Saga-Arashiyama, then walk to Togetsukyo — about 30 min in all",
+   "freq_ja": "1時間に数本",
+   "freq_en": "Several trains an hour",
+   "last_ja": "夜まで本数があります",
+   "last_en": "Trains run late",
+   "cost_ja": "JRで200円台",
+   "cost_en": "About ¥200–300 on JR",
+   "yen": 200,
+   "season_ja": "紅葉は11月下旬",
+   "season_en": "Autumn colour late November",
+   "src": [
+    "https://www.westjr.co.jp/",
+    "https://ja.kyoto.travel/"
+   ],
+   "area": "arashiyama"
+  },
+  {
+   "id": "kinkakuji-n",
+   "band": "30",
+   "name_ja": "金閣寺",
+   "name_en": "Kinkakuji",
+   "short_ja": "金箔の舎利殿",
+   "short_en": "The Golden Pavilion",
+   "kind_label_ja": "寺",
+   "kind_label_en": "Temple",
+   "lat": 35.0394,
+   "lon": 135.7292,
+   "min": 20,
+   "what_ja": "金箔を貼った舎利殿と鏡湖池。",
+   "what_en": "The gold-leafed pavilion over Kyoko-chi pond.",
+   "do_ja": [
+    "池越しの金閣"
+   ],
+   "do_en": [
+    "The pavilion across the pond"
+   ],
+   "route_ja": "市バスで二条駅・堀川丸太町の辺りから金閣寺道（約20分）",
+   "route_en": "City bus from Nijo station or Horikawa-Marutamachi to Kinkakuji-michi (about 20 min)",
+   "freq_ja": "市バスは1時間に数本",
+   "freq_en": "Several buses an hour",
+   "last_ja": "拝観9:00〜17:00",
+   "last_en": "Open 9:00–17:00",
+   "cost_ja": "拝観500円",
+   "cost_en": "¥500",
+   "yen": 500,
+   "season_ja": "雪の金閣は1〜2月",
+   "season_en": "Snow on the pavilion Jan–Feb",
+   "src": [
+    "https://www.shokoku-ji.jp/kinkakuji/"
+   ],
+   "area": "kinkakuji"
+  },
+  {
+   "id": "gion-n",
+   "band": "30",
+   "name_ja": "祇園と八坂神社",
+   "name_en": "Gion & Yasaka Shrine",
+   "short_ja": "東西線で乗り換えなし",
+   "short_en": "Direct on the Tozai Line",
+   "kind_label_ja": "花街",
+   "kind_label_en": "Geisha district",
+   "lat": 35.0037,
+   "lon": 135.7752,
+   "min": 10,
+   "what_ja": "花見小路と白川、八坂神社。",
+   "what_en": "Hanamikoji, Shirakawa and Yasaka Shrine.",
+   "do_ja": [
+    "花見小路",
+    "白川"
+   ],
+   "do_en": [
+    "Hanamikoji",
+    "Shirakawa"
+   ],
+   "route_ja": "東西線で二条城前から東山（約10分）、南へ徒歩約10分",
+   "route_en": "Tozai Line from Nijojo-mae to Higashiyama (about 10 min), then 10 min south",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "店は夜まで",
+   "last_en": "Shops open into the evening",
+   "cost_ja": "地下鉄260円前後",
+   "cost_en": "About ¥260 by subway",
+   "yen": 260,
+   "season_ja": "祇園祭は7月",
+   "season_en": "Gion Matsuri in July",
+   "src": [
+    "https://ja.kyoto.travel/event/major/gion/"
+   ],
+   "area": "gion"
+  },
+  {
+   "id": "osaka-n",
+   "band": "90",
+   "name_ja": "大阪・梅田",
+   "name_en": "Osaka Umeda",
+   "short_ja": "阪急大宮から乗り換えなし",
+   "short_en": "Direct on Hankyu from Omiya",
+   "kind_label_ja": "大都市",
+   "kind_label_en": "Big city",
+   "lat": 34.7055,
+   "lon": 135.4983,
+   "min": 45,
+   "what_ja": "阪急京都線で大阪梅田へ。",
+   "what_en": "Hankyu Kyoto Line to Osaka-Umeda.",
+   "do_ja": [
+    "梅田",
+    "天神橋筋"
+   ],
+   "do_en": [
+    "Umeda",
+    "Tenjinbashi-suji"
+   ],
+   "route_ja": "二条城から南へ徒歩約15分の阪急大宮駅から、特急で大阪梅田（約45分）",
+   "route_en": "Walk about 15 min south to Hankyu Omiya, then limited express to Osaka-Umeda (about 45 min)",
+   "freq_ja": "特急は10分おきほど",
+   "freq_en": "Limited expresses about every 10 min",
+   "last_ja": "夜まで本数があります",
+   "last_en": "Trains run late",
+   "cost_ja": "片道400円台",
+   "cost_en": "About ¥400–500",
+   "yen": 410,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.hankyu.co.jp/"
+   ],
+   "area": "umeda"
+  }
+ ],
+ "food": [
+  {
+   "id": "kekiimo",
+   "name_ja": "家喜芋",
+   "name_en": "Kekiimo",
+   "what_ja": "つくね芋の生地であんを包み、焼き目を付けた焼き芋の形の菓子。1917年創業の二條若狭屋の代表の菓子。",
+   "what_en": "Bean paste wrapped in yam dough and scorched to look like a baked sweet potato — the signature of Nijo Wakasaya, founded 1917.",
+   "order_ja": "家喜芋",
+   "order_en": "Kekiimo",
+   "where_ja": "二條若狭屋（二条通小川）",
+   "where_en": "Nijo Wakasaya (Nijo-dori at Ogawa)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://intojapanwaraku.com/?p=45988",
+    "https://www.mapple.net/region/a0502010102_g02060500/spot/"
+   ]
+  },
+  {
+   "id": "panda",
+   "name_ja": "パンダ焼き",
+   "name_en": "Panda-yaki",
+   "what_ja": "三条会の大衆食堂「玉屋」の先代が描いたパンダの絵の焼き型で焼く菓子。",
+   "what_en": "Little cakes baked in panda moulds drawn by the late owner of Sanjokai's diner Tamaya.",
+   "order_ja": "パンダ焼き",
+   "order_en": "Panda-yaki",
+   "where_ja": "三条会商店街",
+   "where_en": "Sanjokai arcade",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.walkerplus.com/article/126554/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "wakasaya",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "二條若狭屋",
+   "name_en": "Nijo Wakasaya",
+   "why_ja": "1917年創業の京菓子の店。総本家若狭屋でのれん分けを受け、二条通小川の角に店を開いたことから「二条の若狭屋」。",
+   "why_en": "A Kyoto confectioner founded in 1917, named 'Nijo's Wakasaya' after its corner on Nijo-dori.",
+   "order_ja": "家喜芋、葛湯「不老泉」",
+   "order_en": "Kekiimo; 'Furosen' kudzu drink",
+   "station_ja": "東西線の二条城前駅から徒歩約5分（二条通小川東入ル）",
+   "station_en": "About 5 min from Nijojo-mae (Nijo-dori east of Ogawa)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://intojapanwaraku.com/?p=45988",
+    "https://ssl.tabelog.com/en/kyoto/A2601/A260203/26007331/"
+   ]
+  },
+  {
+   "id": "kamesuehiro",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "亀末廣",
+   "name_en": "Kamesuehiro",
+   "why_ja": "1804年創業。江戸時代に二条城や御所へ菓子を納めた京菓子の店で、干菓子で知られます。",
+   "why_en": "Founded 1804; once supplied Nijo Castle and the palace, known for dry sweets.",
+   "order_ja": "干菓子",
+   "order_en": "Dry sweets",
+   "station_ja": "地下鉄烏丸御池駅から徒歩約3分",
+   "station_en": "About 3 min from Karasuma-Oike",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.mapple.net/region/a0502010102_g02060500/spot/"
+   ]
+  },
+  {
+   "id": "tamaya",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "大衆食堂 玉屋（三条会）",
+   "name_en": "Tamaya diner (Sanjokai)",
+   "why_ja": "三条会商店街の大衆食堂。先代が描いたパンダの絵が今も焼き型に使われています。",
+   "why_en": "A Sanjokai diner whose late owner's panda drawing still shapes its cakes.",
+   "order_ja": "パンダ焼き",
+   "order_en": "Panda-yaki",
+   "station_ja": "二条城前駅から南へ徒歩約8分の三条会商店街",
+   "station_en": "Sanjokai arcade, about 8 min south of Nijojo-mae",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.walkerplus.com/article/126554/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "sakura-nights",
+   "months": [
+    3,
+    4
+   ],
+   "name_ja": "二条城の桜と夜間公開",
+   "name_en": "Nijo Castle cherry blossom & night opening",
+   "when_ja": "3月下旬〜4月中旬（2026年は3月19日〜4月19日、18:00〜22:00）",
+   "when_en": "Late March–mid-April (19 Mar–19 Apr 2026, 18:00–22:00)",
+   "what_ja": "二の丸御殿の夜間観覧も。2027年の詳細は1月下旬に発表予定。",
+   "what_en": "Including night viewing of Ninomaru Palace; 2027 details due late January.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=13772",
+    "https://dc.watch.impress.co.jp/docs/news/event/2166927.html"
+   ]
+  },
+  {
+   "id": "shinsenen-fest",
+   "months": [
+    5
+   ],
+   "name_ja": "神泉苑祭",
+   "name_en": "Shinsen-en Festival",
+   "when_ja": "5月上旬（2026年は5月2〜4日）",
+   "when_en": "Early May (2–4 May 2026)",
+   "what_ja": "平安京の庭の寺の祭り。",
+   "what_en": "The festival of the old imperial garden temple.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=14018"
+   ]
+  },
+  {
+   "id": "kyogen",
+   "months": [
+    11
+   ],
+   "name_ja": "神泉苑の大念仏狂言",
+   "name_en": "Shinsen-en Dainenbutsu kyogen",
+   "when_ja": "11月上旬（2026年は11月7・8日）",
+   "when_en": "Early November (7–8 Nov 2026)",
+   "what_ja": "池の東の明治の狂言堂で上演。",
+   "what_en": "Performed on the Meiji-era stage east of the pond.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4996"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "honmaru",
+   "text_ja": "「本丸御殿」は事前予約・時間指定のWEBチケットが要り、入城料とは別に一般1,000円。当日では入れないことがあります。",
+   "text_en": "The Honmaru Palace needs a timed web booking and ¥1,000 on top of castle entry — walk-ups may be turned away.",
+   "src": [
+    "https://www.city.kyoto.lg.jp/bunshi/cmsfiles/contents/0000355/355022/hodo.pdf",
+    "https://www.keihan.co.jp/sakura/kyoto/spot/nijojo.html"
+   ]
+  },
+  {
+   "id": "night-ticket",
+   "text_ja": "春の夜間公開（18:00〜）は昼と入れ替え制で、昼のチケットでは夜に入れません。",
+   "text_en": "Spring night openings are separate from daytime — a day ticket won't get you in after dark.",
+   "src": [
+    "https://dc.watch.impress.co.jp/docs/news/event/2166927.html"
+   ]
+  },
+  {
+   "id": "closed",
+   "text_ja": "二条城は12月29〜31日休城。二の丸御殿は12・1・7・8月の火曜などに休みがあります。",
+   "text_en": "Nijo Castle closes 29–31 Dec; Ninomaru Palace also closes some Tuesdays in Dec, Jan, Jul and Aug.",
+   "src": [
+    "https://www.city.kyoto.lg.jp/bunshi/cmsfiles/contents/0000347/347684/houdou_soushun2026.pdf"
+   ]
+  },
+  {
+   "id": "two-nijo",
+   "text_ja": "「二条城前」は地下鉄東西線、「二条」はJRと地下鉄の駅で、城から西へ約1km離れています。",
+   "text_en": "'Nijojo-mae' (Tozai Line) is at the castle; 'Nijo' (JR and subway) is about 1 km west.",
+   "src": [
+    "https://www.city.kyoto.lg.jp/kotsu/cmsfiles/contents/0000078/78335/2014-5-1.pdf"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "二条城と神泉苑の半日",
+   "title_en": "Half a day: Nijo Castle and Shinsen-en",
+   "steps": [
+    {
+     "t": "8:45",
+     "x_ja": "開城と同時に二条城、二の丸御殿",
+     "x_en": "Nijo Castle at opening; Ninomaru Palace"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "予約した時間に本丸御殿",
+     "x_en": "Honmaru Palace at your booked slot"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "神泉苑の池（無料）",
+     "x_en": "Shinsen-en's pond (free)"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "三条会商店街で昼とパンダ焼き",
+     "x_en": "Lunch and panda cakes on Sanjokai"
+    }
+   ],
+   "src": [
+    "https://www.city.kyoto.lg.jp/bunshi/cmsfiles/contents/0000355/355022/hodo.pdf",
+    "https://www.walkerplus.com/event/ar0726e382554/data.html",
+    "https://www.walkerplus.com/article/126554/"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "二条城から嵐山へ",
+   "title_en": "Nijo Castle to Arashiyama",
+   "steps": [
+    {
+     "t": "8:45",
+     "x_ja": "二条城",
+     "x_en": "Nijo Castle"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "二條若狭屋で家喜芋",
+     "x_en": "Kekiimo at Nijo Wakasaya"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "三条会で昼",
+     "x_en": "Lunch on Sanjokai"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "JR二条駅から嵯峨野線で嵯峨嵐山へ",
+     "x_en": "JR Sagano Line from Nijo to Saga-Arashiyama"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "竹林の小径と天龍寺",
+     "x_en": "Bamboo grove and Tenryu-ji"
+    }
+   ],
+   "src": [
+    "https://intojapanwaraku.com/?p=45988",
+    "https://www.westjr.co.jp/"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日：御殿の中とアーケード",
+   "title_en": "Rainy day: palace interiors and arcades",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "二の丸御殿の中（屋根の下）",
+     "x_en": "Inside Ninomaru Palace"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "アーケードの三条会商店街",
+     "x_en": "Covered Sanjokai arcade"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "東西線で烏丸御池、京都文化博物館",
+     "x_en": "Tozai Line to Karasuma-Oike for the Museum of Kyoto"
+    }
+   ],
+   "src": [
+    "https://www.city.kyoto.lg.jp/bunshi/cmsfiles/contents/0000347/347684/houdou_soushun2026.pdf",
+    "https://www.museum.or.jp/museum/5167"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "春の夜：二条城の桜",
+   "title_en": "Spring night: Nijo's cherries",
+   "steps": [
+    {
+     "t": "18:00",
+     "x_ja": "夜間公開のチケットで入城（3〜4月）",
+     "x_en": "Enter on a night ticket (Mar–Apr)"
+    },
+    {
+     "t": "19:00",
+     "x_ja": "二の丸御殿の夜間観覧",
+     "x_en": "Ninomaru Palace by night"
+    },
+    {
+     "t": "20:30",
+     "x_ja": "東西線で三条京阪、夕食",
+     "x_en": "Tozai Line to Sanjo-Keihan for dinner"
+    }
+   ],
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=13772"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "tenshu-dai",
+   "name_ja": "二条城の天守閣跡",
+   "name_en": "Nijo Castle keep base",
+   "text_ja": "本丸の天守閣跡の石垣の上から、本丸御殿と庭を見下ろします。",
+   "text_en": "From the keep's stone base, look down on the Honmaru Palace and garden.",
+   "best_ja": "朝",
+   "best_en": "Morning",
+   "src": [
+    "https://www.city.kyoto.lg.jp/sogo/cmsfiles/contents/0000329/329048/siryonijyojyo1.pdf"
+   ]
+  },
+  {
+   "id": "shinsen-pond",
+   "name_ja": "神泉苑の法成就池",
+   "name_en": "Shinsen-en's pond",
+   "text_ja": "龍神が住むという池と朱の橋。春は花びらが浮かびます。",
+   "text_en": "The dragon-god's pond and vermilion bridge, petal-strewn in spring.",
+   "best_ja": "4月",
+   "best_en": "April",
+   "src": [
+    "https://www.walkerplus.com/event/ar0726e382554/"
+   ]
+  },
+  {
+   "id": "sanjokai-arcade",
+   "name_ja": "三条会商店街のアーケード",
+   "name_en": "Sanjokai's arcade",
+   "text_ja": "約800m続く長いアーケード。",
+   "text_en": "An 800 m covered street.",
+   "best_ja": "夕方",
+   "best_en": "Late afternoon",
+   "src": [
+    "https://www.tsunagujapan.com/zh-hant/street-food-at-kyoto-sanjo-shopping-street-near-nijo-jo-castle-world-heritage-site-in-kyoto/"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "sanjokai-st",
+   "name_ja": "三条会商店街",
+   "name_en": "Sanjokai shopping street",
+   "text_ja": "堀川三条から千本三条まで約800m、約180〜189店。1914年に72軒の商家で始まりました。",
+   "text_en": "About 800 m from Horikawa-Sanjo to Senbon-Sanjo with 180–189 shops, begun by 72 merchants in 1914.",
+   "src": [
+    "https://www.walkerplus.com/article/126554/",
+    "https://www.ritsumei.ac.jp/file.jsp?id=714656"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-shinsen",
+   "text_ja": "二条城前駅から2分の神泉苑で、平安京の天皇の庭の池を見る（無料）。",
+   "text_en": "See the imperial pond at Shinsen-en, 2 min from Nijojo-mae (free).",
+   "src": [
+    "https://www.walkerplus.com/event/ar0726e382554/data.html"
+   ]
+  },
+  {
+   "id": "mh-kekiimo",
+   "text_ja": "二條若狭屋で家喜芋を1つ買う。",
+   "text_en": "Buy one kekiimo at Nijo Wakasaya.",
+   "src": [
+    "https://intojapanwaraku.com/?p=45988"
+   ]
+  },
+  {
+   "id": "mh-panda",
+   "text_ja": "三条会商店街の「玉屋」でパンダ焼き。",
+   "text_en": "Panda-yaki at Tamaya on Sanjokai.",
+   "src": [
+    "https://www.walkerplus.com/article/126554/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-gravel",
+   "text_ja": "「二条城」の中は砂利道が多く、ベビーカーや車いすは押しにくい。二の丸御殿は靴を脱いで上がります。",
+   "text_en": "Nijo Castle's grounds are largely gravel, hard for strollers and wheelchairs; shoes come off in Ninomaru Palace.",
+   "src": [
+    "https://nijo-jocastle.city.kyoto.lg.jp/guide/?lang=en"
+   ]
+  },
+  {
+   "id": "acc-arcade",
+   "text_ja": "「三条会商店街」はアーケードで平らな道。",
+   "text_en": "Sanjokai is a flat covered street.",
+   "src": [
+    "https://www.walkerplus.com/article/126554/"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

@@ -1,0 +1,652 @@
+{
+ "town_ja": [
+  "湯田中・渋温泉郷は長野県山ノ内町の温泉地で、志賀高原の麓。渋温泉は石畳の路地に木造の旅館が並ぶ古い湯治場です。",
+  "長野駅から長野電鉄の特急「ゆけむり」「スノーモンキー」で湯田中駅まで約40〜50分。湯田中駅から長電バス上林線で「スノーモンキーパーク」（約10〜15分、390円）、地獄谷まで林道を約30〜35分歩きます。",
+  "楽しみは外湯めぐりと旅館の夕食。昼は渋温泉の手打ちそば。"
+ ],
+ "town_en": [
+  "Yudanaka and Shibu are spa towns in Yamanouchi, Nagano, at the foot of Shiga Kogen; Shibu is an old bathing town of wooden inns on stone lanes.",
+  "Nagaden's 'Yukemuri' and 'Snow Monkey' limited expresses run from Nagano to Yudanaka. From Yudanaka, the Nagaden bus Kambayashi line runs to Snow Monkey Park (10–15 min, ¥390), then it's 30–35 min on foot along a forest track to Jigokudani.",
+  "The pleasures are bath-hopping and inn dinners; at lunch, handmade soba in Shibu."
+ ],
+ "sight_notes": {
+  "monkey": {
+   "tip_ja": "湯田中駅から長電バス上林線で「スノーモンキーパーク」、林道を約30〜35分。開苑の9時台が比較的空いています。SNOW MONKEY PASS（4,800円）は電車1日・バス往復・入苑のセット。",
+   "tip_en": "Nagaden bus from Yudanaka to Snow Monkey Park, then 30–35 min along the track; around the 9:00 opening is quieter. The SNOW MONKEY PASS (¥4,800) bundles a rail day pass, return bus and entry.",
+   "miss_ja": "2026年12月1日から窓口1,000円、Web880円。冬と年末年始は当日券が出ないことがあり、日付指定のWebチケットを。林道は凍結するので滑りにくい靴で。",
+   "miss_en": "From 1 Dec 2026: ¥1,000 at the gate, ¥880 online. In winter and over New Year same-day tickets may not be sold — buy dated tickets online. The track ices over; wear grippy boots.",
+   "src": [
+    "https://shibuonsen.net/guide/yaenkoen/",
+    "https://rojico.com/ja-JP/blog/nagano-jigokudani-snow-monkey-park-guide/",
+    "https://jigokudani-yaenkoen.co.jp/access/",
+    "https://www.navitime.co.jp/bustransit/search?orvStationCode=00082340&dnvStationCode=00455800",
+    "https://ameblo.jp/italianpasta/entry-12974412976.html"
+   ]
+  },
+  "shibu": {
+   "tip_ja": "湯田中駅から上林行きのバスで約7分、タクシーで約5分。宿泊者は旅館の鍵で九つの外湯に6:00〜22:00入れます。",
+   "tip_en": "About 7 min by Kambayashi-bound bus or 5 min by taxi from Yudanaka. Guests can use all nine baths 6:00–22:00 with their inn key.",
+   "miss_ja": "日帰りで入れるのは九番湯「大湯」だけ（500円前後、10:00〜16:00ごろ）。湯は熱め。",
+   "miss_en": "Day visitors can use only No. 9, Oyu (about ¥500, roughly 10:00–16:00); the water is hot.",
+   "src": [
+    "https://www.travel.co.jp/guide/article/30866/",
+    "https://skima-shinshu.com/9shibu/",
+    "https://4travel.jp/dm_shisetsu/11348526",
+    "https://naganotrip.com/jigokudani-snow-monkey-park/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "tamagawa",
+   "band": "walk",
+   "name_ja": "手打蕎麦うどん玉川本店",
+   "name_en": "Tamagawa (handmade soba & udon)",
+   "kind_label_ja": "渋温泉の手打ちそば",
+   "kind_label_en": "Handmade soba in Shibu",
+   "lat": 36.7355,
+   "lon": 138.4292,
+   "min": 3,
+   "what_ja": "渋温泉の温泉街の手打ちそば・うどんの店。",
+   "what_en": "A handmade soba and udon shop in the Shibu spa street.",
+   "do_ja": [
+    "手打ちそば"
+   ],
+   "do_en": [
+    "Handmade soba"
+   ],
+   "route_ja": "渋温泉のバス停から歩いて数分",
+   "route_en": "A few minutes on foot from the Shibu Onsen bus stop",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "Walkable",
+   "last_ja": "11:30〜14:00L.O.、18:00〜20:00L.O.、第3・5水曜休み",
+   "last_en": "11:30–14:00 and 18:00–20:00 last orders; closed 3rd and 5th Wednesdays",
+   "cost_ja": "そば 千円前後から",
+   "cost_en": "Soba from about ¥1,000",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80020448"
+   ]
+  },
+  {
+   "id": "yariya",
+   "band": "walk",
+   "name_ja": "そば処 やり屋",
+   "name_en": "Soba-dokoro Yariya",
+   "kind_label_ja": "山菜そば",
+   "kind_label_en": "Mountain-vegetable soba",
+   "lat": 36.736,
+   "lon": 138.4315,
+   "min": 3,
+   "what_ja": "渋温泉の山菜そばの店。現金のみ。",
+   "what_en": "Mountain-vegetable soba in Shibu; cash only.",
+   "do_ja": [
+    "山菜そば"
+   ],
+   "do_en": [
+    "Sansai soba"
+   ],
+   "route_ja": "渋温泉の温泉街の中（バス停から徒歩数分）",
+   "route_en": "In the Shibu spa street, a few minutes from the bus stop",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "Walkable",
+   "last_ja": "11:00〜15:00L.O.（掲載で差あり）、不定休",
+   "last_en": "11:00–15:00 last order (sources vary); irregular closures",
+   "cost_ja": "現金のみ",
+   "cost_en": "Cash only",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://shibuonsen.net/shop/yariya/"
+   ]
+  },
+  {
+   "id": "monkey-nb",
+   "band": "30",
+   "name_ja": "地獄谷野猿公苑",
+   "name_en": "Jigokudani Monkey Park",
+   "kind_label_ja": "温泉に入る猿",
+   "kind_label_en": "Bathing monkeys",
+   "lat": 36.7326,
+   "lon": 138.4622,
+   "min": 45,
+   "what_ja": "渓谷の温泉に浸かる野生のニホンザル。",
+   "what_en": "Wild macaques in a gorge hot spring.",
+   "do_ja": [
+    "猿の温泉",
+    "林道の散策"
+   ],
+   "do_en": [
+    "Monkeys bathing",
+    "The forest walk"
+   ],
+   "route_ja": "湯田中駅から長電バス上林線で「スノーモンキーパーク」（約10〜15分）、林道を徒歩約30〜35分",
+   "route_en": "Nagaden bus Kambayashi line from Yudanaka to Snow Monkey Park (10–15 min), then 30–35 min on foot",
+   "freq_ja": "バスは1時間に1〜2本",
+   "freq_en": "1–2 buses an hour",
+   "last_ja": "冬は16:00まで",
+   "last_en": "Winter until 16:00",
+   "cost_ja": "入苑1,000円（Web880円）、バス390円",
+   "cost_en": "Entry ¥1,000 (¥880 online); bus ¥390",
+   "season_ja": "12〜3月の雪の時期",
+   "season_en": "Snow season Dec–March",
+   "yen": 1000,
+   "src": [
+    "https://shibuonsen.net/guide/yaenkoen/",
+    "https://jigokudani-yaenkoen.co.jp/access/",
+    "https://www.navitime.co.jp/bustransit/search?orvStationCode=00082340&dnvStationCode=00455800"
+   ]
+  },
+  {
+   "id": "obuse",
+   "band": "30",
+   "area": "obuse",
+   "name_ja": "小布施",
+   "name_en": "Obuse",
+   "kind_label_ja": "栗と北斎の町",
+   "kind_label_en": "Chestnuts & Hokusai",
+   "lat": 36.697,
+   "lon": 138.317,
+   "min": 20,
+   "what_ja": "栗菓子と北斎館の町。長野電鉄の途中駅。",
+   "what_en": "Chestnut sweets and the Hokusai Museum, on the way back to Nagano.",
+   "do_ja": [
+    "北斎館",
+    "栗おこわ"
+   ],
+   "do_en": [
+    "Hokusai Museum",
+    "Chestnut rice"
+   ],
+   "route_ja": "長野電鉄の特急で湯田中から小布施駅",
+   "route_en": "Nagaden limited express from Yudanaka to Obuse",
+   "freq_ja": "特急は1時間に1本ほど",
+   "freq_en": "About one express an hour",
+   "last_ja": "帰りの電車の時刻は要確認",
+   "last_en": "Check the onward train",
+   "cost_ja": "特急料金100円＋運賃",
+   "cost_en": "Fare + ¥100 express fee",
+   "season_ja": "9〜10月の新栗",
+   "season_en": "New chestnuts Sept–Oct",
+   "src": [
+    "https://4travel.jp/dm_shisetsu/11346458",
+    "https://ameblo.jp/puumad/entry-12972520145.html"
+   ]
+  },
+  {
+   "id": "nagano",
+   "band": "90",
+   "area": "nagano",
+   "name_ja": "長野（善光寺）",
+   "name_en": "Nagano (Zenko-ji)",
+   "kind_label_ja": "善光寺の門前町",
+   "kind_label_en": "Temple town",
+   "lat": 36.6617,
+   "lon": 138.1876,
+   "min": 51,
+   "what_ja": "善光寺のお戒壇巡りと門前のそば。",
+   "what_en": "Zenko-ji's dark passage and soba by the gate.",
+   "do_ja": [
+    "善光寺"
+   ],
+   "do_en": [
+    "Zenko-ji"
+   ],
+   "route_ja": "長野電鉄の特急「ゆけむり」「スノーモンキー」で長野駅（約40〜50分）",
+   "route_en": "Nagaden 'Yukemuri' or 'Snow Monkey' limited express back to the prefectural capital",
+   "freq_ja": "特急は1時間に1本ほど",
+   "freq_en": "About one express an hour",
+   "last_ja": "最終特急の時刻は要確認",
+   "last_en": "Check the last express",
+   "cost_ja": "運賃1,660円＋特急料金100円（2025年12月改定後）",
+   "cost_en": "¥1,660 + ¥100 express fee (after Dec 2025 revision)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 1760,
+   "src": [
+    "https://naganotrip.com/jigokudani-snow-monkey-park/",
+    "https://ameblo.jp/puumad/entry-12972520145.html"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "soba",
+   "name_ja": "渋温泉の手打ちそば",
+   "name_en": "Shibu handmade soba",
+   "what_ja": "温泉街の手打ちそばと山菜そば。",
+   "what_en": "Handmade and mountain-vegetable soba in the spa street.",
+   "order_ja": "ざるそば、山菜そば",
+   "order_en": "Zaru or sansai soba",
+   "where_ja": "玉川本店、やり屋",
+   "where_en": "Tamagawa; Yariya",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80020448",
+    "https://shibuonsen.net/shop/yariya/"
+   ]
+  },
+  {
+   "id": "gonki",
+   "name_ja": "渋温泉食堂 gonki",
+   "name_en": "Shibu Onsen Shokudo gonki",
+   "what_ja": "温泉街のフランス料理の店（昼は予約のみ）。",
+   "what_en": "A French restaurant in the spa street (lunch by reservation).",
+   "order_ja": "コース",
+   "order_en": "Set menu",
+   "where_ja": "渋温泉",
+   "where_en": "Shibu Onsen",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://shibuonsen.net/shop/shop-425/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "tamagawa-shop",
+   "cat": "food",
+   "name_ja": "手打蕎麦うどん玉川本店",
+   "name_en": "Tamagawa",
+   "why_ja": "渋温泉の手打ちそば・うどん。",
+   "why_en": "Handmade soba and udon in Shibu.",
+   "order_ja": "ざるそば",
+   "order_en": "Zaru soba",
+   "hours_ja": "11:30〜14:00L.O.、18:00〜20:00L.O.",
+   "hours_en": "11:30–14:00, 18:00–20:00 last orders",
+   "closed_ja": "第3・5水曜",
+   "station_ja": "渋温泉バス停から徒歩数分",
+   "station_en": "A few minutes from the Shibu bus stop",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80020448"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "yariya-shop",
+   "cat": "food",
+   "name_ja": "そば処 やり屋",
+   "name_en": "Yariya",
+   "why_ja": "山菜そばの店（現金のみ）。",
+   "why_en": "Sansai soba (cash only).",
+   "order_ja": "山菜そば",
+   "order_en": "Sansai soba",
+   "hours_ja": "11:00〜15:00L.O.",
+   "hours_en": "11:00–15:00 last order",
+   "closed_ja": "不定休",
+   "station_ja": "渋温泉の温泉街",
+   "station_en": "In Shibu's spa street",
+   "src": [
+    "https://shibuonsen.net/shop/yariya/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "gonki-shop",
+   "cat": "izakaya",
+   "name_ja": "渋温泉食堂 gonki",
+   "name_en": "gonki",
+   "why_ja": "温泉街の夜に開くフランス料理の食堂。",
+   "why_en": "A French bistro open evenings in the spa town.",
+   "order_ja": "夜のコース",
+   "order_en": "Evening set",
+   "hours_ja": "12:00〜14:00（予約のみ）、18:00〜22:00",
+   "hours_en": "12:00–14:00 (reservation only), 18:00–22:00",
+   "closed_ja": "不定休",
+   "station_ja": "渋温泉",
+   "station_en": "Shibu Onsen",
+   "src": [
+    "https://shibuonsen.net/shop/shop-425/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "saruza",
+   "cat": "cafe",
+   "name_ja": "猿座カフェ",
+   "name_en": "Saruza Café",
+   "why_ja": "地獄谷の行き帰りに寄るカフェ。",
+   "why_en": "A café on the way to and from Jigokudani.",
+   "order_ja": "コーヒー",
+   "order_en": "Coffee",
+   "hours_ja": "4〜11月 9:30〜17:00、12〜3月 8:30〜18:00",
+   "hours_en": "Apr–Nov 9:30–17:00; Dec–Mar 8:30–18:00",
+   "station_ja": "地獄谷へ向かう道沿い",
+   "station_en": "On the way to Jigokudani",
+   "src": [
+    "https://www.yukoyuko.net/onsen/0068/kanko/gourmet"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  }
+ ],
+ "calendar": [
+  {
+   "id": "snowmonkey",
+   "months": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "name_ja": "雪の中の猿",
+   "name_en": "Snow monkeys",
+   "when_ja": "12〜3月（9:00〜16:00）",
+   "when_en": "December–March (9:00–16:00)",
+   "what_ja": "雪の中で猿が温泉に浸かる季節。混雑するので日付指定のWebチケットを。",
+   "what_en": "Monkeys soaking amid snow; buy dated tickets online.",
+   "src": [
+    "https://shibuonsen.net/guide/yaenkoen/",
+    "https://rojico.com/ja-JP/blog/nagano-jigokudani-snow-monkey-park-guide/"
+   ]
+  },
+  {
+   "id": "summer",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "name_ja": "夏の野猿公苑",
+   "name_en": "Monkey park in summer",
+   "when_ja": "4〜10月（8:30〜17:00）",
+   "when_en": "April–October (8:30–17:00)",
+   "what_ja": "子猿の季節（春〜初夏）。猿が温泉に入ることは少なくなります。",
+   "what_en": "Baby monkeys in spring and early summer; fewer bathing monkeys.",
+   "src": [
+    "https://shibuonsen.net/guide/yaenkoen/"
+   ]
+  },
+  {
+   "id": "shiga-ski",
+   "months": [
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "name_ja": "志賀高原のスキー",
+   "name_en": "Shiga Kogen skiing",
+   "when_ja": "12月〜4月",
+   "when_en": "December–April",
+   "what_ja": "湯田中駅からスノーモンキーパーク間のバス停からも乗れるパウダーエクスプレスバスで志賀高原へ。",
+   "what_en": "The Powder Express bus to Shiga Kogen also stops along the Yudanaka–Snow Monkey Park route.",
+   "src": [
+    "https://shigakogen-ski.or.jp/winter/news/ArticalImages/60e896a948296255a31291223150d3249d6eb519.pdf"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "ticket",
+   "text_ja": "地獄谷野猿公苑は2026年12月1日から窓口1,000円。冬と年末年始は当日券が出ないことがあります。日付指定のWebチケット（880円）の事前購入が確実です。",
+   "text_en": "Jigokudani is ¥1,000 at the gate from 1 Dec 2026, and same-day tickets may not be sold in winter or over New Year ; dated online tickets (¥880) are the reliable option.",
+   "src": [
+    "https://rojico.com/ja-JP/blog/nagano-jigokudani-snow-monkey-park-guide/",
+    "https://shibuonsen.net/guide/yaenkoen/"
+   ]
+  },
+  {
+   "id": "trail",
+   "text_ja": "バス停から地獄谷までは未舗装の林道を約30〜35分（約1.6km）。冬は凍結するので滑りにくい靴を。",
+   "text_en": "It's 30–35 min (about 1.6 km) on an unpaved forest track from the bus stop; it ices over in winter, so wear grippy boots.",
+   "src": [
+    "https://rojico.com/ja-JP/blog/nagano-jigokudani-snow-monkey-park-guide/",
+    "https://jigokudani-yaenkoen.co.jp/access/"
+   ]
+  },
+  {
+   "id": "kyuto",
+   "text_ja": "渋温泉の九湯は宿泊者だけ。日帰りで入れるのは九番湯「大湯」だけです。",
+   "text_en": "Shibu's nine baths are for inn guests; day visitors can use only No. 9, Oyu.",
+   "src": [
+    "https://4travel.jp/dm_shisetsu/11348526",
+    "https://skima-shinshu.com/9shibu/"
+   ]
+  },
+  {
+   "id": "ic",
+   "text_ja": "長電バスの上林線は交通系ICが使えない表示があります。小銭を用意。",
+   "text_en": "The Nagaden Kambayashi bus reportedly doesn't take IC cards — carry coins.",
+   "src": [
+    "https://www.navitime.co.jp/bustransit/search?orvStationCode=00082340&dnvStationCode=00455800"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "day",
+   "kind": "kids",
+   "title_ja": "長野から猿と温泉の1日（子ども連れ）",
+   "title_en": "Monkeys and onsen from Nagano (with kids)",
+   "steps": [
+    {
+     "t": "8:00",
+     "x_ja": "長野駅から長野電鉄の特急で湯田中（約40〜50分）",
+     "x_en": "Nagaden limited express from Nagano Station to Yudanaka"
+    },
+    {
+     "t": "9:00",
+     "x_ja": "長電バスでスノーモンキーパーク（390円）、林道を約30分",
+     "x_en": "Nagaden bus to Snow Monkey Park (¥390), then about 30 min on the track"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "地獄谷野猿公苑（Web880円）",
+     "x_en": "Jigokudani Monkey Park (¥880 online)"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "渋温泉で手打ちそば（玉川本店）",
+     "x_en": "Handmade soba at Tamagawa in Shibu"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "九番湯「大湯」で日帰り入浴",
+     "x_en": "Day bath at Oyu, No. 9"
+    }
+   ],
+   "src": [
+    "https://ameblo.jp/puumad/entry-12972520145.html",
+    "https://www.navitime.co.jp/bustransit/search?orvStationCode=00082340&dnvStationCode=00455800",
+    "https://shibuonsen.net/guide/yaenkoen/",
+    "https://rurubu.jp/andmore/spot/80020448",
+    "https://skima-shinshu.com/9shibu/"
+   ]
+  },
+  {
+   "id": "stay",
+   "kind": "night",
+   "title_ja": "渋温泉に泊まる夜",
+   "title_en": "A night in Shibu",
+   "steps": [
+    {
+     "t": "16:00",
+     "x_ja": "旅館で祈願手ぬぐい（500円）と外湯の鍵",
+     "x_en": "Get a prayer towel (¥500) and the bath key at your inn"
+    },
+    {
+     "t": "17:00",
+     "x_ja": "一番湯から九番湯まで外湯めぐり",
+     "x_en": "Bath-hop from No. 1 to No. 9"
+    },
+    {
+     "t": "19:00",
+     "x_ja": "旅館の夕食、夜の石畳の散歩",
+     "x_en": "Inn dinner, then a stroll on the stone lanes"
+    }
+   ],
+   "src": [
+    "https://www.travel.co.jp/guide/article/30866/",
+    "https://skima-shinshu.com/9shibu/",
+    "https://guide.happyhotel.jp/hokurikukoshinetsu/nagano/trip/yudanaka-shibu/"
+   ]
+  },
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "猿だけの半日",
+   "title_en": "Monkeys-only half day",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "SNOW MONKEY PASS（4,800円）で長野から湯田中",
+     "x_en": "SNOW MONKEY PASS (¥4,800) from Nagano to Yudanaka"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "地獄谷野猿公苑",
+     "x_en": "Jigokudani"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "帰りに小布施で途中下車",
+     "x_en": "Stop at Obuse on the way back"
+    }
+   ],
+   "src": [
+    "https://ameblo.jp/italianpasta/entry-12974412976.html",
+    "https://shibuonsen.net/guide/yaenkoen/",
+    "https://4travel.jp/dm_shisetsu/11346458"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-monkey",
+   "name_ja": "地獄谷の猿の温泉",
+   "name_en": "Jigokudani bathing monkeys",
+   "text_ja": "雪の中、湯気の立つ温泉に浸かる猿。",
+   "text_en": "Monkeys in a steaming pool amid snow.",
+   "best_ja": "1〜2月の朝",
+   "best_en": "January–February mornings",
+   "src": [
+    "https://shibuonsen.net/guide/yaenkoen/"
+   ]
+  },
+  {
+   "id": "v-shibu",
+   "name_ja": "渋温泉の石畳",
+   "name_en": "Shibu's stone lanes",
+   "text_ja": "木造の旅館と外湯の並ぶ夜の石畳。",
+   "text_en": "Wooden inns and bathhouses along lamp-lit stone lanes.",
+   "best_ja": "夜",
+   "best_en": "Evening",
+   "src": [
+    "https://guide.happyhotel.jp/hokurikukoshinetsu/nagano/trip/yudanaka-shibu/"
+   ]
+  },
+  {
+   "id": "v-trail",
+   "name_ja": "地獄谷への林道",
+   "name_en": "The forest track to Jigokudani",
+   "text_ja": "渓谷沿いの林道。",
+   "text_en": "The track along the gorge.",
+   "best_ja": "雪の日",
+   "best_en": "Snowy days",
+   "src": [
+    "https://rojico.com/ja-JP/blog/nagano-jigokudani-snow-monkey-park-guide/"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "st-shibu",
+   "name_ja": "渋温泉の石畳の通り",
+   "name_en": "Shibu's main lane",
+   "text_ja": "九つの外湯と旅館が並ぶ石畳。",
+   "text_en": "Stone lane with nine bathhouses and inns.",
+   "src": [
+    "https://www.travel.co.jp/guide/article/30866/",
+    "https://guide.happyhotel.jp/hokurikukoshinetsu/nagano/trip/yudanaka-shibu/"
+   ]
+  }
+ ],
+ "baths": [
+  {
+   "id": "b-oyu",
+   "name_ja": "渋温泉 九番湯 大湯",
+   "name_en": "Shibu No. 9 Oyu",
+   "text_ja": "日帰りで入れる唯一の外湯。熱めの湯。",
+   "text_en": "The only public bath open to day visitors; hot water.",
+   "cost_ja": "500円前後（掲載で差あり）",
+   "hours_ja": "10:00〜16:00ごろ（季節で17:00まで）",
+   "closed_ja": "施設で確認",
+   "src": [
+    "https://skima-shinshu.com/9shibu/",
+    "https://4travel.jp/dm_shisetsu/11348526"
+   ]
+  },
+  {
+   "id": "b-kyuto",
+   "name_ja": "渋温泉 九湯めぐり（宿泊者）",
+   "name_en": "Shibu nine-bath circuit (guests)",
+   "text_ja": "旅館の鍵で九つの外湯に入れます。",
+   "text_en": "Your inn key opens all nine baths.",
+   "cost_ja": "宿泊者無料",
+   "hours_ja": "6:00〜22:00",
+   "closed_ja": "なし",
+   "src": [
+    "https://www.travel.co.jp/guide/article/30866/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-oyu",
+   "text_ja": "電車の前に大湯で日帰り入浴（500円前後）。",
+   "text_en": "A dip at Oyu before your train (about ¥500).",
+   "src": [
+    "https://skima-shinshu.com/9shibu/"
+   ]
+  },
+  {
+   "id": "mh-soba",
+   "text_ja": "渋温泉の玉川本店で手打ちそば。",
+   "text_en": "Handmade soba at Tamagawa.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80020448"
+   ]
+  },
+  {
+   "id": "mh-obuse",
+   "text_ja": "長野へ戻る途中、小布施で途中下車。",
+   "text_en": "Break the journey at Obuse.",
+   "src": [
+    "https://4travel.jp/dm_shisetsu/11346458"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-trail",
+   "text_ja": "地獄谷へは車で入れず、バス停か駐車場から林道を約1.6km歩きます。ベビーカーは難しい道です。",
+   "text_en": "No cars reach Jigokudani — walk about 1.6 km on a forest track; hard going with a stroller.",
+   "src": [
+    "https://rojico.com/ja-JP/blog/nagano-jigokudani-snow-monkey-park-guide/"
+   ]
+  },
+  {
+   "id": "acc-shibu",
+   "text_ja": "渋温泉の外湯は小さな湯船で、湯は熱め。湯田中駅からバスで約7分。",
+   "text_en": "Shibu's bathhouses have small, hot tubs; 7 min by bus from Yudanaka.",
+   "src": [
+    "https://naganotrip.com/jigokudani-snow-monkey-park/",
+    "https://skima-shinshu.com/9shibu/"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

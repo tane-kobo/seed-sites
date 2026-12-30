@@ -1,0 +1,201 @@
+{
+ "tagline_ja": "金閣、龍安寺の石庭、仁和寺の遅咲きの御室桜、北野天満宮の梅と毎月25日の天神市、上七軒、今宮神社のあぶり餅",
+ "tagline_en": "The Golden Pavilion, Ryoan-ji's rock garden, Ninna-ji's late cherries, Kitano Tenmangu's plums and 25th-day market, Kamishichiken, and aburi-mochi at Imamiya Shrine",
+ "intro_ja": "京都の北西、衣笠山のふもとに金閣寺・龍安寺・仁和寺が「きぬかけの路」で並び、東に北野天満宮と花街の上七軒、北東に大徳寺と今宮神社。嵐電北野線と市バスで回る一帯です。北野の門前には粟餅の澤屋、今宮神社の参道には1000年続くとされる一和と1637年創業とされるかざりやが向かい合い、あぶり餅を焼いています。",
+ "intro_en": "In Kyoto's north-west, Kinkaku-ji, Ryoan-ji and Ninna-ji line the 'Kinukake-no-michi' below Mt Kinugasa, with Kitano Tenmangu and the Kamishichiken geisha quarter to the east and Daitoku-ji and Imamiya Shrine to the north-east, all on the Randen Kitano Line and city buses. Sawaya sells awa-mochi at Kitano's gate, and on Imamiya Shrine's approach two aburi-mochi shops face each other: Ichiwa (said to be 1,000 years old) and Kazariya (said to date from 1637).",
+ "known_for": [
+  "temples-shrines",
+  "history",
+  "culture",
+  "nature"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "lively",
+  "night": "quiet",
+  "best_time_ja": "金閣は開門の9時。梅は2月、御室桜は4月中旬。北野の天神市は毎月25日",
+  "best_time_en": "Kinkaku-ji at its 9:00 opening; plums in February, Omuro cherries mid-April; Kitano's market on the 25th"
+ },
+ "stay_if_ja": [
+  "金閣・龍安寺・仁和寺を朝から歩いて回りたい",
+  "嵐電で嵐山にも出たい"
+ ],
+ "stay_if_en": [
+  "Kinkaku-ji, Ryoan-ji and Ninna-ji on foot from the morning",
+  "Randen to Arashiyama"
+ ],
+ "skip_if_ja": [
+  "夜の食事や飲み歩きが中心：夜は早く静かになり、店は四条や北大路へ出ます"
+ ],
+ "skip_if_en": [
+  "Evening dining and bars — it quietens early; head to Shijo or Kitaoji"
+ ],
+ "highlights": [
+  {
+   "id": "kinkaku",
+   "name_ja": "金閣寺（鹿苑寺）",
+   "name_en": "Kinkaku-ji (Rokuon-ji)",
+   "type": "sight",
+   "desc_ja": "足利義満の山荘に始まる寺で、金箔を貼った舎利殿が鏡湖池に映ります。見学は40〜60分。",
+   "desc_en": "Begun as Ashikaga Yoshimitsu's villa; the gold-leafed pavilion reflected in Kyoko-chi pond. Allow 40–60 min.",
+   "mins": 50,
+   "cost_ja": "高校生以上500円、小中学生300円",
+   "cost_en": "¥500; children ¥300",
+   "fee": 500,
+   "when_ja": "9:00〜17:00、無休",
+   "when_en": "9:00–17:00 daily",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Kinkaku-ji",
+   "wikipedia_en": "Kinkaku-ji",
+   "lat": 35.0394,
+   "lon": 135.7292
+  },
+  {
+   "id": "ryoanji",
+   "name_ja": "龍安寺",
+   "name_en": "Ryoan-ji",
+   "type": "sight",
+   "desc_ja": "15個の石を配した方丈の枯山水の石庭。秋の土日は閉門後の特別拝観（予約制）も。",
+   "desc_en": "The abbot's dry garden of 15 stones; reserved after-hours viewings on autumn weekends.",
+   "mins": 45,
+   "cost_ja": "大人600円",
+   "cost_en": "¥600",
+   "fee": 600,
+   "when_ja": "3〜11月8:00〜17:00、12〜2月8:30〜16:30",
+   "when_en": "Mar–Nov 8:00–17:00, Dec–Feb 8:30–16:30",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Ryoan-ji",
+   "wikipedia_en": "Ryōan-ji",
+   "lat": 35.0345,
+   "lon": 135.7183
+  },
+  {
+   "id": "ninnaji",
+   "name_ja": "仁和寺",
+   "name_en": "Ninna-ji",
+   "type": "nature",
+   "desc_ja": "京都で最も遅咲きの御室桜（4月中旬）の寺。御所庭園（御殿）は大人800円、花まつりの時期は境内に特別入山料800円。",
+   "desc_en": "Home of the Omuro cherries, Kyoto's latest (mid-April); the palace garden is ¥800, and the precinct charges ¥800 during the blossom festival.",
+   "mins": 60,
+   "cost_ja": "御所庭園 大人800円、高校生以下無料（花まつりの共通券1,400円）",
+   "cost_en": "Palace garden ¥800, free under 18 (festival combo ¥1,400)",
+   "fee": 800,
+   "book": "no",
+   "tags": [
+    "stroller_ok"
+   ],
+   "commons_query": "Ninna-ji",
+   "wikipedia_en": "Ninna-ji",
+   "lat": 35.031,
+   "lon": 135.7139
+  },
+  {
+   "id": "kitano",
+   "name_ja": "北野天満宮",
+   "name_en": "Kitano Tenmangu",
+   "type": "culture",
+   "desc_ja": "菅原道真をまつる天満宮の総本社。2月25日の梅花祭では上七軒の芸舞妓の野点、毎月25日は天神市。2027年3月に25年に一度の半萬燈祭。",
+   "desc_en": "Head shrine of Sugawara no Michizane; on 25 February Kamishichiken's geiko serve tea at the Plum Festival, and a market fills it on the 25th of every month. The once-in-25-years Hanmando-sai falls in March 2027.",
+   "mins": 45,
+   "cost_ja": "参拝無料（梅苑などは別）",
+   "cost_en": "Free (plum garden extra)",
+   "fee": 0,
+   "book": "no",
+   "tags": [
+    "stroller_ok"
+   ],
+   "commons_query": "Kitano Tenmangu",
+   "wikipedia_en": "Kitano Tenman-gū",
+   "lat": 35.0312,
+   "lon": 135.7351
+  },
+  {
+   "id": "daisenin",
+   "name_ja": "大徳寺 大仙院",
+   "name_en": "Daisen-in (Daitoku-ji)",
+   "type": "culture",
+   "desc_ja": "大徳寺の塔頭で通年公開。国宝の方丈を囲む枯山水。大徳寺の本坊は原則公開していません。",
+   "desc_en": "A Daitoku-ji sub-temple open year-round, with dry gardens round its National Treasure abbot's hall; the main temple is generally closed.",
+   "mins": 40,
+   "cost_ja": "大人500円前後（掲載で違います）、抹茶300円",
+   "cost_en": "About ¥500 (listings vary); matcha ¥300",
+   "fee": 500,
+   "when_ja": "9:00〜17:00（12〜2月は16:30まで）",
+   "when_en": "9:00–17:00 (to 16:30 Dec–Feb)",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Daisen-in",
+   "wikipedia_en": "Daisen-in",
+   "lat": 35.044,
+   "lon": 135.7461
+  },
+  {
+   "id": "imamiya",
+   "name_ja": "今宮神社とあぶり餅",
+   "name_en": "Imamiya Shrine & aburi-mochi",
+   "type": "dining",
+   "desc_ja": "参道の東門前で向かい合う2軒のあぶり餅。竹串の小さな餅を炭で炙り、白みそのたれで。一和は1人前600円。",
+   "desc_en": "Two aburi-mochi shops face each other at the east gate: tiny rice cakes on bamboo skewers, charcoal-toasted and dressed in white miso; Ichiwa charges ¥600 a portion.",
+   "mins": 30,
+   "cost_ja": "1人前600円（一和）",
+   "cost_en": "¥600 a portion (Ichiwa)",
+   "fee": 600,
+   "when_ja": "10:00〜17:00、水曜休み（一和）",
+   "when_en": "10:00–17:00; closed Wednesdays (Ichiwa)",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Imamiya Shrine Kyoto",
+   "wikipedia_en": "Imamiya Shrine",
+   "lat": 35.0497,
+   "lon": 135.7436
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  2
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   2500
+  ],
+  "dinner": [
+   2000,
+   5000
+  ],
+  "drink": [
+   500,
+   1000
+  ],
+  "cafe": [
+   600,
+   1000
+  ]
+ },
+ "local_take_ja": "京都駅から金閣へは、混雑しやすい市バス205系統より、地下鉄烏丸線で北大路へ出てバスに乗り換える方が早く着きます。毎月25日は北野天満宮で天神市が開かれ、門前の澤屋の粟餅は水・木曜と26日が休みです。",
+ "local_take_en": "From Kyoto Station, the subway to Kitaoji plus a bus is faster than the crowded route 205. Kitano Tenmangu holds its market on the 25th; Sawaya's awa-mochi shop closes Wed, Thu and the 26th.",
+ "good_to_know_ja": [
+  "京都駅から金閣へは地下鉄烏丸線で北大路、市バス204・205系統で「金閣寺道」（約11分）が混みにくい",
+  "嵐電北野線は北野白梅町・龍安寺・御室仁和寺に止まり、帷子ノ辻で嵐山本線に乗り換えて嵐山へ"
+ ],
+ "good_to_know_en": [
+  "To Kinkaku-ji from Kyoto Station, take the subway to Kitaoji then bus 204/205 to Kinkakuji-michi (about 11 min) — less crowded than route 205 throughout",
+  "The Randen Kitano Line stops at Kitano-Hakubaicho, Ryoanji and Omuro-Ninnaji; change at Katabiranotsuji for Arashiyama"
+ ],
+ "sources": [
+  "https://www.gltjp.com/ja/article/item/20339/",
+  "https://kyoto.travel/tw/travel-inspiration/easy-and-less-crowded-access-to-kinkakuji-temple-from-kyoto-station/",
+  "https://www.walkerplus.com/spot/ar0726s5323/",
+  "https://ja.kyoto.travel/event/single.php?event_id=3285",
+  "https://ja.kyoto.travel/event/single.php?event_id=15878",
+  "https://rurubu.jp/andmore/spot/80025983",
+  "https://intojapanwaraku.com/travel/238570/"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

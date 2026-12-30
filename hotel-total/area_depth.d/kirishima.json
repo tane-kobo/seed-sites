@@ -1,0 +1,626 @@
+{
+ "town_ja": [
+  "霧島連山の南の麓、霧島神宮の門前から山を上った一帯に、丸尾・硫黄谷・林田・新湯などの温泉が点在する温泉郷です。",
+  "霧島神宮の社殿は2022年に国宝に指定。山の上の新燃岳は噴火警戒レベル2（火口から概ね2km、2026年12月時点）で、えびの高原や高千穂峰の登山道は規制が変わります。",
+  "食べるのは鹿児島の黒豚（しゃぶしゃぶ・とんかつ）と、嘉例川駅の駅弁、丸尾の温泉たまご。"
+ ],
+ "town_en": [
+  "At the southern foot of the Kirishima range, uphill from Kirishima Jingu, the spa villages of Maruo, Iodani, Hayashida and Shinyu are scattered through the mountains.",
+  "Kirishima Jingu's buildings became a National Treasure in 2022. Above, Shinmoedake is at alert level 2 (about 2 km from the crater, as of December 2026), and trail restrictions around Ebino Kogen and Takachiho-no-mine change with activity.",
+  "Eat Kagoshima Kurobuta pork (shabu-shabu or cutlets), Kareigawa Station's ekiben and Maruo's onsen eggs."
+ ],
+ "sight_notes": {
+  "jingu": {
+   "tip_ja": "霧島神宮駅から霧島いわさきホテル行きのバスで約15分、「霧島神宮」下車すぐ。",
+   "tip_en": "About 15 min by bus for Kirishima Iwasaki Hotel from Kirishima-Jingu Station; the 'Kirishima Jingu' stop is at the shrine.",
+   "miss_ja": "樹齢800年を超える御神木の杉。社殿は2022年に国宝になりました。",
+   "miss_en": "The sacred cedar is over 800 years old; the buildings became a National Treasure in 2022.",
+   "src": [
+    "https://www.knt.co.jp/travelguide/kokunai/111/",
+    "https://www.mapple.net/article/15332/",
+    "https://www.pref.kagoshima.jp/an01/kanko/documents/89983_20240814161151-1.pdf"
+   ]
+  },
+  "ichiba": {
+   "tip_ja": "「丸尾」バス停の下車すぐ（霧島神宮駅から約28分）。足湯は火曜休み。",
+   "tip_en": "Right by the 'Maruo' bus stop (about 28 min from Kirishima-Jingu Station). The foot bath closes Tuesdays.",
+   "miss_ja": "蒸気蒸しは整備で休むことがあります。",
+   "miss_en": "The steam cookers sometimes stop for maintenance.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80041939"
+   ]
+  },
+  "maruotaki": {
+   "tip_ja": "「丸尾」バス停から徒歩約10分。見学は無料、時間の制限なし。",
+   "tip_en": "About 10 min on foot from the 'Maruo' bus stop; free, no hours.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80041979",
+    "https://www.gltjp.com/ja/directory/item/16614/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "iodani",
+   "band": "30",
+   "name_ja": "霧島ホテル（硫黄谷）",
+   "name_en": "Kirishima Hotel (Iodani)",
+   "short_ja": "硫黄谷",
+   "short_en": "Iodani",
+   "kind_label_ja": "大きな庭園大浴場",
+   "kind_label_en": "Vast garden bathhouse",
+   "lat": 31.898,
+   "lon": 130.8367,
+   "min": 10,
+   "what_ja": "硫黄谷の宿。硫黄泉の広い庭園大浴場（混浴）で知られます。",
+   "what_en": "The Iodani inn known for its huge sulphur-spring garden bathhouse (mixed).",
+   "do_ja": [
+    "日帰り入浴（11:00〜17:00）",
+    "水曜は大浴場の整備で、内湯「殿湯・姫湯」のみ"
+   ],
+   "do_en": [
+    "Day bathing (11:00–17:00)",
+    "Wednesdays only the 'Tono-yu/Hime-yu' indoor baths (main bath maintenance)"
+   ],
+   "route_ja": "丸尾から鹿児島交通バスで「硫黄谷」下車",
+   "route_en": "Kagoshima Kotsu bus from Maruo to 'Iodani'",
+   "freq_ja": "バスは少ない",
+   "freq_en": "Few buses",
+   "last_ja": "混む日は早めに受付終了",
+   "last_en": "Entry may close early when busy",
+   "cost_ja": "大人1,200円（年末年始・GW・お盆は1,500円）",
+   "cost_en": "¥1,200 adults (¥1,500 at New Year, Golden Week, Obon)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 1200,
+   "src": [
+    "https://koyo.walkerplus.com/onsen/detail/ar1046s81922/data.html"
+   ]
+  },
+  {
+   "id": "shinyu",
+   "band": "30",
+   "name_ja": "霧島新燃荘（新湯温泉）",
+   "name_en": "Kirishima Shinmoeso (Shinyu Onsen)",
+   "short_ja": "新湯温泉",
+   "short_en": "Shinyu",
+   "kind_label_ja": "乳白色の硫黄泉の山の宿",
+   "kind_label_en": "Milky sulphur spring in the hills",
+   "lat": 31.8998,
+   "lon": 130.8542,
+   "min": 20,
+   "what_ja": "新湯の一軒宿。乳白色の硫黄泉で、男女別の浴場・混浴露天・女性専用露天があります。",
+   "what_en": "A lone inn at Shinyu with milky sulphur water: separate baths, a mixed outdoor bath and a women-only outdoor bath.",
+   "do_ja": [
+    "立ち寄り湯（500円）",
+    "休憩つき入浴（1,000円〜）"
+   ],
+   "do_en": [
+    "Drop-in bath (¥500)",
+    "Bath with rest room (from ¥1,000)"
+   ],
+   "route_ja": "鹿児島交通バスの「新湯温泉入口」から歩く。車が便利",
+   "route_en": "Walk from Kagoshima Kotsu's 'Shinyu Onsen Iriguchi' stop; easier by car",
+   "freq_ja": "バスはごく少ない",
+   "freq_en": "Very few buses",
+   "last_ja": "立ち寄りの時間は掲載で違うので電話で確かめます",
+   "last_en": "Drop-in hours differ between listings — phone first",
+   "cost_ja": "500円",
+   "cost_en": "¥500",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 500,
+   "src": [
+    "https://www.yukoyuko.net/onsen/spot/h0000479",
+    "https://onsen.nifty.com/onsen-matome/210521416513/"
+   ]
+  },
+  {
+   "id": "kareigawa",
+   "band": "30",
+   "name_ja": "嘉例川駅",
+   "name_en": "Kareigawa Station",
+   "short_ja": "嘉例川駅",
+   "short_en": "Kareigawa",
+   "kind_label_ja": "1903年の木造駅舎と駅弁",
+   "kind_label_en": "1903 timber station and ekiben",
+   "lat": 31.8269,
+   "lon": 130.7229,
+   "min": 30,
+   "what_ja": "1903年開業の木造駅舎が残る肥薩線の駅（国の登録有形文化財）。駅弁「百年の旅物語 かれい川」は九州駅弁グランプリで何度も1位になりました。",
+   "what_en": "A Hisatsu Line station with its original 1903 timber building (Registered Tangible Cultural Property); its ekiben has won the Kyushu ekiben grand prix several times.",
+   "do_ja": [
+    "駅弁（土日祝のみ、10時頃から数量限定）",
+    "木造駅舎"
+   ],
+   "do_en": [
+    "Ekiben (weekends/holidays only, from about 10:00, limited)",
+    "The timber station"
+   ],
+   "route_ja": "JR肥薩線の嘉例川駅。隼人駅で日豊本線と乗り換え",
+   "route_en": "Kareigawa Station on the JR Hisatsu Line; change at Hayato for the Nippo Line",
+   "freq_ja": "肥薩線は本数が少ない",
+   "freq_en": "Few Hisatsu Line trains",
+   "last_ja": "駅弁は10時前に行列ができることも",
+   "last_en": "A queue may form before 10:00",
+   "cost_ja": "駅弁は掲載で確かめます",
+   "cost_en": "Check the ekiben price",
+   "season_ja": "土日祝",
+   "season_en": "Weekends and holidays",
+   "yen": 1500,
+   "src": [
+    "https://www.jeepe.jp/ja/articles/kareigawa-station-2598",
+    "https://tabi-mag.jp/kg0221/"
+   ]
+  },
+  {
+   "id": "ebino",
+   "band": "90",
+   "name_ja": "えびの高原",
+   "name_en": "Ebino Kogen",
+   "short_ja": "えびの高原",
+   "short_en": "Ebino Kogen",
+   "kind_label_ja": "硫黄山と韓国岳の高原",
+   "kind_label_en": "Plateau of Mt Io and Karakunidake",
+   "lat": 31.9456,
+   "lon": 130.843,
+   "min": 40,
+   "what_ja": "霧島連山の宮崎県側の高原。足湯の駅とえびのエコミュージアムセンターがあり、韓国岳への登山口です。硫黄山周辺の県道1号は規制が出る年があります。",
+   "what_en": "The plateau on the Miyazaki side of the range, with a foot-bath station, the Ebino Eco-Museum Centre and the trail to Karakunidake; Prefectural Road 1 by Mt Io has been restricted in some years.",
+   "do_ja": [
+    "足湯の駅えびの高原",
+    "エコミュージアムセンターで火山の展示"
+   ],
+   "do_en": [
+    "Ebino Kogen foot-bath station",
+    "Volcano displays at the Eco-Museum Centre"
+   ],
+   "route_ja": "霧島温泉郷から車で県道1号。鹿児島交通バスの「えびの高原」停留所あり",
+   "route_en": "By car up Prefectural Road 1 from the spa villages; Kagoshima Kotsu has an 'Ebino Kogen' stop",
+   "freq_ja": "バスはごく少ない",
+   "freq_en": "Very few buses",
+   "last_ja": "道路と登山道の規制は宮崎県・鹿児島県の発表で当日確かめます",
+   "last_en": "Check Miyazaki/Kagoshima notices for road and trail restrictions on the day",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "5〜6月のミヤマキリシマ、10〜11月の紅葉",
+   "season_en": "Azaleas May–June, leaves October–November",
+   "yen": 0,
+   "src": [
+    "https://www.pref.miyazaki.lg.jp/documents/4620/4620_20250526114702-1.pdf",
+    "https://www.pref.miyazaki.lg.jp/documents/4620/4620_20250526114526-1.pdf"
+   ]
+  },
+  {
+   "id": "kagoshima",
+   "band": "90",
+   "area": "kagoshima",
+   "name_ja": "鹿児島",
+   "name_en": "Kagoshima",
+   "short_ja": "鹿児島",
+   "short_en": "Kagoshima",
+   "kind_label_ja": "桜島の見える県都",
+   "kind_label_en": "Prefectural capital facing Sakurajima",
+   "lat": 31.5838,
+   "lon": 130.5414,
+   "min": 60,
+   "what_ja": "桜島と天文館の町。",
+   "what_en": "The city of Sakurajima and Tenmonkan.",
+   "do_ja": [
+    "桜島フェリー",
+    "天文館の白熊"
+   ],
+   "do_en": [
+    "Sakurajima ferry",
+    "Shirokuma shaved ice"
+   ],
+   "route_ja": "JR日豊本線で霧島神宮駅から鹿児島中央へ",
+   "route_en": "JR Nippo Line from Kirishima-Jingu Station to Kagoshima-Chuo",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "霧島温泉郷からのバスの最終に合わせます",
+   "last_en": "Plan around the last bus down from the spa villages",
+   "cost_ja": "区間で違います",
+   "cost_en": "By distance",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 1000,
+   "src": [
+    "https://www.knt.co.jp/travelguide/kokunai/111/"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "kurobuta",
+   "name_ja": "黒豚",
+   "name_en": "Kurobuta pork",
+   "what_ja": "鹿児島の黒豚のしゃぶしゃぶ・とんかつ。",
+   "what_en": "Kagoshima black pork, as shabu-shabu or cutlets.",
+   "order_ja": "黒豚のとんかつ定食、しゃぶしゃぶ",
+   "order_en": "Kurobuta cutlet set or shabu-shabu",
+   "where_ja": "霧島神宮駅近くの「黒豚の館」など",
+   "where_en": "Kurobuta no Yakata near Kirishima-Jingu Station and others",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tabelog.com/matome/21925/"
+   ]
+  },
+  {
+   "id": "ekiben",
+   "name_ja": "百年の旅物語 かれい川",
+   "name_en": "'Hyakunen no Tabi Monogatari Kareigawa' ekiben",
+   "what_ja": "嘉例川駅で土日祝だけ売られる駅弁。森の弁当やまだ屋が作ります。",
+   "what_en": "An ekiben sold at Kareigawa Station on weekends and holidays only, made by Mori no Bento Yamadaya.",
+   "order_ja": "10時頃の販売開始に合わせて",
+   "order_en": "Be there when sales start around 10:00",
+   "where_ja": "嘉例川駅",
+   "where_en": "Kareigawa Station",
+   "season_ja": "土日祝",
+   "season_en": "Weekends and holidays",
+   "src": [
+    "https://www.jeepe.jp/ja/articles/kareigawa-station-2598",
+    "https://tabi-mag.jp/kg0221/"
+   ]
+  },
+  {
+   "id": "tamago",
+   "name_ja": "温泉たまご",
+   "name_en": "Onsen eggs",
+   "what_ja": "温泉の蒸気で蒸した卵。",
+   "what_en": "Eggs steamed over the hot springs.",
+   "order_ja": "1個100円",
+   "order_en": "¥100 each",
+   "where_ja": "霧島温泉市場（丸尾）",
+   "where_en": "Kirishima Onsen Market (Maruo)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80041939"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "kurobutanoyakata",
+   "cat": "food",
+   "name_ja": "黒豚の館",
+   "name_en": "Kurobuta no Yakata",
+   "why_ja": "霧島神宮駅近くの産直レストラン。黒豚のとんかつ・しゃぶしゃぶと土産。",
+   "why_en": "A farm-direct restaurant near Kirishima-Jingu Station serving Kurobuta cutlets and shabu-shabu, with a shop.",
+   "order_ja": "黒豚のとんかつ",
+   "order_en": "Kurobuta cutlet",
+   "station_ja": "霧島神宮駅の近く",
+   "station_en": "Near Kirishima-Jingu Station",
+   "src": [
+    "https://tabelog.com/matome/21925/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ichiba-shop",
+   "cat": "market",
+   "name_ja": "霧島温泉市場",
+   "name_en": "Kirishima Onsen Market",
+   "why_ja": "丸尾の温泉郷の入口。温泉たまご・足湯・土産。",
+   "why_en": "At the Maruo entrance to the spa villages: onsen eggs, foot bath and souvenirs.",
+   "order_ja": "温泉たまご（100円）",
+   "order_en": "Onsen egg (¥100)",
+   "closed_ja": "足湯は火曜",
+   "closed_en": "Foot bath closed Tuesdays",
+   "station_ja": "「丸尾」バス停すぐ",
+   "station_en": "By the 'Maruo' bus stop",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80041939"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "yamadaya",
+   "cat": "souvenir",
+   "name_ja": "森の弁当やまだ屋（嘉例川駅の駅弁）",
+   "name_en": "Mori no Bento Yamadaya",
+   "why_ja": "嘉例川駅の駅弁「百年の旅物語 かれい川」の発売元。",
+   "why_en": "Maker of Kareigawa Station's prize-winning ekiben.",
+   "order_ja": "百年の旅物語 かれい川",
+   "order_en": "Hyakunen no Tabi Monogatari Kareigawa",
+   "hours_ja": "土日祝の10時頃から（数量限定）",
+   "hours_en": "Weekends/holidays from about 10:00 (limited)",
+   "station_ja": "嘉例川駅",
+   "station_en": "Kareigawa Station",
+   "src": [
+    "https://www.jeepe.jp/ja/articles/kareigawa-station-2598"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  }
+ ],
+ "calendar": [
+  {
+   "id": "miyama",
+   "months": [
+    5,
+    6
+   ],
+   "name_ja": "ミヤマキリシマ",
+   "name_en": "Miyama-kirishima azaleas",
+   "when_ja": "5〜6月",
+   "when_en": "May–June",
+   "what_ja": "霧島連山の山肌がピンクに染まります（霧島のミヤマキリシマ）。",
+   "what_en": "The range turns pink with Kirishima azaleas.",
+   "src": [
+    "https://www.env.go.jp/park/content/000335152.pdf"
+   ]
+  },
+  {
+   "id": "steam",
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "name_ja": "丸尾滝の湯気",
+   "name_en": "Steam on Maruo Falls",
+   "when_ja": "冬の朝",
+   "when_en": "Winter mornings",
+   "what_ja": "温泉の湯が流れ落ちる滝から湯気が立ちます。",
+   "what_en": "The hot-spring waterfall steams.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80041979"
+   ]
+  },
+  {
+   "id": "level",
+   "months": [
+    12
+   ],
+   "name_ja": "新燃岳の噴火警戒レベル",
+   "name_en": "Shinmoedake alert level",
+   "when_ja": "2026年12月時点でレベル2",
+   "when_en": "Level 2 as of December 2026",
+   "what_ja": "火口から概ね2kmは立入禁止。",
+   "what_en": "No entry within about 2 km of the crater.",
+   "src": [
+    "https://www.data.jma.go.jp/vois/data/report/activity_info/551.html",
+    "https://www.jma.go.jp/jma/press/2612/08b/2611vol-japan.pdf"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "volcano",
+   "text_ja": "新燃岳は噴火警戒レベル2（火口から概ね2km、2026年12月時点）。高千穂河原からの登山道や県道1号は規制が変わるので、登る前に鹿児島県・宮崎県の発表を見ます。",
+   "text_en": "Shinmoedake is at alert level 2 (about 2 km, December 2026). Trails from Takachiho-gawara and Prefectural Road 1 restrictions change — check Kagoshima and Miyazaki notices before climbing.",
+   "src": [
+    "https://www.data.jma.go.jp/vois/data/report/activity_info/551.html",
+    "https://www.pref.kagoshima.jp/af08/kirishimayama/250402/documents/120374_20250402104346-1.pdf"
+   ]
+  },
+  {
+   "id": "bus",
+   "text_ja": "温泉郷のバスは本数が少ない。霧島神宮駅からの最終を先に見ておきます。",
+   "text_en": "Buses to the spa villages are few — check the last one from Kirishima-Jingu Station first.",
+   "src": [
+    "https://www.knt.co.jp/travelguide/kokunai/111/",
+    "https://rurubu.jp/andmore/spot/80041939"
+   ]
+  },
+  {
+   "id": "wednesday",
+   "text_ja": "霧島ホテルは水曜、大浴場が整備で、日帰りは内湯「殿湯・姫湯」だけ。足湯（霧島温泉市場）は火曜休み。",
+   "text_en": "On Wednesdays Kirishima Hotel's main bath is under maintenance (day visitors get only 'Tono-yu/Hime-yu'); the market foot bath closes Tuesdays.",
+   "src": [
+    "https://koyo.walkerplus.com/onsen/detail/ar1046s81922/data.html",
+    "https://rurubu.jp/andmore/spot/80041939"
+   ]
+  },
+  {
+   "id": "ekiben",
+   "text_ja": "嘉例川駅の駅弁は土日祝だけ、数量限定。平日は買えません。",
+   "text_en": "Kareigawa's ekiben is weekends and holidays only, in limited numbers — none on weekdays.",
+   "src": [
+    "https://www.jeepe.jp/ja/articles/kareigawa-station-2598"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "バスで神宮と温泉郷",
+   "title_en": "By bus: shrine and spa villages",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "霧島神宮駅からバス（約15分）",
+     "x_en": "Bus from Kirishima-Jingu Station (about 15 min)"
+    },
+    {
+     "t": "9:30",
+     "x_ja": "霧島神宮と御神木",
+     "x_en": "Kirishima Jingu and the sacred cedar"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "バスで丸尾、温泉たまごと足湯",
+     "x_en": "Bus to Maruo; onsen egg and foot bath"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "丸尾滝まで歩く（約10分）",
+     "x_en": "Walk to Maruo Falls (about 10 min)"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "霧島ホテルで日帰り入浴（水曜は内湯のみ）",
+     "x_en": "Day bath at Kirishima Hotel (indoor only on Wednesdays)"
+    }
+   ],
+   "src": [
+    "https://www.knt.co.jp/travelguide/kokunai/111/",
+    "https://rurubu.jp/andmore/spot/80041939",
+    "https://rurubu.jp/andmore/spot/80041979",
+    "https://koyo.walkerplus.com/onsen/detail/ar1046s81922/data.html"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "週末：駅弁と温泉",
+   "title_en": "Weekend: ekiben and hot springs",
+   "steps": [
+    {
+     "t": "9:45",
+     "x_ja": "嘉例川駅で駅弁の販売開始を待つ",
+     "x_en": "Queue at Kareigawa for the 10:00 ekiben"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "霧島神宮",
+     "x_en": "Kirishima Jingu"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "駅弁を食べ、丸尾で足湯",
+     "x_en": "Eat the ekiben; foot bath at Maruo"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "新湯温泉の乳白色の湯",
+     "x_en": "Milky water at Shinyu"
+    }
+   ],
+   "src": [
+    "https://www.jeepe.jp/ja/articles/kareigawa-station-2598",
+    "https://www.knt.co.jp/travelguide/kokunai/111/",
+    "https://rurubu.jp/andmore/spot/80041939",
+    "https://www.yukoyuko.net/onsen/spot/h0000479"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-jingu",
+   "name_ja": "霧島神宮の社殿",
+   "name_en": "Kirishima Jingu halls",
+   "text_ja": "老杉の中の朱塗りの国宝の社殿。",
+   "text_en": "Vermilion National Treasure halls among old cedars.",
+   "best_ja": "朝",
+   "best_en": "Morning",
+   "src": [
+    "https://www.mapple.net/article/15332/"
+   ]
+  },
+  {
+   "id": "v-maruo",
+   "name_ja": "丸尾滝",
+   "name_en": "Maruo Falls",
+   "text_ja": "青い滝つぼと湯気。",
+   "text_en": "Blue pool and steam.",
+   "best_ja": "冬の朝",
+   "best_en": "Winter mornings",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80041979"
+   ]
+  },
+  {
+   "id": "v-kareigawa",
+   "name_ja": "嘉例川駅の駅舎",
+   "name_en": "Kareigawa station building",
+   "text_ja": "1903年の木造駅舎。",
+   "text_en": "The 1903 timber station.",
+   "best_ja": "列車の来る前後",
+   "best_en": "Around train times",
+   "src": [
+    "https://tabi-mag.jp/kg0221/"
+   ]
+  }
+ ],
+ "streets": [],
+ "baths": [
+  {
+   "id": "b-kirishimahotel",
+   "name_ja": "霧島ホテル",
+   "name_en": "Kirishima Hotel",
+   "text_ja": "硫黄谷の庭園大浴場（混浴）。",
+   "text_en": "Iodani's garden bathhouse (mixed).",
+   "cost_ja": "1,200円",
+   "cost_en": "¥1,200",
+   "hours_ja": "11:00〜17:00",
+   "hours_en": "11:00–17:00",
+   "closed_ja": "水曜は内湯のみ",
+   "closed_en": "Indoor baths only on Wednesdays",
+   "src": [
+    "https://koyo.walkerplus.com/onsen/detail/ar1046s81922/data.html"
+   ]
+  },
+  {
+   "id": "b-shinmoeso",
+   "name_ja": "霧島新燃荘",
+   "name_en": "Kirishima Shinmoeso",
+   "text_ja": "新湯の乳白色の硫黄泉。",
+   "text_en": "Shinyu's milky sulphur water.",
+   "cost_ja": "500円",
+   "cost_en": "¥500",
+   "src": [
+    "https://www.yukoyuko.net/onsen/spot/h0000479"
+   ]
+  },
+  {
+   "id": "b-ashiyu",
+   "name_ja": "霧島温泉市場の足湯",
+   "name_en": "Onsen Market foot bath",
+   "text_ja": "丸尾のバス停すぐ。",
+   "text_en": "By the Maruo bus stop.",
+   "cost_ja": "100円",
+   "cost_en": "¥100",
+   "closed_ja": "火曜",
+   "closed_en": "Tuesdays",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80041939"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-egg",
+   "text_ja": "丸尾で温泉たまご（100円）と足湯（100円）。",
+   "text_en": "An onsen egg (¥100) and the foot bath (¥100) at Maruo.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80041939"
+   ]
+  },
+  {
+   "id": "mh-maruo",
+   "text_ja": "「丸尾」バス停から丸尾滝まで歩く（約10分）。",
+   "text_en": "Walk from the 'Maruo' stop to Maruo Falls (about 10 min).",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80041979"
+   ]
+  },
+  {
+   "id": "mh-shinboku",
+   "text_ja": "霧島神宮の樹齢800年超の御神木。",
+   "text_en": "Kirishima Jingu's 800-year-old sacred cedar.",
+   "src": [
+    "https://www.knt.co.jp/travelguide/kokunai/111/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-konyoku",
+   "text_ja": "霧島ホテルの庭園大浴場や新燃荘の露天には混浴があります。新燃荘には女性専用の露天もあります。",
+   "text_en": "Kirishima Hotel's garden bath and Shinmoeso's outdoor bath are mixed; Shinmoeso also has a women-only outdoor bath.",
+   "src": [
+    "https://www.yukoyuko.net/onsen/spot/h0000479",
+    "https://onsen.nifty.com/onsen-matome/210521416513/"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

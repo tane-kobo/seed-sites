@@ -1,0 +1,587 @@
+{
+ "town_ja": [
+  "瀬戸内海最大の島。北端の岩屋は明石海峡大橋のたもと、中央に伊弉諾神宮と洲本、南端の福良から鳴門海峡。",
+  "古事記の国生み神話で最初に生まれた島とされ、伊弉諾神宮がまつられています。淡路人形浄瑠璃は島に伝わる人形芝居です。岩屋港のシラス漁は1965年頃に始まりました。",
+  "名物は岩屋の生しらす、淡路島の玉ねぎ、淡路牛。道の駅あわじのレストランでは岩屋港の魚介を出します。"
+ ],
+ "town_en": [
+  "The largest island in the Seto Inland Sea: Iwaya at the northern tip by the Akashi Kaikyo Bridge, Izanagi Shrine and Sumoto mid-island, Fukura facing the Naruto Strait in the south.",
+  "In the Kojiki creation myth it is the first island born, and Izanagi Shrine honours that story. Awaji puppet theatre is the island's traditional puppetry. Whitebait fishing at Iwaya began around 1965.",
+  "Specialities are Iwaya raw whitebait, Awaji onions and Awaji beef; the restaurant at Michi-no-Eki Awaji serves Iwaya seafood."
+ ],
+ "sight_notes": {
+  "shirasu": {
+   "tip_ja": "道の駅あわじ2階のレストラン「海峡楼」は岩屋港の魚介や淡路牛の料理で紹介されています。",
+   "tip_en": "Kaikyoro, upstairs at Michi-no-Eki Awaji, is featured for Iwaya seafood and Awaji beef.",
+   "miss_ja": "天候や海況で休漁になる日があり、来店前に入荷の確認が勧められています。",
+   "miss_en": "Fishing stops in bad weather; checking availability beforehand is advised.",
+   "src": [
+    "https://www.walkerplus.com/article/102162",
+    "https://mypage.atpress.ne.jp/smart/news/7771709",
+    "https://www.pride-fish.jp/images/pdf/JPF/story/1400655119_1_1.pdf"
+   ]
+  },
+  "uzushio": {
+   "tip_ja": "渦潮の大きさは潮の干満で変わり、「大潮」の日の前後が見ごろとされます。",
+   "tip_en": "Whirlpool size changes with the tide; days around spring tides are best.",
+   "src": [
+    "https://www.walkerplus.com/event/ar0728e585273/price.html",
+    "https://report.iko-yo.net/articles/32930"
+   ]
+  },
+  "ningyoza": {
+   "tip_ja": "夏休みには親子向けの公演も（2026年は「きんたろう」、大人1,800円）。休館日は月ごとに異なります。",
+   "tip_en": "Family shows run in summer (2026: 'Kintaro', ¥1,800); closing days vary month to month.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80030829",
+    "https://www.walkerplus.com/event/ar0728e608551/data.html"
+   ]
+  },
+  "izanagi": {
+   "tip_ja": "島の中ほど、淡路インターや洲本から車かバスで。",
+   "tip_en": "Mid-island, by car or bus from Awaji IC or Sumoto.",
+   "src": [
+    "https://kinarino.jp/cat8/34592",
+    "https://www.awajishima-kanko.jp/files/pamphlet/file/20.pdf"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "michinoeki-awaji",
+   "band": "walk",
+   "name_ja": "道の駅あわじ",
+   "name_en": "Michi-no-Eki Awaji",
+   "short_ja": "明石海峡大橋のたもと",
+   "short_en": "At the foot of the Akashi Kaikyo Bridge",
+   "kind_label_ja": "道の駅",
+   "kind_label_en": "Roadside station",
+   "lat": 34.601,
+   "lon": 135.013,
+   "min": 10,
+   "what_ja": "岩屋の道の駅。2階のレストラン「海峡楼」で岩屋港の魚介と淡路牛。",
+   "what_en": "Iwaya's roadside station; the upstairs Kaikyoro restaurant serves Iwaya seafood and Awaji beef.",
+   "do_ja": [
+    "生しらす丼（春〜秋）",
+    "明石海峡大橋の眺め"
+   ],
+   "do_en": [
+    "Raw whitebait bowls (spring–autumn)",
+    "Bridge views"
+   ],
+   "route_ja": "岩屋港から徒歩約10分",
+   "route_en": "About 10 min on foot from Iwaya port",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "昼",
+   "last_en": "Lunchtime",
+   "cost_ja": "丼は店で確認",
+   "cost_en": "Check prices on site",
+   "yen": 0,
+   "season_ja": "生しらすは4月下旬〜11月",
+   "season_en": "Raw whitebait late Apr–Nov",
+   "src": [
+    "https://www.walkerplus.com/article/102162",
+    "https://mypage.atpress.ne.jp/smart/news/7771709"
+   ]
+  },
+  {
+   "id": "akashi-aw",
+   "band": "30",
+   "name_ja": "明石（魚の棚）",
+   "name_en": "Akashi (Uonotana)",
+   "short_ja": "高速船で13分",
+   "short_en": "13 minutes by fast boat",
+   "kind_label_ja": "市場",
+   "kind_label_en": "Market",
+   "lat": 34.6465,
+   "lon": 134.995,
+   "min": 13,
+   "what_ja": "魚の棚商店街と明石焼。",
+   "what_en": "The Uonotana arcade and Akashi-yaki.",
+   "do_ja": [
+    "魚の棚",
+    "明石焼"
+   ],
+   "do_en": [
+    "Uonotana",
+    "Akashi-yaki"
+   ],
+   "route_ja": "岩屋港から高速船「淡路ジェノバライン」で明石港（13分）",
+   "route_en": "Awaji Genova Line fast boat from Iwaya to Akashi (13 min)",
+   "freq_ja": "1時間に数本",
+   "freq_en": "Several an hour",
+   "last_ja": "5:20〜24:00の運航の掲載",
+   "last_en": "Listed sailings 5:20–24:00",
+   "cost_ja": "片道500〜600円（掲載で異なります）",
+   "cost_en": "¥500–600 (listings vary)",
+   "yen": 600,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tabi-mag.jp/hg0325/",
+    "https://www.navitime.co.jp/category/0707007/28/"
+   ],
+   "area": "akashi"
+  },
+  {
+   "id": "kobe-aw",
+   "band": "90",
+   "name_ja": "神戸・三宮",
+   "name_en": "Kobe / Sannomiya",
+   "short_ja": "高速バスで橋を渡る",
+   "short_en": "Expressway bus over the bridge",
+   "kind_label_ja": "都市",
+   "kind_label_en": "City",
+   "lat": 34.6946,
+   "lon": 135.1955,
+   "min": 44,
+   "what_ja": "南京町、旧居留地、北野。",
+   "what_en": "Nankinmachi, the old settlement and Kitano.",
+   "do_ja": [
+    "南京町",
+    "旧居留地"
+   ],
+   "do_en": [
+    "Nankinmachi",
+    "Old settlement"
+   ],
+   "route_ja": "高速バスで県立淡路島公園から高速舞子経由で三宮（約44分）",
+   "route_en": "Expressway bus from Awaji Island Park via Kosoku-Maiko to Sannomiya (about 44 min)",
+   "freq_ja": "1時間に数本",
+   "freq_en": "Several an hour",
+   "last_ja": "道路事情で遅れることがあります",
+   "last_en": "Delays possible with traffic",
+   "cost_ja": "洲本〜三宮は2,020円の掲載",
+   "cost_en": "Sumoto–Sannomiya listed at ¥2,020",
+   "yen": 2020,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://enjoy-osaka-kyoto-kobe.com/ja/article/a/awaji-island-access/",
+    "https://www.bushikaku.net/bus/1568299/"
+   ],
+   "area": "kobe"
+  },
+  {
+   "id": "fukura",
+   "band": "90",
+   "name_ja": "福良港と鳴門海峡",
+   "name_en": "Fukura & the Naruto Strait",
+   "short_ja": "島の南端",
+   "short_en": "Southern tip",
+   "kind_label_ja": "港町",
+   "kind_label_en": "Port town",
+   "lat": 34.256,
+   "lon": 134.718,
+   "min": 90,
+   "what_ja": "うずしおクルーズと淡路人形座の港町。",
+   "what_en": "The port town of the whirlpool cruises and the puppet theatre.",
+   "do_ja": [
+    "うずしおクルーズ（大人3,000円の掲載）",
+    "淡路人形座"
+   ],
+   "do_en": [
+    "Whirlpool cruise (¥3,000 listed)",
+    "Puppet theatre"
+   ],
+   "route_ja": "岩屋から車かバスで島を南へ（約1時間半）",
+   "route_en": "South down the island by car or bus from Iwaya (about 1.5 h)",
+   "freq_ja": "路線バスは本数が限られます",
+   "freq_en": "Buses are limited",
+   "last_ja": "クルーズは17:00まで",
+   "last_en": "Cruises until 17:00",
+   "cost_ja": "クルーズ大人3,000円",
+   "cost_en": "Cruise ¥3,000",
+   "yen": 3000,
+   "season_ja": "渦潮は9〜11月がベストシーズン",
+   "season_en": "Whirlpools best Sept–Nov",
+   "src": [
+    "https://www.walkerplus.com/event/ar0728e585273/price.html",
+    "https://rurubu.jp/andmore/spot/80030829"
+   ]
+  },
+  {
+   "id": "izanagi-nb",
+   "band": "90",
+   "name_ja": "伊弉諾神宮",
+   "name_en": "Izanagi Shrine",
+   "short_ja": "国生み神話の社",
+   "short_en": "Shrine of the creation myth",
+   "kind_label_ja": "神社",
+   "kind_label_en": "Shrine",
+   "lat": 34.4613,
+   "lon": 134.853,
+   "min": 45,
+   "what_ja": "島の中ほどの神社。",
+   "what_en": "The shrine mid-island.",
+   "do_ja": [
+    "本殿"
+   ],
+   "do_en": [
+    "Main hall"
+   ],
+   "route_ja": "岩屋から車かバスで、バス停「伊弉諾神宮前」から徒歩3分",
+   "route_en": "By car or bus from Iwaya; 3 min from the Izanagi-jingu-mae stop",
+   "freq_ja": "路線バスは本数が限られます",
+   "freq_en": "Buses are limited",
+   "last_ja": "参拝自由",
+   "last_en": "Open access",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "yen": 0,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://kinarino.jp/cat8/34592"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "namashirasu",
+   "name_ja": "生しらす丼",
+   "name_en": "Nama-shirasu-don",
+   "what_ja": "岩屋で水揚げされたその日のしらすを生でのせた丼。",
+   "what_en": "Same-day raw whitebait from Iwaya over rice.",
+   "order_ja": "生しらす丼",
+   "order_en": "Nama-shirasu-don",
+   "where_ja": "道の駅あわじ「海峡楼」など島内の店",
+   "where_en": "Kaikyoro at Michi-no-Eki Awaji and others",
+   "season_ja": "4月下旬〜11月下旬ごろ",
+   "season_en": "About late April–late November",
+   "src": [
+    "https://www.walkerplus.com/article/102162",
+    "https://www.pride-fish.jp/images/pdf/JPF/story/1400655119_1_1.pdf"
+   ]
+  },
+  {
+   "id": "tamanegi",
+   "name_ja": "淡路島の玉ねぎ",
+   "name_en": "Awaji onions",
+   "what_ja": "淡路島の特産の玉ねぎ。",
+   "what_en": "Awaji's signature onions.",
+   "order_ja": "玉ねぎを使った料理",
+   "order_en": "Onion dishes",
+   "where_ja": "島内の店",
+   "where_en": "Restaurants around the island",
+   "season_ja": "春の新玉ねぎ",
+   "season_en": "New onions in spring",
+   "src": [
+    "https://tabelog.com/matome/21349/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "kaikyoro",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "道の駅あわじ 海峡楼",
+   "name_en": "Kaikyoro (Michi-no-Eki Awaji)",
+   "why_ja": "道の駅あわじ2階のレストラン。岩屋港の魚介と淡路牛。",
+   "why_en": "The restaurant upstairs at Michi-no-Eki Awaji: Iwaya seafood and Awaji beef.",
+   "order_ja": "生しらす丼（春〜秋）",
+   "order_en": "Raw whitebait bowl (spring–autumn)",
+   "station_ja": "岩屋港から徒歩約10分",
+   "station_en": "About 10 min from Iwaya port",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.walkerplus.com/article/102162"
+   ]
+  },
+  {
+   "id": "shinjima",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "新島水産 本店",
+   "name_en": "Shinjima Suisan",
+   "why_ja": "生しらす丼で知られる店。",
+   "why_en": "Known for raw-whitebait bowls.",
+   "order_ja": "生しらす丼",
+   "order_en": "Raw whitebait bowl",
+   "station_ja": "岩屋周辺",
+   "station_en": "Iwaya area",
+   "checked": "2026-12-30",
+   "src": [
+    "https://tabelog.com/matome/21349/",
+    "https://www.walkerplus.com/article/102162"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "shirasu-c",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "name_ja": "淡路島の生しらす",
+   "name_en": "Awaji raw whitebait",
+   "when_ja": "4月下旬〜11月下旬ごろ（2026年は4月25日開始）",
+   "when_en": "About late April–late November (from 25 April in 2026)",
+   "what_ja": "島内の店で生しらす丼。",
+   "what_en": "Raw whitebait bowls around the island.",
+   "src": [
+    "https://www.walkerplus.com/article/102162",
+    "https://mypage.atpress.ne.jp/smart/news/7771709"
+   ]
+  },
+  {
+   "id": "uzushio-c",
+   "months": [
+    9,
+    10,
+    11
+   ],
+   "name_ja": "渦潮のベストシーズン",
+   "name_en": "Whirlpool best season",
+   "when_ja": "9〜11月",
+   "when_en": "September–November",
+   "what_ja": "うずしおクルーズのベストシーズン。",
+   "what_en": "Best season for the cruises.",
+   "src": [
+    "https://www.walkerplus.com/event/ar0728e585273/price.html"
+   ]
+  },
+  {
+   "id": "ningyo-summer",
+   "months": [
+    7,
+    8
+   ],
+   "name_ja": "淡路人形座の夏の親子劇場",
+   "name_en": "Puppet theatre summer family shows",
+   "when_ja": "夏休み（2026年は7月23日〜8月31日）",
+   "when_en": "Summer holidays (23 Jul–31 Aug 2026)",
+   "what_ja": "子ども向けの演目。",
+   "what_en": "Children's programmes.",
+   "src": [
+    "https://www.walkerplus.com/event/ar0728e608551/data.html"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "no-rail",
+   "text_ja": "淡路島には鉄道がなく、島内の路線バスは本数が限られます。",
+   "text_en": "Awaji has no railway and island buses are infrequent.",
+   "src": [
+    "https://enjoy-osaka-kyoto-kobe.com/ja/article/a/awaji-island-access/"
+   ]
+  },
+  {
+   "id": "shirasu-weather",
+   "text_ja": "「生しらす」は休漁の日は提供されません。冬（12月〜4月中旬）は時期外です。",
+   "text_en": "No raw whitebait on non-fishing days, and none in winter (Dec–mid-April).",
+   "src": [
+    "https://www.walkerplus.com/article/102162"
+   ]
+  },
+  {
+   "id": "bus-delay",
+   "text_ja": "「高速バス」は橋の道路事情で遅れることがあります。",
+   "text_en": "Expressway buses can be delayed by bridge traffic.",
+   "src": [
+    "https://www.bushikaku.net/corp/10504/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "明石から船で岩屋へ",
+   "title_en": "By boat from Akashi to Iwaya",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "明石港から淡路ジェノバライン（13分）",
+     "x_en": "Awaji Genova Line from Akashi (13 min)"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "岩屋港から道の駅あわじへ",
+     "x_en": "Iwaya port to Michi-no-Eki Awaji"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "海峡楼で生しらす丼（春〜秋）",
+     "x_en": "Raw whitebait at Kaikyoro (spring–autumn)"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "船で明石へ戻る",
+     "x_en": "Boat back to Akashi"
+    }
+   ],
+   "src": [
+    "https://tabi-mag.jp/hg0325/",
+    "https://www.walkerplus.com/article/102162"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "車で島を縦断",
+   "title_en": "Down the island by car",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "岩屋で生しらす丼",
+     "x_en": "Raw whitebait at Iwaya"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "伊弉諾神宮",
+     "x_en": "Izanagi Shrine"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "福良港でうずしおクルーズ",
+     "x_en": "Whirlpool cruise at Fukura"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "淡路人形座",
+     "x_en": "Awaji Puppet Theatre"
+    }
+   ],
+   "src": [
+    "https://www.walkerplus.com/article/102162",
+    "https://kinarino.jp/cat8/34592",
+    "https://www.walkerplus.com/event/ar0728e585273/price.html",
+    "https://rurubu.jp/andmore/spot/80030829"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日：人形浄瑠璃",
+   "title_en": "Rainy day: puppet theatre",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "淡路人形座の公演",
+     "x_en": "A show at the Puppet Theatre"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "福良で昼食",
+     "x_en": "Lunch in Fukura"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "伊弉諾神宮",
+     "x_en": "Izanagi Shrine"
+    }
+   ],
+   "src": [
+    "https://rurubu.jp/andmore/spot/80030829",
+    "https://kinarino.jp/cat8/34592"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "bridge",
+   "name_ja": "明石海峡大橋",
+   "name_en": "Akashi Kaikyo Bridge",
+   "text_ja": "岩屋側から見上げる大橋。",
+   "text_en": "The bridge from the Iwaya side.",
+   "best_ja": "夕方",
+   "best_en": "Evening",
+   "src": [
+    "https://www.walkerplus.com/article/102162"
+   ]
+  },
+  {
+   "id": "uzu",
+   "name_ja": "鳴門の渦潮",
+   "name_en": "Naruto whirlpools",
+   "text_ja": "船上から大鳴門橋の下の渦。",
+   "text_en": "Whirlpools under the Onaruto Bridge from the boat.",
+   "best_ja": "9〜11月の大潮の日",
+   "best_en": "Spring tides, Sept–Nov",
+   "src": [
+    "https://www.walkerplus.com/event/ar0728e585273/price.html"
+   ]
+  },
+  {
+   "id": "strait",
+   "name_ja": "ジェノバラインからの海峡",
+   "name_en": "Strait from the Genova Line",
+   "text_ja": "13分の船旅で海峡と大橋。",
+   "text_en": "The strait and bridge on the 13-minute crossing.",
+   "best_ja": "昼",
+   "best_en": "Daytime",
+   "src": [
+    "https://tabi-mag.jp/hg0325/"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "iwaya",
+   "name_ja": "岩屋港周辺",
+   "name_en": "Iwaya port",
+   "text_ja": "高速船の発着とシラス漁の港。",
+   "text_en": "The fast-boat terminal and whitebait-fishing harbour.",
+   "src": [
+    "https://www.pride-fish.jp/images/pdf/JPF/story/1400655119_1_1.pdf"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-shirasu",
+   "text_ja": "岩屋で生しらす丼を食べる（4月下旬〜11月）。",
+   "text_en": "Eat a raw whitebait bowl at Iwaya (late Apr–Nov).",
+   "src": [
+    "https://www.walkerplus.com/article/102162"
+   ]
+  },
+  {
+   "id": "mh-genova",
+   "text_ja": "「淡路ジェノバライン」で明石海峡を往復する（片道13分）。",
+   "text_en": "Ride the Genova Line across the strait and back (13 min each way).",
+   "src": [
+    "https://tabi-mag.jp/hg0325/"
+   ]
+  },
+  {
+   "id": "mh-izanagi",
+   "text_ja": "伊弉諾神宮に参拝（バス停から3分）。",
+   "text_en": "Visit Izanagi Shrine (3 min from the bus stop).",
+   "src": [
+    "https://kinarino.jp/cat8/34592"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-car",
+   "text_ja": "「路線バス」は本数が限られ、島内の移動は車が中心です。",
+   "text_en": "Buses are limited; most travel by car.",
+   "src": [
+    "https://enjoy-osaka-kyoto-kobe.com/ja/article/a/awaji-island-access/"
+   ]
+  },
+  {
+   "id": "acc-boat",
+   "text_ja": "「淡路ジェノバライン」はJR明石駅から乗り場まで徒歩約10分。",
+   "text_en": "The Genova Line pier is about 10 min on foot from JR Akashi.",
+   "src": [
+    "https://www.research.kobe-u.ac.jp/rcis-kurcis/kyoten2020/files/route20230704.pdf"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

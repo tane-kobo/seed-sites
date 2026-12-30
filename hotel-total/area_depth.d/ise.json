@@ -1,0 +1,701 @@
+{
+ "town_ja": [
+  "三重県伊勢市。JR・近鉄伊勢市駅の南に外宮、約4km南東の五十鈴川沿いに内宮とおはらい町、北東の海辺に二見浦。",
+  "伊勢神宮は内宮・外宮を中心とする125の宮社の総称。江戸時代には「おかげ参り」で多くの参拝者が訪れ、おかげ横丁はその時代の町並みを再現しています。",
+  "名物は赤福餅、伊勢うどん、てこね寿司、牛肉料理の豚捨。"
+ ],
+ "town_en": [
+  "Ise city, Mie: Geku south of JR/Kintetsu Iseshi station, Naiku and Oharaimachi about 4 km southeast on the Isuzu river, and Futami on the coast to the northeast.",
+  "Ise Jingu is the collective name for 125 shrines centred on Naiku and Geku. Edo-period mass pilgrimages ('okage mairi') brought huge crowds, and Okage Yokocho recreates the townscape of that era.",
+  "Specialities: akafuku-mochi, Ise udon, tekone-zushi and beef dishes (Butasute)."
+ ],
+ "sight_notes": {
+  "geku": {
+   "tip_ja": "伊勢市駅から徒歩約5分。外宮から内宮の順に参るのが昔からのならわし。",
+   "tip_en": "About 5 min from Iseshi station; tradition is Geku first, then Naiku.",
+   "src": [
+    "https://www.isejingu.or.jp/visit/",
+    "https://www.isejingu.or.jp/first/beginner_visit.html"
+   ]
+  },
+  "naiku": {
+   "tip_ja": "宇治橋から正宮まで約20分。12月31日5:00から1月3日までは終日参拝できます（2026〜27年）。",
+   "tip_en": "About 20 min from Uji Bridge to the sanctuary; open around the clock from 5:00 on 31 Dec to 3 Jan (2026–27).",
+   "miss_ja": "神事の進行で参拝経路が変更される場合があります。",
+   "miss_en": "Routes may change during rituals.",
+   "src": [
+    "https://www.isejingu.or.jp/first/beginner_visit.html",
+    "https://www.isejingu.or.jp/topics/wvljw9wc.html"
+   ]
+  },
+  "okage": {
+   "tip_ja": "おはらい町の中ほど、赤福本店の前。総合案内0596-23-8838。",
+   "tip_en": "Halfway along Oharaimachi, opposite Akafuku's main shop.",
+   "miss_ja": "夕方17時ごろには多くの店が閉まります。",
+   "miss_en": "Most shops close around 17:00.",
+   "src": [
+    "https://okageyokocho.co.jp/about",
+    "https://www.mapple.net/article/31404/"
+   ]
+  },
+  "akafuku": {
+   "tip_ja": "本店向かいの店では季節により「赤福氷」（2026年は4月18日〜10月12日）、「赤福ぜんざい」（10月17日から）。",
+   "tip_en": "Across from the main shop: Akafuku-gori shaved ice (18 Apr–12 Oct 2026) and Akafuku zenzai (from 17 Oct).",
+   "src": [
+    "https://www.akafuku.co.jp/ise/honten/",
+    "https://www.akafuku.co.jp/store/5139/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "butasute",
+   "band": "walk",
+   "name_ja": "豚捨 おかげ横丁",
+   "name_en": "Butasute (Okage Yokocho)",
+   "short_ja": "牛肉の老舗のコロッケ",
+   "short_en": "Croquettes from a beef specialist",
+   "kind_label_ja": "牛肉",
+   "kind_label_en": "Beef",
+   "lat": 34.4627,
+   "lon": 136.7228,
+   "min": 5,
+   "what_ja": "店名は牛肉のおいしさに客が豚肉を捨てたという話から。コロッケは食べ歩きの定番。",
+   "what_en": "Named for the tale that customers threw away pork once they tasted its beef; the croquettes are an Okage Yokocho staple.",
+   "do_ja": [
+    "コロッケ",
+    "牛丼"
+   ],
+   "do_en": [
+    "Croquette",
+    "Gyudon"
+   ],
+   "route_ja": "おかげ横丁内、内宮の宇治橋から徒歩約5分",
+   "route_en": "Inside Okage Yokocho, about 5 min from Uji Bridge",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "行列ができやすい",
+   "last_en": "Often queued",
+   "cost_ja": "コロッケ1個100円の掲載",
+   "cost_en": "Croquette listed at ¥100",
+   "yen": 100,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.kankomie.or.jp/report/2230",
+    "https://www.kankomie.or.jp/spot/22349",
+    "https://www.butasute.co.jp/butasute-okage/"
+   ],
+   "official_url": "https://www.butasute.co.jp/butasute-okage/"
+  },
+  {
+   "id": "mameya",
+   "band": "30",
+   "name_ja": "伊勢うどん まめや",
+   "name_en": "Ise Udon Mameya",
+   "short_ja": "自家製麺の伊勢うどん",
+   "short_en": "Ise udon with house-made noodles",
+   "kind_label_ja": "伊勢うどん",
+   "kind_label_en": "Ise udon",
+   "lat": 34.4935,
+   "lon": 136.7095,
+   "min": 5,
+   "what_ja": "三重県産小麦「あやひかり」の自家製麺を毎日店内で打つ伊勢うどんの店。大正12年（1923）創業。",
+   "what_en": "An Ise udon shop making noodles daily from Mie-grown Ayahikari wheat, founded in 1923.",
+   "do_ja": [
+    "伊勢うどん"
+   ],
+   "do_en": [
+    "Ise udon"
+   ],
+   "route_ja": "JR・近鉄伊勢市駅北口から徒歩約5分（外宮から駅を挟んで北側）",
+   "route_en": "About 5 min from Iseshi station north exit (across the station from Geku)",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "10:00〜15:00、17:00〜19:30（土日祝は通し）、火曜休みの掲載",
+   "last_en": "10:00–15:00, 17:00–19:30 (all day weekends); closed Tuesdays",
+   "cost_ja": "店で確認",
+   "cost_en": "Check on site",
+   "yen": 0,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.kankomie.or.jp/season/article/176",
+    "https://rurubu.jp/andmore/spot/80024662"
+   ]
+  },
+  {
+   "id": "yamaguchiya",
+   "band": "30",
+   "name_ja": "名代伊勢うどん 山口屋",
+   "name_en": "Yamaguchiya",
+   "short_ja": "伊勢市駅近くの老舗",
+   "short_en": "Long-running shop near Iseshi",
+   "kind_label_ja": "伊勢うどん",
+   "kind_label_en": "Ise udon",
+   "lat": 34.4925,
+   "lon": 136.708,
+   "min": 5,
+   "what_ja": "参拝客と地元客に親しまれる自家製麺の伊勢うどんの老舗。",
+   "what_en": "A long-established Ise udon shop with house-made noodles, popular with pilgrims and locals.",
+   "do_ja": [
+    "伊勢うどん"
+   ],
+   "do_en": [
+    "Ise udon"
+   ],
+   "route_ja": "JR・近鉄伊勢市駅から徒歩圏",
+   "route_en": "Walkable from Iseshi station",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "店で確認",
+   "last_en": "Check with the shop",
+   "cost_ja": "店で確認",
+   "cost_en": "Check on site",
+   "yen": 0,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.kankomie.or.jp/report/942",
+    "https://www.kankomie.or.jp/season/article/176"
+   ]
+  },
+  {
+   "id": "meotoiwa",
+   "band": "30",
+   "name_ja": "二見浦・夫婦岩",
+   "name_en": "Futami & the Wedded Rocks",
+   "short_ja": "しめ縄で結ばれた2つの岩",
+   "short_en": "Two rocks joined by a sacred rope",
+   "kind_label_ja": "海岸",
+   "kind_label_en": "Coast",
+   "lat": 34.5097,
+   "lon": 136.7883,
+   "min": 45,
+   "what_ja": "二見興玉神社の夫婦岩。隣接する伊勢夫婦岩めおと横丁に伊勢うどんや豚捨のコロッケ。",
+   "what_en": "The Wedded Rocks of Futami Okitama Shrine, with Meoto Yokocho next door for Ise udon and Butasute croquettes.",
+   "do_ja": [
+    "夫婦岩",
+    "めおと横丁"
+   ],
+   "do_en": [
+    "The rocks",
+    "Meoto Yokocho"
+   ],
+   "route_ja": "伊勢市駅・宇治山田駅からCANばす鳥羽方面で約45分「夫婦岩東口」、またはJR参宮線二見浦駅から徒歩20分",
+   "route_en": "CAN bus towards Toba from Iseshi/Ujiyamada (about 45 min) to Meotoiwa-higashiguchi, or 20 min on foot from JR Futaminoura",
+   "freq_ja": "CANばすは1時間に1〜2本",
+   "freq_en": "CAN bus 1–2 an hour",
+   "last_ja": "昼",
+   "last_en": "Daytime",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "yen": 0,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.kankomie.or.jp/spot/3973",
+    "https://www.kankomie.or.jp/report/661"
+   ]
+  },
+  {
+   "id": "toba-ise",
+   "band": "30",
+   "name_ja": "鳥羽",
+   "name_en": "Toba",
+   "short_ja": "真珠と水族館の港町",
+   "short_en": "Pearls and aquarium by the sea",
+   "kind_label_ja": "港町",
+   "kind_label_en": "Port town",
+   "lat": 34.487,
+   "lon": 136.843,
+   "min": 16,
+   "what_ja": "ミキモト真珠島と鳥羽水族館の港町。",
+   "what_en": "Port town of Mikimoto Pearl Island and Toba Aquarium.",
+   "do_ja": [
+    "ミキモト真珠島",
+    "鳥羽水族館"
+   ],
+   "do_en": [
+    "Mikimoto Pearl Island",
+    "Toba Aquarium"
+   ],
+   "route_ja": "JR参宮線で伊勢市から鳥羽（約16分）",
+   "route_en": "JR Sangu Line from Iseshi to Toba (about 16 min)",
+   "freq_ja": "1時間に1〜2本",
+   "freq_en": "1–2 an hour",
+   "last_ja": "昼",
+   "last_en": "Daytime",
+   "cost_ja": "JRで数百円",
+   "cost_en": "A few hundred yen",
+   "yen": 300,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.kankomie.or.jp/report/2230"
+   ],
+   "area": "toba"
+  }
+ ],
+ "food": [
+  {
+   "id": "iseudon",
+   "name_ja": "伊勢うどん",
+   "name_en": "Ise udon",
+   "what_ja": "極太のやわらかい麺に、たまり醤油ベースの黒く濃いタレをからめるうどん。夏は冷やしも。",
+   "what_en": "Very thick, soft noodles in a dark, tamari-based sauce; chilled versions in summer.",
+   "order_ja": "伊勢うどん",
+   "order_en": "Ise udon",
+   "where_ja": "まめや、山口屋、ちとせ",
+   "where_en": "Mameya, Yamaguchiya, Chitose",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.kankomie.or.jp/season/article/176",
+    "https://ise-kanko.jp/cms/wp-content/themes/isekanko/pdf/pamphlet/iseudon_p01.pdf"
+   ]
+  },
+  {
+   "id": "akafukumochi",
+   "name_ja": "赤福餅",
+   "name_en": "Akafuku-mochi",
+   "what_ja": "餅をこしあんで包んだ伊勢名物。本店で番茶と一緒に。",
+   "what_en": "Mochi wrapped in smooth bean paste, eaten with bancha tea at the main shop.",
+   "order_ja": "盆（2個）",
+   "order_en": "A two-piece set",
+   "where_ja": "赤福本店",
+   "where_en": "Akafuku main shop",
+   "season_ja": "通年（赤福氷は夏）",
+   "season_en": "Year-round (shaved ice in summer)",
+   "src": [
+    "https://www.akafuku.co.jp/ise/honten/"
+   ]
+  },
+  {
+   "id": "tekone",
+   "name_ja": "てこね寿司",
+   "name_en": "Tekone-zushi",
+   "what_ja": "醤油に漬けたカツオなどを酢飯に混ぜる志摩の郷土料理。",
+   "what_en": "Shima's dish of soy-marinated bonito mixed into sushi rice.",
+   "order_ja": "てこね寿司",
+   "order_en": "Tekone-zushi",
+   "where_ja": "おはらい町の店",
+   "where_en": "Oharaimachi restaurants",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.kankomie.or.jp/season/article_178.html"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "akafuku",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "赤福本店",
+   "name_en": "Akafuku main shop",
+   "why_ja": "1707年創業。毎朝5時開店、店内で赤福餅。",
+   "why_en": "Founded 1707; opens at 5:00, with seating for akafuku-mochi.",
+   "order_ja": "赤福餅",
+   "order_en": "Akafuku-mochi",
+   "hours_ja": "5:00開店",
+   "hours_en": "Opens 5:00",
+   "closed_ja": "無休",
+   "closed_en": "Open daily",
+   "station_ja": "おはらい町、おかげ横丁の向かい",
+   "station_en": "Oharaimachi, opposite Okage Yokocho",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.akafuku.co.jp/ise/honten/",
+    "https://www.akafuku.co.jp/ise/history/"
+   ],
+   "official_url": "https://www.akafuku.co.jp/"
+  },
+  {
+   "id": "butasute",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "豚捨 外宮前店",
+   "name_en": "Butasute (Geku-mae)",
+   "why_ja": "明治42年（1909）創業の伊勢牛の精肉店・食事処の外宮前店。",
+   "why_en": "Geku branch of the Ise-beef butcher and restaurant founded in 1909.",
+   "order_ja": "牛丼、コロッケ",
+   "order_en": "Gyudon, croquettes",
+   "station_ja": "伊勢市駅から徒歩約5分",
+   "station_en": "About 5 min from Iseshi station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.kankomie.or.jp/spot/22349"
+   ],
+   "official_url": "https://www.butasute.co.jp/"
+  },
+  {
+   "id": "mameya",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "伊勢うどん まめや",
+   "name_en": "Ise Udon Mameya",
+   "why_ja": "大正12年創業、自家製麺の伊勢うどん。",
+   "why_en": "Ise udon with house-made noodles since 1923.",
+   "order_ja": "伊勢うどん",
+   "order_en": "Ise udon",
+   "hours_ja": "10:00〜15:00、17:00〜19:30",
+   "hours_en": "10:00–15:00, 17:00–19:30",
+   "closed_ja": "火曜",
+   "closed_en": "Tuesdays",
+   "station_ja": "伊勢市駅北口から徒歩約5分",
+   "station_en": "About 5 min from Iseshi north exit",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.kankomie.or.jp/season/article/176",
+    "https://rurubu.jp/andmore/spot/80024662"
+   ]
+  },
+  {
+   "id": "chitose",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "伊勢うどん ちとせ",
+   "name_en": "Ise Udon Chitose",
+   "why_ja": "宇治山田駅前の伊勢うどんの店。",
+   "why_en": "An Ise udon shop by Ujiyamada station.",
+   "order_ja": "伊勢うどん",
+   "order_en": "Ise udon",
+   "hours_ja": "11:00〜14:30（土日祝は16:00まで）の掲載",
+   "hours_en": "11:00–14:30 (to 16:00 weekends) listed",
+   "closed_ja": "火・水曜",
+   "closed_en": "Tue & Wed",
+   "station_ja": "近鉄宇治山田駅前",
+   "station_en": "By Kintetsu Ujiyamada station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80024674",
+    "https://www.walkerplus.com/article/135286/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "newyear-ise",
+   "months": [
+    1,
+    12
+   ],
+   "name_ja": "年末年始の終日参拝",
+   "name_en": "New Year round-the-clock worship",
+   "when_ja": "12月31日5:00〜1月3日は終日、4〜6日は20:00まで（2026〜27年）",
+   "when_en": "Round the clock 5:00 31 Dec–3 Jan; to 20:00 on 4–6 Jan (2026–27)",
+   "what_ja": "大晦日22時に大篝火を点火。交通規制あり。",
+   "what_en": "Bonfires lit at 22:00 on New Year's Eve; traffic restrictions apply.",
+   "src": [
+    "https://www.isejingu.or.jp/topics/wvljw9wc.html"
+   ]
+  },
+  {
+   "id": "akafukugori",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "name_ja": "赤福氷",
+   "name_en": "Akafuku-gori",
+   "when_ja": "4月中旬〜10月中旬（2026年は4月18日〜10月12日）",
+   "when_en": "Mid-April–mid-October (18 Apr–12 Oct 2026)",
+   "what_ja": "本店向かいの店で。",
+   "what_en": "At the shop opposite the main store.",
+   "src": [
+    "https://www.akafuku.co.jp/ise/honten/"
+   ]
+  },
+  {
+   "id": "zenzai",
+   "months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "name_ja": "赤福ぜんざい",
+   "name_en": "Akafuku zenzai",
+   "when_ja": "10月中旬から（2026年は10月17日から）",
+   "when_en": "From mid-October (17 Oct 2026)",
+   "what_ja": "冬の甘味。",
+   "what_en": "A winter sweet.",
+   "src": [
+    "https://www.akafuku.co.jp/ise/honten/"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "close-early",
+   "text_ja": "参拝時間の終わりは季節で変わり、10〜12月は17:00まで。",
+   "text_en": "Worship ends at 17:00 in October–December.",
+   "src": [
+    "https://www.isejingu.or.jp/visit/"
+   ]
+  },
+  {
+   "id": "order",
+   "text_ja": "「外宮」から「内宮」の順がならわし。両宮の間はバス・タクシーで約10分。",
+   "text_en": "Tradition is Geku before Naiku; about 10 min apart by bus or taxi.",
+   "src": [
+    "https://www.isejingu.or.jp/first/beginner_visit.html"
+   ]
+  },
+  {
+   "id": "street-close",
+   "text_ja": "「おかげ横丁」は9:00〜17:00が基本で、夕方以降は開いている店が少なくなります。",
+   "text_en": "Okage Yokocho keeps roughly 9:00–17:00; few shops open after dark.",
+   "src": [
+    "https://www.mapple.net/article/31404/"
+   ]
+  },
+  {
+   "id": "newyear-traffic",
+   "text_ja": "年末年始は交通規制とパーク＆バスライドが実施されます（公式「らくらく伊勢もうで」）。",
+   "text_en": "Traffic restrictions and park-and-ride operate over New Year.",
+   "src": [
+    "https://www.isejingu.or.jp/topics/wvljw9wc.html"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "早朝参拝と赤福",
+   "title_en": "Dawn worship and Akafuku",
+   "steps": [
+    {
+     "t": "5:30",
+     "x_ja": "外宮を参拝（伊勢市駅から徒歩5分）",
+     "x_en": "Geku (5 min from Iseshi)"
+    },
+    {
+     "t": "6:30",
+     "x_ja": "バスで内宮へ（約10分）",
+     "x_en": "Bus to Naiku (about 10 min)"
+    },
+    {
+     "t": "8:00",
+     "x_ja": "赤福本店で赤福餅",
+     "x_en": "Akafuku-mochi at the main shop"
+    },
+    {
+     "t": "9:00",
+     "x_ja": "おかげ横丁",
+     "x_en": "Okage Yokocho"
+    }
+   ],
+   "src": [
+    "https://www.isejingu.or.jp/visit/",
+    "https://www.isejingu.or.jp/first/beginner_visit.html",
+    "https://www.akafuku.co.jp/ise/honten/",
+    "https://okageyokocho.co.jp/about"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "伊勢の一日",
+   "title_en": "A day in Ise",
+   "steps": [
+    {
+     "t": "8:00",
+     "x_ja": "外宮",
+     "x_en": "Geku"
+    },
+    {
+     "t": "9:30",
+     "x_ja": "内宮",
+     "x_en": "Naiku"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "おはらい町で伊勢うどんと豚捨のコロッケ",
+     "x_en": "Ise udon and Butasute croquettes on Oharaimachi"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "CANばすで二見浦の夫婦岩",
+     "x_en": "CAN bus to the Wedded Rocks"
+    },
+    {
+     "t": "16:00",
+     "x_ja": "めおと横丁",
+     "x_en": "Meoto Yokocho"
+    }
+   ],
+   "src": [
+    "https://www.isejingu.or.jp/first/beginner_visit.html",
+    "https://www.kankomie.or.jp/season/article/176",
+    "https://www.kankomie.or.jp/spot/3973"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日",
+   "title_en": "Rainy day",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "外宮",
+     "x_en": "Geku"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "伊勢市駅近くのまめやで伊勢うどん",
+     "x_en": "Ise udon at Mameya"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "内宮と赤福本店の店内",
+     "x_en": "Naiku and the Akafuku tearoom"
+    }
+   ],
+   "src": [
+    "https://www.isejingu.or.jp/visit/",
+    "https://www.kankomie.or.jp/season/article/176",
+    "https://www.akafuku.co.jp/ise/honten/"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "ujibashi",
+   "name_ja": "宇治橋",
+   "name_en": "Uji Bridge",
+   "text_ja": "五十鈴川に架かる内宮の入口の橋。",
+   "text_en": "Naiku's entrance bridge over the Isuzu river.",
+   "best_ja": "朝5時の開門直後",
+   "best_en": "Right after 5:00",
+   "src": [
+    "https://www.isejingu.or.jp/first/beginner_visit.html"
+   ]
+  },
+  {
+   "id": "meoto-v",
+   "name_ja": "夫婦岩",
+   "name_en": "Wedded Rocks",
+   "text_ja": "しめ縄で結ばれた2つの岩。",
+   "text_en": "Two rocks joined by a sacred rope.",
+   "best_ja": "朝",
+   "best_en": "Morning",
+   "src": [
+    "https://www.kankomie.or.jp/spot/3973"
+   ]
+  },
+  {
+   "id": "oharai-v",
+   "name_ja": "おはらい町",
+   "name_en": "Oharaimachi",
+   "text_ja": "切妻・入母屋の町家が並ぶ参道。",
+   "text_en": "Gabled townhouses along the approach.",
+   "best_ja": "9時前の人の少ない時間",
+   "best_en": "Before 9:00",
+   "src": [
+    "https://okageyokocho.co.jp/about"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "oharaimachi",
+   "name_ja": "おはらい町通り",
+   "name_en": "Oharaimachi-dori",
+   "text_ja": "宇治橋から続く参道。中ほどに赤福本店とおかげ横丁。",
+   "text_en": "The approach from Uji Bridge, with Akafuku and Okage Yokocho halfway.",
+   "src": [
+    "https://okageyokocho.co.jp/about",
+    "https://www.mapple.net/article/31404/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-akafuku",
+   "text_ja": "赤福本店で番茶と赤福餅（5時開店）。",
+   "text_en": "Akafuku-mochi and tea at the main shop (from 5:00).",
+   "src": [
+    "https://www.akafuku.co.jp/ise/honten/"
+   ]
+  },
+  {
+   "id": "mh-udon",
+   "text_ja": "伊勢市駅北口の「まめや」で伊勢うどん。",
+   "text_en": "Ise udon at Mameya north of Iseshi station.",
+   "src": [
+    "https://www.kankomie.or.jp/season/article/176"
+   ]
+  },
+  {
+   "id": "mh-croquette",
+   "text_ja": "おかげ横丁の豚捨でコロッケ。",
+   "text_en": "A Butasute croquette in Okage Yokocho.",
+   "src": [
+    "https://www.kankomie.or.jp/report/2230"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-bus",
+   "text_ja": "外宮と内宮の間は三重交通「51系統」などのバスで約10分。",
+   "text_en": "Route 51 and other buses link Geku and Naiku in about 10 min.",
+   "src": [
+    "https://www.isejingu.or.jp/visit/"
+   ]
+  },
+  {
+   "id": "acc-walk",
+   "text_ja": "「外宮」は伊勢市駅から徒歩約5分。",
+   "text_en": "Geku is about 5 min on foot from Iseshi station.",
+   "src": [
+    "https://www.isejingu.or.jp/visit/"
+   ]
+  }
+ ],
+ "media": {
+  "articles": [
+   {
+    "url": "https://www.kankomie.or.jp/report/2227",
+    "title": "公共交通機関でめぐる！伊勢神宮・夫婦岩の参拝ルートと周辺グルメなどを徹底解説",
+    "site": "観光三重",
+    "type": "media",
+    "why_ja": "バスと電車だけで外宮・内宮・夫婦岩を回る順路と所要時間がまとまっています。",
+    "why_en": "A public-transport route through Geku, Naiku and the Wedded Rocks with timings.",
+    "checked": "2026-12-30"
+   },
+   {
+    "url": "https://www.kankomie.or.jp/season/article/176",
+    "title": "伊勢うどん特集！おすすめの10店舗をご紹介",
+    "site": "観光三重",
+    "type": "media",
+    "why_ja": "伊勢うどんの店を10軒、所在地と特徴つきで比較できます。",
+    "why_en": "Ten Ise udon shops compared with locations and features.",
+    "checked": "2026-12-30"
+   },
+   {
+    "url": "https://www.walkerplus.com/article/135286/",
+    "title": "多くの有名人が舌鼓を打った伊勢うどんの老舗「ちとせ」",
+    "site": "ウォーカープラス",
+    "type": "media",
+    "why_ja": "宇治山田駅前の老舗「ちとせ」の取材記事。",
+    "why_en": "A feature on Chitose, the veteran shop by Ujiyamada station.",
+    "checked": "2026-12-30"
+   }
+  ]
+ },
+ "checked": "2026-12-30",
+ "status": "verified"
+}

@@ -1,0 +1,646 @@
+{
+ "town_ja": [
+  "京都市街の北東、高野川をさかのぼった山あいの里。バス停を挟んで東の谷に三千院・宝泉院・勝林院、西の谷に寂光院。",
+  "古くから比叡山の天台宗の念仏の地で、寂光院は平家滅亡後に建礼門院が隠棲した寺です。谷には名産の赤紫蘇の畑が広がり、夏に収穫されます。",
+  "食はしば漬けと大原の野菜。手作りの漬物店の志ば久、日曜朝市のある里の駅大原。夕方以降は店がほとんど閉まります。"
+ ],
+ "town_en": [
+  "A valley up the Takano river north-east of the city: Sanzen-in, Hosen-in and Shorin-in in the eastern fold, Jakko-in in the western, the bus stop between.",
+  "Long a place of Tendai nenbutsu practice linked to Mt Hiei, it is where Empress Kenreimon-in withdrew after the Taira fell. Fields of the local red shiso, harvested in summer, fill the valley.",
+  "Eat shibazuke and Ohara vegetables: the hand-made pickles of Shibakyu, and Sato-no-Eki Ohara with its Sunday market. Almost everything closes by evening."
+ ],
+ "sight_notes": {
+  "sanzenin": {
+   "tip_ja": "大原バス停から東へ坂を上って徒歩約10分。苔は6〜7月、紅葉は11月が見頃。",
+   "tip_en": "About 10 min uphill east of the Ohara bus stop; moss best in June–July, maples in November.",
+   "miss_ja": "11月は8:30から開き、紅葉期は開門直後が比較的空いています。",
+   "miss_en": "In November it opens at 8:30; the time right after opening is comparatively quiet.",
+   "src": [
+    "https://www.walkerplus.com/article/1007314",
+    "https://koyo.walkerplus.com/detail/ar0726e13166/data.html"
+   ]
+  },
+  "hosenin": {
+   "tip_ja": "三千院からさらに奥へ、勝林院の隣。客殿に座って柱の間から庭を眺めます。",
+   "tip_en": "Beyond Sanzen-in next to Shorin-in; sit in the guest hall and view the garden between the pillars.",
+   "miss_ja": "秋の夜間拝観「秋の夜灯り」は2026年度は中止と案内されています。",
+   "miss_en": "The autumn night opening was cancelled for 2026.",
+   "src": [
+    "https://koyo.walkerplus.com/detail/ar0726e13168/data.html",
+    "https://ja.kyoto.travel/event/single.php?event_id=5013"
+   ]
+  },
+  "jakkoin": {
+   "tip_ja": "大原バス停から西へ徒歩約15分。三千院とは反対方向です。",
+   "tip_en": "About 15 min west of the Ohara bus stop — the opposite direction from Sanzen-in.",
+   "src": [
+    "https://koyo.walkerplus.com/detail/ar0726e446148/data.html",
+    "https://www.mlit.go.jp/tagengo-db/common/001554700.pdf"
+   ]
+  },
+  "satonoeki": {
+   "tip_ja": "日曜の朝市は1999年開設。旬菜市場は9:00〜16:00、月曜休み。",
+   "tip_en": "The Sunday market dates from 1999; the market hall is open 9:00–16:00, closed Mondays.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026167",
+    "https://www.city.kyoto.lg.jp/sankan/cmsfiles/contents/0000311/311776/satonoeki-ooharagaiyou.pdf"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "shibakyu",
+   "band": "walk",
+   "name_ja": "志ば久",
+   "name_en": "Shibakyu",
+   "short_ja": "手作りのしば漬け",
+   "short_en": "Hand-made shibazuke",
+   "kind_label_ja": "漬物",
+   "kind_label_en": "Pickles",
+   "lat": 35.1185,
+   "lon": 135.8325,
+   "min": 8,
+   "what_ja": "防腐剤や着色料を使わず手作りする漬物店。三千院への参道沿い。",
+   "what_en": "A pickle shop making everything by hand without preservatives or colouring, on the approach to Sanzen-in.",
+   "do_ja": [
+    "しば漬け"
+   ],
+   "do_en": [
+    "Shibazuke"
+   ],
+   "route_ja": "大原バス停から三千院へ向かう参道沿い、徒歩約8分",
+   "route_en": "About 8 min from the Ohara bus stop on the way to Sanzen-in",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "9:00〜16:00、水曜休み（春秋の繁忙期を除く）",
+   "last_en": "9:00–16:00; closed Wednesdays (except peak spring/autumn)",
+   "cost_ja": "数百円から",
+   "cost_en": "From a few hundred yen",
+   "yen": 0,
+   "season_ja": "赤紫蘇の収穫は夏",
+   "season_en": "Shiso harvest in summer",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026240"
+   ]
+  },
+  {
+   "id": "shorinin",
+   "band": "walk",
+   "name_ja": "勝林院",
+   "name_en": "Shorin-in",
+   "short_ja": "証拠の阿弥陀と声明の寺",
+   "short_en": "The 'proof' Amida and chant temple",
+   "kind_label_ja": "寺",
+   "kind_label_en": "Temple",
+   "lat": 35.1213,
+   "lon": 135.8352,
+   "min": 15,
+   "what_ja": "天台声明の魚山流の道場として開かれた寺。本尊は「証拠の阿弥陀」と呼ばれます。宝泉院の隣。",
+   "what_en": "Founded as a training hall for Tendai shomyo chant (Gyozan school); its main image is called the 'Amida of Proof'. Next to Hosen-in.",
+   "do_ja": [
+    "本堂の証拠の阿弥陀"
+   ],
+   "do_en": [
+    "The Amida of Proof"
+   ],
+   "route_ja": "大原バス停から三千院の先まで徒歩約15分",
+   "route_en": "About 15 min from the Ohara bus stop, beyond Sanzen-in",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "9:00〜16:00（受付終了）",
+   "last_en": "9:00–16:00 (last entry)",
+   "cost_ja": "300円、小中学生200円",
+   "cost_en": "¥300; children ¥200",
+   "yen": 300,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026230"
+   ]
+  },
+  {
+   "id": "jikkoin",
+   "band": "walk",
+   "name_ja": "実光院",
+   "name_en": "Jikko-in",
+   "short_ja": "秋から春に咲く不断桜",
+   "short_en": "The 'ever-blooming' cherry",
+   "kind_label_ja": "寺",
+   "kind_label_en": "Temple",
+   "lat": 35.1209,
+   "lon": 135.835,
+   "min": 15,
+   "what_ja": "勝林院の子院。西の庭の不断桜は秋から春にかけて花を咲かせ続けると紹介されます。",
+   "what_en": "A sub-temple of Shorin-in whose west-garden cherry flowers on and off from autumn to spring.",
+   "do_ja": [
+    "不断桜",
+    "抹茶と菓子"
+   ],
+   "do_en": [
+    "Fudan-zakura",
+    "Matcha and sweet"
+   ],
+   "route_ja": "大原バス停から徒歩約15分（勝林院の向かい）",
+   "route_en": "About 15 min from the Ohara bus stop (opposite Shorin-in)",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "日中",
+   "last_en": "Daytime",
+   "cost_ja": "大人600〜700円（抹茶の有無で異なる掲載）",
+   "cost_en": "¥600–700 (listings differ on tea)",
+   "yen": 600,
+   "season_ja": "不断桜は秋〜春",
+   "season_en": "Fudan-zakura autumn to spring",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026236",
+    "https://kinarino.jp/cat8/24562"
+   ]
+  },
+  {
+   "id": "demachi-oh",
+   "band": "30",
+   "name_ja": "出町柳と下鴨神社",
+   "name_en": "Demachiyanagi & Shimogamo",
+   "short_ja": "京都バスで南へ",
+   "short_en": "South by Kyoto Bus",
+   "kind_label_ja": "川と神社",
+   "kind_label_en": "River & shrine",
+   "lat": 35.03,
+   "lon": 135.7726,
+   "min": 33,
+   "what_ja": "鴨川デルタの飛び石、下鴨神社、出町ふたばの豆餅。",
+   "what_en": "The Kamo delta, Shimogamo Shrine, Demachi Futaba's mame-mochi.",
+   "do_ja": [
+    "鴨川デルタ",
+    "下鴨神社"
+   ],
+   "do_en": [
+    "Kamo delta",
+    "Shimogamo Shrine"
+   ],
+   "route_ja": "京都バスで大原から出町柳駅前（約33分）",
+   "route_en": "Kyoto Bus from Ohara to Demachiyanagi-ekimae (about 33 min)",
+   "freq_ja": "1時間に数本",
+   "freq_en": "Several an hour",
+   "last_ja": "最終バスは夜の早い時間",
+   "last_en": "Last buses fairly early",
+   "cost_ja": "京都バスの運賃（均一区間外は追加運賃）",
+   "cost_en": "Kyoto Bus fare (surcharge beyond the flat-fare zone)",
+   "yen": 0,
+   "season_ja": "葵祭は5月15日",
+   "season_en": "Aoi Matsuri 15 May",
+   "src": [
+    "https://ja.kyoto.travel/feature/traffic/access.php?id=16"
+   ],
+   "area": "demachiyanagi"
+  },
+  {
+   "id": "hiei-oh",
+   "band": "90",
+   "name_ja": "比叡山延暦寺",
+   "name_en": "Enryaku-ji (Mt Hiei)",
+   "short_ja": "八瀬からケーブル",
+   "short_en": "Cable car from Yase",
+   "kind_label_ja": "山の寺",
+   "kind_label_en": "Mountain temple",
+   "lat": 35.0705,
+   "lon": 135.841,
+   "min": 60,
+   "what_ja": "天台宗の総本山。大原の念仏とつながりの深い山。",
+   "what_en": "Head temple of Tendai Buddhism, closely tied to Ohara's nenbutsu tradition.",
+   "do_ja": [
+    "根本中堂"
+   ],
+   "do_en": [
+    "Konpon Chudo"
+   ],
+   "route_ja": "京都バスで八瀬駅前、叡山ケーブル・ロープウェイ（合わせて約1時間）",
+   "route_en": "Kyoto Bus to Yase-ekimae, then cable car and ropeway (about 1 h in all)",
+   "freq_ja": "ケーブルは30分おきほど",
+   "freq_en": "Cable car about every 30 min",
+   "last_ja": "ケーブルは冬に運休期間があります",
+   "last_en": "The cable car has a winter break",
+   "cost_ja": "合わせて片道1,500円前後",
+   "cost_en": "About ¥1,500 one way",
+   "yen": 1500,
+   "season_ja": "冬はケーブル運休に注意",
+   "season_en": "Check winter closures",
+   "src": [
+    "https://www.keihan.co.jp/traffic/valueticket/ticket/kuramakifune/",
+    "https://kyoto.travel/tw/info/transportation/kurama_kibune.html"
+   ]
+  },
+  {
+   "id": "kurama-oh",
+   "band": "90",
+   "name_ja": "鞍馬と貴船",
+   "name_en": "Kurama & Kibune",
+   "short_ja": "出町柳で叡山電車へ",
+   "short_en": "Eizan Railway via Demachiyanagi",
+   "kind_label_ja": "山の寺社",
+   "kind_label_en": "Mountain temples",
+   "lat": 35.1131,
+   "lon": 135.7726,
+   "min": 75,
+   "what_ja": "鞍馬寺から木の根道を越えて貴船神社へ。",
+   "what_en": "Kurama-dera over the root path to Kifune Shrine.",
+   "do_ja": [
+    "鞍馬寺（500円）",
+    "貴船神社"
+   ],
+   "do_en": [
+    "Kurama-dera (¥500)",
+    "Kifune Shrine"
+   ],
+   "route_ja": "京都バスで出町柳、叡山電車鞍馬線で鞍馬（合わせて約75分）",
+   "route_en": "Kyoto Bus to Demachiyanagi, then Eizan Kurama Line (about 75 min)",
+   "freq_ja": "1時間に数本",
+   "freq_en": "Several an hour",
+   "last_ja": "山は夕方早く暗くなります",
+   "last_en": "Dark early in the hills",
+   "cost_ja": "合わせて1,000円前後",
+   "cost_en": "About ¥1,000",
+   "yen": 1000,
+   "season_ja": "川床は5〜9月",
+   "season_en": "Kawadoko May–Sep",
+   "src": [
+    "https://www.keihan.co.jp/traffic/valueticket/ticket/kuramakifune/",
+    "https://tabi-mag.jp/ky0245/"
+   ],
+   "area": "kurama"
+  }
+ ],
+ "food": [
+  {
+   "id": "shibazuke",
+   "name_ja": "しば漬け",
+   "name_en": "Shibazuke",
+   "what_ja": "なすやきゅうりを大原の赤紫蘇で漬けた紫色の漬物。",
+   "what_en": "Aubergine and cucumber pickled purple with Ohara's red shiso.",
+   "order_ja": "しば漬け",
+   "order_en": "Shibazuke",
+   "where_ja": "志ば久、里の駅大原",
+   "where_en": "Shibakyu, Sato-no-Eki Ohara",
+   "season_ja": "通年（赤紫蘇の収穫は夏）",
+   "season_en": "Year-round (shiso harvest in summer)",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026240",
+    "https://www.keihan.co.jp/hiei_pj/cuisine.php"
+   ]
+  },
+  {
+   "id": "ohara-veg",
+   "name_ja": "大原の野菜",
+   "name_en": "Ohara vegetables",
+   "what_ja": "谷の畑でとれた季節の野菜。日曜の朝市に並びます。",
+   "what_en": "Seasonal vegetables from the valley's fields, sold at the Sunday market.",
+   "order_ja": "食事処の野菜の定食",
+   "order_en": "Vegetable set meal at the restaurant",
+   "where_ja": "里の駅大原",
+   "where_en": "Sato-no-Eki Ohara",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026167"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "shibakyu",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "志ば久",
+   "name_en": "Shibakyu",
+   "why_ja": "防腐剤・着色料を使わず手作りする漬物の老舗。",
+   "why_en": "A long-established pickle maker working by hand without preservatives or colouring.",
+   "order_ja": "しば漬け",
+   "order_en": "Shibazuke",
+   "hours_ja": "9:00〜16:00",
+   "hours_en": "9:00–16:00",
+   "closed_ja": "水曜（春秋の繁忙期を除く）",
+   "closed_en": "Wednesdays (except peak seasons)",
+   "station_ja": "大原バス停から徒歩約8分（三千院への参道）",
+   "station_en": "About 8 min from the Ohara bus stop (Sanzen-in approach)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026240"
+   ]
+  },
+  {
+   "id": "satonoeki",
+   "type": "shop",
+   "cat": "market",
+   "name_ja": "里の駅大原",
+   "name_en": "Sato-no-Eki Ohara",
+   "why_ja": "地元の野菜と漬物の直売所。食事処「花むらさき」併設、毎週日曜に朝市。",
+   "why_en": "A farm shop for local vegetables and pickles, with the Hanamurasaki restaurant and a Sunday morning market.",
+   "order_ja": "季節の野菜、しば漬け",
+   "order_en": "Seasonal vegetables, shibazuke",
+   "hours_ja": "旬菜市場9:00〜16:00",
+   "hours_en": "Market hall 9:00–16:00",
+   "closed_ja": "月曜（祝日なら翌日）",
+   "closed_en": "Mondays (next day after a holiday)",
+   "station_ja": "大原バス停から南へ徒歩約10分",
+   "station_en": "About 10 min south of the Ohara bus stop",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026167",
+    "https://www.city.kyoto.lg.jp/sankan/cmsfiles/contents/0000311/311776/satonoeki-ooharagaiyou.pdf"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "moss",
+   "months": [
+    6,
+    7
+   ],
+   "name_ja": "三千院の苔とあじさい",
+   "name_en": "Sanzen-in's moss and hydrangeas",
+   "when_ja": "6〜7月",
+   "when_en": "June–July",
+   "what_ja": "有清園の苔と、あじさい苑の花。夏は臨時の「大原あじさいバス」が出た年もあります。",
+   "what_en": "Yusei-en's moss and the hydrangea garden; extra 'hydrangea buses' have run in some years.",
+   "src": [
+    "https://rurubu.jp/andmore/article/19647",
+    "https://www.kyotobus.jp/rosen/~pdf/ajisai2025_press.pdf"
+   ]
+  },
+  {
+   "id": "koyo-oh",
+   "months": [
+    11
+   ],
+   "name_ja": "大原の紅葉",
+   "name_en": "Ohara autumn colour",
+   "when_ja": "11月",
+   "when_en": "November",
+   "what_ja": "三千院・宝泉院・寂光院の紅葉。",
+   "what_en": "Maples at Sanzen-in, Hosen-in and Jakko-in.",
+   "src": [
+    "https://koyo.walkerplus.com/detail/ar0726e13166/data.html"
+   ]
+  },
+  {
+   "id": "asaichi",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "name_ja": "大原ふれあい朝市",
+   "name_en": "Ohara Sunday market",
+   "when_ja": "毎週日曜の朝",
+   "when_en": "Every Sunday morning",
+   "what_ja": "里の駅大原で地元の野菜や加工品を売る朝市（1999年開設）。",
+   "what_en": "Local vegetables and produce at Sato-no-Eki Ohara (since 1999).",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026167"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "opposite",
+   "text_ja": "三千院と寂光院はバス停を挟んで反対方向。両方回ると往復で1時間近く歩きます。",
+   "text_en": "Sanzen-in and Jakko-in lie in opposite directions from the bus stop; doing both means close to an hour's walking.",
+   "src": [
+    "https://koyo.walkerplus.com/detail/ar0726e446148/data.html",
+    "https://www.walkerplus.com/article/1007314"
+   ]
+  },
+  {
+   "id": "koyo-bus",
+   "text_ja": "11月の紅葉期は京都バスが混雑し、出町柳から約33分の目安より時間がかかります。",
+   "text_en": "In November buses are crowded and take longer than the usual 33 minutes from Demachiyanagi.",
+   "src": [
+    "https://ja.kyoto.travel/feature/traffic/access.php?id=16"
+   ]
+  },
+  {
+   "id": "monday",
+   "text_ja": "「里の駅大原」は月曜休み、志ば久は水曜休み（繁忙期を除く）。",
+   "text_en": "Sato-no-Eki Ohara closes Mondays; Shibakyu Wednesdays (outside peak seasons).",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026167",
+    "https://rurubu.jp/andmore/spot/80026240"
+   ]
+  },
+  {
+   "id": "hosenin-night",
+   "text_ja": "宝泉院の秋の夜間拝観は2026年度は中止。夜の拝観は年により実施が変わります。",
+   "text_en": "Hosen-in's autumn night opening was cancelled for 2026; check each year.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=5013"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "東の谷の半日",
+   "title_en": "Half a day in the eastern valley",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "大原バス停から参道を上り三千院",
+     "x_en": "Up the approach to Sanzen-in"
+    },
+    {
+     "t": "10:15",
+     "x_ja": "宝泉院の額縁庭園で抹茶",
+     "x_en": "Matcha at Hosen-in's framed garden"
+    },
+    {
+     "t": "11:15",
+     "x_ja": "参道の志ば久でしば漬け",
+     "x_en": "Shibazuke at Shibakyu on the approach"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "バスで出町柳へ",
+     "x_en": "Bus back to Demachiyanagi"
+    }
+   ],
+   "src": [
+    "https://www.walkerplus.com/article/1007314",
+    "https://koyo.walkerplus.com/detail/ar0726e13168/data.html",
+    "https://rurubu.jp/andmore/spot/80026240"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "日曜の大原一日",
+   "title_en": "A Sunday in Ohara",
+   "steps": [
+    {
+     "t": "8:00",
+     "x_ja": "里の駅大原の朝市",
+     "x_en": "Sato-no-Eki morning market"
+    },
+    {
+     "t": "9:30",
+     "x_ja": "三千院",
+     "x_en": "Sanzen-in"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "宝泉院",
+     "x_en": "Hosen-in"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "西へ歩いて寂光院",
+     "x_en": "Walk west to Jakko-in"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "バスで出町柳へ",
+     "x_en": "Bus to Demachiyanagi"
+    }
+   ],
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026167",
+    "https://www.walkerplus.com/article/1007314",
+    "https://koyo.walkerplus.com/detail/ar0726e446148/data.html"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日：客殿から庭を見る",
+   "title_en": "Rainy day: gardens from the halls",
+   "steps": [
+    {
+     "t": "9:30",
+     "x_ja": "三千院の客殿から聚碧園",
+     "x_en": "Shuheki-en from Sanzen-in's guest hall"
+    },
+    {
+     "t": "10:45",
+     "x_ja": "宝泉院の客殿に座って額縁庭園",
+     "x_en": "Hosen-in's framed garden from the hall"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "里の駅大原の食事処で昼食",
+     "x_en": "Lunch at Sato-no-Eki's restaurant"
+    }
+   ],
+   "src": [
+    "https://rurubu.jp/andmore/article/19647",
+    "https://koyo.walkerplus.com/detail/ar0726e13168/data.html",
+    "https://rurubu.jp/andmore/spot/80026167"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "gakubuchi",
+   "name_ja": "宝泉院の額縁庭園",
+   "name_en": "Hosen-in's framed garden",
+   "text_ja": "柱の間に樹齢約700年の五葉松。",
+   "text_en": "The 700-year-old pine framed between pillars.",
+   "best_ja": "11月の紅葉",
+   "best_en": "November colour",
+   "src": [
+    "https://koyo.walkerplus.com/detail/ar0726e13168/data.html"
+   ]
+  },
+  {
+   "id": "yuseien",
+   "name_ja": "三千院の有清園",
+   "name_en": "Sanzen-in's Yusei-en",
+   "text_ja": "苔の庭に建つ往生極楽院。",
+   "text_en": "Ojo Gokuraku-in standing in the moss garden.",
+   "best_ja": "6〜7月の苔",
+   "best_en": "Moss in June–July",
+   "src": [
+    "https://rurubu.jp/andmore/article/19647"
+   ]
+  },
+  {
+   "id": "shiso",
+   "name_ja": "赤紫蘇の畑",
+   "name_en": "Red shiso fields",
+   "text_ja": "寂光院へ向かう道沿いの畑。",
+   "text_en": "Fields along the road to Jakko-in.",
+   "best_ja": "夏の収穫前（6〜7月）",
+   "best_en": "Before the summer harvest (June–July)",
+   "src": [
+    "https://www.keihan.co.jp/hiei_pj/cuisine.php"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "sanzenin-sando",
+   "name_ja": "三千院の参道",
+   "name_en": "Sanzen-in approach",
+   "text_ja": "大原バス停から三千院へ上る坂道。漬物店や茶店が並び、志ば久もこの道沿い。",
+   "text_en": "The slope from the Ohara bus stop up to Sanzen-in, lined with pickle shops and teahouses including Shibakyu.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026240"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-hosenin",
+   "text_ja": "宝泉院の客殿で抹茶を飲みながら額縁庭園を見る（900円）。",
+   "text_en": "Matcha while viewing Hosen-in's framed garden (¥900).",
+   "src": [
+    "https://koyo.walkerplus.com/detail/ar0726e13168/data.html"
+   ]
+  },
+  {
+   "id": "mh-shibazuke",
+   "text_ja": "志ば久でしば漬けを買う（水曜休み）。",
+   "text_en": "Buy shibazuke at Shibakyu (closed Wed).",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026240"
+   ]
+  },
+  {
+   "id": "mh-jakkoin",
+   "text_ja": "西の谷へ15分歩いて寂光院。",
+   "text_en": "Walk 15 min west to Jakko-in.",
+   "src": [
+    "https://koyo.walkerplus.com/detail/ar0726e446148/data.html"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-slope",
+   "text_ja": "「三千院」へは坂と石段があり、境内も段差があります。",
+   "text_en": "The approach to Sanzen-in climbs with steps, and the grounds have level changes.",
+   "src": [
+    "https://www.walkerplus.com/article/1007314"
+   ]
+  },
+  {
+   "id": "acc-bus",
+   "text_ja": "鉄道はなく「京都バス」のみ。最終バスの時刻を先に確かめます。",
+   "text_en": "Kyoto Bus is the only public transport; check the last bus first.",
+   "src": [
+    "https://ja.kyoto.travel/feature/traffic/access.php?id=16"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

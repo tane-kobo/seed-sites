@@ -1,0 +1,635 @@
+{
+ "town_ja": [
+  "会津若松は会津藩の城下町で、戊辰戦争の鶴ヶ城籠城と白虎隊の町として知られます。盆地の雪国で、酒・漆器・郷土料理が残ります。",
+  "駅と城下は周遊バス「ハイカラさん」「あかべぇ」（1回250円、1日券700円）でつながります。",
+  "食はソースカツ丼、桧の器で蒸すわっぱ飯、会津の地酒。"
+ ],
+ "town_en": [
+  "Aizu-Wakamatsu was the Aizu domain's castle town, known for the Boshin War siege of Tsuruga Castle and the Byakkotai. A snowy basin town, it keeps its sake, lacquerware and home cooking.",
+  "The 'Haikarasan' and 'Akabe' loop buses (¥250 a ride, ¥700 a day) link the station and the old town.",
+  "Eat sauce katsudon, wappa-meshi steamed in cypress boxes, and Aizu sake."
+ ],
+ "sight_notes": {
+  "tsurugajo": {
+   "tip_ja": "ハイカラさんで「鶴ヶ城入口」か「鶴ヶ城三の丸口」。天守の展示を見て最上階から城下を見下ろします。",
+   "tip_en": "Haikarasan to Tsurugajo-iriguchi or Sannomaru-guchi; tour the museum and look out from the top floor.",
+   "miss_ja": "茶室麟閣との共通券は520円。桜の時期は夜間特別開館がある日も（2026年は4月11・12日）。",
+   "miss_en": "The joint ticket with the Rinkaku tea house is ¥520; in blossom season there are special night openings (11–12 April in 2026).",
+   "src": [
+    "https://www.tsurugajo.com/tsurugajo/",
+    "https://www.aizukanko.com/spot/134",
+    "https://www.gurutto-aizu.com/detail/355/news/news-250735.html"
+   ]
+  },
+  "iimoriyama": {
+   "tip_ja": "ハイカラさんで「飯盛山下」。参道の石段の横に有料のスロープコンベアがあります。",
+   "tip_en": "Haikarasan to Iimoriyama-shita; a paid moving walkway runs beside the steps.",
+   "miss_ja": "12〜3月のさざえ堂は9:00〜16:00。",
+   "miss_en": "Sazaedo keeps 9:00–16:00 December–March.",
+   "src": [
+    "https://co-trip.jp/spot/14127",
+    "https://www.gurutto-aizu.com/detail/393/news/news-118190.html",
+    "https://www.shimogo-live.jp/archives/907"
+   ]
+  },
+  "nanukamachi": {
+   "tip_ja": "ハイカラさんで「七日町中央」、末廣酒造まで徒歩約5分。見学は約30分で試飲つき、蔵の喫茶「杏」も。",
+   "tip_en": "Haikarasan to Nanukamachi-chuo, then 5 min to Suehiro; tours take about 30 min with tastings, and there's a café, An, in the storehouse.",
+   "miss_ja": "12〜2月の見学は11時・13時・15時だけ（掲載より）。第2水曜は休み。",
+   "miss_en": "December–February tours run only at 11:00, 13:00 and 15:00 (reported); closed the 2nd Wednesday.",
+   "src": [
+    "https://www.aizukanko.com/spot/14",
+    "https://rurubu.jp/andmore/spot/80005153",
+    "https://www.asasikibu.com/entry/suehiro-aizu"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "shirokujaku",
+   "band": "walk",
+   "name_ja": "白孔雀食堂",
+   "name_en": "Shirokujaku Shokudo",
+   "kind_label_ja": "ソースカツ丼",
+   "kind_label_en": "Sauce katsudon",
+   "lat": 37.4985,
+   "lon": 139.9268,
+   "min": 15,
+   "what_ja": "メニューは名物カツ丼一品。器からはみ出すソースカツ丼の店。",
+   "what_en": "One dish only: a sauce katsudon whose cutlets hang over the bowl.",
+   "do_ja": [
+    "名物カツ丼"
+   ],
+   "do_en": [
+    "The house katsudon"
+   ],
+   "route_ja": "ハイカラさん・あかべぇで市街地へ、または会津若松駅から歩いて約15分（宮町）",
+   "route_en": "Loop bus into town, or about 15 min on foot from Aizu-Wakamatsu Station (Miyamachi)",
+   "freq_ja": "周遊バスの時刻表で確かめます",
+   "freq_en": "Check the loop-bus timetable",
+   "last_ja": "11:00〜15:00ごろ（売り切れまで）、月・金曜休み（祝日は営業）",
+   "last_en": "About 11:00–15:00 until sold out; closed Mon and Fri (open on holidays)",
+   "cost_ja": "カツ丼 千数百円",
+   "cost_en": "Katsudon about ¥1,000–2,000",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://aizu-katudon.com/kameiten/shirokujaku/",
+    "https://travel.yahoo.co.jp/kanko/spot-00036595/"
+   ]
+  },
+  {
+   "id": "takino",
+   "band": "walk",
+   "name_ja": "田季野（わっぱ飯）",
+   "name_en": "Takino (wappa-meshi)",
+   "kind_label_ja": "わっぱ飯の元祖",
+   "kind_label_en": "Original wappa-meshi",
+   "lat": 37.4935,
+   "lon": 139.9305,
+   "min": 20,
+   "what_ja": "桧を曲げた器に会津米と具を入れて蒸すわっぱ飯の元祖の店。",
+   "what_en": "The originator of wappa-meshi — Aizu rice and toppings steamed in a bent-cypress box.",
+   "do_ja": [
+    "わっぱ飯",
+    "こづゆ"
+   ],
+   "do_en": [
+    "Wappa-meshi",
+    "Kozuyu soup"
+   ],
+   "route_ja": "ハイカラさんで市街地（栄町）、または会津若松駅から車で約5分",
+   "route_en": "Loop bus into town (Sakae-machi), or about 5 min by car from the station",
+   "freq_ja": "周遊バスの時刻表で確かめます",
+   "freq_en": "Check the loop-bus timetable",
+   "last_ja": "11:00〜20:00（L.O.19:00、日曜は19:00まで）、無休",
+   "last_en": "11:00–20:00 (last order 19:00; Sun to 19:00); open daily",
+   "cost_ja": "わっぱ飯 千数百円",
+   "cost_en": "About ¥1,000–2,000",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "http://www.takino.jp/contact/",
+    "https://rurubu.jp/andmore/spot/80005220",
+    "https://samurai-city.jp/ja/food/1470"
+   ]
+  },
+  {
+   "id": "ouchijuku",
+   "band": "90",
+   "name_ja": "大内宿",
+   "name_en": "Ouchi-juku",
+   "kind_label_ja": "茅葺きの宿場町",
+   "kind_label_en": "Thatched post town",
+   "lat": 37.333,
+   "lon": 139.861,
+   "min": 60,
+   "what_ja": "江戸の会津西街道の宿場。茅葺き屋根の家が街道の両側に並び、ねぎ1本で食べる高遠そば。",
+   "what_en": "A post town on the old Aizu-Nishi road, thatched houses lining both sides, famous for soba eaten with a leek as chopstick.",
+   "do_ja": [
+    "見晴台から茅葺きの町並み",
+    "ねぎそば"
+   ],
+   "do_en": [
+    "The view from the lookout",
+    "Leek soba"
+   ],
+   "route_ja": "会津若松駅からJRで西若松、会津鉄道で湯野上温泉駅（約40分）、猿游号で約20分",
+   "route_en": "JR to Nishi-Wakamatsu, Aizu Railway to Yunokami-Onsen (about 40 min), then the Saruyu-go bus (about 20 min)",
+   "freq_ja": "猿游号は1日6便ほど",
+   "freq_en": "About six Saruyu-go buses a day",
+   "last_ja": "帰りの猿游号の最終を先に確かめます",
+   "last_en": "Check the last bus back",
+   "cost_ja": "大内宿共通割引きっぷ 2,200円（西若松から往復、猿游号込み）",
+   "cost_en": "Ouchi-juku combo ticket ¥2,200 (return from Nishi-Wakamatsu incl. bus)",
+   "season_ja": "通年（2月の雪まつり）",
+   "season_en": "Year-round (snow festival in February)",
+   "yen": 2200,
+   "src": [
+    "https://travel.ava-intel.com/feature/domestic/fukushima/nocar-ouchi/",
+    "https://travel.ava-intel.com/feature/domestic/fukushima/ouchijuku-nocar/",
+    "https://matcha-jp.com/jp/22032"
+   ]
+  },
+  {
+   "id": "sazaedo-nb",
+   "band": "30",
+   "name_ja": "飯盛山とさざえ堂",
+   "name_en": "Iimoriyama & Sazaedo",
+   "kind_label_ja": "白虎隊と二重らせんの堂",
+   "kind_label_en": "Byakkotai & double-helix hall",
+   "lat": 37.5013,
+   "lon": 139.9455,
+   "min": 10,
+   "what_ja": "白虎隊士の墓と、二重らせんのさざえ堂。",
+   "what_en": "The Byakkotai graves and the double-helix Sazaedo.",
+   "do_ja": [
+    "さざえ堂を上り下り"
+   ],
+   "do_en": [
+    "Walk the Sazaedo ramps"
+   ],
+   "route_ja": "会津若松駅前からハイカラさんで「飯盛山下」",
+   "route_en": "Haikarasan loop bus from the station to Iimoriyama-shita",
+   "freq_ja": "周遊バスの時刻表で確かめます",
+   "freq_en": "Check the loop-bus timetable",
+   "last_ja": "12〜3月は16:00まで",
+   "last_en": "To 16:00 December–March",
+   "cost_ja": "さざえ堂 400円、バス250円",
+   "cost_en": "Sazaedo ¥400; bus ¥250",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 400,
+   "src": [
+    "https://co-trip.jp/spot/14127",
+    "https://www.gurutto-aizu.com/detail/393/news/news-118190.html",
+    "https://aizu-kyouiku.com/%E3%80%8C%E3%83%8F%E3%82%A4%E3%82%AB%E3%83%A9%E3%81%95%E3%82%93%E3%80%8D%E3%80%8C%E3%81%82%E3%81%8B%E3%81%B9%E3%81%87%E3%80%8D%E9%81%8B%E8%B3%83%E6%94%B9%E5%AE%9A%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/"
+   ]
+  },
+  {
+   "id": "suehiro",
+   "band": "30",
+   "name_ja": "末廣酒造 嘉永蔵",
+   "name_en": "Suehiro Brewery Kaei-gura",
+   "kind_label_ja": "酒蔵見学",
+   "kind_label_en": "Sake brewery tour",
+   "lat": 37.493,
+   "lon": 139.922,
+   "min": 15,
+   "what_ja": "嘉永3年創業の蔵の無料見学（約30分）と、限定酒の試飲、蔵の喫茶「杏」。",
+   "what_en": "Free 30-minute tours of a brewery founded in 1850, tastings of brewery-only sake, and the An café.",
+   "do_ja": [
+    "蔵見学",
+    "試飲"
+   ],
+   "do_en": [
+    "Brewery tour",
+    "Tastings"
+   ],
+   "route_ja": "ハイカラさんで「七日町中央」、徒歩約5分",
+   "route_en": "Haikarasan to Nanukamachi-chuo, then 5 min on foot",
+   "freq_ja": "見学は1時間おき（冬は減便）",
+   "freq_en": "Tours hourly (fewer in winter)",
+   "last_ja": "9:30〜16:30、第2水曜と年末年始休み",
+   "last_en": "9:30–16:30; closed 2nd Wednesday and New Year",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.aizukanko.com/spot/14",
+    "https://rurubu.jp/andmore/spot/80005153",
+    "https://www.asasikibu.com/entry/suehiro-aizu"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "sauce-katsu",
+   "name_ja": "会津ソースカツ丼",
+   "name_en": "Aizu sauce katsudon",
+   "what_ja": "ご飯にキャベツを敷き、ソースにくぐらせた厚いカツをのせる会津のカツ丼。",
+   "what_en": "Thick cutlets dipped in sauce over shredded cabbage and rice — Aizu's katsudon.",
+   "order_ja": "名物カツ丼",
+   "order_en": "Meibutsu katsudon",
+   "where_ja": "白孔雀食堂（宮町）",
+   "where_en": "Shirokujaku (Miyamachi)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://aizu-katudon.com/kameiten/shirokujaku/",
+    "https://travel.yahoo.co.jp/kanko/spot-00036595/"
+   ]
+  },
+  {
+   "id": "wappa",
+   "name_ja": "わっぱ飯",
+   "name_en": "Wappa-meshi",
+   "what_ja": "桧の曲げわっぱに会津米と山や川の具を入れて蒸した郷土料理。",
+   "what_en": "Aizu rice and mountain or river toppings steamed in a bent-cypress box.",
+   "order_ja": "わっぱ飯とこづゆ",
+   "order_en": "Wappa-meshi with kozuyu",
+   "where_ja": "田季野（栄町）",
+   "where_en": "Takino (Sakae-machi)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "http://www.takino.jp/contact/",
+    "https://samurai-city.jp/ja/food/1470"
+   ]
+  },
+  {
+   "id": "sake",
+   "name_ja": "会津の地酒",
+   "name_en": "Aizu sake",
+   "what_ja": "盆地の雪と水で造る酒。末廣酒造は嘉永蔵で無料見学と試飲。",
+   "what_en": "Sake from the basin's snowmelt; Suehiro offers free tours and tastings.",
+   "order_ja": "嘉永蔵限定酒の試飲",
+   "order_en": "Brewery-only tasting",
+   "where_ja": "末廣酒造 嘉永蔵",
+   "where_en": "Suehiro Kaei-gura",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.aizukanko.com/spot/14",
+    "https://www.asasikibu.com/entry/suehiro-aizu"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "shirokujaku-shop",
+   "cat": "food",
+   "name_ja": "白孔雀食堂",
+   "name_en": "Shirokujaku Shokudo",
+   "why_ja": "器からはみ出すソースカツ丼の名店。",
+   "why_en": "Famous for katsudon spilling out of the bowl.",
+   "order_ja": "名物カツ丼（メニューは一品）",
+   "order_en": "Meibutsu katsudon (the only dish)",
+   "hours_ja": "11:00〜15:00ごろ（売り切れまで）",
+   "hours_en": "About 11:00–15:00 until sold out",
+   "closed_ja": "月曜・金曜（祝日は営業）、不定休",
+   "station_ja": "会津若松駅から徒歩約15分（宮町10-37）",
+   "station_en": "About 15 min on foot from Aizu-Wakamatsu (Miyamachi 10-37)",
+   "src": [
+    "https://aizu-katudon.com/kameiten/shirokujaku/",
+    "https://travel.yahoo.co.jp/kanko/spot-00036595/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "takino-shop",
+   "cat": "food",
+   "name_ja": "田季野",
+   "name_en": "Takino",
+   "why_ja": "元祖輪箱飯（わっぱ飯）の割烹。",
+   "why_en": "The restaurant that originated wappa-meshi.",
+   "order_ja": "わっぱ飯",
+   "order_en": "Wappa-meshi",
+   "hours_ja": "11:00〜20:00（L.O.19:00、日曜は19:00まで）",
+   "hours_en": "11:00–20:00 (last order 19:00; Sun to 19:00)",
+   "closed_ja": "年中無休",
+   "station_ja": "栄町5-31（会津若松駅から車で約5分）",
+   "station_en": "Sakae-machi 5-31, about 5 min by car from the station",
+   "src": [
+    "http://www.takino.jp/contact/",
+    "https://rurubu.jp/andmore/spot/80005220"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "suehiro-shop",
+   "cat": "souvenir",
+   "name_ja": "末廣酒造 嘉永蔵",
+   "name_en": "Suehiro Kaei-gura",
+   "why_ja": "蔵の売店で嘉永蔵限定の酒と試飲。",
+   "why_en": "Brewery shop with Kaei-gura-only sake and tastings.",
+   "order_ja": "嘉永蔵限定酒",
+   "order_en": "Brewery-only sake",
+   "hours_ja": "9:30〜16:30",
+   "hours_en": "9:30–16:30",
+   "closed_ja": "第2水曜、年末年始",
+   "station_ja": "ハイカラさん「七日町中央」から徒歩約5分",
+   "station_en": "About 5 min from the Nanukamachi-chuo stop",
+   "src": [
+    "https://www.aizukanko.com/spot/14",
+    "https://rurubu.jp/andmore/spot/80005153"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  }
+ ],
+ "calendar": [
+  {
+   "id": "sakura",
+   "months": [
+    4
+   ],
+   "name_ja": "鶴ヶ城の桜",
+   "name_en": "Tsuruga Castle blossom",
+   "when_ja": "4月中旬（2026年は4月11・12日に夜間特別開館）",
+   "when_en": "Mid-April (special night opening 11–12 April 2026)",
+   "what_ja": "赤瓦の天守と桜、夜は天守の特別開館。",
+   "what_en": "The red-tiled keep amid blossom, with special night openings.",
+   "src": [
+    "https://www.gurutto-aizu.com/detail/355/news/news-250735.html"
+   ]
+  },
+  {
+   "id": "aizumatsuri",
+   "months": [
+    9
+   ],
+   "name_ja": "会津まつり",
+   "name_en": "Aizu Festival",
+   "when_ja": "9月下旬の3日間（2026年は9月19〜21日、藩公行列は20日）",
+   "when_en": "Three days in late September (19–21 Sept 2026; lords' procession on the 20th)",
+   "what_ja": "約600人の会津藩公行列が鶴ヶ城本丸で出陣式（9:30）をして市街を練り歩きます。観覧無料。",
+   "what_en": "About 600 people in the Aizu lords' procession set out from the castle (ceremony 9:30) through town; free to watch.",
+   "src": [
+    "https://www.aizukanko.com/event/95",
+    "https://odekake-fukushima.jp/events/%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E5%B8%82-%E4%BC%9A%E6%B4%A5%E3%81%BE%E3%81%A4%E3%82%8A-2026-09-19/"
+   ]
+  },
+  {
+   "id": "ouchi-snow",
+   "months": [
+    2
+   ],
+   "name_ja": "大内宿雪まつり",
+   "name_en": "Ouchi-juku Snow Festival",
+   "when_ja": "2月",
+   "when_en": "February",
+   "what_ja": "雪の茅葺きの町並みに雪灯籠がともります。",
+   "what_en": "Snow lanterns light the thatched street.",
+   "src": [
+    "https://matcha-jp.com/jp/22032"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "bus-fare",
+   "text_ja": "ハイカラさん・あかべぇは2025年10月から1回250円、1日券700円。1日券は車内で買えず、駅前の案内所などで。",
+   "text_en": "Haikarasan and Akabe have cost ¥250 a ride / ¥700 a day since October 2025; day passes aren't sold on board.",
+   "src": [
+    "https://aizu-kyouiku.com/%E3%80%8C%E3%83%8F%E3%82%A4%E3%82%AB%E3%83%A9%E3%81%95%E3%82%93%E3%80%8D%E3%80%8C%E3%81%82%E3%81%8B%E3%81%B9%E3%81%87%E3%80%8D%E9%81%8B%E8%B3%83%E6%94%B9%E5%AE%9A%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+    "https://www.aizubus.com/rosen/machinaka-shuyu"
+   ]
+  },
+  {
+   "id": "shiro-close",
+   "text_ja": "白孔雀食堂は月・金曜休みで、売り切れで早く閉まります。臨時休業も多い店です。",
+   "text_en": "Shirokujaku closes Mondays and Fridays, shuts when sold out, and often closes unexpectedly.",
+   "src": [
+    "https://aizu-katudon.com/kameiten/shirokujaku/",
+    "https://travel.yahoo.co.jp/kanko/spot-00036595/"
+   ]
+  },
+  {
+   "id": "ouchi-ticket",
+   "text_ja": "大内宿へは西若松駅からの共通割引きっぷ（2,200円）が割安。会津若松〜西若松のJR運賃は別。",
+   "text_en": "The ¥2,200 combo ticket from Nishi-Wakamatsu is cheapest for Ouchi-juku; JR from Aizu-Wakamatsu is extra.",
+   "src": [
+    "https://travel.ava-intel.com/feature/domestic/fukushima/nocar-ouchi/"
+   ]
+  },
+  {
+   "id": "sue-winter",
+   "text_ja": "末廣酒造の冬（12〜2月）の見学は1日3回だけ（掲載より）。",
+   "text_en": "Suehiro runs only three tours a day in winter (December–February, reported).",
+   "src": [
+    "https://www.asasikibu.com/entry/suehiro-aizu"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "城と白虎隊と酒蔵の1日",
+   "title_en": "Castle, Byakkotai and brewery",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "会津若松駅前で周遊バスの1日券（700円）、ハイカラさんで飯盛山下",
+     "x_en": "Buy a ¥700 day pass and take Haikarasan to Iimoriyama-shita"
+    },
+    {
+     "t": "9:20",
+     "x_ja": "白虎隊の墓とさざえ堂（400円）",
+     "x_en": "Byakkotai graves and Sazaedo (¥400)"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "宮町の白孔雀食堂でソースカツ丼（月・金曜休み）",
+     "x_en": "Sauce katsudon at Shirokujaku (closed Mon and Fri)"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "鶴ヶ城の天守と茶室麟閣（共通520円）",
+     "x_en": "Tsuruga Castle and the Rinkaku tea house (¥520)"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "七日町通りを歩き、末廣酒造 嘉永蔵の見学（無料）",
+     "x_en": "Walk Nanukamachi-dori and tour Suehiro (free)"
+    },
+    {
+     "t": "18:00",
+     "x_ja": "田季野でわっぱ飯（19時L.O.）",
+     "x_en": "Wappa-meshi at Takino (last order 19:00)"
+    }
+   ],
+   "src": [
+    "https://aizu-kyouiku.com/%E3%80%8C%E3%83%8F%E3%82%A4%E3%82%AB%E3%83%A9%E3%81%95%E3%82%93%E3%80%8D%E3%80%8C%E3%81%82%E3%81%8B%E3%81%B9%E3%81%87%E3%80%8D%E9%81%8B%E8%B3%83%E6%94%B9%E5%AE%9A%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+    "https://co-trip.jp/spot/14127",
+    "https://aizu-katudon.com/kameiten/shirokujaku/",
+    "https://www.tsurugajo.com/tsurugajo/",
+    "https://www.aizukanko.com/spot/14",
+    "http://www.takino.jp/contact/"
+   ]
+  },
+  {
+   "id": "ouchi",
+   "kind": "half",
+   "title_ja": "大内宿の半日",
+   "title_en": "Ouchi-juku half day",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "JRで西若松、会津鉄道で湯野上温泉駅（共通割引きっぷ2,200円）",
+     "x_en": "JR to Nishi-Wakamatsu and the Aizu Railway to Yunokami-Onsen (¥2,200 combo ticket)"
+    },
+    {
+     "t": "10:10",
+     "x_ja": "猿游号で大内宿（約20分）",
+     "x_en": "Saruyu-go bus to Ouchi-juku (about 20 min)"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "茅葺きの町並みと見晴台、ねぎそば",
+     "x_en": "Thatched street, lookout and leek soba"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "猿游号と会津鉄道で会津若松へ",
+     "x_en": "Bus and train back to Aizu-Wakamatsu"
+    }
+   ],
+   "src": [
+    "https://travel.ava-intel.com/feature/domestic/fukushima/nocar-ouchi/",
+    "https://travel.ava-intel.com/feature/domestic/fukushima/ouchijuku-nocar/",
+    "https://matcha-jp.com/jp/22032"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨や雪の日",
+   "title_en": "Rain or snow",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "鶴ヶ城の天守の博物館（屋内）",
+     "x_en": "The castle keep's museum (indoors)"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "田季野でわっぱ飯",
+     "x_en": "Wappa-meshi at Takino"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "末廣酒造の蔵見学と喫茶「杏」",
+     "x_en": "Suehiro brewery tour and the An café"
+    }
+   ],
+   "src": [
+    "https://www.tsurugajo.com/tsurugajo/",
+    "http://www.takino.jp/contact/",
+    "https://www.asasikibu.com/entry/suehiro-aizu"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-tenshu",
+   "name_ja": "鶴ヶ城の天守の最上階",
+   "name_en": "Top of Tsuruga Castle keep",
+   "text_ja": "会津の盆地と磐梯山、飯盛山。",
+   "text_en": "The Aizu basin, Mt Bandai and Iimoriyama.",
+   "best_ja": "晴れた日",
+   "best_en": "Clear days",
+   "src": [
+    "https://www.aizukanko.com/spot/134"
+   ]
+  },
+  {
+   "id": "v-sakura",
+   "name_ja": "赤瓦の天守と桜",
+   "name_en": "Red-tiled keep and blossom",
+   "text_ja": "堀と桜越しの赤瓦の天守。",
+   "text_en": "The keep over moat and blossom.",
+   "best_ja": "4月中旬の夜間開館",
+   "best_en": "Mid-April night opening",
+   "src": [
+    "https://www.gurutto-aizu.com/detail/355/news/news-250735.html"
+   ]
+  },
+  {
+   "id": "v-ouchi",
+   "name_ja": "大内宿の見晴台",
+   "name_en": "Ouchi-juku lookout",
+   "text_ja": "街道の両側に並ぶ茅葺き屋根。",
+   "text_en": "Thatched roofs lining the old road.",
+   "best_ja": "2月の雪の日",
+   "best_en": "Snowy days in February",
+   "src": [
+    "https://matcha-jp.com/jp/22032"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "st-nanuka",
+   "name_ja": "七日町通り",
+   "name_en": "Nanukamachi-dori",
+   "text_ja": "大正・昭和の蔵と洋館の店が並ぶ通り。末廣酒造の近く。",
+   "text_en": "A street of Taisho- and Showa-era storehouses and Western-style shops near Suehiro.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80005153"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-sue",
+   "text_ja": "末廣酒造で約30分の蔵見学（無料）。",
+   "text_en": "A free 30-minute tour at Suehiro.",
+   "src": [
+    "https://www.aizukanko.com/spot/14"
+   ]
+  },
+  {
+   "id": "mh-tsuru",
+   "text_ja": "ハイカラさんで鶴ヶ城（天守410円）。",
+   "text_en": "Haikarasan to the castle (keep ¥410).",
+   "src": [
+    "https://www.tsurugajo.com/tsurugajo/",
+    "https://aizu-kyouiku.com/%E3%80%8C%E3%83%8F%E3%82%A4%E3%82%AB%E3%83%A9%E3%81%95%E3%82%93%E3%80%8D%E3%80%8C%E3%81%82%E3%81%8B%E3%81%B9%E3%81%87%E3%80%8D%E9%81%8B%E8%B3%83%E6%94%B9%E5%AE%9A%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/"
+   ]
+  },
+  {
+   "id": "mh-takino",
+   "text_ja": "列車の前に田季野でわっぱ飯（無休）。",
+   "text_en": "Wappa-meshi at Takino before your train (open daily).",
+   "src": [
+    "http://www.takino.jp/contact/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-iimori",
+   "text_ja": "飯盛山の参道は急な石段。横の有料スロープコンベアで上がれます。",
+   "text_en": "Iimoriyama's approach is steep stone steps; a paid moving walkway runs alongside.",
+   "src": [
+    "https://www.shimogo-live.jp/archives/907"
+   ]
+  },
+  {
+   "id": "acc-bus",
+   "text_ja": "周遊バスは「ハイカラさん」が右回り、「あかべぇ」が左回り。1日券700円で両方に乗れます。",
+   "text_en": "Haikarasan runs clockwise, Akabe anticlockwise; one ¥700 day pass covers both.",
+   "src": [
+    "https://www.aizukanko.com/traffic/129",
+    "https://aizu-kyouiku.com/%E3%80%8C%E3%83%8F%E3%82%A4%E3%82%AB%E3%83%A9%E3%81%95%E3%82%93%E3%80%8D%E3%80%8C%E3%81%82%E3%81%8B%E3%81%B9%E3%81%87%E3%80%8D%E9%81%8B%E8%B3%83%E6%94%B9%E5%AE%9A%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

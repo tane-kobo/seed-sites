@@ -1,0 +1,742 @@
+{
+ "town_ja": [
+  "梅田の南、御堂筋の西の東西に細長い数ブロック。江戸時代の堂島新地と曽根崎新地の2つの花街が、明治の終わりの曽根崎川の埋め立てでひとつになった街です。",
+  "料亭・鮨・割烹・バー・クラブが約3,000軒といわれ、日曜・祝日は多くの店が休み。南の堂島には1730年に幕府が公認した米市場の跡があり、昼はビジネス街です。",
+  "夜に気軽に入るなら、1918年に神戸で生まれたバーの流れをくむ堂島サンボア・北新地サンボアのハイボール。1931年創業の網焼ビフテキの小松屋、土産は2003年に堂島で生まれた「堂島ロール」。"
+ ],
+ "town_en": [
+  "A few narrow east–west blocks south of Umeda and west of Midosuji, formed when two Edo-period pleasure quarters, Dojima Shinchi and Sonezaki Shinchi, merged after the Sonezaki river was filled in at the end of the Meiji era.",
+  "An estimated 3,000 restaurants, kappo counters, bars and clubs; many shut on Sundays and holidays. South in Dojima is the site of the rice exchange licensed in 1730, and by day it's an office district.",
+  "For a casual night, the iceless highball at the Samboa bars, descended from a Kobe bar founded in 1918; grilled steak at Komatsuya (1931); and for a gift, the Dojima Roll cake, born here in 2003."
+ ],
+ "sight_notes": {
+  "hondori": {
+   "tip_ja": "昼の割烹・鮨のランチは夜より大幅に安く、北新地の店に入る一番の方法です。",
+   "tip_en": "Lunch at a kappo or sushi counter costs a fraction of dinner — the easiest way into Kitashinchi.",
+   "miss_ja": "北新地は大阪市の「客引き行為等適正化重点地区」（2018年11月から）。客引きについて行かず、店は自分で選びます。",
+   "miss_en": "Kitashinchi has been a priority anti-touting zone since November 2018; ignore touts and choose places yourself.",
+   "src": [
+    "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000455/455906/kitashinti_HP.pdf",
+    "https://osaka-info.jp/spot/kitashinchi/"
+   ]
+  },
+  "samboa": {
+   "tip_ja": "ハイボールは冷やしたウイスキーとウィルキンソンの炭酸で、氷なし・レモンピール。北新地サンボアも同じ流れの店です。",
+   "tip_en": "The highball is chilled whisky with Wilkinson soda, no ice, lemon peel; Kitashinchi Samboa is another bar in the same line.",
+   "miss_ja": "のれん分けには10年の修業と既存の店主の了承が必要で、チェーン店ではありません。",
+   "miss_en": "A new Samboa needs ten years' apprenticeship and the existing owners' blessing — it is not a chain.",
+   "src": [
+    "https://www.kobe-np.co.jp/news/keizai/202106/sp/0014447160.shtml",
+    "https://r.gnavi.co.jp/adm9n8b00000/"
+   ]
+  },
+  "komeichiba": {
+   "tip_ja": "JR北新地駅から南へ徒歩約10分、堂島川沿いの堂島浜1-3。取引の仕組みは日本取引所グループ（JPX）の解説ページで読めます。",
+   "tip_en": "About 10 min south of JR Kitashinchi by the Dojima river (Dojimahama 1-3); JPX's web page explains how the trading worked.",
+   "src": [
+    "https://www.jpx.co.jp/dojima/ja/index.html",
+    "https://www.ekitan.com/local-info/leisure/spot/spid-a87a67999500e3aa9ab8652728640272"
+   ]
+  },
+  "ohatsu": {
+   "tip_ja": "Osaka Metro谷町線の東梅田駅から徒歩3分。第1金曜の蚤の市は30〜40店。",
+   "tip_en": "3 min from Higashi-Umeda (Tanimachi Line); the first-Friday flea market has 30–40 stalls.",
+   "src": [
+    "https://tabi-mag.jp/os0073/",
+    "https://osaka-info.jp/spot/tsuyutenjinja/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "nakanoshima",
+   "band": "walk",
+   "name_ja": "中之島（大阪市中央公会堂）",
+   "name_en": "Nakanoshima (Osaka City Central Public Hall)",
+   "short_ja": "川の中洲の赤れんがの公会堂",
+   "short_en": "Red-brick hall on a river island",
+   "kind_label_ja": "近代建築・公園",
+   "kind_label_en": "Modern heritage & park",
+   "lat": 34.6925,
+   "lon": 135.5045,
+   "min": 15,
+   "what_ja": "堂島川の南の中洲。株の仲買人・岩本栄之助の寄付で1918年に完成した赤れんがの中央公会堂は国の重要文化財で、地下1階は無料で見学できます。",
+   "what_en": "The island across the Dojima river. The red-brick Central Public Hall (1918, donated by a stockbroker) is an Important Cultural Property; its basement is free to visit.",
+   "do_ja": [
+    "公会堂の地下の展示室",
+    "中之島公園のバラ園"
+   ],
+   "do_en": [
+    "The hall's basement exhibition room",
+    "Nakanoshima Park rose garden"
+   ],
+   "route_ja": "北新地から南へ歩き、堂島川を渡って東へ約15分。京阪中之島線のなにわ橋駅からは徒歩1分",
+   "route_en": "Walk south across the Dojima river and east, about 15 min; 1 min from Naniwabashi Station on the Keihan Nakanoshima Line",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "公会堂は9:30〜21:30。第4火曜と12月28日〜1月4日は休み",
+   "last_en": "Hall 9:30–21:30; closed the fourth Tuesday and 28 Dec–4 Jan",
+   "cost_ja": "見学無料",
+   "cost_en": "Free",
+   "yen": 0,
+   "season_ja": "バラは5月と10月",
+   "season_en": "Roses in May and October",
+   "src": [
+    "https://osaka-info.jp/spot/osaka-central-public-hall/",
+    "https://www.mlit.go.jp/tagengo-db/R4-00631.html"
+   ],
+   "area": "nakanoshima"
+  },
+  {
+   "id": "fukushima",
+   "band": "walk",
+   "name_ja": "福島（高架下と路地の飲み屋）",
+   "name_en": "Fukushima (bars under the tracks)",
+   "short_ja": "梅田の西隣の飲み屋街",
+   "short_en": "Bar quarter just west of Umeda",
+   "kind_label_ja": "飲み屋街",
+   "kind_label_en": "Bar district",
+   "lat": 34.6968,
+   "lon": 135.4858,
+   "min": 15,
+   "what_ja": "JR大阪環状線の福島駅の高架下と周りの路地に、小さな居酒屋・立ち飲み・焼鳥の店が集まる街。北新地より気軽で値段も手頃です。",
+   "what_en": "Small izakaya, standing bars and yakitori places crowd the arches and lanes around JR Fukushima — far more casual and cheaper than Kitashinchi.",
+   "do_ja": [
+    "高架下の立ち飲みで1杯",
+    "路地の焼鳥の店"
+   ],
+   "do_en": [
+    "A drink at a standing bar under the tracks",
+    "Yakitori in the lanes"
+   ],
+   "route_ja": "北新地から西へ歩いて約15分。またはJR東西線で1駅の新福島、JR大阪環状線の福島駅",
+   "route_en": "About 15 min west on foot, or one stop on the JR Tozai Line to Shin-Fukushima; JR Loop Line Fukushima is beside it",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "日曜休みの店もあります",
+   "last_en": "Some places close Sundays",
+   "cost_ja": "1杯500円前後から",
+   "cost_en": "Drinks from about ¥500",
+   "yen": 500,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://osaka-info.jp/spot/kitashinchi/",
+    "https://www.westjr.co.jp/company/info/issue/bsignal/08_vol_120/station.html"
+   ],
+   "area": "fukushima-osaka"
+  },
+  {
+   "id": "tenmangu",
+   "band": "30",
+   "name_ja": "大阪天満宮と天神橋筋商店街",
+   "name_en": "Osaka Tenmangu & Tenjinbashi-suji",
+   "short_ja": "天神祭の神社と長い商店街",
+   "short_en": "Tenjin Festival shrine and long arcade",
+   "kind_label_ja": "神社・商店街",
+   "kind_label_en": "Shrine & arcade",
+   "lat": 34.6957,
+   "lon": 135.5125,
+   "min": 6,
+   "what_ja": "7月の天神祭の大阪天満宮と、横の落語の定席「天満天神繁昌亭」。北へ天神橋筋の商店街が続きます。",
+   "what_en": "Osaka Tenmangu, home of July's Tenjin Festival, with the Hanjotei rakugo theatre and the long arcade to the north.",
+   "do_ja": [
+    "天満宮にお参りしてから天神橋筋を北へ",
+    "繁昌亭の昼席（13:30〜16:10ごろ）"
+   ],
+   "do_en": [
+    "Visit the shrine, then walk the arcade north",
+    "Hanjotei's afternoon show (13:30–about 16:10)"
+   ],
+   "route_ja": "JR東西線で北新地から大阪天満宮（1駅）、徒歩約3分",
+   "route_en": "JR Tozai Line one stop to Osakatenmangu, then 3 min on foot",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "繁昌亭は全席指定",
+   "last_en": "Hanjotei seats are reserved",
+   "cost_ja": "昼席 2,500〜2,800円",
+   "cost_en": "Afternoon show ¥2,500–2,800",
+   "yen": 2800,
+   "season_ja": "天神祭は7月24・25日",
+   "season_en": "Tenjin Festival 24–25 July",
+   "src": [
+    "https://osaka-info.jp/special/dc/event/detail370/",
+    "https://osaka-info.jp/event/osakatenmangu-tenjinsai/"
+   ],
+   "area": "tenma"
+  },
+  {
+   "id": "osakajo",
+   "band": "30",
+   "name_ja": "大阪城",
+   "name_en": "Osaka Castle",
+   "short_ja": "石垣と堀の大きな城跡",
+   "short_en": "Vast walls and moats",
+   "kind_label_ja": "城",
+   "kind_label_en": "Castle",
+   "lat": 34.6873,
+   "lon": 135.5262,
+   "min": 10,
+   "what_ja": "豊臣秀吉が築き、徳川が築き直した城の跡。今の天守は1931年に市民の寄付で復興した3代目で、中は博物館です。",
+   "what_en": "Hideyoshi's castle rebuilt by the Tokugawa; the 1931 keep is a museum.",
+   "do_ja": [
+    "北側の極楽橋から天守へ",
+    "天守閣と豊臣石垣館"
+   ],
+   "do_en": [
+    "Approach from Gokuraku-bashi on the north",
+    "The keep and stone-wall museum"
+   ],
+   "route_ja": "JR東西線で北新地から大阪城北詰（3駅）、南へ歩いて天守まで約15分",
+   "route_en": "JR Tozai Line three stops to Osakajo-kitazume, then about 15 min south to the keep",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "天守閣は9:00〜18:00ごろ、12月28日〜1月1日は休み",
+   "last_en": "Keep about 9:00–18:00; closed 28 Dec–1 Jan",
+   "cost_ja": "大人1,200円、中学生以下無料",
+   "cost_en": "¥1,200; free for 15 and under",
+   "yen": 1200,
+   "season_ja": "桜は3月下旬〜4月上旬",
+   "season_en": "Cherry blossom late March–early April",
+   "src": [
+    "https://www.city.osaka.lg.jp/hodoshiryo/keizaisenryaku/0000687376.html",
+    "https://www.museum.or.jp/museum/5368"
+   ],
+   "area": "kyobashi"
+  },
+  {
+   "id": "ohatsu-tenjin-dori",
+   "band": "walk",
+   "name_ja": "お初天神通り商店街",
+   "name_en": "Ohatsu Tenjin-dori arcade",
+   "short_ja": "梅田の居酒屋の商店街",
+   "short_en": "Umeda's izakaya arcade",
+   "kind_label_ja": "商店街・居酒屋",
+   "kind_label_en": "Arcade & izakaya",
+   "lat": 34.7008,
+   "lon": 135.5008,
+   "min": 8,
+   "what_ja": "お初天神の北に延びる屋根付きの商店街。居酒屋・串カツ・寿司の店が並び、北新地より手頃に飲めます。",
+   "what_en": "The covered arcade running north from Ohatsu Tenjin, lined with izakaya, kushikatsu and sushi — cheaper than Kitashinchi.",
+   "do_ja": [
+    "串カツの立ち飲み",
+    "お初天神にお参り"
+   ],
+   "do_en": [
+    "Kushikatsu at a standing bar",
+    "Visit Ohatsu Tenjin"
+   ],
+   "route_ja": "Osaka Metro谷町線の東梅田駅から徒歩約3分。北新地から御堂筋を渡って北東へ約8分",
+   "route_en": "About 3 min from Higashi-Umeda (Tanimachi Line); about 8 min north-east of Kitashinchi across Midosuji",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "夜遅くまで開く店が多い",
+   "last_en": "Many places open late",
+   "cost_ja": "1杯500円前後から",
+   "cost_en": "Drinks from about ¥500",
+   "yen": 500,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tabi-mag.jp/os0073/",
+    "https://osaka-info.jp/spot/tsuyutenjinja/"
+   ],
+   "area": "umeda"
+  },
+  {
+   "id": "amagasaki",
+   "band": "30",
+   "name_ja": "尼崎（JR東西線で直通）",
+   "name_en": "Amagasaki (direct on the JR Tozai Line)",
+   "short_ja": "乗り換えなしの兵庫の町",
+   "short_en": "Hyogo city, no change",
+   "kind_label_ja": "城・商店街",
+   "kind_label_en": "Castle town",
+   "lat": 34.7267,
+   "lon": 135.418,
+   "min": 12,
+   "what_ja": "JR東西線で乗り換えなし約12分の兵庫県の町。2019年に再建された尼崎城の天守があります。",
+   "what_en": "A Hyogo city about 12 min away on the JR Tozai Line without changing, with a castle keep rebuilt in 2019.",
+   "do_ja": [
+    "尼崎城の天守"
+   ],
+   "do_en": [
+    "Amagasaki Castle keep"
+   ],
+   "route_ja": "JR東西線の普通で北新地から尼崎（約12分、乗り換えなし）",
+   "route_en": "JR Tozai Line local from Kitashinchi to Amagasaki (about 12 min, no change)",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "尼崎城へは阪神の尼崎駅のほうが近い",
+   "last_en": "Amagasaki Castle is nearer Hanshin Amagasaki Station",
+   "cost_ja": "片道200円前後",
+   "cost_en": "About ¥200",
+   "yen": 200,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-5201/st-5429"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "highball",
+   "name_ja": "サンボアのハイボール",
+   "name_en": "The Samboa highball",
+   "what_ja": "冷やしたウイスキーをウィルキンソンの炭酸で割り、氷を入れずレモンピールを絞る、1918年に神戸で始まったバーの系譜の飲み方。",
+   "what_en": "Chilled whisky topped with Wilkinson soda, no ice, a twist of lemon peel — the house style of the Samboa bars that trace back to Kobe in 1918.",
+   "order_ja": "「ハイボール」（ダブルが基本）",
+   "order_en": "'Highball' — a double is standard",
+   "where_ja": "堂島サンボア、北新地サンボア",
+   "where_en": "Dojima Samboa, Kitashinchi Samboa",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.kobe-np.co.jp/news/keizai/202106/sp/0014447160.shtml",
+    "https://r.gnavi.co.jp/adm9n8b00000/"
+   ]
+  },
+  {
+   "id": "bifuteki",
+   "name_ja": "網焼ビフテキ",
+   "name_en": "Grilled beefsteak",
+   "what_ja": "塩・こしょうだけで網で焼く牛肉。北新地の小松屋が1931年から出しています。",
+   "what_en": "Beef grilled over a mesh with just salt and pepper — served at Komatsuya since 1931.",
+   "order_ja": "網焼ビフテキ、昼はビフカツカレー",
+   "order_en": "Grilled steak; at lunch, beef-cutlet curry",
+   "where_ja": "曽根崎新地1丁目の小松屋",
+   "where_en": "Komatsuya, Sonezaki-shinchi 1-chome",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://restaurant.ikyu.com/104806/",
+    "https://savorjapan.com/0010001196"
+   ]
+  },
+  {
+   "id": "dojimaroll",
+   "name_ja": "堂島ロール（土産）",
+   "name_en": "Dojima Roll (gift)",
+   "what_ja": "2003年に堂島で生まれた、生クリームをたっぷり巻いたロールケーキ。口コミで広まり、大阪土産の代表になりました。",
+   "what_en": "A cream-filled roll cake created in Dojima in 2003 that spread by word of mouth to become a classic Osaka gift.",
+   "order_ja": "堂島ロール（要冷蔵）",
+   "order_en": "Dojima Roll (keep chilled)",
+   "where_ja": "堂島のモンシェール",
+   "where_en": "Mon cher, Dojima",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/15128/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "dojima-samboa",
+   "type": "shop",
+   "cat": "izakaya",
+   "name_ja": "堂島サンボア",
+   "name_en": "Dojima Samboa Bar",
+   "why_ja": "1918年神戸創業の「サンボア」の流れをくむバー。建物は1955年の木造2階建てで、大阪市の「生きた建築」の資料に載っています。",
+   "why_en": "A bar in the line of Samboa (Kobe, 1918), in a 1955 wooden building featured in Osaka's 'living architecture' series.",
+   "order_ja": "ハイボール",
+   "order_en": "Highball",
+   "station_ja": "JR北新地駅から徒歩約5分（堂島1-5-40）",
+   "station_en": "About 5 min from JR Kitashinchi (Dojima 1-5-40)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.city.osaka.lg.jp/toshiseibi/cmsfiles/contents/0000266/266754/Dojima_SAMBOA_BAR.pdf",
+    "https://www.kobe-np.co.jp/news/keizai/202106/sp/0014447160.shtml"
+   ]
+  },
+  {
+   "id": "shinchi-samboa",
+   "type": "shop",
+   "cat": "izakaya",
+   "name_ja": "北新地サンボア",
+   "name_en": "Kitashinchi Samboa",
+   "why_ja": "大正7年（1918年）創業の「サンボア」の流れを引き継ぐと案内しているバー。ダブルのウイスキーを氷なしで出します。",
+   "why_en": "Describes itself as carrying on the Samboa line founded in 1918; whisky served as a double without ice.",
+   "order_ja": "ハイボール",
+   "order_en": "Highball",
+   "station_ja": "JR北新地駅の近く",
+   "station_en": "Near JR Kitashinchi",
+   "checked": "2026-12-30",
+   "src": [
+    "https://r.gnavi.co.jp/adm9n8b00000/"
+   ]
+  },
+  {
+   "id": "komatsuya",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "網焼ビフテキ 小松屋",
+   "name_en": "Komatsuya (grilled beefsteak)",
+   "why_ja": "1931年創業。塩・こしょうだけの網焼きのビフテキを出す老舗の洋食店です。",
+   "why_en": "Founded 1931; a long-running Western-style restaurant grilling steak with only salt and pepper.",
+   "order_ja": "網焼ビフテキ、ビフカツカレー",
+   "order_en": "Grilled steak; beef-cutlet curry",
+   "hours_ja": "昼11:00〜15:00、夜〜23:00（掲載で違います）",
+   "hours_en": "Lunch 11:00–15:00, dinner to 23:00 (listings vary)",
+   "closed_ja": "日曜（祝日も休む掲載あり）",
+   "closed_en": "Sundays (some listings add holidays)",
+   "station_ja": "JR北新地駅のすぐ近く（曽根崎新地1-11-20）",
+   "station_en": "Steps from JR Kitashinchi (Sonezaki-shinchi 1-11-20)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://restaurant.ikyu.com/104806/",
+    "https://epark.jp/shopinfo/hit625584/"
+   ]
+  },
+  {
+   "id": "manu",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "万ん卯 本店",
+   "name_en": "Man-u (main shop)",
+   "why_ja": "ミシュランガイドに「日本料理の技を施した創作おでん」と載るおでんの店。",
+   "why_en": "Listed in the Michelin Guide for 'creative oden with Japanese culinary technique'.",
+   "order_ja": "おでんのおまかせ",
+   "order_en": "Chef's selection of oden",
+   "hours_ja": "夜17:00〜22:00、平日の昼11:30〜13:30",
+   "hours_en": "Dinner 17:00–22:00; weekday lunch 11:30–13:30",
+   "closed_ja": "日曜・祝日",
+   "closed_en": "Sundays and holidays",
+   "station_ja": "JR北新地駅から徒歩約5分（堂島1-2-33 坂ビル5階）",
+   "station_en": "About 5 min from JR Kitashinchi (5F, Saka Bldg, Dojima 1-2-33)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://guide.michelin.com/jp/ja/osaka-region/osaka/restaurant/man-u",
+    "https://gurunavi.com/en/k033904/rst"
+   ]
+  },
+  {
+   "id": "moncher",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "モンシェール 堂島本店",
+   "name_en": "Mon cher (Dojima main shop)",
+   "why_ja": "2003年に堂島で生まれた「堂島ロール」の店。",
+   "why_en": "Home of the Dojima Roll, created here in 2003.",
+   "order_ja": "堂島ロール",
+   "order_en": "Dojima Roll",
+   "station_ja": "JR北新地駅から徒歩5〜6分",
+   "station_en": "About 5–6 min from JR Kitashinchi",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/15128/",
+    "https://retty.me/restaurant/100000009621/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "setsubun",
+   "months": [
+    2
+   ],
+   "name_ja": "堂島薬師堂 節分お水汲み祭り",
+   "name_en": "Dojima Yakushido Setsubun water festival",
+   "when_ja": "毎年2月3日（2026年は14:30〜20:00）",
+   "when_en": "3 February each year (14:30–20:00 in 2026)",
+   "what_ja": "奈良・薬師寺のお香水を竹筒の護符に汲む行事。夜は龍の巡行、北新地の伝統の仮装「お化け」、芸妓の舞の奉納、7体の鬼が北新地を回る「鬼追い」。",
+   "what_en": "Holy water from Nara's Yakushiji is poured into bamboo charms; at night a dragon parade, Kitashinchi's traditional 'obake' costumes, geiko dances and seven demons roaming the quarter.",
+   "src": [
+    "https://report.iko-yo.net/articles/30111",
+    "https://www.city.osaka.lg.jp/kita/cmsfiles/contents/0000651/651451/0212Event(Feb).pdf"
+   ]
+  },
+  {
+   "id": "flea",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "name_ja": "お初天神蚤の市",
+   "name_en": "Ohatsu Tenjin flea market",
+   "when_ja": "毎月第1金曜",
+   "when_en": "First Friday of every month",
+   "what_ja": "境内に30〜40店の骨董・古道具。",
+   "what_en": "30–40 antique and second-hand stalls in the shrine grounds.",
+   "src": [
+    "https://tabi-mag.jp/os0073/"
+   ]
+  },
+  {
+   "id": "tenjin",
+   "months": [
+    7
+   ],
+   "name_ja": "天神祭",
+   "name_en": "Tenjin Matsuri",
+   "when_ja": "毎年7月24・25日",
+   "when_en": "24–25 July",
+   "what_ja": "大阪天満宮の祭り。25日夕方に大川で船渡御と奉納花火。JR東西線で1駅。",
+   "what_en": "Osaka Tenmangu's festival with the river procession and fireworks on the 25th; one stop on the JR Tozai Line.",
+   "src": [
+    "https://osaka-info.jp/event/osakatenmangu-tenjinsai/"
+   ]
+  },
+  {
+   "id": "illumi",
+   "months": [
+    11,
+    12
+   ],
+   "name_ja": "御堂筋イルミネーション",
+   "name_en": "Midosuji Illumination",
+   "when_ja": "2026年は11月3日〜12月31日、17:00ごろ〜25:00",
+   "when_en": "3 Nov–31 Dec 2026, about 17:00–1:00",
+   "what_ja": "北新地の東の御堂筋（阪神前交差点から南）の並木に明かり。",
+   "what_en": "Lights on Midosuji's trees from the Hanshin-mae crossing, just east of Kitashinchi.",
+   "src": [
+    "https://www.city.osaka.lg.jp/hodoshiryo/keizaisenryaku/0000678946.html"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "touts",
+   "text_ja": "北新地は2018年11月から大阪市の客引きの重点地区。路上で声をかける客引きについて行くと、料金のトラブルのもとです。",
+   "text_en": "Kitashinchi has been an anti-touting priority zone since November 2018; following a street tout invites billing trouble.",
+   "src": [
+    "https://www.city.osaka.lg.jp/shimin/cmsfiles/contents/0000455/455906/kitashinti_HP.pdf"
+   ]
+  },
+  {
+   "id": "sunday",
+   "text_ja": "日曜・祝日は小松屋・万ん卯など多くの店が休みです。北新地で食べるなら平日に。",
+   "text_en": "Komatsuya, Man-u and many others close on Sundays and holidays — eat here on a weekday.",
+   "src": [
+    "https://restaurant.ikyu.com/104806/",
+    "https://gurunavi.com/en/k033904/rst"
+   ]
+  },
+  {
+   "id": "clubs",
+   "text_ja": "ビルの上の階の「クラブ」はホステスのいる店で、紹介のない一見の客を断るところや、席料の高い店があります。料金が分からない店には入りません。",
+   "text_en": "Upper-floor 'clubs' are hostess bars; many refuse walk-ins without an introduction or charge steep seat fees — don't enter anywhere without a clear price.",
+   "src": [
+    "https://osaka-info.jp/spot/kitashinchi/",
+    "https://www.inshokuten.com/bukken/media/237"
+   ]
+  },
+  {
+   "id": "station",
+   "text_ja": "JR北新地駅（東西線）とJR大阪駅は別の駅で、地下街を約10分歩きます。乗り換え案内で「大阪」と「北新地」を間違えないように。",
+   "text_en": "JR Kitashinchi (Tozai Line) and JR Osaka are separate stations about 10 min apart underground — don't mix them up in route planners.",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-5201/st-5429"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "北新地の夜：バーと網焼きの老舗",
+   "title_en": "A Kitashinchi evening: old bars and grilled steak",
+   "steps": [
+    {
+     "t": "17:30",
+     "x_ja": "堂島川沿いの堂島米市場跡の記念碑",
+     "x_en": "The rice-exchange monument by the Dojima river"
+    },
+    {
+     "t": "18:00",
+     "x_ja": "小松屋で網焼ビフテキ（日曜休み）",
+     "x_en": "Grilled steak at Komatsuya (closed Sundays)"
+    },
+    {
+     "t": "19:30",
+     "x_ja": "北新地本通りを歩く（客引きにはついて行かない）",
+     "x_en": "Stroll Hon-dori (ignore touts)"
+    },
+    {
+     "t": "20:00",
+     "x_ja": "堂島サンボアで氷なしのハイボール",
+     "x_en": "An iceless highball at Dojima Samboa"
+    }
+   ],
+   "src": [
+    "https://www.jpx.co.jp/dojima/ja/index.html",
+    "https://restaurant.ikyu.com/104806/",
+    "https://www.kobe-np.co.jp/news/keizai/202106/sp/0014447160.shtml"
+   ]
+  },
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "昼の北新地と中之島",
+   "title_en": "Kitashinchi by day and Nakanoshima",
+   "steps": [
+    {
+     "t": "10:30",
+     "x_ja": "お初天神にお参り（第1金曜は蚤の市）",
+     "x_en": "Ohatsu Tenjin (flea market on first Fridays)"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "万ん卯の平日ランチ",
+     "x_en": "Weekday lunch at Man-u"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "堂島米市場跡から堂島川を渡り、中之島の中央公会堂",
+     "x_en": "From the rice-exchange site across the river to Nakanoshima's Central Public Hall"
+    },
+    {
+     "t": "14:30",
+     "x_ja": "モンシェールで堂島ロールを買って帰る",
+     "x_en": "Pick up a Dojima Roll at Mon cher"
+    }
+   ],
+   "src": [
+    "https://tabi-mag.jp/os0073/",
+    "https://gurunavi.com/en/k033904/rst",
+    "https://osaka-info.jp/spot/osaka-central-public-hall/",
+    "https://www.gltjp.com/ja/directory/item/15128/"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日：地下街でつなぐ",
+   "title_en": "Rainy day: linked underground",
+   "steps": [
+    {
+     "t": "11:00",
+     "x_ja": "JR北新地駅から地下街を通って梅田へ",
+     "x_en": "Underground from JR Kitashinchi to Umeda"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "梅田の百貨店の地下で昼",
+     "x_en": "Lunch in an Umeda department-store basement"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "JR東西線で大阪天満宮へ。天満天神繁昌亭の昼席",
+     "x_en": "JR Tozai Line to Osakatenmangu for the Hanjotei afternoon show"
+    },
+    {
+     "t": "17:00",
+     "x_ja": "北新地に戻り、サンボアで1杯",
+     "x_en": "Back to Kitashinchi for a drink at Samboa"
+    }
+   ],
+   "src": [
+    "https://osaka-info.jp/special/dc/event/detail370/",
+    "https://r.gnavi.co.jp/adm9n8b00000/"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "dojimagawa",
+   "name_ja": "堂島川沿い（堂島米市場跡の前）",
+   "name_en": "Dojima riverside (by the rice-exchange site)",
+   "text_ja": "川の向こうに中之島のビル群と大阪中之島美術館の黒い箱。",
+   "text_en": "Across the water, Nakanoshima's towers and the black box of the Nakanoshima Museum of Art.",
+   "best_ja": "夕方から夜",
+   "best_en": "Dusk into night",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80028122"
+   ]
+  },
+  {
+   "id": "hondori-night",
+   "name_ja": "北新地本通りの夜",
+   "name_en": "Hon-dori at night",
+   "text_ja": "ビルの縦の看板が通りの両側に並ぶ、北新地らしい眺め。",
+   "text_en": "Vertical signboards stacked up both sides of the street — the classic Kitashinchi view.",
+   "best_ja": "平日の20時ごろ",
+   "best_en": "Weekdays around 20:00",
+   "src": [
+    "https://osaka-info.jp/spot/kitashinchi/"
+   ]
+  },
+  {
+   "id": "midosuji-north",
+   "name_ja": "御堂筋の北の端（大江橋）",
+   "name_en": "North end of Midosuji (Oebashi)",
+   "text_ja": "大江橋の上から、南へ続くイチョウ並木と淀屋橋を見ます。",
+   "text_en": "From Oebashi bridge, look south down the ginkgo avenue toward Yodoyabashi.",
+   "best_ja": "11月下旬〜12月（夜はイルミネーション）",
+   "best_en": "Late Nov–Dec (illuminated at night)",
+   "src": [
+    "https://koyo.walkerplus.com/topics/article/1158419/"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "ohatsu-dori",
+   "name_ja": "お初天神通り商店街",
+   "name_en": "Ohatsu Tenjin-dori",
+   "text_ja": "お初天神の北の屋根付き商店街。居酒屋・串カツの店が多く、北新地より手頃です。",
+   "text_en": "Covered arcade north of Ohatsu Tenjin, full of izakaya and kushikatsu at gentler prices than Kitashinchi.",
+   "src": [
+    "https://tabi-mag.jp/os0073/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-rice",
+   "text_ja": "堂島米市場跡で安藤忠雄のデザインの米粒の碑「一粒の光」を見る（北新地駅から徒歩約10分）。",
+   "text_en": "See Tadao Ando's rice-grain monument at the Dojima Rice Exchange site, 10 min from Kitashinchi Station.",
+   "src": [
+    "https://www.ekitan.com/local-info/leisure/spot/spid-a87a67999500e3aa9ab8652728640272"
+   ]
+  },
+  {
+   "id": "mh-ohatsu",
+   "text_ja": "お初天神で『曽根崎心中』のお初と徳兵衛の像にお参り。",
+   "text_en": "Visit the statue of Ohatsu and Tokubei, the lovers of The Love Suicides at Sonezaki, at Ohatsu Tenjin.",
+   "src": [
+    "https://tabi-mag.jp/os0073/"
+   ]
+  },
+  {
+   "id": "mh-tenma",
+   "text_ja": "JR東西線で1駅の大阪天満宮へ。繁昌亭の昼席は13:30から。",
+   "text_en": "One stop on the JR Tozai Line to Osaka Tenmangu; Hanjotei's afternoon show starts at 13:30.",
+   "src": [
+    "https://osaka-info.jp/special/dc/event/detail370/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-underground",
+   "text_ja": "JR北新地駅は梅田の地下街とつながり、エレベーターのある出口から地上に出られます。北新地の通りは平らです。",
+   "text_en": "JR Kitashinchi connects to Umeda's underground malls, with lift exits to the street; Kitashinchi's streets are flat.",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-5201/st-5429",
+    "https://osaka-info.jp/spot/kitashinchi/"
+   ]
+  },
+  {
+   "id": "acc-upper",
+   "text_ja": "北新地の店の多くは雑居ビルの上の階で、古いビルには小さなエレベーターしかないことがあります。車いすの人は予約のときに入口を確かめます。",
+   "text_en": "Many Kitashinchi venues are on upper floors of narrow buildings with small lifts — wheelchair users should check access when booking.",
+   "src": [
+    "https://www.inshokuten.com/bukken/media/237"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

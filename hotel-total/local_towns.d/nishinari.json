@@ -1,0 +1,83 @@
+{
+ "checked": "2026-12-30", "status": "verified", "order": 10,
+ "area": "shin-imamiya",
+ "name_ja": "西成（動物園前・萩ノ茶屋・天下茶屋）", "name_en": "Nishinari (Dobutsuen-mae, Haginochaya, Tengachaya)",
+ "kind_ja": "労働者の街から旅人の宿の街へ", "kind_en": "From labourers' lodgings to a budget-traveller base",
+ "hook_ja": "新今宮駅の南、最盛期には約2万人の日雇い労働者が暮らした「釜ヶ崎」。元は簡易宿所だった宿に1泊1,000円台から泊まれ、泊まり客の9割が外国人という宿もあります。高架下の立ち飲み、昭和のアーケード、月3回のスタディツアーで、この街の歴史と今に触れられます。",
+ "hook_en": "South of Shin-Imamiya Station lies Kamagasaki, once home to some 20,000 day labourers. Former lodging houses now take travellers from about ¥1,000 a night — at some, nine in ten guests come from abroad — and standing bars under the tracks, Showa-era arcades and a study tour three times a month show the district's past and present.",
+ "who_ja": "安い宿を拠点に長く旅する人、昭和のアーケードと立ち飲みの空気が好きな人、日本の戦後の労働と街の変化を自分の目で知りたい人に。",
+ "who_en": "Long-stay travellers looking for a cheap base, anyone who likes Showa-era arcades and standing bars, and visitors who want to see first-hand how post-war Japan's labour history shaped a neighbourhood.",
+ "glance": [{"label_ja": "宿の目安（1泊）", "label_en": "A night's stay from", "value_ja": "1,000円台〜", "value_en": "¥1,000+", "src": ["https://www.kenbiya.com/ar/ns/region/osaka/6038.html", "https://gendai.media/articles/-/123662"]}, {"label_ja": "外国人の泊まり客", "label_en": "Overseas guests", "value_ja": "9割という宿も", "value_en": "Up to 90% at some inns", "src": ["https://gendai.media/articles/-/123662"]}, {"label_ja": "最盛期の日雇い労働者", "label_en": "Day labourers at the peak", "value_ja": "約2万人", "value_en": "About 20,000", "src": ["https://www.ne.jp/asahi/institute/association/doc/doc-parts/20/204_1.html"]}, {"label_ja": "釜ヶ崎スタディツアー", "label_en": "Kamagasaki study tour", "value_ja": "月3回", "value_en": "3 times a month", "src": ["https://www.city.osaka.lg.jp/nishinari/cmsfiles/contents/0000456/456416/R722kankougiziyousi.pdf"]}],
+ "only_here": [{"text_ja": "日雇い労働者の簡易宿所だった建物に1泊1,000円台から泊まり、世界から来た旅行者と同じ宿を拠点にする。南海で関西空港・なんばへ乗り換えなしで出られます。", "text_en": "Sleep for around ¥1,000 a night in a building that was a day labourers' lodging house, alongside travellers from around the world, with direct Nankai trains to Kansai Airport and Namba.", "src": ["https://www.kenbiya.com/ar/ns/region/osaka/6038.html", "https://gendai.media/articles/-/123662"]}, {"text_ja": "地元の団体が月3回開く「釜ヶ崎スタディツアー」（参加者が1人でも催行）で、寄せ場と簡易宿所の街の歴史を地元の案内で聞く。月1回の「西成アートツアー」もあります。", "text_en": "Join the Kamagasaki study tour run by local groups three times a month (it runs even for one participant) to hear the history of the hiring grounds and lodging houses from local guides; a Nishinari art tour runs once a month.", "src": ["https://www.city.osaka.lg.jp/nishinari/cmsfiles/contents/0000456/456416/R722kankougiziyousi.pdf"]}, {"text_ja": "詩人が代表のNPOが営む「ココルーム」の庭のカフェで、居合わせた人と同じ食卓を囲む「まかないごはん」を食べる。", "text_en": "Share a 'makanai' meal at one table with whoever is there in the garden café of Cocoroom, run by an NPO led by a poet.", "src": ["https://www.timeout.jp/osaka/ja/ホテル/cocoroom"]}, {"text_ja": "新今宮駅前の高架下にある完全立ち飲みの「岩田屋酒店」で、瓶ビールとカウンターの小皿（日曜・祝日は休み）。", "text_en": "Have a bottled beer and small plates at Iwataya Saketen, a stand-only liquor-shop bar under the tracks at Shin-Imamiya (closed Sundays and holidays).", "src": ["https://tabelog.com/osaka/A2701/A270206/27004161/"]}, {"text_ja": "阪堺電車の路面電車で、秀吉と千利休の伝承が残る天下茶屋跡から住吉大社の方へ。", "text_en": "Ride the Hankai tram from the Tengachaya teahouse site, linked to Hideyoshi and Sen no Rikyu, towards Sumiyoshi Taisha.", "src": ["https://osaka-info.jp/experience/ja/osaka/spot/290"]}],
+ "media": {"youtube": [{"id": "i_vVW4AbO_Y", "title": "大阪・西成「天下茶屋駅前商店街」昭和の空気が残る駅前アーケード｜商店街さんぽ", "channel": "", "published": "", "why_ja": "天下茶屋駅前のアーケードを昼に歩き、昔ながらの店の並びが分かる動画。", "why_en": "A daytime walk through the arcade in front of Tengachaya Station, showing its long-running shops.", "checked": "2026-12-30"}, {"id": "LnU5bGsRHj4", "title": "【4K】大阪市西成区 鶴見橋商店街 を2022年お正月に歩く - Osaka Walk Tsurumibashi Shopping Street", "channel": "", "published": "", "why_ja": "東西に長い鶴見橋商店街を端から歩き、街の暮らしの通りの様子が見られる動画（2022年1月の撮影）。", "why_en": "A 4K walk along the long Tsurumibashi shopping street, filmed in January 2022 — everyday Nishinari rather than spectacle.", "checked": "2026-12-30"}, {"id": "26p3SD5yEFk", "title": "【大阪市西成区】JR新今宮駅の周辺で夜の街歩き Night walk around JR Shin-Imamiya Station", "channel": "", "published": "", "why_ja": "新今宮駅の周りを夜に歩き、駅と宿の間の大通りの雰囲気をつかめる動画。", "why_en": "A night walk around Shin-Imamiya Station that shows the main streets between the station and the inns.", "checked": "2026-12-30"}], "articles": [{"url": "https://gendai.media/articles/-/123662", "title": "大阪・西成あいりん地区に起こった劇的変化…海外バックパッカーたちを魅了する「納得の理由」", "site": "現代ビジネス", "type": "media", "lang": "ja", "why_ja": "簡易宿所がゲストハウスに変わり、外国人旅行者が集まるようになった経緯を宿の人の話でたどる記事。", "why_en": "How lodging houses turned into guesthouses for overseas backpackers, told through the people who run them.", "checked": "2026-12-30"}, {"url": "https://www.walkerplus.com/article/148394/", "title": "“せんべろ動画”特別企画!1万円で西成の飲み屋何軒まわれるか?でYoutuberケニチ本領発揮", "site": "ウォーカープラス", "type": "media", "lang": "ja", "why_ja": "新今宮を起点に西成の安い酒場をはしごする企画の記事。店の雰囲気と値段の感覚がつかめます。", "why_en": "A bar-hopping feature starting from Shin-Imamiya that gives a feel for Nishinari's cheap drinking spots and their prices.", "checked": "2026-12-30"}, {"url": "https://www.museum.or.jp/event/121080", "title": "第4章:変容する街でのアートの可能性", "site": "インターネットミュージアム", "type": "media", "lang": "ja", "why_ja": "ココルームなど、釜ヶ崎でアートの場を続ける人たちの取り組みを紹介する展示の記録。", "why_en": "An exhibition record on Cocoroom and others running art spaces in Kamagasaki.", "checked": "2026-12-30"}]},
+ "lat": 34.6452, "lon": 135.5015,
+ "history": [
+  {"text_ja": "西成区北部のあいりん地区（旧名「釜ヶ崎」）は、もとは田畑の広がる農地でした。1945年の大阪大空襲で木賃宿の多くが焼け、戦後に簡易宿所の開業が続き、1950年代から日雇い労働者の宿と寄せ場の街として全国に知られるようになりました。",
+   "text_en": "The Airin district of northern Nishinari, formerly called Kamagasaki, was farmland. The 1945 air raids destroyed most of its cheap inns; lodging houses reopened after the war and from the 1950s it became nationally known as a district of day labourers' lodgings and hiring grounds.",
+   "src": ["https://ddnavi.com/article/d534214/a/", "https://www.hannan-u.ac.jp/doctor/tourism/matsumura/mrrf4300000091ub-att/mrrf43000000bfpm.pdf"]},
+  {"text_ja": "2000年代に入ると、宿のオーナーが洋式トイレやシャワーを入れて旅行者を迎え始めました。大阪市の「西成特区構想」は新今宮・あいりん一帯を「国際ゲストハウスエリア」と位置づけ、2023年7月には民間の「新今宮エリア魅力向上LLP」が設けられています。",
+   "text_en": "From the 2000s lodging owners added Western toilets and showers to welcome travellers. Osaka City's Nishinari Special District plan positioned the Shin-Imamiya/Airin area as an 'international guesthouse area', and a private body, the Shin-Imamiya Area Promotion LLP, was set up in July 2023.",
+   "src": ["https://gendai.media/articles/-/123662", "https://www.city.osaka.lg.jp/nishinari/cmsfiles/contents/0000176/176234/01-1.pdf", "https://www.city.osaka.lg.jp/seisakukikakushitsu/cmsfiles/contents/0000596/596827/flip04.pdf"]},
+  {"text_ja": "地名の「天下茶屋」は、住吉大社に参った豊臣秀吉がこの地の茶店で千利休に茶を点てさせたという伝承に由来するとされます。茶屋の建物は戦災で焼け、跡地には楠の大木と土蔵が残ります。",
+   "text_en": "The name Tengachaya ('the ruler's teahouse') is said to come from the story of Toyotomi Hideyoshi stopping at a teahouse here on his way to Sumiyoshi Taisha and having Sen no Rikyu make tea. The building burned in the war; a great camphor tree and a storehouse remain on the site.",
+   "src": ["https://osaka-info.jp/experience/ja/osaka/spot/290"]}
+ ],
+ "enjoy": [
+  {"text_ja": "新今宮駅の南側には、1泊1,000〜数千円の元簡易宿所のゲストハウスが集まり、外国人の泊まり客が9割という宿もあります。なんば・関西空港へ南海で乗り換えなしで出られるため、長く泊まる旅行者の拠点として使われています。",
+   "text_en": "South of Shin-Imamiya Station are former lodging houses turned guesthouses at about ¥1,000 to a few thousand yen a night — at some, nine in ten guests are from abroad. Direct Nankai trains to Namba and Kansai Airport make it a base for long-stay travellers.",
+   "src": ["https://gendai.media/articles/-/123662", "https://www.city.osaka.lg.jp/nishinari/cmsfiles/contents/0000176/176234/01-1.pdf"]},
+  {"text_ja": "動物園前駅の南に続く飛田本通商店街（動物園前一番街）は、新世界と南側の住宅地を結ぶ通り道として生まれたアーケードです。商店街が法人化し、簡易アーケードからルーバー式のアーケードとカラー舗装に改めています。",
+   "text_en": "The Tobita Hondori arcade (Dobutsuen-mae Ichibangai), running south from Dobutsuen-mae Station, grew up as the walkway from Shinsekai to the districts to the south; the merchants' association later replaced its simple roof with a louvred arcade and coloured paving.",
+   "src": ["https://www.city.osaka.lg.jp/nishinari/cmsfiles/contents/0000265/265628/p151-p156.pdf"]},
+  {"text_ja": "動物園前駅8番出口から徒歩3分の「ココルーム」は、詩人の上田假奈代さんが代表のNPOが営むゲストハウスとカフェ。2008年に釜ヶ崎へ移り、庭のあるカフェでは居合わせた人と食卓を囲む「まかないごはん」があります。",
+   "text_en": "Cocoroom, three minutes from exit 8 of Dobutsuen-mae Station, is a guesthouse and café run by an NPO led by poet Kanayo Ueda. It moved to Kamagasaki in 2008; its garden café serves 'makanai' meals shared at one table with whoever is there.",
+   "src": ["https://www.timeout.jp/osaka/ja/ホテル/cocoroom", "https://ir.library.osaka-u.ac.jp/repo/ouka/all/68226/MKG_05_332.pdf"]},
+  {"text_ja": "南海の天下茶屋駅の近くには天下茶屋跡（1987年に整えられた楠の大木と土蔵）があり、阪堺電車の路面電車で住吉大社の方へも出られます。",
+   "text_en": "Near Nankai's Tengachaya Station is the Tengachaya teahouse site (camphor tree and storehouse, restored in 1987); the Hankai tram runs on towards Sumiyoshi Taisha.",
+   "src": ["https://osaka-info.jp/experience/ja/osaka/spot/290"]}
+ ],
+ "hours": [
+  {"text_ja": "商店街と食堂・立ち飲みは昼前から夕方が中心。日曜・祝日は休む老舗の立ち飲み（新今宮駅前の高架下の岩田屋酒店など）があります。",
+   "text_en": "Arcades, diners and standing bars are busiest from late morning to early evening; some long-running standing bars (such as Iwataya Saketen under the tracks at Shin-Imamiya) close on Sundays and holidays.",
+   "src": ["https://tabelog.com/osaka/A2701/A270206/27004161/"]}
+ ],
+ "access": {"text_ja": "JR・南海の新今宮駅、地下鉄御堂筋線・堺筋線の動物園前駅の南側。南海の萩ノ茶屋駅・天下茶屋駅も最寄りです。新世界・通天閣（新今宮・新世界のページ）は線路の北側です。",
+   "text_en": "The area south of JR/Nankai Shin-Imamiya and Midosuji/Sakaisuji Line Dobutsuen-mae stations; Nankai's Haginochaya and Tengachaya stations are also close. Shinsekai and Tsutenkaku (see the Shin-Imamiya page) are north of the tracks.",
+   "src": ["https://www.timeout.jp/osaka/ja/ホテル/cocoroom", "https://osaka-info.jp/experience/ja/osaka/spot/290"]},
+ "streets": [
+  {"name_ja": "飛田本通商店街（動物園前一番街）", "name_en": "Tobita Hondori arcade (Dobutsuen-mae Ichibangai)",
+   "text_ja": "動物園前駅から南へ続くアーケード。新世界と南の住宅地を結ぶ通りとして生まれました。",
+   "text_en": "Arcade running south from Dobutsuen-mae Station, born as the route between Shinsekai and the residential streets to the south.",
+   "src": ["https://www.city.osaka.lg.jp/nishinari/cmsfiles/contents/0000265/265628/p151-p156.pdf"]}
+ ],
+ "shops": [
+  {"id": "cocoroom", "type": "shop", "cat": "cafe", "name_ja": "ゲストハウスとカフェと庭 ココルーム", "name_en": "Cocoroom (guesthouse, café and garden)",
+   "why_ja": "2003年に喫茶店として始まったNPOの場。2008年に釜ヶ崎へ移り、2016年から西成区太子でゲストハウスとカフェ。客室ごとに絵や詩の作品があります。",
+   "why_en": "An NPO space that began as a café in 2003, moved to Kamagasaki in 2008 and since 2016 runs a guesthouse and café in Taishi, with art and poetry in each room.",
+   "order_ja": "コーヒーかビール、時間が合えば「まかないごはん」", "order_en": "Coffee or beer; the shared makanai meal if the timing fits",
+   "hours_ja": "10〜19時（掲載時点）", "station_ja": "地下鉄 動物園前駅 8番出口から徒歩3分", "station_en": "3 min walk from exit 8, Dobutsuen-mae Station",
+   "checked": "2026-12-30", "src": ["https://www.timeout.jp/osaka/ja/ホテル/cocoroom"]},
+  {"id": "iwataya", "type": "shop", "cat": "izakaya", "name_ja": "岩田屋酒店", "name_en": "Iwataya Saketen",
+   "why_ja": "新今宮駅前の高架下の、完全立ち飲みの酒屋。平日と土曜の昼〜夕方に開きます。",
+   "why_en": "A long-running stand-only liquor-shop bar under the tracks at Shin-Imamiya, open weekday and Saturday afternoons.",
+   "order_ja": "瓶ビールか酎ハイと、カウンターの小皿", "order_en": "Bottled beer or a chuhai with small plates from the counter",
+   "closed_ja": "日曜・祝日", "station_ja": "JR 新今宮駅前（高架下）", "station_en": "Under the tracks by JR Shin-Imamiya Station",
+   "checked": "2026-12-30", "src": ["https://tabelog.com/osaka/A2701/A270206/27004161/"]}
+ ],
+ "etiquette": [
+  {"text_ja": "人や寄せ場、路上で過ごす人にカメラを向けないこと。動画配信者が「危ない街」として撮りに来ることへの批判が、ルポライターや研究者から出ています。",
+   "text_en": "Do not point cameras at people, at the labour-hiring area or at people spending time on the street. Writers and researchers have criticised video creators who come to film the area as a 'dangerous town'.",
+   "src": ["https://president.jp/articles/-/100933", "https://gendai.media/articles/-/58447"]},
+  {"text_ja": "立ち飲みは品と引き換えに払うキャッシュオンの店が多く、千円札を用意しておくと支払いがすみやかです。混んできたら会計を済ませて場所を譲るのが作法とされます。",
+   "text_en": "Many standing bars are cash-on-delivery — pay as each item arrives — so carry ¥1,000 notes. When it fills up, settling and giving up your spot is the custom.",
+   "src": ["https://getnavi.jp/gourmet/889496/", "https://oceans.tokyo.jp/article/detail/53013?page=3"]},
+  {"text_ja": "南側の飛田新地は観光の場所ではなく、撮影もできません。このサイトでは案内しません。",
+   "text_en": "Tobita Shinchi to the south is not a sightseeing spot and photography is not allowed; this site does not cover it.",
+   "src": ["https://bunshun.jp/articles/-/76988?page=2"]}
+ ],
+ "safety": [
+  {"text_ja": "夜の三角公園（萩之茶屋南公園）の周りには人が集まり、地元の店主が夜は近づかないよう話していると報じられています。夜は駅と宿の間を大通りで移動すると安心です。",
+   "text_en": "At night people gather around Sankaku Park (Haginochaya-minami Park), and local shopkeepers have been reported advising visitors to keep away after dark. At night, walk between the station and your lodging along main streets.",
+   "src": ["https://toyokeizai.net/articles/-/947429?display=b"]}
+ ]
+}

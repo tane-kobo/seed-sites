@@ -1,0 +1,762 @@
+{
+ "town_ja": [
+  "烏丸・四条は京都の碁盤の目の真ん中。四条通と烏丸通の交差点に阪急烏丸駅と地下鉄四条駅があり、東へ錦市場、北へ六角堂・京都文化博物館・烏丸御池、西へ四条堀川の老舗の菓子屋が続きます。",
+  "7月の祇園祭の山鉾の多くはこの辺りの「山鉾町」が出すもので、前祭の宵山（7月14〜16日）には四条烏丸の周りに鉾が立ちます。六角堂は平安京より前からあるとされる寺で、本堂前の「へそ石」は京都の中心といわれます。",
+  "食は錦市場の麩嘉の麩まんじゅう、有次の包丁、1803年創業の亀屋良長の「烏羽玉」、1971年創業の前田珈琲 室町本店の朝。"
+ ],
+ "town_en": [
+  "Karasuma–Shijo is the centre of Kyoto's grid. Hankyu Karasuma and subway Shijo sit at the crossing; east is Nishiki Market, north are Rokkakudo, the Museum of Kyoto and Karasuma-Oike, and west at Shijo-Horikawa an old confectioner.",
+  "Most of the Gion Matsuri floats belong to the 'yamaboko-cho' neighbourhoods here; during the first Yoiyama (14–16 July) the floats stand round Shijo-Karasuma. Rokkakudo is said to predate the capital, and its 'navel stone' marks the city's centre.",
+  "Eat Fuka's wheat-gluten manju at Nishiki, buy an Aritsugu knife, try Kameya Yoshinaga's 'Ubatama' (since 1803), and breakfast at Maeda Coffee's Muromachi flagship (since 1971)."
+ ],
+ "sight_notes": {
+  "nishiki": {
+   "tip_ja": "東西に細長い通り。阪急烏丸駅・京都河原町駅のどちらからも歩けます。",
+   "tip_en": "A long, narrow street, walkable from Hankyu Karasuma or Kyoto-Kawaramachi.",
+   "miss_ja": "麩嘉 錦店は月曜休み。麩まんじゅうは1個240円の掲載。",
+   "miss_en": "Fuka's Nishiki shop closes Mondays; manju listed at ¥240 each.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026361",
+    "https://matcha-jp.com/jp/4178"
+   ]
+  },
+  "rokkakudo": {
+   "tip_ja": "地下鉄烏丸御池駅5番出口から徒歩約4分。境内は6:00〜17:00で無料。",
+   "tip_en": "About 4 min from Karasuma-Oike exit 5; grounds open 6:00–17:00, free.",
+   "miss_ja": "本堂前の「へそ石」は、平安遷都の際に本堂を北へ約15m下げたとき元の場所に残った礎石とされます。",
+   "miss_en": "The 'navel stone' is said to be a foundation stone left behind when the hall was moved about 15 m north for the new capital.",
+   "combo_ja": "池坊の僧・専応が創案したと伝わる、いけばな発祥の地。いけばな資料館は要予約。",
+   "combo_en": "Birthplace of ikebana, said to be devised by the monk Ikenobo Sen'o; the ikebana archive needs booking.",
+   "src": [
+    "https://tabi-mag.jp/ky0241/",
+    "https://www.walkerplus.com/spot/ar0726s30767/data.html"
+   ]
+  },
+  "gosho": {
+   "tip_ja": "地下鉄烏丸線で四条から今出川（4駅）。",
+   "tip_en": "Karasuma Line four stops from Shijo to Imadegawa.",
+   "src": [
+    "https://www.city.kyoto.lg.jp/kotsu/cmsfiles/contents/0000078/78335/2014-5-1.pdf"
+   ]
+  },
+  "shijo": {
+   "tip_ja": "祇園祭の前祭の宵山（7月15・16日の夜）は四条通が歩行者天国になり、百貨店の前まで人で埋まります。",
+   "tip_en": "On the first Yoiyama nights (15–16 July) Shijo-dori becomes pedestrian-only and fills to the department-store doors.",
+   "src": [
+    "https://watabi.org/articles/gion-matsuri-guide",
+    "https://ja.kyoto.travel/event/major/gion/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "bunpaku",
+   "band": "walk",
+   "name_ja": "京都文化博物館",
+   "name_en": "Museum of Kyoto",
+   "short_ja": "旧日本銀行の赤れんがの別館",
+   "short_en": "Red-brick former Bank of Japan annex",
+   "kind_label_ja": "博物館",
+   "kind_label_en": "Museum",
+   "lat": 35.0088,
+   "lon": 135.7638,
+   "min": 10,
+   "what_ja": "三条高倉の博物館。重要文化財の別館（旧日本銀行京都支店）は無料で入れ、1階に江戸末期の町家の表を復元した「ろうじ店舗」。",
+   "what_en": "The museum at Sanjo-Takakura; its Important Cultural Property annex (former Bank of Japan branch) is free, with 'Roji' shops behind recreated late-Edo townhouse fronts.",
+   "do_ja": [
+    "別館のれんがのホール",
+    "総合展示で京都の歴史"
+   ],
+   "do_en": [
+    "The annex's brick hall",
+    "Kyoto history galleries"
+   ],
+   "route_ja": "四条烏丸から烏丸通を北へ、三条通を東へ徒歩約10分。烏丸御池駅5番出口から約3分",
+   "route_en": "About 10 min north from Shijo-Karasuma; 3 min from Karasuma-Oike exit 5",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "総合展示10:00〜19:30（入場19:00まで）、月曜休み（祝日なら翌日）",
+   "last_en": "Galleries 10:00–19:30 (last entry 19:00); closed Mondays (next day after a holiday)",
+   "cost_ja": "総合展示 一般500円、大学生400円、高校生以下無料。別館は無料",
+   "cost_en": "Galleries ¥500, university ¥400, free under 18; annex free",
+   "yen": 500,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.museum.or.jp/museum/5167",
+    "https://rurubu.jp/andmore/article/20548"
+   ]
+  },
+  {
+   "id": "kameya",
+   "band": "walk",
+   "name_ja": "亀屋良長と醒ヶ井の水",
+   "name_en": "Kameya Yoshinaga & Samegai water",
+   "short_ja": "1803年創業の菓子屋",
+   "short_en": "Confectioner since 1803",
+   "kind_label_ja": "和菓子",
+   "kind_label_en": "Confectioner",
+   "lat": 35.0035,
+   "lon": 135.7505,
+   "min": 12,
+   "what_ja": "四条堀川の和菓子屋。黒砂糖のこしあんを丸めた「烏羽玉」が代表の菓子で、店の脇に湧く「醒ヶ井水」で菓子を作ります。",
+   "what_en": "A Shijo-Horikawa wagashi maker whose signature 'Ubatama' is a ball of brown-sugar bean paste, made with the Samegai spring water beside the shop.",
+   "do_ja": [
+    "烏羽玉を買う",
+    "店の脇の醒ヶ井水"
+   ],
+   "do_en": [
+    "Buy Ubatama",
+    "The Samegai spring beside the shop"
+   ],
+   "route_ja": "四条烏丸から四条通を西へ徒歩約12分。市バスで四条堀川",
+   "route_en": "About 12 min west along Shijo-dori, or bus to Shijo-Horikawa",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "年始のみ休みの掲載",
+   "last_en": "Listed as closed only at New Year",
+   "cost_ja": "烏羽玉は数個入りから",
+   "cost_en": "Ubatama in small boxes",
+   "yen": 0,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://serai.jp/gourmet/1202492",
+    "https://www.pref.kyoto.jp/sangyo-sien/company/kameyayoshinaga.html"
+   ]
+  },
+  {
+   "id": "nijojo",
+   "band": "walk",
+   "name_ja": "二条城",
+   "name_en": "Nijo Castle",
+   "short_ja": "将軍の御殿と障壁画",
+   "short_en": "Shogun's palace",
+   "kind_label_ja": "城",
+   "kind_label_en": "Castle",
+   "lat": 35.0142,
+   "lon": 135.7481,
+   "min": 5,
+   "what_ja": "1603年に徳川家康が築いた城。二の丸御殿の廊下は歩くと鳴る「うぐいす張り」。",
+   "what_en": "Built by Tokugawa Ieyasu in 1603; Ninomaru Palace's corridors squeak underfoot.",
+   "do_ja": [
+    "二の丸御殿",
+    "庭園"
+   ],
+   "do_en": [
+    "Ninomaru Palace",
+    "Gardens"
+   ],
+   "route_ja": "地下鉄東西線で烏丸御池から二条城前（1駅）",
+   "route_en": "Tozai Line one stop from Karasuma-Oike to Nijojo-mae",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "8:45〜17:00（最終入城16:00）、12月29〜31日休城",
+   "last_en": "8:45–17:00 (last entry 16:00); closed 29–31 Dec",
+   "cost_ja": "入城料と二の丸御殿で大人1,300円",
+   "cost_en": "¥1,300 incl. Ninomaru Palace",
+   "yen": 1300,
+   "season_ja": "桜は3月下旬〜4月上旬",
+   "season_en": "Cherry blossom late March–early April",
+   "src": [
+    "https://nijo-jocastle.city.kyoto.lg.jp/admission/fee/?lang=en",
+    "https://www.city.kyoto.lg.jp/bunshi/cmsfiles/contents/0000347/347684/houdou_soushun2026.pdf"
+   ],
+   "area": "nijo"
+  },
+  {
+   "id": "gion-k",
+   "band": "walk",
+   "name_ja": "祇園と八坂神社",
+   "name_en": "Gion & Yasaka Shrine",
+   "short_ja": "花見小路と石畳",
+   "short_en": "Hanamikoji and stone lanes",
+   "kind_label_ja": "花街",
+   "kind_label_en": "Geisha district",
+   "lat": 35.0037,
+   "lon": 135.7752,
+   "min": 20,
+   "what_ja": "四条通を東へ、鴨川を渡ると祇園。八坂神社、花見小路、白川。",
+   "what_en": "East along Shijo-dori over the Kamo river: Yasaka Shrine, Hanamikoji, Shirakawa.",
+   "do_ja": [
+    "花見小路",
+    "八坂神社"
+   ],
+   "do_en": [
+    "Hanamikoji",
+    "Yasaka Shrine"
+   ],
+   "route_ja": "阪急で烏丸から京都河原町（1駅）、四条通を東へ徒歩約10分。四条烏丸から歩いて約20分",
+   "route_en": "Hankyu one stop to Kyoto-Kawaramachi, then 10 min east; about 20 min on foot from Shijo-Karasuma",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "店は夜まで",
+   "last_en": "Shops open into the evening",
+   "cost_ja": "阪急で170円前後",
+   "cost_en": "About ¥170 on Hankyu",
+   "yen": 170,
+   "season_ja": "祇園祭は7月",
+   "season_en": "Gion Matsuri in July",
+   "src": [
+    "https://ja.kyoto.travel/event/major/gion/"
+   ],
+   "area": "gion"
+  },
+  {
+   "id": "kyotost",
+   "band": "30",
+   "name_ja": "京都駅",
+   "name_en": "Kyoto Station",
+   "short_ja": "地下鉄で2駅",
+   "short_en": "Two subway stops",
+   "kind_label_ja": "駅",
+   "kind_label_en": "Station",
+   "lat": 34.9858,
+   "lon": 135.7588,
+   "min": 4,
+   "what_ja": "新幹線と空港特急はるかの駅。京都タワー、駅ビルの大階段。",
+   "what_en": "Shinkansen and Haruka airport express; Kyoto Tower and the station's grand stairs.",
+   "do_ja": [
+    "京都タワー",
+    "駅ビルの大階段"
+   ],
+   "do_en": [
+    "Kyoto Tower",
+    "The station's grand stairway"
+   ],
+   "route_ja": "地下鉄烏丸線で四条から京都（2駅、約4分）",
+   "route_en": "Karasuma Line two stops from Shijo to Kyoto (about 4 min)",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "夜まで本数があります",
+   "last_en": "Trains run late",
+   "cost_ja": "220円",
+   "cost_en": "¥220",
+   "yen": 220,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.city.kyoto.lg.jp/kotsu/cmsfiles/contents/0000078/78335/2014-5-1.pdf"
+   ],
+   "area": "kyoto-station"
+  },
+  {
+   "id": "arashiyama-k",
+   "band": "30",
+   "name_ja": "嵐山",
+   "name_en": "Arashiyama",
+   "short_ja": "阪急で桂乗り換え",
+   "short_en": "Hankyu via Katsura",
+   "kind_label_ja": "名所",
+   "kind_label_en": "Scenic area",
+   "lat": 35.0094,
+   "lon": 135.6668,
+   "min": 25,
+   "what_ja": "渡月橋、竹林の小径、天龍寺。",
+   "what_en": "Togetsukyo bridge, the bamboo grove and Tenryu-ji.",
+   "do_ja": [
+    "渡月橋",
+    "竹林の小径"
+   ],
+   "do_en": [
+    "Togetsukyo",
+    "Bamboo grove"
+   ],
+   "route_ja": "阪急京都線で烏丸から桂、嵐山線に乗り換えて嵐山（約25分）",
+   "route_en": "Hankyu Kyoto Line to Katsura, change to the Arashiyama Line for Arashiyama (about 25 min)",
+   "freq_ja": "10分おきほど",
+   "freq_en": "About every 10 min",
+   "last_ja": "夜まで本数があります",
+   "last_en": "Trains run late",
+   "cost_ja": "阪急で230円前後",
+   "cost_en": "About ¥230 on Hankyu",
+   "yen": 230,
+   "season_ja": "紅葉は11月下旬",
+   "season_en": "Autumn colour late November",
+   "src": [
+    "https://www.hankyu.co.jp/",
+    "https://ja.kyoto.travel/"
+   ],
+   "area": "arashiyama"
+  },
+  {
+   "id": "fushimi-k",
+   "band": "30",
+   "name_ja": "伏見稲荷大社",
+   "name_en": "Fushimi Inari Taisha",
+   "short_ja": "千本鳥居",
+   "short_en": "Thousand torii",
+   "kind_label_ja": "神社",
+   "kind_label_en": "Shrine",
+   "lat": 34.9671,
+   "lon": 135.7727,
+   "min": 20,
+   "what_ja": "朱の鳥居が山へ続く稲荷社の総本宮。",
+   "what_en": "The head Inari shrine with torii tunnels up the mountain.",
+   "do_ja": [
+    "千本鳥居",
+    "四ツ辻からの眺め"
+   ],
+   "do_en": [
+    "Senbon torii",
+    "View from Yotsutsuji"
+   ],
+   "route_ja": "地下鉄で京都、JR奈良線で稲荷（約20分）",
+   "route_en": "Subway to Kyoto, then JR Nara Line to Inari (about 20 min)",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "境内は24時間",
+   "last_en": "Grounds open 24 h",
+   "cost_ja": "参拝無料",
+   "cost_en": "Free",
+   "yen": 0,
+   "season_ja": "初詣は1月1〜3日",
+   "season_en": "New Year visits 1–3 January",
+   "src": [
+    "https://inari.jp/"
+   ],
+   "area": "fushimi-inari"
+  },
+  {
+   "id": "osaka-k",
+   "band": "90",
+   "name_ja": "大阪・梅田",
+   "name_en": "Osaka Umeda",
+   "short_ja": "阪急で乗り換えなし",
+   "short_en": "Direct on Hankyu",
+   "kind_label_ja": "大都市",
+   "kind_label_en": "Big city",
+   "lat": 34.7055,
+   "lon": 135.4983,
+   "min": 43,
+   "what_ja": "阪急京都線の特急で大阪梅田へ。",
+   "what_en": "Hankyu Kyoto Line limited express to Osaka-Umeda.",
+   "do_ja": [
+    "梅田の地下街",
+    "天神橋筋"
+   ],
+   "do_en": [
+    "Umeda's underground malls",
+    "Tenjinbashi-suji"
+   ],
+   "route_ja": "阪急京都線の特急で烏丸から大阪梅田（約43分）",
+   "route_en": "Hankyu limited express from Karasuma to Osaka-Umeda (about 43 min)",
+   "freq_ja": "特急は10分おきほど",
+   "freq_en": "Limited expresses about every 10 min",
+   "last_ja": "夜まで本数があります",
+   "last_en": "Trains run late",
+   "cost_ja": "片道400円台",
+   "cost_en": "About ¥400–500",
+   "yen": 410,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.hankyu.co.jp/"
+   ],
+   "area": "umeda"
+  }
+ ],
+ "food": [
+  {
+   "id": "fumanju",
+   "name_ja": "麩まんじゅう",
+   "name_en": "Fu-manju",
+   "what_ja": "生麩でこしあんを包み、笹で巻いた菓子。卸の麩屋・麩嘉の名物で、錦店は小売りのために開いた店です。",
+   "what_en": "Smooth bean paste wrapped in fresh wheat gluten and bamboo leaf, the speciality of wholesaler Fuka, which opened its Nishiki shop for retail.",
+   "order_ja": "麩まんじゅう（1個240円の掲載）",
+   "order_en": "Fu-manju (¥240 each per listing)",
+   "where_ja": "麩嘉 錦店",
+   "where_en": "Fuka, Nishiki",
+   "season_ja": "通年（日持ちは3日）",
+   "season_en": "Year-round (keeps 3 days)",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026361",
+    "https://www.keihan.co.jp/k-press/feature/202212-toku1.php"
+   ]
+  },
+  {
+   "id": "kyo-morning",
+   "name_ja": "京都の喫茶の朝ごはん",
+   "name_en": "Kyoto café breakfast",
+   "what_ja": "前田珈琲 室町本店は朝7時から開く、呉服店を改装した100席の喫茶。",
+   "what_en": "Maeda Coffee's flagship opens at 7:00 and seats 100 in a former kimono shop.",
+   "order_ja": "モーニングのセット",
+   "order_en": "Morning set",
+   "where_ja": "前田珈琲 室町本店",
+   "where_en": "Maeda Coffee Muromachi",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/article/24131",
+    "https://retty.me/restaurant/100000006412/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "fuka",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "麩嘉 錦店",
+   "name_en": "Fuka (Nishiki)",
+   "why_ja": "生麩の卸の麩嘉が麩まんじゅうのために開いた小売りの店。",
+   "why_en": "The retail shop wheat-gluten wholesaler Fuka opened for its fu-manju.",
+   "order_ja": "麩まんじゅう",
+   "order_en": "Fu-manju",
+   "price_ja": "1個240円、5個1,200円の掲載",
+   "price_en": "¥240 each, ¥1,200 for five (per listing)",
+   "hours_ja": "11:00〜17:30",
+   "hours_en": "11:00–17:30",
+   "closed_ja": "月曜",
+   "closed_en": "Mondays",
+   "station_ja": "錦小路通堺町角（阪急烏丸駅から徒歩約7分）",
+   "station_en": "Nishikikoji at Sakaimachi (about 7 min from Hankyu Karasuma)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026361",
+    "https://www.keihan.co.jp/k-press/feature/202212-toku1.php"
+   ]
+  },
+  {
+   "id": "aritsugu",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "有次",
+   "name_en": "Aritsugu",
+   "why_ja": "創業約450年とされる錦市場の刃物の店。頼めば店先で包丁に名前を刻みます。",
+   "why_en": "A knife-maker in Nishiki Market said to be about 450 years old; names engraved on request at the counter.",
+   "order_ja": "包丁（名入れ）",
+   "order_en": "Kitchen knife with engraving",
+   "hours_ja": "10:00〜16:30ごろ（掲載で違います）",
+   "hours_en": "About 10:00–16:30 (listings vary)",
+   "closed_ja": "水曜と1月1〜4日の掲載",
+   "closed_en": "Listed as Wednesdays and 1–4 Jan",
+   "station_ja": "錦小路通御幸町西入ル（京都河原町駅から徒歩約5分）",
+   "station_en": "Nishikikoji west of Gokomachi (about 5 min from Kyoto-Kawaramachi)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026377",
+    "https://livejapan.com/zh-cn/in-kansai/in-pref-kyoto/in-kyoto-station_to-ji-temple/spot-lj0011136/"
+   ]
+  },
+  {
+   "id": "kameya",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "亀屋良長 本店",
+   "name_en": "Kameya Yoshinaga (main shop)",
+   "why_ja": "1803年（享和3年）創業の和菓子屋。店の脇に湧く醒ヶ井水で菓子を作ります。",
+   "why_en": "A wagashi maker founded in 1803, using the Samegai spring beside the shop.",
+   "order_ja": "烏羽玉",
+   "order_en": "Ubatama",
+   "closed_ja": "年始のみの掲載",
+   "closed_en": "Listed as closed only at New Year",
+   "station_ja": "四条通堀川東入ル（地下鉄四条駅・阪急烏丸駅から徒歩約12分）",
+   "station_en": "Shijo-dori east of Horikawa (about 12 min from Shijo/Karasuma)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://serai.jp/gourmet/1202492",
+    "https://www.pref.kyoto.jp/sangyo-sien/company/kameyayoshinaga.html"
+   ]
+  },
+  {
+   "id": "maeda",
+   "type": "shop",
+   "cat": "cafe",
+   "name_ja": "前田珈琲 室町本店",
+   "name_en": "Maeda Coffee (Muromachi main shop)",
+   "why_ja": "1971年に高辻通で創業し、1981年に今の場所へ。呉服店を改装した100席の喫茶。",
+   "why_en": "Founded on Takatsuji-dori in 1971 and here since 1981 — a 100-seat café in a former kimono shop.",
+   "order_ja": "モーニングのセット",
+   "order_en": "Morning set",
+   "hours_ja": "7:00〜18:00ごろ",
+   "hours_en": "About 7:00–18:00",
+   "closed_ja": "無休の掲載",
+   "closed_en": "Listed as open daily",
+   "station_ja": "阪急烏丸駅から徒歩3分（蛸薬師通烏丸西入ル）",
+   "station_en": "3 min from Hankyu Karasuma (Takoyakushi west of Karasuma)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/article/24131",
+    "https://retty.me/restaurant/100000006412/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "gion-yoiyama",
+   "months": [
+    7
+   ],
+   "name_ja": "祇園祭の前祭の宵山",
+   "name_en": "Gion Matsuri first Yoiyama",
+   "when_ja": "7月14〜16日（露店と歩行者天国は15・16日の夜）",
+   "when_en": "14–16 July (stalls and pedestrian streets on the 15th and 16th)",
+   "what_ja": "四条烏丸の周りに鉾が立ち、駒形提灯がともります。",
+   "what_en": "Floats stand round Shijo-Karasuma under lit lanterns.",
+   "src": [
+    "https://www.hankyu-travel.com/kokunai/event/gion/?p_baitai=9599",
+    "https://watabi.org/articles/gion-matsuri-guide"
+   ]
+  },
+  {
+   "id": "gion-junko",
+   "months": [
+    7
+   ],
+   "name_ja": "祇園祭の山鉾巡行",
+   "name_en": "Gion Matsuri procession",
+   "when_ja": "前祭7月17日（2027年は土曜）9:00に四条烏丸を出発、後祭7月24日",
+   "when_en": "First procession 17 July (Saturday in 2027) from Shijo-Karasuma at 9:00; second on 24 July",
+   "what_ja": "四条烏丸から四条河原町、河原町御池、烏丸御池へ。",
+   "what_en": "From Shijo-Karasuma via Shijo-Kawaramachi and Kawaramachi-Oike to Karasuma-Oike.",
+   "src": [
+    "https://www.hankyu-travel.com/kokunai/event/gion/?p_baitai=9599",
+    "https://ja.kyoto.travel/event/major/gion/"
+   ]
+  },
+  {
+   "id": "nishiki-yearend",
+   "months": [
+    12
+   ],
+   "name_ja": "錦市場の年末",
+   "name_en": "Nishiki at year's end",
+   "when_ja": "12月下旬",
+   "when_en": "Late December",
+   "what_ja": "正月の食材を買う人で最も混む時期。",
+   "what_en": "The busiest days, as people buy New Year food.",
+   "src": [
+    "https://matcha-jp.com/jp/4178"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "gion-crowd",
+   "text_ja": "祇園祭の宵山（7月15・16日の夜）は四条烏丸の周りが非常に混み、地下鉄の出口が規制されることがあります。",
+   "text_en": "On the Yoiyama nights (15–16 July) Shijo-Karasuma is packed and subway exits may be restricted.",
+   "src": [
+    "https://www.pref.kyoto.jp/fukei/kotu/kisei_k/rinji_kisei/documents/gionmatsuri-r801.pdf",
+    "https://watabi.org/articles/gion-matsuri-guide"
+   ]
+  },
+  {
+   "id": "monday",
+   "text_ja": "京都文化博物館は月曜休み、麩嘉 錦店も月曜休み。",
+   "text_en": "The Museum of Kyoto and Fuka's Nishiki shop both close on Mondays.",
+   "src": [
+    "https://www.museum.or.jp/museum/5167",
+    "https://rurubu.jp/andmore/spot/80026361"
+   ]
+  },
+  {
+   "id": "nishiki-eat",
+   "text_ja": "「錦市場」は通りが狭く、混む時間は立ち止まりにくい。買ったものは店先で食べます。",
+   "text_en": "Nishiki is narrow and crowded — eat what you buy at the stall rather than walking.",
+   "src": [
+    "https://matcha-jp.com/jp/4178"
+   ]
+  },
+  {
+   "id": "stations",
+   "text_ja": "「烏丸」は阪急、「四条」は地下鉄の駅名。同じ交差点の下にあり、乗り換えは地下でつながっています。",
+   "text_en": "'Karasuma' is the Hankyu station and 'Shijo' the subway station — both under the same crossing, linked underground.",
+   "src": [
+    "https://www.city.kyoto.lg.jp/kotsu/cmsfiles/contents/0000078/78335/2014-5-1.pdf"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "京都の真ん中の半日",
+   "title_en": "Half a day in central Kyoto",
+   "steps": [
+    {
+     "t": "8:00",
+     "x_ja": "前田珈琲 室町本店でモーニング",
+     "x_en": "Breakfast at Maeda Coffee Muromachi"
+    },
+    {
+     "t": "9:00",
+     "x_ja": "六角堂の「へそ石」",
+     "x_en": "Rokkakudo's 'navel stone'"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "京都文化博物館の別館（無料）と総合展示",
+     "x_en": "The Museum of Kyoto's free annex and galleries"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "錦市場で麩まんじゅう、有次で包丁",
+     "x_en": "Fu-manju and an Aritsugu knife in Nishiki"
+    }
+   ],
+   "src": [
+    "https://rurubu.jp/andmore/article/24131",
+    "https://tabi-mag.jp/ky0241/",
+    "https://www.museum.or.jp/museum/5167",
+    "https://rurubu.jp/andmore/spot/80026361"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "烏丸から二条城と御所",
+   "title_en": "Karasuma to Nijo Castle and the Palace",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "東西線で二条城（1603年）",
+     "x_en": "Tozai Line to Nijo Castle (1603)"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "四条堀川の亀屋良長で烏羽玉",
+     "x_en": "Ubatama at Kameya Yoshinaga, Shijo-Horikawa"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "錦市場で昼",
+     "x_en": "Lunch in Nishiki"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "烏丸線で今出川、京都御苑",
+     "x_en": "Karasuma Line to Imadegawa for the Imperial Park"
+    }
+   ],
+   "src": [
+    "https://nijo-jocastle.city.kyoto.lg.jp/guide/?lang=en",
+    "https://serai.jp/gourmet/1202492",
+    "https://matcha-jp.com/jp/4178"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日：博物館と地下",
+   "title_en": "Rainy day: museums and underground",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "京都文化博物館",
+     "x_en": "Museum of Kyoto"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "アーケードの錦市場",
+     "x_en": "Covered Nishiki Market"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "四条通の百貨店（地下でつながる）",
+     "x_en": "Shijo-dori department stores (linked underground)"
+    }
+   ],
+   "src": [
+    "https://www.museum.or.jp/museum/5167",
+    "https://matcha-jp.com/jp/4178"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "yoiyama",
+   "name_ja": "宵山の鉾と駒形提灯",
+   "name_en": "Floats and lanterns at Yoiyama",
+   "text_ja": "四条烏丸の交差点の周りに立つ鉾。",
+   "text_en": "Floats round the Shijo-Karasuma crossing.",
+   "best_ja": "7月14〜16日の夜",
+   "best_en": "Evenings of 14–16 July",
+   "src": [
+    "https://ja.kyoto.travel/event/major/gion/"
+   ]
+  },
+  {
+   "id": "rokkaku-roof",
+   "name_ja": "六角堂の六角形の本堂",
+   "name_en": "Rokkakudo's hexagonal hall",
+   "text_ja": "周りのビルの間に建つ、上から見ると六角形の本堂。",
+   "text_en": "The hall, hexagonal from above, amid office buildings.",
+   "best_ja": "朝",
+   "best_en": "Morning",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0726s30767/"
+   ]
+  },
+  {
+   "id": "bunpaku-annex",
+   "name_ja": "京都文化博物館の別館",
+   "name_en": "Museum of Kyoto annex",
+   "text_ja": "赤れんがの旧日本銀行京都支店の外観と吹き抜けのホール。",
+   "text_en": "The red-brick former Bank of Japan and its atrium hall.",
+   "best_ja": "昼",
+   "best_en": "Daytime",
+   "src": [
+    "https://www.museum.or.jp/museum/5167"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "sanjo-st",
+   "name_ja": "三条通（烏丸〜寺町）",
+   "name_en": "Sanjo-dori (Karasuma–Teramachi)",
+   "text_ja": "京都文化博物館の別館など明治・大正の洋風建築が並ぶ通り。",
+   "text_en": "A street of Meiji and Taisho Western-style buildings, including the Museum of Kyoto annex.",
+   "src": [
+    "https://rurubu.jp/andmore/article/20548"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-heso",
+   "text_ja": "六角堂の「へそ石」と、いけばな発祥の碑を見る（無料）。",
+   "text_en": "See Rokkakudo's navel stone and the ikebana monument (free).",
+   "src": [
+    "https://tabi-mag.jp/ky0241/"
+   ]
+  },
+  {
+   "id": "mh-annex",
+   "text_ja": "京都文化博物館の別館（無料）で、「旧日本銀行京都支店」の吹き抜けを見る。",
+   "text_en": "Step into the free annex's former bank hall.",
+   "src": [
+    "https://www.museum.or.jp/museum/5167"
+   ]
+  },
+  {
+   "id": "mh-samegai",
+   "text_ja": "四条堀川の亀屋良長で烏羽玉を買い、醒ヶ井水を見る。",
+   "text_en": "Buy Ubatama at Kameya Yoshinaga and see the Samegai spring.",
+   "src": [
+    "https://serai.jp/gourmet/1202492"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-grid",
+   "text_ja": "「烏丸」の周りは碁盤の目の平らな道で、地下鉄と阪急の駅にエレベーターがあります。",
+   "text_en": "Karasuma's grid is flat, with lifts at the subway and Hankyu stations.",
+   "src": [
+    "https://www.city.kyoto.lg.jp/kotsu/cmsfiles/contents/0000078/78335/2014-5-1.pdf"
+   ]
+  },
+  {
+   "id": "acc-nishiki",
+   "text_ja": "「錦市場」は道幅の狭い通りで、混む時間はベビーカーや車いすが通りにくい。",
+   "text_en": "Nishiki is a narrow street; hard with a stroller or wheelchair at busy times.",
+   "src": [
+    "https://matcha-jp.com/jp/4178"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

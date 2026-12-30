@@ -1,0 +1,775 @@
+{
+ "town_ja": [
+  "賀茂川と高野川が合流して鴨川になる「鴨川デルタ」の町。京阪鴨東線と叡山電車の終点で、北に糺の森と下鴨神社、西に出町桝形商店街、南西に京都御所。",
+  "出町は若狭からの鯖が届いた鯖街道の京都側の入口とされ、商店街にはいまも鯖寿司の店があります。下鴨神社は葵祭（5月15日）の舞台です。",
+  "名物は出町ふたばの豆餅、加茂みたらし茶屋のみたらし団子、満寿形屋の鯖寿司。いずれも手頃な価格です。"
+ ],
+ "town_en": [
+  "The town of the 'Kamo delta', where the Kamo and Takano rivers join; terminus of Keihan's Oto Line and the Eizan Railway, with Tadasu-no-mori and Shimogamo Shrine to the north, the Masugata arcade to the west and the Imperial Palace to the south-west.",
+  "Demachi is described as the Kyoto end of the Saba Kaido, where mackerel arrived from Wakasa; mackerel sushi is still sold on the arcade. Shimogamo Shrine is a stage of the Aoi Matsuri (15 May).",
+  "Specialities are Futaba's mame-mochi, Kamo Mitarashi Chaya's dango and Masugataya's mackerel sushi — all modestly priced."
+ ],
+ "sight_notes": {
+  "delta": {
+   "tip_ja": "出町柳駅前の飛び石が最もよく知られ、賀茂川・高野川の両方に亀・千鳥・舟の形の石があります。",
+   "tip_en": "The stones by Demachiyanagi station are the best known: turtles, plovers and boats across both rivers.",
+   "miss_ja": "雨の後は増水して飛び石が渡れないことがあります。",
+   "miss_en": "After rain the river can rise over the stones.",
+   "combo_ja": "出町ふたばは駅から徒歩2〜5分で、豆餅を河原で食べる人が多く見られます。",
+   "combo_en": "Futaba is 2–5 min from the station; many people eat its mame-mochi on the banks.",
+   "src": [
+    "https://tabi-mag.jp/ky0574/",
+    "https://tabi-mag.jp/ky0688/",
+    "https://co-trip.jp/article/616241"
+   ]
+  },
+  "shimogamo": {
+   "tip_ja": "出町柳駅から糺の森の参道を北へ歩いて約10分。",
+   "tip_en": "About 10 min north from Demachiyanagi through the Tadasu forest.",
+   "miss_ja": "7月の土用の頃の御手洗祭（2026年は7月18〜30日、9:00〜20:00、500円）は、御手洗池に足をつけて無病息災を祈る行事です。",
+   "miss_en": "At the Mitarashi Festival around midsummer (18–30 July 2026, 9:00–20:00, ¥500) visitors wade in the pond for good health.",
+   "combo_ja": "門前に加茂みたらし茶屋（水曜休み）。",
+   "combo_en": "Kamo Mitarashi Chaya by the gate (closed Wednesdays).",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4555",
+    "https://discoverjapan-web.com/article/119096"
+   ]
+  },
+  "gosho": {
+   "tip_ja": "入口は西側の清所門。地下鉄今出川駅から歩けます。開門直後の9時台は比較的空いています。",
+   "tip_en": "Enter by the Seishomon gate on the west; walkable from subway Imadegawa.",
+   "miss_ja": "月曜（祝日なら翌日）と12月28日〜1月4日は休み。",
+   "miss_en": "Closed Mondays (next day after a holiday) and 28 Dec–4 Jan.",
+   "src": [
+    "https://livejapan.com/ja/in-kansai/in-pref-kyoto/in-nijo-castle_kyoto-imperial-palace/article-a2000143/",
+    "https://rurubu.jp/andmore/article/20532"
+   ]
+  },
+  "futaba": {
+   "tip_ja": "出町柳駅から徒歩2〜5分。早い時間か電話予約で待ち時間を減らせます。",
+   "tip_en": "2–5 min from Demachiyanagi; going early or phoning ahead shortens the wait.",
+   "miss_ja": "現金のみ。火曜と第4水曜は休み。",
+   "miss_en": "Cash only; closed Tuesdays and the 4th Wednesday.",
+   "src": [
+    "https://ja.kyoto.travel/times/morning/article/single.php?id=589",
+    "https://rurubu.jp/andmore/spot/80026099"
+   ]
+  },
+  "masugata": {
+   "tip_ja": "満寿形屋の鯖寿司は12:00〜15:00、仕込んだ分が売り切れたら終了。開店前から列ができる日もあります。",
+   "tip_en": "Masugataya serves mackerel sushi 12:00–15:00 until it runs out; queues can form before opening.",
+   "src": [
+    "https://intojapanwaraku.com/rock/gourmet-rock/1450/",
+    "https://ssl.tabelog.com/en/kyoto/A2601/A260302/26002790/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "mitarashi-chaya",
+   "band": "walk",
+   "name_ja": "加茂みたらし茶屋",
+   "name_en": "Kamo Mitarashi Chaya",
+   "short_ja": "みたらし団子の発祥とされる店",
+   "short_en": "Said to be where mitarashi dango began",
+   "kind_label_ja": "甘味",
+   "kind_label_en": "Sweets",
+   "lat": 35.0435,
+   "lon": 135.772,
+   "min": 13,
+   "what_ja": "下鴨神社の門前、1922年創業とされる店。串の団子は5つで、先の1つを離して刺し、人の頭と体に見立てたとされます。",
+   "what_en": "Founded 1922 by Shimogamo's gate; five dango on a skewer with the top one set apart, said to represent head and body.",
+   "do_ja": [
+    "みたらし団子"
+   ],
+   "do_en": [
+    "Mitarashi dango"
+   ],
+   "route_ja": "出町柳駅から下鴨神社を抜けて北へ徒歩約13分",
+   "route_en": "About 13 min north of Demachiyanagi past the shrine",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "9:30〜夕方（掲載で18:30〜20:00と異なります）、水曜休み（祝日は営業）",
+   "last_en": "9:30 to evening (listings vary 18:30–20:00); closed Wednesdays except holidays",
+   "cost_ja": "団子は数百円",
+   "cost_en": "A few hundred yen",
+   "yen": 0,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://discoverjapan-web.com/article/119096",
+    "https://www.veltra.com/jp/yokka/article/mitarashi-dango-day/"
+   ]
+  },
+  {
+   "id": "gion-dm",
+   "band": "30",
+   "name_ja": "祇園",
+   "name_en": "Gion",
+   "short_ja": "京阪で乗り換えなし",
+   "short_en": "Direct on Keihan",
+   "kind_label_ja": "花街",
+   "kind_label_en": "Geisha district",
+   "lat": 35.0037,
+   "lon": 135.7752,
+   "min": 10,
+   "what_ja": "花見小路、八坂神社、白川。",
+   "what_en": "Hanamikoji, Yasaka Shrine, Shirakawa.",
+   "do_ja": [
+    "花見小路",
+    "八坂神社"
+   ],
+   "do_en": [
+    "Hanamikoji",
+    "Yasaka Shrine"
+   ],
+   "route_ja": "京阪鴨東線・本線で出町柳から祇園四条（約10分）",
+   "route_en": "Keihan from Demachiyanagi to Gion-Shijo (about 10 min)",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "夜まで本数があります",
+   "last_en": "Trains run late",
+   "cost_ja": "京阪で200円前後",
+   "cost_en": "About ¥200",
+   "yen": 210,
+   "season_ja": "祇園祭は7月",
+   "season_en": "Gion Matsuri in July",
+   "src": [
+    "https://ja.kyoto.travel/event/major/gion/"
+   ],
+   "area": "gion"
+  },
+  {
+   "id": "gojo-dm",
+   "band": "30",
+   "name_ja": "清水寺と六道の辻",
+   "name_en": "Kiyomizu-dera & Rokudo",
+   "short_ja": "京阪で南へ",
+   "short_en": "South on Keihan",
+   "kind_label_ja": "寺",
+   "kind_label_en": "Temples",
+   "lat": 34.996,
+   "lon": 135.7685,
+   "min": 7,
+   "what_ja": "清水五条駅から六波羅蜜寺、六道珍皇寺、五条坂を上って清水寺。",
+   "what_en": "From Kiyomizu-Gojo to Rokuharamitsu-ji, Rokudo Chinno-ji and up Gojo-zaka to Kiyomizu-dera.",
+   "do_ja": [
+    "空也上人像（600円）",
+    "幽霊子育飴"
+   ],
+   "do_en": [
+    "Statue of Kuya (¥600)",
+    "Ghost candy"
+   ],
+   "route_ja": "京阪本線で出町柳から清水五条（約7分）",
+   "route_en": "Keihan from Demachiyanagi to Kiyomizu-Gojo (about 7 min)",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "寺は夕方まで",
+   "last_en": "Temples close late afternoon",
+   "cost_ja": "京阪で200円前後",
+   "cost_en": "About ¥200",
+   "yen": 210,
+   "season_ja": "8月7〜10日は六道まいり",
+   "season_en": "Rokudo Mairi 7–10 August",
+   "src": [
+    "https://serai.jp/tour/1131924",
+    "https://co-trip.jp/spot/46906"
+   ],
+   "area": "gojo"
+  },
+  {
+   "id": "fushimi-inari-dm",
+   "band": "30",
+   "name_ja": "伏見稲荷大社",
+   "name_en": "Fushimi Inari Taisha",
+   "short_ja": "京阪で乗り換えなし",
+   "short_en": "Direct on Keihan",
+   "kind_label_ja": "神社",
+   "kind_label_en": "Shrine",
+   "lat": 34.9671,
+   "lon": 135.7727,
+   "min": 19,
+   "what_ja": "朱の鳥居が山へ続く稲荷社の総本宮。",
+   "what_en": "The head Inari shrine with torii tunnels.",
+   "do_ja": [
+    "千本鳥居"
+   ],
+   "do_en": [
+    "Senbon torii"
+   ],
+   "route_ja": "京阪本線で出町柳から伏見稲荷（約19分）",
+   "route_en": "Keihan from Demachiyanagi to Fushimi-Inari (about 19 min)",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "境内は24時間",
+   "last_en": "Grounds open 24 h",
+   "cost_ja": "京阪で270円前後",
+   "cost_en": "About ¥270",
+   "yen": 270,
+   "season_ja": "初詣は1月1〜3日",
+   "season_en": "New Year 1–3 January",
+   "src": [
+    "https://inari.jp/"
+   ],
+   "area": "fushimi-inari"
+  },
+  {
+   "id": "kurama-dm",
+   "band": "30",
+   "name_ja": "鞍馬と貴船",
+   "name_en": "Kurama & Kibune",
+   "short_ja": "叡山電車で山へ",
+   "short_en": "Eizan Railway to the hills",
+   "kind_label_ja": "山の寺社",
+   "kind_label_en": "Mountain temples",
+   "lat": 35.1159,
+   "lon": 135.7707,
+   "min": 29,
+   "what_ja": "鞍馬寺から木の根道を越えて貴船神社へ。夏は貴船の川床。",
+   "what_en": "Kurama-dera over the root path to Kifune Shrine; riverside dining at Kibune in summer.",
+   "do_ja": [
+    "鞍馬寺",
+    "貴船神社"
+   ],
+   "do_en": [
+    "Kurama-dera",
+    "Kifune Shrine"
+   ],
+   "route_ja": "叡山電車鞍馬線で出町柳から鞍馬（約29分）。貴船は貴船口からバス",
+   "route_en": "Eizan Railway Kurama Line from Demachiyanagi to Kurama (about 29 min); Kibune by bus from Kibuneguchi",
+   "freq_ja": "1時間に数本",
+   "freq_en": "Several an hour",
+   "last_ja": "山は夕方早く暗くなります",
+   "last_en": "Dark early in the hills",
+   "cost_ja": "「地下鉄&えいでん 鞍馬・貴船日帰りきっぷ」2,100円もあります",
+   "cost_en": "A Subway & Eiden Kurama-Kibune day pass (¥2,100) is sold",
+   "yen": 2100,
+   "season_ja": "紅葉は11月",
+   "season_en": "Autumn colour in November",
+   "src": [
+    "https://www.keihan.co.jp/traffic/valueticket/ticket/kuramakifune/",
+    "https://kyoto.travel/tw/info/transportation/kurama_kibune.html"
+   ],
+   "area": "kurama"
+  },
+  {
+   "id": "hiei-dm",
+   "band": "90",
+   "name_ja": "比叡山延暦寺",
+   "name_en": "Enryaku-ji (Mt Hiei)",
+   "short_ja": "叡山電車とケーブル",
+   "short_en": "Eizan Railway and cable car",
+   "kind_label_ja": "山の寺",
+   "kind_label_en": "Mountain temple",
+   "lat": 35.0705,
+   "lon": 135.841,
+   "min": 60,
+   "what_ja": "叡山電車で八瀬比叡山口、ケーブルとロープウェイで比叡山へ。延暦寺の根本中堂。",
+   "what_en": "Eizan Railway to Yase-Hieizanguchi, then cable car and ropeway up Mt Hiei to Enryaku-ji's Konpon Chudo.",
+   "do_ja": [
+    "根本中堂",
+    "山頂からの琵琶湖"
+   ],
+   "do_en": [
+    "Konpon Chudo",
+    "Lake Biwa from the top"
+   ],
+   "route_ja": "叡山電車叡山本線で八瀬比叡山口、叡山ケーブル・ロープウェイ、シャトルバス（合わせて約1時間）",
+   "route_en": "Eizan main line to Yase-Hieizanguchi, cable car, ropeway and shuttle bus (about 1 h in all)",
+   "freq_ja": "ケーブルは30分おきほど",
+   "freq_en": "Cable car about every 30 min",
+   "last_ja": "ケーブルは冬に運休期間があります",
+   "last_en": "The cable car has a winter break",
+   "cost_ja": "電車とケーブル・ロープウェイで片道1,500円前後",
+   "cost_en": "About ¥1,500 one way",
+   "yen": 1500,
+   "season_ja": "冬はケーブル運休に注意",
+   "season_en": "Check winter cable-car closures",
+   "src": [
+    "https://www.keihan.co.jp/traffic/valueticket/ticket/kuramakifune/",
+    "https://kyoto.travel/tw/info/transportation/kurama_kibune.html"
+   ]
+  },
+  {
+   "id": "ohara-dm",
+   "band": "90",
+   "name_ja": "大原",
+   "name_en": "Ohara",
+   "short_ja": "バスで北の里へ",
+   "short_en": "Bus to the northern valley",
+   "kind_label_ja": "山里",
+   "kind_label_en": "Mountain village",
+   "lat": 35.1185,
+   "lon": 135.834,
+   "min": 45,
+   "what_ja": "三千院、宝泉院、しば漬けの里。",
+   "what_en": "Sanzen-in, Hosen-in and the shibazuke pickle valley.",
+   "do_ja": [
+    "三千院",
+    "宝泉院の額縁庭園"
+   ],
+   "do_en": [
+    "Sanzen-in",
+    "Hosen-in's framed garden"
+   ],
+   "route_ja": "京都バスで出町柳駅前から大原（約45分）",
+   "route_en": "Kyoto Bus from Demachiyanagi-ekimae to Ohara (about 45 min)",
+   "freq_ja": "1時間に数本",
+   "freq_en": "Several an hour",
+   "last_ja": "最終バスは夜の早い時間",
+   "last_en": "Last buses fairly early",
+   "cost_ja": "京都バスの運賃（均一区間外は追加運賃）",
+   "cost_en": "Kyoto Bus fare (surcharge beyond the flat-fare zone)",
+   "yen": 0,
+   "season_ja": "紅葉は11月",
+   "season_en": "Autumn colour in November",
+   "src": [
+    "https://ja.kyoto.travel/feature/traffic/access.php?id=16"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "mamemochi",
+   "name_ja": "豆餅",
+   "name_en": "Mame-mochi",
+   "what_ja": "赤えんどう豆を混ぜた餅でこしあんを包んだ大福。豆の塩気とあんの甘さ。",
+   "what_en": "Daifuku studded with salted red peas around smooth bean paste.",
+   "order_ja": "名代豆餅",
+   "order_en": "Nadai mame-mochi",
+   "where_ja": "出町ふたば",
+   "where_en": "Demachi Futaba",
+   "season_ja": "通年（季節の餅もあります）",
+   "season_en": "Year-round (plus seasonal cakes)",
+   "src": [
+    "https://ja.kyoto.travel/times/morning/article/single.php?id=589",
+    "https://serai.jp/gourmet/9026/2"
+   ]
+  },
+  {
+   "id": "sabazushi",
+   "name_ja": "鯖寿司",
+   "name_en": "Saba-zushi",
+   "what_ja": "若狭から鯖街道で運ばれた鯖の京都の押し寿司。満寿形屋のものは身が厚いと紹介されています。",
+   "what_en": "Kyoto's pressed mackerel sushi from fish brought down the Saba Kaido; Masugataya's is described as thick-cut.",
+   "order_ja": "鯖寿司ときつねうどん",
+   "order_en": "Saba-zushi with kitsune udon",
+   "where_ja": "満寿形屋（桝形商店街）",
+   "where_en": "Masugataya (Masugata arcade)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://intojapanwaraku.com/rock/gourmet-rock/1450/"
+   ]
+  },
+  {
+   "id": "mitarashi",
+   "name_ja": "みたらし団子",
+   "name_en": "Mitarashi dango",
+   "what_ja": "下鴨神社の御手洗池の水泡をかたどったとされる、甘辛いたれの団子。",
+   "what_en": "Dango in sweet-soy glaze, said to imitate the bubbles of Shimogamo's Mitarashi pond.",
+   "order_ja": "みたらし団子",
+   "order_en": "Mitarashi dango",
+   "where_ja": "加茂みたらし茶屋",
+   "where_en": "Kamo Mitarashi Chaya",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://discoverjapan-web.com/article/119096"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "futaba",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "出町ふたば",
+   "name_en": "Demachi Futaba",
+   "why_ja": "名代豆餅の店。行列は回転が速いと紹介されています。",
+   "why_en": "Home of the famous mame-mochi; the queue is reported to move quickly.",
+   "order_ja": "名代豆餅",
+   "order_en": "Nadai mame-mochi",
+   "price_ja": "1個200円台",
+   "price_en": "About ¥200 each",
+   "hours_ja": "8:30〜17:30",
+   "hours_en": "8:30–17:30",
+   "closed_ja": "火曜・第4水曜",
+   "closed_en": "Tuesdays and the 4th Wednesday",
+   "station_ja": "出町柳駅から徒歩2〜5分（河原町通）",
+   "station_en": "2–5 min from Demachiyanagi (Kawaramachi-dori)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://ja.kyoto.travel/times/morning/article/single.php?id=589",
+    "https://rurubu.jp/andmore/spot/80026099"
+   ]
+  },
+  {
+   "id": "masugataya",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "満寿形屋",
+   "name_en": "Masugataya",
+   "why_ja": "出町桝形商店街の鯖寿司とうどんの店。昼のみ、売り切れまで。",
+   "why_en": "Mackerel sushi and udon on the Masugata arcade — lunch only, until sold out.",
+   "order_ja": "鯖寿司",
+   "order_en": "Saba-zushi",
+   "hours_ja": "12:00〜15:00",
+   "hours_en": "12:00–15:00",
+   "closed_ja": "水曜",
+   "closed_en": "Wednesdays",
+   "station_ja": "出町柳駅から徒歩約5分",
+   "station_en": "About 5 min from Demachiyanagi",
+   "checked": "2026-12-30",
+   "src": [
+    "https://intojapanwaraku.com/rock/gourmet-rock/1450/",
+    "https://ssl.tabelog.com/en/kyoto/A2601/A260302/26002790/"
+   ]
+  },
+  {
+   "id": "kamo-mitarashi",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "加茂みたらし茶屋",
+   "name_en": "Kamo Mitarashi Chaya",
+   "why_ja": "下鴨神社の門前、みたらし団子の発祥とされる店。1922年創業とされます。",
+   "why_en": "By Shimogamo's gate, said to be where mitarashi dango began; founded 1922.",
+   "order_ja": "みたらし団子",
+   "order_en": "Mitarashi dango",
+   "hours_ja": "9:30〜夕方",
+   "hours_en": "9:30 to evening",
+   "closed_ja": "水曜（祝日は営業）",
+   "closed_en": "Wednesdays (open on holidays)",
+   "station_ja": "出町柳駅から徒歩約13分",
+   "station_en": "About 13 min from Demachiyanagi",
+   "checked": "2026-12-30",
+   "src": [
+    "https://discoverjapan-web.com/article/119096",
+    "https://retty.me/restaurant/100000020755/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "aoi",
+   "months": [
+    5
+   ],
+   "name_ja": "葵祭",
+   "name_en": "Aoi Matsuri",
+   "when_ja": "毎年5月15日（雨なら翌日）",
+   "when_en": "15 May (next day if rain)",
+   "what_ja": "京都御所を10:30に出た行列が11:40ごろ下鴨神社に着きます（2026年）。有料観覧席は御所と下鴨神社の参道に設けられます。",
+   "what_en": "The procession leaves the Imperial Palace at 10:30 and reaches Shimogamo around 11:40 (2026); paid seats at the palace and on Shimogamo's approach.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=1005",
+    "https://ja.kyoto.travel/event/major/aoi/request.php"
+   ]
+  },
+  {
+   "id": "mitarashi-fest",
+   "months": [
+    7
+   ],
+   "name_ja": "御手洗祭（足つけ神事）",
+   "name_en": "Mitarashi Festival",
+   "when_ja": "7月の土用の丑の日の前後（2026年は7月18〜30日）",
+   "when_en": "Around the midsummer ox day (18–30 July 2026)",
+   "what_ja": "御手洗池に素足を浸けて献灯。9:00〜20:00、500円。",
+   "what_en": "Wade barefoot in the pond and offer a candle; 9:00–20:00, ¥500.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4555"
+   ]
+  },
+  {
+   "id": "furuhon",
+   "months": [
+    8
+   ],
+   "name_ja": "下鴨納涼古本まつり",
+   "name_en": "Shimogamo summer used-book fair",
+   "when_ja": "8月のお盆（2026年は8月11〜16日）",
+   "when_en": "Mid-August (11–16 Aug 2026)",
+   "what_ja": "糺の森に古書店が並びます。10:00〜17:30。",
+   "what_en": "Second-hand booksellers fill Tadasu-no-mori; 10:00–17:30.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4707"
+   ]
+  },
+  {
+   "id": "yatori",
+   "months": [
+    8
+   ],
+   "name_ja": "矢取神事（夏越神事）",
+   "name_en": "Yatori Shinji",
+   "when_ja": "立秋の前夜（2026年は8月6日）",
+   "when_en": "Eve of the start of autumn (6 Aug 2026)",
+   "what_ja": "御手洗池に立てた斎串を男たちが奪い合う神事。",
+   "what_en": "Men scramble for sacred arrows set in the Mitarashi pond.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4699"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "midweek",
+   "text_ja": "出町ふたばは火曜・第4水曜、満寿形屋と加茂みたらし茶屋は水曜が定休日。火・水曜は名物の店が閉まっていることがあります。",
+   "text_en": "Futaba closes Tuesdays and the 4th Wednesday, Masugataya and Kamo Mitarashi Chaya on Wednesdays, so the signature shops may be shut on Tue/Wed.",
+   "src": [
+    "https://ja.kyoto.travel/times/morning/article/single.php?id=589",
+    "https://intojapanwaraku.com/rock/gourmet-rock/1450/",
+    "https://discoverjapan-web.com/article/119096"
+   ]
+  },
+  {
+   "id": "cash",
+   "text_ja": "「出町ふたば」は現金のみ。",
+   "text_en": "Demachi Futaba is cash only.",
+   "src": [
+    "https://ja.kyoto.travel/times/morning/article/single.php?id=589"
+   ]
+  },
+  {
+   "id": "aoi-seat",
+   "text_ja": "葵祭の下鴨神社参道席は、境内警備のため午前11時までに入場が必要です。",
+   "text_en": "For Aoi Matsuri seats on Shimogamo's approach, entry is required by 11:00.",
+   "src": [
+    "https://ja.kyoto.travel/event/major/aoi/request.php"
+   ]
+  },
+  {
+   "id": "gosho-monday",
+   "text_ja": "京都御所は月曜休み。周りの京都御苑は開いています。",
+   "text_en": "The Imperial Palace closes Mondays; the surrounding park remains open.",
+   "src": [
+    "https://livejapan.com/ja/in-kansai/in-pref-kyoto/in-nijo-castle_kyoto-imperial-palace/article-a2000143/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "豆餅とデルタと下鴨神社",
+   "title_en": "Mame-mochi, the delta and Shimogamo",
+   "steps": [
+    {
+     "t": "8:30",
+     "x_ja": "開店直後の出町ふたばで豆餅",
+     "x_en": "Mame-mochi at Futaba as it opens"
+    },
+    {
+     "t": "9:00",
+     "x_ja": "鴨川デルタの飛び石と河原",
+     "x_en": "The delta's stepping stones and banks"
+    },
+    {
+     "t": "9:45",
+     "x_ja": "糺の森を抜けて下鴨神社",
+     "x_en": "Through Tadasu-no-mori to Shimogamo Shrine"
+    },
+    {
+     "t": "10:45",
+     "x_ja": "加茂みたらし茶屋でみたらし団子",
+     "x_en": "Mitarashi dango at Kamo Mitarashi Chaya"
+    }
+   ],
+   "src": [
+    "https://ja.kyoto.travel/times/morning/article/single.php?id=589",
+    "https://tabi-mag.jp/ky0574/",
+    "https://discoverjapan-web.com/article/119096"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "御所から出町、鞍馬へ",
+   "title_en": "Palace, Demachi and Kurama",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "京都御所（予約不要）",
+     "x_en": "Imperial Palace (no booking)"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "出町桝形商店街",
+     "x_en": "The Masugata arcade"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "満寿形屋で鯖寿司",
+     "x_en": "Mackerel sushi at Masugataya"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "叡山電車で鞍馬へ",
+     "x_en": "Eizan Railway to Kurama"
+    },
+    {
+     "t": "16:00",
+     "x_ja": "貴船口から戻り、夕方の鴨川デルタ",
+     "x_en": "Back via Kibuneguchi to the delta at dusk"
+    }
+   ],
+   "src": [
+    "https://livejapan.com/ja/in-kansai/in-pref-kyoto/in-nijo-castle_kyoto-imperial-palace/article-a2000143/",
+    "https://intojapanwaraku.com/rock/gourmet-rock/1450/",
+    "https://eizandensha.co.jp/"
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "子ども連れ：飛び石と森",
+   "title_en": "With kids: stepping stones and forest",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "鴨川デルタの亀の飛び石",
+     "x_en": "The delta's turtle stones"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "糺の森を歩いて下鴨神社",
+     "x_en": "Walk Tadasu-no-mori to the shrine"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "加茂みたらし茶屋",
+     "x_en": "Kamo Mitarashi Chaya"
+    }
+   ],
+   "src": [
+    "https://tabi-mag.jp/ky0688/",
+    "https://discoverjapan-web.com/article/119096"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日：商店街と御所",
+   "title_en": "Rainy day: arcade and palace",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "アーケードの出町桝形商店街",
+     "x_en": "The covered Masugata arcade"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "満寿形屋で鯖寿司",
+     "x_en": "Mackerel sushi at Masugataya"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "京都御所の建物を見学",
+     "x_en": "The Imperial Palace buildings"
+    }
+   ],
+   "src": [
+    "https://intojapanwaraku.com/rock/gourmet-rock/1450/",
+    "https://rurubu.jp/andmore/article/20532"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "delta-view",
+   "name_ja": "鴨川デルタの先端",
+   "name_en": "Tip of the Kamo delta",
+   "text_ja": "2つの川が合わさる先端から北の山並み。",
+   "text_en": "The northern hills from the point where the two rivers meet.",
+   "best_ja": "夏の夕方",
+   "best_en": "Summer evenings",
+   "src": [
+    "https://tabi-mag.jp/ky0574/"
+   ]
+  },
+  {
+   "id": "tadasu",
+   "name_ja": "糺の森の参道",
+   "name_en": "Tadasu-no-mori approach",
+   "text_ja": "原生林の中を下鴨神社の楼門まで延びる約10分の参道。",
+   "text_en": "A straight path through primeval forest.",
+   "best_ja": "朝",
+   "best_en": "Morning",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4707"
+   ]
+  },
+  {
+   "id": "gosho-view",
+   "name_ja": "御所の紫宸殿",
+   "name_en": "Shishinden",
+   "text_ja": "即位の儀が行われた正殿。",
+   "text_en": "The ceremonial hall where enthronements were held.",
+   "best_ja": "開門直後の9時",
+   "best_en": "At 9:00 opening",
+   "src": [
+    "https://rurubu.jp/andmore/article/20532"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "masugata-st",
+   "name_ja": "出町桝形商店街",
+   "name_en": "Demachi Masugata arcade",
+   "text_ja": "河原町通の西に続くアーケード。鯖寿司の満寿形屋など、地元向けの店が並びます。",
+   "text_en": "A covered arcade west of Kawaramachi-dori with neighbourhood shops such as Masugataya.",
+   "src": [
+    "https://intojapanwaraku.com/rock/gourmet-rock/1450/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-stones",
+   "text_ja": "鴨川デルタの亀の飛び石を、賀茂川側と高野川側の両方渡る。",
+   "text_en": "Cross the turtle stones on both the Kamo and Takano sides.",
+   "src": [
+    "https://tabi-mag.jp/ky0688/"
+   ]
+  },
+  {
+   "id": "mh-futaba",
+   "text_ja": "出町ふたばで名代豆餅を買う（火曜休み）。",
+   "text_en": "Buy Futaba's mame-mochi (closed Tuesdays).",
+   "src": [
+    "https://ja.kyoto.travel/times/morning/article/single.php?id=589"
+   ]
+  },
+  {
+   "id": "mh-tadasu",
+   "text_ja": "糺の森の参道を出町柳駅から下鴨神社まで約10分歩く。",
+   "text_en": "Walk the 10 minutes through Tadasu-no-mori to the shrine.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4707"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-stones",
+   "text_ja": "「飛び石」は段差があり、ベビーカーや車いすでは渡れません。対岸へは橋を利用します。",
+   "text_en": "The stepping stones can't be crossed with a stroller or wheelchair; use the bridges.",
+   "src": [
+    "https://tabi-mag.jp/ky0574/"
+   ]
+  },
+  {
+   "id": "acc-gosho",
+   "text_ja": "「京都御所」は手荷物検査があり、砂利道が多い。",
+   "text_en": "The palace has a bag check and many gravel paths.",
+   "src": [
+    "https://livejapan.com/ja/in-kansai/in-pref-kyoto/in-nijo-castle_kyoto-imperial-palace/article-a2000143/"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

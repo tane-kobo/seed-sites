@@ -1,0 +1,165 @@
+{
+ "tagline_ja": "時代劇の撮影に使われる八幡堀、近江商人の屋敷が並ぶ新町通り、藤森照信設計の草屋根のラコリーナ近江八幡、ヨシ原を舟で進む水郷めぐり、3月の左義長まつり",
+ "tagline_en": "The Hachiman canal used in period dramas, Omi merchants' houses on Shinmachi-dori, La Collina with its grass roof by Terunobu Fujimori, boat trips through the reed beds, and the Sagicho fire festival in March",
+ "intro_ja": "近江八幡は琵琶湖東岸、豊臣秀次が開き近江商人が栄えた町です。八幡山の麓を流れる八幡堀の白雲橋から明治橋付近は時代劇や映画の撮影に使われ、堀沿いに日牟禮八幡宮、山頂へ八幡山ロープウェー。旧市街の新町通りには旧西川家住宅など商家が並びます。郊外にはたねやグループのラコリーナ近江八幡と、西の湖周辺のヨシ原を舟でめぐる水郷めぐり。JR近江八幡駅から旧市街へはバスで約10分です。",
+ "intro_en": "Omi-Hachiman, on Lake Biwa's east shore, was founded by Toyotomi Hidetsugu and prospered with the Omi merchants. The stretch of the Hachiman canal from Hakuun Bridge to Meiji Bridge is a favourite location for period dramas and films, with Himure Hachimangu shrine beside it and a ropeway up Mt Hachiman. Merchant houses such as the former Nishikawa residence line Shinmachi-dori. On the outskirts are Taneya's La Collina and boat trips through the reed beds of Nishinoko. The old town is about 10 minutes by bus from JR Omi-Hachiman station.",
+ "known_for": [
+  "history",
+  "sweets",
+  "nature",
+  "festivals"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "calm",
+  "night": "quiet",
+  "best_time_ja": "3月の左義長まつり、4月の八幡堀の桜、初夏の水郷",
+  "best_time_en": "The Sagicho festival in March, canal cherries in April, the water country in early summer"
+ },
+ "stay_if_ja": [
+  "左義長まつりの夜の奉火を見る",
+  "滋賀の湖東を回る"
+ ],
+ "stay_if_en": [
+  "Seeing the Sagicho bonfires at night",
+  "Touring eastern Shiga"
+ ],
+ "skip_if_ja": [
+  "駅前だけで回る：旧市街は駅から約2km離れています"
+ ],
+ "skip_if_en": [
+  "Staying by the station — the old town is about 2 km away"
+ ],
+ "highlights": [
+  {
+   "id": "hachimanbori",
+   "name_ja": "八幡堀",
+   "name_en": "Hachiman canal",
+   "type": "street",
+   "desc_ja": "八幡山の麓を流れる堀。白雲橋から明治橋付近は時代劇や映画の撮影に使われます。散策の目安45〜60分。",
+   "desc_en": "A canal at the foot of Mt Hachiman; the Hakuun–Meiji Bridge stretch is used for period dramas and films. Allow 45–60 minutes.",
+   "mins": 60,
+   "cost_ja": "無料（八幡堀めぐりの舟は大人1,500円）",
+   "cost_en": "Free (canal boat ¥1,500)",
+   "fee": 0,
+   "when_ja": "舟は10:00〜16:00",
+   "when_en": "Boats 10:00–16:00",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Hachiman-bori",
+   "wikipedia_en": "",
+   "lat": 35.138,
+   "lon": 136.088
+  },
+  {
+   "id": "collina",
+   "name_ja": "ラコリーナ近江八幡",
+   "name_en": "La Collina Omi-Hachiman",
+   "type": "dining",
+   "desc_ja": "たねやグループの施設。藤森照信設計の草屋根のメインショップ、カフェで焼きたてのバームクーヘン。",
+   "desc_en": "Taneya Group's complex, with Terunobu Fujimori's grass-roofed main shop and freshly baked baumkuchen in the café.",
+   "mins": 90,
+   "cost_ja": "入場無料",
+   "cost_en": "Free entry",
+   "fee": 0,
+   "when_ja": "9:00〜18:00（フードコンテナ10:00〜17:00）、1月1日休み",
+   "when_en": "9:00–18:00 (food containers 10:00–17:00); closed 1 January",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "La Collina Omihachiman",
+   "wikipedia_en": "",
+   "lat": 35.1395,
+   "lon": 136.071,
+   "official_url": "https://taneya.jp/la_collina/"
+  },
+  {
+   "id": "shinmachi",
+   "name_ja": "新町通りと旧西川家住宅",
+   "name_en": "Shinmachi-dori & former Nishikawa residence",
+   "type": "history",
+   "desc_ja": "近江商人の屋敷が並ぶ通り。旧西川家住宅は豪商の住まい。",
+   "desc_en": "A street of Omi merchants' houses; the Nishikawa residence was a wealthy merchant's home.",
+   "mins": 45,
+   "cost_ja": "旧西川家住宅300円、資料館との共通券500円",
+   "cost_en": "Nishikawa residence ¥300; with the museum ¥500",
+   "fee": 300,
+   "when_ja": "9:00〜16:30、月曜・祝日の翌日休み（4・5・10・11月は無休）",
+   "when_en": "9:00–16:30; closed Mondays and days after holidays (open daily in Apr, May, Oct, Nov)",
+   "book": "no",
+   "tags": [
+    "rainy_day"
+   ],
+   "commons_query": "Omihachiman Shinmachi",
+   "wikipedia_en": "",
+   "lat": 35.1365,
+   "lon": 136.089,
+   "official_url": "https://www.omi8.com/spot/detail_1034.html"
+  },
+  {
+   "id": "suigo",
+   "name_ja": "水郷めぐり",
+   "name_en": "Suigo boat trip",
+   "type": "nature",
+   "desc_ja": "西の湖周辺のヨシ原を舟で進みます。手こぎ船やエンジン船など複数の事業者が運航、所要60〜80分。",
+   "desc_en": "Boats through the reed beds around Nishinoko, run by several operators with hand-rowed or motor boats; 60–80 minutes.",
+   "mins": 80,
+   "cost_ja": "事業者により異なります",
+   "cost_en": "Varies by operator",
+   "fee": 0,
+   "book": "recommended",
+   "tags": [],
+   "commons_query": "Omihachiman Suigo",
+   "wikipedia_en": "",
+   "lat": 35.15,
+   "lon": 136.1,
+   "official_url": "https://www.omi8.com/omihachiman/suigo/"
+  }
+ ],
+ "half_day": [
+  0,
+  2,
+  1
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   3000
+  ],
+  "dinner": [
+   2000,
+   6000
+  ],
+  "drink": [
+   500,
+   900
+  ],
+  "cafe": [
+   500,
+   1200
+  ]
+ },
+ "local_take_ja": "旧市街はJR近江八幡駅から約2km北で、バスで約10分。八幡堀、日牟禮八幡宮、ロープウェー、新町通りは歩いて回れる範囲にまとまっています。ラコリーナのパンショップは11時から、売り切れ次第閉店です。",
+ "local_take_en": "The old town is about 2 km north of JR Omi-Hachiman, roughly 10 minutes by bus. The canal, shrine, ropeway and Shinmachi-dori are all walkable from one another. La Collina's bakery opens at 11:00 and closes when sold out.",
+ "good_to_know_ja": [
+  "京都からJR琵琶湖線で約40分",
+  "旧西川家住宅・資料館などの4館券は大人700円"
+ ],
+ "good_to_know_en": [
+  "About 40 min from Kyoto on the JR Biwako Line",
+  "A four-site ticket (Nishikawa residence, museums) costs ¥700"
+ ],
+ "sources": [
+  "https://www.omi8.com/course/detail_2.html",
+  "https://www.omi8.com/event/detail_1186.html",
+  "https://www.omi8.com/omihachiman/suigo/",
+  "https://www.omi8.com/sightseeing/around/137/",
+  "https://www.omi8.com/spot/detail_1034.html",
+  "https://taneya.jp/la_collina/",
+  "https://www.omi8.com/spot/detail_1141.html",
+  "https://www.nap-camp.com/mag/123907"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

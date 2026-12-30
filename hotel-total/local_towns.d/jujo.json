@@ -1,0 +1,112 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "order": 33,
+ "area": "akabane",
+ "name_ja": "十条",
+ "name_en": "Jujo",
+ "kind_ja": "惣菜の商店街と昭和3年の大衆酒場",
+ "kind_en": "A deli arcade and a 1928 tavern",
+ "hook_ja": "赤羽から埼京線で1駅。陸軍の施設とともに生まれた十条銀座商店街は惣菜の店が多く、駅前には1928年創業の大衆酒場があります。",
+ "hook_en": "One stop from Akabane on the Saikyo Line: the Jujo Ginza arcade, born alongside army facilities, is full of deli shops, and a tavern founded in 1928 stands by the station.",
+ "lat": 35.7606,
+ "lon": 139.7222,
+ "history": [
+  {
+   "text_ja": "十条銀座商店街は、明治30年代後半に陸軍の板橋兵器庫や東京第一陸軍造兵廠が移ってきたことで店が並び始めました。",
+   "text_en": "The Jujo Ginza arcade began in the late 1890s–1900s as army facilities — the Itabashi ordnance depot and the First Tokyo Army Arsenal — moved into the area.",
+   "src": [
+    "https://tabi-mag.jp/tk1673/"
+   ]
+  },
+  {
+   "text_ja": "「大衆酒場 斎藤」は1928年（昭和3年）の開業当時は大きな酒屋で、のちに大衆酒場になりました。",
+   "text_en": "Taishu Sakaba Saito opened in 1928 as a large liquor shop and later became a tavern.",
+   "src": [
+    "https://san-tatsu.jp/articles/91957/",
+    "https://www.nikkan-gendai.com/articles/view/life/368306"
+   ]
+  }
+ ],
+ "enjoy": [
+  {
+   "text_ja": "十条銀座は「惣菜天国」と紹介される商店街で、揚げ物や煮物の店を食べ歩けます（長さは375m・520mと資料で異なります）。",
+   "text_en": "Jujo Ginza is billed as a 'deli paradise': graze on fried and simmered dishes from the shops (sources give its length as 375 m or 520 m).",
+   "src": [
+    "https://tabi-mag.jp/tk1673/",
+    "https://matcha-jp.com/jp/10319"
+   ]
+  },
+  {
+   "text_ja": "斎藤の名物は肉豆腐。北口から徒歩約1分です。",
+   "text_en": "Saito is known for niku-dofu (beef and tofu stew); about 1 minute from the north exit.",
+   "src": [
+    "https://www.nikkan-gendai.com/articles/view/life/368306"
+   ]
+  }
+ ],
+ "hours": [
+  {
+   "text_ja": "「十条銀座」は昼から夕方の買い物の時間が中心の商店街です。",
+   "text_en": "Jujo Ginza is a daytime and early-evening shopping street.",
+   "src": [
+    "https://matcha-jp.com/jp/10319"
+   ]
+  }
+ ],
+ "access": {
+  "text_ja": "JR埼京線の十条駅（赤羽の隣の駅）。十条銀座商店街は北口から、斎藤は北口から徒歩約1分。",
+  "text_en": "JR Saikyo Line Jujo Station, next to Akabane. Jujo Ginza starts from the north exit; Saito is about 1 minute from it.",
+  "src": [
+   "https://www.nikkan-gendai.com/articles/view/life/368306",
+   "https://tabi-mag.jp/tk1673/"
+  ]
+ },
+ "streets": [
+  {
+   "name_ja": "十条銀座商店街",
+   "name_en": "Jujo Ginza arcade",
+   "text_ja": "惣菜の店の多いアーケード。",
+   "text_en": "Covered arcade full of deli shops.",
+   "src": [
+    "https://tabi-mag.jp/tk1673/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "saito",
+   "type": "shop",
+   "cat": "izakaya",
+   "name_ja": "大衆酒場 斎藤",
+   "name_en": "Taishu Sakaba Saito",
+   "why_ja": "1928年創業。酒屋から始まった大衆酒場です。",
+   "why_en": "Founded in 1928 as a liquor shop, now a classic tavern.",
+   "order_ja": "肉豆腐",
+   "order_en": "Niku-dofu",
+   "station_ja": "JR 十条駅 北口から徒歩約1分",
+   "station_en": "About 1 min walk from the north exit of JR Jujo",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.nikkan-gendai.com/articles/view/life/368306",
+    "https://san-tatsu.jp/articles/91957/"
+   ]
+  }
+ ],
+ "etiquette": [
+  {
+   "text_ja": "小さな惣菜店や酒場は現金のみの店が多く、千円札を用意すると支払いがすみやかです。",
+   "text_en": "Small delis and taverns are often cash-only; carry ¥1,000 notes.",
+   "src": [
+    "https://getnavi.jp/gourmet/889496/"
+   ]
+  },
+  {
+   "text_ja": "老舗の酒場では「大人数で押しかけない」のが基本のマナーとされます。",
+   "text_en": "At old taverns, avoid arriving as a large group.",
+   "src": [
+    "https://news.mynavi.jp/premium/article/liquor-4/"
+   ]
+  }
+ ]
+}

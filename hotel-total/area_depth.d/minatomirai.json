@@ -1,0 +1,759 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "桜木町駅から海側の埋め立ての新しい街。ランドマークタワーと観覧車、汽車道で渡る新港地区に赤レンガ倉庫とカップヌードルミュージアム、その先が大さん橋。",
+  "桜木町からロープウェイ（エアキャビン、片道約5分）、横浜駅東口から水上バスのシーバスで、海から入ることもできます。",
+  "横浜美術館は2025年2月に全館再開（木曜休館）。カップヌードルミュージアムは火曜休館。冬は赤レンガのクリスマスマーケット。"
+ ],
+ "town_en": [
+  "The new waterfront district seaward of Sakuragicho: Landmark Tower and the big wheel, then across the Kishamichi promenade to Shinko with the Red Brick Warehouses and the Cup Noodles Museum, and on to Osanbashi Pier.",
+  "You can arrive by sea on the Seabass water bus from the east exit of Yokohama Station. Or ride the Air Cabin ropeway from Sakuragicho, about 5 min.",
+  "Yokohama Museum of Art fully reopened in February 2025 (closed Thursdays); the Cup Noodles Museum closes Tuesdays. In winter the Red Brick Warehouses host a Christmas market."
+ ],
+ "sight_notes": {
+  "cupnoodles": {
+   "tip_ja": "入館大人500円、高校生以下無料。マイカップヌードルファクトリーは1食500円で、当日の時間指定の整理券（先着）。着いたら最初に整理券を取る。",
+   "tip_en": "Entry ¥500 adults, free for high-schoolers and under. My Cup Noodles Factory costs ¥500 per cup with same-day timed tickets (first come) — grab one first thing.",
+   "miss_ja": "火曜休館（祝日なら翌日）、年末年始休館。",
+   "miss_en": "Closed Tuesdays (next day after a holiday) and at New Year.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail/ar0314s06428/data.html",
+    "https://www.welcome.city.yokohama.jp/spot/details.php?bbid=756"
+   ]
+  },
+  "redbrick": {
+   "tip_ja": "冬はクリスマスマーケット（2026年は11月20日〜12月25日、入場500円から、高さ約11mの生木のツリー）。",
+   "tip_en": "Christmas market in winter (20 Nov–25 Dec 2026, entry from ¥500, with an 11 m living tree).",
+   "src": [
+    "https://rurubu.jp/andmore/article/25694",
+    "https://www.walkerplus.com/article/1451114/"
+   ]
+  },
+  "cosmoworld": {
+   "tip_ja": "エアキャビンと観覧車コスモクロック21のセット券（片道セット大人1,700円、往復セット2,500円）。",
+   "tip_en": "Combined Air Cabin + Cosmo Clock 21 tickets: ¥1,700 one-way set, ¥2,500 return set.",
+   "src": [
+    "https://matcha-jp.com/jp/27324"
+   ]
+  },
+  "osanbashi": {
+   "tip_ja": "屋上の芝生とウッドデッキは24時間開放。みなとみらいの夜景を正面から見る場所。",
+   "tip_en": "The rooftop lawns and wooden decks are open around the clock — the place to see the Minato Mirai skyline head-on at night.",
+   "src": [
+    "https://www.nap-camp.com/mag/112095",
+    "https://www.welcome.city.yokohama.jp/spot/details.php?bbid=179"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "aircabin",
+   "band": "walk",
+   "name_ja": "YOKOHAMA AIR CABIN",
+   "name_en": "Yokohama Air Cabin",
+   "kind_label_ja": "都市のロープウェイ",
+   "kind_label_en": "Urban ropeway",
+   "lat": 35.452,
+   "lon": 139.6325,
+   "min": 1,
+   "what_ja": "桜木町駅前と新港の運河パーク駅を結ぶ全長約630mのロープウェイ。",
+   "what_en": "A 630 m ropeway from Sakuragicho Station to Unga Park on the Shinko side.",
+   "do_ja": [
+    "汽車道と運河を見下ろす"
+   ],
+   "do_en": [
+    "Look down on Kishamichi and the canal"
+   ],
+   "route_ja": "JR・市営地下鉄 桜木町駅前から運河パーク駅まで片道約5分",
+   "route_en": "About 5 min from Sakuragicho Station to Unga Park",
+   "freq_ja": "次々に来るゴンドラ",
+   "freq_en": "Continuous gondolas",
+   "last_ja": "10:00〜21:00の掲載（季節・曜日で変わる）",
+   "last_en": "Listed 10:00–21:00 (varies by season and day)",
+   "cost_ja": "片道大人1,000円・往復1,800円、子ども片道500円",
+   "cost_en": "¥1,000 one way, ¥1,800 return; children ¥500 one way",
+   "season_ja": "強風の日は止まる。小学生以下だけでは乗れません",
+   "season_en": "Stops in strong wind; under-12s must be accompanied",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail/ar0314s406076/data.html",
+    "https://matcha-jp.com/jp/27324",
+    "https://www.welcome.city.yokohama.jp/spot/details.php?bbid=872"
+   ],
+   "yen": 1000
+  },
+  {
+   "id": "nipponmaru",
+   "band": "walk",
+   "name_ja": "帆船日本丸・横浜みなと博物館",
+   "name_en": "Nippon Maru & Port Museum",
+   "kind_label_ja": "昭和の練習帆船",
+   "kind_label_en": "Showa-era training tall ship",
+   "lat": 35.4535,
+   "lon": 139.6345,
+   "min": 5,
+   "what_ja": "1930年に造られた練習帆船。年に約12回、すべての帆を広げる「総帆展帆」の日があります。",
+   "what_en": "A training tall ship built in 1930; about 12 times a year all its sails are set ('sohan tenpan').",
+   "do_ja": [
+    "船内の見学",
+    "総帆展帆の日"
+   ],
+   "do_en": [
+    "Tour the ship",
+    "A full-sail day"
+   ],
+   "route_ja": "JR桜木町駅から徒歩5分",
+   "route_en": "5 min on foot from JR Sakuragicho",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "10:00〜17:00（入館16:30まで）、月曜休館（祝日なら翌平日）",
+   "last_en": "10:00–17:00 (last entry 16:30); closed Mondays (next weekday after a holiday)",
+   "cost_ja": "共通券一般800円、65歳以上600円、小中高300円",
+   "cost_en": "Combined ticket ¥800, over 65 ¥600, school-age ¥300",
+   "season_ja": "総帆展帆は年約12回（悪天候は中止）",
+   "season_en": "Full sail about 12 times a year (cancelled in bad weather)",
+   "src": [
+    "https://kanagawa-kankou.or.jp/spot/10",
+    "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw5977"
+   ],
+   "yen": 800
+  },
+  {
+   "id": "yma",
+   "band": "walk",
+   "name_ja": "横浜美術館",
+   "name_en": "Yokohama Museum of Art",
+   "kind_label_ja": "丹下健三設計の美術館",
+   "kind_label_en": "Kenzo Tange's art museum",
+   "lat": 35.457,
+   "lon": 139.6309,
+   "min": 3,
+   "what_ja": "改修で2021年から休館し、2025年2月8日に全館オープン。大きな吹き抜けのグランドギャラリー。",
+   "what_en": "Closed for renovation from 2021 and fully reopened on 8 February 2025, with its huge Grand Gallery atrium.",
+   "do_ja": [
+    "グランドギャラリー",
+    "企画展"
+   ],
+   "do_en": [
+    "The Grand Gallery",
+    "Exhibitions"
+   ],
+   "route_ja": "みなとみらい線 みなとみらい駅3番出口からマークイズ経由で徒歩3分",
+   "route_en": "3 min from Minatomirai Station exit 3 via MARK IS",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "10:00〜18:00（入館17:30まで）、木曜休館、年末年始休館",
+   "last_en": "10:00–18:00 (last entry 17:30); closed Thursdays and at New Year",
+   "cost_ja": "展覧会で違う（2025〜26年冬の展覧会は一般2,000円）",
+   "cost_en": "Varies (winter 2025–26 show ¥2,000)",
+   "season_ja": "雨の日に",
+   "season_en": "Good on rainy days",
+   "src": [
+    "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw12772",
+    "https://www.museum.or.jp/news/119997"
+   ]
+  },
+  {
+   "id": "seabass",
+   "band": "walk",
+   "name_ja": "水上バス シーバス",
+   "name_en": "Seabass water bus",
+   "kind_label_ja": "横浜駅から海の上を",
+   "kind_label_en": "Across the harbour from Yokohama Station",
+   "lat": 35.4586,
+   "lon": 139.637,
+   "min": 10,
+   "what_ja": "横浜駅東口（ベイクォーター）・みなとみらい（ぷかりさん橋）・ハンマーヘッド・ピア赤レンガ・山下公園を結ぶ水上バス。",
+   "what_en": "A water bus linking Yokohama Station east exit (Bay Quarter), Minato Mirai (Pukari Pier), Hammerhead, Pier Akarenga and Yamashita Park.",
+   "do_ja": [
+    "海からみなとみらいの街並み"
+   ],
+   "do_en": [
+    "Minato Mirai from the water"
+   ],
+   "route_ja": "Y Cruiseのシーバス。横浜駅東口〜山下公園は最長で片道35分",
+   "route_en": "Y Cruise's Seabass; Yokohama Station east exit to Yamashita Park up to 35 min",
+   "freq_ja": "各乗り場1時間に1〜3本",
+   "freq_en": "1–3 per hour at each pier",
+   "last_ja": "乗り場で最終便を確かめる",
+   "last_en": "Check the last boat at the pier",
+   "cost_ja": "横浜駅東口〜ピア赤レンガ800円（2022年の掲載）、現金かICカード",
+   "cost_en": "Yokohama Sta.–Pier Akarenga ¥800 (2022 listing); cash or IC card",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/article/17193",
+    "https://www.welcome.city.yokohama.jp/ride/ride3.php"
+   ],
+   "yen": 800
+  },
+  {
+   "id": "bashamichi",
+   "band": "walk",
+   "name_ja": "馬車道",
+   "name_en": "Bashamichi",
+   "kind_label_ja": "開港の頃の洋館の通り",
+   "kind_label_en": "Street of port-era Western buildings",
+   "lat": 35.4497,
+   "lon": 139.6359,
+   "min": 10,
+   "what_ja": "開港の頃に外国人の馬車が通った道。れんがの歩道に神奈川県立歴史博物館（旧横浜正金銀行）と明治の洋館を模した喫茶の馬車道十番館。",
+   "what_en": "The road where foreigners' carriages ran in the port's early days, with brick pavements, the Kanagawa Prefectural Museum (old Yokohama Specie Bank) and the Meiji-style Bashamichi Jubankan café.",
+   "do_ja": [
+    "馬車道十番館の喫茶",
+    "旧横浜正金銀行の建物"
+   ],
+   "do_en": [
+    "Tea at Bashamichi Jubankan",
+    "The old Specie Bank building"
+   ],
+   "route_ja": "みなとみらい線 馬車道駅から徒歩3分、市営地下鉄 関内駅から徒歩1分",
+   "route_en": "3 min from Bashamichi Station (Minatomirai Line), 1 min from Kannai (Blue Line)",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/レストラン/yokohama-jyubankan",
+    "https://kinarino.jp/cat8/27702"
+   ],
+   "area": "kannai",
+   "yen": 0
+  },
+  {
+   "id": "chinatown-mm",
+   "band": "30",
+   "name_ja": "横浜中華街・山下公園",
+   "name_en": "Chinatown & Yamashita Park",
+   "kind_label_ja": "中華街と港の公園",
+   "kind_label_en": "Chinatown and the harbour park",
+   "lat": 35.443,
+   "lon": 139.646,
+   "min": 14,
+   "what_ja": "詳しくは関内・中華街のページへ。大さん橋から山下公園へ海沿いを歩いても行けます。",
+   "what_en": "See the Kannai & Chinatown page — or walk along the water from Osanbashi to Yamashita Park.",
+   "do_ja": [
+    "中華街",
+    "山下公園と氷川丸"
+   ],
+   "do_en": [
+    "Chinatown",
+    "Yamashita Park and Hikawa Maru"
+   ],
+   "route_ja": "みなとみらい線でみなとみらい駅から元町・中華街駅へ。JR根岸線経由なら関内まで約14分",
+   "route_en": "Minatomirai Line from Minatomirai to Motomachi-Chukagai; or about 14 min to Kannai via the JR Negishi Line",
+   "freq_ja": "数分ごと",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "運賃のみ",
+   "cost_en": "Fare only",
+   "season_ja": "11〜2月の春節燈花",
+   "season_en": "Spring Festival lanterns Nov–Feb",
+   "src": [
+    "https://www.welcome.city.yokohama.jp/chinatown/"
+   ],
+   "area": "kannai"
+  },
+  {
+   "id": "noge-mm",
+   "band": "30",
+   "name_ja": "野毛の飲み屋街",
+   "name_en": "Noge drinking district",
+   "kind_label_ja": "600軒の飲み屋",
+   "kind_label_en": "600-odd bars",
+   "lat": 35.4497,
+   "lon": 139.629,
+   "min": 5,
+   "what_ja": "桜木町駅の山側、戦後の闇市から続く600軒以上の飲食店の街。4月の野毛大道芸。",
+   "what_en": "On the hill side of Sakuragicho, more than 600 bars and eateries descended from a post-war black market; street-performance festival in April.",
+   "do_ja": [
+    "はしご酒",
+    "野毛大道芸（4月）"
+   ],
+   "do_en": [
+    "Bar-hopping",
+    "Noge Street Performance (April)"
+   ],
+   "route_ja": "JR桜木町駅から徒歩5分",
+   "route_en": "5 min on foot from JR Sakuragicho",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "1軒1,500〜3,000円ほど",
+   "cost_en": "About ¥1,500–3,000 per bar",
+   "season_ja": "4月の大道芸",
+   "season_en": "April street performers",
+   "src": [
+    "https://rurubu.jp/andmore/spot/20001593",
+    "https://kanagawa-kankou.or.jp/features/567"
+   ]
+  },
+  {
+   "id": "shibuya-mm",
+   "band": "90",
+   "name_ja": "渋谷へ直通",
+   "name_en": "Direct to Shibuya",
+   "kind_label_ja": "東横線の直通",
+   "kind_label_en": "Through trains on the Toyoko Line",
+   "lat": 35.658,
+   "lon": 139.7016,
+   "min": 32,
+   "what_ja": "みなとみらい線は東急東横線と直通。渋谷まで乗り換えなし。",
+   "what_en": "The Minatomirai Line runs through onto the Tokyu Toyoko Line — no change to Shibuya.",
+   "do_ja": [
+    "渋谷"
+   ],
+   "do_en": [
+    "Shibuya"
+   ],
+   "route_ja": "みなとみらい線・東急東横線でみなとみらい駅から渋谷まで約32分",
+   "route_en": "Minatomirai Line / Tokyu Toyoko Line from Minatomirai to Shibuya, about 32 min",
+   "freq_ja": "特急・急行は数分〜10分ごと",
+   "freq_en": "Expresses every few to 10 min",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "運賃のみ",
+   "cost_en": "Fare only",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.welcome.city.yokohama.jp/ride/ride3.php"
+   ],
+   "area": "shibuya"
+  }
+ ],
+ "food": [
+  {
+   "id": "cupnoodle",
+   "name_ja": "自分で作るカップヌードル",
+   "name_en": "Make your own Cup Noodle",
+   "what_ja": "カップに絵を描き、スープと具を選んで自分だけのカップヌードルを作る。1食500円。",
+   "what_en": "Draw on your own cup, choose the soup and toppings — ¥500 per cup.",
+   "order_ja": "マイカップヌードル",
+   "order_en": "My Cup Noodle",
+   "where_ja": "カップヌードルミュージアム（火曜休館）",
+   "where_en": "Cup Noodles Museum (closed Tue)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail/ar0314s06428/data.html"
+   ]
+  },
+  {
+   "id": "biscuit",
+   "name_ja": "馬車道十番館のビスカウト",
+   "name_en": "Bashamichi Jubankan biscuits",
+   "what_ja": "1967年に山手十番館から始まった店の、明治の洋館を模した喫茶。名物のビスカウト。",
+   "what_en": "A café in a Meiji-style Western building run by the company that began with Yamate Jubankan in 1967; its 'biscaut' biscuits are the signature.",
+   "order_ja": "ビスカウト、喫茶のケーキ",
+   "order_en": "Biscaut; cake in the tea room",
+   "where_ja": "馬車道十番館（関内駅から1分）",
+   "where_en": "Bashamichi Jubankan (1 min from Kannai)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://san-tatsu.jp/spots/242093/",
+    "https://www.timeout.jp/tokyo/ja/レストラン/yokohama-jyubankan"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "jubankan",
+   "type": "shop",
+   "cat": "cafe",
+   "name_ja": "馬車道十番館",
+   "name_en": "Bashamichi Jubankan",
+   "why_ja": "明治の洋館を模したれんがの建物の喫茶・レストラン。",
+   "why_en": "A café-restaurant in a brick building modelled on a Meiji Western house.",
+   "order_ja": "ビスカウト、ケーキと紅茶",
+   "order_en": "Biscaut; cake and tea",
+   "hours_ja": "喫茶・売店10:00〜22:00の掲載",
+   "hours_en": "Listed café/shop 10:00–22:00",
+   "station_ja": "市営地下鉄 関内駅から徒歩1分、みなとみらい線 馬車道駅から徒歩3分",
+   "station_en": "1 min from Kannai (Blue Line), 3 min from Bashamichi",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/レストラン/yokohama-jyubankan",
+    "https://www.hotpepper.jp/strJ000104495/"
+   ]
+  },
+  {
+   "id": "noodlesbazaar",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "NOODLES BAZAAR（カップヌードルミュージアム）",
+   "name_en": "Noodles Bazaar, Cup Noodles Museum",
+   "why_ja": "世界の麺を小さな器で食べ歩くフロア。",
+   "why_en": "A floor of small bowls of noodles from around the world.",
+   "order_ja": "世界の麺（ハーフサイズ）",
+   "order_en": "Half-size noodles from around the world",
+   "closed_ja": "火曜（館の休館日）",
+   "closed_en": "Tuesdays (museum closed)",
+   "station_ja": "みなとみらい駅・馬車道駅から徒歩約8分",
+   "station_en": "About 8 min from Minatomirai or Bashamichi",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.welcome.city.yokohama.jp/spot/details.php?bbid=756"
+   ]
+  },
+  {
+   "id": "xmas",
+   "type": "shop",
+   "cat": "market",
+   "name_ja": "Christmas Market in 横浜赤レンガ倉庫",
+   "name_en": "Red Brick Warehouse Christmas Market",
+   "why_ja": "高さ約11mの生木のツリーと約60店のドイツ風の市場。",
+   "why_en": "A German-style market with about 60 stalls and an 11 m living tree.",
+   "order_ja": "ホットワイン、ソーセージ",
+   "order_en": "Mulled wine, sausages",
+   "hours_ja": "2026年は11月20日〜12月25日、11:00〜21:00（12月5日から22:00）",
+   "hours_en": "20 Nov–25 Dec 2026, 11:00–21:00 (to 22:00 from 5 Dec)",
+   "station_ja": "みなとみらい線 馬車道駅・日本大通り駅から徒歩約6分",
+   "station_en": "About 6 min from Bashamichi or Nihon-odori",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/article/25694",
+    "https://www.walkerplus.com/article/1451114/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "xmas-c",
+   "months": [
+    11,
+    12
+   ],
+   "name_ja": "赤レンガ倉庫のクリスマスマーケット",
+   "name_en": "Red Brick Christmas Market",
+   "when_ja": "11月下旬〜12月25日（2026年は11月20日〜）",
+   "when_en": "Late November to 25 December (from 20 Nov in 2026)",
+   "what_ja": "入場500円から。一部は無料エリア。",
+   "what_en": "Entry from ¥500; some areas free.",
+   "src": [
+    "https://rurubu.jp/andmore/article/25694"
+   ]
+  },
+  {
+   "id": "noge-daidogei",
+   "months": [
+    4
+   ],
+   "name_ja": "野毛大道芸",
+   "name_en": "Noge Street Performance",
+   "when_ja": "4月の土日（2026年は4月18・19日）",
+   "when_en": "An April weekend (18–19 Apr 2026)",
+   "what_ja": "1986年に始まった、野毛の通りの大道芸。",
+   "what_en": "Street performers on Noge's streets since 1986.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/20001593",
+    "https://san-tatsu.jp/news/517149/"
+   ]
+  },
+  {
+   "id": "sohan",
+   "months": [
+    4,
+    5,
+    7,
+    9,
+    10,
+    11
+   ],
+   "name_ja": "日本丸の総帆展帆",
+   "name_en": "Nippon Maru full sail",
+   "when_ja": "年に約12回（日程は公式で）",
+   "when_en": "About 12 times a year (dates on the official site)",
+   "what_ja": "10時半ごろに帆を広げ、14時半ごろたたむ。",
+   "what_en": "Sails set around 10:30 and furled around 14:30.",
+   "src": [
+    "https://kanagawa-kankou.or.jp/spot/10",
+    "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw5977"
+   ]
+  },
+  {
+   "id": "chunjie-mm",
+   "months": [
+    1,
+    2
+   ],
+   "name_ja": "春節燈花（中華街）",
+   "name_en": "Spring Festival lanterns, Chinatown",
+   "when_ja": "2026年11月1日〜2027年2月20日",
+   "when_en": "1 Nov 2026–20 Feb 2027",
+   "what_ja": "山下公園から中華街の朝陽門まで約200mの光の道。",
+   "what_en": "A 200 m path of lights from Yamashita Park to Chinatown's Choyomon gate.",
+   "src": [
+    "https://www.welcome.city.yokohama.jp/ja/tourism/eventinfo/ev_detail.php?bid=yw1951"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "closed-days",
+   "text_ja": "カップヌードルミュージアムは火曜、横浜美術館は木曜、日本丸は月曜が休み。全部回るなら水曜か金〜日曜。",
+   "text_en": "Cup Noodles Museum closes Tuesdays, the art museum Thursdays, Nippon Maru Mondays — Wednesday or Friday–Sunday covers all three.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail/ar0314s06428/data.html",
+    "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw12772",
+    "https://kanagawa-kankou.or.jp/spot/10"
+   ]
+  },
+  {
+   "id": "cup-ticket",
+   "text_ja": "マイカップヌードルファクトリーの当日整理券は、休日は早い時間になくなることがあります。",
+   "text_en": "On holidays the same-day My Cup Noodles Factory tickets can run out early.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail/ar0314s06428/data.html"
+   ]
+  },
+  {
+   "id": "aircabin-wind",
+   "text_ja": "エアキャビンは強風で止まります。往復で買う前に天気を確認。",
+   "text_en": "The Air Cabin stops in strong wind — check the weather before buying a return.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail/ar0314s406076/data.html"
+   ]
+  },
+  {
+   "id": "sakuragicho",
+   "text_ja": "みなとみらい線の「みなとみらい駅」とJRの「桜木町駅」は別の駅。ランドマークタワーへはどちらからも歩けます。",
+   "text_en": "Minatomirai Station (Minatomirai Line) and Sakuragicho (JR) are different stations; Landmark Tower is walkable from both.",
+   "src": [
+    "https://www.welcome.city.yokohama.jp/ride/ride3.php"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "子ども連れのみなとみらい（火曜以外）",
+   "title_en": "Minato Mirai with kids (not Tuesday)",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "カップヌードルミュージアムで整理券を取り、マイカップヌードル",
+     "x_en": "Cup Noodles Museum: grab a ticket and make your own cup"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "NOODLES BAZAARで世界の麺",
+     "x_en": "World noodles at Noodles Bazaar"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "運河パーク駅からエアキャビンで桜木町へ（約5分）",
+     "x_en": "Air Cabin from Unga Park to Sakuragicho (about 5 min)"
+    },
+    {
+     "t": "14:30",
+     "x_ja": "帆船日本丸の船内（月曜休館）",
+     "x_en": "Aboard Nippon Maru (closed Mon)"
+    },
+    {
+     "t": "16:00",
+     "x_ja": "コスモワールドの観覧車",
+     "x_en": "The Cosmo World big wheel"
+    }
+   ],
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail/ar0314s06428/data.html",
+    "https://matcha-jp.com/jp/27324",
+    "https://kanagawa-kankou.or.jp/spot/10"
+   ]
+  },
+  {
+   "id": "sea",
+   "kind": "half",
+   "title_ja": "海から入るみなとみらい",
+   "title_en": "Arrive by sea",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "横浜駅東口からシーバスでピア赤レンガへ",
+     "x_en": "Seabass from Yokohama Station east exit to Pier Akarenga"
+    },
+    {
+     "t": "10:45",
+     "x_ja": "赤レンガ倉庫",
+     "x_en": "Red Brick Warehouses"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "大さん橋の屋上で港を見る",
+     "x_en": "Harbour views from Osanbashi's roof"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "馬車道へ歩き、十番館で一休み",
+     "x_en": "Walk to Bashamichi for tea at Jubankan"
+    }
+   ],
+   "src": [
+    "https://rurubu.jp/andmore/article/17193",
+    "https://www.nap-camp.com/mag/112095",
+    "https://www.welcome.city.yokohama.jp/spot/details.php?bbid=179",
+    "https://www.timeout.jp/tokyo/ja/レストラン/yokohama-jyubankan"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "夜景と野毛",
+   "title_en": "Night views and Noge",
+   "steps": [
+    {
+     "t": "17:00",
+     "x_ja": "スカイガーデン（ランドマークタワー69階）で日没",
+     "x_en": "Sunset from Sky Garden, Landmark Tower 69F"
+    },
+    {
+     "t": "18:30",
+     "x_ja": "汽車道を歩いて大さん橋へ、正面からの夜景",
+     "x_en": "Walk Kishamichi to Osanbashi for the skyline head-on"
+    },
+    {
+     "t": "20:00",
+     "x_ja": "桜木町に戻って野毛ではしご酒",
+     "x_en": "Back to Sakuragicho for Noge's bars"
+    }
+   ],
+   "src": [
+    "https://www.nap-camp.com/mag/112095",
+    "https://www.welcome.city.yokohama.jp/spot/details.php?bbid=179",
+    "https://kanagawa-kankou.or.jp/features/567"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日のみなとみらい",
+   "title_en": "Minato Mirai in the rain",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "横浜美術館（木曜休館）",
+     "x_en": "Yokohama Museum of Art (closed Thu)"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "マークイズで昼",
+     "x_en": "Lunch in MARK IS"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "カップヌードルミュージアム（火曜休館）",
+     "x_en": "Cup Noodles Museum (closed Tue)"
+    }
+   ],
+   "src": [
+    "https://www.welcome.city.yokohama.jp/eventinfo/ev_detail.php?bid=yw12772",
+    "https://summer.walkerplus.com/odekake/detail/ar0314s06428/data.html"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "osanbashi-v",
+   "name_ja": "大さん橋の屋上",
+   "name_en": "Osanbashi Pier rooftop",
+   "text_ja": "ランドマークタワー・観覧車・赤レンガを正面に。",
+   "text_en": "Landmark Tower, the wheel and the Red Brick Warehouses straight ahead.",
+   "best_ja": "日没後",
+   "best_en": "After sunset",
+   "src": [
+    "https://www.nap-camp.com/mag/112095",
+    "https://www.welcome.city.yokohama.jp/spot/details.php?bbid=179"
+   ]
+  },
+  {
+   "id": "kishamichi-v",
+   "name_ja": "汽車道",
+   "name_en": "Kishamichi promenade",
+   "text_ja": "旧貨物線の鉄橋と線路を残した海の上の遊歩道。上をエアキャビンが通ります。",
+   "text_en": "A promenade on old freight-line bridges and rails over the water, with the Air Cabin passing overhead.",
+   "best_ja": "夕方",
+   "best_en": "Late afternoon",
+   "src": [
+    "https://matcha-jp.com/jp/27324"
+   ]
+  },
+  {
+   "id": "aircabin-v",
+   "name_ja": "エアキャビンのゴンドラ",
+   "name_en": "An Air Cabin gondola",
+   "text_ja": "運河と汽車道を真上から。",
+   "text_en": "The canal and Kishamichi from directly above.",
+   "best_ja": "夜の照明の時間",
+   "best_en": "When lit at night",
+   "src": [
+    "https://matcha-jp.com/jp/27324"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-cabin",
+   "text_ja": "エアキャビンは小学生以下だけでは乗れません。",
+   "text_en": "Children of primary age or younger cannot ride the Air Cabin alone.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail/ar0314s406076/data.html"
+   ]
+  },
+  {
+   "id": "acc-seabass",
+   "text_ja": "シーバスの山下公園・ピア赤レンガの乗り場にはトイレがないという案内があります。",
+   "text_en": "One guide notes there are no toilets at the Yamashita Park and Pier Akarenga Seabass piers.",
+   "src": [
+    "https://rurubu.jp/andmore/article/17193"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "bashamichi-st",
+   "name_ja": "馬車道",
+   "name_en": "Bashamichi",
+   "text_ja": "れんが敷きの歩道とガス灯の通り。関内駅から1分。",
+   "text_en": "Brick pavements and gas lamps, 1 min from Kannai Station.",
+   "src": [
+    "https://kinarino.jp/cat8/27702"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-cabin",
+   "text_ja": "桜木町からエアキャビンで運河を渡る（片道約5分・1,000円）。",
+   "text_en": "Cross the canal on the Air Cabin from Sakuragicho (¥1,000).",
+   "src": [
+    "https://matcha-jp.com/jp/27324"
+   ]
+  },
+  {
+   "id": "mh-osanbashi",
+   "text_ja": "大さん橋の屋上で夜景（24時間開放）。",
+   "text_en": "Night views from Osanbashi's roof (open 24 hours).",
+   "src": [
+    "https://www.nap-camp.com/mag/112095",
+    "https://www.welcome.city.yokohama.jp/spot/details.php?bbid=179"
+   ]
+  },
+  {
+   "id": "mh-noge",
+   "text_ja": "桜木町駅の山側の野毛で1軒だけ飲んでいく。",
+   "text_en": "One drink in Noge, on the hill side of Sakuragicho.",
+   "src": [
+    "https://kanagawa-kankou.or.jp/features/567"
+   ]
+  }
+ ]
+}

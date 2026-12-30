@@ -1,0 +1,613 @@
+{
+ "town_ja": [
+  "福岡県南部、有明海に近い城下町。町中に張り巡らされた掘割を、船頭が竿で操るどんこ舟が行き来します。",
+  "西鉄柳川駅に近い乗船場から川下りで西へ下ると、柳川藩主立花家の御花（国の名勝「立花氏庭園」）、北原白秋の生家のある沖端の町並み。",
+  "名物は、1681年創業とされる元祖本吉屋が始めたとされるうなぎのせいろ蒸し。1860年創業とされる若松屋など、沖端周辺に老舗が残ります。"
+ ],
+ "town_en": [
+  "A castle town in southern Fukuoka near the Ariake Sea, threaded by moats where boatmen pole 'donko-bune' punts.",
+  "Punt tours run west from landings near Nishitetsu Yanagawa Station to Ohana, the Tachibana lords' residence (a National Place of Scenic Beauty), and the Okinohata quarter with Kitahara Hakushu's birthplace.",
+  "The signature dish is seiro-mushi steamed eel, credited to Ganso Motoyoshiya (said to date from 1681); old houses such as Wakamatsuya (said to date from 1860) remain around Okinohata."
+ ],
+ "sight_notes": {
+  "kawakudari": {
+   "tip_ja": "西鉄柳川駅から徒歩5分、またはシャトルバス3分の乗船場あり。14:30前後で受付終了、以降は貸切のみの会社もあります。",
+   "tip_en": "Landings are 5 min on foot or 3 min by shuttle from Nishitetsu Yanagawa; some operators stop at about 14:30, charter-only afterwards.",
+   "miss_ja": "料金は会社とコースで差があります（40分の周遊1,600円〜、片道2,200円など）。",
+   "miss_en": "Fares vary (40-min loop from ¥1,600; one-way around ¥2,200).",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80038404",
+    "https://www.veltra.com/jp/guide/domestic/spot-domestic/67344/",
+    "https://activityjapan.com/publish/plan/58390"
+   ]
+  },
+  "ohana": {
+   "tip_ja": "西鉄バス「御花前」下車。川下りの終点の沖端に近い位置です。",
+   "tip_en": "Nishitetsu bus to 'Ohana-mae'; close to the punt terminus at Okinohata.",
+   "miss_ja": "2〜4月はさげもんが飾られる会場のひとつ。",
+   "miss_en": "One of the venues hung with sagemon in February–April.",
+   "src": [
+    "https://www.ana.co.jp/zh/tw/japan-travel-planner/fukuoka/0000017.html",
+    "https://www.crossroadfukuoka.jp/areaguide/yanagawa-shi",
+    "https://www.crossroadfukuoka.jp/event/11874"
+   ]
+  },
+  "hakushu": {
+   "tip_ja": "休館日は掲載で異なります（無休、年末年始休みなど）。電話0944-72-6773で確認できます。",
+   "tip_en": "Closing days differ between listings (open daily, closed over New Year); phone 0944-72-6773.",
+   "src": [
+    "https://www.crossroadfukuoka.jp/spot/10848",
+    "https://rurubu.jp/andmore/spot/80038409"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "shokaikyo",
+   "band": "30",
+   "name_ja": "筑後川昇開橋",
+   "name_en": "Chikugo River Lift Bridge",
+   "short_ja": "昇開橋",
+   "short_en": "Lift Bridge",
+   "kind_label_ja": "国の重要文化財の可動橋",
+   "kind_label_en": "Important Cultural Property lift bridge",
+   "lat": 33.2144,
+   "lon": 130.3623,
+   "min": 20,
+   "what_ja": "旧国鉄佐賀線の鋼製の昇開橋（橋長507.2m、2003年に国の重要文化財）。遊歩道として渡れ、中央の可動桁が1日8回昇降します。",
+   "what_en": "The steel lift bridge of the former JNR Saga Line (507.2 m; Important Cultural Property since 2003), now a footpath; the central span rises and lowers eight times a day.",
+   "do_ja": [
+    "遊歩道を歩く（無料）",
+    "可動桁の昇降（9:05〜16:35に8回）",
+    "日没〜22:00のライトアップ"
+   ],
+   "do_en": [
+    "Walk the footpath (free)",
+    "Watch the span move (8 times, 9:05–16:35)",
+    "Illuminated sunset–22:00"
+   ],
+   "route_ja": "西鉄柳川駅から車・バスで約20分",
+   "route_en": "About 20 min by car or bus from Nishitetsu Yanagawa",
+   "freq_ja": "車が一般的",
+   "freq_en": "Usually by car",
+   "last_ja": "遊歩道9:00〜17:00、月曜休み（祝日は翌日）",
+   "last_en": "Footpath 9:00–17:00; closed Mondays (next day after holidays)",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "2026年4月18日に昇降を再開",
+   "season_en": "Lifting resumed 18 Apr 2026",
+   "yen": 0,
+   "src": [
+    "https://www.crossroadfukuoka.jp/spot/11199",
+    "https://www.nippon.com/ja/guide-to-japan/gu011023/",
+    "https://online.bunka.go.jp/db/heritages/detail/158345"
+   ]
+  },
+  {
+   "id": "wakamatsuya",
+   "band": "walk",
+   "name_ja": "うなぎ料理 若松屋",
+   "name_en": "Wakamatsuya",
+   "short_ja": "若松屋",
+   "short_en": "Wakamatsuya",
+   "kind_label_ja": "沖端の老舗のうなぎ店",
+   "kind_label_en": "Old eel house in Okinohata",
+   "lat": 33.1588,
+   "lon": 130.3951,
+   "min": 25,
+   "what_ja": "江戸時代末期（1860年とされる）創業の沖端のうなぎ店。川下りの終点の近く。",
+   "what_en": "An Okinohata eel house from the late Edo period (said to be 1860), near the punt terminus.",
+   "do_ja": [
+    "うなぎのせいろ蒸し"
+   ],
+   "do_en": [
+    "Seiro-mushi eel"
+   ],
+   "route_ja": "川下りの終点・沖端から徒歩、または西鉄バス「御花前」",
+   "route_en": "Walk from the Okinohata punt terminus, or Nishitetsu bus to 'Ohana-mae'",
+   "freq_ja": "徒歩圏",
+   "freq_en": "Walkable",
+   "last_ja": "11:00〜14:30、17:00〜20:00（L.O.19:15）",
+   "last_en": "11:00–14:30, 17:00–20:00 (L.O. 19:15)",
+   "cost_ja": "せいろ蒸しは店で確認",
+   "cost_en": "Check prices",
+   "season_ja": "水曜、第1・第3火曜休み",
+   "season_en": "Closed Wednesdays and 1st & 3rd Tuesdays",
+   "yen": 4500,
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/16534/",
+    "https://www.gltjp.com/en/directory/item/16534/"
+   ]
+  },
+  {
+   "id": "suitengu",
+   "band": "walk",
+   "name_ja": "沖端水天宮",
+   "name_en": "Okinohata Suitengu",
+   "short_ja": "沖端水天宮",
+   "short_en": "Okinohata Suitengu",
+   "kind_label_ja": "5月の舟舞台の祭り",
+   "kind_label_en": "May festival on a floating stage",
+   "lat": 33.1588,
+   "lon": 130.3951,
+   "min": 25,
+   "what_ja": "沖端の掘割沿いの神社。5月の水天宮祭では船上の舞台「三神丸」が運河に浮かび、日没後に囃子と舞が奉納されます。",
+   "what_en": "A canal-side shrine in Okinohata; at its May festival the boat-stage 'Sanjinmaru' floats on the canal with music and dance after dark.",
+   "do_ja": [
+    "5月の水天宮祭"
+   ],
+   "do_en": [
+    "The May festival"
+   ],
+   "route_ja": "西鉄バス「御花前」から徒歩",
+   "route_en": "Walk from Nishitetsu bus 'Ohana-mae'",
+   "freq_ja": "徒歩圏",
+   "freq_en": "Walkable",
+   "last_ja": "祭りの日程は当年の発表で",
+   "last_en": "Check that year's dates",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "5月",
+   "season_en": "May",
+   "yen": 0,
+   "src": [
+    "https://www.crossroadfukuoka.jp/event/13210",
+    "https://www.crossroadfukuoka.jp/en/spot/13210"
+   ]
+  },
+  {
+   "id": "dazaifu",
+   "band": "90",
+   "area": "dazaifu",
+   "name_ja": "太宰府",
+   "name_en": "Dazaifu",
+   "short_ja": "太宰府",
+   "short_en": "Dazaifu",
+   "kind_label_ja": "天満宮の門前町",
+   "kind_label_en": "Tenmangu shrine town",
+   "lat": 33.519,
+   "lon": 130.535,
+   "min": 45,
+   "what_ja": "太宰府天満宮と梅ヶ枝餅の参道。",
+   "what_en": "Dazaifu Tenmangu and its umegae-mochi approach.",
+   "do_ja": [
+    "太宰府天満宮",
+    "梅ヶ枝餅"
+   ],
+   "do_en": [
+    "Dazaifu Tenmangu",
+    "Umegae-mochi"
+   ],
+   "route_ja": "西鉄天神大牟田線で西鉄二日市、太宰府線に乗り換え",
+   "route_en": "Nishitetsu Tenjin-Omuta Line to Futsukaichi, change for the Dazaifu Line",
+   "freq_ja": "特急と急行が多い",
+   "freq_en": "Frequent expresses",
+   "last_ja": "夜まで電車あり",
+   "last_en": "Trains into the evening",
+   "cost_ja": "区間で異なります",
+   "cost_en": "By distance",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 900,
+   "src": [
+    "https://www.veltra.com/jp/guide/domestic/spot-domestic/67344/"
+   ]
+  },
+  {
+   "id": "hakata",
+   "band": "90",
+   "area": "hakata",
+   "name_ja": "博多・天神",
+   "name_en": "Hakata / Tenjin",
+   "short_ja": "福岡",
+   "short_en": "Fukuoka",
+   "kind_label_ja": "九州の玄関口",
+   "kind_label_en": "Kyushu's gateway",
+   "lat": 33.5897,
+   "lon": 130.4207,
+   "min": 61,
+   "what_ja": "西鉄で天神へ直通。",
+   "what_en": "Direct on Nishitetsu to Tenjin.",
+   "do_ja": [
+    "屋台",
+    "博多ラーメン"
+   ],
+   "do_en": [
+    "Yatai",
+    "Hakata ramen"
+   ],
+   "route_ja": "西鉄天神大牟田線の特急で西鉄福岡（天神）へ",
+   "route_en": "Nishitetsu Tenjin-Omuta Line limited express to Nishitetsu Fukuoka (Tenjin)",
+   "freq_ja": "特急はおおむね1時間に2〜3本",
+   "freq_en": "About 2–3 limited expresses an hour",
+   "last_ja": "夜まで電車あり",
+   "last_en": "Trains into the evening",
+   "cost_ja": "区間で異なります（西鉄の観光きっぷあり）",
+   "cost_en": "By distance (Nishitetsu sightseeing passes exist)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 900,
+   "src": [
+    "https://www.veltra.com/jp/guide/domestic/spot-domestic/67344/"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "seiromushi",
+   "name_ja": "うなぎのせいろ蒸し",
+   "name_en": "Seiro-mushi eel",
+   "what_ja": "たれをまぶしたご飯にうなぎをのせ、せいろで蒸し上げた柳川の名物。",
+   "what_en": "Eel on sauce-coated rice, steamed in a lacquered box — Yanagawa's signature.",
+   "order_ja": "せいろ蒸し",
+   "order_en": "Seiro-mushi",
+   "where_ja": "元祖本吉屋、若松屋",
+   "where_en": "Ganso Motoyoshiya, Wakamatsuya",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80038422",
+    "https://www.gltjp.com/ja/directory/item/16534/",
+    "https://data-max.co.jp/article/31281"
+   ]
+  },
+  {
+   "id": "ariake",
+   "name_ja": "有明海の魚介",
+   "name_en": "Ariake Sea seafood",
+   "what_ja": "筑後川や矢部川が流れ込む有明海の魚介。",
+   "what_en": "Seafood from the Ariake Sea, fed by the Chikugo and Yabe rivers.",
+   "order_ja": "有明海の珍しい魚の料理",
+   "order_en": "Unusual Ariake fish dishes",
+   "where_ja": "市内の料理店",
+   "where_en": "Local restaurants",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.crossroadfukuoka.jp/feature/yanagawa-kawakudari"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "motoyoshiya-shop",
+   "cat": "food",
+   "name_ja": "元祖本吉屋",
+   "name_en": "Ganso Motoyoshiya",
+   "why_ja": "1681年創業とされ、せいろ蒸しの発祥とされる店。",
+   "why_en": "Said to date from 1681 and to have originated seiro-mushi.",
+   "order_ja": "うなぎのせいろ蒸し",
+   "order_en": "Seiro-mushi eel",
+   "hours_ja": "10:30〜20:00（L.O.19:30）",
+   "hours_en": "10:30–20:00 (L.O. 19:30)",
+   "closed_ja": "月曜（祝日は翌日）",
+   "closed_en": "Mondays (next day after holidays)",
+   "station_ja": "旭町（西鉄柳川駅から西鉄バス・徒歩）",
+   "station_en": "Asahi-machi (bus or walk from Nishitetsu Yanagawa)",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80038422",
+    "https://www.crossroadfukuoka.jp/spot/10646"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "wakamatsuya-shop",
+   "cat": "food",
+   "name_ja": "うなぎ料理 若松屋",
+   "name_en": "Wakamatsuya",
+   "why_ja": "江戸時代末期創業の沖端の老舗。",
+   "why_en": "An Okinohata house from the late Edo period.",
+   "order_ja": "うなぎのせいろ蒸し",
+   "order_en": "Seiro-mushi eel",
+   "hours_ja": "11:00〜14:30、17:00〜20:00（L.O.19:15）",
+   "hours_en": "11:00–14:30, 17:00–20:00 (L.O. 19:15)",
+   "closed_ja": "水曜、第1・第3火曜",
+   "closed_en": "Wednesdays; 1st & 3rd Tuesdays",
+   "station_ja": "沖端（川下りの終点の近く）",
+   "station_en": "Okinohata, near the punt terminus",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/16534/",
+    "https://www.gltjp.com/en/directory/item/16534/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  }
+ ],
+ "calendar": [
+  {
+   "id": "sagemon",
+   "months": [
+    2,
+    3,
+    4
+   ],
+   "name_ja": "柳川雛祭り さげもんめぐり",
+   "name_en": "Yanagawa Hina Festival – Sagemon tour",
+   "when_ja": "2月中旬〜4月3日（2026年は2月11日または21日〜4月3日、掲載で異なる）",
+   "when_en": "Mid-February–3 April (2026 start listed as 11 or 21 Feb)",
+   "what_ja": "女の子の初節句に飾る柳川の伝統の吊るし飾り「さげもん」を、御花・観光案内所・白秋生家などに展示。無料（一部有料）。",
+   "what_en": "Sagemon, Yanagawa's hanging decorations for a girl's first Doll Festival, displayed at Ohana, the tourist office and Hakushu's birthplace; free (some venues charge).",
+   "src": [
+    "https://www.crossroadfukuoka.jp/event/11874",
+    "https://tabi-mag.jp/yanagawahinafes-sagemon/"
+   ]
+  },
+  {
+   "id": "parade",
+   "months": [
+    3
+   ],
+   "name_ja": "おひな様水上パレード",
+   "name_en": "Doll Festival boat parade",
+   "when_ja": "3月中旬の日曜（2026年は3月15日 11:00〜12:20）",
+   "when_en": "A Sunday in mid-March (15 Mar 2026, 11:00–12:20)",
+   "what_ja": "お雛様に扮した子どもたちが舟で掘割を進みます。雨天は順延。",
+   "what_en": "Children dressed as hina dolls ride punts along the moats; postponed in rain.",
+   "src": [
+    "https://tabi-mag.jp/yanagawahinafes-sagemon/",
+    "https://www.crossroadfukuoka.jp/event/11874"
+   ]
+  },
+  {
+   "id": "suitengu",
+   "months": [
+    5
+   ],
+   "name_ja": "沖端水天宮祭",
+   "name_en": "Okinohata Suitengu Festival",
+   "when_ja": "5月",
+   "when_en": "May",
+   "what_ja": "明治から150年以上続く祭り。船舞台「三神丸」で囃子と舞。",
+   "what_en": "A festival of 150+ years since Meiji, with music and dance on the boat-stage 'Sanjinmaru'.",
+   "src": [
+    "https://www.crossroadfukuoka.jp/event/13210"
+   ]
+  },
+  {
+   "id": "hakushusai",
+   "months": [
+    11
+   ],
+   "name_ja": "白秋祭水上パレード",
+   "name_en": "Hakushu Festival night boat parade",
+   "when_ja": "11月1〜3日（2026年は第74回）",
+   "when_en": "1–3 November (74th in 2026)",
+   "what_ja": "灯りをともしたどんこ舟が夜の掘割を進む。乗合い舟1人11,000円、雨天決行。",
+   "what_en": "Lantern-lit punts process along the night moats; shared boat ¥11,000 per person, held rain or shine.",
+   "src": [
+    "https://www.crossroadfukuoka.jp/event/12873",
+    "https://www.pref.fukuoka.lg.jp/press-release/yanagawa-hakushu-suigou-74.html"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "price",
+   "text_ja": "川下りの料金と受付時間は運航会社ごとに異なり、14:30前後で受付を終える会社もあります。午後遅くに着く場合は事前に確認します。",
+   "text_en": "Punt fares and hours differ by operator, and some stop boarding at about 14:30; check ahead for late-afternoon arrivals.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80038404",
+    "https://www.veltra.com/jp/guide/domestic/spot-domestic/67344/"
+   ]
+  },
+  {
+   "id": "closed",
+   "text_ja": "元祖本吉屋は月曜、若松屋は水曜と第1・第3火曜が休み。",
+   "text_en": "Motoyoshiya closes Mondays; Wakamatsuya Wednesdays and the 1st & 3rd Tuesdays.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80038422",
+    "https://www.gltjp.com/en/directory/item/16534/"
+   ]
+  },
+  {
+   "id": "hakushu",
+   "text_ja": "白秋祭水上パレード（11月1〜3日）の乗合い舟は1人11,000円で、事前の申し込みが必要です。",
+   "text_en": "Shared boats for the Hakushu parade (1–3 Nov) cost ¥11,000 each and must be booked in advance.",
+   "src": [
+    "https://www.crossroadfukuoka.jp/event/12873",
+    "https://www.pref.fukuoka.lg.jp/press-release/yanagawa-hakushu-suigou-74.html"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "川下りとせいろ蒸し",
+   "title_en": "Punt and steamed eel",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "西鉄柳川駅から乗船場へ（徒歩5分）",
+     "x_en": "Nishitetsu Yanagawa to the landing (5 min)"
+    },
+    {
+     "t": "10:15",
+     "x_ja": "どんこ舟で沖端まで川下り",
+     "x_en": "Punt to Okinohata"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "沖端の若松屋でせいろ蒸し（水曜・第1・第3火曜休み）",
+     "x_en": "Seiro-mushi at Wakamatsuya, Okinohata (closed Wed, 1st & 3rd Tue)"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "北原白秋生家・記念館（600円）",
+     "x_en": "Kitahara Hakushu birthplace (¥600)"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "御花",
+     "x_en": "Ohana"
+    }
+   ],
+   "src": [
+    "https://rurubu.jp/andmore/spot/80038404",
+    "https://www.gltjp.com/ja/directory/item/16534/",
+    "https://www.crossroadfukuoka.jp/spot/10848",
+    "https://www.ana.co.jp/zh/tw/japan-travel-planner/fukuoka/0000017.html"
+   ]
+  },
+  {
+   "id": "spring",
+   "kind": "full",
+   "title_ja": "春：さげもんめぐり",
+   "title_en": "Spring: sagemon tour",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "観光案内所のさげもん",
+     "x_en": "Sagemon at the tourist office"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "川下りで沖端へ",
+     "x_en": "Punt to Okinohata"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "元祖本吉屋でせいろ蒸し（月曜休み）",
+     "x_en": "Seiro-mushi at Motoyoshiya (closed Mondays)"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "御花と白秋生家のさげもん",
+     "x_en": "Sagemon at Ohana and Hakushu's birthplace"
+    }
+   ],
+   "src": [
+    "https://www.crossroadfukuoka.jp/event/11874",
+    "https://rurubu.jp/andmore/spot/80038404",
+    "https://rurubu.jp/andmore/spot/80038422"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "11月：白秋祭の夜",
+   "title_en": "November: Hakushu Festival night",
+   "steps": [
+    {
+     "t": "17:00",
+     "x_ja": "白秋詩碑苑で受付・開会式",
+     "x_en": "Check-in and opening at the Hakushu poem monument"
+    },
+    {
+     "t": "18:00",
+     "x_ja": "沖端乗舟場から乗船",
+     "x_en": "Board at the Okinohata landing"
+    },
+    {
+     "t": "19:30",
+     "x_ja": "灯りの舟が掘割を進む",
+     "x_en": "Lantern boats along the moats"
+    }
+   ],
+   "src": [
+    "https://www.crossroadfukuoka.jp/event/12873",
+    "https://www.pref.fukuoka.lg.jp/press-release/yanagawa-hakushu-suigou-74.html"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-boat",
+   "name_ja": "どんこ舟から見る掘割",
+   "name_en": "Moats from a punt",
+   "text_ja": "船頭の竿で進む掘割と、低い橋の下をくぐる区間。",
+   "text_en": "Moats poled by the boatman, ducking under low bridges.",
+   "best_ja": "午前",
+   "best_en": "Morning",
+   "src": [
+    "https://www.crossroadfukuoka.jp/feature/yanagawa-kawakudari"
+   ]
+  },
+  {
+   "id": "v-sagemon",
+   "name_ja": "さげもん",
+   "name_en": "Sagemon",
+   "text_ja": "竹の輪に49個の小物と柳川まり2個、計51個を吊るす飾り。",
+   "text_en": "49 small charms and two Yanagawa balls — 51 in all — hung from a bamboo ring.",
+   "best_ja": "2〜4月",
+   "best_en": "February–April",
+   "src": [
+    "https://tabi-mag.jp/yanagawahinafes-sagemon/"
+   ]
+  },
+  {
+   "id": "v-hakushusai",
+   "name_ja": "白秋祭の夜",
+   "name_en": "Hakushu Festival night",
+   "text_ja": "灯りをともした舟の列。",
+   "text_en": "A procession of lantern-lit boats.",
+   "best_ja": "11月1〜3日",
+   "best_en": "1–3 November",
+   "src": [
+    "https://www.crossroadfukuoka.jp/event/12873"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "st-okinohata",
+   "name_ja": "沖端の町並み",
+   "name_en": "Okinohata",
+   "text_ja": "川下りの終点。白秋生家、うなぎの老舗、水天宮が集まる掘割沿いの一角。",
+   "text_en": "The punt terminus: Hakushu's birthplace, old eel houses and the Suitengu along the canal.",
+   "src": [
+    "https://www.crossroadfukuoka.jp/spot/10848",
+    "https://www.gltjp.com/ja/directory/item/16534/",
+    "https://www.crossroadfukuoka.jp/event/13210"
+   ]
+  }
+ ],
+ "baths": [],
+ "more_hour": [
+  {
+   "id": "mh-hakushu",
+   "text_ja": "北原白秋生家・記念館（大人600円、16:30入館まで）。",
+   "text_en": "Kitahara Hakushu birthplace (¥600, last entry 16:30).",
+   "src": [
+    "https://www.crossroadfukuoka.jp/spot/10848"
+   ]
+  },
+  {
+   "id": "mh-suitengu",
+   "text_ja": "沖端水天宮と掘割沿いの散策。",
+   "text_en": "Okinohata Suitengu and a canal-side walk.",
+   "src": [
+    "https://www.crossroadfukuoka.jp/event/13210"
+   ]
+  },
+  {
+   "id": "mh-ohana",
+   "text_ja": "御花の西洋館と松濤園。",
+   "text_en": "Ohana's Western-style hall and Shotoen garden.",
+   "src": [
+    "https://www.ana.co.jp/zh/tw/japan-travel-planner/fukuoka/0000017.html"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-boat",
+   "text_ja": "「どんこ舟」は岸から乗り降りし、低い橋の下では身をかがめる区間があります。",
+   "text_en": "Punts are boarded from the bank, and passengers duck under low bridges.",
+   "src": [
+    "https://www.crossroadfukuoka.jp/feature/yanagawa-kawakudari"
+   ]
+  },
+  {
+   "id": "acc-shuttle",
+   "text_ja": "西鉄柳川駅から乗船場まではシャトルバス（約3分）を運行する会社があります。",
+   "text_en": "Some operators run a shuttle (about 3 min) from Nishitetsu Yanagawa to the landing.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80038404"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

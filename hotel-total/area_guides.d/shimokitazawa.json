@@ -1,0 +1,124 @@
+{
+ "tagline_ja": "古着屋と小劇場とカレーの町。線路跡の下北線路街、昭和の音楽喫茶",
+ "tagline_en": "Vintage clothes, small theatres and curry — plus the Senrogai strip on the old tracks and Showa-era music cafés",
+ "intro_ja": "下北沢は、小田急線と京王井の頭線が交わる、古着と小劇場とライブハウスの町です。古着屋の数は原宿・高円寺をしのぐと言われ、本多劇場グループの劇場が集まり、カレー店は100軒以上が参加するカレーフェスティバルを開くほど。小田急線の地下化でできた全長1.7kmの下北線路街に、BONUS TRACKなど新しい店が並びます。",
+ "intro_en": "Shimokitazawa, where the Odakyu and Keio Inokashira lines cross, is Tokyo's town of vintage clothes, fringe theatre and live houses. Its secondhand shops are said to outnumber Harajuku's and Koenji's, the Honda theatre group clusters here, and around 100 curry shops join its curry festival. When the Odakyu line went underground, the 1.7 km Shimokita Senrogai strip — including Bonus Track — grew on the old tracks.",
+ "known_for": [
+  "shopping",
+  "theatre",
+  "nightlife",
+  "dining",
+  "local-life"
+ ],
+ "feel": {
+  "price": 1,
+  "pace": "lively",
+  "night": "busy",
+  "best_time_ja": "昼過ぎから夜。10月のカレーフェスティバル",
+  "best_time_en": "Afternoon into night; the curry festival in October"
+ },
+ "stay_if_ja": [
+  "新宿と渋谷の両方に10分以内で、夜のライブや芝居を見たい"
+ ],
+ "stay_if_en": [
+  "You want Shinjuku and Shibuya within 10 minutes and evenings of gigs or plays"
+ ],
+ "skip_if_ja": [
+  "寺社や名所を回りたい"
+ ],
+ "skip_if_en": [
+  "You want temples and landmark sights"
+ ],
+ "highlights": [
+  {
+   "id": "furugi",
+   "name_ja": "古着屋めぐり",
+   "name_en": "Vintage clothes shops",
+   "type": "shopping",
+   "desc_ja": "「日本一の古着市場」と言われる町。一番街には銭湯を改装した古着屋も。",
+   "desc_en": "Called Japan's biggest vintage market; on Ichiban-gai there's even a shop in a converted bathhouse.",
+   "mins": 120,
+   "book": "no",
+   "tags": [],
+   "commons_query": "Shimokitazawa vintage shop",
+   "wikipedia_en": "Shimokitazawa",
+   "lat": 35.6618,
+   "lon": 139.668
+  },
+  {
+   "id": "senrogai",
+   "name_ja": "下北線路街・BONUS TRACK",
+   "name_en": "Shimokita Senrogai & Bonus Track",
+   "type": "shopping",
+   "desc_ja": "線路跡の全長1.7kmの商業地。BONUS TRACKは2020年開業の長屋の商店街。",
+   "desc_en": "A 1.7 km strip on the old Odakyu tracks; Bonus Track (2020) is its row-house shopping lane.",
+   "mins": 60,
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
+   "commons_query": "Bonus Track Shimokitazawa",
+   "wikipedia_en": "Shimokitazawa",
+   "lat": 35.6588,
+   "lon": 139.665
+  },
+  {
+   "id": "honda",
+   "name_ja": "本多劇場",
+   "name_en": "Honda Theater",
+   "type": "nightlife",
+   "desc_ja": "下北沢の小劇場の中心。本多劇場グループは8館の劇場を持つ。",
+   "desc_en": "The heart of Shimokitazawa's fringe theatre; the Honda group runs eight venues.",
+   "mins": 150,
+   "book": "required",
+   "tags": [],
+   "commons_query": "Honda Theater Shimokitazawa",
+   "wikipedia_en": "Honda Theater",
+   "lat": 35.6625,
+   "lon": 139.668
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  2
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   1800
+  ],
+  "dinner": [
+   1500,
+   4000
+  ],
+  "drink": [
+   500,
+   900
+  ],
+  "cafe": [
+   500,
+   1000
+  ]
+ },
+ "local_take_ja": "昼にカレー、午後に古着、夕方に線路街、夜は芝居かライブ、という回り方が定番です。喫茶はいーはとーぼ。",
+ "local_take_en": "A classic day: curry for lunch, vintage racks in the afternoon, the Senrogai at dusk and a play or gig at night, with coffee at Ihatov in between.",
+ "good_to_know_ja": [
+  "新宿へ小田急線で約10分、渋谷へ井の頭線で約7分",
+  "下北線路街の空き地では土休日に古着のフリーマーケット"
+ ],
+ "good_to_know_en": [
+  "About 10 min to Shinjuku (Odakyu) and 7 min to Shibuya (Inokashira)",
+  "Weekend and holiday flea markets on the Senrogai open lot"
+ ],
+ "sources": [
+  "https://www.timeout.jp/tokyo/ja/shopping/shimokitazawa-furugi",
+  "https://www.gotokyo.org/jp/new-and-now/new-and-trending/250812/topics.html",
+  "https://www.walkerplus.com/article/225382/",
+  "https://www.timeout.jp/tokyo/ja/things-to-do/shimokitazawa-curry-festival",
+  "https://www.gotokyo.org/jp/spot/ev120/index.html"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

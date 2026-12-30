@@ -1,0 +1,174 @@
+{
+ "tagline_ja": "平等院鳳凰堂、対岸の宇治上神社、1160年創業とされる通圓と1854年創業の中村藤吉本店の宇治茶、夏の宇治川の鵜飼、三室戸寺の花",
+ "tagline_en": "Byodo-in's Phoenix Hall, Ujigami Shrine across the river, Uji tea at Tsuen (said to date from 1160) and Nakamura Tokichi (1854), summer cormorant fishing, and Mimuroto-ji's flowers",
+ "intro_ja": "宇治は京都と奈良の間、宇治川が山あいから平地へ出る場所にある茶の町です。京阪宇治駅とJR宇治駅の間に宇治橋が架かり、西岸の平等院表参道には茶舗が並び、東岸には日本最古級の神社建築とされる本殿を持つ宇治上神社。橋のたもとの通圓は1160年に庵を結んだことに始まるとされ、JR宇治駅近くには1854年創業の中村藤吉本店があります。7〜9月の夜は宇治川で鵜飼が行われます。",
+ "intro_en": "Uji is a tea town between Kyoto and Nara where the Uji river leaves the hills. The Uji Bridge spans the river between Keihan and JR Uji stations; tea shops line the Byodo-in approach on the west bank, and Ujigami Shrine, whose main hall is among Japan's oldest shrine buildings, stands on the east bank. Tsuen at the bridge is said to date from a hermitage founded in 1160, and Nakamura Tokichi near JR Uji from 1854. From July to September cormorant fishing takes place on the river at night.",
+ "known_for": [
+  "temples-shrines",
+  "history",
+  "food",
+  "culture"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "lively",
+  "night": "quiet",
+  "best_time_ja": "平等院は開門直後。鵜飼は7〜9月の夜、三室戸寺のつつじは春、あじさいは6月",
+  "best_time_en": "Byodo-in at opening; cormorant fishing July–Sept evenings; Mimuroto-ji azaleas in spring, hydrangeas in June"
+ },
+ "stay_if_ja": [
+  "京都と奈良の両方に出やすい、落ち着いた町に泊まりたい"
+ ],
+ "stay_if_en": [
+  "A calm base between Kyoto and Nara"
+ ],
+ "skip_if_ja": [
+  "夜の飲食店の多さを重視：茶舗やカフェは夕方に閉まります"
+ ],
+ "skip_if_en": [
+  "You want plenty of evening dining — tea shops and cafés close by late afternoon"
+ ],
+ "highlights": [
+  {
+   "id": "byodoin",
+   "name_ja": "平等院",
+   "name_en": "Byodo-in",
+   "type": "sight",
+   "desc_ja": "藤原頼通が開いた寺で、阿字池に映る鳳凰堂は10円硬貨の図柄。拝観料にはミュージアム鳳翔館を含みます。鳳凰堂の内部は別料金で、当日現地で時間指定の券を求めます。",
+   "desc_en": "Founded by Fujiwara no Yorimichi; the Phoenix Hall mirrored in Aji pond is on the ¥10 coin. Entry includes the Hoshokan museum; the hall interior costs extra, with timed tickets sold on site the same day.",
+   "mins": 75,
+   "cost_ja": "大人700円、中高生400円、小学生300円（鳳凰堂内部は別途）",
+   "cost_en": "¥700; students ¥400; children ¥300 (hall interior extra)",
+   "fee": 700,
+   "when_ja": "鳳翔館9:00〜17:00（最終入館16:45）",
+   "when_en": "Hoshokan 9:00–17:00 (last entry 16:45)",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Byodo-in",
+   "wikipedia_en": "Byōdō-in",
+   "lat": 34.8893,
+   "lon": 135.8077
+  },
+  {
+   "id": "ujigami",
+   "name_ja": "宇治上神社",
+   "name_en": "Ujigami Shrine",
+   "type": "culture",
+   "desc_ja": "平等院の対岸にあり、現存する日本最古級の神社建築とされる本殿を持つ世界遺産の神社。",
+   "desc_en": "Across the river from Byodo-in, a World Heritage shrine whose main hall is counted among Japan's oldest surviving shrine buildings.",
+   "mins": 30,
+   "cost_ja": "",
+   "cost_en": "",
+   "fee": 0,
+   "book": "no",
+   "tags": [],
+   "commons_query": "Ujigami Shrine",
+   "wikipedia_en": "Ujigami Shrine",
+   "lat": 34.8915,
+   "lon": 135.8105
+  },
+  {
+   "id": "tokichi",
+   "name_ja": "中村藤吉本店",
+   "name_en": "Nakamura Tokichi Honten",
+   "type": "dining",
+   "desc_ja": "1854年創業の宇治茶の店。茶の販売とカフェ。カフェは予約不可で、混雑時は早めに受付を終えます。",
+   "desc_en": "A Uji tea merchant founded in 1854, with a shop and café; the café takes no bookings and may stop admitting early when busy.",
+   "mins": 60,
+   "cost_ja": "",
+   "cost_en": "",
+   "fee": 0,
+   "when_ja": "10:00〜17:30（カフェのLO16:30）",
+   "when_en": "10:00–17:30 (café last order 16:30)",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Nakamura Tokichi",
+   "wikipedia_en": "",
+   "lat": 34.89,
+   "lon": 135.803
+  },
+  {
+   "id": "tsuen",
+   "name_ja": "通圓",
+   "name_en": "Tsuen",
+   "type": "dining",
+   "desc_ja": "宇治橋の東詰で1160年に庵を結んだことに始まるとされる茶屋。",
+   "desc_en": "A teahouse at the east end of the Uji Bridge, said to date from a hermitage founded in 1160.",
+   "mins": 40,
+   "cost_ja": "",
+   "cost_en": "",
+   "fee": 0,
+   "when_ja": "10:30〜17:30（LO17:00）の掲載",
+   "when_en": "Listed 10:30–17:30 (last order 17:00)",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Tsuen tea Uji",
+   "wikipedia_en": "",
+   "lat": 34.894,
+   "lon": 135.807
+  },
+  {
+   "id": "ukai",
+   "name_ja": "宇治川の鵜飼",
+   "name_en": "Uji river cormorant fishing",
+   "type": "culture",
+   "desc_ja": "7〜9月の夜、篝火の下で鵜匠が鵜を操る漁を、乗合船から間近に見ます。乗合船は予約不可。",
+   "desc_en": "From July to September, cormorant masters fish by firelight; watch from shared boats (no booking).",
+   "mins": 60,
+   "cost_ja": "乗合船 大人2,700円、小学生1,200円",
+   "cost_en": "Shared boat ¥2,700; children ¥1,200",
+   "fee": 2700,
+   "when_ja": "2026年は7月1日〜9月30日、水曜休み。出船19:00（9月は18:30）",
+   "when_en": "1 Jul–30 Sep 2026, no Wednesdays; boats leave 19:00 (18:30 in September)",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Uji river cormorant fishing",
+   "wikipedia_en": "",
+   "lat": 34.8905,
+   "lon": 135.8095
+  }
+ ],
+ "half_day": [
+  0,
+  3,
+  1
+ ],
+ "budget": {
+  "lunch": [
+   1200,
+   3000
+  ],
+  "dinner": [
+   2500,
+   6000
+  ],
+  "drink": [
+   600,
+   1000
+  ],
+  "cafe": [
+   800,
+   1800
+  ]
+ },
+ "local_take_ja": "平等院と表参道の茶舗は昼前後に混雑し、開門直後の時間帯が比較的空いています。中村藤吉本店のカフェは予約できず待ち時間が出るため、平等院の前後どちらかに組み込む行程が案内されています。夏は夕方に茶舗を回り、そのまま宇治川の鵜飼に乗る組み合わせができます。",
+ "local_take_en": "Byodo-in and the tea shops on its approach crowd around midday; opening time is comparatively quiet. Nakamura Tokichi's café takes no reservations, so plan it before or after Byodo-in. In summer, tea shops in the late afternoon combine with an evening cormorant-fishing boat.",
+ "good_to_know_ja": [
+  "京阪宇治線の宇治駅とJR奈良線の宇治駅は宇治川を挟んで反対側。平等院はJR宇治駅からの方が近い",
+  "JR奈良線で奈良へも出られます"
+ ],
+ "good_to_know_en": [
+  "Keihan Uji and JR Uji stations are on opposite banks; Byodo-in is closer to JR Uji",
+  "The JR Nara Line continues to Nara"
+ ],
+ "sources": [
+  "https://www.gltjp.com/ja/directory/item/14547/",
+  "https://rurubu.jp/andmore/article/20006",
+  "https://tokichi.jp/en/pages/honten-store-page",
+  "https://co-trip.jp/spot/47256",
+  "https://kyoto-uji-kankou.or.jp/pdf/ukai-pamphlet2026.pdf",
+  "https://www.walkerplus.com/spot/ar0726s575568/data.html"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

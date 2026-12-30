@@ -1,0 +1,627 @@
+{
+ "town_ja": [
+  "神戸の西、明石海峡に面した港町。JR・山陽明石駅を挟んで北に明石公園、南に魚の棚商店街と明石港、東の人丸前に天文科学館。",
+  "江戸時代は明石藩の城下町。明石海峡の速い潮で育つ明石鯛や明石だこで知られ、林崎漁港などでは昼に水揚げした魚を競る昼網が行われます。明石焼は地元では玉子焼と呼ばれます。",
+  "名物は明石焼、明石だこ、明石鯛。魚の棚の鮮魚店と明石焼の店。"
+ ],
+ "town_en": [
+  "A port west of Kobe on the Akashi Strait: Akashi Park north of JR/Sanyo Akashi station, the Uonotana arcade and port to the south, the planetarium east at Hitomarumae.",
+  "In the Edo period it was the Akashi domain's castle town. It is known for sea bream and octopus raised in the strait's fast currents, sold at midday 'hiru-ami' auctions of the morning's catch. Locals call Akashi-yaki 'tamagoyaki'.",
+  "Specialities are Akashi-yaki, octopus and sea bream, found at Uonotana's fishmongers and dumpling shops."
+ ],
+ "sight_notes": {
+  "uonotana": {
+   "tip_ja": "案内所の「魚の駅」は10:00〜17:00、1月1日休み。",
+   "tip_en": "The 'Uo-no-Eki' information point is open 10:00–17:00, closed 1 January.",
+   "miss_ja": "木曜定休の店が多く、夕方には閉まる店もあります。",
+   "miss_en": "Many shops close Thursdays and some shut by late afternoon.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/12932/",
+    "https://www.navitime.co.jp/category/0205/28203/",
+    "https://aumo.jp/articles/67161"
+   ]
+  },
+  "akashiyaki": {
+   "tip_ja": "たこ磯は10:00〜19:00で無休、本店の南のべんてん通りに別館。ふなまちは金曜と第2・4木曜休み。",
+   "tip_en": "Takoiso is open 10:00–19:00 daily with an annex on Benten-dori; Funamachi closes Fridays and 2nd/4th Thursdays.",
+   "miss_ja": "掲載情報は取材時点のもので、営業時間・定休日は店で確かめる必要があります。",
+   "miss_en": "Listings reflect the time of reporting; check hours with each shop.",
+   "src": [
+    "https://www.mapple.net/article/107705/",
+    "https://www.gltjp.com/ja/directory/item/17497/"
+   ]
+  },
+  "tenmonkan": {
+   "tip_ja": "山陽電車人丸前駅から徒歩約3分、JR明石駅から徒歩約15分。",
+   "tip_en": "About 3 min from Sanyo Hitomarumae, 15 min from JR Akashi.",
+   "src": [
+    "https://www.museum.or.jp/museum/5462",
+    "https://www.walkerplus.com/spot/ar0728s61730/map.html"
+   ]
+  },
+  "akashijo": {
+   "tip_ja": "JR明石駅の北口のすぐ前が明石公園。",
+   "tip_en": "Akashi Park is directly opposite JR Akashi's north exit.",
+   "miss_ja": "両櫓は阪神・淡路大震災の被害から修復されています。",
+   "miss_en": "Both turrets were restored after the 1995 earthquake.",
+   "src": [
+    "https://www.nippon.com/ja/guide-to-japan/castle00128058/",
+    "https://tabi-mag.jp/hg0269/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "takoiso",
+   "band": "walk",
+   "name_ja": "たこ磯",
+   "name_en": "Takoiso",
+   "short_ja": "魚の棚の明石焼",
+   "short_en": "Akashi-yaki at Uonotana",
+   "kind_label_ja": "明石焼",
+   "kind_label_en": "Akashi-yaki",
+   "lat": 34.6462,
+   "lon": 134.9958,
+   "min": 5,
+   "what_ja": "魚の棚・本町の明石焼の店。本店の南のべんてん通りに別館。",
+   "what_en": "An Akashi-yaki shop in Uonotana/Honmachi, with an annex on Benten-dori to the south.",
+   "do_ja": [
+    "明石焼"
+   ],
+   "do_en": [
+    "Akashi-yaki"
+   ],
+   "route_ja": "JR明石駅から南へ徒歩約5分",
+   "route_en": "About 5 min south of JR Akashi",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "10:00〜19:00（日により21:00まで）、無休の掲載",
+   "last_en": "10:00–19:00 (some days to 21:00); listed as open daily",
+   "cost_ja": "店で確認",
+   "cost_en": "Check at the shop",
+   "yen": 0,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.mapple.net/article/107705/"
+   ]
+  },
+  {
+   "id": "yoshikawa",
+   "band": "walk",
+   "name_ja": "よし川",
+   "name_en": "Yoshikawa",
+   "short_ja": "1960年代創業の明石焼",
+   "short_en": "Akashi-yaki since the 1960s",
+   "kind_label_ja": "明石焼",
+   "kind_label_en": "Akashi-yaki",
+   "lat": 34.646,
+   "lon": 134.9965,
+   "min": 5,
+   "what_ja": "1960年代創業と紹介される明石焼の老舗。",
+   "what_en": "An Akashi-yaki shop described as founded in the 1960s.",
+   "do_ja": [
+    "明石焼"
+   ],
+   "do_en": [
+    "Akashi-yaki"
+   ],
+   "route_ja": "JR明石駅から徒歩約5分",
+   "route_en": "About 5 min from JR Akashi",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "10:00〜21:00（売り切れ次第終了）、不定休の掲載",
+   "last_en": "10:00–21:00 (until sold out); irregular closures",
+   "cost_ja": "店で確認",
+   "cost_en": "Check at the shop",
+   "yen": 0,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/17497/",
+    "https://www.mapple.net/article/107705/"
+   ]
+  },
+  {
+   "id": "awaji-ak",
+   "band": "30",
+   "name_ja": "淡路島（岩屋）",
+   "name_en": "Awaji Island (Iwaya)",
+   "short_ja": "高速船で13分",
+   "short_en": "13 minutes by fast boat",
+   "kind_label_ja": "島",
+   "kind_label_en": "Island",
+   "lat": 34.59,
+   "lon": 135.017,
+   "min": 13,
+   "what_ja": "明石海峡を渡って淡路島の北端・岩屋へ。",
+   "what_en": "Across the strait to Iwaya at Awaji's northern tip.",
+   "do_ja": [
+    "明石海峡大橋を船から見る"
+   ],
+   "do_en": [
+    "The Akashi Kaikyo Bridge from the water"
+   ],
+   "route_ja": "明石港から高速船「淡路ジェノバライン」で岩屋港（13分）。JR明石駅から乗り場まで徒歩約10分",
+   "route_en": "Awaji Genova Line fast boat from Akashi port to Iwaya (13 min); the pier is about 10 min on foot from JR Akashi",
+   "freq_ja": "1時間に数本",
+   "freq_en": "Several an hour",
+   "last_ja": "5:20〜24:00の運航の掲載",
+   "last_en": "Listed sailings 5:20–24:00",
+   "cost_ja": "片道500〜600円（掲載で異なります）",
+   "cost_en": "¥500–600 one way (listings vary)",
+   "yen": 600,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tabi-mag.jp/hg0325/",
+    "https://www.navitime.co.jp/category/0707007/28/",
+    "https://www.research.kobe-u.ac.jp/rcis-kurcis/kyoten2020/files/route20230704.pdf"
+   ],
+   "area": "awaji"
+  },
+  {
+   "id": "kobe-ak",
+   "band": "30",
+   "name_ja": "神戸・三宮",
+   "name_en": "Kobe / Sannomiya",
+   "short_ja": "JRで東へ",
+   "short_en": "East by JR",
+   "kind_label_ja": "都市",
+   "kind_label_en": "City",
+   "lat": 34.6946,
+   "lon": 135.1955,
+   "min": 17,
+   "what_ja": "南京町、旧居留地、北野異人館。",
+   "what_en": "Nankinmachi, the old foreign settlement and Kitano's merchant houses.",
+   "do_ja": [
+    "南京町",
+    "旧居留地"
+   ],
+   "do_en": [
+    "Nankinmachi",
+    "Old settlement"
+   ],
+   "route_ja": "JR神戸線で明石から三ノ宮（約17分）",
+   "route_en": "JR Kobe Line from Akashi to Sannomiya (about 17 min)",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "夜遅くまで本数があります",
+   "last_en": "Trains run late",
+   "cost_ja": "JRで410円前後",
+   "cost_en": "About ¥410",
+   "yen": 410,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.navitime.co.jp/category/0205/28203/"
+   ],
+   "area": "kobe"
+  },
+  {
+   "id": "himeji-akashi",
+   "band": "30",
+   "name_ja": "姫路城",
+   "name_en": "Himeji Castle",
+   "short_ja": "JRの新快速で西へ",
+   "short_en": "West by JR special rapid",
+   "kind_label_ja": "城",
+   "kind_label_en": "Castle",
+   "lat": 34.8394,
+   "lon": 134.6939,
+   "min": 25,
+   "what_ja": "国宝・世界遺産の白い天守。",
+   "what_en": "The white keep, National Treasure and World Heritage site.",
+   "do_ja": [
+    "大天守"
+   ],
+   "do_en": [
+    "Main keep"
+   ],
+   "route_ja": "JR神戸線（山陽線）の新快速で明石から姫路（約25分）",
+   "route_en": "JR special rapid from Akashi to Himeji (about 25 min)",
+   "freq_ja": "新快速は15分おきほど",
+   "freq_en": "Special rapids about every 15 min",
+   "last_ja": "夜まで本数があります",
+   "last_en": "Trains run late",
+   "cost_ja": "JRで860円前後",
+   "cost_en": "About ¥860",
+   "yen": 860,
+   "season_ja": "桜は4月上旬",
+   "season_en": "Cherry blossom early April",
+   "src": [
+    "https://watabi.org/articles/himeji-castle-guide"
+   ],
+   "area": "himeji"
+  }
+ ],
+ "food": [
+  {
+   "id": "akashiyaki-f",
+   "name_ja": "明石焼（玉子焼）",
+   "name_en": "Akashi-yaki",
+   "what_ja": "卵の多い生地でタコを包んで焼き、だしにつけて食べます。",
+   "what_en": "Egg-rich dumplings with octopus, dipped in dashi.",
+   "order_ja": "明石焼1人前",
+   "order_en": "One portion",
+   "where_ja": "たこ磯、よし川、ふなまち",
+   "where_en": "Takoiso, Yoshikawa, Funamachi",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.mapple.net/article/107705/"
+   ]
+  },
+  {
+   "id": "tako",
+   "name_ja": "明石だこ",
+   "name_en": "Akashi octopus",
+   "what_ja": "明石海峡の速い潮で育つタコ。魚の棚では茹でダコや干しダコが並びます。",
+   "what_en": "Octopus raised in the strait's fast currents; Uonotana sells it boiled or dried.",
+   "order_ja": "茹でダコ",
+   "order_en": "Boiled octopus",
+   "where_ja": "魚の棚の鮮魚店",
+   "where_en": "Uonotana fishmongers",
+   "season_ja": "夏が旬",
+   "season_en": "Best in summer",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/12932/",
+    "https://aumo.jp/articles/67161"
+   ]
+  },
+  {
+   "id": "tai",
+   "name_ja": "明石鯛",
+   "name_en": "Akashi sea bream",
+   "what_ja": "明石海峡でとれる鯛。昼網で競られた鮮魚が魚の棚に並びます。",
+   "what_en": "Sea bream from the strait, sold at Uonotana after the midday auction.",
+   "order_ja": "鯛の刺身、鯛めし",
+   "order_en": "Sashimi, tai-meshi",
+   "where_ja": "魚の棚と周辺の料理店",
+   "where_en": "Uonotana and nearby restaurants",
+   "season_ja": "春が旬",
+   "season_en": "Best in spring",
+   "src": [
+    "https://aumo.jp/articles/67161"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "takoiso",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "たこ磯",
+   "name_en": "Takoiso",
+   "why_ja": "魚の棚・本町の明石焼の店。",
+   "why_en": "An Akashi-yaki shop in Uonotana.",
+   "order_ja": "明石焼",
+   "order_en": "Akashi-yaki",
+   "hours_ja": "10:00〜19:00",
+   "hours_en": "10:00–19:00",
+   "closed_ja": "無休",
+   "closed_en": "Open daily",
+   "station_ja": "JR明石駅から徒歩約5分",
+   "station_en": "About 5 min from JR Akashi",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.mapple.net/article/107705/"
+   ]
+  },
+  {
+   "id": "funamachi",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "ふなまち",
+   "name_en": "Funamachi",
+   "why_ja": "明石焼の店。",
+   "why_en": "An Akashi-yaki shop.",
+   "order_ja": "明石焼",
+   "order_en": "Akashi-yaki",
+   "hours_ja": "10:30〜18:00",
+   "hours_en": "10:30–18:00",
+   "closed_ja": "金曜、第2・4木曜",
+   "closed_en": "Fridays and 2nd/4th Thursdays",
+   "station_ja": "JR明石駅から徒歩圏",
+   "station_en": "Walkable from JR Akashi",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/17497/",
+    "https://www.mapple.net/article/107705/"
+   ]
+  },
+  {
+   "id": "yoshikawa",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "よし川",
+   "name_en": "Yoshikawa",
+   "why_ja": "1960年代創業と紹介される明石焼の店。",
+   "why_en": "An Akashi-yaki shop described as founded in the 1960s.",
+   "order_ja": "明石焼",
+   "order_en": "Akashi-yaki",
+   "hours_ja": "10:00〜21:00（売り切れまで）",
+   "hours_en": "10:00–21:00 (until sold out)",
+   "closed_ja": "不定休",
+   "closed_en": "Irregular",
+   "station_ja": "JR明石駅から徒歩約5分",
+   "station_en": "About 5 min from JR Akashi",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/17497/",
+    "https://www.mapple.net/article/107705/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "sakura-ak",
+   "months": [
+    4
+   ],
+   "name_ja": "明石公園の桜",
+   "name_en": "Akashi Park cherries",
+   "when_ja": "4月上旬",
+   "when_en": "Early April",
+   "what_ja": "城跡の櫓と桜。",
+   "what_en": "Turrets and cherry blossom.",
+   "src": [
+    "https://tabi-mag.jp/hg0269/"
+   ]
+  },
+  {
+   "id": "tako-c",
+   "months": [
+    7,
+    8
+   ],
+   "name_ja": "明石だこの旬",
+   "name_en": "Octopus season",
+   "when_ja": "夏",
+   "when_en": "Summer",
+   "what_ja": "魚の棚に茹でダコが並ぶ時期。",
+   "what_en": "Boiled octopus fills Uonotana.",
+   "src": [
+    "https://aumo.jp/articles/67161"
+   ]
+  },
+  {
+   "id": "tai-c",
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "name_ja": "明石鯛の旬",
+   "name_en": "Sea-bream season",
+   "when_ja": "春",
+   "when_en": "Spring",
+   "what_ja": "桜鯛の時期。",
+   "what_en": "'Cherry-blossom bream' season.",
+   "src": [
+    "https://aumo.jp/articles/67161"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "thursday",
+   "text_ja": "魚の棚は木曜定休の店が多く、木曜に行くと閉まっている店が目立ちます。",
+   "text_en": "Many Uonotana shops close on Thursdays.",
+   "src": [
+    "https://www.navitime.co.jp/category/0205/28203/"
+   ]
+  },
+  {
+   "id": "tenmon-closed",
+   "text_ja": "「天文科学館」は月曜と第2火曜（祝日なら翌日）、12月27日〜1月4日が休館。",
+   "text_en": "The planetarium closes Mondays, 2nd Tuesdays and 27 Dec–4 Jan.",
+   "src": [
+    "https://www.museum.or.jp/museum/5462"
+   ]
+  },
+  {
+   "id": "akashiyaki-hours",
+   "text_ja": "明石焼の店は「売り切れ次第終了」の店や不定休の店があり、営業時間は店ごとに異なります。",
+   "text_en": "Some Akashi-yaki shops close when sold out or on irregular days.",
+   "src": [
+    "https://www.mapple.net/article/107705/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "魚の棚と明石焼",
+   "title_en": "Uonotana and Akashi-yaki",
+   "steps": [
+    {
+     "t": "9:30",
+     "x_ja": "明石公園で巽櫓・坤櫓",
+     "x_en": "The turrets in Akashi Park"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "魚の棚商店街",
+     "x_en": "Uonotana arcade"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "明石焼で昼",
+     "x_en": "Akashi-yaki for lunch"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "山陽電車で人丸前、天文科学館",
+     "x_en": "Sanyo line to Hitomarumae and the planetarium"
+    }
+   ],
+   "src": [
+    "https://tabi-mag.jp/hg0269/",
+    "https://www.gltjp.com/ja/directory/item/12932/",
+    "https://www.mapple.net/article/107705/",
+    "https://www.museum.or.jp/museum/5462"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "明石と淡路島北端",
+   "title_en": "Akashi and northern Awaji",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "魚の棚",
+     "x_en": "Uonotana"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "明石港から高速船で岩屋へ（13分）",
+     "x_en": "Fast boat to Iwaya (13 min)"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "船で明石へ戻り明石焼",
+     "x_en": "Back by boat for Akashi-yaki"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "天文科学館",
+     "x_en": "The planetarium"
+    }
+   ],
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/12932/",
+    "https://tabi-mag.jp/hg0325/",
+    "https://www.mapple.net/article/107705/",
+    "https://www.museum.or.jp/museum/5462"
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "子ども連れ：プラネタリウム",
+   "title_en": "With kids: the planetarium",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "天文科学館のプラネタリウム（高校生以下無料）",
+     "x_en": "Planetarium (free for under-18s)"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "明石焼",
+     "x_en": "Akashi-yaki"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "明石公園",
+     "x_en": "Akashi Park"
+    }
+   ],
+   "src": [
+    "https://www.museum.or.jp/museum/5462",
+    "https://www.mapple.net/article/107705/",
+    "https://tabi-mag.jp/hg0269/"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "tenmon-v",
+   "name_ja": "天文科学館の展望室",
+   "name_en": "Planetarium observation room",
+   "text_ja": "明石海峡大橋と淡路島。",
+   "text_en": "The Akashi Kaikyo Bridge and Awaji.",
+   "best_ja": "晴れた日の昼",
+   "best_en": "Clear days",
+   "src": [
+    "https://www.museum.or.jp/museum/5462"
+   ]
+  },
+  {
+   "id": "yagura",
+   "name_ja": "明石城の巽櫓・坤櫓",
+   "name_en": "Akashi Castle turrets",
+   "text_ja": "石垣の上に並ぶ2基の三重櫓。",
+   "text_en": "Two three-storey turrets on the stone walls.",
+   "best_ja": "4月上旬の桜",
+   "best_en": "Early-April blossom",
+   "src": [
+    "https://tabi-mag.jp/hg0269/"
+   ]
+  },
+  {
+   "id": "genova-v",
+   "name_ja": "ジェノバラインからの明石海峡大橋",
+   "name_en": "Bridge from the Genova Line",
+   "text_ja": "船上から海峡と大橋。",
+   "text_en": "The strait and bridge from the boat.",
+   "best_ja": "昼",
+   "best_en": "Daytime",
+   "src": [
+    "https://tabi-mag.jp/hg0325/"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "uonotana-st",
+   "name_ja": "魚の棚",
+   "name_en": "Uonotana",
+   "text_ja": "JR明石駅の南に続くアーケード。鮮魚店と明石焼の店。",
+   "text_en": "The arcade south of JR Akashi: fishmongers and Akashi-yaki.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/12932/",
+    "https://aumo.jp/articles/67161"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-yaki",
+   "text_ja": "魚の棚の明石焼の店で1皿（たこ磯は無休）。",
+   "text_en": "A plate of Akashi-yaki (Takoiso is open daily).",
+   "src": [
+    "https://www.mapple.net/article/107705/"
+   ]
+  },
+  {
+   "id": "mh-yagura",
+   "text_ja": "JR明石駅北口から明石公園の巽櫓・坤櫓を見る。",
+   "text_en": "See the turrets from outside JR Akashi's north exit.",
+   "src": [
+    "https://tabi-mag.jp/hg0269/"
+   ]
+  },
+  {
+   "id": "mh-meridian",
+   "text_ja": "人丸前の天文科学館で東経135度の子午線を見る。",
+   "text_en": "See the 135°E meridian at the planetarium.",
+   "src": [
+    "https://www.museum.or.jp/museum/5462"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-arcade",
+   "text_ja": "「魚の棚」はアーケードで雨でも歩けます。",
+   "text_en": "Uonotana is covered, so fine in rain.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/12932/"
+   ]
+  },
+  {
+   "id": "acc-park",
+   "text_ja": "「明石公園」はJR明石駅の北口のすぐ前。",
+   "text_en": "Akashi Park is right outside JR Akashi's north exit.",
+   "src": [
+    "https://tabi-mag.jp/hg0269/"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

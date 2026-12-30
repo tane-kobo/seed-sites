@@ -1,0 +1,110 @@
+{
+ "short_ja": "ゴールデンウィーク・新緑・葵祭と三社祭・神田祭",
+ "short_en": "Golden Week, fresh greenery, Aoi, Sanja and Kanda festivals",
+ "lead_ja": "5月は1〜5日のゴールデンウィークで始まり、連休が明けると旅行しやすい時期に入ります。京都の葵祭（15日）、浅草の三社祭（第3週末）、2年に1度の神田祭の本祭（2027年）が続き、北海道では桜とライラック、本州の山では新緑の季節です。鴨川の納涼床と長良川の鵜飼も始まります。",
+ "lead_en": "May opens with Golden Week (1–5 May), after which travel gets easier. Kyoto's Aoi Festival (15th), Asakusa's Sanja Festival (third weekend) and the biennial Kanda Festival (main year in 2027) follow, while Hokkaido has cherry blossom and lilac and the mountains of Honshu turn fresh green. Kyoto's riverside kawayuka terraces and cormorant fishing on the Nagara River begin.",
+ "wear_ja": "日中は半袖で過ごせる日が増えますが、山や北海道は朝晩が冷えます。日差しが強くなるため帽子と日焼け止めを。",
+ "wear_en": "Short sleeves by day become common, but the mountains and Hokkaido stay cool morning and evening. The sun gets strong — bring a hat and sunscreen.",
+ "book_ja": "5月1〜5日を外せば宿は取りやすくなります。神田祭（2027年は5月15・16日が中心）・三社祭の週末の浅草・神田の宿は早めに。",
+ "book_en": "Outside 1–5 May hotels are easier to find. Book early for Asakusa and Kanda on festival weekends (Kanda Festival centres on 15–16 May 2027).",
+ "items": [
+  {
+   "id": "gw",
+   "cat": "caution",
+   "region": "all",
+   "mref": "04/gw-start"
+  },
+  {
+   "id": "kanda",
+   "cat": "festival",
+   "region": "kanto",
+   "ref": "akihabara/calendar/kandamatsuri",
+   "pick": true,
+   "name_ja": "神田祭（2027年は本祭）",
+   "name_en": "Kanda Festival (main festival year in 2027)",
+   "when_ja": "2027年は5月15日（土）神幸祭、16日（日）神輿宮入（神田明神の行事表）",
+   "when_en": "2027: Shinko-sai procession Sat 15 May, mikoshi entering the shrine Sun 16 May (Kanda Myojin calendar)",
+   "kind": "announced",
+   "start": "2027-05-15",
+   "end": "2027-05-16",
+   "src": [
+    "https://watabi.org/articles/tokyo-may-events-2027",
+    "https://visit-chiyoda.tokyo/kandamatsuri/"
+   ]
+  },
+  {
+   "id": "aoi",
+   "cat": "festival",
+   "region": "kansai",
+   "ref": "gion/calendar/aoi",
+   "kind": "rule",
+   "pick": true
+  },
+  {
+   "id": "sanja",
+   "cat": "festival",
+   "region": "kanto",
+   "ref": "asakusa/calendar/sanja",
+   "kind": "rule",
+   "pick": true
+  },
+  {
+   "id": "dontaku",
+   "cat": "festival",
+   "region": "kyushu",
+   "ref": "hakata/calendar/dontaku",
+   "kind": "rule"
+  },
+  {
+   "id": "yuka",
+   "cat": "event",
+   "region": "kansai",
+   "ref": "gion/calendar/yuka"
+  },
+  {
+   "id": "ukai",
+   "cat": "event",
+   "region": "chubu",
+   "ref": "nagoya/calendar/ukai-cal"
+  },
+  {
+   "id": "hakodate-sakura",
+   "cat": "nature",
+   "region": "hokkaido",
+   "ref": "hakodate/calendar/sakura"
+  },
+  {
+   "id": "lilac",
+   "cat": "event",
+   "region": "hokkaido",
+   "ref": "odori/calendar/lilac"
+  },
+  {
+   "id": "turtle",
+   "cat": "nature",
+   "region": "kyushu",
+   "ref": "yakushima/calendar/turtle"
+  },
+  {
+   "id": "okinawa-rain",
+   "cat": "caution",
+   "region": "okinawa",
+   "area": "naha",
+   "areas": [
+    "ishigaki"
+   ],
+   "name_ja": "沖縄は5月に梅雨入り",
+   "name_en": "Okinawa's rainy season starts in May",
+   "when_ja": "平年の梅雨入りは5月10日ごろ（2025年は5月22日ごろ）",
+   "when_en": "Average start around 10 May (around 22 May in 2025)",
+   "kind": "typical",
+   "what_ja": "本州より約1か月早く梅雨に入り、6月下旬に明けると海の季節になります。雨の日が続く時期の離島の船・飛行機は、天候で欠航することがあります。",
+   "what_en": "The rainy season arrives about a month earlier than on Honshu and ends in late June, when beach season starts. Island ferries and flights can be cancelled in bad weather during the rains.",
+   "src": [
+    "https://www.data.jma.go.jp/cpd/baiu/sokuhou_baiu.html",
+    "https://www.data.jma.go.jp/gmd/cpd/baiu/"
+   ]
+  }
+ ],
+ "checked": "2026-12-30"
+}

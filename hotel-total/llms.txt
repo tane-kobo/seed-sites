@@ -109,20 +109,37 @@ Languages: ja, en.
 - [Sado Island (佐渡島)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/sado.html): Niigata; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/sado.json
 - [Toyama Station (富山駅)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/toyama.html): Toyama; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/toyama.json
 - [Tateyama Kurobe Alpine Route (立山黒部アルペンルート)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/tateyama.html): Toyama; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/tateyama.json
+- [Unazuki Onsen (宇奈月温泉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/unazuki.html): Toyama; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/unazuki.json
+- [Takaoka (高岡)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/takaoka.html): Toyama; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/takaoka.json
 - [Kaga Onsen (加賀温泉郷)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kaga.html): Ishikawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kaga.json
+- [Korinbo / Katamachi (香林坊・片町)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/korinbo.html): Ishikawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/korinbo.json
+- [Wakura Onsen (和倉温泉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/wakura.html): Ishikawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/wakura.json
+- [Higashi Chaya District (ひがし茶屋街)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/higashichaya.html): Ishikawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/higashichaya.json
 - [Fukui Station (福井駅)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/fukui.html): Fukui; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/fukui.json
+- [Mikuni / Tojinbo (三国・東尋坊)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/mikuni.html): Fukui; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/mikuni.json
+- [Awara Onsen (あわら温泉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/awara.html): Fukui; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/awara.json
+- [Eiheiji (永平寺)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/eiheiji.html): Fukui; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/eiheiji.json
+- [Tsuruga (敦賀)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/tsuruga.html): Fukui; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/tsuruga.json
 - [Hakuba (白馬)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/hakuba.html): Nagano; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/hakuba.json
 - [Nozawa Onsen (野沢温泉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/nozawa.html): Nagano; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/nozawa.json
 - [Yudanaka & Shibu Onsen (Snow Monkeys) (湯田中・渋温泉（スノーモンキー）)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/yudanaka.html): Nagano; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/yudanaka.json
 - [Tsumago & Magome (妻籠・馬籠)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/tsumago.html): Nagano; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/tsumago.json
 - [Kamikochi (上高地)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kamikochi.html): Nagano; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kamikochi.json
+- [Narai-juku (奈良井宿)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/narai.html): Nagano; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/narai.json
+- [Kami-Suwa Onsen (上諏訪温泉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/suwa.html): Nagano; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/suwa.json
+- [Obuse (小布施)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/obuse.html): Nagano; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/obuse.json
 - [Gifu Station (岐阜駅)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/gifu.html): Gifu; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/gifu.json
 - [Gero Onsen (下呂温泉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/gero.html): Gifu; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/gero.json
 - [Shirakawa-go (白川郷)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/shirakawago.html): Gifu; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/shirakawago.json
+- [Gujo Hachiman (郡上八幡)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/gujo.html): Gifu; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/gujo.json
 - [Shizuoka Station (静岡駅)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/shizuoka.html): Shizuoka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/shizuoka.json
 - [Hamamatsu Station (浜松駅)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/hamamatsu.html): Shizuoka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/hamamatsu.json
 - [Atami (熱海)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/atami.html): Shizuoka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/atami.json
 - [Ito Onsen (伊東温泉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/ito.html): Shizuoka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/ito.json
+- [Shuzenji Onsen (修善寺温泉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/shuzenji.html): Shizuoka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/shuzenji.json
+- [Shimoda (下田)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/shimoda.html): Shizuoka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/shimoda.json
+- [Gotemba (御殿場)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/gotemba.html): Shizuoka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/gotemba.json
+- [Izu-Kogen (伊豆高原)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/izu-kogen.html): Shizuoka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/izu-kogen.json
 - [Kanayama (金山)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kanayama.html): Aichi; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kanayama.json
 - [Inuyama (犬山)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/inuyama.html): Aichi; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/inuyama.json
 - [Nagakute (Ghibli Park) (長久手（ジブリパーク）)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/ghibli.html): Aichi; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/ghibli.json
@@ -139,26 +156,58 @@ Languages: ja, en.
 - [Himeji (姫路)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/himeji.html): Hyogo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/himeji.json
 - [Ise (伊勢)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/ise.html): Mie; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/ise.json
 - [Toba (鳥羽)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/toba.html): Mie; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/toba.json
+- [Kashikojima / Shima (賢島・志摩)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kashikojima.html): Mie; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kashikojima.json
+- [Nagashima Resort (長島（ナガシマリゾート）)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/nagashima.html): Mie; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/nagashima.json
 - [Shinsaibashi (心斎橋)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/shinsaibashi.html): Osaka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/shinsaibashi.json
 - [Yodoyabashi / Honmachi (淀屋橋・本町)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/yodoyabashi.html): Osaka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/yodoyabashi.json
 - [Kyobashi / Osaka Castle (京橋・大阪城)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kyobashi.html): Osaka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kyobashi.json
 - [Shin-Imamiya / Shinsekai (新今宮・新世界)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/shin-imamiya.html): Osaka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/shin-imamiya.json
 - [Kansai Airport (関西空港)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kix.html): Osaka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kix.json
+- [Tenma / Nakazakicho (天満・中崎町)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/tenma.html): Osaka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/tenma.json
+- [Fukushima (Osaka) (福島（大阪）)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/fukushima-osaka.html): Osaka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/fukushima-osaka.json
+- [Nakanoshima / Higobashi (中之島・肥後橋)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/nakanoshima.html): Osaka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/nakanoshima.json
+- [Nippombashi / Kuromon Market (日本橋・黒門市場)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/nippombashi.html): Osaka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/nippombashi.json
+- [Tanimachi / Osaka Castle (谷町四丁目・大阪城)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/tanimachi.html): Osaka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/tanimachi.json
+- [Bentencho / Bay Area (弁天町・ベイエリア)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/bentencho.html): Osaka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/bentencho.json
+- [Tsuruhashi / Koreatown (鶴橋・コリアタウン)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/tsuruhashi.html): Osaka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/tsuruhashi.json
+- [Kitashinchi (北新地)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kitashinchi.html): Osaka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kitashinchi.json
+- [Hommachi (本町)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/hommachi.html): Osaka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/hommachi.json
+- [Sakai (Mozu Tombs) (堺（百舌鳥古墳群）)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/sakai.html): Osaka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/sakai.json
+- [Expo '70 Park (Suita) (万博記念公園（吹田）)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/banpaku.html): Osaka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/banpaku.json
+- [Minoh (箕面)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/minoh.html): Osaka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/minoh.json
+- [Juso (十三)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/juso.html): Osaka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/juso.json
 - [Karasuma / Shijo (烏丸・四条)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/karasuma.html): Kyoto; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/karasuma.json
 - [Nijo Castle area (二条城周辺)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/nijo.html): Kyoto; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/nijo.json
 - [Higashiyama / Okazaki (東山・岡崎)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/higashiyama.html): Kyoto; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/higashiyama.json
 - [Uji (宇治)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/uji.html): Kyoto; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/uji.json
 - [Amanohashidate (天橋立)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/amanohashidate.html): Kyoto; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/amanohashidate.json
+- [Fushimi Inari / Tofuku-ji (伏見稲荷・東福寺)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/fushimi-inari.html): Kyoto; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/fushimi-inari.json
+- [Fushimi Sake District (伏見（酒蔵）)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/fushimi.html): Kyoto; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/fushimi.json
+- [Kinkaku-ji / Kitano (金閣寺・北野)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kinkakuji.html): Kyoto; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kinkakuji.json
+- [Demachiyanagi / Shimogamo (出町柳・下鴨)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/demachiyanagi.html): Kyoto; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/demachiyanagi.json
+- [Ohara (大原)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/ohara.html): Kyoto; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/ohara.json
+- [Kurama & Kibune (鞍馬・貴船)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kurama.html): Kyoto; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kurama.json
+- [Gojo / Kiyomizu-Gojo (五条・清水五条)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/gojo.html): Kyoto; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/gojo.json
+- [Yamashina (山科)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/yamashina.html): Kyoto; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/yamashina.json
+- [Ginkakuji & Philosopher's Path (銀閣寺・哲学の道)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/ginkakuji.html): Kyoto; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/ginkakuji.json
 - [Yoshino (吉野)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/yoshino.html): Nara; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/yoshino.json
 - [Ikaruga (Horyu-ji) (斑鳩（法隆寺）)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/horyuji.html): Nara; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/horyuji.json
+- [Asuka (飛鳥)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/asuka.html): Nara; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/asuka.json
 - [Arima Onsen (有馬温泉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/arima.html): Hyogo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/arima.json
 - [Kinosaki Onsen (城崎温泉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kinosaki.html): Hyogo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kinosaki.json
 - [Awaji Island (淡路島)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/awaji.html): Hyogo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/awaji.json
 - [Takarazuka (宝塚)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/takarazuka.html): Hyogo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/takarazuka.json
 - [Akashi (明石)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/akashi.html): Hyogo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/akashi.json
+- [Motomachi / Nankinmachi (元町・南京町)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/motomachi-kobe.html): Hyogo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/motomachi-kobe.json
+- [Harborland / Kobe Station (ハーバーランド・神戸駅)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/harborland.html): Hyogo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/harborland.json
+- [Shin-Kobe / Kitano (新神戸・北野)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/shin-kobe.html): Hyogo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/shin-kobe.json
+- [Takeda Castle Ruins (竹田城跡)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/takeda.html): Hyogo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/takeda.json
+- [Ako (赤穂)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/ako.html): Hyogo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/ako.json
+- [Tambasasayama (丹波篠山)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/sasayama.html): Hyogo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/sasayama.json
 - [Otsu / Lake Biwa (大津・びわ湖)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/otsu.html): Shiga; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/otsu.json
 - [Hikone (彦根)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/hikone.html): Shiga; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/hikone.json
 - [Omi-Hachiman (近江八幡)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/omihachiman.html): Shiga; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/omihachiman.json
+- [Nagahama (長浜)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/nagahama.html): Shiga; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/nagahama.json
 - [Wakayama Station (和歌山駅)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/wakayama.html): Wakayama; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/wakayama.json
 - [Nanki-Shirahama (南紀白浜)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/shirahama.html): Wakayama; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/shirahama.json
 - [Koyasan (高野山)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/koyasan.html): Wakayama; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/koyasan.json
@@ -168,24 +217,44 @@ Languages: ja, en.
 - [Miyajimaguchi (for Miyajima) (宮島口)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/miyajima.html): Hiroshima; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/miyajima.json
 - [Okayama (岡山)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/okayama.html): Okayama; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/okayama.json
 - [Kurashiki (倉敷)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kurashiki.html): Okayama; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kurashiki.json
+- [Uno (Port for Naoshima) (宇野（直島への港）)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/uno.html): Okayama; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/uno.json
+- [Yunogo Onsen (湯郷温泉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/yunogo.html): Okayama; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/yunogo.json
+- [Bizen (Imbe) (備前（伊部）)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/bizen.html): Okayama; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/bizen.json
+- [Bitchu-Takahashi (備中高梁)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/takahashi.html): Okayama; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/takahashi.json
 - [Tottori Station (鳥取駅)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/tottori.html): Tottori; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/tottori.json
+- [Sakaiminato (境港)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/sakaiminato.html): Tottori; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/sakaiminato.json
+- [Yonago / Kaike Onsen (米子・皆生温泉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/yonago.html): Tottori; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/yonago.json
+- [Kurayoshi / Misasa Onsen (倉吉・三朝温泉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kurayoshi.html): Tottori; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kurayoshi.json
 - [Matsue (松江)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/matsue.html): Shimane; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/matsue.json
 - [Izumo Taisha (出雲大社)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/izumo.html): Shimane; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/izumo.json
 - [Iwami Ginzan (石見銀山)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/iwamiginzan.html): Shimane; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/iwamiginzan.json
+- [Tamatsukuri Onsen (玉造温泉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/tamatsukuri.html): Shimane; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/tamatsukuri.json
+- [Tsuwano (津和野)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/tsuwano.html): Shimane; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/tsuwano.json
+- [Oki Islands (隠岐諸島)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/oki.html): Shimane; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/oki.json
 - [Onomichi (尾道)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/onomichi.html): Hiroshima; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/onomichi.json
 - [Fukuyama / Tomonoura (福山・鞆の浦)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/fukuyama.html): Hiroshima; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/fukuyama.json
 - [Hatchobori / Kamiyacho (八丁堀・紙屋町)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/hatchobori.html): Hiroshima; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/hatchobori.json
+- [Kure (呉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kure.html): Hiroshima; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kure.json
 - [Shimonoseki (下関)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/shimonoseki.html): Yamaguchi; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/shimonoseki.json
 - [Hagi (萩)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/hagi.html): Yamaguchi; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/hagi.json
+- [Iwakuni (岩国)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/iwakuni.html): Yamaguchi; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/iwakuni.json
+- [Yuda Onsen (湯田温泉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/yuda.html): Yamaguchi; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/yuda.json
 - [Takamatsu (高松)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/takamatsu.html): Kagawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/takamatsu.json
 - [Matsuyama (松山)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/matsuyama.html): Ehime; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/matsuyama.json
 - [Tokushima Station (徳島駅)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/tokushima.html): Tokushima; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/tokushima.json
 - [Iya Valley / Oboke (祖谷・大歩危)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/iya.html): Tokushima; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/iya.json
+- [Naruto (鳴門)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/naruto.html): Tokushima; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/naruto.json
 - [Kotohira (Konpira-san) (琴平（こんぴらさん）)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kotohira.html): Kagawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kotohira.json
 - [Naoshima (直島)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/naoshima.html): Kagawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/naoshima.json
 - [Shodoshima (小豆島)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/shodoshima.html): Kagawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/shodoshima.json
+- [Teshima (豊島)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/teshima.html): Kagawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/teshima.json
 - [Dogo Onsen (道後温泉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/dogo.html): Ehime; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/dogo.json
+- [Imabari (今治)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/imabari.html): Ehime; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/imabari.json
+- [Uchiko (内子)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/uchiko.html): Ehime; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/uchiko.json
 - [Kochi Station (高知駅)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kochi.html): Kochi; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kochi.json
+- [Shimanto (四万十)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/shimanto.html): Kochi; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/shimanto.json
+- [Cape Muroto (室戸岬)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/muroto.html): Kochi; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/muroto.json
+- [Cape Ashizuri (足摺岬)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/ashizuri.html): Kochi; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/ashizuri.json
 - [Hakata (博多)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/hakata.html): Fukuoka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/hakata.json
 - [Tenjin (Fukuoka) (天神（福岡）)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/tenjin.html): Fukuoka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/tenjin.json
 - [Beppu (別府)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/beppu.html): Oita; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/beppu.json
@@ -195,44 +264,126 @@ Languages: ja, en.
 - [Kagoshima-Chuo (鹿児島中央)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kagoshima.html): Kagoshima; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kagoshima.json
 - [Dazaifu (太宰府)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/dazaifu.html): Fukuoka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/dazaifu.json
 - [Kokura (小倉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kokura.html): Fukuoka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kokura.json
+- [Nakasu / Kawabata (中洲・川端)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/nakasu.html): Fukuoka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/nakasu.json
+- [Ohori Park / Akasaka (大濠公園・赤坂)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/ohori.html): Fukuoka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/ohori.json
+- [Momochi / Tojinmachi (百道・唐人町)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/momochi.html): Fukuoka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/momochi.json
+- [Mojiko (門司港)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/mojiko.html): Fukuoka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/mojiko.json
+- [Yanagawa (柳川)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/yanagawa.html): Fukuoka; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/yanagawa.json
 - [Saga Station (佐賀駅)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/saga.html): Saga; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/saga.json
+- [Arita (有田)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/arita.html): Saga; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/arita.json
+- [Takeo Onsen (武雄温泉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/takeo.html): Saga; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/takeo.json
+- [Ureshino Onsen (嬉野温泉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/ureshino.html): Saga; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/ureshino.json
+- [Karatsu (唐津)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/karatsu.html): Saga; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/karatsu.json
 - [Huis Ten Bosch (ハウステンボス)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/huistenbosch.html): Nagasaki; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/huistenbosch.json
 - [Unzen Onsen (雲仙温泉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/unzen.html): Nagasaki; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/unzen.json
 - [Goto Islands (五島列島)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/goto.html): Nagasaki; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/goto.json
+- [Sasebo (佐世保)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/sasebo.html): Nagasaki; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/sasebo.json
+- [Shimabara (島原)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/shimabara.html): Nagasaki; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/shimabara.json
+- [Iki Island (壱岐)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/iki.html): Nagasaki; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/iki.json
+- [Tsushima (対馬)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/tsushima.html): Nagasaki; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/tsushima.json
 - [Aso (阿蘇)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/aso.html): Kumamoto; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/aso.json
 - [Kurokawa Onsen (黒川温泉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kurokawa.html): Kumamoto; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kurokawa.json
 - [Amakusa (天草)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/amakusa.html): Kumamoto; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/amakusa.json
+- [Hitoyoshi Onsen (人吉温泉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/hitoyoshi.html): Kumamoto; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/hitoyoshi.json
 - [Oita Station (大分駅)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/oita.html): Oita; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/oita.json
+- [Hita (日田)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/hita.html): Oita; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/hita.json
+- [Usa (宇佐)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/usa.html): Oita; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/usa.json
+- [Taketa (Oka Castle) (竹田（岡城）)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/taketa.html): Oita; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/taketa.json
+- [Kunisaki Peninsula (国東半島)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kunisaki.html): Oita; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kunisaki.json
 - [Miyazaki Station (宮崎駅)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/miyazaki.html): Miyazaki; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/miyazaki.json
 - [Takachiho (高千穂)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/takachiho.html): Miyazaki; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/takachiho.json
+- [Aoshima (青島)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/aoshima.html): Miyazaki; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/aoshima.json
+- [Obi (飫肥)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/obi.html): Miyazaki; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/obi.json
 - [Ibusuki (指宿)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/ibusuki.html): Kagoshima; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/ibusuki.json
 - [Kirishima Onsen (霧島温泉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kirishima.html): Kagoshima; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kirishima.json
 - [Yakushima (屋久島)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/yakushima.html): Kagoshima; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/yakushima.json
 - [Amami Oshima (奄美大島)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/amami.html): Kagoshima; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/amami.json
+- [Tanegashima (種子島)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/tanegashima.html): Kagoshima; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/tanegashima.json
+- [Yoron Island (与論島)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/yoron.html): Kagoshima; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/yoron.json
 - [Naha & Kokusai-dori (那覇・国際通り)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/naha.html): Okinawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/naha.json
 - [Chatan (American Village) (北谷（アメリカンビレッジ）)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/chatan.html): Okinawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/chatan.json
 - [Onna Village (恩納村)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/onna.html): Okinawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/onna.json
 - [Motobu (Churaumi Aquarium) (本部・美ら海)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/motobu.html): Okinawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/motobu.json
 - [Miyakojima (宮古島)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/miyako.html): Okinawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/miyako.json
 - [Ishigaki Island (石垣島)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/ishigaki.html): Okinawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/ishigaki.json
+- [Shuri (首里)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/shuri.html): Okinawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/shuri.json
+- [Kerama Islands (慶良間諸島（渡嘉敷・座間味）)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kerama.html): Okinawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kerama.json
+- [Taketomi Island (竹富島)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/taketomi.html): Okinawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/taketomi.json
+- [Iriomote Island (西表島)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/iriomote.html): Okinawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/iriomote.json
+- [Yomitan / Cape Zanpa (読谷・残波)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/yomitan.html): Okinawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/yomitan.json
+- [Omoromachi (おもろまち)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/omoromachi.html): Okinawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/omoromachi.json
+- [Nanjo (Sefa-utaki) (南城（斎場御嶽）)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/nanjo.html): Okinawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/nanjo.json
+- [Nago (名護)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/nago.html): Okinawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/nago.json
+- [Kouri Island / Nakijin (古宇利島・今帰仁)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kouri.html): Okinawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kouri.json
+- [Okinawa City (Koza) (沖縄市（コザ）)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/koza.html): Okinawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/koza.json
+- [Irabu Island (伊良部島)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/irabu.html): Okinawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/irabu.json
+- [Kohama Island (小浜島)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kohama.html): Okinawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kohama.json
+- [Kumejima (久米島)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kumejima.html): Okinawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kumejima.json
 - [Abashiri (網走)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/abashiri.html): Hokkaido; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/abashiri.json
 - [Obihiro Station (帯広駅)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/obihiro.html): Hokkaido; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/obihiro.json
 - [Tomamu (トマム)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/tomamu.html): Hokkaido; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/tomamu.json
 - [Yunokawa Onsen (湯の川温泉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/yunokawa.html): Hokkaido; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/yunokawa.json
 - [Wakkanai (稚内)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/wakkanai.html): Hokkaido; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/wakkanai.json
+- [Odori (Sapporo) (大通（札幌）)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/odori.html): Hokkaido; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/odori.json
+- [Nakajima Park (中島公園)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/nakajima-koen.html): Hokkaido; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/nakajima-koen.json
+- [Maruyama (円山)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/maruyama.html): Hokkaido; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/maruyama.json
+- [New Chitose Airport (新千歳空港)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/new-chitose.html): Hokkaido; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/new-chitose.json
+- [Lake Akan Onsen (阿寒湖温泉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/akan.html): Hokkaido; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/akan.json
+- [Kawayu Onsen / Lake Mashu (川湯温泉・摩周湖)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kawayu.html): Hokkaido; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kawayu.json
+- [Onuma Park (大沼公園)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/onuma.html): Hokkaido; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/onuma.json
+- [Shiraoi (Upopoy) (白老（ウポポイ）)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/shiraoi.html): Hokkaido; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/shiraoi.json
+- [Rusutsu (ルスツ)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/rusutsu.html): Hokkaido; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/rusutsu.json
+- [Kiroro (キロロ)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kiroro.html): Hokkaido; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kiroro.json
+- [Lake Shikotsu (支笏湖)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/shikotsu.html): Hokkaido; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/shikotsu.json
+- [Sounkyo Gorge (層雲峡)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/sounkyo.html): Hokkaido; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/sounkyo.json
+- [Asahidake Onsen (旭岳温泉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/asahidake.html): Hokkaido; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/asahidake.json
+- [Rishiri & Rebun Islands (利尻・礼文)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/rishiri.html): Hokkaido; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/rishiri.json
 - [Hachinohe Station (八戸駅)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/hachinohe.html): Aomori; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/hachinohe.json
 - [Hanamaki Onsen (花巻温泉郷)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/hanamaki-onsen.html): Iwate; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/hanamaki-onsen.json
 - [Appi Kogen (安比高原)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/appi.html): Iwate; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/appi.json
 - [Lake Tazawa & Nyuto Onsen (田沢湖・乳頭温泉郷)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/tazawako.html): Akita; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/tazawako.json
 - [Yamadera (山寺)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/yamadera.html): Yamagata; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/yamadera.json
 - [Chubu Centrair Airport (中部国際空港)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/centrair.html): Aichi; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/centrair.json
+- [Fushimi / Osu (伏見・大須)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/meieki-fushimi.html): Aichi; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/meieki-fushimi.json
+- [Nagoya Castle (名古屋城)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/meijo.html): Aichi; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/meijo.json
 - [Yonezawa (米沢)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/yonezawa.html): Yamagata; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/yonezawa.json
+- [Tsuruoka / Dewa Sanzan (鶴岡・出羽三山)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/tsuruoka.html): Yamagata; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/tsuruoka.json
 - [Kamogawa (鴨川)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kamogawa.html): Chiba; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kamogawa.json
+- [Choshi (銚子)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/choshi.html): Chiba; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/choshi.json
+- [Kisarazu (木更津)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kisarazu.html): Chiba; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kisarazu.json
+- [Tateyama (Minami-Boso) (館山（南房総）)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/tateyama-chiba.html): Chiba; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/tateyama-chiba.json
+- [Sawara (佐原)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/sawara.html): Chiba; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/sawara.json
 - [Mt. Takao (高尾山)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/takao.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/takao.json
+- [Nakameguro (中目黒)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/nakameguro.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/nakameguro.json
+- [Shimokitazawa (下北沢)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/shimokitazawa.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/shimokitazawa.json
+- [Kagurazaka (神楽坂)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kagurazaka.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kagurazaka.json
+- [Yanaka / Nippori (谷中・日暮里)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/yanaka.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/yanaka.json
+- [Jimbocho (神保町)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/jimbocho.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/jimbocho.json
+- [Ochanomizu / Kanda Myojin (御茶ノ水・神田明神)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/ochanomizu.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/ochanomizu.json
+- [Ningyocho / Suitengu (人形町・水天宮)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/ningyocho.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/ningyocho.json
+- [Shin-Okubo (新大久保)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/shin-okubo.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/shin-okubo.json
+- [Omotesando / Aoyama (表参道・青山)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/omotesando.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/omotesando.json
+- [Nakano (中野)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/nakano.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/nakano.json
+- [Meguro (目黒)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/meguro.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/meguro.json
+- [Monzen-Nakacho / Kiyosumi (門前仲町・清澄白河)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/monzen-nakacho.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/monzen-nakacho.json
+- [Sugamo / Komagome (巣鴨・駒込)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/sugamo.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/sugamo.json
+- [Kuramae (蔵前)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kuramae.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kuramae.json
+- [Kita-Senju (北千住)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kitasenju.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kitasenju.json
+- [Gotanda / Osaki (五反田・大崎)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/gotanda.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/gotanda.json
+- [Daikanyama (代官山)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/daikanyama.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/daikanyama.json
+- [Sangenjaya (三軒茶屋)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/sangenjaya.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/sangenjaya.json
+- [Koenji (高円寺)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/koenji.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/koenji.json
+- [Tsukiji (築地)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/tsukiji.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/tsukiji.json
+- [Toyosu (豊洲)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/toyosu.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/toyosu.json
+- [Hachijojima (八丈島)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/hachijojima.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/hachijojima.json
+- [Izu Oshima (伊豆大島)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/izu-oshima.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/izu-oshima.json
+- [Akabane (赤羽)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/akabane.html): Tokyo; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/akabane.json
 - [Yugawara Onsen (湯河原温泉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/yugawara.html): Kanagawa; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/yugawara.json
 - [Ouchi-juku (大内宿)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/ouchijuku.html): Fukushima; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/ouchijuku.json
 - [Naruko Onsen (鳴子温泉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/naruko.html): Miyagi; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/naruko.json
+- [Kotodai Park / Ichibancho (勾当台公園・一番町)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/kotodai.html): Miyagi; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/kotodai.json
 - [Chichibu (秩父)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/chichibu.html): Saitama; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/chichibu.json
 - [Nasu (那須)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/nasu.html): Tochigi; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/nasu.json
 - [Isawa Onsen (石和温泉)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/isawa.html): Yamanashi; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/isawa.json
+- [Fujiyoshida (富士吉田)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/fujiyoshida.html): Yamanashi; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/fujiyoshida.json
 - [Myoko Kogen (妙高高原)](https://tane-kobo.github.io/seed-sites/hotel-total/en/area/myoko.html): Niigata; data: https://tane-kobo.github.io/seed-sites/hotel-total/data/myoko.json

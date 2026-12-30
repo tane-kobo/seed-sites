@@ -1,0 +1,97 @@
+{
+ "short_ja": "紅葉の見頃・酉の市・カニ漁の解禁・イルミネーション",
+ "short_en": "Peak foliage, Tori no Ichi, crab season opens, illuminations",
+ "lead_ja": "11月は紅葉が東京・京都・大阪など平地の名所に下りてくる月で、下旬の京都は一年でもっとも宿が取りにくい時期の一つです。浅草や新宿の酉の市、唐津くんち（2〜4日）、柳川の白秋祭があり、日本海側ではズワイガニ漁が解禁されます。各地のイルミネーションも始まります。",
+ "lead_en": "In November the autumn colour reaches lowland spots in Tokyo, Kyoto and Osaka, and late November in Kyoto is one of the hardest times of year to find a room. Tori no Ichi fairs in Asakusa and Shinjuku, Karatsu Kunchi (2–4) and Yanagawa's Hakushu Festival take place, and the snow-crab season opens on the Sea of Japan coast. Illuminations switch on around the country.",
+ "wear_ja": "東京・大阪でも朝晩は冬の上着が欲しい日が出てきます。夜のライトアップは冷えるため手袋があると安心です。北海道は初雪の時期です。",
+ "wear_en": "Mornings and evenings in Tokyo and Osaka start to call for a winter coat; gloves help at evening light-ups. Hokkaido sees its first snow.",
+ "book_ja": "紅葉の見頃の京都（11月中旬〜下旬）は数か月前から宿が埋まります。祝日は2027年は3日（水）と23日（火）。",
+ "book_en": "Kyoto at peak foliage (mid to late November) fills months ahead. Holidays in 2027: Wed 3 and Tue 23 November.",
+ "items": [
+  {
+   "id": "koyo-kyoto",
+   "cat": "nature",
+   "region": "kansai",
+   "ref": "arashiyama/calendar/momiji-a",
+   "feature": "autumn-leaves",
+   "pick": true
+  },
+  {
+   "id": "torinoichi",
+   "cat": "festival",
+   "region": "kanto",
+   "ref": "asakusa/calendar/torinoichi",
+   "kind": "rule",
+   "pick": true
+  },
+  {
+   "id": "karatsu",
+   "cat": "festival",
+   "region": "kyushu",
+   "ref": "karatsu/calendar/kunchi",
+   "kind": "rule",
+   "pick": true
+  },
+  {
+   "id": "hakushu",
+   "cat": "festival",
+   "region": "kyushu",
+   "ref": "yanagawa/calendar/hakushusai",
+   "kind": "rule"
+  },
+  {
+   "id": "crab11",
+   "cat": "food",
+   "region": "chubu",
+   "mref": "01/crab"
+  },
+  {
+   "id": "marunouchi",
+   "cat": "event",
+   "region": "kanto",
+   "ref": "tokyo-station/calendar/illumi"
+  },
+  {
+   "id": "midosuji",
+   "cat": "event",
+   "region": "kansai",
+   "ref": "hommachi/calendar/illumi"
+  },
+  {
+   "id": "white-illumi",
+   "cat": "event",
+   "region": "hokkaido",
+   "ref": "odori/calendar/illumi"
+  },
+  {
+   "id": "munich",
+   "cat": "event",
+   "region": "hokkaido",
+   "ref": "odori/calendar/munich"
+  },
+  {
+   "id": "itoshima11",
+   "cat": "food",
+   "region": "kyushu",
+   "ref": "hakata/calendar/oysters"
+  },
+  {
+   "id": "nov-hol",
+   "cat": "caution",
+   "region": "all",
+   "name_ja": "文化の日と勤労感謝の日",
+   "name_en": "Culture Day and Labour Thanksgiving Day",
+   "when_ja": "2027年は11月3日（水）、23日（火）",
+   "when_en": "Wed 3 and Tue 23 November 2027",
+   "kind": "announced",
+   "start": "2027-11-03",
+   "end": "2027-11-23",
+   "what_ja": "2027年はどちらも平日の休みで3連休になりませんが、紅葉の名所は祝日と週末に混雑が集中します。",
+   "what_en": "In 2027 both fall midweek, so there is no long weekend, but foliage spots are busiest on holidays and weekends.",
+   "src": [
+    "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
+   ]
+  }
+ ],
+ "checked": "2026-12-30"
+}

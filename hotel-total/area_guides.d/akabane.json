@@ -1,0 +1,180 @@
+{
+ "tagline_ja": "朝から開く大衆酒場の一番街、1950年創業の鯉とうなぎ、新幹線の上の神社と荒川の赤い水門。埼京線・湘南新宿ラインで新宿・池袋へ乗り換えなし",
+ "tagline_en": "Ichibangai taverns that open in the morning, a carp-and-eel house from 1950, a shrine above the Shinkansen and the Arakawa's red sluice gate — with direct Saikyo and Shonan-Shinjuku trains to Shinjuku and Ikebukuro",
+ "intro_ja": "赤羽はJR埼京線・湘南新宿ライン・京浜東北線・宇都宮線・高崎線が停まる東京都北区の駅です。明治から昭和の初めは陸軍の被服廠・造兵廠が並ぶ「軍都」で、戦後に跡地は団地になりました。東口の一番街商店街（1946〜47年）とOK横丁には朝から開く酒場が集まり、中島らもの本（2003年）で「せんべろ」の街として知られるようになりました。",
+ "intro_en": "Akabane, in Tokyo's Kita ward, is served by the JR Saikyo, Shonan-Shinjuku, Keihin-Tohoku, Utsunomiya and Takasaki lines. From the Meiji era to the early Showa era it was an army town of clothing depots and arsenals, later replaced by housing estates. Taverns that open in the morning fill the east-side Ichibangai arcade (1946–47) and OK Yokocho, made famous as a 'senbero' town by Ramo Nakajima's 2003 book.",
+ "known_for": [
+  "dining",
+  "nightlife",
+  "local-life",
+  "history"
+ ],
+ "feel": {
+  "price": 1,
+  "pace": "lively",
+  "night": "moderate",
+  "best_time_ja": "酒場は朝〜夕方、赤水門と神社は昼",
+  "best_time_en": "Taverns from morning to late afternoon; shrine and sluice gate by day"
+ },
+ "stay_if_ja": [
+  "埼京線・湘南新宿ラインで新宿・渋谷・池袋に乗り換えなしで出たい",
+  "大宮・宇都宮・高崎方面への移動がある"
+ ],
+ "stay_if_en": [
+  "Direct Saikyo and Shonan-Shinjuku trains to Shinjuku, Shibuya and Ikebukuro",
+  "Trips towards Omiya, Utsunomiya or Takasaki"
+ ],
+ "skip_if_ja": [
+  "駅前に観光の名所がまとまっている場所がいい：赤羽の楽しみは酒場と街歩きが中心です"
+ ],
+ "skip_if_en": [
+  "You want classic sights by the station — Akabane is mainly taverns and neighbourhood walks"
+ ],
+ "highlights": [
+  {
+   "id": "ichibangai",
+   "name_ja": "赤羽一番街商店街",
+   "name_en": "Akabane Ichibangai",
+   "type": "dining",
+   "desc_ja": "東口のロータリーに接する、1946〜47年に生まれた商店街。朝から開く大衆酒場と立ち飲みが集まります。",
+   "desc_en": "The arcade off the east-exit plaza, born in 1946–47, where taverns and standing bars open from the morning.",
+   "mins": 90,
+   "cost_ja": "1軒1,000〜2,000円ほど",
+   "cost_en": "About ¥1,000–2,000 a bar",
+   "when_ja": "朝7時〜（店ごと）",
+   "when_en": "From 7:00 (varies)",
+   "book": "no",
+   "tags": [],
+   "lat": 35.7786,
+   "lon": 139.7225,
+   "tip_ja": "立ち飲みの「いこい」の支店は朝7時から（日曜休み）、丸健水産は10:30から。夕方の早い時間に満席になる店が多いので、昼から夕方が入りやすい時間です。",
+   "tip_en": "Ikoi's branch opens at 7:00 (closed Sundays) and Maruken Suisan at 10:30; many places are full by early evening, so midday to late afternoon is easiest.",
+   "src": [
+    "https://smtrc.jp/town-archives/city/oji/p06.html",
+    "https://tabelog.com/matome/24663/",
+    "https://retty.me/restaurant/100000072783/"
+   ]
+  },
+  {
+   "id": "marumasu",
+   "name_ja": "鯉とうなぎのまるます家 総本店",
+   "name_en": "Marumasu-ya (main shop)",
+   "type": "dining",
+   "desc_ja": "1950年創業の鯉とうなぎの大衆酒場。鯉のあらいとうなぎ、ジャン酎が名物。",
+   "desc_en": "Carp-and-eel tavern founded in 1950; carp sashimi, eel and 'jan-chu' shochu highballs.",
+   "mins": 60,
+   "cost_ja": "1人2,000〜3,000円ほど",
+   "cost_en": "About ¥2,000–3,000",
+   "when_ja": "火〜金11:00〜、土日祝10:00〜（月曜休み）",
+   "when_en": "From 11:00 Tue–Fri, 10:00 weekends (closed Mon)",
+   "book": "no",
+   "tags": [],
+   "lat": 35.779,
+   "lon": 139.7228,
+   "tip_ja": "火〜金は11時、土日祝は10時に開き、月曜休み。ジャン酎などには1人の杯数や時間の決まりがあると紹介されています。",
+   "tip_en": "Opens 11:00 Tue–Fri and 10:00 weekends and holidays; closed Mondays. Limits on drinks per person and time have been reported for jan-chu.",
+   "src": [
+    "https://retty.me/restaurant/100000022381/",
+    "https://www.nikkan-gendai.com/articles/view/life/368658"
+   ]
+  },
+  {
+   "id": "hachiman",
+   "name_ja": "赤羽八幡神社",
+   "name_en": "Akabane Hachiman Shrine",
+   "type": "sight",
+   "desc_ja": "784年に坂上田村麻呂が陣を張って勧請したと伝わる神社。社務所の下を東北・上越新幹線と埼京線のトンネルが通ります。",
+   "desc_en": "A shrine said to date from 784, when Sakanoue no Tamuramaro camped here; the Tohoku/Joetsu Shinkansen and Saikyo Line tunnels run beneath its office.",
+   "mins": 30,
+   "cost_ja": "参拝無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [],
+   "commons_query": "Akabane Hachiman Shrine",
+   "lat": 35.785,
+   "lon": 139.7165,
+   "tip_ja": "JR赤羽駅の西側、赤羽台の高台の上。「新幹線の上に鎮座する神社」と紹介されます。",
+   "tip_en": "West of JR Akabane, on top of the Akabanedai plateau; often described as the shrine that sits on the Shinkansen.",
+   "src": [
+    "https://tabi-mag.jp/tk0874/",
+    "https://trafficnews.jp/post/123305"
+   ]
+  },
+  {
+   "id": "akasuimon",
+   "name_ja": "旧岩淵水門（赤水門）",
+   "name_en": "Old Iwabuchi Sluice Gate (Red Gate)",
+   "type": "sight",
+   "desc_ja": "荒川と隅田川の分かれ目に残る赤い水門。近くに国の荒川知水資料館があります。",
+   "desc_en": "The red sluice gate where the Sumida branches off the Arakawa; the national Arakawa river museum stands nearby.",
+   "mins": 45,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [],
+   "commons_query": "Iwabuchi Floodgate",
+   "wikipedia_en": "Iwabuchi Floodgate",
+   "lat": 35.788,
+   "lon": 139.729,
+   "tip_ja": "荒川知水資料館amoa（入館無料）は平日9:30〜17:00、土日祝10:00〜17:00、月曜休館。東京メトロ南北線の赤羽岩淵駅から徒歩15分、JR赤羽駅から20分。",
+   "tip_en": "The Arakawa museum amoa (free) opens 9:30–17:00 weekdays and 10:00–17:00 weekends and holidays, closed Mondays; 15 minutes from Akabane-iwabuchi (Namboku Line), 20 from JR Akabane.",
+   "src": [
+    "https://www.ktr.mlit.go.jp/river/chiiki/river_chiiki00000080.html",
+    "https://news.allabout.co.jp/articles/o/97051/?page=2"
+   ]
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  1
+ ],
+ "budget": {
+  "lunch": [
+   800,
+   1500
+  ],
+  "dinner": [
+   2000,
+   3500
+  ],
+  "drink": [
+   300,
+   600
+  ],
+  "cafe": [
+   400,
+   800
+  ]
+ },
+ "local_take_ja": "赤羽の酒場は朝から昼に開く店が多く、丸健水産ではおでんの汁に日本酒を注ぐ「だし割り」（+50円）で締めます。",
+ "local_take_en": "Many Akabane taverns open in the morning; at Maruken Suisan, finish by having sake poured into your oden broth ('dashi-wari', +¥50).",
+ "good_to_know_ja": [
+  "まるます家は月曜、丸健水産は毎月第3水曜が休み",
+  "丸健水産はカードが使えません",
+  "北区花火会（2026年は9月26日）の日は赤羽岩淵駅・赤羽駅が混みます"
+ ],
+ "good_to_know_en": [
+  "Marumasu-ya is closed Mondays, Maruken Suisan on the 3rd Wednesday",
+  "Maruken Suisan doesn't take cards",
+  "On Kita City fireworks day (26 September in 2026), Akabane-iwabuchi and Akabane stations are crowded"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified",
+ "sources": [
+  "https://smtrc.jp/town-archives/city/oji/p06.html",
+  "https://tabelog.com/matome/24663/",
+  "https://retty.me/restaurant/100000072783/",
+  "https://retty.me/restaurant/100000022381/",
+  "https://www.nikkan-gendai.com/articles/view/life/368658",
+  "https://tabi-mag.jp/tk0874/",
+  "https://trafficnews.jp/post/123305",
+  "https://www.ktr.mlit.go.jp/river/chiiki/river_chiiki00000080.html",
+  "https://news.allabout.co.jp/articles/o/97051/?page=2",
+  "https://san-tatsu.jp/articles/105779/",
+  "https://getnavi.jp/gourmet/773716/",
+  "https://tabelog.com/matome/16651/"
+ ]
+}

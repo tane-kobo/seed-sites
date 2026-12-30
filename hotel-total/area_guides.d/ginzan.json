@@ -1,0 +1,127 @@
+{
+ "tagline_ja": "銀山川の両岸に木造3〜4階の旅館が並ぶ、大正ロマンの温泉街",
+ "tagline_en": "A Taisho-romance hot-spring street of three- and four-storey wooden inns on both banks of the Ginzan River",
+ "intro_ja": "銀山温泉は山形県尾花沢市の山あいの温泉街で、江戸時代の延沢銀山の名を残します。川の両側に大正から昭和初めの木造の旅館が並び、夜はガス灯がともります。12軒ほどの小さな温泉街で、冬の雪景色の夜が最も人気ですが、冬の日帰りはシャトルバスの予約制です。",
+ "intro_en": "Ginzan Onsen is a mountain hot-spring street in Obanazawa, Yamagata, named after the Edo-period Nobesawa silver mine. Wooden inns from the Taisho and early Showa eras face each other across the river, lit by gas lamps at night. With only a dozen or so inns, it's busiest on snowy winter nights — when day visits require a booked shuttle.",
+ "known_for": [
+  "onsen",
+  "views",
+  "history"
+ ],
+ "feel": {
+  "price": 4,
+  "pace": "slow",
+  "night": "quiet",
+  "best_time_ja": "雪の12〜2月の夜（日帰りは予約制）、新緑の6月、紅葉の10月",
+  "best_time_en": "Snowy nights December–February (day visits need booking), June green, October colour"
+ },
+ "stay_if_ja": "日帰り客が帰った後の夜と朝の温泉街を見たい人",
+ "stay_if_en": "You want the street at night and dawn after the day visitors leave",
+ "skip_if_ja": "予約なしで冬にふらっと寄りたい人",
+ "skip_if_en": "You want to drop in unplanned in winter",
+ "highlights": [
+  {
+   "id": "street",
+   "name_ja": "銀山温泉の温泉街",
+   "name_en": "Ginzan Onsen street",
+   "type": "sight",
+   "desc_ja": "銀山川の両岸に木造の旅館が並ぶ通り。夜はガス灯の灯りが川面に映ります。",
+   "desc_en": "Wooden inns line both banks of the Ginzan River; gas lamps reflect on the water at night.",
+   "mins": 60,
+   "cost_ja": "散策は無料（冬の日帰りはシャトルバス700〜1,500円）",
+   "cost_en": "Free to stroll (winter day-trip shuttle ¥700–1,500)",
+   "fee": 0,
+   "when_ja": "夕暮れから夜",
+   "when_en": "Dusk into night",
+   "book": "recommended",
+   "tags": [],
+   "commons_query": "Ginzan Onsen",
+   "wikipedia_en": "Ginzan Onsen",
+   "lat": 38.5694,
+   "lon": 140.5303
+  },
+  {
+   "id": "shirogane",
+   "name_ja": "共同浴場 しろがね湯",
+   "name_en": "Shirogane-yu public bath",
+   "type": "experience",
+   "desc_ja": "温泉街の中の小さな共同浴場。日帰りで入れます。",
+   "desc_en": "A tiny public bath in the middle of the street, open to day visitors.",
+   "mins": 30,
+   "cost_ja": "大人500円、小学生以下200円",
+   "cost_en": "Adults ¥500, children ¥200",
+   "fee": 500,
+   "when_ja": "受付9:00〜15:00ごろ、水曜休み",
+   "when_en": "Entry about 9:00–15:00; closed Wednesdays",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Shiroganeyu Ginzan Onsen",
+   "wikipedia_en": "Ginzan Onsen",
+   "lat": 38.569,
+   "lon": 140.5307
+  },
+  {
+   "id": "nobesawa",
+   "name_ja": "延沢銀山遺跡（銀坑洞）",
+   "name_en": "Nobesawa silver mine ruins",
+   "type": "culture",
+   "desc_ja": "温泉の名の由来の銀山の坑道跡。温泉街の奥から歩きます。",
+   "desc_en": "The old silver-mine tunnels that gave the spa its name, a walk beyond the street.",
+   "mins": 60,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "5月上旬〜11月（冬は閉鎖）",
+   "when_en": "Early May–November (closed in winter)",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Nobesawa silver mine",
+   "wikipedia_en": "Ginzan Onsen",
+   "lat": 38.5636,
+   "lon": 140.5367
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  2
+ ],
+ "budget": {
+  "lunch": [
+   1200,
+   2500
+  ],
+  "dinner": [
+   5000,
+   10000
+  ],
+  "drink": [
+   600,
+   1000
+  ],
+  "cafe": [
+   500,
+   900
+  ]
+ },
+ "local_take_ja": "地元の人は、冬の日帰りなら空いている11〜14時の便（往復700円）を勧めます。夜景を見たいなら宿を取るのがいちばんです。",
+ "local_take_en": "Locals suggest the 11:00–14:00 shuttle slot (¥700 return) for winter day trips; for the night view, stay over.",
+ "good_to_know_ja": [
+  "2026-27年冬は12月19日〜3月7日、日帰りは大正ろまん館からの予約制シャトルバス",
+  "しろがね湯は浴槽が小さく、混むと入場制限があります"
+ ],
+ "good_to_know_en": [
+  "Winter 2026–27 (19 Dec–7 Mar): day visitors ride a booked shuttle from Taisho Roman-kan",
+  "Shirogane-yu's tub is small; entry may be limited when busy"
+ ],
+ "sources": [
+  "https://www.ginzanonsen.jp/winter/2026/",
+  "https://www.yamagata-np.jp/news/202611/21/kj_2026112100511.php",
+  "https://travel.ava-intel.com/feature/domestic/yamagata/ginzan-nocar/",
+  "https://rurubu.jp/andmore/spot/80004836",
+  "https://sightseeing.jrnets.co.jp/detail/spot/27083.html",
+  "https://hotelbank.jp/area-analysis/ginzan-onsen-winter-regulation-2026-27-dec19-mar7-ryokan-adr-2x-yamagata-12-inns-154-rooms/"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

@@ -1,0 +1,153 @@
+{
+ "tagline_ja": "市場が豊洲へ移っても残る場外の約460店。玉子焼、ホルモン丼、インド風の本願寺、浜離宮",
+ "tagline_en": "The outer market's ~460 shops that stayed after the move to Toyosu — tamagoyaki, offal bowls, an Indian-style temple and Hama-rikyu",
+ "intro_ja": "築地は、2018年に中央卸売市場が豊洲へ移ったあとも、場外市場の約460店の食の専門店が残る町です。朝早くから玉子焼の丸武やつきぢ松露、ホルモン丼のきつねやが開き、昼過ぎには多くの店が閉まります。隣にアジアの古代仏教建築を模した築地本願寺、南に大名庭園の浜離宮。銀座へは日比谷線で1駅。",
+ "intro_en": "Tsukiji kept its outer market — about 460 specialist food shops — after the wholesale market moved to Toyosu in 2018. Tamagoyaki makers Marutake and Shoro and the offal-bowl stall Kitsuneya open early, and most shops close by early afternoon. Next door is Tsukiji Hongwanji, modelled on ancient Asian Buddhist architecture; south is the Hama-rikyu garden. Ginza is one stop on the Hibiya Line.",
+ "known_for": [
+  "markets",
+  "street-food",
+  "dining",
+  "temples-shrines"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "very-busy",
+  "night": "quiet",
+  "best_time_ja": "平日の朝7〜10時。水・日・祝は休む店が多い",
+  "best_time_en": "Weekday mornings 7–10; many shops close Wednesdays, Sundays and holidays"
+ },
+ "stay_if_ja": [
+  "朝の市場を開店直後に歩きたい",
+  "銀座に歩ける静かな宿がいい"
+ ],
+ "stay_if_en": [
+  "You want the market right at opening",
+  "You want a quiet base walkable to Ginza"
+ ],
+ "skip_if_ja": [
+  "マグロのせりが見たい（せりは豊洲市場）"
+ ],
+ "skip_if_en": [
+  "You want the tuna auction — that's at Toyosu"
+ ],
+ "highlights": [
+  {
+   "id": "outer",
+   "name_ja": "築地場外市場",
+   "name_en": "Tsukiji Outer Market",
+   "type": "shopping",
+   "desc_ja": "食関連の専門店約460店。玉子焼、海鮮丼、乾物、包丁。",
+   "desc_en": "About 460 food specialists: tamagoyaki, seafood bowls, dried goods and knives.",
+   "mins": 90,
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Tsukiji Outer Market",
+   "wikipedia_en": "Tsukiji fish market",
+   "lat": 35.6654,
+   "lon": 139.7707
+  },
+  {
+   "id": "hongwanji",
+   "name_ja": "築地本願寺",
+   "name_en": "Tsukiji Hongwanji",
+   "type": "culture",
+   "desc_ja": "浄土真宗本願寺派の寺。インドなどアジアの古代仏教建築を模した外観。",
+   "desc_en": "A Jodo Shinshu temple whose exterior imitates ancient Indian and Asian Buddhist architecture.",
+   "mins": 30,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [],
+   "commons_query": "Tsukiji Hongwanji",
+   "wikipedia_en": "Tsukiji Hongan-ji",
+   "lat": 35.6665,
+   "lon": 139.772
+  },
+  {
+   "id": "hamarikyu",
+   "name_ja": "浜離宮恩賜庭園",
+   "name_en": "Hama-rikyu Gardens",
+   "type": "nature",
+   "desc_ja": "海水を引き入れた潮入の池の大名庭園。水上バスの発着場がある。",
+   "desc_en": "A daimyo garden with a tidal seawater pond and its own water-bus pier.",
+   "mins": 60,
+   "cost_ja": "一般300円",
+   "cost_en": "¥300",
+   "fee": 300,
+   "when_ja": "9:00〜17:00（入園16:30まで）、12/29〜1/1休",
+   "when_en": "9:00–17:00 (last entry 16:30); closed 29 Dec–1 Jan",
+   "book": "no",
+   "tags": [
+    "stroller_ok"
+   ],
+   "commons_query": "Hama-rikyu Gardens",
+   "wikipedia_en": "Hama Rikyu Gardens",
+   "lat": 35.66,
+   "lon": 139.7631
+  },
+  {
+   "id": "namiyoke",
+   "name_ja": "波除神社",
+   "name_en": "Namiyoke Shrine",
+   "type": "culture",
+   "desc_ja": "築地の守り神。6月のつきじ獅子祭で天井大獅子が練り歩く。",
+   "desc_en": "Tsukiji's guardian shrine; in June its giant lion heads parade in the Tsukiji Lion Festival.",
+   "mins": 15,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [],
+   "commons_query": "Namiyoke Inari Shrine",
+   "wikipedia_en": "Namiyoke Inari Shrine",
+   "lat": 35.664,
+   "lon": 139.77
+  }
+ ],
+ "half_day": [
+  0,
+  3,
+  1
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   3500
+  ],
+  "dinner": [
+   2500,
+   6000
+  ],
+  "drink": [
+   500,
+   900
+  ],
+  "cafe": [
+   400,
+   900
+  ]
+ },
+ "local_take_ja": "平日の朝に丸武の玉子焼、きつねやのホルモン丼、波除神社と回り、昼前に引き上げるのが効率的です。水・日・祝は休む店が多い日です。",
+ "local_take_en": "The efficient visit is a weekday morning: Marutake's tamagoyaki, Kitsuneya's offal bowl, Namiyoke Shrine, done before noon. Many shops close on Wednesdays, Sundays and holidays.",
+ "good_to_know_ja": [
+  "マグロのせりは2018年から豊洲市場",
+  "日比谷線築地駅・大江戸線築地市場駅のどちらからも歩ける"
+ ],
+ "good_to_know_en": [
+  "The tuna auction moved to Toyosu in 2018",
+  "Walkable from both Tsukiji (Hibiya Line) and Tsukijishijo (Oedo Line)"
+ ],
+ "sources": [
+  "https://rurubu.jp/andmore/spot/80010585",
+  "https://www.gotokyo.org/jp/spot/65/index.html",
+  "https://matcha-jp.com/jp/7556",
+  "https://www.jal.co.jp/ja-jp/ontrip/tokyo/17602717.html",
+  "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260819_08_02",
+  "https://www.gotokyo.org/jp/spot/ev051/index.html"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

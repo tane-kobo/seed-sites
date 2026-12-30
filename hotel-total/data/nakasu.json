@@ -1,0 +1,128 @@
+{
+ "id": "nakasu",
+ "name_ja": "中洲・川端",
+ "name_en": "Nakasu / Kawabata",
+ "prefecture_ja": "福岡県",
+ "prefecture_en": "Fukuoka",
+ "region": "kyushu",
+ "tags": [],
+ "page_en": "https://tane-kobo.github.io/seed-sites/hotel-total/en/area/nakasu.html",
+ "page_ja": "https://tane-kobo.github.io/seed-sites/hotel-total/area/nakasu.html",
+ "generated": "2026-12-30",
+ "lodging_tax": [
+  {
+   "id": "fukuoka-pref",
+   "name_ja": "福岡県",
+   "name_en": "Fukuoka Prefecture",
+   "kind": "lodging",
+   "status": "active",
+   "current": {
+    "brackets": [
+     {
+      "min_price": 0,
+      "max_price": null,
+      "tax": 50
+     }
+    ],
+    "rate": null,
+    "cap": null
+   },
+   "upcoming": [],
+   "price_basis": "宿泊料金（1人1泊）",
+   "source_url": "https://www.pref.fukuoka.lg.jp/contents/syukuhakuzei.html",
+   "checked": "2026-12-29"
+  },
+  {
+   "id": "fukuoka-city",
+   "name_ja": "福岡市",
+   "name_en": "Fukuoka City",
+   "kind": "lodging",
+   "status": "active",
+   "current": {
+    "brackets": [
+     {
+      "min_price": 0,
+      "max_price": 19999,
+      "tax": 150
+     },
+     {
+      "min_price": 20000,
+      "max_price": null,
+      "tax": 450
+     }
+    ],
+    "rate": null,
+    "cap": null
+   },
+   "upcoming": [],
+   "price_basis": "宿泊料金（1人1泊）。消費税・食事の扱いは未確認",
+   "source_url": "https://www.city.fukuoka.lg.jp/zaisei/zeisei/life/syuku001.html",
+   "checked": "2026-12-29"
+  }
+ ],
+ "taxi_fare": {
+  "zone": "fukuoka",
+  "name_en": "Fukuoka",
+  "verified": true,
+  "first_m": 1100,
+  "first_yen": 600,
+  "add_m": 287,
+  "add_yen": 100,
+  "night": {
+   "rate": 0.2,
+   "from": "22:00",
+   "to": "05:00"
+  },
+  "night_verified": false,
+  "effective_from": "2026-07-01",
+  "source_url": "https://wwwtb.mlit.go.jp/kyushu/content/000374925.pdf",
+  "checked": "2026-12-29"
+ },
+ "base_station": {
+  "name_ja": "中洲川端",
+  "name_en": "Nakasu-Kawabata",
+  "lat": 33.59461,
+  "lon": 130.40634,
+  "operators": [
+   "福岡市"
+  ]
+ },
+ "stations_within_10min_walk": 3,
+ "stations_within_20min_walk": 9,
+ "same_name_stations": [],
+ "sights": [
+  {
+   "name_en": "Nakasu yatai stalls",
+   "name_ja": "中洲の屋台",
+   "nearest_station_ja": "中洲川端",
+   "straight_line_m_from_base": 0
+  },
+  {
+   "name_en": "Kushida Shrine",
+   "name_ja": "櫛田神社",
+   "nearest_station_ja": "祇園",
+   "straight_line_m_from_base": 748
+  },
+  {
+   "name_en": "Canal City Hakata",
+   "name_ja": "キャナルシティ博多",
+   "nearest_station_ja": "祇園",
+   "straight_line_m_from_base": 748
+  },
+  {
+   "name_en": "Kawabata Shopping Arcade",
+   "name_ja": "川端通商店街",
+   "nearest_station_ja": "中洲川端",
+   "straight_line_m_from_base": 0
+  }
+ ],
+ "walk_assumption": "80 m per minute; straight-line distance between station coordinates",
+ "sources": [
+  {
+   "what": "stations and lines",
+   "name": "Based on National Land Numerical Information (Railway data, N02-24), MLIT Japan",
+   "license": "CC BY 4.0",
+   "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2024.html"
+  }
+ ]
+}

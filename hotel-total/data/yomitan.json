@@ -1,0 +1,50 @@
+{
+ "id": "yomitan",
+ "name_ja": "読谷・残波",
+ "name_en": "Yomitan / Cape Zanpa",
+ "prefecture_ja": "沖縄県",
+ "prefecture_en": "Okinawa",
+ "region": "okinawa",
+ "tags": [
+  "resort"
+ ],
+ "page_en": "https://tane-kobo.github.io/seed-sites/hotel-total/en/area/yomitan.html",
+ "page_ja": "https://tane-kobo.github.io/seed-sites/hotel-total/area/yomitan.html",
+ "generated": "2026-12-30",
+ "lodging_tax": [
+  {
+   "id": "okinawa-pref",
+   "name_ja": "沖縄県",
+   "name_en": "Okinawa Prefecture",
+   "kind": "lodging",
+   "status": "active",
+   "current": null,
+   "upcoming": [
+    {
+     "effective_from": "2027-02-01",
+     "brackets": [],
+     "rate": 2,
+     "cap": 2000
+    }
+   ],
+   "price_basis": "宿泊料金（1人1泊）。消費税を含むかは未確認（県Q&A参照）",
+   "source_url": "https://www.pref.okinawa.jp/kurashikankyo/zeikin/1003660/1036559/1036550.html",
+   "checked": "2026-12-29"
+  }
+ ],
+ "taxi_fare": {
+  "zone": "naha",
+  "name_en": "Naha / Okinawa main island",
+  "verified": false,
+  "source_url": "https://www.okinawatimes.co.jp/articles/-/1908807",
+  "checked": "2026-12-29"
+ },
+ "sources": [
+  {
+   "what": "stations and lines",
+   "name": "Based on National Land Numerical Information (Railway data, N02-24), MLIT Japan",
+   "license": "CC BY 4.0",
+   "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2024.html"
+  }
+ ]
+}

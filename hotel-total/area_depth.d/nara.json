@@ -1,0 +1,868 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "710年からの都の跡で、近鉄奈良駅の東の奈良公園に東大寺・興福寺・春日大社が集まり、1,000頭を超える鹿が歩いています。",
+  "南の「ならまち」に町家、西の西ノ京に薬師寺・唐招提寺、南へ電車で法隆寺・明日香・長谷寺・室生寺・吉野と、古い寺が奈良盆地じゅうに散らばります。",
+  "食べ物は柿の葉寿司・茶粥・奈良漬、三輪そうめん、つきたてのよもぎ餅。多くの店が夕方に閉まります。"
+ ],
+ "town_en": [
+  "Japan's capital from 710: Todai-ji, Kofuku-ji and Kasuga Taisha share Nara Park east of Kintetsu-Nara Station, with over a thousand deer wandering between them.",
+  "Old townhouses in Naramachi to the south, Yakushi-ji and Toshodai-ji in Nishinokyo to the west, and by train Horyu-ji, Asuka, Hase-dera, Muro-ji and Yoshino across the Nara basin.",
+  "Eat persimmon-leaf sushi, tea gruel, Nara-zuke pickles, Miwa somen and fresh yomogi mochi — and expect most places to close by early evening."
+ ],
+ "sight_notes": {
+  "todaiji": {
+   "miss_ja": "大仏殿の東の坂を上った二月堂は、舞台が24時間開いていて無料です。奈良の街を見渡せ、夕日の時間が特にきれいです。",
+   "miss_en": "Climb the lane east of the Great Buddha Hall to Nigatsu-do: its balcony is open 24 hours, free, and looks over the whole city — best at sunset.",
+   "src": [
+    "https://tabi-mag.jp/nanto-eightviews01/",
+    "https://www.jeepe.jp/ja/articles/todaiji-nigatsudo-visit-guide-3448"
+   ]
+  },
+  "kasuga": {
+   "tip_ja": "約3,000基の灯籠すべてに火が入るのは、2月の節分と8月14・15日の万燈籠だけです。なら燈花会の8月14日は春日大社も会場になります。",
+   "tip_en": "All of the roughly 3,000 lanterns are lit only for the Mantoro lantern festivals in early February and 14–15 August; on 14 August Kasuga Taisha is also a Nara Tokae venue.",
+   "src": [
+    "https://www.nta.co.jp/media/tripa/articles/eTZay"
+   ]
+  },
+  "deer": {
+   "tip_ja": "鹿せんべいは公園内の売り場で買います。鹿は9〜11月の繁殖期に気が荒くなります。",
+   "tip_en": "Buy official deer crackers from the park stalls; the deer get more aggressive during the September–November rut.",
+   "src": [
+    "https://narashikanko.or.jp/en/spot/detail_10001.html"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "nigatsudo",
+   "band": "walk",
+   "name_ja": "東大寺 二月堂",
+   "name_en": "Nigatsu-do Hall (Todai-ji)",
+   "short_ja": "二月堂",
+   "short_en": "Nigatsu-do",
+   "kind_label_ja": "眺めの寺",
+   "kind_label_en": "Hillside hall with a view",
+   "lat": 34.6893,
+   "lon": 135.8445,
+   "min": 25,
+   "what_ja": "大仏殿の東の山の斜面に建つ国宝の堂で、毎年3月1〜14日の修二会（お水取り）の舞台です。舞台は24時間開いていて、奈良の街を見下ろせます。",
+   "what_en": "A National Treasure hall on the hillside east of the Great Buddha, stage of the Shuni-e (Omizutori) rite every 1–14 March. Its balcony is open around the clock and looks out over Nara.",
+   "do_ja": [
+    "夕日の時間に舞台から奈良の街を見る",
+    "3月はお松明（夜）。期間中は時間帯によって近づけません"
+   ],
+   "do_en": [
+    "Watch the sun set over the city from the balcony",
+    "In March, the evening fire rites — with access restricted around them"
+   ],
+   "route_ja": "近鉄奈良駅から奈良公園を東へ徒歩約25分（大仏殿の裏の坂を上る）",
+   "route_en": "About 25 min on foot east through Nara Park from Kintetsu-Nara, up the lane behind the Great Buddha Hall",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "Walkable",
+   "last_ja": "夜は灯籠だけで暗く、三脚は使えません",
+   "last_en": "Lit only by lanterns at night; no tripods",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "通年・夕方",
+   "season_en": "Year-round, sunset",
+   "yen": 0,
+   "src": [
+    "https://tabi-mag.jp/nanto-eightviews01/",
+    "https://www.todaiji.or.jp/wp-content/uploads/2026/02/20260202.pdf"
+   ]
+  },
+  {
+   "id": "nishinokyo",
+   "band": "30",
+   "name_ja": "西ノ京（薬師寺・唐招提寺）",
+   "name_en": "Nishinokyo (Yakushi-ji and Toshodai-ji)",
+   "short_ja": "西ノ京",
+   "short_en": "Nishinokyo",
+   "kind_label_ja": "世界遺産の寺",
+   "kind_label_en": "World Heritage temples",
+   "lat": 34.672,
+   "lon": 135.7847,
+   "min": 20,
+   "what_ja": "奈良公園の西にある二つの世界遺産の寺。薬師寺は東西の塔、唐招提寺は唐から来た鑑真が開いた寺で、歩いて約12分の距離です。奈良公園よりずっと静かです。",
+   "what_en": "Two World Heritage temples west of the centre: Yakushi-ji with its twin pagodas, and Toshodai-ji, founded by the Chinese monk Ganjin. They are about 12 min apart on foot and far quieter than Nara Park.",
+   "do_ja": [
+    "薬師寺の東塔・西塔",
+    "唐招提寺の金堂と鑑真の御廟",
+    "夏（7月）は蓮の花"
+   ],
+   "do_en": [
+    "Yakushi-ji's East and West pagodas",
+    "Toshodai-ji's Golden Hall and Ganjin's tomb",
+    "Lotus flowers in July"
+   ],
+   "route_ja": "近鉄奈良駅から近鉄奈良線で大和西大寺、橿原線に乗り換えて西ノ京駅（約20分）。薬師寺は駅のすぐ前、唐招提寺へは北へ徒歩約12分",
+   "route_en": "Kintetsu Nara Line to Yamato-Saidaiji, change to the Kashihara Line for Nishinokyo (about 20 min). Yakushi-ji is right by the station; Toshodai-ji is 12 min north on foot",
+   "freq_ja": "近鉄は日中も多く走ります",
+   "freq_en": "Frequent Kintetsu services",
+   "last_ja": "拝観は両寺とも17:00ごろまで",
+   "last_en": "Both temples close around 17:00",
+   "cost_ja": "近鉄往復 約600円 ＋ 拝観料",
+   "cost_en": "Kintetsu about ¥600 return + temple fees",
+   "season_ja": "通年（7月は蓮）",
+   "season_en": "Year-round (lotus in July)",
+   "yen": 2600,
+   "src": [
+    "https://www.mapple.net/article/516273/",
+    "https://4travel.jp/travelogue/12049880",
+    "https://www.gltjp.com/ja/article/item/21056/",
+    "https://summer.walkerplus.com/odekake/detail_e/ar0729e599779/map.html"
+   ]
+  },
+  {
+   "id": "horyuji",
+   "band": "30",
+   "area": "horyuji",
+   "name_ja": "法隆寺",
+   "name_en": "Horyu-ji",
+   "short_ja": "法隆寺",
+   "short_en": "Horyu-ji",
+   "kind_label_ja": "世界最古の木造建築",
+   "kind_label_en": "World's oldest wooden buildings",
+   "lat": 34.6147,
+   "lon": 135.7346,
+   "min": 35,
+   "what_ja": "聖徳太子ゆかりの寺で、日本で最初の世界遺産（1993年）。西院伽藍は現存する世界最古の木造建築群です。",
+   "what_en": "The temple linked to Prince Shotoku and one of Japan's first World Heritage Sites (1993); its western precinct holds the oldest surviving wooden buildings in the world.",
+   "do_ja": [
+    "西院伽藍の五重塔と金堂",
+    "大宝蔵院の百済観音",
+    "隣の中宮寺"
+   ],
+   "do_en": [
+    "The five-storey pagoda and Golden Hall",
+    "The Kudara Kannon in the treasure hall",
+    "Chugu-ji next door"
+   ],
+   "route_ja": "JR奈良駅から大和路線で法隆寺駅 → 奈良交通バス「法隆寺参道」行きで終点、徒歩約10分（駅から歩くと約20分）",
+   "route_en": "JR Yamatoji Line from JR Nara to Horyuji Station → Nara Kotsu bus to 'Horyuji Sando', then 10 min on foot (20 min walk from the station)",
+   "freq_ja": "大和路線は日中1時間に数本",
+   "freq_en": "Several Yamatoji Line trains an hour",
+   "last_ja": "近鉄奈良駅からではなくJR奈良駅から乗ります",
+   "last_en": "Leave from JR Nara, not Kintetsu-Nara",
+   "cost_ja": "JR往復 約500円 ＋ バス ＋ 拝観料",
+   "cost_en": "JR about ¥500 return + bus + entry",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 2500,
+   "src": [
+    "https://www.pref.nara.jp/secure/256462/pamphlet02.pdf",
+    "https://www.gltjp.com/ja/article/item/20472/"
+   ]
+  },
+  {
+   "id": "miwa",
+   "band": "90",
+   "name_ja": "三輪（大神神社と三輪そうめん）",
+   "name_en": "Miwa (Omiwa Shrine and Miwa somen)",
+   "short_ja": "三輪",
+   "short_en": "Miwa",
+   "kind_label_ja": "古い神社とそうめん",
+   "kind_label_en": "Ancient shrine and noodles",
+   "lat": 34.5285,
+   "lon": 135.853,
+   "min": 35,
+   "what_ja": "三輪山そのものを神とする大神神社と、約1200年前にここで始まったと伝わる三輪そうめんの産地です。神社ではその年のそうめんの値段を占う卜定祭が行われます。",
+   "what_en": "Omiwa Shrine, which worships Mt Miwa itself, and the home of Miwa somen, said to have begun here some 1,200 years ago; the shrine even holds a rite divining the year's somen price.",
+   "do_ja": [
+    "大神神社の大鳥居と拝殿",
+    "参道の店で三輪そうめん（冬はにゅうめん）",
+    "名物の最中「みむろ」"
+   ],
+   "do_en": [
+    "Omiwa Shrine's giant torii and worship hall",
+    "Miwa somen (hot nyumen in winter) on the approach",
+    "'Mimuro' monaka sweets"
+   ],
+   "route_ja": "JR奈良駅から桜井線（万葉まほろば線）で三輪駅 → 徒歩約5分",
+   "route_en": "JR Sakurai (Manyo Mahoroba) Line from JR Nara to Miwa → 5 min on foot",
+   "freq_ja": "桜井線は1時間に1〜2本",
+   "freq_en": "Sakurai Line trains once or twice an hour",
+   "last_ja": "本数が少ないので帰りの時刻を先に確かめます",
+   "last_en": "Check the return train first",
+   "cost_ja": "JR往復 約1,000円",
+   "cost_en": "JR about ¥1,000 return",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 1000,
+   "src": [
+    "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/miwa_soumen.html",
+    "https://www.maff.go.jp/j/shokusan/gi_act/register/0012/pdf/0012_register.pdf",
+    "https://sakuraikanko.com/wp-content/uploads/2025/11/3d14cf1b24f575c7a80f7b89fff69178.pdf"
+   ]
+  },
+  {
+   "id": "hasedera",
+   "band": "90",
+   "name_ja": "長谷寺",
+   "name_en": "Hase-dera",
+   "short_ja": "長谷寺",
+   "short_en": "Hase-dera",
+   "kind_label_ja": "花の寺",
+   "kind_label_en": "Temple of flowers",
+   "lat": 34.5359,
+   "lon": 135.907,
+   "min": 60,
+   "what_ja": "真言宗豊山派の総本山で、「花の御寺」と呼ばれます。屋根付きの長い登廊を上った先に、山の斜面に張り出した本堂の舞台があります。春は牡丹の「ぼたん祭」。",
+   "what_en": "Head temple of the Buzan school of Shingon, called the 'temple of flowers': a long covered stairway climbs to a main hall jutting out on a hillside stage. Peonies in spring.",
+   "do_ja": [
+    "屋根付きの登廊を上る",
+    "本堂の舞台からの眺め",
+    "春の牡丹、6月のアジサイ、秋の紅葉"
+   ],
+   "do_en": [
+    "Climb the covered stairway",
+    "The view from the main hall's stage",
+    "Peonies in spring, hydrangeas in June, maples in autumn"
+   ],
+   "route_ja": "近鉄奈良駅から大和八木で大阪線に乗り換えて長谷寺駅 → 徒歩約15分。特急は長谷寺駅に止まらないので急行か普通に乗ります",
+   "route_en": "Kintetsu from Nara, changing at Yamato-Yagi to the Osaka Line for Hasedera → 15 min on foot. Limited expresses skip Hasedera; take an express or local",
+   "freq_ja": "急行・普通は1時間に数本",
+   "freq_en": "Several expresses and locals an hour",
+   "last_ja": "室生寺と組み合わせるなら、室生口大野駅〜長谷寺駅は近鉄で約11分",
+   "last_en": "To pair it with Muro-ji, Muroguchi-Ono to Hasedera is about 11 min by Kintetsu",
+   "cost_ja": "近鉄往復 約1,800円 ＋ 拝観料",
+   "cost_en": "Kintetsu about ¥1,800 return + entry",
+   "season_ja": "春（牡丹）",
+   "season_en": "Spring (peonies)",
+   "yen": 2800,
+   "src": [
+    "https://www.travel.co.jp/guide/article/34847/",
+    "https://newt.net/jpn/nara/mag-724765382"
+   ]
+  },
+  {
+   "id": "muroji",
+   "band": "90",
+   "name_ja": "室生寺",
+   "name_en": "Muro-ji",
+   "short_ja": "室生寺",
+   "short_en": "Muro-ji",
+   "kind_label_ja": "山の寺",
+   "kind_label_en": "Mountain temple",
+   "lat": 34.5408,
+   "lon": 136.0405,
+   "min": 75,
+   "what_ja": "女性の参拝を早くから許したことから「女人高野」と呼ばれる山寺で、屋外の五重塔としては日本で最も小さい国宝の塔があります。",
+   "what_en": "Known as 'Women's Koya' for admitting women long before Mt Koya did, with the smallest outdoor five-storey pagoda in Japan, a National Treasure.",
+   "do_ja": [
+    "石段の上の五重塔",
+    "春の石楠花、秋の紅葉"
+   ],
+   "do_en": [
+    "The pagoda at the top of the stone steps",
+    "Rhododendrons in spring, maples in autumn"
+   ],
+   "route_ja": "近鉄で室生口大野駅（大和八木で乗り換え）→ 奈良交通バス「室生寺」行き（約15分）→ 徒歩約5分",
+   "route_en": "Kintetsu to Muroguchi-Ono (change at Yamato-Yagi) → Nara Kotsu bus to 'Muroji' (about 15 min) → 5 min on foot",
+   "freq_ja": "バスは1時間に1本程度",
+   "freq_en": "Buses about hourly",
+   "last_ja": "拝観は8:30〜17:00、12〜3月は9:00〜16:00。冬は早く閉まります",
+   "last_en": "Open 8:30–17:00, or 9:00–16:00 from December to March",
+   "cost_ja": "拝観料 大人600円 ＋ 近鉄とバス往復 約2,500円",
+   "cost_en": "Entry ¥600 + Kintetsu and bus about ¥2,500 return",
+   "season_ja": "春・秋",
+   "season_en": "Spring, autumn",
+   "yen": 3100,
+   "src": [
+    "https://rurubu.jp/andmore/spot/80031662",
+    "https://newt.net/jpn/nara/mag-724765382",
+    "https://www.japan.travel/tw/spot/990/"
+   ]
+  },
+  {
+   "id": "asuka",
+   "band": "90",
+   "name_ja": "明日香村",
+   "name_en": "Asuka",
+   "short_ja": "明日香",
+   "short_en": "Asuka",
+   "kind_label_ja": "自転車で古墳と田園",
+   "kind_label_en": "Tombs and fields by bike",
+   "lat": 34.4669,
+   "lon": 135.8264,
+   "min": 60,
+   "what_ja": "奈良より前、6〜7世紀の都があった村で、石舞台古墳などの古墳と遺跡が田園に点在します。自転車で回るのが定番です。",
+   "what_en": "Seat of government in the 6th–7th centuries, before Nara: ancient tombs such as Ishibutai lie scattered across farmland, best explored by bicycle.",
+   "do_ja": [
+    "レンタサイクル（1日1,200円、電動1,700円）で回る",
+    "石舞台古墳（一般300円）",
+    "秋は棚田と彼岸花"
+   ],
+   "do_en": [
+    "Rent a bike (¥1,200 a day, e-bike ¥1,700)",
+    "Ishibutai tomb (¥300)",
+    "Terraced fields and red spider lilies in autumn"
+   ],
+   "route_ja": "近鉄奈良駅から大和西大寺・橿原神宮前で乗り換えて飛鳥駅（約1時間）。駅前と橿原神宮前駅などにレンタサイクル",
+   "route_en": "Kintetsu from Nara via Yamato-Saidaiji and Kashiharajingu-mae to Asuka (about 1 h); bike rental at the station and at Kashiharajingu-mae",
+   "freq_ja": "近鉄吉野線は1時間に数本",
+   "freq_en": "Several Kintetsu Yoshino Line trains an hour",
+   "last_ja": "自転車の返却時刻（夕方）に注意。坂があるので電動が楽です",
+   "last_en": "Bikes must be back by late afternoon; hills make an e-bike worthwhile",
+   "cost_ja": "近鉄往復 約1,600円 ＋ 自転車 1,200円〜",
+   "cost_en": "Kintetsu about ¥1,600 return + bike from ¥1,200",
+   "season_ja": "春・秋",
+   "season_en": "Spring, autumn",
+   "yen": 3100,
+   "src": [
+    "https://www.jeepe.jp/ja/articles/asuka-village-nara-guide-1226",
+    "https://www.kintetsu.co.jp/senden/Railway/Ticket/asuka_1day/"
+   ]
+  },
+  {
+   "id": "yoshino",
+   "band": "90",
+   "area": "yoshino",
+   "name_ja": "吉野山",
+   "name_en": "Mt Yoshino",
+   "short_ja": "吉野山",
+   "short_en": "Yoshino",
+   "kind_label_ja": "桜の山",
+   "kind_label_en": "Cherry-blossom mountain",
+   "lat": 34.3667,
+   "lon": 135.8592,
+   "min": 87,
+   "what_ja": "世界遺産「紀伊山地の霊場と参詣道」の一部で、山じゅうの桜で知られます。金峯山寺の蔵王堂と吉水神社があります。",
+   "what_en": "Part of the 'Sacred Sites and Pilgrimage Routes of the Kii Mountains' World Heritage Site, famous for cherry trees covering the whole mountain, with Kinpusen-ji's Zao-do hall and Yoshimizu Shrine.",
+   "do_ja": [
+    "ロープウェイ（約3分）で上がり、金峯山寺へ",
+    "桜は下千本から上千本へ順に咲きます",
+    "上千本の花矢倉展望台（吉野駅から歩いて片道約2時間）"
+   ],
+   "do_en": [
+    "Ropeway up (about 3 min) to Kinpusen-ji",
+    "The blossom moves up the slopes from Shimo-senbon to Kami-senbon",
+    "Hanayagura viewpoint at Kami-senbon (about 2 h on foot from the station)"
+   ],
+   "route_ja": "近鉄奈良駅から橿原神宮前で吉野線に乗り換えて吉野駅（約1時間30分）→ 吉野山ロープウェイ",
+   "route_en": "Kintetsu from Nara, changing at Kashiharajingu-mae to the Yoshino Line for Yoshino (about 1 h 30 min) → Yoshinoyama Ropeway",
+   "freq_ja": "吉野線は1時間に1〜2本",
+   "freq_en": "Yoshino Line trains once or twice an hour",
+   "last_ja": "ロープウェイの運休日は代行バス。桜の時季は道路が規制され、駅も混みます",
+   "last_en": "Replacement buses when the ropeway is down; roads are restricted and stations packed in blossom season",
+   "cost_ja": "近鉄往復 約2,600円",
+   "cost_en": "Kintetsu about ¥2,600 return",
+   "season_ja": "4月上旬〜中旬（桜）",
+   "season_en": "Early to mid April (blossom)",
+   "yen": 3000,
+   "src": [
+    "https://www.pref.nara.jp/secure/246102/yoshino.pdf",
+    "https://www.jeepe.jp/ja/articles/yoshinoyama-travel-guide-1219",
+    "https://tabi-mag.jp/na0135/"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "kakinoha",
+   "name_ja": "柿の葉寿司",
+   "name_en": "Kakinoha-zushi",
+   "what_ja": "塩でしめた鯖や鮭の押し寿司を柿の葉で包んだ、奈良・吉野の郷土の味。江戸時代から伝わり、持ち歩けるので電車の中でも食べられます。",
+   "what_en": "Salt-cured mackerel or salmon pressed onto rice and wrapped in persimmon leaves — a Nara and Yoshino tradition since the Edo period, easy to eat on the train.",
+   "order_ja": "鯖と鮭の詰め合わせ（葉は食べずにはがします）",
+   "order_en": "A mackerel-and-salmon assortment (peel off the leaf; don't eat it)",
+   "where_ja": "近鉄奈良駅・JR奈良駅の周りの専門店、駅の売店",
+   "where_en": "Specialist shops around both Nara stations and station kiosks",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.jfc.go.jp/n/findings/info/pdf/jfc_dayori28_2.pdf",
+    "https://www.rakuten.co.jp/yoshinobba/contents/kakinoha_sushi/"
+   ]
+  },
+  {
+   "id": "miwa-somen",
+   "name_ja": "三輪そうめん",
+   "name_en": "Miwa somen",
+   "what_ja": "桜井市の三輪で約1200年前に始まったと伝わる手延べそうめん。冬の寒く乾いた奈良盆地で作り、ゆでても伸びにくいのが特徴で、地理的表示（GI）に登録されています。",
+   "what_en": "Hand-stretched noodles said to have originated in Miwa, Sakurai, some 1,200 years ago; made in the cold dry basin winter, they hold their bite. A registered Geographical Indication.",
+   "order_ja": "夏は冷たいそうめん、冬は温かいにゅうめん",
+   "order_en": "Chilled in summer, hot 'nyumen' in winter",
+   "where_ja": "大神神社の参道の店、奈良市内の和食店",
+   "where_en": "Shops on the Omiwa Shrine approach and Japanese restaurants in Nara",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/miwa_soumen.html",
+    "https://www.maff.go.jp/j/shokusan/gi_act/register/0012/pdf/0012_register.pdf"
+   ]
+  },
+  {
+   "id": "yomogi",
+   "name_ja": "つきたてのよもぎ餅",
+   "name_en": "Fresh yomogi mochi",
+   "what_ja": "よもぎを練り込んだ餅で粒あんを包み、きな粉をまぶしたもの。奈良の東向商店街の近くでは、店先の「高速餅つき」が名物です。",
+   "what_en": "Mugwort rice cake around sweet bean paste, dusted in kinako; near Higashimuki arcade it is pounded at high speed in front of the shop.",
+   "order_ja": "1個から買えます（1個200円ほど）",
+   "order_en": "Sold singly (around ¥200 each)",
+   "where_ja": "近鉄奈良駅の近く（中谷堂）",
+   "where_en": "Near Kintetsu-Nara (Nakatanidou)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/13285/",
+    "https://livejapan.com/ja/in-kansai/in-pref-nara/in-nara_ikoma_tenri/article-a2000330/"
+   ]
+  },
+  {
+   "id": "narazuke",
+   "name_ja": "奈良漬",
+   "name_en": "Nara-zuke",
+   "what_ja": "瓜などを酒粕に何年も漬けた漬物で、奈良の代表的な土産です。",
+   "what_en": "Gourds and other vegetables pickled for years in sake lees — Nara's classic edible souvenir.",
+   "order_ja": "少量のパックを試してから選ぶ。酒粕の香りが強いので、運転する人は少量で",
+   "order_en": "Try a small pack first; it is strongly sake-flavoured, so go easy if driving",
+   "where_ja": "ならまち・東向商店街の専門店",
+   "where_en": "Specialists in Naramachi and the Higashimuki arcade",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://narashikanko.or.jp/en/spot/detail_10001.html"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "nakatanidou",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "中谷堂",
+   "name_en": "Nakatanidou",
+   "why_ja": "店主の故郷・上北山村の伝統のつき方による「高速餅つき」で知られる和菓子店。よもぎは宇和島産の新芽、小豆は十勝産を使います。",
+   "why_en": "Famous for its lightning-fast mochi pounding, a technique from the owner's home village of Kamikitayama; uses young Uwajima mugwort and Tokachi azuki.",
+   "order_ja": "よもぎ餅（1個約200円）",
+   "order_en": "Yomogi mochi (about ¥200 each)",
+   "hours_ja": "10:00〜18:00",
+   "hours_en": "10:00–18:00",
+   "closed_ja": "火曜とする案内あり",
+   "closed_en": "Listed as closed Tuesdays",
+   "station_ja": "近鉄奈良駅から徒歩約5分",
+   "station_en": "About 5 min on foot from Kintetsu-Nara",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/13285/",
+    "https://livejapan.com/ja/in-kansai/in-pref-nara/in-nara_ikoma_tenri/article-a2000330/"
+   ]
+  },
+  {
+   "id": "izasa",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "ゐざさ（中谷本舗）",
+   "name_en": "Izasa (Nakatani Honpo)",
+   "why_ja": "1921年に上北山村の米屋として始まり、2021年に創業100年を迎えた柿の葉寿司の店です。",
+   "why_en": "Started as a rice dealer in Kamikitayama in 1921 and marked 100 years in 2021; a leading kakinoha-zushi maker.",
+   "order_ja": "柿の葉寿司（鯖・鮭）",
+   "order_en": "Kakinoha-zushi (mackerel, salmon)",
+   "station_ja": "奈良市内の店と駅の売店",
+   "station_en": "Shops in Nara and station kiosks",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.rakuten.co.jp/yoshinobba/",
+    "https://www.rakuten.co.jp/yoshinobba/contents/kakinoha_sushi/"
+   ]
+  },
+  {
+   "id": "hiraso",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "柿の葉ずし 平宗",
+   "name_en": "Hiraso",
+   "why_ja": "160年を超えて続く柿の葉ずしの老舗です。",
+   "why_en": "A kakinoha-zushi house with more than 160 years of history.",
+   "order_ja": "柿の葉ずしの詰め合わせ",
+   "order_en": "Kakinoha-zushi assortment",
+   "station_ja": "奈良市内（ならまち周辺）",
+   "station_en": "In Nara (around Naramachi)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://jsite.mhlw.go.jp/nara-roudoukyoku/content/contents/002491428.pdf"
+   ]
+  },
+  {
+   "id": "tanaka",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "柿の葉すし本舗たなか",
+   "name_en": "Kakinoha-sushi Honpo Tanaka",
+   "why_ja": "五條市に本店を置き、江戸時代からの地元の食文化として柿の葉すしを作る店です。関西・名古屋・東京に34店があります。",
+   "why_en": "Based in Gojo, making kakinoha-sushi as a local tradition handed down from the Edo period, with 34 shops across Kansai, Nagoya and Tokyo.",
+   "order_ja": "柿の葉すし（鯖・鮭・鯛）",
+   "order_en": "Kakinoha-sushi (mackerel, salmon, sea bream)",
+   "station_ja": "近鉄奈良駅・JR奈良駅の周り",
+   "station_en": "Around both Nara stations",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.jfc.go.jp/n/findings/info/pdf/jfc_dayori28_2.pdf"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "yamayaki",
+   "months": [
+    1
+   ],
+   "name_ja": "若草山焼き",
+   "name_en": "Wakakusa Yamayaki (hill burning)",
+   "when_ja": "1月第4土曜（2026年は1月24日）",
+   "when_en": "Fourth Saturday of January (24 January in 2026)",
+   "what_ja": "若草山の斜面の枯れ草を焼く行事で、花火のあとに山全体が燃えるのを奈良公園から見ます。",
+   "what_en": "The dead grass on Mt Wakakusa is set alight after fireworks, and the whole hillside burns in view of Nara Park.",
+   "src": [
+    "https://www3.pref.nara.jp/park/secure/3419/2024山焼きガイドブック (1).pdf",
+    "https://www.bunka.go.jp/prmagazine/rensai/bunkazai/bunkazai_008.html"
+   ]
+  },
+  {
+   "id": "omizutori",
+   "months": [
+    3
+   ],
+   "name_ja": "東大寺 修二会（お水取り）",
+   "name_en": "Shuni-e (Omizutori) at Todai-ji",
+   "when_ja": "3月1日〜14日。12日の深夜に香水を汲む",
+   "when_en": "1–14 March; the sacred water is drawn after midnight on the 12th",
+   "what_ja": "二月堂の舞台で毎晩大きな松明が振られます。お松明の前後は二月堂に近づけない時間があります。",
+   "what_en": "Huge torches are swung along the Nigatsu-do balcony each night; access to the hall is restricted around the torch rite.",
+   "src": [
+    "https://www.bunka.go.jp/prmagazine/rensai/bunkazai/bunkazai_130.html",
+    "https://www.todaiji.or.jp/wp-content/uploads/2026/02/20260202.pdf"
+   ]
+  },
+  {
+   "id": "sakura",
+   "months": [
+    4
+   ],
+   "name_ja": "吉野山・奈良公園の桜",
+   "name_en": "Cherry blossoms at Mt Yoshino and Nara Park",
+   "when_ja": "4月上旬〜中旬（吉野は下千本から上千本へ順に）",
+   "when_en": "Early to mid April (Yoshino blooms from the lower slopes upward)",
+   "what_ja": "吉野は道路の規制があり、近鉄の駅も混みます。",
+   "what_en": "Yoshino has road restrictions and very busy stations.",
+   "src": [
+    "https://www.jeepe.jp/ja/articles/yoshinoyama-travel-guide-1219",
+    "https://www.pref.nara.jp/secure/246102/yoshino.pdf"
+   ]
+  },
+  {
+   "id": "lotus",
+   "months": [
+    7
+   ],
+   "name_ja": "西ノ京の蓮",
+   "name_en": "Lotus at Nishinokyo",
+   "when_ja": "7月",
+   "when_en": "July",
+   "what_ja": "薬師寺・唐招提寺などを結ぶ「ロータスロード」で蓮の花が咲きます。",
+   "what_en": "Lotus blooms at the temples along the 'Lotus Road' linking Yakushi-ji, Toshodai-ji and others.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar0729e599779/map.html"
+   ]
+  },
+  {
+   "id": "tokae",
+   "months": [
+    8
+   ],
+   "name_ja": "なら燈花会",
+   "name_en": "Nara Tokae",
+   "when_ja": "8月5日〜14日、19:00〜21:30（2026年）",
+   "when_en": "5–14 August, 19:00–21:30 (2026)",
+   "what_ja": "奈良公園の9会場に数万のろうそくが並びます。無料（ろうそくの点火は協力金500円）。東大寺は13・14日、春日大社は14日だけ。",
+   "what_en": "Tens of thousands of candles across nine venues in Nara Park; free (¥500 to light one). Todai-ji joins on the 13th–14th, Kasuga Taisha on the 14th only.",
+   "src": [
+    "https://www.nta.co.jp/media/tripa/articles/eTZay"
+   ]
+  },
+  {
+   "id": "onmatsuri",
+   "months": [
+    12
+   ],
+   "name_ja": "春日若宮おん祭",
+   "name_en": "Kasuga Wakamiya On-matsuri",
+   "when_ja": "12月15〜18日（17日が中心）",
+   "when_en": "15–18 December (main day the 17th)",
+   "what_ja": "17日の深夜0時に神様が御旅所へ移り、時代行列や芸能の奉納が一日続きます。",
+   "what_en": "At midnight on the 17th the deity is carried to a temporary shrine, followed by a day of costume processions and performing arts.",
+   "src": [
+    "https://www.bunka.go.jp/prmagazine/rensai/bunkazai/bunkazai_008.html"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "stations",
+   "text_ja": "近鉄奈良駅とJR奈良駅は別の駅で、歩いて約15分離れています。奈良公園・二月堂は近鉄、法隆寺・三輪はJRが便利です。",
+   "text_en": "Kintetsu-Nara and JR Nara are different stations about 15 min apart on foot. Use Kintetsu for Nara Park and Nigatsu-do, JR for Horyu-ji and Miwa.",
+   "src": [
+    "https://narashikanko.or.jp/en/spot/detail_10001.html",
+    "https://www.pref.nara.jp/secure/256462/pamphlet02.pdf"
+   ]
+  },
+  {
+   "id": "tokkyu",
+   "text_ja": "近鉄の特急は乗車券のほかに特急券が要ります。長谷寺駅には特急が止まりません。",
+   "text_en": "Kintetsu limited expresses need a separate limited-express ticket, and they do not stop at Hasedera.",
+   "src": [
+    "https://newt.net/jpn/nara/mag-724765382"
+   ]
+  },
+  {
+   "id": "close17",
+   "text_ja": "多くの寺は17:00ごろに閉まり、室生寺は12〜3月は16:00までです。",
+   "text_en": "Most temples close around 17:00; Muro-ji closes at 16:00 from December to March.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80031662",
+    "https://www.mapple.net/article/516273/"
+   ]
+  },
+  {
+   "id": "deer",
+   "text_ja": "鹿は野生です。せんべいを持つと押されたりかまれたりします。9〜11月の繁殖期は特に注意。",
+   "text_en": "The deer are wild and will butt or nip anyone holding crackers — especially in the September–November rut.",
+   "src": [
+    "https://narashikanko.or.jp/en/spot/detail_10001.html"
+   ]
+  },
+  {
+   "id": "omizutori",
+   "text_ja": "3月1〜14日のお水取りの夜は、お松明の前後に二月堂に近づけない時間があります。",
+   "text_en": "During Omizutori (1–14 March) Nigatsu-do is closed off around the evening torch rite.",
+   "src": [
+    "https://www.todaiji.or.jp/wp-content/uploads/2026/02/20260202.pdf"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "奈良公園の半日",
+   "title_en": "Nara Park half day",
+   "steps": [
+    {
+     "t": "8:00",
+     "x_ja": "近鉄奈良駅から興福寺へ（徒歩約5分）",
+     "x_en": "Kintetsu-Nara to Kofuku-ji (5 min walk)"
+    },
+    {
+     "t": "8:45",
+     "x_ja": "東大寺 大仏殿（7:30開門。朝は空いています）",
+     "x_en": "Todai-ji Great Buddha Hall (opens 7:30; quiet early)"
+    },
+    {
+     "t": "9:45",
+     "x_ja": "坂を上って二月堂の舞台",
+     "x_en": "Up the lane to Nigatsu-do's balcony"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "森の道を春日大社へ",
+     "x_en": "Forest path to Kasuga Taisha"
+    },
+    {
+     "t": "11:45",
+     "x_ja": "ならまちで柿の葉寿司か茶粥の昼食",
+     "x_en": "Lunch of kakinoha-zushi or tea gruel in Naramachi"
+    }
+   ],
+   "src": [
+    "https://www.todaiji.or.jp/en/?p=8117",
+    "https://tabi-mag.jp/nanto-eightviews01/"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "奈良公園と西ノ京の1日",
+   "title_en": "Nara Park and Nishinokyo in a day",
+   "steps": [
+    {
+     "t": "8:30",
+     "x_ja": "東大寺 大仏殿と二月堂",
+     "x_en": "Todai-ji and Nigatsu-do"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "春日大社",
+     "x_en": "Kasuga Taisha"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "中谷堂のよもぎ餅、近鉄奈良駅の近くで昼食",
+     "x_en": "Yomogi mochi at Nakatanidou and lunch near Kintetsu-Nara"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "近鉄で西ノ京へ（約20分）、薬師寺",
+     "x_en": "Kintetsu to Nishinokyo (about 20 min); Yakushi-ji"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "歩いて唐招提寺（約12分）",
+     "x_en": "Walk to Toshodai-ji (about 12 min)"
+    },
+    {
+     "t": "17:00",
+     "x_ja": "近鉄奈良へ戻り、夕方の奈良公園",
+     "x_en": "Back to Kintetsu-Nara for the park at dusk"
+    }
+   ],
+   "src": [
+    "https://www.mapple.net/article/516273/"
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "子ども連れの奈良",
+   "title_en": "Nara with kids",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "奈良公園で鹿にせんべい（売り場で購入。持ったら早めに配る）",
+     "x_en": "Feed the deer in Nara Park (buy crackers at a stall; hand them out quickly)"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "東大寺 大仏殿の柱の穴（大仏の鼻の穴と同じ大きさ）",
+     "x_en": "The pillar hole in the Great Buddha Hall, the size of the Buddha's nostril"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "中谷堂の高速餅つきを見る",
+     "x_en": "Watch the high-speed mochi pounding at Nakatanidou"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "近鉄奈良駅の近くで昼食、午後はならまち",
+     "x_en": "Lunch near Kintetsu-Nara, Naramachi in the afternoon"
+    }
+   ],
+   "src": [
+    "https://www.todaiji.or.jp/en/?p=8117",
+    "https://www.gltjp.com/ja/directory/item/13285/"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "夕方の奈良",
+   "title_en": "Nara at dusk",
+   "steps": [
+    {
+     "t": "16:30",
+     "x_ja": "日帰りの人が帰ったあとの奈良公園を歩く",
+     "x_en": "Walk Nara Park after the day-trippers leave"
+    },
+    {
+     "t": "17:15",
+     "x_ja": "二月堂の舞台で夕日（舞台は24時間開放）",
+     "x_en": "Sunset from the Nigatsu-do balcony (open 24 hours)"
+    },
+    {
+     "t": "18:30",
+     "x_ja": "近鉄奈良駅の周りで夕食。多くの店は早めに閉まります",
+     "x_en": "Dinner near Kintetsu-Nara — many places close early"
+    }
+   ],
+   "src": [
+    "https://tabi-mag.jp/nanto-eightviews01/"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-nigatsudo",
+   "name_ja": "二月堂の舞台",
+   "name_en": "Nigatsu-do balcony",
+   "text_ja": "奈良の街と大仏殿の屋根を見下ろす、新・南都八景の一つ。",
+   "text_en": "Looks over the city and the Great Buddha Hall's roof; one of the 'New Eight Views of Nara'.",
+   "best_ja": "夕日",
+   "best_en": "Sunset",
+   "src": [
+    "https://tabi-mag.jp/nanto-eightviews01/"
+   ]
+  },
+  {
+   "id": "v-kasuga",
+   "name_ja": "春日大社の参道の灯籠",
+   "name_en": "Kasuga Taisha's lantern-lined approach",
+   "text_ja": "苔むした石灯籠が森の中に並びます。",
+   "text_en": "Moss-covered stone lanterns lining the forest approach.",
+   "best_ja": "朝・万燈籠（2月・8月14〜15日）",
+   "best_en": "Early morning, or the Mantoro festivals (February; 14–15 August)",
+   "src": [
+    "https://www.nta.co.jp/media/tripa/articles/eTZay"
+   ]
+  },
+  {
+   "id": "v-yakushiji",
+   "name_ja": "薬師寺の東塔と西塔",
+   "name_en": "Yakushi-ji's twin pagodas",
+   "text_ja": "二つの塔を一度に収める構図。",
+   "text_en": "Both pagodas in one frame.",
+   "best_ja": "午前の順光、7月は蓮と",
+   "best_en": "Morning light; with lotus in July",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar0729e599779/map.html"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-mochi",
+   "text_ja": "近鉄奈良駅の近くの中谷堂で、高速餅つきとつきたてのよもぎ餅（1個約200円）。",
+   "text_en": "Nakatanidou's high-speed pounding and fresh yomogi mochi near Kintetsu-Nara (about ¥200 each).",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/13285/"
+   ]
+  },
+  {
+   "id": "mh-nigatsudo",
+   "text_ja": "大仏殿のあと、坂を上って二月堂の舞台へ（無料）。",
+   "text_en": "After the Great Buddha, climb to Nigatsu-do's balcony (free).",
+   "src": [
+    "https://tabi-mag.jp/nanto-eightviews01/"
+   ]
+  },
+  {
+   "id": "mh-kakinoha",
+   "text_ja": "帰りの電車用に柿の葉寿司を買う（ゐざさ・たなか・平宗）。",
+   "text_en": "Pick up kakinoha-zushi for the train home (Izasa, Tanaka or Hiraso).",
+   "src": [
+    "https://www.jfc.go.jp/n/findings/info/pdf/jfc_dayori28_2.pdf"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-park",
+   "text_ja": "奈良公園の中心（興福寺・東大寺）は平らな道でベビーカーで回れます。二月堂と春日大社の奥は坂と石段があります。",
+   "text_en": "The core of Nara Park (Kofuku-ji, Todai-ji) is flat and stroller-friendly; Nigatsu-do and the inner Kasuga Taisha involve slopes and stone steps.",
+   "src": [
+    "https://www.todaiji.or.jp/en/?p=8117"
+   ]
+  },
+  {
+   "id": "acc-hase",
+   "text_ja": "長谷寺は屋根付きの長い石段の登廊、室生寺は急な石段を上ります。",
+   "text_en": "Hase-dera's covered stairway and Muro-ji's steep stone steps are long climbs.",
+   "src": [
+    "https://www.travel.co.jp/guide/article/34847/",
+    "https://rurubu.jp/andmore/spot/80031662"
+   ]
+  }
+ ]
+}

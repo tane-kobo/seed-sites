@@ -1,0 +1,752 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "別府八湯と呼ばれる8つの温泉地の町。駅の東の海側に竹瓦温泉と北浜の繁華街、北西の山手に鉄輪の湯けむりと地獄めぐり、さらに上に明礬の湯の花小屋が並びます。",
+  "町の人は100円台からの共同浴場に毎日通い、鉄輪では家の前の噴気で料理を蒸します。毎年4月1日の「温泉感謝の日」の前後は別府八湯温泉まつり。",
+  "食べ物は大正15年創業の東洋軒が始めたとされるとり天、満州から伝わった別府冷麺、だんご汁、地獄蒸し、明礬の地獄蒸しプリン。"
+ ],
+ "town_en": [
+  "A town of eight hot-spring districts, the Beppu Hatto. By the sea east of the station are Takegawara bathhouse and the Kitahama nightlife streets; up the hill to the north-west, steaming Kannawa and the hells; higher still, Myoban's bath-salt huts.",
+  "Residents use neighbourhood bathhouses daily, and in Kannawa they steam dinner over vents outside the door. Around 1 April, 'Hot Spring Thanksgiving Day', the Beppu Hatto Onsen Festival takes over.",
+  "Eat toriten (chicken tempura, credited to Toyoken, founded 1926), Beppu reimen cold noodles, dango-jiru dumpling soup, steam-cooked jigoku-mushi and Myoban's steamed custard pudding."
+ ],
+ "sight_notes": {
+  "jigoku": {
+   "tip_ja": "海地獄などの鉄輪の地獄はJR別府駅から亀の井バスで約25分の「海地獄前」。血の池地獄と龍巻地獄は離れた亀川側なので、鉄輪から路線バスで移ります。",
+   "tip_en": "The Kannawa group, including Umi Jigoku, is about 25 min from JR Beppu by Kamenoi bus to 'Umi Jigoku-mae'. Chinoike and Tatsumaki are a separate cluster toward Kamegawa — hop on a local bus from Kannawa.",
+   "miss_ja": "龍巻地獄は周期的に噴き出す間欠泉で、待つ時間があります。",
+   "miss_en": "Tatsumaki is a geyser that erupts on a cycle, so expect to wait for it.",
+   "combo_ja": "共通観覧券は前売りの割引があります（販売サイトで200円引きなど）。",
+   "combo_en": "Advance combined tickets are discounted (e.g. ¥200 off on booking sites).",
+   "src": [
+    "https://www.nap-camp.com/mag/108749",
+    "https://activityjapan.com/product/122902?page=3",
+    "https://www.funliday.com/posts/?p=49472"
+   ]
+  },
+  "kannawa": {
+   "tip_ja": "鉄輪むし湯は石菖という薬草を敷いた石室で8〜10分ほど蒸される温浴。一遍上人の開祖と伝わります。",
+   "tip_en": "Kannawa Mushiyu is a stone sweat room floored with sweet-flag leaves, traditionally said to have been founded by the monk Ippen.",
+   "miss_ja": "むし湯の定休日は第4木曜とする掲載が多いですが、第3木曜とする掲載もあります。",
+   "miss_en": "Most listings put the closing day at the 4th Thursday, some at the 3rd — check before going.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040534",
+    "https://discoverjapan-web.com/article/123072"
+   ]
+  },
+  "takegawara": {
+   "tip_ja": "「砂湯」は予約ができず、受付で示された時間に入ります。冬は待ちが長くなりがちなので早めに受付へ。",
+   "tip_en": "The sand bath takes no reservations — you're given a time slot at the desk. Winter queues get long, so sign up early.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040540",
+    "https://matcha-jp.com/jp/5326"
+   ]
+  },
+  "myoban": {
+   "tip_ja": "JR別府駅から亀の井バス（鉄輪・APU方面）で約25分の「地蔵湯前」。",
+   "tip_en": "About 25 min from JR Beppu on Kamenoi buses toward Kannawa/APU, to 'Jizoyu-mae'.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/12816/",
+    "https://rurubu.jp/andmore/spot/80040496"
+   ]
+  },
+  "ropeway": {
+   "tip_ja": "JR別府駅から亀の井バスで約20分の「別府ロープウェイ」下車すぐ。冬（11月15日〜3月14日）は上りの最終が16:30。",
+   "tip_en": "About 20 min from JR Beppu by Kamenoi bus to 'Beppu Ropeway'. From 15 Nov to 14 Mar the last car up is 16:30.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040512/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "takasakiyama",
+   "band": "30",
+   "name_ja": "高崎山自然動物園とうみたまご",
+   "name_en": "Takasakiyama monkey park and Umitamago aquarium",
+   "short_ja": "高崎山",
+   "short_en": "Takasakiyama",
+   "kind_label_ja": "野生の猿と水族館",
+   "kind_label_en": "Wild monkeys and aquarium",
+   "lat": 33.2524,
+   "lon": 131.53,
+   "min": 10,
+   "what_ja": "野生のニホンザルが山から下りてくる自然動物園と、国道を挟んだ向かいの水族館「うみたまご」。駐車場は共通です。",
+   "what_en": "A park where wild Japanese macaques come down from the mountain, with the Umitamago aquarium just across the road; they share a car park.",
+   "do_ja": [
+    "寄せ場で猿の群れを見る",
+    "うみたまご"
+   ],
+   "do_en": [
+    "Watch the troops at the feeding ground",
+    "Umitamago aquarium"
+   ],
+   "route_ja": "JR別府駅から大分交通バス大分方面行きで「高崎山自然動物園前」（約10分）",
+   "route_en": "Oita Kotsu bus toward Oita from JR Beppu to 'Takasakiyama Shizen Dobutsuen-mae' (about 10 min)",
+   "freq_ja": "大分方面のバスは本数が多い",
+   "freq_en": "Frequent buses toward Oita",
+   "last_ja": "猿が寄せ場にいない時間もあります",
+   "last_en": "The monkeys aren't always at the feeding ground",
+   "cost_ja": "高崎山 大人500〜520円（掲載で違います）。うみたまごは別料金",
+   "cost_en": "Takasakiyama adults ¥500–520 (sources differ); Umitamago extra",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 3000,
+   "src": [
+    "https://www.walkerplus.com/spot/ar1044s03811/price.html",
+    "https://rurubu.jp/andmore/spot/80040466",
+    "https://beppu-tourism.com/wp-content/themes/beppu-tourism-com/doc/pdf/pamphleta_enjoymap.pdf"
+   ]
+  },
+  {
+   "id": "yufuin",
+   "band": "90",
+   "area": "yufuin",
+   "name_ja": "由布院温泉",
+   "name_en": "Yufuin Onsen",
+   "short_ja": "由布院",
+   "short_en": "Yufuin",
+   "kind_label_ja": "由布岳の麓の温泉地",
+   "kind_label_en": "Spa town below Mt Yufu",
+   "lat": 33.2652,
+   "lon": 131.3557,
+   "min": 60,
+   "what_ja": "由布岳の麓の盆地の温泉地。湯の坪街道を歩いて金鱗湖へ。",
+   "what_en": "A basin spa town at the foot of Mt Yufu; walk Yunotsubo-kaido to Lake Kinrin.",
+   "do_ja": [
+    "湯の坪街道の食べ歩き",
+    "金鱗湖"
+   ],
+   "do_en": [
+    "Snacks along Yunotsubo-kaido",
+    "Lake Kinrin"
+   ],
+   "route_ja": "別府駅前から亀の井バスの観光快速「ゆふりん」で由布院駅前（別府ロープウェイ前を経由）",
+   "route_en": "Kamenoi Bus sightseeing rapid 'Yufurin' from Beppu Station to Yufuin Station (via Beppu Ropeway)",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "帰りのバスの最終を先に確かめます",
+   "last_en": "Check the last bus back first",
+   "cost_ja": "バス運賃（亀の井バスで確認）",
+   "cost_en": "Bus fare (check with Kamenoi Bus)",
+   "season_ja": "秋〜冬の朝霧",
+   "season_en": "Autumn–winter morning mist",
+   "yen": 2200,
+   "src": [
+    "https://mb.jorudan.co.jp/os/bus/4405/stop/159315.html",
+    "https://mb.jorudan.co.jp/os/blim/oit/0900/"
+   ]
+  },
+  {
+   "id": "usa",
+   "band": "90",
+   "area": "usa",
+   "name_ja": "宇佐神宮",
+   "name_en": "Usa Jingu",
+   "short_ja": "宇佐神宮",
+   "short_en": "Usa Jingu",
+   "kind_label_ja": "八幡宮の総本宮",
+   "kind_label_en": "Head Hachiman shrine",
+   "lat": 33.5253,
+   "lon": 131.3741,
+   "min": 45,
+   "what_ja": "全国に4万余りある八幡社の総本宮。朱塗りの上宮と下宮があり、両方に参るのが習わしです。",
+   "what_en": "Head shrine of Japan's 40,000-plus Hachiman shrines; vermilion upper and lower shrines, and custom says you visit both.",
+   "do_ja": [
+    "上宮と下宮の両方に参る",
+    "参拝は「二拝四拍手一拝」"
+   ],
+   "do_en": [
+    "Visit both the upper and lower shrines",
+    "Bow twice, clap four times, bow once — not the usual two claps"
+   ],
+   "route_ja": "JR別府駅から特急「ソニック」で宇佐駅（約30分、停車しない列車あり）→ 大分交通バス中津・四日市行きで「宇佐八幡」（約7〜15分）",
+   "route_en": "JR limited express 'Sonic' from Beppu to Usa (about 30 min; not every train stops) → Oita Kotsu bus for Nakatsu/Yokkaichi to 'Usa Hachiman' (about 7–15 min)",
+   "freq_ja": "バスは1〜2時間に1本",
+   "freq_en": "Buses every 1–2 hours",
+   "last_ja": "駅から歩くと約4km・50〜60分",
+   "last_en": "Walking from the station is about 4 km, 50–60 min",
+   "cost_ja": "JR特急＋バス（乗換案内で確認）",
+   "cost_en": "Limited express + bus (check a route planner)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 4000,
+   "src": [
+    "https://banzokubiology.com/usa-jingu-access-train-bus/",
+    "https://rurubu.jp/andmore/spot/80040929",
+    "https://newt.net/jpn/oita/mag-3208494101"
+   ]
+  },
+  {
+   "id": "kitsuki",
+   "band": "90",
+   "name_ja": "杵築の城下町",
+   "name_en": "Kitsuki castle town",
+   "short_ja": "杵築",
+   "short_en": "Kitsuki",
+   "kind_label_ja": "坂の武家屋敷町",
+   "kind_label_en": "Samurai-quarter slopes",
+   "lat": 33.417,
+   "lon": 131.6168,
+   "min": 50,
+   "what_ja": "2つの高台の武家屋敷を、谷の商人の町が挟む「サンドイッチ型」の城下町。北台から谷町へ下りる石畳の「酢屋の坂」が有名です。",
+   "what_en": "A 'sandwich' castle town: samurai quarters on two ridges with the merchant valley between. The stone-paved Suya-no-saka slope runs down from Kitadai to the valley.",
+   "do_ja": [
+    "酢屋の坂と塩屋の坂",
+    "杵築城（10:00〜17:00）",
+    "着物を借りて歩く"
+   ],
+   "do_en": [
+    "The Suya-no-saka and Shioya-no-saka slopes",
+    "Kitsuki Castle (10:00–17:00)",
+    "Stroll in a rented kimono"
+   ],
+   "route_ja": "JR日豊本線で杵築駅 → 大分交通バス国東行きで「杵築バスターミナル」（約10分）→ 徒歩5分",
+   "route_en": "JR Nippo Line to Kitsuki → Oita Kotsu bus for Kunisaki to 'Kitsuki Bus Terminal' (about 10 min) → 5 min walk",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check timetables",
+   "last_ja": "石畳の坂は車が入れません",
+   "last_en": "Cars can't enter the stone slopes",
+   "cost_ja": "町歩きは無料（杵築城は有料）",
+   "cost_en": "Town free; castle extra",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 2000,
+   "src": [
+    "https://www.mapple.net/article/12885/",
+    "https://www.mlit.go.jp/tagengo-db/H30-01320.html",
+    "https://rurubu.jp/andmore/spot/80040891"
+   ]
+  },
+  {
+   "id": "usuki",
+   "band": "day",
+   "name_ja": "臼杵石仏",
+   "name_en": "Usuki Stone Buddhas",
+   "short_ja": "臼杵",
+   "short_en": "Usuki",
+   "kind_label_ja": "国宝の磨崖仏",
+   "kind_label_en": "National-treasure cliff carvings",
+   "lat": 33.0938,
+   "lon": 131.7546,
+   "min": 90,
+   "what_ja": "岩壁に彫られた平安〜鎌倉時代の磨崖仏で、磨崖仏として初めて国宝になりました。",
+   "what_en": "Heian-to-Kamakura-era Buddhas carved into rock faces — the first cliff carvings designated a National Treasure.",
+   "do_ja": [
+    "4つの群の磨崖仏（所要40〜60分）",
+    "臼杵の城下町"
+   ],
+   "do_en": [
+    "The four groups of carvings (40–60 min)",
+    "Usuki's old castle town"
+   ],
+   "route_ja": "JRで大分駅 → 特急「にちりん」で臼杵駅（約28分）→ 大分バス・大野竹田バスで「臼杵石仏」（約20分）",
+   "route_en": "JR to Oita → limited express 'Nichirin' to Usuki (about 28 min) → Oita Bus or Ono-Taketa Bus to 'Usuki Sekibutsu' (about 20 min)",
+   "freq_ja": "バスは本数が少ない",
+   "freq_en": "Buses infrequent",
+   "last_ja": "帰りのバスを先に確かめます",
+   "last_en": "Check the return bus first",
+   "cost_ja": "観覧料 大人550円・小中学生270円",
+   "cost_en": "Adults ¥550; children ¥270",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 4500,
+   "src": [
+    "https://www.walkerplus.com/spot/ar1044s30710/price.html",
+    "https://www.mapple.net/article/13562/"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "toriten",
+   "name_ja": "とり天",
+   "name_en": "Toriten",
+   "what_ja": "鶏肉の天ぷらをからし入りの酢醤油で食べる大分の味。大正15年（1926年）創業の東洋軒が発祥とされます。",
+   "what_en": "Chicken tempura dipped in vinegar-soy with mustard; Toyoken, founded in 1926, is credited with starting it.",
+   "order_ja": "本家とり天定食",
+   "order_en": "The original toriten set",
+   "where_ja": "東洋軒（石垣東）",
+   "where_en": "Toyoken (Ishigaki-higashi)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040583",
+    "https://tabi-mag.jp/itakuraoita-07/"
+   ]
+  },
+  {
+   "id": "reimen",
+   "name_ja": "別府冷麺",
+   "name_en": "Beppu reimen",
+   "what_ja": "そば粉の入った太い麺を、牛骨や魚介のスープで食べる冷麺。",
+   "what_en": "Thick buckwheat-blend noodles in a beef-bone or seafood broth.",
+   "order_ja": "冷麺（冬は温麺も）",
+   "order_en": "Reimen (or hot onmen in winter)",
+   "where_ja": "胡月（元祖の味を引き継ぐ店）など",
+   "where_en": "Kogetsu (heir to the original recipe) and others",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040489",
+    "https://travel.rakuten.co.jp/mytrip/howto/beppu-gourmet-guide"
+   ]
+  },
+  {
+   "id": "jigokumushi",
+   "name_ja": "地獄蒸し",
+   "name_en": "Jigoku-mushi",
+   "what_ja": "温泉の噴気で野菜・卵・魚介を蒸す鉄輪の料理。食材を選んで自分で蒸す店もあります。",
+   "what_en": "Kannawa's steam-cooked vegetables, eggs and seafood; at some places you choose ingredients and steam them yourself.",
+   "order_ja": "蒸し野菜と卵、海鮮のセット",
+   "order_en": "Vegetable, egg and seafood sets",
+   "where_ja": "鉄輪温泉の地獄蒸し工房など",
+   "where_en": "Jigoku-mushi workshops in Kannawa",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://travel.rakuten.co.jp/mytrip/howto/beppu-gourmet-guide"
+   ]
+  },
+  {
+   "id": "pudding",
+   "name_ja": "地獄蒸しプリン",
+   "name_en": "Jigoku-mushi pudding",
+   "what_ja": "温泉の蒸気で蒸したプリン。明礬温泉の岡本屋売店が知られます。",
+   "what_en": "Custard pudding steamed over spring vents, best known from Okamotoya's shop in Myoban.",
+   "order_ja": "プリン1個",
+   "order_en": "One pudding",
+   "where_ja": "明礬温泉の岡本屋売店",
+   "where_en": "Okamotoya shop, Myoban Onsen",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://co-trip.jp/post/177761"
+   ]
+  },
+  {
+   "id": "dango",
+   "name_ja": "だんご汁",
+   "name_en": "Dango-jiru",
+   "what_ja": "平たく延ばした小麦の団子を野菜と味噌汁で煮る大分の郷土料理。",
+   "what_en": "Oita's miso soup of flat, hand-stretched wheat noodles and vegetables.",
+   "order_ja": "だんご汁",
+   "order_en": "Dango-jiru",
+   "where_ja": "市内の食堂",
+   "where_en": "Local diners",
+   "season_ja": "冬",
+   "season_en": "Winter",
+   "src": [
+    "https://travel.rakuten.co.jp/mytrip/howto/beppu-gourmet-guide"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "toyoken",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "レストラン東洋軒",
+   "name_en": "Restaurant Toyoken",
+   "why_ja": "大正15年（1926年）創業、天皇の料理番だったとされる宮本四郎が開いた、とり天発祥とされる店。",
+   "why_en": "Founded in 1926 by Miyamoto Shiro, said to have been an imperial chef; credited as the birthplace of toriten.",
+   "order_ja": "本家とり天定食",
+   "order_en": "Original toriten set",
+   "price_ja": "1,375〜1,430円（掲載による）",
+   "hours_ja": "11:00〜15:30（LO15:00）、17:00〜22:00（LO21:00）",
+   "hours_en": "11:00–15:30 (LO 15:00), 17:00–22:00 (LO 21:00)",
+   "closed_ja": "第2火曜",
+   "closed_en": "2nd Tuesday of the month",
+   "station_ja": "別府市石垣東。昼は行列ができやすい",
+   "station_en": "Ishigaki-higashi, Beppu; queues at lunch",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040583",
+    "https://www.mirrormedia.mg/story/20261106tour004"
+   ]
+  },
+  {
+   "id": "kogetsu",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "冷麺・温麺専門店 胡月",
+   "name_en": "Kogetsu reimen",
+   "why_ja": "元祖別府冷麺の味を引き継ぐ店。2017年に閉店ののち、2018年に常連客が引き継いで再開しました。",
+   "why_en": "Keeper of the original Beppu reimen recipe; it closed in 2017 and reopened in 2018 when regulars took it over.",
+   "order_ja": "冷麺",
+   "order_en": "Reimen",
+   "closed_ja": "火曜",
+   "closed_en": "Tuesdays",
+   "station_ja": "別府市石垣東",
+   "station_en": "Ishigaki-higashi, Beppu",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040489",
+    "https://co-trip.jp/post/177761"
+   ]
+  },
+  {
+   "id": "okamotoya",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "岡本屋売店（明礬）",
+   "name_en": "Okamotoya shop (Myoban)",
+   "why_ja": "地獄蒸しプリンで知られる明礬温泉の売店。隣で湯の花の小屋も見られます。",
+   "why_en": "The Myoban shop known for jigoku-mushi pudding, next to a yunohana hut.",
+   "order_ja": "地獄蒸しプリン",
+   "order_en": "Jigoku-mushi pudding",
+   "price_ja": "500円前後",
+   "station_ja": "明礬温泉（亀の井バス「地蔵湯前」付近）",
+   "station_en": "Myoban Onsen (near 'Jizoyu-mae' bus stop)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://co-trip.jp/post/177761"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "hattou",
+   "months": [
+    4
+   ],
+   "name_ja": "別府八湯温泉まつり",
+   "name_en": "Beppu Hatto Onsen Festival",
+   "when_ja": "4月1日（温泉感謝の日）の前後（2026年は4月1〜5日）",
+   "when_en": "Around 1 April, Hot Spring Thanksgiving Day (1–5 April in 2026)",
+   "what_ja": "湯けむり総パレード、湯・ぶっかけまつり、大平山（扇山）の扇山火まつり。共同浴場が無料になった年もあります。",
+   "what_en": "A steam parade, a hot-water splashing festival and the Ogiyama fire festival on Mt Ohira; in past years the public baths have been free.",
+   "src": [
+    "https://matcha-jp.com/jp/24241",
+    "https://tabi-mag.jp/beppuhattou-fes/"
+   ]
+  },
+  {
+   "id": "steam",
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "name_ja": "冬の湯けむり",
+   "name_en": "Winter steam",
+   "when_ja": "12〜2月の冷え込んだ朝",
+   "when_en": "Cold mornings, Dec–Feb",
+   "what_ja": "鉄輪の湯けむりが最も高く上がる季節。竹瓦温泉の砂湯も冬に好まれます。",
+   "what_en": "Kannawa's steam rises highest, and Takegawara's sand bath is a winter favourite.",
+   "src": [
+    "https://matcha-jp.com/jp/5326"
+   ]
+  },
+  {
+   "id": "ropeway-winter",
+   "months": [
+    11,
+    3
+   ],
+   "name_ja": "ロープウェイの冬時間",
+   "name_en": "Ropeway winter hours",
+   "when_ja": "11月15日〜3月14日",
+   "when_en": "15 Nov–14 Mar",
+   "what_ja": "上りの最終が16:30に早まります。",
+   "what_en": "Last car up moves earlier to 16:30.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040512/"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "closed-days",
+   "text_ja": "休みの日がばらばら：竹瓦温泉は第3水曜、鉄輪むし湯は第4木曜（第3木曜の掲載も）、東洋軒は第2火曜、胡月は火曜。",
+   "text_en": "Closing days vary: Takegawara 3rd Wednesday, Kannawa Mushiyu 4th Thursday (some listings say 3rd), Toyoken 2nd Tuesday, Kogetsu Tuesdays.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040540",
+    "https://rurubu.jp/andmore/spot/80040534",
+    "https://rurubu.jp/andmore/spot/80040583",
+    "https://rurubu.jp/andmore/spot/80040489"
+   ]
+  },
+  {
+   "id": "sandbath",
+   "text_ja": "竹瓦温泉の砂湯は予約できず、6歳未満は入れません。",
+   "text_en": "Takegawara's sand bath can't be booked and isn't open to children under 6.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040540"
+   ]
+  },
+  {
+   "id": "hells-split",
+   "text_ja": "地獄は鉄輪（海地獄など）と亀川側（血の池・龍巻）の2か所に分かれています。歩いては回れないので、路線バスか定期観光バスを使います。",
+   "text_en": "The hells are in two clusters — Kannawa (Umi Jigoku etc.) and toward Kamegawa (Chinoike, Tatsumaki). They're not walkable between, so use local or sightseeing buses.",
+   "src": [
+    "https://www.nap-camp.com/mag/108749",
+    "https://travel.willer.co.jp/activity/oita/beppu/"
+   ]
+  },
+  {
+   "id": "airport",
+   "text_ja": "大分空港には鉄道がありません。別府へは空港特急バス「エアライナー」で約45分（別府北浜・別府駅前に停車）。",
+   "text_en": "Oita Airport has no rail link; the 'Air Liner' bus reaches Beppu (Kitahama and Beppu Station) in about 45 min.",
+   "src": [
+    "https://tour.l-tike.com/contents/media/article20261028.html"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "鉄輪の地獄めぐりの半日",
+   "title_en": "Kannawa hells half day",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "別府駅から亀の井バスで鉄輪へ",
+     "x_en": "Kamenoi bus from Beppu Station to Kannawa"
+    },
+    {
+     "t": "9:30",
+     "x_ja": "海地獄・かまど地獄などの鉄輪の地獄",
+     "x_en": "Umi, Kamado and the other Kannawa hells"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "鉄輪で地獄蒸しの昼食",
+     "x_en": "Jigoku-mushi lunch in Kannawa"
+    },
+    {
+     "t": "12:45",
+     "x_ja": "鉄輪むし湯で石室の蒸し風呂",
+     "x_en": "The stone steam room at Kannawa Mushiyu"
+    }
+   ],
+   "src": [
+    "https://www.nap-camp.com/mag/108749",
+    "https://rurubu.jp/andmore/spot/80040534"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "山の上から海辺の共同浴場まで",
+   "title_en": "From the mountain to the seaside bathhouse",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "別府ロープウェイで鶴見岳の山上へ",
+     "x_en": "Beppu Ropeway up Mt Tsurumi"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "明礬温泉の湯の花小屋と地獄蒸しプリン",
+     "x_en": "Myoban's yunohana huts and a steamed pudding"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "鉄輪で地獄蒸し、地獄めぐり",
+     "x_en": "Jigoku-mushi lunch and the hells"
+    },
+    {
+     "t": "16:00",
+     "x_ja": "駅へ下りて竹瓦温泉の砂湯",
+     "x_en": "Down to the sand bath at Takegawara"
+    },
+    {
+     "t": "18:30",
+     "x_ja": "東洋軒でとり天の夕食",
+     "x_en": "Toriten dinner at Toyoken"
+    }
+   ],
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040512/",
+    "https://www.gltjp.com/ja/directory/item/12816/",
+    "https://rurubu.jp/andmore/spot/80040540",
+    "https://rurubu.jp/andmore/spot/80040583"
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "子ども連れ：猿と水族館",
+   "title_en": "With kids: monkeys and aquarium",
+   "steps": [
+    {
+     "t": "9:30",
+     "x_ja": "大分交通バスで高崎山自然動物園",
+     "x_en": "Oita Kotsu bus to Takasakiyama monkey park"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "向かいのうみたまご",
+     "x_en": "Umitamago aquarium opposite"
+    },
+    {
+     "t": "14:30",
+     "x_ja": "鉄輪の地獄（海地獄・かまど地獄）",
+     "x_en": "Kannawa's Umi and Kamado hells"
+    },
+    {
+     "t": "16:30",
+     "x_ja": "地獄蒸しプリン",
+     "x_en": "Steamed pudding"
+    }
+   ],
+   "src": [
+    "https://www.walkerplus.com/spot/ar1044s03811/price.html",
+    "https://www.nap-camp.com/mag/108749"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-ropeway",
+   "name_ja": "鶴見岳の山上",
+   "name_en": "Mt Tsurumi summit",
+   "text_ja": "標高1,300mから別府の町と別府湾を見下ろします。",
+   "text_en": "Beppu and its bay from 1,300 m.",
+   "best_ja": "晴れた日の午前",
+   "best_en": "A clear morning",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040512/"
+   ]
+  },
+  {
+   "id": "v-kannawa",
+   "name_ja": "鉄輪の湯けむり",
+   "name_en": "Kannawa steam",
+   "text_ja": "路地の噴気口から湯けむりが立ち上る温泉地の眺め。",
+   "text_en": "Steam billowing from vents across the Kannawa lanes.",
+   "best_ja": "冬の朝",
+   "best_en": "Winter mornings",
+   "src": [
+    "https://matcha-jp.com/jp/5326"
+   ]
+  },
+  {
+   "id": "v-myoban",
+   "name_ja": "明礬の湯の花小屋",
+   "name_en": "Myoban yunohana huts",
+   "text_ja": "山の斜面に茅葺きの小屋が並びます。",
+   "text_en": "Thatched huts lined up on the slope.",
+   "best_ja": "昼（8:00〜18:00に見学可）",
+   "best_en": "Daytime (huts open roughly 8:00–18:00)",
+   "src": [
+    "https://tabi-mag.jp/ot0061/"
+   ]
+  }
+ ],
+ "streets": [],
+ "baths": [
+  {
+   "id": "b-takegawara",
+   "name_ja": "竹瓦温泉",
+   "name_en": "Takegawara Onsen",
+   "text_ja": "明治12年創設の共同浴場。砂湯あり。",
+   "text_en": "Public bathhouse founded 1879, with sand bath.",
+   "cost_ja": "300円、砂湯1,500円",
+   "cost_en": "¥300; sand bath ¥1,500",
+   "hours_ja": "6:30〜22:30",
+   "hours_en": "6:30–22:30",
+   "closed_ja": "第3水曜",
+   "closed_en": "3rd Wednesday",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040540"
+   ]
+  },
+  {
+   "id": "b-mushiyu",
+   "name_ja": "鉄輪むし湯",
+   "name_en": "Kannawa Mushiyu",
+   "text_ja": "石菖を敷いた石室の蒸し風呂。",
+   "text_en": "Stone steam room on sweet-flag leaves.",
+   "cost_ja": "700円",
+   "cost_en": "¥700",
+   "hours_ja": "7:30〜19:30ごろ",
+   "hours_en": "About 7:30–19:30",
+   "closed_ja": "第4木曜",
+   "closed_en": "4th Thursday",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040534"
+   ]
+  },
+  {
+   "id": "b-hyotan",
+   "name_ja": "ひょうたん温泉",
+   "name_en": "Hyotan Onsen",
+   "text_ja": "大正11年創業、源泉かけ流しの日帰り温泉。貸切風呂もあります。",
+   "text_en": "A day spa founded in 1922, with free-flowing spring water and private baths.",
+   "cost_ja": "大人1,160円（掲載による）",
+   "cost_en": "Adults ¥1,160 (per listings)",
+   "hours_ja": "9:00〜24:00",
+   "hours_en": "9:00–24:00",
+   "closed_ja": "無休（臨時休業あり）",
+   "closed_en": "Open daily (occasional closures)",
+   "src": [
+    "https://www.yukoyuko.net/onsen/spot/h0000691",
+    "https://rurubu.jp/andmore/spot/80040593"
+   ]
+  },
+  {
+   "id": "b-myoban",
+   "name_ja": "みょうばん湯の里",
+   "name_en": "Myoban Yu-no-Sato",
+   "text_ja": "湯の花小屋の隣の白濁の湯。",
+   "text_en": "Milky water beside the yunohana huts.",
+   "cost_ja": "大人600円",
+   "cost_en": "Adults ¥600",
+   "hours_ja": "10:00〜19:00",
+   "hours_en": "10:00–19:00",
+   "closed_ja": "無休",
+   "closed_en": "Open daily",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/12816/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-takegawara",
+   "text_ja": "駅から歩いて竹瓦温泉の普通浴（300円）。",
+   "text_en": "Walk from the station for a ¥300 soak at Takegawara.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040540"
+   ]
+  },
+  {
+   "id": "mh-toriten",
+   "text_ja": "東洋軒でとり天定食。",
+   "text_en": "A toriten set at Toyoken.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040583"
+   ]
+  },
+  {
+   "id": "mh-pudding",
+   "text_ja": "明礬で地獄蒸しプリンと湯の花小屋。",
+   "text_en": "Steamed pudding and the yunohana huts in Myoban.",
+   "src": [
+    "https://co-trip.jp/post/177761"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-sand",
+   "text_ja": "竹瓦温泉の砂湯は6歳未満は入れません。",
+   "text_en": "Takegawara's sand bath is closed to under-6s.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040540"
+   ]
+  },
+  {
+   "id": "acc-kitsuki",
+   "text_ja": "杵築の「酢屋の坂」は急な石畳の坂で、車は入れません。",
+   "text_en": "Kitsuki's Suya-no-saka is a steep stone slope closed to cars.",
+   "src": [
+    "https://www.mapple.net/article/12885/"
+   ]
+  }
+ ]
+}

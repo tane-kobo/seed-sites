@@ -1,0 +1,141 @@
+{
+ "tagline_ja": "浜の砂に埋まって温まる砂むし温泉と、薩摩富士・開聞岳。JR最南端の駅と唐船峡のそうめん流し",
+ "tagline_en": "Get buried in naturally hot beach sand, gaze at Kaimondake, the 'Satsuma Fuji', and eat spinning somen at Toshenkyo near Japan's southernmost JR station",
+ "intro_ja": "指宿は薩摩半島の南の端にある温泉の町です。海岸から温泉が湧き、浴衣のまま温かい砂に埋まる「砂むし温泉」で知られます。西へ行くと円錐形の開聞岳、九州最大の湖・池田湖、JRで最も南にある西大山駅。鹿児島中央から特急「指宿のたまて箱」で約51分です。",
+ "intro_en": "Ibusuki is a spa town at the southern tip of the Satsuma Peninsula, where hot water seeps out along the shore and you're buried in warm sand in a yukata — the 'sunamushi' sand bath. To the west rise conical Kaimondake, Lake Ikeda and Nishi-Oyama, the southernmost JR station. The 'Ibusuki no Tamatebako' limited express takes about 51 min from Kagoshima-Chuo.",
+ "known_for": [
+  "onsen",
+  "sand-bath",
+  "nature",
+  "views"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "slow",
+  "night": "quiet",
+  "best_time_ja": "菜の花の1〜2月（1月の菜の花マラソン）、知林ヶ島に渡れる3〜10月",
+  "best_time_en": "Rapeseed blossom January–February (the Nanohana Marathon in January); March–October for walking to Chiringashima"
+ },
+ "stay_if_ja": [
+  "砂むし温泉に朝と夕方の2回入りたい",
+  "車で開聞岳と池田湖を回りたい"
+ ],
+ "stay_if_en": [
+  "Taking the sand bath twice, morning and evening",
+  "Driving round Kaimondake and Lake Ikeda"
+ ],
+ "skip_if_ja": [
+  "車なしで周辺をたくさん回りたい：指宿枕崎線は本数が少なく、バスも少ない"
+ ],
+ "skip_if_en": [
+  "Seeing a lot without a car — the Ibusuki-Makurazaki Line and buses are infrequent"
+ ],
+ "highlights": [
+  {
+   "id": "sunamushi",
+   "name_ja": "砂むし会館 砂楽",
+   "name_en": "Saraku sand-bath hall",
+   "type": "onsen",
+   "desc_ja": "海岸の自然湧出の温泉で温まった砂に、浴衣を着て首まで埋まる砂むし温泉。全天候型の砂むし場に100人、波打ち際に約100人。大浴場と展望所もあります。",
+   "desc_en": "Lie in a yukata buried to the neck in sand heated by springs seeping from the beach. Indoor sand pits for 100 and about 100 more at the water's edge, plus a large bath and lookout.",
+   "mins": 60,
+   "cost_ja": "大人1,080円・子ども590円（浴衣代・入湯税込み、掲載による）",
+   "cost_en": "¥1,080 adults, ¥590 children incl. yukata and bath tax (per listings)",
+   "fee": 1080,
+   "when_ja": "平日8:30〜12:00・13:00〜20:30、土日祝8:30〜20:30（2026年3月の記事）",
+   "when_en": "Weekdays 8:30–12:00 & 13:00–20:30, weekends/holidays 8:30–20:30 (March 2026 article)",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Ibusuki sand bath",
+   "wikipedia_en": "Ibusuki, Kagoshima",
+   "lat": 31.2297,
+   "lon": 130.6517
+  },
+  {
+   "id": "ikedako",
+   "name_ja": "池田湖",
+   "name_en": "Lake Ikeda",
+   "type": "nature",
+   "desc_ja": "九州最大の湖。湖の向こうに開聞岳が見え、1〜2月は湖畔の菜の花が咲きます。",
+   "desc_en": "Kyushu's largest lake, with Kaimondake rising beyond it and rapeseed flowers on the shore in January–February.",
+   "mins": 30,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "晴れた日。菜の花は1〜2月",
+   "when_en": "Clear days; rapeseed January–February",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Lake Ikeda Kagoshima",
+   "wikipedia_en": "Lake Ikeda",
+   "lat": 31.2501,
+   "lon": 130.5491
+  },
+  {
+   "id": "nishioyama",
+   "name_ja": "西大山駅",
+   "name_en": "Nishi-Oyama Station",
+   "type": "culture",
+   "desc_ja": "「JR日本最南端の駅」。無人駅のホームの向こうに開聞岳がそびえます。駅前の店で到着証明書を扱っています。",
+   "desc_en": "'The southernmost JR station in Japan': an unstaffed platform with Kaimondake towering behind. A shop by the station sells arrival certificates.",
+   "mins": 20,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "列車の時刻に合わせて（本数が少ない）",
+   "when_en": "Around the infrequent trains",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Nishi-Oyama Station",
+   "wikipedia_en": "Nishi-Ōyama Station",
+   "lat": 31.1903,
+   "lon": 130.5765
+  }
+ ],
+ "half_day": [
+  0,
+  2,
+  1
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   2500
+  ],
+  "dinner": [
+   2500,
+   6000
+  ],
+  "drink": [
+   500,
+   800
+  ],
+  "cafe": [
+   500,
+   900
+  ]
+ },
+ "local_take_ja": "砂むしは夕方の時間帯に入り、駅周辺の店で温たまらん丼や黒豚料理をとる組み合わせが一般的です。夏は唐船峡の回転式そうめん流しに行列ができます。知林ヶ島へ渡る日は潮見表で干潮の時刻を確認します。",
+ "local_take_en": "A late-afternoon sand bath followed by an Ontamaran-don or Kurobuta dish near the station is the usual pattern. In summer Toshenkyo's spinning somen draws queues. For Chiringashima, check low-tide times in the tide table.",
+ "good_to_know_ja": [
+  "特急「指宿のたまて箱」は全車指定席。鹿児島中央発9:56・11:56・13:56（2026年3月改正）",
+  "鹿児島中央〜指宿は運賃と指定席特急料金で2,950円"
+ ],
+ "good_to_know_en": [
+  "The 'Ibusuki no Tamatebako' is all reserved; departures from Kagoshima-Chuo 9:56, 11:56, 13:56 (March 2026 timetable)",
+  "Kagoshima-Chuo–Ibusuki costs ¥2,950 including the reserved-seat express fee"
+ ],
+ "sources": [
+  "https://www.jrkyushu.co.jp/trains/ibusukinotamatebako/",
+  "https://news.allabout.co.jp/articles/o/128289/",
+  "https://www.mapple.net/original/446161/",
+  "https://www.jeepe.jp/ja/articles/jr-nishi-oyama-station-2596",
+  "https://tabi-mag.jp/kg0042/"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

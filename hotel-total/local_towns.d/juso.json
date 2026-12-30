@@ -1,0 +1,87 @@
+{
+ "checked": "2026-12-30", "status": "verified", "order": 11,
+ "area": "juso", "is_area": true,
+ "name_ja": "十三", "name_en": "Juso",
+ "kind_ja": "阪急の分かれ目の飲み屋と商店街の街", "kind_en": "Bars and arcades where Hankyu's lines divide",
+ "hook_ja": "梅田から淀川を渡った1駅目。ねぎ焼の発祥の店、1948年創業のみたらし団子、1956年からのトリスバーが駅のまわりに残ります。",
+ "hook_en": "First stop across the Yodo River from Umeda: the birthplace of negiyaki, a mitarashi-dango shop from 1948 and a Torys whisky bar from 1956 cluster round the station.",
+ "lat": 34.7207, "lon": 135.4823,
+ "history": [
+  {"text_ja": "「十三」の名は、古代の条里制で阿倍野の飛田を一条として北へ数えた十三条にあたるという説と、淀川の上流から13番目の渡しだったという説が有力とされます。",
+   "text_en": "The name Juso ('thirteen') is usually explained either as the 13th strip of the ancient grid counting north from Tobita in Abeno, or as the 13th river crossing counting down the Yodo.",
+   "src": ["https://www.oml.city.osaka.lg.jp/image_page/391_20260328_01.pdf"]},
+  {"text_ja": "江戸時代の『摂陽群談』に「十三済（わたし）」が記され、中国街道の渡し場として参勤交代の大名も通りました。",
+   "text_en": "The Edo-period gazetteer Setsuyo Gundan records the 'Juso crossing', a ferry on the Chugoku Kaido highway used even by daimyo processions.",
+   "src": ["https://www.oml.city.osaka.lg.jp/image_page/391_20260328_01.pdf"]},
+  {"text_ja": "2014年3月7日の早朝、駅の西口の飲み屋街「しょんべん横丁」で火事があり、多くの店が焼けました。その後、店ごとに建て直されています。",
+   "text_en": "Early on 7 March 2014 a fire swept the 'Shomben Yokocho' bar alleys at the west exit, destroying dozens of businesses; they have since been rebuilt shop by shop.",
+   "src": ["https://kansaiscene.com/?p=13981"]}
+ ],
+ "enjoy": [
+  {"text_ja": "ねぎ焼は、1965年創業の「やまもと」でまかないの「ねぎたっぷりのお好み焼き」が客に広まったのが始まりとされます。牛すじとこんにゃくをのせ、醤油だれとレモンで食べる「すじねぎ」が定番です。",
+   "text_en": "Negiyaki is said to have begun at Yamamoto (founded 1965), where a staff meal of okonomiyaki loaded with green onion caught on with customers. The standard is suji-negi — beef tendon and konjac, eaten with soy sauce and lemon.",
+   "src": ["https://www.timeout.jp/tokyo/ja/%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3/negiyakiyamamoto-honten", "https://serai.jp/gourmet/314654"]},
+  {"text_ja": "西口の「喜八洲総本舗」のみたらし団子は注文を受けてから焼き、焼き加減も頼めます。",
+   "text_en": "At Kiyasu Sohonpo by the west exit, mitarashi dango are grilled to order and you can ask for how charred you like them.",
+   "src": ["https://rurubu.jp/andmore/spot/80028052"]},
+  {"text_ja": "「十三トリス」は1956年創業のトリスバー。当時のトリスバーで残るのは十数軒とされ、トリスハイボールといか焼きが名物です。",
+   "text_en": "Juso Torys, founded in 1956, is one of only a dozen or so surviving 1950s Torys whisky bars; Torys highballs and grilled squid are the specialities.",
+   "src": ["https://s.tabelog.com/en/osaka/A2701/A270101/27080887/", "https://www.suntory.co.jp/whisky/torys/history/"]},
+  {"text_ja": "駅から歩いて約15分の淀川の河川敷が「なにわ淀川花火大会」の会場（2025年は10月18日、約2万発）。十三側には有料席があり、毎年早く売り切れます。",
+   "text_en": "The Yodo River banks, about 15 minutes' walk away, host the Naniwa Yodogawa Fireworks (18 October in 2025, about 20,000 shells). Paid seats on the Juso side sell out early.",
+   "src": ["https://tetsudo-ch.com/13012833.html", "https://hanabi.walkerplus.com/topics/article/1268982/"]}
+ ],
+ "hours": [
+  {"text_ja": "駅前には朝9時から開く大衆酒場もあり、立ち飲みは昼過ぎから。花火大会の日は駅と河川敷が夕方から非常に混みます。",
+   "text_en": "Some taverns by the station open at 9:00, and standing bars from early afternoon. On fireworks day the station and riverbank are packed from late afternoon.",
+   "src": ["https://www.hotpepper.jp/strJ003432425/", "https://tetsudo-ch.com/13012833.html"]}
+ ],
+ "access": {"text_ja": "阪急の京都線・神戸線・宝塚線がすべて停まり、大阪梅田駅から1駅。西口側に喜八洲総本舗としょんべん横丁、東口側にも商店街があります。",
+   "text_en": "All three Hankyu lines — Kyoto, Kobe and Takarazuka — stop here, one station from Osaka-Umeda. The west exit leads to Kiyasu and the Shomben Yokocho alleys; there are arcades on the east side too.",
+   "src": ["https://tetsudo-ch.com/13012833.html", "https://www.inshokuten.com/bukken/media/274"]},
+ "streets": [
+  {"name_ja": "十三の商店街（十三東駅前・サカエマチ・十三本町）", "name_en": "Juso's arcades (Higashi-ekimae, Sakaemachi, Juso Honmachi)",
+   "text_ja": "駅を中心に東西へ商店街が広がり、居酒屋と食堂が並びます。",
+   "text_en": "Arcades spread east and west of the station, lined with izakaya and diners.",
+   "src": ["https://www.inshokuten.com/bukken/media/274"]}
+ ],
+ "shops": [
+  {"id": "yamamoto", "type": "shop", "cat": "food", "name_ja": "ねぎ焼やまもと 本店", "name_en": "Negiyaki Yamamoto (main shop)",
+   "why_ja": "1965年に「お好み焼 やまもと」として創業した、ねぎ焼の発祥とされる店。「ねぎ焼」は商標登録されています。",
+   "why_en": "Founded in 1965 as an okonomiyaki shop and credited with inventing negiyaki; the name is a registered trademark.",
+   "order_ja": "すじねぎ（1,400円）", "order_en": "Suji-negi (¥1,400)", "price_ja": "1,400円〜",
+   "hours_ja": "11:30〜21:00（ラストオーダー）", "closed_ja": "不定休",
+   "station_ja": "阪急 十三駅 西口から徒歩約3分", "station_en": "About 3 min walk from the west exit of Hankyu Juso Station",
+   "checked": "2026-12-30", "src": ["https://www.timeout.jp/tokyo/ja/%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3/negiyakiyamamoto-honten", "https://rurubu.jp/andmore/spot/80028056"]},
+  {"id": "kiyasu", "type": "shop", "cat": "sweets", "name_ja": "喜八洲総本舗 本店", "name_en": "Kiyasu Sohonpo (main shop)",
+   "why_ja": "1948年創業の和菓子店。みたらし団子は注文してから焼き、酒饅頭も名物です。",
+   "why_en": "Sweet shop founded in 1948; mitarashi dango grilled to order, and sake-steamed buns.",
+   "order_ja": "みたらし団子（焼き加減を選べる）", "order_en": "Mitarashi dango, grilled to your liking",
+   "hours_ja": "10:00〜20:00", "closed_ja": "火曜",
+   "station_ja": "阪急 十三駅 西口すぐ", "station_en": "By the west exit of Hankyu Juso Station",
+   "checked": "2026-12-30", "src": ["https://rurubu.jp/andmore/spot/80028052", "https://serai.jp/gourmet/314654"]},
+  {"id": "juso-torys", "type": "shop", "cat": "izakaya", "name_ja": "十三トリス", "name_en": "Juso Torys",
+   "why_ja": "1956年創業のトリスバー。サントリーによると当時のトリスバーで残るのは十数軒です。",
+   "why_en": "Torys whisky bar founded in 1956 — according to Suntory, one of only a dozen or so 1950s Torys bars still open.",
+   "order_ja": "トリスハイボールといか焼き", "order_en": "Torys highball and grilled squid",
+   "station_ja": "阪急 十三駅から徒歩数分", "station_en": "A few minutes' walk from Hankyu Juso Station",
+   "checked": "2026-12-30", "src": ["https://s.tabelog.com/en/osaka/A2701/A270101/27080887/"]}
+ ],
+ "routes": [
+  {"id": "juso-evening", "kind": "night", "title_ja": "十三の夕方から夜", "title_en": "Juso from late afternoon",
+   "steps": [
+    {"t": "16:30", "x_ja": "喜八洲総本舗でみたらし団子（火曜休み）", "x_en": "Mitarashi dango at Kiyasu (closed Tuesdays)"},
+    {"t": "17:00", "x_ja": "ねぎ焼やまもとで、すじねぎ", "x_en": "Suji-negi at Negiyaki Yamamoto"},
+    {"t": "18:30", "x_ja": "西口のしょんべん横丁の立ち飲み", "x_en": "A standing bar in the Shomben Yokocho alleys"},
+    {"t": "19:30", "x_ja": "十三トリスでトリスハイボール", "x_en": "A Torys highball at Juso Torys"}
+   ], "src": ["https://rurubu.jp/andmore/spot/80028052", "https://rurubu.jp/andmore/spot/80028056", "https://s.tabelog.com/en/osaka/A2701/A270101/27080887/"]}
+ ],
+ "etiquette": [
+  {"text_ja": "西口の飲み屋街は木造の小さな店が密集し、2014年の火事はたばこの不始末からと報じられています。路地での喫煙や吸い殻の放置はしないこと。",
+   "text_en": "The west-exit alleys are packed with small wooden bars, and the 2014 fire was reported to have started from a carelessly discarded cigarette — don't smoke or drop butts in the lanes.",
+   "src": ["https://kansaiscene.com/?p=13981"]},
+  {"text_ja": "立ち飲みは混んできたら会計を済ませて場所を譲るのが作法とされます。キャッシュオンの店では千円札を用意します。",
+   "text_en": "At standing bars it is customary to settle up and give way when it gets busy; at pay-as-you-order places, have ¥1,000 notes ready.",
+   "src": ["https://oceans.tokyo.jp/article/detail/53013?page=3", "https://getnavi.jp/gourmet/889496/"]}
+ ]
+}

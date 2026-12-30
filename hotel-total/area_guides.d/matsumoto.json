@@ -1,0 +1,150 @@
+{
+ "tagline_ja": "黒い天守の国宝松本城と、蔵の中町通り。北アルプスへの玄関の城下町",
+ "tagline_en": "A castle town with the black-keeped National Treasure castle, storehouse streets and the gateway to the Northern Alps",
+ "intro_ja": "松本は、現存する天守のうち最も古い時代の五重天守を持つ国宝松本城の城下町です。駅から歩いて城まで約20分。途中の中町通りには白壁と黒いなまこ壁の土蔵が並び、縄手通りの店をのぞきながら歩けます。上高地や安曇野、奈良井宿への日帰りの基地にもなります。",
+ "intro_en": "Matsumoto grew around its National Treasure castle, whose five-tiered black keep is one of Japan's few originals. The castle is about a 20-minute walk from the station via Nakamachi-dori's white-and-black storehouses and the shops of Nawate-dori. It's also the base for Kamikochi, Azumino and Narai-juku.",
+ "known_for": [
+  "history",
+  "culture",
+  "nature",
+  "dining"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "slow",
+  "night": "quiet",
+  "best_time_ja": "桜の4月上旬、新そばの秋、1月のあめ市",
+  "best_time_en": "Cherry blossom in early April, new soba in autumn, the candy fair in January"
+ },
+ "stay_if_ja": "上高地・安曇野・木曽路へ日帰りで出たい人、城と街歩きをゆっくりしたい人",
+ "stay_if_en": "You want day trips to Kamikochi, Azumino and the Kiso valley, or an unhurried castle-and-streets stay",
+ "skip_if_ja": "夜遅くまで遊びたい人",
+ "skip_if_en": "You want big nightlife",
+ "highlights": [
+  {
+   "id": "castle",
+   "name_ja": "国宝 松本城",
+   "name_en": "Matsumoto Castle",
+   "type": "sight",
+   "desc_ja": "黒漆の下見板張りの五重六階の天守。急な木の階段で最上階まで上がれます。",
+   "desc_en": "A five-tiered, six-storey keep clad in black-lacquered boards; climb the steep wooden stairs to the top.",
+   "mins": 75,
+   "cost_ja": "一般 紙チケット1,300円・電子チケット1,200円、小中学生400円",
+   "cost_en": "Adults ¥1,300 paper / ¥1,200 e-ticket; children ¥400",
+   "fee": 1300,
+   "when_ja": "8:30〜17:00（入場16:30まで）、12月29〜31日休み",
+   "when_en": "8:30–17:00 (last entry 16:30); closed 29–31 December",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Matsumoto Castle",
+   "wikipedia_en": "Matsumoto Castle",
+   "lat": 36.2386,
+   "lon": 137.9689
+  },
+  {
+   "id": "nakamachi",
+   "name_ja": "中町通り",
+   "name_en": "Nakamachi-dori",
+   "type": "shopping",
+   "desc_ja": "女鳥羽川の南に、白壁と黒なまこ壁の土蔵が並ぶ通り。民芸や器、喫茶の店が入ります。",
+   "desc_en": "South of the Metoba River, a street of white-and-black namako-walled storehouses housing craft, pottery and café shops.",
+   "mins": 45,
+   "cost_ja": "散策は無料",
+   "cost_en": "Free to stroll",
+   "fee": 0,
+   "when_ja": "昼（店は夕方に閉まります）",
+   "when_en": "Daytime (shops close early evening)",
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
+   "commons_query": "Nakamachi-dori Matsumoto",
+   "wikipedia_en": "Matsumoto, Nagano",
+   "lat": 36.2316,
+   "lon": 137.9706
+  },
+  {
+   "id": "nawate",
+   "name_ja": "縄手通り",
+   "name_en": "Nawate-dori",
+   "type": "shopping",
+   "desc_ja": "女鳥羽川の北岸の長屋風の商店街。カエルの像や置物があちこちにあります。",
+   "desc_en": "A row-house shopping lane on the Metoba's north bank, dotted with frog statues.",
+   "mins": 30,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Nawate-dori Matsumoto",
+   "wikipedia_en": "Matsumoto, Nagano",
+   "lat": 36.2329,
+   "lon": 137.9716
+  },
+  {
+   "id": "artmuseum",
+   "name_ja": "松本市美術館（草間彌生）",
+   "name_en": "Matsumoto City Museum of Art (Yayoi Kusama)",
+   "type": "culture",
+   "desc_ja": "松本出身の草間彌生の常設展「魂のおきどころ」。入口に水玉の巨大な彫刻「幻の華」。",
+   "desc_en": "Home-town Yayoi Kusama's permanent show 'Where the Soul Belongs', with a giant polka-dot flower sculpture at the entrance.",
+   "mins": 60,
+   "cost_ja": "有料",
+   "cost_en": "Admission charged",
+   "book": "no",
+   "tags": [
+    "rainy_day"
+   ],
+   "commons_query": "Matsumoto City Museum of Art",
+   "wikipedia_en": "Matsumoto City Museum of Art",
+   "lat": 36.2311,
+   "lon": 137.9757
+  }
+ ],
+ "half_day": [
+  0,
+  2,
+  1
+ ],
+ "budget": {
+  "lunch": [
+   1100,
+   2200
+  ],
+  "dinner": [
+   2500,
+   5000
+  ],
+  "drink": [
+   500,
+   800
+  ],
+  "cafe": [
+   450,
+   900
+  ]
+ },
+ "local_take_ja": "地元の人は、城の天守は開城の8:30すぐに上がり、昼は信州そば、土産は開運堂の「白鳥の湖」を勧めます。",
+ "local_take_en": "Locals say climb the keep right at 8:30, have Shinshu soba for lunch and take home Kaiundo's 'Swan Lake' cookies.",
+ "good_to_know_ja": [
+  "天守の中は急な階段で、靴を脱いで袋に入れて上ります",
+  "12月29〜31日は松本城が休み"
+ ],
+ "good_to_know_en": [
+  "Inside the keep you climb very steep stairs in socks, carrying your shoes",
+  "The castle closes 29–31 December"
+ ],
+ "sources": [
+  "https://www.city.matsumoto.nagano.jp/soshiki/135/4118.html",
+  "https://tabihime.com/spot/matsumoto-castle/",
+  "https://www.jp-alps.com/tourism/category/watch/post_30.php",
+  "https://shiroyu-kikou.com/entry/matsumoto-nawate-nakamachi-walk",
+  "https://visitmatsumoto.com/spot/detail_1003.html",
+  "https://visitmatsumoto.com/event/detail_3009.html"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

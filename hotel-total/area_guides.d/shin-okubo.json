@@ -1,0 +1,123 @@
+{
+ "tagline_ja": "日本最大級のコリアンタウン、ハラル食材の「イスラム横丁」、射撃の霊験で知られる皆中稲荷神社と隔年9月の鉄砲組百人隊行列",
+ "tagline_en": "One of Japan's largest Koreatowns, the halal shops of 'Islam Yokocho', and Kaichu Inari Shrine with its biennial September musketeer parade",
+ "intro_ja": "新大久保は新宿から山手線で約3分の、日本最大級のコリアンタウンです。駅から大久保通り・職安通りにかけて韓国料理店、韓国コスメや食材の店が並び、駅周辺の路地にはスパイスやハラル食材の店が集まる「イスラム横丁」。駅から徒歩約1分の皆中稲荷神社は、江戸時代にこの地に置かれた鉄砲組百人隊（百人町の名の由来）ゆかりの神社で、奇数年の9月に甲冑姿の行列と火縄銃の試射が行われます。",
+ "intro_en": "Shin-Okubo, about 3 min from Shinjuku on the Yamanote Line, is one of Japan's largest Koreatowns: Korean restaurants, cosmetics and grocers fill Okubo-dori and Shokuan-dori, and lanes near the station hold spice and halal grocers known as 'Islam Yokocho'. A minute from the station, Kaichu Inari Shrine recalls the shogunate's musketeer corps once billeted here — the origin of the name Hyakunincho — and in September of odd years hosts a parade in armour with matchlock firing.",
+ "known_for": [
+  "dining",
+  "shopping",
+  "local-life"
+ ],
+ "feel": {
+  "price": 1,
+  "pace": "lively",
+  "night": "busy",
+  "best_time_ja": "昼〜夜（飲食店の営業時間帯）",
+  "best_time_en": "Midday to evening"
+ },
+ "stay_if_ja": [
+  "新宿に近く、韓国料理やアジアの食を楽しみたい"
+ ],
+ "stay_if_en": [
+  "You want Korean and Asian food minutes from Shinjuku"
+ ],
+ "skip_if_ja": [
+  "静かな街を求めている"
+ ],
+ "skip_if_en": [
+  "You want quiet streets"
+ ],
+ "highlights": [
+  {
+   "id": "koreatown",
+   "name_ja": "新大久保コリアンタウン",
+   "name_en": "Shin-Okubo Koreatown",
+   "type": "dining",
+   "desc_ja": "大久保通り・職安通りの韓国料理・コスメ・食材店。",
+   "desc_en": "Korean restaurants, cosmetics and grocers on Okubo-dori and Shokuan-dori.",
+   "mins": 120,
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Shin-Okubo Koreatown",
+   "wikipedia_en": "Shin-Ōkubo",
+   "lat": 35.7012,
+   "lon": 139.7003
+  },
+  {
+   "id": "islam",
+   "name_ja": "イスラム横丁",
+   "name_en": "Islam Yokocho",
+   "type": "dining",
+   "desc_ja": "スパイスとハラル食材の店が集まる路地。",
+   "desc_en": "A lane of spice and halal grocers.",
+   "mins": 30,
+   "book": "no",
+   "tags": [],
+   "commons_query": "Okubo halal",
+   "wikipedia_en": "Ōkubo, Tokyo",
+   "lat": 35.701,
+   "lon": 139.699
+  },
+  {
+   "id": "kaichu",
+   "name_ja": "皆中稲荷神社",
+   "name_en": "Kaichu Inari Shrine",
+   "type": "culture",
+   "desc_ja": "鉄砲組百人隊ゆかり。「皆中（みなあたる）」の稲荷。",
+   "desc_en": "Linked to the musketeer corps; the 'all shots hit' Inari.",
+   "mins": 20,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [],
+   "commons_query": "Kaichu Inari Shrine",
+   "wikipedia_en": "Kaichū Inari Shrine",
+   "lat": 35.7008,
+   "lon": 139.6998
+  }
+ ],
+ "half_day": [
+  2,
+  1,
+  0
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   1800
+  ],
+  "dinner": [
+   2000,
+   4000
+  ],
+  "drink": [
+   500,
+   800
+  ],
+  "cafe": [
+   500,
+   900
+  ]
+ },
+ "local_take_ja": "山手線の新大久保駅と総武線の大久保駅は別の駅で、皆中稲荷神社は新大久保駅です。",
+ "local_take_en": "Shin-Okubo (Yamanote) and Okubo (Sobu) are separate stations; Kaichu Inari is by Shin-Okubo.",
+ "good_to_know_ja": [
+  "JR山手線の新大久保駅、JR中央・総武線の大久保駅",
+  "新宿・歌舞伎町へ歩ける"
+ ],
+ "good_to_know_en": [
+  "Shin-Okubo (JR Yamanote) and Okubo (JR Chuo/Sobu) stations",
+  "Walkable to Shinjuku and Kabukicho"
+ ],
+ "sources": [
+  "https://www.kaichuinari-jinja.or.jp/about.html",
+  "https://www.city.shinjuku.lg.jp/whatsnew/pub/2023/0925-01.html",
+  "https://rurubu.jp/andmore/article/24809",
+  "https://tabelog.com/matome/13254/"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

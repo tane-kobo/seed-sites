@@ -1,0 +1,682 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "加賀藩前田家100万石の城下町で、戦災を受けなかったため茶屋街・武家屋敷・用水が残ります。",
+  "中心は兼六園と金沢城、その周りに近江町市場・ひがし／にし／主計町の3つの茶屋街・21世紀美術館が歩ける距離に集まります。",
+  "食べ物は日本海の魚の海鮮丼、金沢おでん（冬は香箱ガニのかに面）、治部煮、和菓子。"
+ ],
+ "town_en": [
+  "The castle town of the Maeda lords' million-koku Kaga domain, spared from wartime bombing, so its teahouse districts, samurai houses and canals survive.",
+  "Kenrokuen and Kanazawa Castle sit at the centre, with Omicho Market, the three teahouse districts (Higashi, Nishi, Kazuemachi) and the 21st Century Museum all within walking distance.",
+  "Eat Sea of Japan seafood bowls, Kanazawa oden (with 'kani-men' crab in winter), jibuni stew and wagashi sweets."
+ ],
+ "sight_notes": {
+  "kenrokuen": {
+   "tip_ja": "11月から雪吊りが始まり、11月の土日を中心に夜のライトアップ（18:00〜21:00、無料）があります。2026年は7日間でした。",
+   "tip_en": "The snow-protection ropes ('yukitsuri') go up from November, and the garden opens free in the evenings (18:00–21:00) on several November weekends — seven nights in 2026.",
+   "src": [
+    "https://tabi-mag.jp/kenrokuen-lightupwin/",
+    "https://kaibutsu-blog.com/?p=3721",
+    "https://hoshinoresorts.com/jp/guide/area/chubu/ishikawa/kanazawa/kenrokuen/"
+   ]
+  },
+  "higashichaya": {
+   "miss_ja": "ひがし茶屋街の対岸、浅野川沿いの主計町茶屋街も国の重要伝統的建造物群保存地区で、ひがしより人が少なく静かです。",
+   "miss_en": "Across the Asano River from Higashi, the Kazuemachi teahouse lane is also a nationally protected historic district — and much quieter.",
+   "src": [
+    "https://www.mapple.net/article/43610/",
+    "https://www.gltjp.com/ja/directory/item/12571/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "kazuemachi",
+   "band": "walk",
+   "name_ja": "主計町茶屋街",
+   "name_en": "Kazuemachi teahouse district",
+   "short_ja": "主計町",
+   "short_en": "Kazuemachi",
+   "kind_label_ja": "川沿いの茶屋街",
+   "kind_label_en": "Riverside teahouse lane",
+   "lat": 36.572,
+   "lon": 136.664,
+   "min": 15,
+   "what_ja": "浅野川沿いに細い路地と千本格子の茶屋が続く、国の重要伝統的建造物群保存地区。ひがし茶屋街より観光客が少なく静かです。",
+   "what_en": "A nationally protected lane of latticed teahouses along the Asano River, quieter than Higashi Chaya across the water.",
+   "do_ja": [
+    "浅野川の川沿いを夕方に歩く",
+    "対岸のひがし茶屋街とつなげて回る"
+   ],
+   "do_en": [
+    "Walk the riverbank at dusk",
+    "Combine with Higashi Chaya across the bridge"
+   ],
+   "route_ja": "JR金沢駅から市内バスで「橋場町」下車、徒歩約5分",
+   "route_en": "City bus from JR Kanazawa to 'Hashiba-cho', then 5 min on foot",
+   "freq_ja": "市内バスは本数が多い",
+   "freq_en": "Frequent city buses",
+   "last_ja": "夜の茶屋は紹介のあるお客だけの店が多く、外から眺めます",
+   "last_en": "Evening teahouses mostly serve introduced guests only — admire from outside",
+   "cost_ja": "無料（バス往復 約400円）",
+   "cost_en": "Free (bus about ¥400 return)",
+   "season_ja": "通年・夕方",
+   "season_en": "Year-round, dusk",
+   "yen": 400,
+   "src": [
+    "https://www.mapple.net/article/43610/",
+    "https://www.gltjp.com/ja/directory/item/12571/"
+   ]
+  },
+  {
+   "id": "nishichaya",
+   "band": "walk",
+   "name_ja": "にし茶屋街",
+   "name_en": "Nishi Chaya district",
+   "short_ja": "にし茶屋街",
+   "short_en": "Nishi Chaya",
+   "kind_label_ja": "小さな茶屋街",
+   "kind_label_en": "Small teahouse district",
+   "lat": 36.5555,
+   "lon": 136.6475,
+   "min": 20,
+   "what_ja": "犀川の西の小さな茶屋街で、甘納豆の「かわむら」の唯一の店などがあります。片町から歩いて約7分。",
+   "what_en": "A compact teahouse street west of the Sai River, home to the only shop of Kawamura, the amanatto (sugared bean) maker; 7 min on foot from Katamachi.",
+   "do_ja": [
+    "甘納豆かわむらで季節の甘納豆",
+    "片町の夜の店とつなげる"
+   ],
+   "do_en": [
+    "Seasonal amanatto at Kawamura",
+    "Combine with the Katamachi nightlife district"
+   ],
+   "route_ja": "JR金沢駅から市内バスで「広小路」下車、徒歩約3分",
+   "route_en": "City bus from JR Kanazawa to 'Hirokoji', then 3 min on foot",
+   "freq_ja": "市内バスは本数が多い",
+   "freq_en": "Frequent city buses",
+   "last_ja": "店は夕方に閉まるところが多い",
+   "last_en": "Shops mostly close in the late afternoon",
+   "cost_ja": "無料（バス往復 約400円）",
+   "cost_en": "Free (bus about ¥400 return)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 400,
+   "src": [
+    "https://hoshinoresorts.com/jp/guide/area/chubu/ishikawa/kanazawa/katamachi-nishichaya/",
+    "https://tabelog.com/ishikawa/A1701/A170101/17000514/dtlrvwlst/"
+   ]
+  },
+  {
+   "id": "daisetz",
+   "band": "walk",
+   "name_ja": "鈴木大拙館",
+   "name_en": "D.T. Suzuki Museum",
+   "short_ja": "鈴木大拙館",
+   "short_en": "D.T. Suzuki",
+   "kind_label_ja": "静かな建築",
+   "kind_label_en": "Contemplative architecture",
+   "lat": 36.5582,
+   "lon": 136.6592,
+   "min": 25,
+   "what_ja": "禅を世界に伝えた金沢出身の仏教哲学者・鈴木大拙の記念館で、水面の庭に面した「思索空間」で知られます。",
+   "what_en": "Memorial to D.T. Suzuki, the Kanazawa-born thinker who introduced Zen to the West, known for its contemplation space facing a still water garden.",
+   "do_ja": [
+    "水鏡の庭の前で座る",
+    "21世紀美術館・兼六園と組み合わせる"
+   ],
+   "do_en": [
+    "Sit by the water-mirror garden",
+    "Pair with the 21st Century Museum and Kenrokuen"
+   ],
+   "route_ja": "バス「21世紀美術館」または「本多町」から徒歩5〜10分",
+   "route_en": "5–10 min on foot from the '21st Century Museum' or 'Honda-machi' bus stops",
+   "freq_ja": "兼六園から歩いて行けます",
+   "freq_en": "Walkable from Kenrokuen",
+   "last_ja": "9:30〜17:00（入館16:30まで）。月曜休み、12月29日〜1月3日休み",
+   "last_en": "9:30–17:00 (last entry 16:30); closed Mondays and 29 Dec–3 Jan",
+   "cost_ja": "観覧料あり（公式で確認）",
+   "cost_en": "Admission charged (check official site)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 400,
+   "src": [
+    "https://www.museum.or.jp/museum/17080",
+    "https://www.gltjp.com/ja/directory/item/13654/"
+   ]
+  },
+  {
+   "id": "ono",
+   "band": "30",
+   "name_ja": "大野（醤油の町）",
+   "name_en": "Ono (soy-sauce town)",
+   "short_ja": "大野",
+   "short_en": "Ono",
+   "kind_label_ja": "発酵の町",
+   "kind_label_en": "Fermentation town",
+   "lat": 36.607,
+   "lon": 136.599,
+   "min": 30,
+   "what_ja": "金沢港の近くの、江戸時代からの醤油の町。醤油蔵の町並みが残り、糀の店や醤油蔵の見学ができます。",
+   "what_en": "A soy-sauce town near Kanazawa Port since the Edo period, with brewery streets, koji shops and brewery tours.",
+   "do_ja": [
+    "ヤマト醤油味噌（糀パーク）で糀の食事と蔵見学",
+    "直江屋源兵衛で醤油を選ぶ",
+    "醤油蔵の路地を歩く"
+   ],
+   "do_en": [
+    "Koji meals and brewery tour at Yamato Soy & Miso (Koji Park)",
+    "Choose soy sauce at Naoeya Genbei",
+    "Wander the brewery lanes"
+   ],
+   "route_ja": "JR金沢駅から徒歩約5分の「中橋」バス停から北鉄バス「大野港経由からくり記念館」行きか「大野」行き（約25分）",
+   "route_en": "Hokutetsu bus from 'Nakabashi' (5 min walk from JR Kanazawa) toward 'Karakuri Kinenkan via Ono-ko' or 'Ono' (about 25 min)",
+   "freq_ja": "北鉄バスの時刻表で確かめます",
+   "freq_en": "Check the Hokutetsu timetable",
+   "last_ja": "店は夕方に閉まります。帰りのバスを先に確かめます",
+   "last_en": "Shops close by late afternoon; check the return bus first",
+   "cost_ja": "バス往復 約900円",
+   "cost_en": "Bus about ¥900 return",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 900,
+   "src": [
+    "https://rurubu.jp/andmore/spot/80016590",
+    "https://rurubu.jp/andmore/spot/80016398",
+    "https://co-trip.jp/article/504811",
+    "https://www4.city.kanazawa.lg.jp/material/files/group/8/oonomachi.pdf"
+   ]
+  },
+  {
+   "id": "kaga",
+   "band": "90",
+   "area": "kaga",
+   "name_ja": "加賀温泉郷（山中・山代）と那谷寺",
+   "name_en": "Kaga Onsen (Yamanaka, Yamashiro) and Natadera",
+   "short_ja": "加賀温泉",
+   "short_en": "Kaga Onsen",
+   "kind_label_ja": "温泉と寺",
+   "kind_label_en": "Hot springs and temple",
+   "lat": 36.244,
+   "lon": 136.377,
+   "min": 60,
+   "what_ja": "加賀温泉駅を起点に、山中温泉・山代温泉・那谷寺を周遊バス「CANBUS」で回れます。",
+   "what_en": "From Kaga Onsen Station the 'CANBUS' loop bus links Yamanaka and Yamashiro onsen and Natadera temple.",
+   "do_ja": [
+    "山中温泉の総湯と川沿いの遊歩道",
+    "那谷寺の岩山の境内"
+   ],
+   "do_en": [
+    "Yamanaka's public bath and riverside walk",
+    "Natadera's rocky temple grounds"
+   ],
+   "route_ja": "JR金沢駅から北陸新幹線で加賀温泉駅（約20分）→ 周遊バス CANBUS（1回500円）で各温泉・那谷寺へ",
+   "route_en": "Hokuriku Shinkansen from Kanazawa to Kaga Onsen (about 20 min) → CANBUS loop bus (¥500 a ride) to the spas and Natadera",
+   "freq_ja": "CANBUSは山まわり・海まわりのルート",
+   "freq_en": "CANBUS runs mountain and coast loops",
+   "last_ja": "CANBUSの最終便に注意。1日券は情報源によって1,100〜1,300円",
+   "last_en": "Watch the last CANBUS; day passes are listed at ¥1,100–1,300",
+   "cost_ja": "新幹線往復 ＋ CANBUS 1回500円",
+   "cost_en": "Shinkansen return + CANBUS ¥500 a ride",
+   "season_ja": "秋〜冬",
+   "season_en": "Autumn to winter",
+   "yen": 6000,
+   "src": [
+    "https://tabimati.net/lsc/api/pamphlet/download.php?id=63",
+    "https://www.nta.co.jp/maas/yamashiro/",
+    "https://www.veltra.com/jp/japan/ishikawa/kaga/a/131048"
+   ]
+  },
+  {
+   "id": "shirakawago",
+   "band": "day",
+   "area": "shirakawago",
+   "name_ja": "白川郷",
+   "name_en": "Shirakawa-go",
+   "short_ja": "白川郷",
+   "short_en": "Shirakawa-go",
+   "kind_label_ja": "合掌造りの集落",
+   "kind_label_en": "Thatched-farmhouse village",
+   "lat": 36.2577,
+   "lon": 136.906,
+   "min": 75,
+   "what_ja": "急な茅葺き屋根の合掌造りの家が並ぶ世界遺産の集落です。",
+   "what_en": "The World Heritage village of steep thatched 'gassho' farmhouses.",
+   "do_ja": [
+    "展望台から集落を見下ろす",
+    "合掌造りの家の中を見学"
+   ],
+   "do_en": [
+    "The village from the viewpoint",
+    "Visit a gassho house interior"
+   ],
+   "route_ja": "JR金沢駅西口から高速バス（北陸鉄道・岐阜乗合自動車など）で白川郷（約1時間15〜25分）",
+   "route_en": "Highway bus from JR Kanazawa's west exit (Hokuriku Railroad, Gifu Bus and others) to Shirakawa-go (about 1 h 15–25 min)",
+   "freq_ja": "1日に数便。予約制・モバイル乗車票が要る便があります",
+   "freq_en": "A few runs a day; some need reservations or a mobile ticket",
+   "last_ja": "帰りの便も予約で埋まります。往復とも先に予約します",
+   "last_en": "Return buses fill up too — book both ways in advance",
+   "cost_ja": "片道 2,800円前後",
+   "cost_en": "About ¥2,800 one way",
+   "season_ja": "冬（雪）・秋",
+   "season_en": "Winter (snow), autumn",
+   "yen": 5600,
+   "src": [
+    "https://www.bushikaku.net/bus/1646469/",
+    "https://www.bushikaku.net/bus/1646428/"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "oden",
+   "name_ja": "金沢おでん",
+   "name_en": "Kanazawa oden",
+   "what_ja": "車麩・赤巻き・バイ貝・源助大根など金沢の具と、甘めのだしが特徴。冬は香箱ガニの甲羅に身と内子を詰めた「かに面」が出ます（1934年創業の菊一が考案とされます）。",
+   "what_en": "Defined by local ingredients — wheel-shaped fu, red-swirl fish cake, whelk, Gensuke daikon — in a sweetish broth. In winter there is 'kani-men', a female snow crab shell packed with meat and roe (credited to Kikuichi, founded 1934).",
+   "order_ja": "車麩・バイ貝・源助大根、冬はかに面（数に限りあり）",
+   "order_en": "Kuruma-fu, whelk, Gensuke daikon — and kani-men in winter while it lasts",
+   "where_ja": "香林坊・片町・金沢駅周辺のおでん店",
+   "where_en": "Oden bars around Korinbo, Katamachi and the station",
+   "season_ja": "通年（かに面は冬）",
+   "season_en": "Year-round (kani-men in winter)",
+   "src": [
+    "https://hoshinoresorts.com/jp/guide/area/chubu/ishikawa/kanazawa/kanazawaoden/",
+    "https://co-trip.jp/article/112002/",
+    "https://rurubu.jp/andmore/article/25759"
+   ]
+  },
+  {
+   "id": "jibuni",
+   "name_ja": "治部煮",
+   "name_en": "Jibuni",
+   "what_ja": "鴨肉などに粉をまぶし、麩や野菜とだしで煮た金沢の郷土料理で、とろみがあり冷めにくいのが特徴。加賀料理の代表です。",
+   "what_en": "Kanazawa's signature dish: flour-dusted duck simmered with fu and vegetables in dashi, thick and slow to cool — the emblem of Kaga cuisine.",
+   "order_ja": "定食や加賀料理のコースの1品で",
+   "order_en": "As part of a set meal or Kaga-cuisine course",
+   "where_ja": "市内の和食店・料亭",
+   "where_en": "Japanese restaurants and ryotei across the city",
+   "season_ja": "通年（冬）",
+   "season_en": "Year-round, best in winter",
+   "src": [
+    "https://www.maff.go.jp/hokuriku/food/attach/pdf/wasyoku-59.pdf",
+    "https://www.excite.co.jp/news/article/NichinichiMagazine_ID0014791/"
+   ]
+  },
+  {
+   "id": "wagashi",
+   "name_ja": "和菓子（長生殿・甘納豆）",
+   "name_en": "Wagashi (Chouseiden, amanatto)",
+   "what_ja": "加賀藩の御用菓子司だった森八（1625年創業）の落雁「長生殿」は日本三大銘菓の一つ。にし茶屋街には甘納豆の「かわむら」があります。",
+   "what_en": "Morihachi, confectioner to the Kaga lords since 1625, makes 'Chouseiden', a pressed-sugar rakugan counted among Japan's three great sweets; Nishi Chaya has Kawamura's amanatto.",
+   "order_ja": "長生殿（阿波和三盆と北陸のもち米粉）、季節の甘納豆",
+   "order_en": "Chouseiden (Awa wasanbon sugar and Hokuriku rice flour); seasonal amanatto",
+   "where_ja": "森八本店（大手町）、甘納豆かわむら（にし茶屋街）",
+   "where_en": "Morihachi main shop (Ote-machi), Kawamura (Nishi Chaya)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80016564",
+    "https://discoverjapan-web.com/article/22759"
+   ]
+  },
+  {
+   "id": "shoyu",
+   "name_ja": "大野の醤油と糀",
+   "name_en": "Ono soy sauce and koji",
+   "what_ja": "金沢港の近くの大野は江戸時代からの醤油の町で、糀を使った料理や甘酒を出す店があります。",
+   "what_en": "Ono near Kanazawa Port has brewed soy sauce since the Edo period; shops serve koji-based dishes and amazake.",
+   "order_ja": "小瓶の醤油、糀の定食",
+   "order_en": "Small bottles of soy sauce; a koji set meal",
+   "where_ja": "大野のヤマト醤油味噌（糀パーク）、直江屋源兵衛",
+   "where_en": "Yamato Soy & Miso (Koji Park), Naoeya Genbei in Ono",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80016590",
+    "https://rurubu.jp/andmore/spot/80016398"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "morihachi",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "森八 本店",
+   "name_en": "Morihachi main shop",
+   "why_ja": "1625年創業、加賀藩の御用菓子司。2階に菓子木型を展示する金沢菓子木型美術館があります。",
+   "why_en": "Founded 1625 as confectioner to the Kaga domain; the upstairs museum displays wooden sweet moulds.",
+   "order_ja": "長生殿",
+   "order_en": "Chouseiden",
+   "station_ja": "金沢市大手町（近江町市場から徒歩圏）",
+   "station_en": "Ote-machi, walkable from Omicho Market",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80016564",
+    "https://co-trip.jp/article/95893/"
+   ]
+  },
+  {
+   "id": "kawamura",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "甘納豆かわむら",
+   "name_en": "Amanatto Kawamura",
+   "why_ja": "全国に知られる甘納豆の店で、店はにし茶屋街の1軒だけです。",
+   "why_en": "A nationally known amanatto maker with just one shop, in Nishi Chaya.",
+   "order_ja": "季節限定の甘納豆",
+   "order_en": "Seasonal amanatto",
+   "station_ja": "にし茶屋街（バス「広小路」から徒歩約3分）",
+   "station_en": "Nishi Chaya (3 min from the 'Hirokoji' bus stop)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://tabelog.com/ishikawa/A1701/A170101/17000514/dtlrvwlst/",
+    "https://hoshinoresorts.com/jp/guide/area/chubu/ishikawa/kanazawa/katamachi-nishichaya/"
+   ]
+  },
+  {
+   "id": "akadama",
+   "type": "shop",
+   "cat": "izakaya",
+   "name_ja": "赤玉 本店",
+   "name_en": "Akadama main shop",
+   "why_ja": "1927年創業で、金沢おでんの発祥の店とされます。創業以来の昆布だし。冬はかに面が出ることがあります。",
+   "why_en": "Founded 1927 and described as the birthplace of Kanazawa oden, still using its original kombu broth; kani-men sometimes in winter.",
+   "order_ja": "おでん（車麩・バイ貝）、冬はかに面",
+   "order_en": "Oden (kuruma-fu, whelk); kani-men in winter",
+   "station_ja": "香林坊・片町の近く",
+   "station_en": "Near Korinbo and Katamachi",
+   "checked": "2026-12-30",
+   "src": [
+    "https://hoshinoresorts.com/jp/guide/area/chubu/ishikawa/kanazawa/kanazawaoden/",
+    "https://co-trip.jp/article/112002/"
+   ]
+  },
+  {
+   "id": "yamato",
+   "type": "shop",
+   "cat": "market",
+   "name_ja": "ヤマト醤油味噌（糀パーク）",
+   "name_en": "Yamato Soy & Miso (Koji Park)",
+   "why_ja": "大野の醤油・味噌の蔵で、糀の料理と蔵の見学ができます。",
+   "why_en": "An Ono soy and miso brewery offering koji meals and brewery visits.",
+   "order_ja": "糀の食事、醤油・味噌",
+   "order_en": "Koji meals; soy sauce and miso",
+   "station_ja": "北鉄バス「大野港」または「大野」から徒歩約3分",
+   "station_en": "3 min from the 'Ono-ko' or 'Ono' Hokutetsu bus stops",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80016590"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "sakura",
+   "months": [
+    4
+   ],
+   "name_ja": "兼六園の桜と無料開園",
+   "name_en": "Kenrokuen cherry blossoms (free entry)",
+   "when_ja": "4月上旬",
+   "when_en": "Early April",
+   "what_ja": "観桜期は兼六園が無料になり、金沢城と兼六園のライトアップがあります。",
+   "what_en": "Kenrokuen is free during the blossom period, with evening illuminations of the castle and garden.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/20001797"
+   ]
+  },
+  {
+   "id": "hyakumangoku",
+   "months": [
+    6
+   ],
+   "name_ja": "金沢百万石まつり",
+   "name_en": "Kanazawa Hyakumangoku Festival",
+   "when_ja": "6月上旬（2026年は6月5〜7日、行列は6日）",
+   "when_en": "Early June (5–7 June in 2026, parade on the 6th)",
+   "what_ja": "前田利家の金沢城入城を再現する百万石行列が、金沢駅から金沢城公園へ進みます。",
+   "what_en": "The Hyakumangoku parade re-enacts Maeda Toshiie's entry into Kanazawa Castle, from the station to Kanazawa Castle Park.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/20002259",
+    "https://kumanichi.com/articles/1999659"
+   ]
+  },
+  {
+   "id": "yukitsuri",
+   "months": [
+    11
+   ],
+   "name_ja": "兼六園の雪吊りと秋のライトアップ",
+   "name_en": "Kenrokuen snow ropes and autumn illumination",
+   "when_ja": "11月（ライトアップは土日中心、18:00〜21:00、無料）",
+   "when_en": "November (illuminations mostly weekends, 18:00–21:00, free)",
+   "what_ja": "松に雪吊りが張られ、紅葉とともに夜に照らされます。",
+   "what_en": "Ropes are rigged over the pines and lit up at night with the autumn colours.",
+   "src": [
+    "https://kaibutsu-blog.com/?p=3721",
+    "https://tabi-mag.jp/kenrokuen-lightupwin/"
+   ]
+  },
+  {
+   "id": "winter",
+   "months": [
+    2
+   ],
+   "name_ja": "金沢城・兼六園 冬のライトアップ",
+   "name_en": "Winter illumination at the castle and Kenrokuen",
+   "when_ja": "2月の土曜（2026年）",
+   "when_en": "Saturdays in February (2026)",
+   "what_ja": "雪吊りの兼六園を夜に無料で開放します。",
+   "what_en": "The snow-roped garden opens free in the evening.",
+   "src": [
+    "https://tabi-mag.jp/kenrokuen-lightupwin/",
+    "https://rurubu.jp/andmore/spot/20006079"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "shirakawago",
+   "text_ja": "白川郷への高速バスは予約制・モバイル乗車票の便があり、帰りも満席になります。往復とも先に予約します。",
+   "text_en": "Highway buses to Shirakawa-go may require reservations or mobile tickets, and return runs sell out — book both ways.",
+   "src": [
+    "https://www.bushikaku.net/bus/1646428/"
+   ]
+  },
+  {
+   "id": "monday",
+   "text_ja": "鈴木大拙館は月曜休み、12月29日〜1月3日も休み。",
+   "text_en": "The D.T. Suzuki Museum closes on Mondays and from 29 December to 3 January.",
+   "src": [
+    "https://www.museum.or.jp/museum/17080"
+   ]
+  },
+  {
+   "id": "chaya-night",
+   "text_ja": "ひがし・主計町の夜の茶屋は、ほとんどが紹介のあるお客だけです。中を見るなら昼に公開している茶屋の建物へ。",
+   "text_en": "Evening teahouses in the Higashi and Kazuemachi districts mostly admit introduced guests only; to see inside, visit the teahouse buildings open by day.",
+   "src": [
+    "https://www.mapple.net/article/43610/"
+   ]
+  },
+  {
+   "id": "kanimen",
+   "text_ja": "かに面は冬だけで数に限りがあり、早い時間に売り切れることがあります。",
+   "text_en": "Kani-men is winter-only and limited at Kanazawa's oden bars, often gone early in the evening.",
+   "src": [
+    "https://co-trip.jp/article/112002/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "兼六園と茶屋街の半日",
+   "title_en": "Kenrokuen and the teahouse districts",
+   "steps": [
+    {
+     "t": "8:00",
+     "x_ja": "近江町市場で海鮮丼の朝食",
+     "x_en": "Seafood-bowl breakfast at Omicho Market"
+    },
+    {
+     "t": "9:00",
+     "x_ja": "兼六園",
+     "x_en": "Kenrokuen"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "金沢城公園を抜けて森八本店",
+     "x_en": "Through Kanazawa Castle Park to Morihachi"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "ひがし茶屋街から浅野川を渡って主計町茶屋街",
+     "x_en": "Higashi Chaya, then across the Asano River to Kazuemachi"
+    }
+   ],
+   "src": [
+    "https://rurubu.jp/andmore/spot/80016564",
+    "https://www.mapple.net/article/43610/"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "金沢の1日（大野の醤油の町まで）",
+   "title_en": "A full day, out to Ono's soy breweries",
+   "steps": [
+    {
+     "t": "8:00",
+     "x_ja": "近江町市場",
+     "x_en": "Omicho Market"
+    },
+    {
+     "t": "9:00",
+     "x_ja": "兼六園と鈴木大拙館（月曜休み）",
+     "x_en": "Kenrokuen and the D.T. Suzuki Museum (closed Mondays)"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "にし茶屋街で甘納豆",
+     "x_en": "Amanatto in Nishi Chaya"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "北鉄バスで大野へ（約25分）、糀の昼食と醤油蔵",
+     "x_en": "Hokutetsu bus to Ono (about 25 min) for koji lunch and the soy breweries"
+    },
+    {
+     "t": "17:30",
+     "x_ja": "片町で金沢おでん",
+     "x_en": "Kanazawa oden in Katamachi"
+    }
+   ],
+   "src": [
+    "https://rurubu.jp/andmore/spot/80016590",
+    "https://www.museum.or.jp/museum/17080"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "金沢の夜",
+   "title_en": "Kanazawa evening",
+   "steps": [
+    {
+     "t": "17:00",
+     "x_ja": "主計町茶屋街の川沿いを夕方に",
+     "x_en": "Kazuemachi riverside at dusk"
+    },
+    {
+     "t": "18:00",
+     "x_ja": "（11月の土日・2月の土曜）兼六園のライトアップ（無料）",
+     "x_en": "(Nov weekends, Feb Saturdays) Kenrokuen illumination (free)"
+    },
+    {
+     "t": "19:00",
+     "x_ja": "香林坊・片町で金沢おでん、冬はかに面",
+     "x_en": "Oden in Korinbo or Katamachi — kani-men in winter"
+    }
+   ],
+   "src": [
+    "https://kaibutsu-blog.com/?p=3721",
+    "https://co-trip.jp/article/112002/"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-asano",
+   "name_ja": "浅野川と主計町",
+   "name_en": "Asano River and Kazuemachi",
+   "text_ja": "川面に茶屋の灯りが映る景色。",
+   "text_en": "Teahouse lights reflected in the river.",
+   "best_ja": "日没後",
+   "best_en": "After sunset",
+   "src": [
+    "https://www.mapple.net/article/43610/"
+   ]
+  },
+  {
+   "id": "v-kenroku",
+   "name_ja": "兼六園の雪吊り",
+   "name_en": "Kenrokuen yukitsuri",
+   "text_ja": "松に放射状に張られた縄。ライトアップの夜も。",
+   "text_en": "Ropes fanned over the pines; also lit at night.",
+   "best_ja": "11月〜2月",
+   "best_en": "November to February",
+   "src": [
+    "https://hoshinoresorts.com/jp/guide/area/chubu/ishikawa/kanazawa/kenrokuen/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-morihachi",
+   "text_ja": "森八本店で長生殿を買い、2階の菓子木型美術館を見る。",
+   "text_en": "Buy Chouseiden at Morihachi and see the mould museum upstairs.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80016564"
+   ]
+  },
+  {
+   "id": "mh-kazue",
+   "text_ja": "ひがし茶屋街から橋を渡って「主計町」茶屋街へ（人が少ない）。",
+   "text_en": "Cross from Higashi Chaya to quieter Kazuemachi.",
+   "src": [
+    "https://www.mapple.net/article/43610/"
+   ]
+  },
+  {
+   "id": "mh-kawamura",
+   "text_ja": "にし茶屋街の「甘納豆かわむら」（唯一の店）。",
+   "text_en": "Kawamura's only amanatto shop in Nishi Chaya.",
+   "src": [
+    "https://tabelog.com/ishikawa/A1701/A170101/17000514/dtlrvwlst/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-bus",
+   "text_ja": "金沢は電車が中心部を通らず、バス中心です。主計町・にし茶屋街・大野へはバスを使います。",
+   "text_en": "Trains don't run through central Kanazawa; it's a bus city — use buses for Kazuemachi, Nishi Chaya and Ono.",
+   "src": [
+    "https://www.mapple.net/article/43610/",
+    "https://rurubu.jp/andmore/spot/80016590"
+   ]
+  },
+  {
+   "id": "acc-daisetz",
+   "text_ja": "鈴木大拙館には駐車場がありません。",
+   "text_en": "The D.T. Suzuki Museum has no parking.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/13654/"
+   ]
+  }
+ ]
+}

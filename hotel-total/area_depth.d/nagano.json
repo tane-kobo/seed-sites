@@ -1,0 +1,687 @@
+{
+ "town_ja": [
+  "長野は善光寺の門前町から開けた長野県の県庁所在地。",
+  "駅から善光寺へはバスで約15分の「善光寺大門」。長野電鉄で小布施・湯田中、バスで戸隠と松代へ出ます。",
+  "食は門前の信州そば、おやき、八幡屋礒五郎の七味。夜は権堂の飲み屋街。"
+ ],
+ "town_en": [
+  "Nagano, the prefectural capital, grew from Zenko-ji's temple town.",
+  "From the station, a bus takes about 15 min to Zenkoji-Daimon by the temple. The Nagaden railway runs to Obuse and Yudanaka; buses go to Togakushi and Matsushiro.",
+  "Eat Shinshu soba by the temple, oyaki dumplings and Yawataya Isogoro's shichimi; drink in the Gondo bar district."
+ ],
+ "sight_notes": {
+  "zenkoji": {
+   "tip_ja": "長野駅からバスで約15分「善光寺大門」、徒歩約5分。内陣券でお戒壇巡りと史料館。",
+   "tip_en": "Bus from Nagano Station to Zenkoji-Daimon (about 15 min), then 5 min on foot; the inner-sanctuary ticket covers the kaidan passage and the archive.",
+   "miss_ja": "2026年4月に料金改定。内陣800円、山門・経蔵も回るならセット券1,500円が600円お得。",
+   "miss_en": "Prices rose in April 2026: inner sanctuary ¥800, or ¥1,500 for the set including gate and sutra hall (saves ¥600).",
+   "src": [
+    "https://www.zenkoji.jp/2026/03/30/23736/",
+    "https://tabi-shiori-map.com/spots/zenkoji-temple/",
+    "https://kyuseishu.net/zenkoji-visit-kaidan-guide/"
+   ]
+  },
+  "omotesando": {
+   "tip_ja": "大門町に八幡屋礒五郎（9:00〜18:30）、藤木庵、仁王門と山門の間の仲見世にいろは堂のおやき。",
+   "tip_en": "In Daimon-cho: Yawataya Isogoro (9:00–18:30) and Fujikian; between the Niomon and the main gate, Iroha-do's oyaki on Nakamise.",
+   "miss_ja": "そば屋は昼だけの店が多く、15時で閉まります。",
+   "miss_en": "Most soba shops are lunch-only and close at 15:00.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80018534",
+    "https://rurubu.jp/andmore/spot/80018568",
+    "https://www.jalan.net/news/article/733700/"
+   ]
+  },
+  "otsuji": {
+   "tip_ja": "本堂の内陣はお朝事の1時間前に開きます。始まる時刻は日の出に合わせて5:30〜7:00の間で変わり、約1時間。",
+   "tip_en": "The inner sanctuary opens an hour before the service, which starts between 5:30 and 7:00 with the sunrise and lasts about an hour.",
+   "miss_ja": "冬の早朝は冷え込みが厳しく、防寒具が必要です。",
+   "miss_en": "Winter dawns are bitterly cold; warm clothing is needed.",
+   "src": [
+    "https://tabi-shiori-map.com/spots/zenkoji-temple/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "yawataya",
+   "band": "walk",
+   "name_ja": "八幡屋礒五郎 本店",
+   "name_en": "Yawataya Isogoro main shop",
+   "kind_label_ja": "七味唐辛子の老舗",
+   "kind_label_en": "Shichimi spice house",
+   "lat": 36.659,
+   "lon": 138.1879,
+   "min": 25,
+   "what_ja": "善光寺門前の七味唐辛子の専門店。缶入りの七味が土産の定番。",
+   "what_en": "The shichimi spice specialist by Zenko-ji: its tins of seven-spice are the classic gift.",
+   "do_ja": [
+    "七味の缶"
+   ],
+   "do_en": [
+    "Shichimi tins"
+   ],
+   "route_ja": "長野駅からバスで「善光寺大門」、すぐ（大門町83）",
+   "route_en": "Bus to Zenkoji-Daimon, right there (Daimon-cho 83)",
+   "freq_ja": "バスは頻繁",
+   "freq_en": "Frequent buses",
+   "last_ja": "9:00〜18:30、無休",
+   "last_en": "9:00–18:30; open daily",
+   "cost_ja": "七味の缶 数百円から",
+   "cost_en": "Tins from a few hundred yen",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80018534"
+   ]
+  },
+  {
+   "id": "togakushi",
+   "band": "90",
+   "name_ja": "戸隠神社と戸隠そば",
+   "name_en": "Togakushi Shrine & soba",
+   "kind_label_ja": "杉並木の奥社と高原のそば",
+   "kind_label_en": "Cedar-lined shrine & highland soba",
+   "lat": 36.743,
+   "lon": 138.087,
+   "min": 60,
+   "what_ja": "奥社・中社などの神社。奥社の参道は杉並木で、門前は戸隠そばの店が並びます。",
+   "what_en": "Shrines including the Okusha, approached along a cedar avenue, with soba shops by the gates.",
+   "do_ja": [
+    "奥社参道の杉並木",
+    "戸隠そば"
+   ],
+   "do_en": [
+    "The cedar avenue to the Okusha",
+    "Togakushi soba"
+   ],
+   "route_ja": "長野駅善光寺口7番乗り場からループ橋経由戸隠高原行き（70系統）で約1時間「戸隠奥社入口」、奥社まで徒歩約40分",
+   "route_en": "Bus 70 (via the loop bridge, for Togakushi Kogen) from stop 7 at the Zenkoji exit, about an hour to Togakushi Okusha-iriguchi, then about 40 min on foot",
+   "freq_ja": "1時間に1本ほど（時刻表で確かめます）",
+   "freq_en": "About hourly (check the timetable)",
+   "last_ja": "冬（12月上旬〜3月）はバスが奥社入口へ行かず、奥社は冬季閉殿",
+   "last_en": "In winter (early Dec–March) buses skip the Okusha stop and the Okusha closes",
+   "cost_ja": "バス運賃は時刻表で確認",
+   "cost_en": "Check the bus fare",
+   "season_ja": "5〜11月",
+   "season_en": "May–November",
+   "src": [
+    "https://togakushi.org/access/route_bus/",
+    "https://togakushi-21.jp/news/54322/",
+    "https://togakushi.org/jinjya/winter_season/"
+   ]
+  },
+  {
+   "id": "matsushiro",
+   "band": "30",
+   "name_ja": "松代（真田の城下町）",
+   "name_en": "Matsushiro (Sanada castle town)",
+   "kind_label_ja": "真田家の城下町",
+   "kind_label_en": "Sanada clan castle town",
+   "lat": 36.565,
+   "lon": 138.197,
+   "min": 30,
+   "what_ja": "真田家の城下町。真田宝物館・真田邸・松代藩文武学校と、無料の松代城跡。",
+   "what_en": "The Sanada clan's castle town: the Sanada Treasure Museum, Sanada residence, the domain school, and the free castle ruins.",
+   "do_ja": [
+    "真田宝物館",
+    "松代城跡（無料）"
+   ],
+   "do_en": [
+    "Sanada Treasure Museum",
+    "Castle ruins (free)"
+   ],
+   "route_ja": "長野駅からバスの松代行きで約30分",
+   "route_en": "Bus for Matsushiro from Nagano Station, about 30 min",
+   "freq_ja": "1時間に数本",
+   "freq_en": "Several an hour",
+   "last_ja": "真田宝物館は火曜休み（祝日は開館）",
+   "last_en": "Treasure Museum closed Tuesdays (open on holidays)",
+   "cost_ja": "真田宝物館 一般600円、3館共通券あり",
+   "cost_en": "Treasure Museum ¥600; three-site joint ticket available",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 600,
+   "src": [
+    "https://www.nagano-museum.com/info/detail.php?fno=41",
+    "https://www.museum.or.jp/museum/3810",
+    "https://www.jalan.net/kankou/spt_20201cc3290158951/"
+   ]
+  },
+  {
+   "id": "obuse",
+   "band": "30",
+   "area": "obuse",
+   "name_ja": "小布施",
+   "name_en": "Obuse",
+   "kind_label_ja": "栗と北斎の町",
+   "kind_label_en": "Chestnuts & Hokusai",
+   "lat": 36.697,
+   "lon": 138.317,
+   "min": 25,
+   "what_ja": "栗菓子と北斎館の町。",
+   "what_en": "Chestnut sweets and the Hokusai Museum.",
+   "do_ja": [
+    "北斎館",
+    "栗おこわ"
+   ],
+   "do_en": [
+    "Hokusai Museum",
+    "Chestnut rice"
+   ],
+   "route_ja": "長野電鉄の特急で長野駅から小布施駅（特急料金100円）",
+   "route_en": "Nagaden limited express from Nagano to Obuse (express fee ¥100)",
+   "freq_ja": "特急と普通で1時間に1〜2本",
+   "freq_en": "1–2 trains an hour",
+   "last_ja": "帰りの電車の時刻は要確認",
+   "last_en": "Check the train back",
+   "cost_ja": "運賃680円前後＋特急料金100円",
+   "cost_en": "About ¥680 + ¥100 express fee",
+   "season_ja": "9〜10月の新栗",
+   "season_en": "New chestnuts Sept–Oct",
+   "src": [
+    "https://4travel.jp/dm_shisetsu/11346458",
+    "https://ameblo.jp/puumad/entry-12972520145.html"
+   ]
+  },
+  {
+   "id": "yudanaka",
+   "band": "90",
+   "area": "yudanaka",
+   "name_ja": "湯田中・地獄谷のスノーモンキー",
+   "name_en": "Yudanaka & the snow monkeys",
+   "kind_label_ja": "温泉と猿",
+   "kind_label_en": "Onsen & monkeys",
+   "lat": 36.744,
+   "lon": 138.413,
+   "min": 45,
+   "what_ja": "温泉に入る野生の猿の地獄谷野猿公苑と、湯田中・渋の温泉街。",
+   "what_en": "Wild monkeys bathing at Jigokudani and the Yudanaka–Shibu spa towns.",
+   "do_ja": [
+    "地獄谷野猿公苑"
+   ],
+   "do_en": [
+    "Jigokudani Monkey Park"
+   ],
+   "route_ja": "長野電鉄の特急「ゆけむり」「スノーモンキー」で湯田中駅（約40〜50分）",
+   "route_en": "Nagaden 'Yukemuri' or 'Snow Monkey' limited express to Yudanaka (about 40–50 min)",
+   "freq_ja": "特急は1時間に1本ほど",
+   "freq_en": "About one express an hour",
+   "last_ja": "帰りの特急の時刻は要確認",
+   "last_en": "Check the express back",
+   "cost_ja": "SNOW MONKEY PASS 大人4,800円（電車1日・バス往復・入苑）",
+   "cost_en": "SNOW MONKEY PASS ¥4,800 (train day pass, bus return, park entry)",
+   "season_ja": "12〜3月の雪の時期",
+   "season_en": "Snow season Dec–March",
+   "yen": 4800,
+   "src": [
+    "https://ameblo.jp/puumad/entry-12972520145.html",
+    "https://ameblo.jp/italianpasta/entry-12974412976.html"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "soba",
+   "name_ja": "信州そば",
+   "name_en": "Shinshu soba",
+   "what_ja": "善光寺門前のそば。藤木庵は文政10年創業で十割そば。",
+   "what_en": "Soba by Zenko-ji; Fujikian, founded in 1827, serves 100% buckwheat noodles.",
+   "order_ja": "ざるそば",
+   "order_en": "Zaru soba",
+   "where_ja": "門前そば藤木庵（大門町）、小菅亭（東之門町）",
+   "where_en": "Fujikian (Daimon-cho); Kosugetei (Higashinomon-cho)",
+   "season_ja": "通年（新そばは秋）",
+   "season_en": "Year-round (new soba in autumn)",
+   "src": [
+    "https://fujikian.co.jp/shopinfo/",
+    "https://rurubu.jp/andmore/spot/80018568",
+    "https://rurubu.jp/andmore/spot/80018604"
+   ]
+  },
+  {
+   "id": "oyaki",
+   "name_ja": "おやき",
+   "name_en": "Oyaki",
+   "what_ja": "小麦の皮で野沢菜やあんを包んで焼く信州の郷土の粉もの。いろは堂（1925年創業、鬼無里本店）は揚げ焼き、小川の庄は囲炉裏焼き。",
+   "what_en": "Wheat dumplings filled with nozawana greens or bean paste; Iroha-do (since 1925) fries and bakes them, Ogawa-no-sho grills them over a hearth.",
+   "order_ja": "野沢菜のおやき（いろは堂240円）",
+   "order_en": "Nozawana oyaki (¥240 at Iroha-do)",
+   "where_ja": "いろは堂 善光寺仲見世店、小川の庄 大門店",
+   "where_en": "Iroha-do Nakamise; Ogawa-no-sho Daimon",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.tabicocolo.com/article/1904-irohado.html",
+    "https://www.jalan.net/news/article/733700/",
+    "https://fukufuku-place.com/%E3%80%90%E5%96%84%E5%85%89%E5%AF%BA%E3%81%8A%E3%82%84%E3%81%8D%E3%83%A9%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0%E3%80%91%E5%9C%B0%E5%85%83%E6%B0%91%E3%81%8C%E6%95%99%E3%81%88%E3%82%8B%E9%A3%9F%E3%81%B9/"
+   ]
+  },
+  {
+   "id": "shichimi",
+   "name_ja": "八幡屋礒五郎の七味",
+   "name_en": "Yawataya Isogoro shichimi",
+   "what_ja": "善光寺門前の七味唐辛子。缶入りが土産の定番。",
+   "what_en": "Zenko-ji's seven-spice blend; the tins are the classic gift.",
+   "order_ja": "七味唐からし（缶）",
+   "order_en": "Shichimi in a tin",
+   "where_ja": "八幡屋礒五郎 本店（大門町）",
+   "where_en": "Yawataya Isogoro main shop",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80018534"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "fujikian",
+   "cat": "food",
+   "name_ja": "門前そば 藤木庵",
+   "name_en": "Monzen Soba Fujikian",
+   "why_ja": "文政10年創業、善光寺門前の十割そば。",
+   "why_en": "Founded 1827 — 100% buckwheat soba by the temple.",
+   "order_ja": "十割そば",
+   "order_en": "100% buckwheat soba",
+   "hours_ja": "11:00〜15:00（L.O.14:30）",
+   "hours_en": "11:00–15:00 (last order 14:30)",
+   "closed_ja": "火曜・木曜・不定休（祝日・繁忙期は営業）",
+   "station_ja": "バス「善光寺大門」から徒歩約1分（大門町67）",
+   "station_en": "1 min from the Zenkoji-Daimon bus stop",
+   "src": [
+    "https://fujikian.co.jp/shopinfo/",
+    "https://rurubu.jp/andmore/spot/80018568"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "kosugetei",
+   "cat": "food",
+   "name_ja": "そば処 小菅亭",
+   "name_en": "Kosugetei",
+   "why_ja": "善光寺の東之門町のそば処。",
+   "why_en": "A soba house in Higashinomon-cho by the temple.",
+   "order_ja": "ざるそば",
+   "order_en": "Zaru soba",
+   "hours_ja": "11:00〜15:00（L.O.14:30）",
+   "hours_en": "11:00–15:00 (last order 14:30)",
+   "closed_ja": "不定休",
+   "station_ja": "善光寺本堂から徒歩約3分（東之門町367）",
+   "station_en": "About 3 min from the main hall",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80018604"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "kandata",
+   "cat": "food",
+   "name_ja": "手打ちそば かんだた",
+   "name_en": "Teuchi Soba Kandata",
+   "why_ja": "権堂の手打ちそばの店。",
+   "why_en": "Handmade soba in the Gondo district.",
+   "order_ja": "手打ちそば",
+   "order_en": "Handmade soba",
+   "hours_ja": "11:30〜14:30",
+   "hours_en": "11:30–14:30",
+   "closed_ja": "水曜、第1・3火曜",
+   "station_ja": "権堂町（長野電鉄 権堂駅から徒歩数分）",
+   "station_en": "Gondo-cho, a few minutes from Nagaden Gondo Station",
+   "src": [
+    "https://www.nta.co.jp/media/tripa/articles/UPXiZ"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "yawataya-shop",
+   "cat": "souvenir",
+   "name_ja": "八幡屋礒五郎 本店",
+   "name_en": "Yawataya Isogoro",
+   "why_ja": "善光寺門前の七味唐辛子の専門店。",
+   "why_en": "Shichimi specialist by Zenko-ji.",
+   "order_ja": "七味唐からしの缶",
+   "order_en": "Shichimi tin",
+   "hours_ja": "9:00〜18:30",
+   "hours_en": "9:00–18:30",
+   "closed_ja": "無休",
+   "station_ja": "バス「善光寺大門」すぐ（大門町83）",
+   "station_en": "By the Zenkoji-Daimon bus stop",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80018534"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "irohado",
+   "cat": "sweets",
+   "name_ja": "いろは堂 善光寺仲見世店",
+   "name_en": "Iroha-do (Zenko-ji Nakamise)",
+   "why_ja": "1925年に鬼無里で創業したおやきの名店。",
+   "why_en": "The oyaki house founded in Kinasa in 1925.",
+   "order_ja": "野沢菜おやき（240円）",
+   "order_en": "Nozawana oyaki (¥240)",
+   "hours_ja": "店で確認",
+   "hours_en": "Check hours",
+   "station_ja": "仲見世通り（元善町486、仁王門と山門の間）",
+   "station_en": "On Nakamise, between the Niomon and the main gate",
+   "src": [
+    "https://www.tabicocolo.com/article/1904-irohado.html",
+    "https://www.jalan.net/news/article/733700/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  }
+ ],
+ "calendar": [
+  {
+   "id": "gokaicho",
+   "months": [
+    4,
+    5,
+    6
+   ],
+   "name_ja": "善光寺前立本尊御開帳",
+   "name_en": "Zenko-ji Gokaicho",
+   "when_ja": "2027年4月4日〜6月19日（77日間、数えで7年に一度）",
+   "when_en": "4 April–19 June 2027 (77 days; every seven years by traditional count)",
+   "what_ja": "前立本尊を公開。4月2日に本堂前に回向柱が建ちます。",
+   "what_en": "The stand-in image is shown; the ekobashira pillar goes up before the hall on 2 April.",
+   "src": [
+    "https://www.nbs-tv.co.jp/news/articles/?cid=21116",
+    "https://www.arukikata.co.jp/webmagazine/402795/"
+   ]
+  },
+  {
+   "id": "togakushi-koyo",
+   "months": [
+    10
+   ],
+   "name_ja": "戸隠の紅葉",
+   "name_en": "Togakushi autumn colour",
+   "when_ja": "10月",
+   "when_en": "October",
+   "what_ja": "奥社参道と高原の紅葉。",
+   "what_en": "Autumn colour on the Okusha approach and the plateau.",
+   "src": [
+    "https://togakushi.org/access/route_bus/"
+   ]
+  },
+  {
+   "id": "snowmonkey",
+   "months": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "name_ja": "地獄谷の雪の猿",
+   "name_en": "Snow monkeys at Jigokudani",
+   "when_ja": "12〜3月",
+   "when_en": "December–March",
+   "what_ja": "雪の中で温泉に入る猿。長野電鉄の特急で湯田中へ。",
+   "what_en": "Monkeys bathing in the snow; take the Nagaden express to Yudanaka.",
+   "src": [
+    "https://ameblo.jp/italianpasta/entry-12974412976.html"
+   ]
+  },
+  {
+   "id": "togakushi-winter",
+   "months": [
+    1,
+    2,
+    3
+   ],
+   "name_ja": "戸隠奥社の冬季閉殿",
+   "name_en": "Togakushi Okusha winter closure",
+   "when_ja": "1月上旬〜4月中旬",
+   "when_en": "Early January to mid-April",
+   "what_ja": "奥社は閉殿し、参道入口の遥拝所から参拝します。",
+   "what_en": "The Okusha is closed; pray from the worship point at the start of the approach.",
+   "src": [
+    "https://togakushi-21.jp/news/54322/",
+    "https://togakushi.org/jinjya/winter_season/"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "fee",
+   "text_ja": "善光寺の内陣券は2026年4月から一般800円（以前は600円）。山門と経蔵も回るならセット券1,500円。",
+   "text_en": "Zenko-ji's inner-sanctuary ticket has been ¥800 since April 2026 (was ¥600); the ¥1,500 set adds the gate and sutra hall.",
+   "src": [
+    "https://www.zenkoji.jp/2026/03/30/23736/"
+   ]
+  },
+  {
+   "id": "togakushi-winter",
+   "text_ja": "冬（例年12月上旬〜3月末）は戸隠行きバスが奥社入口へ行かず、中社から約2km歩くことになります。奥社は1月上旬から冬季閉殿。",
+   "text_en": "In winter (early December to end of March) Togakushi buses skip the Okusha stop, leaving a 2 km walk from Chusha; the Okusha itself closes from early January.",
+   "src": [
+    "https://togakushi-21.jp/news/54322/",
+    "https://togakushi.org/jinjya/winter_season/"
+   ]
+  },
+  {
+   "id": "soba-lunch",
+   "text_ja": "門前のそば屋は多くが15時まで。藤木庵は火・木曜休み。",
+   "text_en": "Most soba shops by the temple close at 15:00; Fujikian closes Tuesdays and Thursdays.",
+   "src": [
+    "https://fujikian.co.jp/shopinfo/",
+    "https://rurubu.jp/andmore/spot/80018604"
+   ]
+  },
+  {
+   "id": "gokaicho-crowd",
+   "text_ja": "2027年4月4日〜6月19日の御開帳の期間は、参道と本堂が大混雑。宿も早く埋まります。",
+   "text_en": "During the Gokaicho (4 April–19 June 2027) the approach and hall are packed and rooms sell out early.",
+   "src": [
+    "https://www.nbs-tv.co.jp/news/articles/?cid=21116"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "善光寺と門前の1日",
+   "title_en": "Zenko-ji and the temple town",
+   "steps": [
+    {
+     "t": "6:00",
+     "x_ja": "お朝事（日の出に合わせて5:30〜7:00開始）",
+     "x_en": "Dawn service (starts 5:30–7:00 with the sunrise)"
+    },
+    {
+     "t": "8:00",
+     "x_ja": "内陣券（800円）でお戒壇巡りと史料館",
+     "x_en": "Kaidan passage and archive with the ¥800 ticket"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "仲見世でいろは堂のおやき、八幡屋礒五郎で七味",
+     "x_en": "Oyaki at Iroha-do and shichimi at Yawataya Isogoro"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "藤木庵で十割そば（火・木曜休み）",
+     "x_en": "100% buckwheat soba at Fujikian (closed Tue and Thu)"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "長野電鉄の特急で小布施へ",
+     "x_en": "Nagaden express to Obuse"
+    }
+   ],
+   "src": [
+    "https://tabi-shiori-map.com/spots/zenkoji-temple/",
+    "https://www.zenkoji.jp/2026/03/30/23736/",
+    "https://www.jalan.net/news/article/733700/",
+    "https://rurubu.jp/andmore/spot/80018534",
+    "https://fujikian.co.jp/shopinfo/",
+    "https://ameblo.jp/puumad/entry-12972520145.html"
+   ]
+  },
+  {
+   "id": "togakushi",
+   "kind": "half",
+   "title_ja": "戸隠の半日（5〜11月）",
+   "title_en": "Togakushi half day (May–November)",
+   "steps": [
+    {
+     "t": "8:00",
+     "x_ja": "長野駅善光寺口7番乗り場から70系統で戸隠奥社入口（約1時間）",
+     "x_en": "Bus 70 from stop 7 to Togakushi Okusha-iriguchi (about 1 hour)"
+    },
+    {
+     "t": "9:00",
+     "x_ja": "杉並木の参道を奥社まで約40分",
+     "x_en": "About 40 min up the cedar avenue to the Okusha"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "奥社入口か中社で戸隠そば",
+     "x_en": "Togakushi soba at the Okusha entrance or Chusha"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "バスで長野駅へ",
+     "x_en": "Bus back to Nagano"
+    }
+   ],
+   "src": [
+    "https://togakushi.org/access/route_bus/",
+    "https://togakushi.org/jinjya/winter_season/"
+   ]
+  },
+  {
+   "id": "winter",
+   "kind": "kids",
+   "title_ja": "冬のスノーモンキー（子ども連れ）",
+   "title_en": "Snow monkeys in winter (with kids)",
+   "steps": [
+    {
+     "t": "8:30",
+     "x_ja": "長野駅から長野電鉄の特急で湯田中（約40〜50分）",
+     "x_en": "Nagaden express from Nagano to Yudanaka (about 40–50 min)"
+    },
+    {
+     "t": "9:30",
+     "x_ja": "バスで地獄谷の入口へ、雪道を歩いて野猿公苑",
+     "x_en": "Bus to the Jigokudani trailhead and walk in the snow to the monkey park"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "長野に戻って善光寺",
+     "x_en": "Back to Nagano for Zenko-ji"
+    }
+   ],
+   "src": [
+    "https://ameblo.jp/puumad/entry-12972520145.html",
+    "https://ameblo.jp/italianpasta/entry-12974412976.html",
+    "https://tabi-shiori-map.com/spots/zenkoji-temple/"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-sanmon",
+   "name_ja": "善光寺の山門",
+   "name_en": "Zenko-ji's main gate",
+   "text_ja": "山門（拝観はセット券に含む）から参道。",
+   "text_en": "The approach from the gate (included in the set ticket).",
+   "best_ja": "晴れた日の昼",
+   "best_en": "Clear middays",
+   "src": [
+    "https://www.zenkoji.jp/2026/03/30/23736/"
+   ]
+  },
+  {
+   "id": "v-togakushi",
+   "name_ja": "戸隠奥社の杉並木",
+   "name_en": "Togakushi cedar avenue",
+   "text_ja": "随神門から続く杉並木。",
+   "text_en": "The cedar avenue beyond the Zuishinmon gate.",
+   "best_ja": "10月の朝",
+   "best_en": "October mornings",
+   "src": [
+    "https://togakushi.org/access/route_bus/"
+   ]
+  },
+  {
+   "id": "v-hondo",
+   "name_ja": "善光寺本堂",
+   "name_en": "Zenko-ji main hall",
+   "text_ja": "国宝の本堂の大屋根。",
+   "text_en": "The vast roof of the National Treasure hall.",
+   "best_ja": "お朝事の早朝",
+   "best_en": "Early at the dawn service",
+   "src": [
+    "https://tabi-shiori-map.com/spots/zenkoji-temple/"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "st-daimon",
+   "name_ja": "大門町と仲見世通り",
+   "name_en": "Daimon-cho and Nakamise",
+   "text_ja": "七味・そば・おやきの老舗が並ぶ善光寺の参道。",
+   "text_en": "The temple approach with old spice, soba and oyaki shops.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80018534",
+    "https://www.jalan.net/news/article/733700/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-kaidan",
+   "text_ja": "列車の前にお戒壇巡りだけ（内陣券800円）。",
+   "text_en": "The kaidan passage alone before a train (¥800).",
+   "src": [
+    "https://www.zenkoji.jp/2026/03/30/23736/"
+   ]
+  },
+  {
+   "id": "mh-yawata",
+   "text_ja": "八幡屋礒五郎で七味の缶（9:00〜18:30）。",
+   "text_en": "A shichimi tin at Yawataya Isogoro (9:00–18:30).",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80018534"
+   ]
+  },
+  {
+   "id": "mh-oyaki",
+   "text_ja": "仲見世のいろは堂で野沢菜おやき（240円）。",
+   "text_en": "Nozawana oyaki at Iroha-do (¥240).",
+   "src": [
+    "https://www.jalan.net/news/article/733700/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-kaidan",
+   "text_ja": "お戒壇巡りは真っ暗な床下の回廊を手探りで進みます。内陣券（800円）に含まれます。",
+   "text_en": "The kaidan passage is pitch dark, felt along by hand; it's included in the ¥800 ticket.",
+   "src": [
+    "https://kyuseishu.net/zenkoji-visit-kaidan-guide/"
+   ]
+  },
+  {
+   "id": "acc-bus",
+   "text_ja": "長野駅から善光寺大門まではバスで約15分、そこから本堂まで徒歩約5分。",
+   "text_en": "Buses reach Zenkoji-Daimon in about 15 min, then 5 min on foot to the hall.",
+   "src": [
+    "https://tabi-shiori-map.com/spots/zenkoji-temple/"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

@@ -1,0 +1,101 @@
+{
+ "short_ja": "梅雨・あじさい・ラベンダーの始まり",
+ "short_en": "Rainy season, hydrangeas, early lavender",
+ "lead_ja": "6月は本州・四国・九州の梅雨の季節で、九州北部は6月4日ごろ、四国は5日ごろ、中国は6日ごろが平年の梅雨入りです。鎌倉・箱根のあじさい、明治神宮の菖蒲が見頃になり、梅雨のない北海道では富良野のラベンダー畑駅が開きます。6月は国民の祝日のない唯一の月です。",
+ "lead_en": "June is the rainy season on Honshu, Shikoku and Kyushu — the average start is around 4 June in northern Kyushu, 5 June in Shikoku and 6 June in Chugoku. Hydrangeas in Kamakura and Hakone and irises at Meiji Jingu are at their best, while Hokkaido, which has no rainy season, opens the Lavender Farm station at Furano. June is the only month without a public holiday.",
+ "wear_ja": "蒸し暑い日と肌寒い雨の日があり、折りたたみ傘と、濡れても乾きやすい靴を。冷房の効いた電車用に薄手の上着も。",
+ "wear_en": "Muggy days alternate with cool rainy ones — carry a folding umbrella and quick-drying shoes, plus a light layer for air-conditioned trains.",
+ "book_ja": "祝日がなく連休のない月です。北海道は初夏の観光の季節で、YOSAKOIソーラン祭り（2027年は6月9〜13日）の週は札幌の宿が混みます。",
+ "book_en": "No holidays means no long weekends. Hokkaido is in early-summer season; Sapporo hotels fill during the YOSAKOI Soran Festival (9–13 June 2027).",
+ "items": [
+  {
+   "id": "tsuyu",
+   "cat": "caution",
+   "region": "all",
+   "pick": false,
+   "name_ja": "梅雨（本州・四国・九州）",
+   "name_en": "Rainy season (Honshu, Shikoku, Kyushu)",
+   "when_ja": "平年の梅雨入り：九州北部6月4日ごろ、四国6月5日ごろ、中国6月6日ごろ。北海道には梅雨がない",
+   "when_en": "Average start: northern Kyushu ~4 June, Shikoku ~5 June, Chugoku ~6 June. Hokkaido has no rainy season",
+   "kind": "typical",
+   "what_ja": "梅雨入り・明けには5日ほどの移り変わりの期間があり、雨が一日中続く日ばかりではありません。山道・ロープウェイ・リフトは大雨で止まることがあり、梅雨の時期は屋内の名所（博物館・美術館）を予定に組み込みます。",
+   "what_en": "Each region's start and end has a transition of about five days, and not every day is rain all day. Mountain roads, ropeways and lifts can stop in heavy rain, so build indoor sights (museums, galleries) into the plan.",
+   "src": [
+    "https://www.data.jma.go.jp/cpd/baiu/sokuhou_baiu.html",
+    "https://www.data.jma.go.jp/gmd/cpd/baiu/"
+   ]
+  },
+  {
+   "id": "ajisai-kamakura",
+   "cat": "nature",
+   "region": "kanto",
+   "ref": "kamakura/calendar/ajisai",
+   "pick": true
+  },
+  {
+   "id": "ajisai-hakone",
+   "cat": "nature",
+   "region": "kanto",
+   "ref": "hakone/calendar/ajisai",
+   "pick": true
+  },
+  {
+   "id": "shobu",
+   "cat": "nature",
+   "region": "kanto",
+   "ref": "shibuya/calendar/shobu"
+  },
+  {
+   "id": "lavender-st",
+   "cat": "nature",
+   "region": "hokkaido",
+   "ref": "furano/calendar/rinji",
+   "pick": true
+  },
+  {
+   "id": "yosakoi-soran",
+   "cat": "festival",
+   "region": "hokkaido",
+   "ref": "odori/calendar/yosakoi",
+   "kind": "announced",
+   "start": "2027-06-09",
+   "end": "2027-06-13"
+  },
+  {
+   "id": "hyakumangoku",
+   "cat": "festival",
+   "region": "chubu",
+   "ref": "kanazawa/calendar/hyakumangoku",
+   "kind": "rule"
+  },
+  {
+   "id": "chagu",
+   "cat": "festival",
+   "region": "tohoku",
+   "ref": "morioka/calendar/chagu",
+   "kind": "rule"
+  },
+  {
+   "id": "no-holiday",
+   "cat": "tip",
+   "region": "all",
+   "name_ja": "6月は祝日がない",
+   "name_en": "June has no public holidays",
+   "when_ja": "毎年",
+   "when_en": "Every year",
+   "kind": "rule",
+   "what_ja": "国民の祝日のない唯一の月で、3連休がありません。7月の海の日（2027年は7月19日）までは祝日の混雑がありません。",
+   "what_en": "The only month without a national holiday, so there are no long weekends; the next holiday is Marine Day (19 July in 2027).",
+   "src": [
+    "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
+   ]
+  },
+  {
+   "id": "uni",
+   "cat": "food",
+   "region": "hokkaido",
+   "ref": "otaru/calendar/uni"
+  }
+ ],
+ "checked": "2026-12-30"
+}

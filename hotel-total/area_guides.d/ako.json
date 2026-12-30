@@ -1,0 +1,160 @@
+{
+ "tagline_ja": "忠臣蔵の城下町。無料公開の赤穂城跡と国の名勝の庭園、四十七士の大石神社、12月14日の赤穂義士祭、入浜塩田の塩と塩味饅頭、船祭りの港町・坂越",
+ "tagline_en": "The Chushingura castle town: the free-entry Ako Castle ruins and their scenic gardens, Oishi Shrine to the 47 ronin, the Gishi-sai on 14 December, salt from old salt fields and salt-manju, and the harbour village of Sakoshi",
+ "intro_ja": "赤穂は兵庫県の西端、播磨灘に面した城下町で、元禄の赤穂事件（忠臣蔵）の舞台です。JR播州赤穂駅から南へ15〜20分歩くと、城跡公園として無料公開されている赤穂城跡があり、本丸・二之丸の庭園は国の名勝。三の丸には四十七士をまつる大石神社。江戸時代から入浜塩田の塩で知られ、塩味饅頭が銘菓です。東隣の坂越は大避神社と10月の船祭りの港町です。",
+ "intro_en": "Ako, on the Harima Sea at Hyogo's western edge, is the castle town of the Genroku-era Ako incident — the Chushingura story. A 15–20 minute walk south of JR Banshu-Ako station, the castle ruins are a free park, with Honmaru and Ninomaru gardens designated National Places of Scenic Beauty and Oishi Shrine to the 47 ronin in the third bailey. Ako has been known for salt from tidal salt fields since the Edo period, and salt-manju is its classic sweet. Next door, Sakoshi is a harbour village with Osake Shrine and an October boat festival.",
+ "known_for": [
+  "history",
+  "castles",
+  "food",
+  "culture"
+ ],
+ "feel": {
+  "price": 1,
+  "pace": "calm",
+  "night": "quiet",
+  "best_time_ja": "12月14日の赤穂義士祭、10月第2日曜の坂越の船祭り。牡蠣は冬",
+  "best_time_en": "The Gishi-sai on 14 December, the Sakoshi boat festival on the 2nd Sunday of October; oysters in winter"
+ },
+ "stay_if_ja": [
+  "城下町と瀬戸内の港町を落ち着いて回りたい",
+  "姫路や室津と合わせて西播磨をめぐる拠点にしたい"
+ ],
+ "stay_if_en": [
+  "A calm base for the castle town and Seto Inland Sea harbours",
+  "A base for western Harima with Himeji and Murotsu"
+ ],
+ "skip_if_ja": [
+  "夜の繁華街を求める：駅周辺も夜は静かです"
+ ],
+ "skip_if_en": [
+  "You want nightlife — even the station area is quiet at night"
+ ],
+ "highlights": [
+  {
+   "id": "akojo",
+   "name_ja": "赤穂城跡と本丸・二之丸庭園",
+   "name_en": "Ako Castle ruins & gardens",
+   "type": "sight",
+   "desc_ja": "城跡公園として無料公開。本丸庭園と二之丸庭園は「旧赤穂城庭園」として国の名勝。",
+   "desc_en": "A free castle park; the Honmaru and Ninomaru gardens are designated a National Place of Scenic Beauty as the 'former Ako Castle gardens'.",
+   "mins": 60,
+   "cost_ja": "見学自由（無料）",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "本丸・二之丸庭園は9:00〜16:30",
+   "when_en": "Honmaru and Ninomaru gardens 9:00–16:30",
+   "book": "no",
+   "tags": [
+    "stroller_ok"
+   ],
+   "commons_query": "Ako Castle",
+   "wikipedia_en": "Akō Castle",
+   "lat": 34.7446,
+   "lon": 134.3914
+  },
+  {
+   "id": "oishi",
+   "name_ja": "大石神社",
+   "name_en": "Oishi Shrine",
+   "type": "culture",
+   "desc_ja": "大石内蔵助良雄ら四十七士をまつる三の丸の神社。境内に国の史跡の大石邸長屋門。",
+   "desc_en": "The third-bailey shrine to Oishi Kuranosuke and the 47 ronin, with the Oishi residence gate, a National Historic Site, in its grounds.",
+   "mins": 30,
+   "cost_ja": "参拝無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [],
+   "commons_query": "Oishi Shrine Ako",
+   "wikipedia_en": "Ōishi Shrine",
+   "lat": 34.7475,
+   "lon": 134.3905
+  },
+  {
+   "id": "shionokuni",
+   "name_ja": "赤穂市立海洋科学館・塩の国",
+   "name_en": "Ako Marine Science Museum & Shio-no-Kuni",
+   "type": "culture",
+   "desc_ja": "復元した入浜塩田と塩づくり体験（入館料に含む）。毎月第2・第4日曜は大釜で塩を焚く実演。",
+   "desc_en": "Restored tidal salt fields and salt-making (included in entry); large-cauldron boiling demonstrations on the 2nd and 4th Sundays.",
+   "mins": 60,
+   "cost_ja": "大人200円、小中学生100円",
+   "cost_en": "¥200; children ¥100",
+   "fee": 200,
+   "when_ja": "9:00〜16:30（入館16:00まで）、火曜休み（祝日なら翌日）",
+   "when_en": "9:00–16:30 (last entry 16:00); closed Tuesdays (next day after a holiday)",
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "rainy_day"
+   ],
+   "commons_query": "Ako Marine Science Museum",
+   "wikipedia_en": "",
+   "lat": 34.7365,
+   "lon": 134.402
+  },
+  {
+   "id": "sakoshi",
+   "name_ja": "坂越の町並みと大避神社",
+   "name_en": "Sakoshi & Osake Shrine",
+   "type": "culture",
+   "desc_ja": "赤穂の東の港町。大避神社の絵馬堂には1722年の船絵馬など江戸時代以降の絵馬40点以上。10月第2日曜の船祭りは国の重要無形民俗文化財。",
+   "desc_en": "A harbour village east of Ako; Osake Shrine's votive hall holds over 40 tablets from the Edo period on, including a 1722 ship painting. Its boat festival (2nd Sunday of October) is an Important Intangible Folk Cultural Property.",
+   "mins": 60,
+   "cost_ja": "",
+   "cost_en": "",
+   "fee": 0,
+   "book": "no",
+   "tags": [],
+   "commons_query": "Sakoshi Ako",
+   "wikipedia_en": "",
+   "lat": 34.764,
+   "lon": 134.427
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  3
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   2500
+  ],
+  "dinner": [
+   2000,
+   5000
+  ],
+  "drink": [
+   500,
+   900
+  ],
+  "cafe": [
+   500,
+   900
+  ]
+ },
+ "local_take_ja": "赤穂城跡の本丸・二之丸庭園は16:30に閉門するため、午後遅くの到着では庭園に入れません。12月14日の義士祭は9時頃から17時30分頃まで周辺が車両通行止めになり、電車での来訪が案内されています。坂越はJR赤穂線で一駅隣です。",
+ "local_take_en": "The Honmaru and Ninomaru gardens close at 16:30, so late arrivals miss them. On 14 December roads around the castle close from about 9:00 to 17:30 and visitors are advised to come by train. Sakoshi is one stop away on the JR Ako Line.",
+ "good_to_know_ja": [
+  "JR赤穂線の播州赤穂駅が玄関口。姫路から乗り換えを含め約40分",
+  "坂越は播州赤穂駅の隣の坂越駅から歩けます"
+ ],
+ "good_to_know_en": [
+  "JR Banshu-Ako station on the Ako Line is the gateway — about 40 min from Himeji including the change",
+  "Sakoshi is walkable from Sakoshi station, one stop away"
+ ],
+ "sources": [
+  "https://rurubu.jp/andmore/spot/80030555",
+  "https://tabi-mag.jp/hg0224/",
+  "https://4travel.jp/dm_shisetsu/10007586",
+  "https://kyodonewsprwire.jp/corp/shioj/13186/",
+  "https://rurubu.jp/andmore/spot/80030558",
+  "https://tabi-mag.jp/hg0556",
+  "https://rurubu.jp/andmore/spot/80030576"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

@@ -1,0 +1,162 @@
+{
+ "short_ja": "ねぶた・竿燈・阿波おどり・お盆と送り火",
+ "short_en": "Nebuta, Kanto, Awa Odori, Obon and the Daimonji fires",
+ "lead_ja": "8月上旬は東北の夏祭り（青森ねぶた2〜7日、秋田竿燈3〜6日、仙台七夕6〜8日）、中旬はお盆で、徳島の阿波おどり、長崎の精霊流し（15日）、京都の五山送り火（16日）が続きます。お盆の前後は新幹線と高速道路が一年でもっとも混む時期の一つで、台風の発生も増えます。",
+ "lead_en": "Early August is Tohoku's festival week (Aomori Nebuta 2–7, Akita Kanto 3–6, Sendai Tanabata 6–8); mid-August is Obon, with Tokushima's Awa Odori, Nagasaki's Shoro Nagashi (15th) and Kyoto's Gozan Okuribi fires (16th). The days around Obon are among the busiest of the year on shinkansen and expressways, and typhoons become more frequent.",
+ "wear_ja": "一年でもっとも暑い時期です。日中の外歩きは短く、帽子と飲み物を。山・北海道の夜は涼しく、薄手の上着が要ります。",
+ "wear_en": "The hottest time of year — keep midday walks short and carry a hat and water. Nights in the mountains and Hokkaido are cool enough for a light jacket.",
+ "book_ja": "東北の夏祭りの期間の青森・秋田・仙台の宿は前年から埋まり始めます。お盆の新幹線は2026年は下り8月8日、上り15・16日がピークでした。",
+ "book_en": "Aomori, Akita and Sendai hotels for festival week start filling a year ahead. In 2026 Obon shinkansen peaks were 8 August outbound and 15–16 August return.",
+ "items": [
+  {
+   "id": "nebuta",
+   "cat": "festival",
+   "region": "tohoku",
+   "ref": "aomori/calendar/nebuta",
+   "kind": "announced",
+   "start": "2027-08-02",
+   "end": "2027-08-07",
+   "pick": true
+  },
+  {
+   "id": "kanto",
+   "cat": "festival",
+   "region": "tohoku",
+   "area": "akita",
+   "name_ja": "秋田竿燈まつり",
+   "name_en": "Akita Kanto Festival",
+   "when_ja": "毎年8月3〜6日（曜日に関わらず）",
+   "when_en": "3–6 August every year, whatever the weekday",
+   "kind": "rule",
+   "pick": true,
+   "what_ja": "提灯をつるした竿燈を額・肩・腰に乗せて操る祭りで、夜の演技は竿燈大通りで行われます。仙台七夕・青森ねぶたと日程が重なり、東北の三つの祭りを続けて回る旅程が組めます。",
+   "what_en": "Performers balance tall bamboo poles hung with lanterns on their foreheads, shoulders and hips; the evening performance is on Kanto Odori avenue. The dates overlap with Sendai Tanabata and Aomori Nebuta, so the three can be combined in one trip.",
+   "src": [
+    "https://media.jreast.co.jp/articles/3065",
+    "https://summer.walkerplus.com/odekake/detail_e/ar0205e41482/data.html"
+   ]
+  },
+  {
+   "id": "tanabata",
+   "cat": "festival",
+   "region": "tohoku",
+   "ref": "sendai/calendar/tanabata",
+   "kind": "rule"
+  },
+  {
+   "id": "awa",
+   "cat": "festival",
+   "region": "shikoku",
+   "area": "tokushima",
+   "name_ja": "徳島市阿波おどり",
+   "name_en": "Tokushima Awa Odori",
+   "when_ja": "2027年は8月11〜15日の予定（有料演舞場は2026年は12〜15日）",
+   "when_en": "Planned for 11–15 August 2027 (paid viewing stands ran 12–15 in 2026)",
+   "kind": "rule",
+   "pick": true,
+   "what_ja": "市街中心部で連が踊り歩きます。有料演舞場の桟敷席はチケット制で、2026年は6月中旬に先行販売が始まりました。日程・席は主催の実行委員会の発表で確かめます。",
+   "what_en": "Dance troupes parade through central Tokushima. Seats in the paid viewing stands are ticketed (2026 presales began in mid-June); confirm dates and seating with the organising committee.",
+   "src": [
+    "https://www.hankyu-travel.com/kokunai/event/awaodori/",
+    "https://summer.walkerplus.com/odekake/detail_e/ar0936e606937/"
+   ]
+  },
+  {
+   "id": "shoro",
+   "cat": "festival",
+   "region": "kyushu",
+   "area": "nagasaki",
+   "name_ja": "長崎の精霊流し",
+   "name_en": "Shoro Nagashi, Nagasaki",
+   "when_ja": "毎年8月15日の夕方から",
+   "when_en": "Evening of 15 August every year",
+   "kind": "rule",
+   "what_ja": "初盆の家が精霊船を引いて市中心部を練り歩き、爆竹が鳴り続けます。2026年は17時から行事終了まで国道324号・34号など中心部の道路が通行止めになり、路面電車も一部区間で運休しました。",
+   "what_en": "Families who lost someone that year pull spirit boats through central Nagasaki to constant firecrackers. In 2026 central roads, including Routes 324 and 34, closed from 17:00 until the end, and part of the tram network stopped.",
+   "src": [
+    "https://www.police.pref.nagasaki.jp/police/wp-content/uploads/2026/08/0512e7b0bd12185c995a2ad572022263.pdf",
+    "https://www.city.nagasaki.lg.jp/teian/90856.html"
+   ]
+  },
+  {
+   "id": "okuribi",
+   "cat": "festival",
+   "region": "kansai",
+   "area": "higashiyama",
+   "areas": [
+    "kinkakuji",
+    "arashiyama"
+   ],
+   "name_ja": "京都五山送り火",
+   "name_en": "Gozan Okuribi, Kyoto",
+   "when_ja": "毎年8月16日。20時ごろの東山の大文字から順に点火し、それぞれ約30分",
+   "when_en": "16 August every year; lit in turn from the Daimonji on Higashiyama at about 20:00, each burning about 30 minutes",
+   "kind": "rule",
+   "pick": true,
+   "what_ja": "船形は賀茂川（北山大橋〜西賀茂橋付近）、左大文字は西大路通（円町〜金閣寺）、鳥居形は渡月橋・松尾橋付近や広沢池から見えます。当日は各山への登山が禁止され、19時50分〜20時50分は市内のネオンの消灯が呼びかけられます。",
+   "what_en": "The boat shape is visible from the Kamo River (Kitayama-ohashi to Nishigamo bridges), the Hidari Daimonji from Nishioji-dori (Emmachi to Kinkakuji), and the torii shape from around Togetsukyo, Matsuo Bridge and Hirosawa Pond. Climbing the hills is banned on the day, and the city asks for neon signs to be switched off from 19:50 to 20:50.",
+   "src": [
+    "https://ja.kyoto.travel/event/major/okuribi/",
+    "https://ja.kyoto.travel/event/single.php?event_id=1467"
+   ]
+  },
+  {
+   "id": "yosakoi-kochi",
+   "cat": "festival",
+   "region": "shikoku",
+   "ref": "kochi/calendar/yosakoi",
+   "kind": "rule"
+  },
+  {
+   "id": "koenji",
+   "cat": "festival",
+   "region": "kanto",
+   "ref": "shinjuku/calendar/awaodori",
+   "kind": "rule"
+  },
+  {
+   "id": "shimogamo",
+   "cat": "event",
+   "region": "kansai",
+   "ref": "demachiyanagi/calendar/furuhon"
+  },
+  {
+   "id": "obon",
+   "cat": "caution",
+   "region": "all",
+   "pick": false,
+   "name_ja": "お盆の帰省ラッシュ",
+   "name_en": "Obon travel rush",
+   "when_ja": "2027年は山の日8月11日（水）、お盆は13〜16日（金〜月）が中心。2026年の新幹線のピークは下り8月8日、上り15・16日",
+   "when_en": "2027: Mountain Day Wed 11 Aug; Obon centres on Fri 13 – Mon 16. In 2026 shinkansen peaks were 8 Aug outbound and 15–16 Aug return",
+   "kind": "rule",
+   "start": "2027-08-07",
+   "end": "2027-08-16",
+   "what_ja": "お盆は法律上の休日ではありませんが、多くの企業が休みになり、新幹線・飛行機・高速道路が混みます。JR各社は7月下旬に指定席の予約状況を発表し、例年「のぞみ」は全席指定になります。地方の飲食店・商店は数日休む所があります。",
+   "what_en": "Obon is not a legal holiday, but many companies close and trains, flights and expressways fill. JR companies publish reservation figures in late July, and Nozomi trains are usually all-reserved. Some local restaurants and shops close for a few days.",
+   "src": [
+    "https://www.jreast.co.jp/press/2026/20260724_ho01.pdf",
+    "https://www.westjr.co.jp/press/article/2026/07/24/items/260724_00_press_obonyoyaku.pdf",
+    "https://railway.jr-central.co.jp/nozomi/index.html"
+   ]
+  },
+  {
+   "id": "typhoon",
+   "cat": "caution",
+   "region": "all",
+   "pick": false,
+   "name_ja": "台風の季節",
+   "name_en": "Typhoon season",
+   "when_ja": "7〜10月に発生・接近・上陸が多く、発生数の平年値は8月5.7個、9月5.0個",
+   "when_en": "Most typhoons form, approach and make landfall July–October; average formation is 5.7 in August and 5.0 in September",
+   "kind": "typical",
+   "what_ja": "気象庁の平年値（1991〜2020年）。9月以降は日本付近を通る経路が増え、大雨になることがあります。台風の接近時は新幹線・飛行機・離島の船が計画運休・欠航になることがあり、事前に各社が発表します。沖縄・九州・四国の旅程には予備日を。",
+   "what_en": "Japan Meteorological Agency averages (1991–2020). From September more typhoons track close to Japan and can bring heavy rain. When one approaches, shinkansen, flights and island ferries may be suspended on a planned basis, announced in advance by each operator. Leave a spare day in Okinawa, Kyushu and Shikoku itineraries.",
+   "src": [
+    "https://www.data.jma.go.jp/yoho/typhoon/statistics/average/average.html",
+    "https://www.jma.go.jp/jma/kishou/know/typhoon/1-4.html"
+   ]
+  }
+ ],
+ "checked": "2026-12-30"
+}

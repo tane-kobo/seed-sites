@@ -1,0 +1,1574 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "大阪の南の繁華街「ミナミ」の中心。南海・近鉄・阪神・Osaka Metro・JRの「なんば」が5つ別々の駅として集まり、関西空港・奈良・高野山・和歌山へ乗り換えなしで出られます。",
+  "道頓堀川の両岸が看板と食べ歩きの通り。1本南の法善寺横丁、東の黒門市場と道具屋筋、西のアメリカ村まで、すべて歩いて回れます。",
+  "食は、きつねうどん（1893年のうさみ亭マツバヤが発祥）、自由軒の混ぜカレー、たこ焼き、お好み焼き、串カツ、551蓬莱の豚まん、1844年創業のたこ梅の関東煮。"
+ ],
+ "town_en": [
+  "The heart of Minami, Osaka's southern downtown. Five separate 'Namba' stations — Nankai, Kintetsu, Hanshin, Osaka Metro and JR — give direct trains to Kansai Airport, Nara, Koyasan and Wakayama.",
+  "Both banks of the Dotonbori canal are signs and street food; Hozenji Yokocho one block south, Kuromon Market and Doguyasuji to the east and Amerikamura to the west are all on foot.",
+  "Eat kitsune udon (invented at Usamitei Matsubaya in 1893), Jiyuken's mixed curry, takoyaki, okonomiyaki, kushikatsu, 551 Horai pork buns and kantodaki oden at Takoume, open since 1844."
+ ],
+ "sight_notes": {
+  "dotonbori": {
+   "tip_ja": "グリコの看板は戎橋の上から。川の上から看板を見るなら、太左衛門橋の船着場から出る「とんぼりリバークルーズ」（約20分、大人2,000円）。切符は当日だけ、ドン・キホーテ道頓堀店の1階で10:00から売ります。",
+   "tip_en": "Shoot the Glico sign from Ebisu-bashi. For the signs from the water, the Tombori River Cruise leaves Dazaemon-bashi pier (about 20 min, adults ¥2,000); same-day tickets only, sold from 10:00 on the ground floor of Don Quijote Dotonbori.",
+   "miss_ja": "川の北側の遊歩道「とんぼりリバーウォーク」は、通りより人が少なく、看板を対岸から正面に見られます。",
+   "miss_en": "The Tombori Riverwalk path at water level is far less crowded than the street above and faces the signs on the opposite bank.",
+   "combo_ja": "夜の便は早くに売り切れます。夕方の便を昼のうちに買っておきます。",
+   "combo_en": "Evening sailings sell out early — buy an evening slot during the day.",
+   "src": [
+    "https://osaka-info.jp/spot/tombori-river-cruise/",
+    "https://rurubu.jp/andmore/spot/80028625",
+    "https://www.gltjp.com/ja/directory/item/13131/"
+   ]
+  },
+  "hozenji": {
+   "tip_ja": "水掛不動のすぐ横の「夫婦善哉」は1883年からのぜんざいの店で、1人前を2つのお椀で出します。織田作之助の小説『夫婦善哉』の舞台です。",
+   "tip_en": "Right beside the water-splashed Fudo, Meoto Zenzai has served sweet red-bean soup since 1883 — one portion in two bowls, as in Oda Sakunosuke's novel Meoto Zenzai.",
+   "miss_ja": "横丁は東西2本の細い路地で、夜は料理屋の灯りがともります。道頓堀から1本南に入るだけで、音が静かになります。",
+   "miss_en": "The yokocho is two narrow east–west lanes lit by restaurant lanterns at night; one block south of Dotonbori, the noise drops away.",
+   "src": [
+    "https://www.gltjp.com/zh-hant/directory/item/15293/",
+    "https://tabi-mag.jp/os0148/"
+   ]
+  },
+  "yasaka": {
+   "tip_ja": "1月の第3日曜の「綱引神事」は、朝に大蛇の形の綱を作り、境内で恵方に向けて引き合う行事で、大阪市の無形民俗文化財です。",
+   "tip_en": "On the third Sunday of January, the Tsunahiki rite twists a serpent-shaped rope in the morning and pulls it toward the year's lucky direction — an Osaka City intangible folk cultural property.",
+   "miss_ja": "7月13・14日の夏祭りは、13日に道頓堀川の船渡御、14日に千日前・道頓堀・戎橋筋の陸渡御があります。",
+   "miss_en": "The summer festival on 13–14 July brings a boat procession on the Dotonbori canal on the 13th and a street procession through Sennichimae, Dotonbori and Ebisubashi-suji on the 14th.",
+   "src": [
+    "https://www.city.osaka.lg.jp/kyoiku/cmsfiles/contents/0000674/674603/12.pdf",
+    "https://tabi-mag.jp/os0336/"
+   ]
+  },
+  "kuromon": {
+   "tip_ja": "朝9時ごろから開く店が多く、平均で17時ごろには閉まります。日曜・祝日に休む店が多いので、平日の午前が確実です。",
+   "tip_en": "Most stalls open around 9:00 and close by about 17:00, and many shut on Sundays and holidays — weekday mornings are the safe bet.",
+   "miss_ja": "最寄りは日本橋駅の10番出口で、なんば駅から歩くより近い入口です。",
+   "miss_en": "The closest entrance is Nippombashi Station exit 10, nearer than walking over from Namba.",
+   "src": [
+    "https://www.mapple.net/article/4562/",
+    "https://rurubu.jp/andmore/spot/80028577"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "amemura",
+   "band": "walk",
+   "area": "shinsaibashi",
+   "name_ja": "アメリカ村（三角公園）",
+   "name_en": "Amerikamura (Triangle Park)",
+   "short_ja": "古着と若者の街",
+   "short_en": "Vintage clothing district",
+   "kind_label_ja": "古着・若者の街",
+   "kind_label_en": "Youth & vintage district",
+   "lat": 34.672,
+   "lon": 135.4985,
+   "min": 10,
+   "what_ja": "御堂筋の西、道頓堀の北から長堀通までの一帯。1970年代に倉庫を改装した店で古着やジーンズを売り始めたのが始まりで、「三角公園」（御津公園）が中心です。",
+   "what_en": "The blocks west of Midosuji between Dotonbori and Nagahori-dori, which began in the 1970s with jeans and vintage clothes sold from converted warehouses; Triangle Park (Mitsu Park) is its centre.",
+   "do_ja": [
+    "三角公園の前の周防町筋から古着屋を回る",
+    "公園の周りのたこ焼きの店で立ち食い"
+   ],
+   "do_en": [
+    "Work the vintage shops along Suomachi-suji from Triangle Park",
+    "Takoyaki standing up around the park"
+   ],
+   "route_ja": "Osaka Metroなんば駅から北西へ徒歩約10分。御堂筋の西側",
+   "route_en": "Walk about 10 min northwest of Osaka Metro Namba Station, west of Midosuji",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "店は昼前から夜まで。古着屋は11〜12時の開店が多い",
+   "last_en": "Shops run late morning to evening; many vintage shops open at 11:00–12:00",
+   "cost_ja": "無料（買い物は別）",
+   "cost_en": "Free (shopping extra)",
+   "yen": 0,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://osaka-info.jp/spot/america-mura-american-village/",
+    "https://www.mapple.net/article/4233/"
+   ]
+  },
+  {
+   "id": "bunraku",
+   "band": "walk",
+   "area": "nippombashi",
+   "name_ja": "国立文楽劇場",
+   "name_en": "National Bunraku Theatre",
+   "short_ja": "大阪で生まれた人形浄瑠璃",
+   "short_en": "Osaka's own puppet theatre",
+   "kind_label_ja": "伝統芸能の劇場",
+   "kind_label_en": "Traditional theatre",
+   "lat": 34.6672,
+   "lon": 135.5067,
+   "min": 10,
+   "what_ja": "大阪で生まれた人形浄瑠璃「文楽」の国立の劇場。3人で1体の人形を遣い、太夫と三味線が語ります。1月・4月・11月などに本公演があり、1幕だけ見られる「幕見」の席もあります。",
+   "what_en": "The national home of bunraku, the puppet theatre born in Osaka: three puppeteers work each figure while a chanter and shamisen tell the story. Main runs come in January, April, November and other months, with single-act tickets available.",
+   "do_ja": [
+    "一幕見（1月・4月・11月は500円）で1幕だけ見る",
+    "初心者向けの公演「Discover BUNRAKU」を選ぶ"
+   ],
+   "do_en": [
+    "Catch one act on a single-act ticket (¥500 in January, April and November)",
+    "Pick the 'Discover BUNRAKU' beginner programme"
+   ],
+   "route_ja": "Osaka Metro千日前線・堺筋線の日本橋駅7号出口からすぐ。なんばからは東へ徒歩約10分",
+   "route_en": "Right by exit 7 of Nippombashi Station (Sennichimae and Sakaisuji lines); about a 10 min walk east from Namba",
+   "freq_ja": "公演のある月だけ。日程は劇場の公式で確かめます",
+   "freq_en": "Only in performance months; check the theatre's schedule",
+   "last_ja": "英語のイヤホンガイドは休止中のことがあります。初心者向け公演以外は日本語だけと考えます",
+   "last_en": "The English earphone guide has been suspended at times; assume Japanese only outside beginner shows",
+   "cost_ja": "幕見500円〜、通しの席は数千円",
+   "cost_en": "Single act from ¥500; full programmes several thousand yen",
+   "yen": 500,
+   "season_ja": "1月・4月・11月など",
+   "season_en": "January, April, November and other months",
+   "src": [
+    "https://earphoneguide.eg-gm.jp/n/n90d849d104a4",
+    "https://www.ana.co.jp/en/sg/japan-travel-planner/osaka/0000020.html"
+   ]
+  },
+  {
+   "id": "imamiya",
+   "band": "walk",
+   "name_ja": "今宮戎神社",
+   "name_en": "Imamiya Ebisu Shrine",
+   "short_ja": "商売の神さま「えべっさん」",
+   "short_en": "Osaka's shrine to the god of business",
+   "kind_label_ja": "神社",
+   "kind_label_en": "Shrine",
+   "lat": 34.6577,
+   "lon": 135.4985,
+   "min": 15,
+   "what_ja": "商売繁盛の神さま「えべっさん」の神社。1月9〜11日の「十日戎」には福娘から福笹を受け、10日にはミナミの芸者衆に由来する「宝恵駕行列」が通ります。",
+   "what_en": "The shrine of Ebisu, Osaka's god of business. At Toka Ebisu on 9–11 January visitors receive lucky bamboo from shrine maidens, and on the 10th the Hoekago palanquin parade, born from Minami's geisha, passes through.",
+   "do_ja": [
+    "十日戎の夜に参道の福笹の屋台を歩く",
+    "普段の日は静かな境内でお参り"
+   ],
+   "do_en": [
+    "Walk the lucky-bamboo stalls on a Toka Ebisu evening",
+    "A quiet visit on any other day"
+   ],
+   "route_ja": "南海高野線の今宮戎駅を降りて東へすぐ。なんばから南へ徒歩約15分、Osaka Metro大国町駅3番出口から徒歩約8分",
+   "route_en": "Right east of Imamiyaebisu Station on the Nankai Koya Line; about 15 min on foot south of Namba, or 8 min from Daikokucho Station exit 3",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "十日戎の3日間は7:00〜翌1:00まで参拝できます",
+   "last_en": "During the three days of Toka Ebisu the shrine is open 7:00 to 1:00",
+   "cost_ja": "参拝は無料。福笹の飾りは別",
+   "cost_en": "Free; lucky-bamboo charms extra",
+   "yen": 0,
+   "season_ja": "1月9〜11日",
+   "season_en": "9–11 January",
+   "src": [
+    "https://osaka-info.jp/event/imamiyaebisu-tokaebisu/",
+    "https://www.walkerplus.com/spot/ar0727s570932/data.html",
+    "https://www.nankai.co.jp/lib/company/news/pdf/231222.pdf"
+   ]
+  },
+  {
+   "id": "shinsekai",
+   "band": "30",
+   "area": "shin-imamiya",
+   "name_ja": "新世界・通天閣",
+   "name_en": "Shinsekai & Tsutenkaku",
+   "short_ja": "串カツ発祥の下町",
+   "short_en": "Old downtown, home of kushikatsu",
+   "kind_label_ja": "下町・展望塔",
+   "kind_label_en": "Old downtown & tower",
+   "lat": 34.6525,
+   "lon": 135.5063,
+   "min": 2,
+   "what_ja": "通天閣の足元の下町。1929年創業の「串かつだるま」の総本店があり、ソースの二度づけ禁止の決まりはここから広まりました。",
+   "what_en": "The old neighbourhood at the foot of Tsutenkaku tower, home to the original Kushikatsu Daruma (founded 1929) and its famous no-double-dipping sauce rule.",
+   "do_ja": [
+    "だるまの総本店で串カツ",
+    "通天閣の下から見上げる",
+    "ジャンジャン横丁の将棋の店をのぞく"
+   ],
+   "do_en": [
+    "Kushikatsu at Daruma's original shop",
+    "Look straight up Tsutenkaku",
+    "Peek into the shogi parlours of Jan-Jan Yokocho"
+   ],
+   "route_ja": "南海本線・高野線で難波から新今宮（2分）、北東へ徒歩約5分。歩いても約24分",
+   "route_en": "Nankai Line from Namba to Shin-Imamiya (2 min), then about 5 min on foot northeast; or walk the whole way in about 24 min",
+   "freq_ja": "南海は数分おき",
+   "freq_en": "Nankai trains every few minutes",
+   "last_ja": "店は夜まで開いています",
+   "last_en": "Restaurants stay open into the evening",
+   "cost_ja": "電車は片道200円前後。串カツは1本100円台から",
+   "cost_en": "About ¥200 by train; kushikatsu from the low ¥100s a skewer",
+   "yen": 200,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/11883/",
+    "https://macaro-ni.jp/31640"
+   ]
+  },
+  {
+   "id": "shitennoji",
+   "band": "30",
+   "area": "tennoji",
+   "name_ja": "四天王寺",
+   "name_en": "Shitennoji Temple",
+   "short_ja": "毎月21・22日に骨董市",
+   "short_en": "Antique market on the 21st and 22nd",
+   "kind_label_ja": "寺・縁日",
+   "kind_label_en": "Temple & market",
+   "lat": 34.654,
+   "lon": 135.5165,
+   "min": 20,
+   "what_ja": "聖徳太子が建てたと伝わる寺。毎月21日の「大師会」と22日の「太子会」には骨董市・露店が境内に並び、関西三大骨董市の一つとされます。",
+   "what_en": "A temple said to have been founded by Prince Shotoku. On the 21st (Daishi-e) and 22nd (Taishi-e) of every month, antique and flea stalls fill the grounds — counted among Kansai's three big antique markets.",
+   "do_ja": [
+    "21・22日の朝に骨董市を歩く",
+    "中心伽藍の五重塔に上る",
+    "池泉回遊式の「極楽浄土の庭」"
+   ],
+   "do_en": [
+    "Browse the antique market on a 21st or 22nd morning",
+    "Climb the five-storey pagoda in the central precinct",
+    "Walk the Gokuraku Jodo pond garden"
+   ],
+   "route_ja": "Osaka Metro御堂筋線で天王寺（7分）、北へ歩く。または谷町線の四天王寺前夕陽ケ丘駅から南へ",
+   "route_en": "Midosuji Line to Tennoji (7 min) and walk north, or Tanimachi Line to Shitennoji-mae-Yuhigaoka and walk south",
+   "freq_ja": "御堂筋線は数分おき",
+   "freq_en": "Midosuji Line every few minutes",
+   "last_ja": "中心伽藍は8:30〜16:30（10〜3月は16:00）。21日は8:00から",
+   "last_en": "Central precinct 8:30–16:30 (16:00 Oct–Mar); from 8:00 on the 21st",
+   "cost_ja": "中心伽藍 大人500円、庭園300円",
+   "cost_en": "Central precinct ¥500, garden ¥300",
+   "yen": 500,
+   "season_ja": "毎月21・22日（土日と重なると非常に混みます）",
+   "season_en": "The 21st and 22nd of each month (very busy when they fall on a weekend)",
+   "src": [
+    "https://rurubu.jp/andmore/article/20651",
+    "https://www.veltra.com/jp/yokka/article/shitennouji-osaka-market/",
+    "https://www.airtrip.jp/travel-column/14375"
+   ]
+  },
+  {
+   "id": "tsuruhashi",
+   "band": "30",
+   "area": "tsuruhashi",
+   "name_ja": "鶴橋（焼肉とコリアタウン）",
+   "name_en": "Tsuruhashi (yakiniku & Koreatown)",
+   "short_ja": "焼肉の煙の駅前と市場",
+   "short_en": "Yakiniku smoke and market lanes",
+   "kind_label_ja": "市場・食",
+   "kind_label_en": "Market & food",
+   "lat": 34.6655,
+   "lon": 135.53,
+   "min": 6,
+   "what_ja": "JR・近鉄の鶴橋駅の周りに、6つの市場と商店街からなる「大阪鶴橋市場」（約800店）があり、焼肉・キムチ・韓国食材の店が集まります。駅から徒歩約15分の生野コリアタウン（御幸通商店街）と合わせて回れます。",
+   "what_en": "Around JR and Kintetsu Tsuruhashi Station, the Osaka Tsuruhashi Market — six markets and arcades, about 800 shops — is packed with yakiniku, kimchi and Korean groceries; Ikuno Koreatown (Miyuki-dori) is about 15 minutes' walk away.",
+   "do_ja": [
+    "1965年創業の豊田商店でキムチを買う",
+    "鶴橋で最初に焼肉を出したとされる「鶴一」で焼肉",
+    "生野コリアタウンまで歩く"
+   ],
+   "do_en": [
+    "Buy kimchi at Toyoda Shoten (since 1965)",
+    "Yakiniku at Tsuruichi, said to be Tsuruhashi's first yakiniku house",
+    "Walk on to Ikuno Koreatown"
+   ],
+   "route_ja": "Osaka Metro千日前線でなんばから鶴橋（6分）。近鉄の大阪難波からも1本",
+   "route_en": "Sennichimae Line from Namba to Tsuruhashi (6 min); Kintetsu from Osaka-Namba also runs direct",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "多くの店は11時ごろ開店。カード・電子マネーが使えない店があり、現金を用意します",
+   "last_en": "Most shops open around 11:00; some take cash only",
+   "cost_ja": "電車190円",
+   "cost_en": "¥190 by train",
+   "yen": 190,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/article/14200",
+    "https://www.mapple.net/article/5132/"
+   ]
+  },
+  {
+   "id": "harukas",
+   "band": "30",
+   "area": "tennoji",
+   "name_ja": "あべのハルカス300",
+   "name_en": "Harukas 300 observatory",
+   "short_ja": "地上300mの展望台",
+   "short_en": "Observation deck 300 m up",
+   "kind_label_ja": "展望台",
+   "kind_label_en": "Observation deck",
+   "lat": 34.6459,
+   "lon": 135.514,
+   "min": 7,
+   "what_ja": "天王寺駅の上に建つ高さ300mのビルの最上部の展望台。22時まで開いていて、夕景から夜景まで見られます。",
+   "what_en": "The observation floors at the top of the 300 m tower above Tennoji Station, open until 22:00 for sunset and night views.",
+   "do_ja": [
+    "日没の30分前に上がり、夕景から夜景まで見る"
+   ],
+   "do_en": [
+    "Go up 30 minutes before sunset and stay for the night view"
+   ],
+   "route_ja": "Osaka Metro御堂筋線でなんばから天王寺（7分）、近鉄の大阪阿部野橋駅の上",
+   "route_en": "Midosuji Line from Namba to Tennoji (7 min); the tower sits above Kintetsu Osaka-Abenobashi Station",
+   "freq_ja": "御堂筋線は数分おき",
+   "freq_en": "Midosuji Line every few minutes",
+   "last_ja": "9:00〜22:00（入場は21:30まで）",
+   "last_en": "9:00–22:00 (last entry 21:30)",
+   "cost_ja": "当日券 大人2,000円",
+   "cost_en": "Adults ¥2,000 on the day",
+   "yen": 2000,
+   "season_ja": "晴れた冬の夕方",
+   "season_en": "Clear winter evenings",
+   "src": [
+    "https://www.trvlogue.com/ja/harukas-300-osaka-tickets-review",
+    "https://www.walkerplus.com/article/106439/"
+   ]
+  },
+  {
+   "id": "sumiyoshi",
+   "band": "30",
+   "name_ja": "住吉大社と阪堺電車",
+   "name_en": "Sumiyoshi Taisha & the Hankai tram",
+   "short_ja": "反り橋と大阪最後の路面電車",
+   "short_en": "Arched bridge and Osaka's last tram",
+   "kind_label_ja": "神社・路面電車",
+   "kind_label_en": "Shrine & tram",
+   "lat": 34.6125,
+   "lon": 135.493,
+   "min": 12,
+   "what_ja": "全国の住吉神社の総本社。最大の傾きが48度の太鼓橋「反橋」を渡ってお参りします。門前を大阪に残る路面電車の阪堺電車が走ります。",
+   "what_en": "Head shrine of Japan's Sumiyoshi shrines, approached over the Sorihashi drum bridge, which arches up to 48 degrees. Osaka's surviving streetcar, the Hankai tram, runs past the gate.",
+   "do_ja": [
+    "反橋を渡る（滑りにくい靴で）",
+    "住吉造の本殿4棟を見る",
+    "帰りは阪堺電車で天王寺・恵美須町へ"
+   ],
+   "do_en": [
+    "Cross the Sorihashi (wear grippy shoes)",
+    "See the four main halls in the Sumiyoshi style",
+    "Ride the Hankai tram back to Tennoji or Ebisucho"
+   ],
+   "route_ja": "南海本線の普通で難波から住吉大社駅（約9分）、東へ徒歩約3分。阪堺電車なら住吉鳥居前で降りてすぐ",
+   "route_en": "Nankai Main Line local from Namba to Sumiyoshitaisha (about 9 min), then 3 min east on foot; the Hankai tram stops right at Sumiyoshi-toriimae",
+   "freq_ja": "南海の普通は1時間に数本。時刻表で確かめます",
+   "freq_en": "Several Nankai locals an hour; check the timetable",
+   "last_ja": "境内は夕方に閉まります。帰りの電車は夜まであります",
+   "last_en": "The grounds close around dusk; trains run late",
+   "cost_ja": "参拝は無料。電車は片道200円台",
+   "cost_en": "Free; train about ¥200–300 each way",
+   "yen": 300,
+   "season_ja": "初詣（1月）、夏祭り（7月末〜8月1日）",
+   "season_en": "New Year (January) and the summer festival (late July to 1 August)",
+   "src": [
+    "https://osaka-info.jp/spot/sumiyoshitaisha/",
+    "https://www.mlit.go.jp/tagengo-db/R3-00129.html",
+    "https://ekitan.com/transit/fare/sf-4806/st-5477"
+   ]
+  },
+  {
+   "id": "osakajo",
+   "band": "30",
+   "area": "tanimachi",
+   "name_ja": "大阪城",
+   "name_en": "Osaka Castle",
+   "short_ja": "石垣と堀の大きな城跡",
+   "short_en": "Vast walls and moats",
+   "kind_label_ja": "城",
+   "kind_label_en": "Castle",
+   "lat": 34.6873,
+   "lon": 135.5262,
+   "min": 13,
+   "what_ja": "豊臣秀吉が築き、徳川が築き直した城の跡。今の天守は1931年に市民の寄付で復興した3代目で、鉄筋コンクリートの中は博物館です。天守より、外堀と内堀の石垣の大きさを見ます。",
+   "what_en": "The site of Toyotomi Hideyoshi's castle, rebuilt by the Tokugawa. Today's keep, the third, was rebuilt in concrete in 1931 with citizens' donations and houses a museum; the real spectacle is the scale of the moat walls.",
+   "do_ja": [
+    "大手門から入り、外堀と内堀の石垣を歩く",
+    "天守閣と豊臣石垣館（共通の観覧料）"
+   ],
+   "do_en": [
+    "Enter by the Otemon gate and walk the moat walls",
+    "The keep and the Toyotomi Stone Wall Museum on one ticket"
+   ],
+   "route_ja": "Osaka Metro千日前線と谷町線を乗り継いで谷町四丁目（13分）、北東へ歩いて大手門",
+   "route_en": "Sennichimae Line then Tanimachi Line to Tanimachi 4-chome (13 min), then walk northeast to the Otemon gate",
+   "freq_ja": "地下鉄は数分おき",
+   "freq_en": "Subway every few minutes",
+   "last_ja": "天守閣は9:00〜18:00ごろ（入館は閉館の30分前まで）、12月28日〜1月1日は休み",
+   "last_en": "The keep opens about 9:00–18:00 (last entry 30 min before closing); closed 28 Dec–1 Jan",
+   "cost_ja": "天守閣・豊臣石垣館 大人1,200円、中学生以下無料",
+   "cost_en": "Keep + Toyotomi Stone Wall Museum ¥1,200 for adults; free for junior-high age and under",
+   "yen": 1200,
+   "season_ja": "桜（3月下旬〜4月上旬）、梅林（2月）",
+   "season_en": "Cherry blossoms (late March–early April), plum grove (February)",
+   "src": [
+    "https://www.city.osaka.lg.jp/hodoshiryo/keizaisenryaku/0000687376.html",
+    "https://watabi.org/articles/osaka-castle-guide",
+    "https://www.museum.or.jp/museum/5368"
+   ]
+  },
+  {
+   "id": "mozu",
+   "band": "30",
+   "name_ja": "百舌鳥古墳群（仁徳天皇陵）",
+   "name_en": "Mozu Kofun (Emperor Nintoku's tomb)",
+   "short_ja": "世界遺産の巨大古墳",
+   "short_en": "World Heritage burial mounds",
+   "kind_label_ja": "世界遺産・古墳",
+   "kind_label_en": "World Heritage tombs",
+   "lat": 34.564,
+   "lon": 135.487,
+   "min": 16,
+   "what_ja": "堺市にある5世紀ごろの古墳群で、2019年に世界遺産。仁徳天皇陵古墳（大仙古墳）は堀を一周するのに約50分かかる大きさで、全体は堺市役所21階の展望室から見ます。",
+   "what_en": "Fifth-century burial mounds in Sakai, World Heritage since 2019. The Nintoku tomb (Daisen Kofun) takes about 50 minutes to walk around its moat; see the whole shape from the 21st-floor observatory of Sakai City Hall.",
+   "do_ja": [
+    "南側の拝所でお参り",
+    "外濠の周遊路（約2.8km）を歩く",
+    "堺市役所21階の展望室から古墳を見る"
+   ],
+   "do_en": [
+    "Visit the worship point on the south side",
+    "Walk the 2.8 km moat path",
+    "View the mounds from Sakai City Hall's 21st floor"
+   ],
+   "route_ja": "南海高野線で難波から三国ヶ丘、JR阪和線で百舌鳥（乗車約16分）、西へ徒歩約10分",
+   "route_en": "Nankai Koya Line from Namba to Mikunigaoka, change to the JR Hanwa Line for Mozu (about 16 min riding), then 10 min west on foot",
+   "freq_ja": "南海もJRも1時間に数本",
+   "freq_en": "Several trains an hour on both lines",
+   "last_ja": "古墳の中には入れません。見学は拝所と周遊路から",
+   "last_en": "The mounds themselves are off-limits; you see them from the worship point and moat path",
+   "cost_ja": "電車は片道500円前後。見学は無料",
+   "cost_en": "About ¥500 each way by train; viewing free",
+   "yen": 500,
+   "season_ja": "秋・冬（周遊路が歩きやすい）",
+   "season_en": "Autumn and winter, when the moat walk is comfortable",
+   "src": [
+    "https://www.city.sakai.lg.jp/kanko/rekishi/dkofun/tansaku/nintokutenno.html",
+    "https://www.city.sakai.lg.jp/kanko/rekishi/sei/kohun_otozureru/access.html"
+   ]
+  },
+  {
+   "id": "sakai-knives",
+   "band": "30",
+   "name_ja": "堺の刃物（堺伝匠館）",
+   "name_en": "Sakai knives (Sakai Denshokan)",
+   "short_ja": "料理人の包丁の産地",
+   "short_en": "The chefs' knife town",
+   "kind_label_ja": "伝統工芸",
+   "kind_label_en": "Traditional craft",
+   "lat": 34.581,
+   "lon": 135.472,
+   "min": 25,
+   "what_ja": "料理人の包丁で知られる堺の伝統産業会館。2階に刃物の歴史と作り方の展示「堺刃物ミュージアム」、1階に包丁などの売り場があり、刃物の実演があります。",
+   "what_en": "Sakai's traditional-crafts hall, in the city whose knives are used by chefs worldwide: a knife museum on the upper floor, a shop of Sakai knives below, and live sharpening demonstrations.",
+   "do_ja": [
+    "包丁を選んで名入れを頼む",
+    "実演の日に研ぎを見る"
+   ],
+   "do_en": [
+    "Choose a knife and have it engraved",
+    "Watch a sharpening demonstration"
+   ],
+   "route_ja": "南海本線で難波から堺駅、東へ徒歩10〜15分。阪堺電車なら妙国寺前から徒歩約3分",
+   "route_en": "Nankai Main Line from Namba to Sakai Station, then 10–15 min east on foot; or the Hankai tram to Myokokuji-mae, 3 min away",
+   "freq_ja": "南海は1時間に数本",
+   "freq_en": "Several Nankai trains an hour",
+   "last_ja": "10:00〜17:00。第3火曜（祝日なら翌日）と年末年始は休み",
+   "last_en": "10:00–17:00; closed the third Tuesday (next day if a holiday) and over New Year",
+   "cost_ja": "入館無料",
+   "cost_en": "Free entry",
+   "yen": 0,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.city.sakai.lg.jp/yoyakuanai/bunrui/sangyo/dentosangyo.html",
+    "https://osaka-info.jp/experience/ja/osaka/spot/366"
+   ]
+  },
+  {
+   "id": "nara",
+   "band": "90",
+   "area": "nara",
+   "name_ja": "奈良公園",
+   "name_en": "Nara Park",
+   "short_ja": "東大寺と鹿",
+   "short_en": "Todaiji and the deer",
+   "kind_label_ja": "古都",
+   "kind_label_en": "Ancient capital",
+   "lat": 34.685,
+   "lon": 135.843,
+   "min": 36,
+   "what_ja": "東大寺の大仏、興福寺、春日大社と鹿の公園。近鉄奈良駅から公園までは歩いて数分です。",
+   "what_en": "Todaiji's Great Buddha, Kofukuji, Kasuga Taisha and the deer park, a few minutes' walk from Kintetsu-Nara Station.",
+   "do_ja": [
+    "東大寺の大仏殿",
+    "興福寺の五重塔",
+    "奈良町の路地"
+   ],
+   "do_en": [
+    "Todaiji's Great Buddha Hall",
+    "Kofukuji's five-storey pagoda",
+    "The lanes of Naramachi"
+   ],
+   "route_ja": "近鉄の大阪難波から快速急行で近鉄奈良（約36分）。乗り換えなし",
+   "route_en": "Kintetsu rapid express from Osaka-Namba to Kintetsu-Nara (about 36 min), no change",
+   "freq_ja": "快速急行・急行が1時間に数本",
+   "freq_en": "Several rapid expresses and expresses an hour",
+   "last_ja": "近鉄は夜まで本数があります",
+   "last_en": "Kintetsu runs frequently into the evening",
+   "cost_ja": "片道680円",
+   "cost_en": "¥680 each way",
+   "yen": 680,
+   "season_ja": "通年。紅葉は11月",
+   "season_en": "Year-round; autumn colour in November",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-5198/st-5213"
+   ]
+  },
+  {
+   "id": "kishiwada",
+   "band": "90",
+   "name_ja": "岸和田（岸和田城とだんじり）",
+   "name_en": "Kishiwada (castle & danjiri)",
+   "short_ja": "だんじり祭の城下町",
+   "short_en": "The danjiri festival town",
+   "kind_label_ja": "城下町・祭り",
+   "kind_label_en": "Castle town & festival",
+   "lat": 34.4605,
+   "lon": 135.371,
+   "min": 30,
+   "what_ja": "9月の「岸和田だんじり祭」で、山車が町の角を全速で曲がる「やりまわし」の町。普段は岸和田城の天守と、だんじり会館で祭りを知ります。",
+   "what_en": "The town of the September danjiri festival, where wooden floats take street corners at full speed. On other days, visit the castle keep and the Danjiri Kaikan museum.",
+   "do_ja": [
+    "岸和田城の天守と庭",
+    "9月の祭りの日にやりまわしを見る"
+   ],
+   "do_en": [
+    "Kishiwada Castle's keep and garden",
+    "Watch the corner-turning runs on festival days in September"
+   ],
+   "route_ja": "南海本線で難波から岸和田駅、西へ徒歩約15分（蛸地蔵駅からは約7分）",
+   "route_en": "Nankai Main Line from Namba to Kishiwada Station, then about 15 min on foot (about 7 min from Takojizo Station)",
+   "freq_ja": "急行が1時間に数本。時刻表で確かめます",
+   "freq_en": "Several expresses an hour; check the timetable",
+   "last_ja": "祭りの日は駅の入場制限で帰りに30〜60分待つことがあります",
+   "last_en": "On festival days, entry limits at the station can mean 30–60 min waits to get home",
+   "cost_ja": "天守閣 大人300円（月曜休み）",
+   "cost_en": "Castle keep ¥300 (closed Mondays)",
+   "yen": 300,
+   "season_ja": "9月（敬老の日の前の土日）",
+   "season_en": "September (the weekend before Respect for the Aged Day)",
+   "src": [
+    "https://osaka-info.jp/spot/kishiwada-castle/",
+    "https://www.expo2025.fun/blog/kishiwada-danjiri-access-2026/"
+   ]
+  },
+  {
+   "id": "kix",
+   "band": "90",
+   "area": "kix",
+   "name_ja": "関西空港（ラピート）",
+   "name_en": "Kansai Airport by Rapi:t",
+   "short_ja": "全席指定の空港特急",
+   "short_en": "All-reserved airport express",
+   "kind_label_ja": "空港への特急",
+   "kind_label_en": "Airport express",
+   "lat": 34.4347,
+   "lon": 135.244,
+   "min": 38,
+   "what_ja": "南海なんば駅の始発で、関西空港まで全席指定の特急「ラピート」が走ります。大きな荷物の置き場があり、空港急行より座って行けるのが利点です。",
+   "what_en": "Nankai's all-reserved Rapi:t express starts at Namba with luggage racks on board — the sure way to get a seat compared with the airport express.",
+   "do_ja": [
+    "出発の前日までに座席を取る"
+   ],
+   "do_en": [
+    "Reserve a seat by the day before you fly"
+   ],
+   "route_ja": "南海なんば駅（3階の改札）からラピートで関西空港（約34〜39分）。空港急行は約43分",
+   "route_en": "Rapi:t from Nankai Namba Station to Kansai Airport (about 34–39 min); the airport express takes about 43 min",
+   "freq_ja": "ラピートは1時間に1〜2本",
+   "freq_en": "Rapi:t once or twice an hour",
+   "last_ja": "繁忙日は売り切れます",
+   "last_en": "Sells out on busy days",
+   "cost_ja": "運賃と特急料金で1,350円〜",
+   "cost_en": "From ¥1,350 including the express charge",
+   "yen": 1350,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.trvlogue.com/ja/osaka-rapit-train-ticket",
+    "https://osaka-info.jp/experience/ja/osaka/spot/495"
+   ]
+  },
+  {
+   "id": "wakayama",
+   "band": "90",
+   "area": "wakayama",
+   "name_ja": "和歌山城",
+   "name_en": "Wakayama Castle",
+   "short_ja": "特急サザンで約1時間",
+   "short_en": "About an hour on the Southern",
+   "kind_label_ja": "城",
+   "kind_label_en": "Castle",
+   "lat": 34.227,
+   "lon": 135.171,
+   "min": 60,
+   "what_ja": "南海の終点・和歌山市駅から歩ける徳川御三家の城。和歌山ラーメンと、港の和歌山マリーナシティへもバスで行けます。",
+   "what_en": "A castle of one of the three senior Tokugawa branches, walkable from Nankai's Wakayamashi terminus, with Wakayama ramen in town.",
+   "do_ja": [
+    "天守から紀の川と和歌山湾",
+    "和歌山ラーメン（中華そば）"
+   ],
+   "do_en": [
+    "View the Kinokawa river and the bay from the keep",
+    "Wakayama ramen (chuka soba)"
+   ],
+   "route_ja": "南海本線の特急「サザン」で難波から和歌山市（約1時間）、徒歩約10分",
+   "route_en": "Nankai's limited express 'Southern' from Namba to Wakayamashi (about 1 hr), then about 10 min on foot",
+   "freq_ja": "サザンはおおむね1時間に2本。前の4両が指定席（520円）、後ろ4両は自由席",
+   "freq_en": "Southern about twice an hour; front four cars reserved (¥520 extra), rear four unreserved",
+   "last_ja": "自由席は乗車券だけで乗れます",
+   "last_en": "The unreserved cars need only a regular ticket",
+   "cost_ja": "片道1,000円前後（指定席は＋520円）",
+   "cost_en": "Around ¥1,000 each way (+¥520 reserved)",
+   "yen": 1000,
+   "season_ja": "桜（3月下旬〜4月上旬）",
+   "season_en": "Cherry blossoms (late March–early April)",
+   "src": [
+    "https://www.kobe-np.co.jp/rentoku/omoshiro/202201/0015022946.shtml"
+   ]
+  },
+  {
+   "id": "koyasan",
+   "band": "day",
+   "area": "koyasan",
+   "name_ja": "高野山",
+   "name_en": "Koyasan",
+   "short_ja": "宿坊と奥之院の山上の町",
+   "short_en": "Temple lodgings and Okunoin",
+   "kind_label_ja": "世界遺産の山の寺町",
+   "kind_label_en": "World Heritage temple town",
+   "lat": 34.213,
+   "lon": 135.585,
+   "min": 100,
+   "what_ja": "弘法大師が開いた真言宗の山上の寺町。奥之院の約2kmの参道に墓所と灯籠が並び、宿坊に泊まって朝の勤行に出られます。",
+   "what_en": "The mountaintop temple town of Shingon Buddhism founded by Kobo Daishi: a 2 km path of graves and lanterns at Okunoin, and temple lodgings with morning prayers.",
+   "do_ja": [
+    "奥之院の参道を歩く",
+    "壇上伽藍の根本大塔",
+    "宿坊で精進料理"
+   ],
+   "do_en": [
+    "Walk the Okunoin path",
+    "The Konpon Daito pagoda at Danjo Garan",
+    "Shojin vegetarian cuisine at a temple lodging"
+   ],
+   "route_ja": "南海高野線で難波から極楽橋（快速急行で約1時間40分。特急「こうや」もあり）、ケーブルカーで高野山駅（約5分）、南海りんかんバスで山上へ",
+   "route_en": "Nankai Koya Line from Namba to Gokurakubashi (about 1 hr 40 min by rapid express; the 'Koya' limited express is faster), cable car to Koyasan Station (about 5 min), then Nankai Rinkan bus into town",
+   "freq_ja": "特急こうやは本数が少なく、指定席。時刻表で確かめます",
+   "freq_en": "Few 'Koya' limited expresses, all reserved; check the timetable",
+   "last_ja": "日帰りなら山上のバスとケーブルの最終を先に確かめます",
+   "last_en": "On a day trip, check the last bus and cable car down first",
+   "cost_ja": "「高野山・世界遺産きっぷ」なんば発 4,210円（特急付き 5,200円、2日間・山上バス乗り放題）",
+   "cost_en": "Koyasan World Heritage Ticket from Namba ¥4,210 (¥5,200 with the limited express; 2 days, buses included)",
+   "yen": 4210,
+   "season_ja": "紅葉は10月下旬〜11月上旬。冬は雪と寒さに注意",
+   "season_en": "Autumn colour late Oct–early Nov; winter is snowy and cold",
+   "src": [
+    "https://monomoney-living.com/koyasan-sekaiisan-kippu-2026/",
+    "https://ekitan.com/zh-tw/article/koya",
+    "https://toyokeizai.net/articles/-/795085"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "kitsune",
+   "name_ja": "きつねうどん",
+   "name_en": "Kitsune udon",
+   "what_ja": "甘く炊いた油揚げをのせたうどん。1893年創業の「うさみ亭マツバヤ」で、いなり寿司用の揚げを添えて出していたのを、客がうどんにのせて食べたのが始まりとされます。",
+   "what_en": "Udon topped with sweet simmered fried tofu. It is said to have started at Usamitei Matsubaya (founded 1893), where customers dropped the inari-sushi tofu served on the side into their noodles.",
+   "order_ja": "「きつね」で通じます。だしは昆布と削り節の薄い色",
+   "order_en": "Just say 'kitsune'; the broth is pale, made from kelp and bonito",
+   "where_ja": "南船場のうさみ亭マツバヤ、道頓堀の今井",
+   "where_en": "Usamitei Matsubaya in Minami-Senba, Imai on Dotonbori",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.daily.co.jp/society/life/2018/10/08/0011706220.shtml",
+    "https://news.nissyoku.co.jp/restaurant/tanakak20150527114725120"
+   ]
+  },
+  {
+   "id": "takoyaki",
+   "name_ja": "たこ焼き",
+   "name_en": "Takoyaki",
+   "what_ja": "1933年に玉出の「会津屋」が、ラジオ焼きにたこを入れて始めたとされます。会津屋はソースをかけない、だし味の生地です。",
+   "what_en": "Said to have begun in 1933 when Aizuya in Tamade put octopus into 'radio-yaki' batter balls. Aizuya's are seasoned in the batter and eaten without sauce.",
+   "order_ja": "6〜8個で500〜800円前後。ソースか、会津屋のような素焼きか",
+   "order_en": "About ¥500–800 for 6–8; with sauce, or plain in the Aizuya style",
+   "where_ja": "道頓堀の店先、会津屋なんばウォーク店（地下街）",
+   "where_en": "Dotonbori street counters; Aizuya's Namba Walk branch in the underground mall",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80028048",
+    "https://rurubu.jp/andmore/spot/80103074"
+   ]
+  },
+  {
+   "id": "okonomiyaki",
+   "name_ja": "お好み焼き",
+   "name_en": "Okonomiyaki",
+   "what_ja": "具を生地に混ぜて鉄板で焼く大阪の形。道頓堀の美津のは、1945年に焼け跡の鉄板1枚から始めた店で、山芋だけの生地の「山芋焼」が看板です。",
+   "what_en": "The Osaka way, with fillings mixed into the batter and cooked on a griddle. Mizuno on Dotonbori started on a single hotplate in the ruins in 1945; its signature yamaimo-yaki uses only grated yam for the batter.",
+   "order_ja": "豚玉が基本。美津のでは山芋焼",
+   "order_en": "Pork (butatama) is the default; at Mizuno, the yamaimo-yaki",
+   "where_ja": "道頓堀・千日前の鉄板の店",
+   "where_en": "Griddle restaurants on Dotonbori and in Sennichimae",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://r.gnavi.co.jp/k137800/",
+    "https://www.mapple.net/original/441877/"
+   ]
+  },
+  {
+   "id": "curry",
+   "name_ja": "自由軒の名物カレー",
+   "name_en": "Jiyuken's mixed curry",
+   "what_ja": "ご飯とルーを先に混ぜ、真ん中に生卵をのせて出すカレー。1910年創業の大阪で最初の洋食店の名物で、作家の織田作之助が好んだことで知られます。",
+   "what_en": "Curry with the rice and roux mixed together first and a raw egg on top — the signature of Jiyuken, Osaka's first Western-style restaurant (1910), and a favourite of writer Oda Sakunosuke.",
+   "order_ja": "「名物カレー」。ソースをかけて卵と混ぜて食べます",
+   "order_en": "Order the 'meibutsu curry'; add Worcestershire sauce and stir in the egg",
+   "where_ja": "難波千日前の自由軒 難波本店",
+   "where_en": "Jiyuken's Namba main shop in Sennichimae",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://allabout.co.jp/gm/gc/399401/",
+    "https://rurubu.jp/andmore/article/18036"
+   ]
+  },
+  {
+   "id": "kushikatsu",
+   "name_ja": "串カツ",
+   "name_en": "Kushikatsu",
+   "what_ja": "肉・野菜・魚介を串に刺して揚げ、共用のソースにくぐらせて食べます。ソースの二度づけは禁止で、足りなければ付け合わせのキャベツですくってかけます。",
+   "what_en": "Skewers of meat, vegetables and seafood deep-fried and dipped in shared sauce. No double-dipping: if you need more, scoop it on with the free cabbage.",
+   "order_ja": "牛串・れんこん・うずら・紅しょうがが定番",
+   "order_en": "Beef, lotus root, quail egg and red pickled ginger are the classics",
+   "where_ja": "新世界の総本店、道頓堀の店",
+   "where_en": "The original shops in Shinsekai, and branches on Dotonbori",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://macaro-ni.jp/31640",
+    "https://www.timeout.jp/osaka/ja/レストラン/kushikatsu-daruma-dotonbori"
+   ]
+  },
+  {
+   "id": "butaman",
+   "name_ja": "豚まん（551蓬莱）",
+   "name_en": "Butaman pork buns (551 Horai)",
+   "what_ja": "1945年に戎橋筋で創業した551蓬莱の豚まん。大阪で「豚まん」といえばこの店で、新幹線や空港の売り場で土産に買う人が多くいます。",
+   "what_en": "Pork buns from 551 Horai, founded on Ebisubashi-suji in 1945 — in Osaka, 'butaman' means these, and people buy boxes at stations and airports to take home.",
+   "order_ja": "豚まん（2個から）。本店だけで、店内の焼売・小籠包",
+   "order_en": "Pork buns (from two); dine-in shumai and xiaolongbao only at the main shop",
+   "where_ja": "戎橋筋の戎橋本店、新大阪駅・関西空港",
+   "where_en": "Main shop on Ebisubashi-suji; Shin-Osaka Station and Kansai Airport",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.walkerplus.com/article/116418/",
+    "https://www.jprime.jp/articles/-/13035"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "jiyuken",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "自由軒 難波本店",
+   "name_en": "Jiyuken (Namba main shop)",
+   "why_ja": "1910年創業、大阪で最初の西洋料理店とされます。混ぜカレーに生卵の「名物カレー」が看板です。",
+   "why_en": "Founded in 1910 and counted as Osaka's first Western-style restaurant; famous for its mixed curry topped with a raw egg.",
+   "order_ja": "名物カレー",
+   "order_en": "Meibutsu curry",
+   "price_ja": "800円前後",
+   "price_en": "About ¥800",
+   "hours_ja": "11:30〜21:00",
+   "hours_en": "11:30–21:00",
+   "closed_ja": "月曜（祝日なら火曜）",
+   "closed_en": "Mondays (Tuesday if Monday is a holiday)",
+   "station_ja": "なんば駅から徒歩約5分（千日前）",
+   "station_en": "About 5 min on foot from Namba Station (Sennichimae)",
+   "lat": 34.6655,
+   "lon": 135.5035,
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.hotpepper.jp/strJ000109353/",
+    "https://rurubu.jp/andmore/article/18036"
+   ]
+  },
+  {
+   "id": "matsubaya",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "うさみ亭マツバヤ",
+   "name_en": "Usamitei Matsubaya",
+   "why_ja": "1893年創業。きつねうどん発祥の店として知られます。",
+   "why_en": "Founded in 1893 and known as the birthplace of kitsune udon.",
+   "order_ja": "きつねうどん、おじやうどん",
+   "order_en": "Kitsune udon, or ojiya udon",
+   "hours_ja": "11:00〜19:00（金・土は19:30まで）",
+   "hours_en": "11:00–19:00 (to 19:30 Fri–Sat)",
+   "closed_ja": "日曜・祝日",
+   "closed_en": "Sundays and holidays",
+   "station_ja": "Osaka Metroの駅から徒歩約5分（南船場、御堂筋の東）",
+   "station_en": "About 5 min on foot from the nearest Osaka Metro station (Minami-Senba, east of Midosuji)",
+   "lat": 34.6788,
+   "lon": 135.5035,
+   "checked": "2026-12-30",
+   "src": [
+    "https://retty.me/restaurant/100000038898/",
+    "https://www.daily.co.jp/society/life/2018/10/08/0011706220.shtml"
+   ]
+  },
+  {
+   "id": "imai",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "道頓堀 今井 本店",
+   "name_en": "Dotonbori Imai (main shop)",
+   "why_ja": "1946年創業のうどんの店。道頓堀の真ん中で、だしの店として知られます。",
+   "why_en": "An udon house open since 1946 in the middle of Dotonbori, known for its dashi broth.",
+   "order_ja": "きつねうどん",
+   "order_en": "Kitsune udon",
+   "price_ja": "880円前後",
+   "price_en": "About ¥880",
+   "closed_ja": "水曜（祝日は営業）",
+   "closed_en": "Wednesdays (open on holidays)",
+   "station_ja": "なんば駅から徒歩約5分",
+   "station_en": "About 5 min on foot from Namba Station",
+   "lat": 34.6688,
+   "lon": 135.5028,
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.hotpepper.jp/strJ000109291/",
+    "https://www.mapple.net/article/6314/"
+   ]
+  },
+  {
+   "id": "mizuno",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "お好み焼 美津の",
+   "name_en": "Okonomiyaki Mizuno",
+   "why_ja": "1945年に焼け跡の鉄板1枚から始め、今は3代目。山芋だけで作る「山芋焼」が看板です。",
+   "why_en": "Started on a single hotplate in the post-war ruins in 1945 and now run by the third generation; signature yamaimo-yaki made with grated yam alone.",
+   "order_ja": "山芋焼、美津の焼",
+   "order_en": "Yamaimo-yaki, or the Mizuno-yaki",
+   "price_ja": "山芋焼 1,830円前後",
+   "price_en": "Yamaimo-yaki about ¥1,830",
+   "hours_ja": "11:00〜22:00",
+   "hours_en": "11:00–22:00",
+   "closed_ja": "木曜とする案内と無休とする案内があります",
+   "closed_en": "Listings differ (Thursdays, or no fixed closing day)",
+   "station_ja": "なんば駅から徒歩約5分",
+   "station_en": "About 5 min on foot from Namba Station",
+   "lat": 34.6686,
+   "lon": 135.5021,
+   "checked": "2026-12-30",
+   "src": [
+    "https://r.gnavi.co.jp/k137800/",
+    "https://www.mapple.net/original/441877/",
+    "https://retty.me/restaurant/100000014901/"
+   ]
+  },
+  {
+   "id": "hokkyokusei",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "北極星 心斎橋本店",
+   "name_en": "Hokkyokusei (Shinsaibashi main shop)",
+   "why_ja": "1922年に「パンヤの食堂」として創業。オムライス発祥の店として知られ、座敷のある古い建物です。",
+   "why_en": "Opened in 1922 as 'Panya no Shokudo' and known as the birthplace of omurice, in an old building with tatami rooms.",
+   "order_ja": "チキンオムライス",
+   "order_en": "Chicken omurice",
+   "price_ja": "1,000円台",
+   "price_en": "Around ¥1,000–1,500",
+   "hours_ja": "11:30〜21:30",
+   "hours_en": "11:30–21:30",
+   "closed_ja": "12月31日・1月1日",
+   "closed_en": "31 December and 1 January",
+   "station_ja": "Osaka Metroなんば駅から北へ徒歩約6〜7分",
+   "station_en": "About 6–7 min on foot north of Osaka Metro Namba Station",
+   "lat": 34.6705,
+   "lon": 135.4985,
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80028481",
+    "https://www.gltjp.com/ja/directory/item/15289"
+   ]
+  },
+  {
+   "id": "meotozenzai",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "夫婦善哉",
+   "name_en": "Meoto Zenzai",
+   "why_ja": "1883年開業のぜんざいの店。1人前を2つのお椀で出し、織田作之助の小説の題名にもなりました。",
+   "why_en": "A red-bean soup shop open since 1883 that serves each portion in two bowls; it gave its name to Oda Sakunosuke's novel.",
+   "order_ja": "ぜんざい（2椀で1人前）",
+   "order_en": "Zenzai (two bowls make one portion)",
+   "price_ja": "800円台",
+   "price_en": "About ¥800–900",
+   "hours_ja": "10:00〜22:00",
+   "hours_en": "10:00–22:00",
+   "closed_ja": "無休",
+   "closed_en": "Open daily",
+   "station_ja": "横丁の中、水掛不動の横",
+   "station_en": "Inside the alley, beside the water-splashed Fudo statue",
+   "lat": 34.6683,
+   "lon": 135.5021,
+   "checked": "2026-12-30",
+   "src": [
+    "https://cdn.gltjp.com/en/directory/item/15293/",
+    "https://tabi-mag.jp/os0148/"
+   ]
+  },
+  {
+   "id": "rikuro",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "りくろーおじさんの店 なんば本店",
+   "name_en": "Rikuro Ojisan (Namba main shop)",
+   "why_ja": "焼き上がるとベルを鳴らして知らせる、ふわふわの焼きたてチーズケーキの店。大阪府内だけに約11店です。",
+   "why_en": "The fluffy, fresh-baked cheesecake announced with a ringing bell when each batch comes out; around 11 shops, all in Osaka Prefecture.",
+   "order_ja": "焼きたてチーズケーキ（1ホール約18cm）。2階の喫茶で温かいもの",
+   "order_en": "Fresh-baked cheesecake (one 18 cm cake); eat it warm in the upstairs café",
+   "price_ja": "1ホール 800円台",
+   "price_en": "About ¥800–900 a cake",
+   "station_ja": "各線なんば駅から徒歩約5分",
+   "station_en": "About 5 min on foot from the Namba stations",
+   "lat": 34.6648,
+   "lon": 135.5035,
+   "checked": "2026-12-30",
+   "src": [
+    "https://hoshinoresorts.com/guide/area/kinki/osaka/osaka-osaka/rikuro/",
+    "https://macaro-ni.jp/163200",
+    "https://retty.me/restaurant/100000036307/"
+   ]
+  },
+  {
+   "id": "marufuku",
+   "type": "shop",
+   "cat": "cafe",
+   "name_ja": "丸福珈琲店 千日前本店",
+   "name_en": "Marufuku Coffee (Sennichimae main shop)",
+   "why_ja": "1934年創業の珈琲店。深煎りのコーヒーと、注文を受けてから銅板で1枚ずつ焼くホットケーキで知られます。",
+   "why_en": "A coffee house founded in 1934, known for dark-roast coffee and hotcakes cooked one at a time on a copper griddle.",
+   "order_ja": "ブレンド、ホットケーキ、自家製プリン",
+   "order_en": "House blend, hotcakes, homemade pudding",
+   "hours_ja": "8:00〜23:00",
+   "hours_en": "8:00–23:00",
+   "closed_ja": "無休（年末年始は変わります）",
+   "closed_en": "Open daily (New Year varies)",
+   "station_ja": "Osaka Metro日本橋駅から徒歩3分、なんば駅から徒歩5分",
+   "station_en": "3 min on foot from Nippombashi Station, 5 min from Namba",
+   "lat": 34.6658,
+   "lon": 135.5042,
+   "checked": "2026-12-30",
+   "src": [
+    "https://retty.me/restaurant/100000087834/",
+    "https://co-trip.jp/article/715216"
+   ]
+  },
+  {
+   "id": "arabiya",
+   "type": "shop",
+   "cat": "cafe",
+   "name_ja": "アラビヤコーヒー",
+   "name_en": "Arabiya Coffee",
+   "why_ja": "1951年創業の喫茶店。ターバンの男の看板はアラビアンナイトが題材です。",
+   "why_en": "A kissaten open since 1951, its turbaned-man sign inspired by the Arabian Nights.",
+   "order_ja": "ブレンドコーヒー、ホットサンド",
+   "order_en": "Blend coffee, hot sandwich",
+   "hours_ja": "12:00〜18:00（土日祝は10:00〜19:00）",
+   "hours_en": "12:00–18:00 (10:00–19:00 weekends and holidays)",
+   "closed_ja": "不定休",
+   "closed_en": "Irregular",
+   "station_ja": "Osaka Metroなんば駅14番出口から徒歩2分",
+   "station_en": "2 min on foot from Namba Station exit 14",
+   "lat": 34.6679,
+   "lon": 135.5027,
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80028676",
+    "https://s.tabelog.com/en/osaka/A2701/A270202/27001511/"
+   ]
+  },
+  {
+   "id": "american",
+   "type": "shop",
+   "cat": "cafe",
+   "name_ja": "純喫茶アメリカン",
+   "name_en": "Junkissa American",
+   "why_ja": "1946年創業、1950年から今の場所の喫茶店。昭和の内装と、最初から切り分けて出すホットケーキで知られます。",
+   "why_en": "Founded in 1946 and at this spot since 1950, known for its Showa-era interior and hotcakes served pre-cut and buttered.",
+   "order_ja": "ホットケーキ、ミックスジュース",
+   "order_en": "Hotcakes, mixed juice",
+   "hours_ja": "10:00〜21:45（火曜は21:15まで）",
+   "hours_en": "10:00–21:45 (to 21:15 Tuesdays)",
+   "closed_ja": "月3回の木曜（不定）",
+   "closed_en": "Three Thursdays a month (irregular)",
+   "station_ja": "なんば駅から徒歩約5分",
+   "station_en": "About 5 min on foot from Namba Station",
+   "lat": 34.6682,
+   "lon": 135.5029,
+   "checked": "2026-12-30",
+   "src": [
+    "https://tabelog.com/osaka/A2702/A270202/27005758/",
+    "https://rurubu.jp/andmore/article/19063"
+   ]
+  },
+  {
+   "id": "takoume",
+   "type": "shop",
+   "cat": "izakaya",
+   "name_ja": "たこ梅 本店",
+   "name_en": "Takoume (main shop)",
+   "why_ja": "1844年創業の関東煮（おでん）の店で、今は5代目。くじらの舌「さえずり」と、初代からの「たこ甘露煮」が名物です。",
+   "why_en": "A kantodaki (Osaka oden) bar founded in 1844, now in its fifth generation; famous for saezuri (whale tongue) and the founder's sweet-simmered octopus.",
+   "order_ja": "たこ甘露煮、さえずり、燗酒",
+   "order_en": "Tako kanroni, saezuri, warm sake",
+   "hours_ja": "16:00〜22:30",
+   "hours_en": "16:00–22:30",
+   "closed_ja": "年末年始",
+   "closed_en": "New Year holidays",
+   "station_ja": "日本橋駅から西へ徒歩約3分",
+   "station_en": "About 3 min on foot west of Nippombashi Station",
+   "lat": 34.6688,
+   "lon": 135.5045,
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.mec-h.com/town/mh-nanba/140",
+    "https://www.gltjp.com/ja/directory/item/19259/"
+   ]
+  },
+  {
+   "id": "daruma",
+   "type": "shop",
+   "cat": "izakaya",
+   "name_ja": "串かつだるま 道頓堀店",
+   "name_en": "Kushikatsu Daruma (Dotonbori)",
+   "why_ja": "1929年に新世界で創業した串カツの店の道頓堀の店。ソースの二度づけ禁止の店です。",
+   "why_en": "The Dotonbori branch of the kushikatsu house founded in Shinsekai in 1929 — home of the no-double-dipping rule.",
+   "order_ja": "元祖串かつ、どて焼き、生ビール",
+   "order_en": "Original kushikatsu, doteyaki beef stew, draught beer",
+   "hours_ja": "11:00〜22:30（土日祝は10:30から）",
+   "hours_en": "11:00–22:30 (from 10:30 weekends and holidays)",
+   "station_ja": "なんば駅から徒歩約5分",
+   "station_en": "About 5 min on foot from Namba Station",
+   "lat": 34.6687,
+   "lon": 135.5017,
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.timeout.jp/osaka/ja/レストラン/kushikatsu-daruma-dotonbori",
+    "https://www.gltjp.com/ja/directory/item/11883/"
+   ]
+  },
+  {
+   "id": "horai551",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "551蓬莱 戎橋本店",
+   "name_en": "551 Horai (Ebisubashi main shop)",
+   "why_ja": "1945年10月、終戦の2か月後に戎橋筋で創業。1日に平均17万個の豚まんを売ります。",
+   "why_en": "Founded on Ebisubashi-suji in October 1945, two months after the war ended; sells around 170,000 pork buns a day.",
+   "order_ja": "豚まん（2個入り〜）、持ち帰りのチルド",
+   "order_en": "Pork buns (boxes of two or more), chilled packs to take home",
+   "price_ja": "2個入り 300円台〜",
+   "price_en": "From the ¥300s for two",
+   "station_ja": "なんば駅から徒歩約3分（戎橋筋商店街）",
+   "station_en": "About 3 min on foot from Namba Station (Ebisubashi-suji arcade)",
+   "lat": 34.6672,
+   "lon": 135.5013,
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.walkerplus.com/article/116418/",
+    "https://aumo.jp/articles/59447"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "ebisu",
+   "months": [
+    1
+   ],
+   "name_ja": "十日戎（今宮戎神社）",
+   "name_en": "Toka Ebisu (Imamiya Ebisu Shrine)",
+   "when_ja": "毎年1月9〜11日（10日に宝恵駕行列）",
+   "when_en": "9–11 January every year (Hoekago parade on the 10th)",
+   "what_ja": "商売繁盛の福笹を求めて3日間で多くの人が参ります。参道に屋台が並び、7:00から翌1:00まで参拝できます。",
+   "what_en": "Crowds come for lucky bamboo branches over three days; stalls line the approach and the shrine is open 7:00 to 1:00.",
+   "src": [
+    "https://osaka-info.jp/event/imamiyaebisu-tokaebisu/"
+   ]
+  },
+  {
+   "id": "tsunahiki",
+   "months": [
+    1
+   ],
+   "name_ja": "綱引神事（難波八阪神社）",
+   "name_en": "Tsunahiki rope rite (Namba Yasaka Shrine)",
+   "when_ja": "1月の第3日曜",
+   "when_en": "Third Sunday of January",
+   "what_ja": "大蛇の形の綱を朝に作り、恵方に向けて引き合います。大阪市の無形民俗文化財。",
+   "what_en": "A serpent-shaped rope is made in the morning and pulled toward the year's lucky direction; an Osaka City intangible folk property.",
+   "src": [
+    "https://www.city.osaka.lg.jp/kyoiku/cmsfiles/contents/0000674/674603/12.pdf"
+   ]
+  },
+  {
+   "id": "sumo",
+   "months": [
+    3
+   ],
+   "name_ja": "大相撲三月場所（春場所）",
+   "name_en": "March Grand Sumo Tournament",
+   "when_ja": "3月の15日間（2027年は3月14日初日の予定）",
+   "when_en": "15 days in March (2027 scheduled to open 14 March)",
+   "what_ja": "なんばの南のエディオンアリーナ大阪（大阪府立体育会館）で開かれます。近年は会場での当日券がない年があり、前売りで買います。",
+   "what_en": "Held at EDION Arena Osaka (Osaka Prefectural Gymnasium) just south of Namba. In recent years there have been no on-the-day tickets at the venue — buy in advance.",
+   "src": [
+    "https://zaseki.music-mdata.com/event/df3av2w",
+    "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/sumo-r7march-ticket-information/blt6240467d6a1d3bbc"
+   ]
+  },
+  {
+   "id": "bunraku-season",
+   "months": [
+    1,
+    4,
+    11
+   ],
+   "name_ja": "文楽の本公演",
+   "name_en": "Bunraku main seasons",
+   "when_ja": "1月・4月・11月など",
+   "when_en": "January, April, November and other months",
+   "what_ja": "国立文楽劇場の本公演。この3か月は1幕だけ見られる幕見席が500円です。",
+   "what_en": "Main runs at the National Bunraku Theatre; in these three months single-act seats cost ¥500.",
+   "src": [
+    "https://earphoneguide.eg-gm.jp/n/n90d849d104a4"
+   ]
+  },
+  {
+   "id": "yasaka-summer",
+   "months": [
+    7
+   ],
+   "name_ja": "難波八阪神社の夏祭り",
+   "name_en": "Namba Yasaka summer festival",
+   "when_ja": "7月13・14日",
+   "when_en": "13–14 July",
+   "what_ja": "13日に道頓堀川の船渡御、14日に千日前・道頓堀・戎橋筋の陸渡御。",
+   "what_en": "A boat procession on the Dotonbori canal on the 13th and a street procession through Sennichimae, Dotonbori and Ebisubashi-suji on the 14th.",
+   "src": [
+    "https://tabi-mag.jp/os0336/"
+   ]
+  },
+  {
+   "id": "kishiwada-danjiri",
+   "months": [
+    9
+   ],
+   "name_ja": "岸和田だんじり祭（9月祭礼）",
+   "name_en": "Kishiwada Danjiri Festival (September)",
+   "when_ja": "敬老の日の前の土日（2026年は9月19・20日）",
+   "when_en": "The weekend before Respect for the Aged Day (19–20 September in 2026)",
+   "what_ja": "南海の岸和田駅・春木駅の周りで、だんじりが角を全速で曲がります。10月には山手地区の祭礼もあります。",
+   "what_en": "Floats take corners at full speed around Nankai's Kishiwada and Haruki stations; the inland districts hold their own festival in October.",
+   "src": [
+    "https://vegcale.com/2026/08/24/kishiwada-danjiri-matsuri-2026/",
+    "https://rurubu.jp/andmore/spot/20003275"
+   ]
+  },
+  {
+   "id": "shitennoji-market",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "name_ja": "四天王寺の大師会・太子会",
+   "name_en": "Shitennoji's monthly markets",
+   "when_ja": "毎月21日・22日",
+   "when_en": "The 21st and 22nd of every month",
+   "what_ja": "境内に骨董・古着・露店が並びます。曜日に関係なく日付で決まります。",
+   "what_en": "Antiques, old kimono and food stalls fill the grounds, on fixed dates whatever the weekday.",
+   "src": [
+    "https://www.veltra.com/jp/yokka/article/shitennouji-osaka-market/"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "five-stations",
+   "text_ja": "南海なんば、Osaka Metroなんば、近鉄・阪神の大阪難波、JR難波はそれぞれ別の駅です。乗り換えは改札を出て歩き、JR難波は少し離れています。",
+   "text_en": "Nankai Namba, Osaka Metro Namba, Kintetsu/Hanshin Osaka-Namba and JR Namba are separate stations. Transfers mean leaving the gates and walking, and JR Namba is a good distance away.",
+   "src": [
+    "https://www.nankai.co.jp/traffic/station/namba.html",
+    "https://www.jr-odekake.net/eki/transfer?id=0620833"
+   ]
+  },
+  {
+   "id": "kuromon-hours",
+   "text_ja": "黒門市場は平均で17時ごろには閉まり、日曜・祝日に休む店が多くあります。夜に行っても多くは閉まっています。",
+   "text_en": "Kuromon Market mostly closes by about 17:00 and many stalls shut on Sundays and holidays — at night it is largely shuttered.",
+   "src": [
+    "https://www.mapple.net/article/4562/"
+   ]
+  },
+  {
+   "id": "cruise-ticket",
+   "text_ja": "とんぼりリバークルーズの切符は当日だけで、10:00から売ります。夜の便は早くに売り切れます。",
+   "text_en": "Tombori River Cruise tickets are same-day only, on sale from 10:00, and evening sailings sell out early.",
+   "src": [
+    "https://osaka-info.jp/spot/tombori-river-cruise/",
+    "https://rurubu.jp/andmore/spot/80028625"
+   ]
+  },
+  {
+   "id": "double-dip",
+   "text_ja": "串カツのソースはほかの客と共用で、二度づけは禁止です（1929年創業の「串かつだるま」などの決まり）。かじった串をもう一度つけないこと。",
+   "text_en": "Kushikatsu sauce is shared with other customers — the rule at places like Daruma (founded 1929) — so never dip a skewer again once you have bitten it.",
+   "src": [
+    "https://macaro-ni.jp/31640"
+   ]
+  },
+  {
+   "id": "sunday-closed",
+   "text_ja": "きつねうどん発祥のうさみ亭マツバヤは日曜・祝日、自由軒は月曜、今井は水曜が休みです。",
+   "text_en": "Usamitei Matsubaya (birthplace of kitsune udon) closes Sundays and holidays, Jiyuken Mondays and Imai Wednesdays.",
+   "src": [
+    "https://retty.me/restaurant/100000038898/",
+    "https://www.hotpepper.jp/strJ000109353/",
+    "https://www.hotpepper.jp/strJ000109291/"
+   ]
+  },
+  {
+   "id": "sumo-tickets",
+   "text_ja": "3月の大相撲は、会場での当日券がない年があります。前売りが売り切れていることも多く、早めに買います。",
+   "text_en": "For March sumo, some years have no tickets sold at the door, and advance seats often sell out — buy early.",
+   "src": [
+    "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/sumo-r7march-ticket-information/blt6240467d6a1d3bbc"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "ミナミを食べ歩く半日",
+   "title_en": "Half a day eating through Minami",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "黒門市場（日本橋駅10番出口）で焼き魚介や果物",
+     "x_en": "Kuromon Market (Nippombashi exit 10) for grilled seafood and fruit"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "道具屋筋で包丁・食品サンプルを見る",
+     "x_en": "Doguyasuji for knives and plastic food samples"
+    },
+    {
+     "t": "11:45",
+     "x_ja": "自由軒で名物カレー（月曜休み）",
+     "x_en": "Meibutsu curry at Jiyuken (closed Mondays)"
+    },
+    {
+     "t": "12:45",
+     "x_ja": "法善寺横丁の水掛不動、夫婦善哉でぜんざい",
+     "x_en": "The water-splashed Fudo at Hozenji, then zenzai at Meoto Zenzai"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "戎橋でグリコの看板、551蓬莱で豚まんを買って帰る",
+     "x_en": "Glico sign from Ebisu-bashi, and pork buns from 551 Horai to go"
+    }
+   ],
+   "src": [
+    "https://www.mapple.net/article/4562/",
+    "https://osaka-info.jp/spot/sennichimae-doguyasuji-shopping-street/",
+    "https://allabout.co.jp/gm/gc/399401/"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "ミナミから住吉・堺へ1日",
+   "title_en": "A full day from Minami to Sumiyoshi and Sakai",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "丸福珈琲店でホットケーキのモーニング",
+     "x_en": "Hotcake breakfast at Marufuku Coffee"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "南海本線の普通で住吉大社駅へ。反橋を渡って参拝",
+     "x_en": "Nankai local to Sumiyoshitaisha; cross the Sorihashi bridge to the shrine"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "阪堺電車で妙国寺前へ。堺伝匠館で包丁",
+     "x_en": "Hankai tram to Myokokuji-mae and Sakai knives at the Denshokan"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "百舌鳥へ。仁徳天皇陵の拝所と堺市役所21階の展望室",
+     "x_en": "On to Mozu: the Nintoku tomb's worship point and the Sakai City Hall 21st-floor observatory"
+    },
+    {
+     "t": "16:30",
+     "x_ja": "難波へ戻り、うさみ亭マツバヤか今井できつねうどん",
+     "x_en": "Back to Namba for kitsune udon at Matsubaya or Imai"
+    },
+    {
+     "t": "19:00",
+     "x_ja": "とんぼりリバークルーズ（昼に買った夕方の便）",
+     "x_en": "Tombori River Cruise on the evening slot bought earlier"
+    }
+   ],
+   "src": [
+    "https://osaka-info.jp/spot/sumiyoshitaisha/",
+    "https://osaka-info.jp/experience/ja/osaka/spot/366",
+    "https://www.city.sakai.lg.jp/kanko/rekishi/dkofun/tansaku/nintokutenno.html"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日のアーケードと地下",
+   "title_en": "Rainy day under the arcades",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "心斎橋筋商店街を北へ（屋根の下）",
+     "x_en": "Walk north up the covered Shinsaibashi-suji"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "北極星でオムライス",
+     "x_en": "Omurice at Hokkyokusei"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "なんばウォーク（地下街）の会津屋でたこ焼き",
+     "x_en": "Takoyaki at Aizuya in the Namba Walk underground mall"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "国立文楽劇場で一幕見（公演月）",
+     "x_en": "A single act at the National Bunraku Theatre (in performance months)"
+    },
+    {
+     "t": "16:30",
+     "x_ja": "千日前のアーケードで純喫茶アメリカンのホットケーキ",
+     "x_en": "Hotcakes at Junkissa American in the Sennichimae arcade"
+    }
+   ],
+   "src": [
+    "https://rurubu.jp/andmore/spot/80028481",
+    "https://rurubu.jp/andmore/spot/80103074",
+    "https://earphoneguide.eg-gm.jp/n/n90d849d104a4"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "ミナミの夜",
+   "title_en": "An evening in Minami",
+   "steps": [
+    {
+     "t": "17:00",
+     "x_ja": "あべのハルカス300で夕景（御堂筋線で7分）",
+     "x_en": "Sunset at Harukas 300 (7 min on the Midosuji Line)"
+    },
+    {
+     "t": "18:30",
+     "x_ja": "たこ梅で関東煮とたこ甘露煮、燗酒",
+     "x_en": "Kantodaki oden, sweet octopus and warm sake at Takoume"
+    },
+    {
+     "t": "20:00",
+     "x_ja": "法善寺横丁の灯りの路地を歩く",
+     "x_en": "Walk the lantern-lit lanes of Hozenji Yokocho"
+    },
+    {
+     "t": "20:30",
+     "x_ja": "裏なんば（千日前通の南、高島屋と黒門市場の間）の立ち飲み",
+     "x_en": "Standing bars in Ura-Namba, between Takashimaya and Kuromon south of Sennichimae-dori"
+    },
+    {
+     "t": "22:00",
+     "x_ja": "とんぼりリバーウォークから夜の看板を見て帰る",
+     "x_en": "End on the Tombori Riverwalk under the lit signs"
+    }
+   ],
+   "src": [
+    "https://www.mec-h.com/town/mh-nanba/140",
+    "https://tabelog.com/matome/5600/",
+    "https://www.trvlogue.com/ja/harukas-300-osaka-tickets-review"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "ebisubashi",
+   "name_ja": "戎橋（グリコの看板）",
+   "name_en": "Ebisu-bashi bridge (Glico sign)",
+   "text_ja": "道頓堀川に架かる橋の上から、グリコの看板と両岸の看板を正面に見ます。",
+   "text_en": "From the bridge over the canal you face the Glico runner and the signs on both banks.",
+   "best_ja": "日没後（看板の点灯後）。週末の夜は非常に混みます",
+   "best_en": "After dark once the signs are lit; packed on weekend nights",
+   "src": [
+    "https://osaka-info.jp/spot/tombori-river-cruise/"
+   ]
+  },
+  {
+   "id": "harukas-view",
+   "name_ja": "あべのハルカス300",
+   "name_en": "Harukas 300",
+   "text_ja": "地上300mから大阪平野を見渡す展望台。御堂筋線で7分。",
+   "text_en": "An observation deck 300 m above the Osaka plain, 7 minutes away on the Midosuji Line.",
+   "best_ja": "日没の30分前から。22:00まで",
+   "best_en": "From 30 minutes before sunset; open to 22:00",
+   "src": [
+    "https://www.trvlogue.com/ja/harukas-300-osaka-tickets-review"
+   ]
+  },
+  {
+   "id": "sakai-cityhall",
+   "name_ja": "堺市役所21階の展望室",
+   "name_en": "Sakai City Hall 21st-floor observatory",
+   "text_ja": "仁徳天皇陵古墳など百舌鳥古墳群を上から見られる場所。地上からは森にしか見えない古墳の形が分かります。",
+   "text_en": "The place to see the Mozu tombs from above — from the ground the Nintoku tomb looks like nothing more than a forest.",
+   "best_ja": "晴れた昼",
+   "best_en": "Clear daytime",
+   "src": [
+    "https://www.city.sakai.lg.jp/kanko/rekishi/dkofun/tansaku/nintokutenno.html"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "doguyasuji",
+   "name_ja": "千日前道具屋筋商店街",
+   "name_en": "Sennichimae Doguyasuji",
+   "text_ja": "全長約150mのアーケードに、包丁・食器・のれん・食品サンプルなど料理の道具の店が約50店。海外の料理人も包丁を買いに来ます。食品サンプル作りの体験ができる店もあります。",
+   "text_en": "A 150 m arcade of about 50 kitchenware shops — knives, tableware, noren curtains, plastic food samples — where chefs from abroad come for knives; some shops run sample-making workshops.",
+   "src": [
+    "https://osaka-info.jp/spot/sennichimae-doguyasuji-shopping-street/",
+    "https://rurubu.jp/andmore/spot/80028545"
+   ]
+  },
+  {
+   "id": "uranamba",
+   "name_ja": "裏なんば",
+   "name_en": "Ura-Namba",
+   "text_ja": "北は千日前通、南はなんさん通、西は高島屋、東は黒門市場に囲まれた一帯の通称。立ち飲み・小さな居酒屋が集まり、深夜まで開く店があります。",
+   "text_en": "The nickname for the blocks bounded by Sennichimae-dori, Nansan-dori, Takashimaya and Kuromon Market — packed with standing bars and small izakaya, some open past midnight.",
+   "src": [
+    "https://tabelog.com/matome/5600/",
+    "https://www.walkerplus.com/article/143378/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-zenzai",
+   "text_ja": "法善寺横丁で水掛不動にお参りし、夫婦善哉でぜんざい（2椀で1人前）。",
+   "text_en": "Splash the Fudo at Hozenji, then a two-bowl zenzai at Meoto Zenzai.",
+   "src": [
+    "https://cdn.gltjp.com/en/directory/item/15293/"
+   ]
+  },
+  {
+   "id": "mh-cruise",
+   "text_ja": "とんぼりリバークルーズで約20分、川から看板を見る（大人2,000円）。",
+   "text_en": "Twenty minutes on the Tombori River Cruise to see the signs from the water (adults ¥2,000).",
+   "src": [
+    "https://osaka-info.jp/spot/tombori-river-cruise/"
+   ]
+  },
+  {
+   "id": "mh-dogu",
+   "text_ja": "道具屋筋で包丁を選ぶ。なんば駅から徒歩約3〜5分。",
+   "text_en": "Pick out a knife on Doguyasuji, 3–5 minutes on foot from Namba Station.",
+   "src": [
+    "https://osaka-info.jp/spot/sennichimae-doguyasuji-shopping-street/"
+   ]
+  },
+  {
+   "id": "mh-551",
+   "text_ja": "帰る前に戎橋本店で551の豚まんを買う。本店だけの焼売・小籠包も。",
+   "text_en": "Grab 551 pork buns at the Ebisubashi main shop before you leave — the dine-in shumai and xiaolongbao are main-shop only.",
+   "src": [
+    "https://aumo.jp/articles/59447"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-sorihashi",
+   "text_ja": "住吉大社の反橋は最大48度の傾きで、ベビーカー・車いすでは渡れません。横の平らな道から本殿へ回れます。",
+   "text_en": "Sumiyoshi Taisha's Sorihashi arches as steeply as 48 degrees and is impassable with strollers or wheelchairs; flat paths beside it lead to the main halls.",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R3-00129.html",
+    "https://osaka-info.jp/spot/sumiyoshitaisha/"
+   ]
+  },
+  {
+   "id": "acc-ebisubashi",
+   "text_ja": "戎橋と道頓堀は週末の夜に非常に混み、ベビーカーは進みにくくなります。川沿いの遊歩道（とんぼりリバーウォーク）のほうが空いています。",
+   "text_en": "Ebisu-bashi and Dotonbori get extremely crowded on weekend nights, hard going with a stroller; the riverside Tombori Riverwalk is less congested.",
+   "src": [
+    "https://osaka-info.jp/spot/tombori-river-cruise/",
+    "https://rurubu.jp/andmore/spot/80028625"
+   ]
+  },
+  {
+   "id": "acc-transfer",
+   "text_ja": "なんばの5つの駅の乗り換えは改札を出て地下街を歩きます。エレベーターの位置は各社の駅の案内で確かめます。",
+   "text_en": "Transfers between the five Namba stations mean exiting and walking through underground malls; check each operator's station map for lifts.",
+   "src": [
+    "https://www.nankai.co.jp/traffic/station/namba.html"
+   ]
+  }
+ ]
+}

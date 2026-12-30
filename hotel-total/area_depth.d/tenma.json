@@ -1,0 +1,800 @@
+{
+ "town_ja": [
+  "梅田の東隣、949年創建の大阪天満宮の門前町から育った下町。南北約2.6km・約600店の天神橋筋商店街が背骨で、端から端まで歩くと約40分かかります。",
+  "JR天満駅のまわりは昼から開く立ち飲み・大衆酒場の飲み屋街、西の中崎町は長屋を改装したカフェの路地。7月24・25日は天神祭、4月は南の造幣局で桜の通り抜け（事前申し込み制）。",
+  "食は1955年創業の中村屋のコロッケ（1個90円の掲載）、1954年創業とされる寿司の春駒、商店街の天神こんぶ。安くて量が多く、現金だけの店が多い街です。"
+ ],
+ "town_en": [
+  "Next door to Umeda, an old downtown that grew around Osaka Tenmangu, founded in 949. Its spine is the 2.6 km, 600-shop Tenjinbashi-suji arcade — about 40 min end to end.",
+  "Round JR Tenma Station are standing bars and taverns open from midday; to the west, Nakazakicho's lanes of row-house cafés. The Tenjin Festival fills 24–25 July, and in April the Mint to the south opens its cherry walk (booking required).",
+  "Eat Nakamuraya's croquettes (founded 1955, listed at ¥90 each), sushi at Harukoma (said to date from 1954) and the arcade's kelp snacks — cheap, generous and often cash only."
+ ],
+ "sight_notes": {
+  "tenjinbashisuji": {
+   "tip_ja": "南の天神橋1丁目（大阪天満宮の門前）から北の6丁目へ歩くと、天満駅の飲み屋街と今昔館で終わります。",
+   "tip_en": "Walk north from 1-chome by the shrine to 6-chome; you finish at Tenma's bar streets and the housing museum.",
+   "miss_ja": "中村屋は昭和30年（1955年）創業で、冷めてもおいしいコロッケを持ち帰りで買う人が多い店です。",
+   "miss_en": "Nakamuraya (1955) sells croquettes that taste good even cold — most people buy them to take away.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/11625/",
+    "https://www.mapple.net/article/5333/",
+    "https://www.walkerplus.com/article/1006767/"
+   ]
+  },
+  "tenmangu": {
+   "tip_ja": "毎月25日は道真の縁日。1月25日前後の「初天神梅花祭」（2026年は1月24・25日）では梅の枝を供えます。",
+   "tip_en": "The 25th of each month is Michizane's day; around 25 January the Hatsu-Tenjin plum festival offers plum branches (24–25 Jan in 2026).",
+   "miss_ja": "本殿は2025年8月から屋根の葺き替え工事で覆い屋に覆われています。",
+   "miss_en": "The main hall has been under a roofing cover since August 2025.",
+   "src": [
+    "https://osaka-info.jp/event/osakatenmangu-hatutenjinbaikasai/",
+    "https://www.gltjp.com/ja/directory/item/12016/",
+    "https://tabi-mag.jp/os0075"
+   ]
+  },
+  "konjyakukan": {
+   "tip_ja": "Osaka Metro谷町線・堺筋線と阪急の天神橋筋六丁目駅3号出口から直結。",
+   "tip_en": "Directly linked to exit 3 of Tenjinbashisuji 6-chome Station (Tanimachi, Sakaisuji and Hankyu lines).",
+   "miss_ja": "2026年9月1日〜12月31日は館内改修で休館。再開の日は公式で確かめます。",
+   "miss_en": "Closed for renovation 1 Sep–31 Dec 2026; confirm the reopening date officially.",
+   "src": [
+    "https://www.museum.or.jp/museum/11495",
+    "https://osaka-info.jp/spot/osaka-museum-housing-living/"
+   ]
+  },
+  "tenma-bars": {
+   "tip_ja": "昼から開く店が多く、夕方の早い時間なら席が空いています。大衆酒場ぎふや天満店は11:30からの掲載。",
+   "tip_en": "Many places open at midday; early evening is the easy time to get a seat — Gifuya's Tenma branch lists an 11:30 opening.",
+   "src": [
+    "https://aumo.jp/articles/51617"
+   ]
+  },
+  "nakazakicho": {
+   "tip_ja": "Osaka Metro谷町線の中崎町駅が最寄り。店は昼前から夕方が多く、月曜・火曜は休む店が目立ちます。",
+   "tip_en": "Nearest station is Nakazakicho on the Tanimachi Line; shops mostly keep late-morning-to-evening hours.",
+   "src": [
+    "https://co-trip.jp/article/705128",
+    "https://www.mapple.net/original/362574/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "mint",
+   "band": "walk",
+   "name_ja": "造幣局 桜の通り抜け",
+   "name_en": "Japan Mint cherry walk",
+   "short_ja": "4月の1週間だけの桜の並木",
+   "short_en": "A week of cherry blossom in April",
+   "kind_label_ja": "桜",
+   "kind_label_en": "Cherry blossom",
+   "lat": 34.6985,
+   "lon": 135.5215,
+   "min": 15,
+   "what_ja": "大川沿いの造幣局の構内、南門から北門まで約560mを一方通行で歩く桜の並木。約140品種・330本余りで、八重桜が多く、ソメイヨシノより遅く咲きます。",
+   "what_en": "A one-way, 560 m walk through the Mint's riverside grounds under about 330 trees of some 140 varieties — mostly double-flowered, blooming after the somei-yoshino.",
+   "do_ja": [
+    "南門（天満橋側）から北門へ歩く",
+    "夜桜の時間に行く"
+   ],
+   "do_en": [
+    "Walk from the south gate (Tenmabashi side) to the north",
+    "Go in the evening for the lit-up trees"
+   ],
+   "route_ja": "天神橋筋を南へ、天満橋を渡って大川沿いを東へ徒歩約15分。京阪・地下鉄の天満橋駅から徒歩約15分",
+   "route_en": "Walk south down the arcade and east along the Okawa river, about 15 min; or about 15 min from Tenmabashi Station",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "2026年は4月9〜15日。造幣局の専用サイトで事前申し込み（3月中旬受付開始）、申し込みのない人は入れません",
+   "last_en": "9–15 April in 2026; advance booking on the Mint's site from mid-March — no walk-ins",
+   "cost_ja": "無料（申し込み制）",
+   "cost_en": "Free (booking required)",
+   "yen": 0,
+   "season_ja": "4月中旬の1週間",
+   "season_en": "One week in mid-April",
+   "src": [
+    "https://kumanichi.com/articles/1966401",
+    "https://matcha-jp.com/jp/23484"
+   ]
+  },
+  {
+   "id": "ohatsu",
+   "band": "walk",
+   "name_ja": "露天神社（お初天神）",
+   "name_en": "Ohatsu Tenjin",
+   "short_ja": "『曽根崎心中』の舞台",
+   "short_en": "Setting of a famous love-suicide play",
+   "kind_label_ja": "神社",
+   "kind_label_en": "Shrine",
+   "lat": 34.7003,
+   "lon": 135.5003,
+   "min": 15,
+   "what_ja": "1703年の心中事件を近松門左衛門が『曽根崎心中』にし、主人公お初の名で呼ばれる神社。毎月第1金曜に蚤の市。",
+   "what_en": "The shrine of the 1703 love suicide dramatised by Chikamatsu, named after its heroine; flea market on first Fridays.",
+   "do_ja": [
+    "お初と徳兵衛の像",
+    "第1金曜の蚤の市"
+   ],
+   "do_en": [
+    "Statue of Ohatsu and Tokubei",
+    "First-Friday flea market"
+   ],
+   "route_ja": "中崎町から南へ歩いて約10分。Osaka Metro谷町線で中崎町から東梅田（1駅）、徒歩3分",
+   "route_en": "About 10 min south on foot from Nakazakicho, or one stop on the Tanimachi Line to Higashi-Umeda, then 3 min",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "境内はいつでも入れます",
+   "last_en": "Grounds always open",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "yen": 0,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tabi-mag.jp/os0073/",
+    "https://osaka-info.jp/spot/tsuyutenjinja/"
+   ],
+   "area": "umeda"
+  },
+  {
+   "id": "nakanoshima",
+   "band": "30",
+   "name_ja": "中之島（大阪市中央公会堂）",
+   "name_en": "Nakanoshima (Central Public Hall)",
+   "short_ja": "川の中洲の赤れんがの公会堂",
+   "short_en": "Red-brick hall on a river island",
+   "kind_label_ja": "近代建築・公園",
+   "kind_label_en": "Modern heritage & park",
+   "lat": 34.6925,
+   "lon": 135.5045,
+   "min": 10,
+   "what_ja": "大川の下流の中洲。1918年完成の赤れんがの中央公会堂は国の重要文化財で、地下1階は無料で見学できます。東の端の中之島公園にバラ園。",
+   "what_en": "The island downstream on the river: the red-brick Central Public Hall (1918) is an Important Cultural Property with a free basement exhibition; rose garden at the park's east end.",
+   "do_ja": [
+    "公会堂の地下",
+    "中之島公園のバラ園"
+   ],
+   "do_en": [
+    "The hall's basement",
+    "Nakanoshima Park rose garden"
+   ],
+   "route_ja": "天神橋筋を南へ、天神橋を渡って中之島公園へ徒歩約15分。または堺筋線で扇町から北浜（2駅）",
+   "route_en": "Walk south over Tenjin-bashi into Nakanoshima Park, about 15 min; or Sakaisuji Line two stops from Ogimachi to Kitahama",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "公会堂は9:30〜21:30。第4火曜休み",
+   "last_en": "Hall 9:30–21:30; closed fourth Tuesday",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "yen": 0,
+   "season_ja": "バラは5月と10月",
+   "season_en": "Roses in May and October",
+   "src": [
+    "https://osaka-info.jp/spot/osaka-central-public-hall/",
+    "https://www.mlit.go.jp/tagengo-db/R4-00631.html"
+   ],
+   "area": "nakanoshima"
+  },
+  {
+   "id": "osakajo",
+   "band": "30",
+   "name_ja": "大阪城",
+   "name_en": "Osaka Castle",
+   "short_ja": "石垣と堀の大きな城跡",
+   "short_en": "Vast walls and moats",
+   "kind_label_ja": "城",
+   "kind_label_en": "Castle",
+   "lat": 34.6873,
+   "lon": 135.5262,
+   "min": 8,
+   "what_ja": "豊臣秀吉が築き、徳川が築き直した城の跡。今の天守は1931年に市民の寄付で復興した3代目で、中は博物館です。",
+   "what_en": "Hideyoshi's castle rebuilt by the Tokugawa; the 1931 keep is a museum.",
+   "do_ja": [
+    "大阪城公園を歩いて天守へ",
+    "天守閣と豊臣石垣館"
+   ],
+   "do_en": [
+    "Walk the park to the keep",
+    "The keep and stone-wall museum"
+   ],
+   "route_ja": "JR大阪環状線で天満から大阪城公園（3駅）、公園を歩いて天守へ",
+   "route_en": "JR Loop Line three stops from Tenma to Osakajokoen, then walk through the park",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "天守閣は9:00〜18:00ごろ、12月28日〜1月1日は休み",
+   "last_en": "Keep about 9:00–18:00; closed 28 Dec–1 Jan",
+   "cost_ja": "大人1,200円、中学生以下無料",
+   "cost_en": "¥1,200; free for 15 and under",
+   "yen": 1200,
+   "season_ja": "桜は3月下旬〜4月上旬",
+   "season_en": "Cherry blossom late March–early April",
+   "src": [
+    "https://www.city.osaka.lg.jp/hodoshiryo/keizaisenryaku/0000687376.html",
+    "https://www.museum.or.jp/museum/5368"
+   ],
+   "area": "kyobashi"
+  },
+  {
+   "id": "kitashinchi",
+   "band": "walk",
+   "name_ja": "北新地",
+   "name_en": "Kitashinchi",
+   "short_ja": "江戸時代からの夜の街",
+   "short_en": "Osaka's grown-up night quarter",
+   "kind_label_ja": "夜の街",
+   "kind_label_en": "Night quarter",
+   "lat": 34.6975,
+   "lon": 135.4975,
+   "min": 15,
+   "what_ja": "梅田の南の、料亭・鮨・バーが約3,000軒といわれる街。1918年神戸創業のバーの流れをくむサンボアの氷なしのハイボール。",
+   "what_en": "The night quarter south of Umeda with an estimated 3,000 restaurants and bars; try the iceless highball at a Samboa bar, a lineage begun in Kobe in 1918.",
+   "do_ja": [
+    "堂島サンボアでハイボール",
+    "堂島米市場跡"
+   ],
+   "do_en": [
+    "Highball at Dojima Samboa",
+    "Dojima Rice Exchange site"
+   ],
+   "route_ja": "JR東西線で大阪天満宮から北新地（1駅）",
+   "route_en": "JR Tozai Line one stop from Osakatenmangu to Kitashinchi",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "日曜・祝日は多くの店が休み",
+   "last_en": "Many places closed Sun and holidays",
+   "cost_ja": "バー1杯1,000円前後から",
+   "cost_en": "Bar drinks from about ¥1,000",
+   "yen": 1000,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://osaka-info.jp/spot/kitashinchi/",
+    "https://www.kobe-np.co.jp/news/keizai/202106/sp/0014447160.shtml"
+   ],
+   "area": "kitashinchi"
+  },
+  {
+   "id": "shinsekai",
+   "band": "30",
+   "name_ja": "新世界・通天閣",
+   "name_en": "Shinsekai & Tsutenkaku",
+   "short_ja": "串カツ発祥の下町",
+   "short_en": "Old downtown where kushikatsu began",
+   "kind_label_ja": "下町・展望塔",
+   "kind_label_en": "Old downtown & tower",
+   "lat": 34.6525,
+   "lon": 135.5063,
+   "min": 15,
+   "what_ja": "通天閣の足元の下町。1929年創業の「串かつだるま」の総本店があります。",
+   "what_en": "The old downtown below Tsutenkaku, home of Kushikatsu Daruma (1929).",
+   "do_ja": [
+    "だるまで串カツ",
+    "ジャンジャン横丁"
+   ],
+   "do_en": [
+    "Kushikatsu at Daruma",
+    "Jan-Jan Yokocho"
+   ],
+   "route_ja": "Osaka Metro堺筋線で扇町から恵美須町（乗り換えなし）、3番出口から徒歩約3分",
+   "route_en": "Sakaisuji Line from Ogimachi to Ebisucho without changing, 3 min from exit 3",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "店は夜まで",
+   "last_en": "Open into the evening",
+   "cost_ja": "電車240円前後",
+   "cost_en": "About ¥240",
+   "yen": 240,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/11883/",
+    "https://macaro-ni.jp/31640"
+   ],
+   "area": "shin-imamiya"
+  },
+  {
+   "id": "kyoto",
+   "band": "90",
+   "name_ja": "京都（阪急で河原町へ）",
+   "name_en": "Kyoto (Hankyu to Kawaramachi)",
+   "short_ja": "天神橋筋六丁目から阪急",
+   "short_en": "Hankyu from Tenjinbashisuji 6-chome",
+   "kind_label_ja": "古都",
+   "kind_label_en": "Old capital",
+   "lat": 35.0037,
+   "lon": 135.7692,
+   "min": 50,
+   "what_ja": "天神橋筋六丁目は阪急千里線の駅で、淡路で京都線に乗り換えると京都河原町（四条河原町・祇園の入口）まで行けます。",
+   "what_en": "Tenjinbashisuji 6-chome is a Hankyu Senri Line station; change at Awaji for the Kyoto Line to Kyoto-kawaramachi, the gateway to Shijo and Gion.",
+   "do_ja": [
+    "祇園と八坂神社",
+    "錦市場"
+   ],
+   "do_en": [
+    "Gion and Yasaka Shrine",
+    "Nishiki Market"
+   ],
+   "route_ja": "阪急千里線で天神橋筋六丁目から淡路、京都線の特急に乗り換えて京都河原町",
+   "route_en": "Hankyu Senri Line from Tenjinbashisuji 6-chome to Awaji, then a Kyoto Line limited express to Kyoto-kawaramachi",
+   "freq_ja": "特急は1時間に数本。時刻表で確かめます",
+   "freq_en": "Several limited expresses an hour; check the timetable",
+   "last_ja": "夜まで本数があります",
+   "last_en": "Trains run late",
+   "cost_ja": "片道400円台",
+   "cost_en": "About ¥400–500",
+   "yen": 450,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-5635/st-5128"
+   ],
+   "area": "gion"
+  }
+ ],
+ "food": [
+  {
+   "id": "korokke",
+   "name_ja": "コロッケ（中村屋）",
+   "name_en": "Croquettes (Nakamuraya)",
+   "what_ja": "1955年創業の精肉店の流れの惣菜の店。冷めてもおいしいとされ、1個ずつ買って歩きながら食べる人が多い。",
+   "what_en": "A deli founded in 1955 whose croquettes are said to be good even cold; people buy them one at a time to eat on the go.",
+   "order_ja": "コロッケ（1個90円の掲載）",
+   "order_en": "Croquette (listed at ¥90 each)",
+   "where_ja": "天神橋2丁目の中村屋",
+   "where_en": "Nakamuraya, Tenjinbashi 2-chome",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.mapple.net/article/5333/",
+    "https://www.walkerplus.com/article/1006767/"
+   ]
+  },
+  {
+   "id": "sushi",
+   "name_ja": "町の寿司（春駒）",
+   "name_en": "Neighbourhood sushi (Harukoma)",
+   "what_ja": "天神橋筋で一番古い寿司店とされる春駒。1皿2貫110円からの掲載があり、行列ができます。",
+   "what_en": "Harukoma, said to be the oldest sushi bar on the arcade, has listings from ¥110 a plate of two and draws queues.",
+   "order_ja": "握りの盛り合わせ、旬の魚",
+   "order_en": "Assorted nigiri, seasonal fish",
+   "where_ja": "天神橋5丁目の春駒 本店",
+   "where_en": "Harukoma main shop, Tenjinbashi 5-chome",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://retty.me/restaurant/100000007501/",
+    "https://co-trip.jp/spot/48670"
+   ]
+  },
+  {
+   "id": "tachinomi",
+   "name_ja": "立ち飲み",
+   "name_en": "Standing bars",
+   "what_ja": "天満駅の周りに、立って飲む安い酒場が多く、昼から開く店もあります。",
+   "what_en": "Cheap standing bars cluster around Tenma Station, some open from midday.",
+   "order_ja": "生ビールと、串カツや刺身の小皿",
+   "order_en": "Draft beer with small plates of kushikatsu or sashimi",
+   "where_ja": "JR天満駅の北と東の路地",
+   "where_en": "Lanes north and east of JR Tenma",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://aumo.jp/articles/51617"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "nakamuraya",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "中村屋",
+   "name_en": "Nakamuraya",
+   "why_ja": "昭和30年（1955年）創業のコロッケの店。持ち帰りの客が列を作ります。",
+   "why_en": "Croquette shop founded in 1955; take-away queues are routine.",
+   "order_ja": "コロッケ",
+   "order_en": "Croquette",
+   "price_ja": "1個90円（掲載時）",
+   "price_en": "¥90 each (at time of listing)",
+   "station_ja": "Osaka Metro南森町駅・JR大阪天満宮駅から北へ徒歩約5分（天神橋2丁目）",
+   "station_en": "About 5 min north of Minami-morimachi / JR Osakatenmangu (Tenjinbashi 2-chome)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.mapple.net/article/5333/",
+    "https://www.walkerplus.com/article/1006767/"
+   ]
+  },
+  {
+   "id": "harukoma",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "春駒 本店",
+   "name_en": "Harukoma (main shop)",
+   "why_ja": "天神橋筋で一番古い寿司店とされ、昭和29年（1954年）創業ともいわれる町の寿司屋。カードは使えません。",
+   "why_en": "Reputed to be the arcade's oldest sushi bar, said to date from 1954; cash only.",
+   "order_ja": "握りの盛り合わせ",
+   "order_en": "Assorted nigiri",
+   "price_ja": "昼2,000円まで、夜3,000円までの掲載",
+   "price_en": "Listed at up to ¥2,000 lunch, ¥3,000 dinner",
+   "hours_ja": "11:00〜22:00（21:30LO）",
+   "hours_en": "11:00–22:00 (last order 21:30)",
+   "closed_ja": "火曜（祝日なら翌日）、年末年始",
+   "closed_en": "Tuesdays (next day if a holiday); New Year",
+   "station_ja": "JR天満駅・Osaka Metro扇町駅から徒歩約5分（天神橋5丁目）",
+   "station_en": "About 5 min from JR Tenma / Ogimachi (Tenjinbashi 5-chome)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://retty.me/restaurant/100000007501/",
+    "https://co-trip.jp/spot/48670"
+   ]
+  },
+  {
+   "id": "gifuya",
+   "type": "shop",
+   "cat": "izakaya",
+   "name_ja": "大衆酒場 ぎふや 天満店",
+   "name_en": "Gifuya (Tenma)",
+   "why_ja": "天満駅の近くの大衆酒場。昼の11:30から夜まで開いています。",
+   "why_en": "A tavern near Tenma Station open from 11:30 into the night.",
+   "order_ja": "生ビールと一品料理",
+   "order_en": "Draft beer and small dishes",
+   "hours_ja": "11:30〜23:30（掲載時）",
+   "hours_en": "11:30–23:30 (at time of listing)",
+   "station_ja": "JR天満駅のすぐ近く",
+   "station_en": "Steps from JR Tenma",
+   "checked": "2026-12-30",
+   "src": [
+    "https://aumo.jp/articles/51617"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "baikasai",
+   "months": [
+    1
+   ],
+   "name_ja": "初天神梅花祭（大阪天満宮）",
+   "name_en": "Hatsu-Tenjin plum festival (Osaka Tenmangu)",
+   "when_ja": "1月25日前後（2026年は1月24・25日）",
+   "when_en": "Around 25 January (24–25 Jan in 2026)",
+   "what_ja": "道真の左遷の命が下った日を偲び、梅の小枝を神饌に添えて供える、年の初めの縁日。",
+   "what_en": "The year's first Tenjin day, recalling Michizane's exile with offerings of plum sprigs.",
+   "src": [
+    "https://osaka-info.jp/event/osakatenmangu-hatutenjinbaikasai/"
+   ]
+  },
+  {
+   "id": "mint",
+   "months": [
+    4
+   ],
+   "name_ja": "造幣局 桜の通り抜け",
+   "name_en": "Japan Mint cherry walk",
+   "when_ja": "4月中旬の1週間（2026年は4月9〜15日）",
+   "when_en": "One week in mid-April (9–15 April 2026)",
+   "what_ja": "約140品種の桜の並木を一方通行で歩く。事前申し込み制で、3月中旬に受付開始。",
+   "what_en": "A one-way walk under some 140 cherry varieties; advance booking opens in mid-March.",
+   "src": [
+    "https://kumanichi.com/articles/1966401",
+    "https://matcha-jp.com/jp/23484"
+   ]
+  },
+  {
+   "id": "tenjin",
+   "months": [
+    7
+   ],
+   "name_ja": "天神祭",
+   "name_en": "Tenjin Matsuri",
+   "when_ja": "毎年7月24日（宵宮）・25日（本宮）",
+   "when_en": "24–25 July every year",
+   "what_ja": "日本三大祭の一つ。25日の夜、大川に約100隻の船が出る船渡御と奉納花火。天神橋筋は人で埋まります。",
+   "what_en": "One of Japan's three great festivals: around 100 boats on the Okawa and fireworks on the night of the 25th; the arcade is solid with people.",
+   "src": [
+    "https://osaka-info.jp/event/osakatenmangu-tenjinsai/",
+    "https://www.gltjp.com/ja/directory/item/12016/"
+   ]
+  },
+  {
+   "id": "engi",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "name_ja": "天神さんの縁日",
+   "name_en": "Tenjin-san's monthly day",
+   "when_ja": "毎月25日",
+   "when_en": "The 25th of every month",
+   "what_ja": "菅原道真の縁日で、大阪天満宮に参る人が増えます。",
+   "what_en": "Michizane's monthly day, when more people visit the shrine.",
+   "src": [
+    "https://osaka-info.jp/event/osakatenmangu-hatutenjinbaikasai/"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "konjyakukan",
+   "text_ja": "大阪くらしの今昔館は2026年9月1日〜12月31日まで改修で休館。行く前に再開を確かめます。通常も火曜休み。",
+   "text_en": "The Osaka Museum of Housing and Living was closed for renovation from 1 Sep to 31 Dec 2026 — check it has reopened; it normally closes on Tuesdays too.",
+   "src": [
+    "https://www.museum.or.jp/museum/11495"
+   ]
+  },
+  {
+   "id": "cash",
+   "text_ja": "「春駒」をはじめ、天神橋筋の老舗にはカードの使えない店があります。現金を用意します。",
+   "text_en": "Harukoma and other old arcade shops take cash only — bring yen.",
+   "src": [
+    "https://retty.me/restaurant/100000007501/"
+   ]
+  },
+  {
+   "id": "mint-booking",
+   "text_ja": "造幣局の桜の通り抜けは事前申し込み制で、申し込みのない人は入れません。",
+   "text_en": "The Mint cherry walk is by advance booking only — no walk-ins.",
+   "src": [
+    "https://kumanichi.com/articles/1966401"
+   ]
+  },
+  {
+   "id": "tenjin-crowd",
+   "text_ja": "天神祭の7月25日の夕方以降は天満橋・天神橋の周りが入場規制になり、駅も大混雑します。花火を見たあとの帰りは1時間以上かかることがあります。",
+   "text_en": "From the evening of 25 July the bridges near the shrine are under crowd control and stations jam; getting home after the fireworks can take over an hour.",
+   "src": [
+    "https://osaka-info.jp/event/osakatenmangu-tenjinsai/"
+   ]
+  },
+  {
+   "id": "long",
+   "text_ja": "天神橋筋は約2.6kmあり、端から端まで歩くと約40分。帰りは堺筋線（扇町・南森町・天神橋筋六丁目）を使います。",
+   "text_en": "The arcade is 2.6 km — about 40 min end to end; ride the Sakaisuji Line back (Ogimachi, Minami-morimachi, Tenjinbashisuji 6-chome).",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/11625/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "天神橋筋を南から北へ食べ歩く半日",
+   "title_en": "Half a day eating up Tenjinbashi-suji",
+   "steps": [
+    {
+     "t": "11:00",
+     "x_ja": "大阪天満宮にお参り（JR大阪天満宮駅から3分）",
+     "x_en": "Osaka Tenmangu (3 min from JR Osakatenmangu)"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "天神橋2丁目の中村屋でコロッケ",
+     "x_en": "Croquettes at Nakamuraya, 2-chome"
+    },
+    {
+     "t": "12:15",
+     "x_ja": "天神橋筋を北へ。春駒で握り（火曜休み、現金）",
+     "x_en": "North up the arcade to Harukoma for sushi (closed Tue, cash)"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "天神橋筋六丁目まで歩く",
+     "x_en": "Carry on to 6-chome"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "大阪くらしの今昔館で江戸の大坂の町並み（火曜休み）",
+     "x_en": "The 1830s street at the housing museum (closed Tue)"
+    }
+   ],
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/12016/",
+    "https://www.mapple.net/article/5333/",
+    "https://retty.me/restaurant/100000007501/",
+    "https://www.museum.or.jp/museum/11495"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "夜：天満のはしご酒",
+   "title_en": "Evening: a Tenma bar crawl",
+   "steps": [
+    {
+     "t": "13:30",
+     "x_ja": "天満天神繁昌亭の昼席で上方落語（13:30〜）",
+     "x_en": "Kamigata rakugo at Hanjotei's 13:30 show"
+    },
+    {
+     "t": "17:00",
+     "x_ja": "JR天満駅の北の路地へ。大衆酒場で1杯目",
+     "x_en": "Into the lanes north of JR Tenma for a first drink at a tavern"
+    },
+    {
+     "t": "18:00",
+     "x_ja": "立ち飲みで串カツと刺身",
+     "x_en": "Kushikatsu and sashimi at a standing bar"
+    },
+    {
+     "t": "19:30",
+     "x_ja": "中崎町の路地の長屋のバーかカフェで締め",
+     "x_en": "Finish at a row-house bar or café in Nakazakicho"
+    }
+   ],
+   "src": [
+    "https://osaka-info.jp/special/dc/event/detail370/",
+    "https://aumo.jp/articles/51617",
+    "https://co-trip.jp/article/705128"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日：屋根の下だけで",
+   "title_en": "Rainy day: all under cover",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "天神橋筋六丁目駅から直結の今昔館",
+     "x_en": "The housing museum, linked directly to Tenjinbashisuji 6-chome Station"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "屋根付きの天神橋筋を南へ、昼は寿司",
+     "x_en": "South down the covered arcade; sushi for lunch"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "繁昌亭の昼席",
+     "x_en": "Hanjotei afternoon show"
+    },
+    {
+     "t": "16:30",
+     "x_ja": "天満駅の高架下で早めの1杯",
+     "x_en": "An early drink under the tracks at Tenma"
+    }
+   ],
+   "src": [
+    "https://www.museum.or.jp/museum/11495",
+    "https://www.gltjp.com/ja/directory/item/11625/",
+    "https://osaka-info.jp/special/dc/event/detail370/"
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "子ども連れ：江戸の町と川沿い",
+   "title_en": "With kids: an Edo street and the river",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "今昔館で江戸の町並みを歩く",
+     "x_en": "Walk the Edo-era street at the housing museum"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "商店街でコロッケの昼",
+     "x_en": "Croquette lunch on the arcade"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "天満橋から大川沿いを歩く（4月は造幣局の桜）",
+     "x_en": "Stroll the Okawa riverside from Tenmabashi (Mint cherry blossom in April)"
+    }
+   ],
+   "src": [
+    "https://www.museum.or.jp/museum/11495",
+    "https://www.mapple.net/article/5333/",
+    "https://matcha-jp.com/jp/23484"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "okawa",
+   "name_ja": "大川沿い（天神橋〜天満橋）",
+   "name_en": "Okawa riverside (Tenjin-bashi to Tenma-bashi)",
+   "text_ja": "川沿いの遊歩道から、中之島の東の端と川を行く船。",
+   "text_en": "From the riverside path: the east tip of Nakanoshima and boats on the river.",
+   "best_ja": "夕方。7月25日は天神祭の船渡御",
+   "best_en": "Evening; on 25 July, the Tenjin boat procession",
+   "src": [
+    "https://osaka-info.jp/event/osakatenmangu-tenjinsai/"
+   ]
+  },
+  {
+   "id": "arcade-6",
+   "name_ja": "天神橋筋の屋根の下の一直線",
+   "name_en": "The arcade's straight run",
+   "text_ja": "六丁目の北の端から南へ、屋根の下の商店街がまっすぐ続く眺め。",
+   "text_en": "From the north end at 6-chome, the roofed street runs dead straight south.",
+   "best_ja": "夕方（店の明かりがつく時間）",
+   "best_en": "Early evening as shop lights come on",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/11625/"
+   ]
+  },
+  {
+   "id": "konjyakukan-view",
+   "name_ja": "今昔館の町並みの上の展望",
+   "name_en": "Housing museum's overlook",
+   "text_ja": "9階の入口から、再現した江戸の町並みを上から見下ろします。",
+   "text_en": "From the 9th-floor entrance you look down over the reconstructed Edo street.",
+   "best_ja": "開館直後（人が少ない）",
+   "best_en": "Right at opening, before crowds",
+   "src": [
+    "https://osaka-info.jp/spot/osaka-museum-housing-living/"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "tenjinbashisuji",
+   "name_ja": "天神橋筋商店街",
+   "name_en": "Tenjinbashi-suji",
+   "text_ja": "天神橋1〜7丁目、約2.6km・約600店。大阪天満宮の門前町から育った商店街で、三好屋の「天神こんぶ」など古くからの店もあります。",
+   "text_en": "Tenjinbashi 1- to 7-chome, 2.6 km and some 600 shops grown from the shrine's market street, including old stores like Miyoshiya with its 'Tenjin kombu'.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/11625/",
+    "https://www.tv-tokyo.co.jp/adomachi/backnumber/20140308/99757.html"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-hanjotei",
+   "text_ja": "天満天神繁昌亭の昼席で上方落語（13:30〜16:10ごろ、2,500〜2,800円）。",
+   "text_en": "Kamigata rakugo at Hanjotei's afternoon show (13:30–about 16:10, ¥2,500–2,800).",
+   "src": [
+    "https://osaka-info.jp/special/dc/event/detail370/"
+   ]
+  },
+  {
+   "id": "mh-nakazaki",
+   "text_ja": "中崎町の路地で長屋のカフェに寄る（谷町線の中崎町駅から）。",
+   "text_en": "A row-house café in the Nakazakicho lanes (Tanimachi Line, Nakazakicho Station).",
+   "src": [
+    "https://co-trip.jp/article/705128"
+   ]
+  },
+  {
+   "id": "mh-okawa",
+   "text_ja": "天神橋から大川沿いを天満橋まで歩く。",
+   "text_en": "Walk the Okawa riverside from Tenjin-bashi to Tenma-bashi.",
+   "src": [
+    "https://osaka-info.jp/event/osakatenmangu-tenjinsai/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-arcade",
+   "text_ja": "「天神橋筋商店街」は平らで屋根があり、ベビーカーでも歩けます。ただし週末の昼は人が多く、自転車も通ります。",
+   "text_en": "The arcade is flat and covered, fine with a stroller, but crowded at weekend lunchtimes and shared with bicycles.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/11625/"
+   ]
+  },
+  {
+   "id": "acc-konjyakukan",
+   "text_ja": "「今昔館」は駅の3号出口から直結し、エレベーターで9階へ上がれます。",
+   "text_en": "The housing museum links directly to station exit 3, with lifts to the 9th floor.",
+   "src": [
+    "https://www.museum.or.jp/museum/11495"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

@@ -1,0 +1,129 @@
+{
+ "tagline_ja": "桜の弘前城と洋館とりんご。津軽の城下町",
+ "tagline_en": "Hirosaki Castle's cherry blossoms, Meiji-era Western buildings and apples — the castle town of Tsugaru",
+ "intro_ja": "弘前は津軽藩の城下町で、江戸時代の天守が残る弘前城の公園は東北を代表する桜の名所です。明治の大工・堀江佐吉が建てた洋館、禅林街の33の寺、太宰治が通った喫茶店が街に残り、りんごの産地としてアップルパイの店が数十軒あります。",
+ "intro_en": "Hirosaki was the castle town of the Tsugaru domain; its park around an original Edo-period keep is one of Tohoku's great cherry-blossom sites. Western-style buildings by the Meiji carpenter Horie Sakichi, the 33 temples of Zenrin-gai and the café Dazai Osamu frequented survive in town, and as the heart of apple country it has dozens of apple-pie shops.",
+ "known_for": [
+  "history",
+  "dining",
+  "local-life"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "calm",
+  "night": "some",
+  "best_time_ja": "4月下旬〜5月上旬の桜、8月1〜7日のねぷた、2月の雪燈籠",
+  "best_time_en": "Cherry blossoms late April–early May, Neputa on 1–7 August, snow lanterns in February"
+ },
+ "stay_if_ja": "桜・ねぷた・雪燈籠の時期に、夜の城と祭りを見たい人",
+ "stay_if_en": "You want the castle and festivals after dark in blossom, Neputa or snow-lantern season",
+ "skip_if_ja": "派手な夜の街を求める人",
+ "skip_if_en": "You want big-city nightlife",
+ "highlights": [
+  {
+   "id": "castle",
+   "name_ja": "弘前城と弘前公園",
+   "name_en": "Hirosaki Castle and Park",
+   "type": "culture",
+   "desc_ja": "江戸時代から残る天守と三つの濠、桜の公園。天守は石垣の修理のため本丸の内側に曳いて移されています。",
+   "desc_en": "An original Edo-period keep, three moats and a park of cherry trees; the keep has been moved inside the inner bailey while the stone walls are repaired.",
+   "mins": 90,
+   "cost_ja": "本丸・北の郭 大人320円（公園は無料）",
+   "cost_en": "Inner bailey ¥320 adults (park free)",
+   "fee": 320,
+   "when_ja": "4月下旬〜5月上旬の桜、2月の雪燈籠",
+   "when_en": "Blossom late April–early May; snow lanterns in February",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Hirosaki Castle",
+   "wikipedia_en": "Hirosaki Castle",
+   "lat": 40.6078,
+   "lon": 140.464
+  },
+  {
+   "id": "yokan",
+   "name_ja": "旧弘前市立図書館と洋館",
+   "name_en": "Old Hirosaki Library and the Western buildings",
+   "type": "culture",
+   "desc_ja": "明治39年に堀江佐吉が建てた八角の双塔の木造3階建て。追手門広場の洋館は無料で入れます。",
+   "desc_en": "Horie Sakichi's 1906 three-storey wooden library with twin octagonal towers; free to enter at Otemon Square.",
+   "mins": 30,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "9:00〜17:00、12月29日〜1月3日休み",
+   "when_en": "9:00–17:00; closed 29 Dec–3 Jan",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Former Hirosaki City Library",
+   "wikipedia_en": "Hirosaki",
+   "lat": 40.6036,
+   "lon": 140.4646
+  },
+  {
+   "id": "zenrin",
+   "name_ja": "禅林街と長勝寺",
+   "name_en": "Zenrin-gai and Chosho-ji",
+   "type": "culture",
+   "desc_ja": "津軽藩が城の南西の守りに集めた33の曹洞宗の寺が並ぶ参道。突き当たりが津軽家の菩提寺の長勝寺。",
+   "desc_en": "An avenue of 33 Soto Zen temples gathered by the Tsugaru domain to guard the castle's south-west, ending at Chosho-ji, the Tsugaru family temple.",
+   "mins": 60,
+   "cost_ja": "境内の散策は無料",
+   "cost_en": "Grounds free",
+   "fee": 0,
+   "when_ja": "4月下旬〜11月",
+   "when_en": "Late April–November",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Chosho-ji Hirosaki",
+   "wikipedia_en": "Chōshō-ji (Hirosaki)",
+   "lat": 40.593,
+   "lon": 140.4537
+  }
+ ],
+ "half_day": [
+  0,
+  1
+ ],
+ "budget": {
+  "lunch": [
+   900,
+   1800
+  ],
+  "dinner": [
+   2500,
+   5500
+  ],
+  "drink": [
+   500,
+   800
+  ],
+  "cafe": [
+   500,
+   1000
+  ]
+ },
+ "local_take_ja": "弘前のラーメンとして知られる「中みそ」は1971年から中三デパートで営業し、デパート閉店後は駅前ヒロロの4階に移っています。",
+ "local_take_en": "'Nakamiso', Hirosaki's best-known ramen, served at the Nakasan department store from 1971 and moved to the 4th floor of Hiroro by the station after the store closed.",
+ "good_to_know_ja": [
+  "土手町循環バスは弘前駅中央口から10分おき、現金150円",
+  "さくらまつりの期間は本丸の有料時間が延びます"
+ ],
+ "good_to_know_en": [
+  "The Dotemachi loop bus leaves the station's central exit every 10 min, ¥150 cash",
+  "During the blossom festival the inner bailey's paid hours are extended"
+ ],
+ "sources": [
+  "https://www.hirosaki-kanko.or.jp/edit.html?id=cat02_spring_sakura_past",
+  "https://www.hirosakipark.jp/sakura/cherryblossomfestival/chargedarea/",
+  "https://www.city.hirosaki.aomori.jp/gaiyou/shisetsu/kyuutosyo.html",
+  "https://aomori-tourism.com/spot/detail_2205.html",
+  "https://news.yahoo.co.jp/articles/f91e382097edbc4cf5f551b32f621a4009b07ceb"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

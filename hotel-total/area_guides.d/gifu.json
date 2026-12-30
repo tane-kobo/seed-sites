@@ -1,0 +1,129 @@
+{
+ "tagline_ja": "長良川の鵜飼と金華山。川原町の格子戸の町並み",
+ "tagline_en": "Cormorant fishing on the Nagara River, Mt Kinka, and the lattice-fronted houses of Kawaramachi",
+ "intro_ja": "岐阜は金華山の山頂に岐阜城、麓を長良川が流れる城下町です。5月11日〜10月15日の夜は長良川で鵜飼が行われ、観覧船から鵜匠の漁を間近で見られます。長良橋の南の川原町には格子戸の町家が残り、明治41年創業の玉井屋本舗の鮎菓子が知られています。岐阜城の天守は改修のため2027年11月まで休館予定です。JR名古屋駅から快速で約20分。",
+ "intro_en": "Gifu is a castle town with Gifu Castle atop Mt Kinka and the Nagara River below. From 11 May to 15 October, cormorant fishing takes place on the river at night, watched up close from viewing boats. Kawaramachi, south of Nagara Bridge, keeps its lattice-fronted townhouses, and Tamaiya Honpo (founded 1908) is known for its sweetfish-shaped sweets. The castle keep is closed for renovation until a planned reopening in November 2027. JR rapid trains run from Nagoya.",
+ "known_for": [
+  "history",
+  "views",
+  "dining"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "calm",
+  "night": "some",
+  "best_time_ja": "5月11日〜10月15日の鵜飼、夏の金華山の夜景",
+  "best_time_en": "Cormorant-fishing season, 11 May–15 October; summer night views from Mt Kinka"
+ },
+ "stay_if_ja": "鵜飼を見て長良川沿いに泊まる人",
+ "stay_if_en": "You want to watch the cormorant fishing and stay by the Nagara River",
+ "skip_if_ja": "天守の内部を見たい人（2027年11月まで休館予定）",
+ "skip_if_en": "You want to go inside the castle keep (closed until about November 2027)",
+ "highlights": [
+  {
+   "id": "ukai",
+   "name_ja": "ぎふ長良川の鵜飼",
+   "name_en": "Nagara River cormorant fishing",
+   "type": "experience",
+   "desc_ja": "鵜匠が鵜を操って鮎をとる夜の漁を観覧船から見ます。乗合船の出船は18:15・18:45・19:15、鵜飼の開始は19:45ごろ。",
+   "desc_en": "Watch the cormorant masters fish for sweetfish at night from a viewing boat; shared boats leave at 18:15, 18:45 and 19:15, and fishing starts around 19:45.",
+   "mins": 150,
+   "cost_ja": "乗合船 大人4,200円（繁忙日5,100円）",
+   "cost_en": "Shared boat ¥4,200 (¥5,100 on peak days)",
+   "fee": 4200,
+   "when_ja": "2026年は5月11日〜10月15日（中秋の名月の日と増水時は休み）",
+   "when_en": "11 May–15 Oct in 2026 (no fishing on the harvest-moon night or in high water)",
+   "book": "yes",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Nagara River cormorant fishing",
+   "wikipedia_en": "Cormorant fishing",
+   "lat": 35.441,
+   "lon": 136.783
+  },
+  {
+   "id": "kinkazan",
+   "name_ja": "金華山ロープウェーと岐阜城",
+   "name_en": "Mt Kinka Ropeway and Gifu Castle",
+   "type": "sight",
+   "desc_ja": "麓から山頂駅まで約4分。山頂駅から城まで徒歩約8分。天守と資料館は改修で休館中（2027年11月再開予定）。",
+   "desc_en": "About 4 min from the base to the summit station, then 8 min on foot to the castle. The keep and museum are closed for renovation (planned reopening November 2027).",
+   "mins": 90,
+   "cost_ja": "ロープウェー往復 大人1,300円",
+   "cost_en": "Ropeway return ¥1,300",
+   "fee": 1300,
+   "when_ja": "通常15分おき。2026年12月1〜28日・2027年1月7日〜2月16日は運休",
+   "when_en": "Every 15 min; suspended 1–28 Dec 2026 and 7 Jan–16 Feb 2027",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Gifu Castle Kinkazan",
+   "wikipedia_en": "Gifu Castle",
+   "lat": 35.434,
+   "lon": 136.782
+  },
+  {
+   "id": "kawaramachi",
+   "name_ja": "川原町の町並み",
+   "name_en": "Kawaramachi",
+   "type": "culture",
+   "desc_ja": "長良橋南詰から西へ続く湊町・玉井町・元浜町の通称。格子戸の町家と和紙問屋の蔵を改装したカフェ。",
+   "desc_en": "The popular name for Minato-machi, Tamai-machi and Motohama-machi, running west from the south end of Nagara Bridge: lattice-fronted townhouses and a café in a former paper merchant's storehouse.",
+   "mins": 60,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "日中",
+   "when_en": "Daytime",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Kawaramachi Gifu",
+   "wikipedia_en": "Gifu",
+   "lat": 35.4395,
+   "lon": 136.78
+  }
+ ],
+ "half_day": [
+  2,
+  0
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   2500
+  ],
+  "dinner": [
+   3000,
+   7000
+  ],
+  "drink": [
+   500,
+   900
+  ],
+  "cafe": [
+   500,
+   1000
+  ]
+ },
+ "local_take_ja": "岐阜城の天守は2027年11月まで休館予定で、ロープウェーも2026年12月1〜28日と2027年1月7日〜2月16日は運休です。冬の岐阜は川原町と鮎菓子が中心になります。",
+ "local_take_en": "Gifu Castle's keep is closed until about November 2027, and the ropeway is suspended 1–28 Dec 2026 and 7 Jan–16 Feb 2027; in winter, Kawaramachi and the sweetfish confections are the main draw.",
+ "good_to_know_ja": [
+  "鵜飼の乗合船は2026年から通常日4,200円・繁忙日5,100円",
+  "JR名古屋〜岐阜は快速系で約20分"
+ ],
+ "good_to_know_en": [
+  "Shared cormorant-fishing boats cost ¥4,200 on regular days and ¥5,100 on peak days from 2026",
+  "JR rapid trains link Nagoya and Gifu"
+ ],
+ "sources": [
+  "https://www.gifucvb.or.jp/sightseeing/ukai.php",
+  "https://www.kankou-gifu.jp/spot/detail_923.html",
+  "https://tabi-shiori-map.com/spots/gifu-castle/",
+  "https://www.gifugrandhotel.co.jp/stay/kawaramachi",
+  "https://www.gifucomi.net/shop/shop.shtml?s=389"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

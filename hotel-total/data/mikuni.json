@@ -1,0 +1,51 @@
+{
+ "id": "mikuni",
+ "name_ja": "三国・東尋坊",
+ "name_en": "Mikuni / Tojinbo",
+ "prefecture_ja": "福井県",
+ "prefecture_en": "Fukui",
+ "region": "chubu",
+ "tags": [
+  "nature"
+ ],
+ "page_en": "https://tane-kobo.github.io/seed-sites/hotel-total/en/area/mikuni.html",
+ "page_ja": "https://tane-kobo.github.io/seed-sites/hotel-total/area/mikuni.html",
+ "generated": "2026-12-30",
+ "lodging_tax": [],
+ "taxi_fare": null,
+ "base_station": {
+  "name_ja": "三国港",
+  "name_en": "三国港",
+  "lat": 36.2201,
+  "lon": 136.14035,
+  "operators": [
+   "えちぜん鉄道"
+  ]
+ },
+ "stations_within_10min_walk": 1,
+ "stations_within_20min_walk": 2,
+ "same_name_stations": [],
+ "sights": [
+  {
+   "name_en": "Tojinbo Cliffs",
+   "name_ja": "東尋坊",
+   "nearest_station_ja": "三国港",
+   "straight_line_m_from_base": 0
+  },
+  {
+   "name_en": "Mikuni Minato old town",
+   "name_ja": "三国湊の町並み",
+   "nearest_station_ja": "三国",
+   "straight_line_m_from_base": 932
+  }
+ ],
+ "walk_assumption": "80 m per minute; straight-line distance between station coordinates",
+ "sources": [
+  {
+   "what": "stations and lines",
+   "name": "Based on National Land Numerical Information (Railway data, N02-24), MLIT Japan",
+   "license": "CC BY 4.0",
+   "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2024.html"
+  }
+ ]
+}

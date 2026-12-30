@@ -1,0 +1,106 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "order": 61,
+ "area": "harborland",
+ "name_ja": "新長田・長田",
+ "name_en": "Shin-Nagata / Nagata",
+ "kind_ja": "そばめしとぼっかけの下町",
+ "kind_en": "Kobe's sobameshi and bokkake heartland",
+ "hook_ja": "ケミカルシューズの町工場の街。工員の冷や飯から生まれたとされる「そばめし」と、牛すじの「ぼっかけ」の店が集まり、駅の南の公園に鉄人28号のモニュメントが立ちます。",
+ "hook_en": "A town of small chemical-shoe workshops, where sobameshi (fried noodles and rice) is said to have been born from factory workers' leftover rice; okonomiyaki shops serving bokkake (stewed beef tendon) cluster around the giant Tetsujin 28 statue.",
+ "lat": 34.6578,
+ "lon": 135.1449,
+ "history": [
+  {
+   "text_ja": "長田区・須磨区には、ゴム製の履物の集積をもとにケミカルシューズの製造業者が集まっています。",
+   "text_en": "Chemical-shoe manufacturers are concentrated in Nagata and Suma wards, growing out of an earlier cluster of rubber-footwear makers.",
+   "src": [
+    "https://web.pref.hyogo.lg.jp/sr09/jibasan/17.html"
+   ]
+  },
+  {
+   "text_ja": "そばめしは1955年ごろ、靴工場の従業員が持ってきた冷や飯を店の鉄板で焼きそばと一緒に炒めたのが始まりと伝えられますが、元祖をめぐる論争は続いています。",
+   "text_en": "Sobameshi is said to date from around 1955, when shoe-factory workers had their leftover rice fried with yakisoba on shop griddles — though which shop was first is still disputed.",
+   "src": [
+    "https://www.kobe-np.co.jp/rentoku/nagatamonthly/201812/0011887669.shtml"
+   ]
+  },
+  {
+   "text_ja": "阪神・淡路大震災で大きな被害を受けた街で、2009年10月、地元の商店街などのNPOが震災復興と地域活性化の象徴として鉄人28号のモニュメントを完成させました。",
+   "text_en": "Nagata was badly hit by the 1995 Great Hanshin earthquake; in October 2009 a local NPO formed around the shopping streets completed the Tetsujin 28 monument as a symbol of recovery.",
+   "src": [
+    "https://www.city.kobe.lg.jp/h53961/kuyakusho/nagataku/jyouhou/tetsujin28.html"
+   ]
+  }
+ ],
+ "enjoy": [
+  {
+   "text_ja": "地元発行の「鉄板こなもんMAP」（2017年10月）には新長田周辺のお好み焼き店が45軒載り、震災10年を機に「鉄板こなもん祭」が始まりました。",
+   "text_en": "A local 'teppan konamon' map (October 2017) listed 45 okonomiyaki shops around Shin-Nagata, and a griddle-food festival began on the 10th anniversary of the earthquake.",
+   "src": [
+    "https://www.kobe-np.co.jp/rentoku/nagatamonthly/201811/0011936252.shtml"
+   ]
+  },
+  {
+   "text_ja": "「ぼっかけ」は牛すじとこんにゃくを甘辛く煮たもので、お好み焼きやそばめしに入れるのが長田流です。",
+   "text_en": "Bokkake is beef tendon and konnyaku stewed sweet and savoury; adding it to okonomiyaki or sobameshi is the Nagata way.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/16821/",
+    "https://www.kobe-np.co.jp/rentoku/nagatamonthly/201810/0011773450.shtml"
+   ]
+  }
+ ],
+ "hours": [
+  {
+   "text_ja": "「鉄板こなもんMAP」に載る45軒のお好み焼き店は昼から夜まで開く店が多く、定休日は店ごとに違います。",
+   "text_en": "Most okonomiyaki shops are open from lunch to evening; closing days vary.",
+   "src": [
+    "https://www.kobe-np.co.jp/rentoku/nagatamonthly/201811/0011936252.shtml"
+   ]
+  }
+ ],
+ "access": {
+  "text_ja": "JR神戸線・地下鉄西神山手線・海岸線の新長田駅。鉄人28号のモニュメントは若松公園にあります。",
+  "text_en": "Shin-Nagata Station on the JR Kobe Line and the Seishin-Yamate and Kaigan subway lines; the Tetsujin 28 statue stands in Wakamatsu Park.",
+  "src": [
+   "https://www.city.kobe.lg.jp/h53961/kuyakusho/nagataku/jyouhou/tetsujin28.html"
+  ]
+ },
+ "shops": [
+  {
+   "id": "aomori",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "お好み焼 青森",
+   "name_en": "Okonomiyaki Aomori",
+   "why_ja": "新長田で「そばめし」を最初にメニューにした店の一つとされます。",
+   "why_en": "Said to be one of the first shops in Shin-Nagata to put sobameshi on the menu.",
+   "order_ja": "そばめし、ぼっかけ入りのお好み焼き",
+   "order_en": "Sobameshi, okonomiyaki with bokkake",
+   "station_ja": "JR 新長田駅から徒歩6分",
+   "station_en": "6 min walk from JR Shin-Nagata Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.kobe-np.co.jp/rentoku/nagatamonthly/201812/0011887669.shtml",
+    "https://retty.me/theme/200245370/"
+   ]
+  }
+ ],
+ "etiquette": [
+  {
+   "text_ja": "小さなお好み焼き店は鉄板を囲むカウンターの店が多く、「大人数で押しかけない」のが基本のマナーとされます。",
+   "text_en": "Small okonomiyaki counters seat few; avoid arriving as a large group.",
+   "src": [
+    "https://news.mynavi.jp/premium/article/liquor-4/"
+   ]
+  },
+  {
+   "text_ja": "小さな店は現金のみのことが多く、千円札を用意すると支払いがすみやかです。",
+   "text_en": "Small eateries are often cash-only; carry ¥1,000 notes.",
+   "src": [
+    "https://getnavi.jp/gourmet/889496/"
+   ]
+  }
+ ]
+}

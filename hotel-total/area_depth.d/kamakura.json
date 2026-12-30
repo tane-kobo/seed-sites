@@ -1,0 +1,934 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "駅の東は鶴岡八幡宮と小町通り、西は江ノ電で長谷の大仏と長谷寺、北はJRで一駅の北鎌倉の禅寺。駅から30分歩けば竹の庭の報国寺です。",
+  "鳩サブレーの豊島屋、長谷の力餅家、小町通り入口のイワタコーヒーのホットケーキ、腰越の生しらす丼、駅前の鎌倉野菜の市場（レンバイ）が地元の定番。",
+  "6月のあじさいの週末は江ノ電の駅に入場規制がかかるほど混みます。小町通りでは歩きながら食べないのがきまりです。"
+ ],
+ "town_en": [
+  "East of the station: Tsurugaoka Hachimangu and Komachi-dori. West, by the Enoden: the Great Buddha and Hasedera. North, one JR stop: the Zen temples of Kita-Kamakura. Thirty minutes' walk east is Hokokuji's bamboo grove.",
+  "The local standbys are Toshimaya's dove biscuits, Chikaramochiya's rice cakes in Hase, the thick hotcakes at Iwata Coffee, raw-whitebait bowls in Koshigoe and the farmers' market by the station (Renbai).",
+  "On hydrangea weekends in June the Enoden stations restrict entry. On Komachi-dori, eating while walking is not done — stop to eat."
+ ],
+ "sight_notes": {
+  "daibutsu": {
+   "tip_ja": "拝観300円、胎内拝観は別に50円。胎内と御朱印の受付は拝観時間より早く終わります。",
+   "tip_en": "¥300 to enter, plus ¥50 to go inside the Buddha; the interior and goshuin desks close earlier than the grounds.",
+   "combo_ja": "江ノ電の長谷駅で降り、途中の御霊神社の参道入口にある力餅家（創業約300年）で権五郎力餅を。",
+   "combo_en": "From Hase Station, stop at Chikaramochiya (about 300 years old) at the entrance to Goryo Shrine for Gongoro chikara-mochi.",
+   "src": [
+    "https://rurubu.jp/andmore/article/10132",
+    "https://serai.jp/tour/222547",
+    "https://co-trip.jp/article/654676"
+   ]
+  },
+  "hasedera": {
+   "tip_ja": "拝観料 大人400円。あじさいの時期（2026年は6月6〜26日）は、あじさい路に別に「あじさい券」500円が要り、ネットで日時指定の予約ができました（毎週火曜10時に予約開始）。",
+   "tip_en": "Admission ¥400; in hydrangea season (6–26 June in 2026) the hydrangea path needs an extra ¥500 timed ticket, bookable online from 10:00 each Tuesday.",
+   "miss_ja": "秋は11月下旬からカエデとイチョウが色づき、日没〜19時のライトアップがあります（2025年は11月22日〜12月7日）。",
+   "miss_en": "Maples and ginkgo colour from late November, lit from dusk to 19:00 (22 Nov–7 Dec in 2025).",
+   "src": [
+    "https://tabi-mag.jp/hasedera-azisai/",
+    "https://skyticket.jp/guide/487307/",
+    "https://koyo.walkerplus.com/topics/article/1156078"
+   ]
+  },
+  "hachimangu": {
+   "tip_ja": "8月の立秋前後の4日間（2026年は8月6〜9日）は「ぼんぼり祭」で、境内に約400基のぼんぼりが並びます。",
+   "tip_en": "For four days around the start of autumn in August (6–9 Aug in 2026) the Bonbori Festival lines the precinct with about 400 painted lanterns.",
+   "miss_ja": "9月14〜16日の例大祭の最終日16日に流鏑馬があります（2024年は中止）。",
+   "miss_en": "Mounted archery (yabusame) is on 16 September, the last day of the annual festival (cancelled in 2024).",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar0314e356981/",
+    "https://kanagawa-kankou.or.jp/features/report10",
+    "https://kaibutsu-blog.com/tsurugaoka-hachimangu-reitaisai-2026/"
+   ]
+  },
+  "komachi": {
+   "tip_ja": "小町通りは歩きながら食べない（歩き食べはしない）通り。買ったものは店先で立ち止まって食べます。",
+   "tip_en": "Komachi-dori asks you not to eat while walking; eat where you buy.",
+   "combo_ja": "入口のイワタコーヒー店のホットケーキは焼き上がりまで20〜30分（火曜・第2水曜休み）。",
+   "combo_en": "Iwata Coffee's hotcakes at the street's entrance take 20–30 min to bake (closed Tuesdays and 2nd Wednesdays).",
+   "src": [
+    "https://www.nta.co.jp/media/tripa/articles/8MFXc",
+    "https://tabelog.com/matome/20148/",
+    "https://rurubu.jp/andmore/spot/80013966"
+   ]
+  },
+  "hokokuji": {
+   "tip_ja": "拝観400円、竹の庭の茶席「休耕庵」の抹茶は600円（干菓子つき）で、どちらも竹の庭の受付で先に払います。",
+   "tip_en": "Entry ¥400; matcha with dry sweets in the Kyukoan tea pavilion in the bamboo grove is ¥600, both paid at the garden desk.",
+   "miss_ja": "鎌倉駅から京急バスで約10分「浄明寺」下車、徒歩3分。歩くと約30分。日曜の朝7:30から坐禅会。",
+   "miss_en": "Keikyu bus from Kamakura Station, about 10 min to 'Jomyoji', then 3 min on foot (about 30 min walking). Sunday zazen from 7:30.",
+   "src": [
+    "https://www.tour.ne.jp/j_spot/127366/",
+    "https://www.mlit.go.jp/tagengo-db/common/001557254.pdf"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "renbai",
+   "band": "walk",
+   "name_ja": "鎌倉市農協連即売所（レンバイ）",
+   "name_en": "Kamakura farmers' market (Renbai)",
+   "kind_label_ja": "鎌倉野菜の市場",
+   "kind_label_en": "Farmers' market",
+   "lat": 35.317,
+   "lon": 139.5512,
+   "min": 5,
+   "what_ja": "農家が鎌倉野菜と花を並べる駅前の市場。朝8時ごろから売り切れまで。",
+   "what_en": "The farmers' market by the station where growers sell Kamakura vegetables and flowers, from about 8:00 until sold out.",
+   "do_ja": [
+    "鎌倉野菜を見る",
+    "併設のパン店で朝ごはん"
+   ],
+   "do_en": [
+    "Browse Kamakura vegetables",
+    "Breakfast at the bakery inside"
+   ],
+   "route_ja": "鎌倉駅東口から徒歩約5分",
+   "route_en": "About 5 min on foot from Kamakura Station east exit",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "8時ごろ〜売り切れまで。1月1〜4日休み",
+   "last_en": "From about 8:00 until sold out; closed 1–4 Jan",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "通年（朝が品数が多い）",
+   "season_en": "Year-round; best early",
+   "src": [
+    "https://serai.jp/gourmet/1290925",
+    "https://san-tatsu.jp/spots/25964/"
+   ],
+   "yen": 0
+  },
+  {
+   "id": "goryo",
+   "band": "walk",
+   "name_ja": "御霊神社と力餅家",
+   "name_en": "Goryo Shrine and Chikaramochiya",
+   "kind_label_ja": "神社と老舗",
+   "kind_label_en": "Shrine and old sweet shop",
+   "lat": 35.3121,
+   "lon": 139.5308,
+   "min": 15,
+   "what_ja": "長谷駅から4〜6分、江ノ電の線路が鳥居の前を走る神社。参道入口に約300年続く力餅家があります。",
+   "what_en": "A shrine whose torii stands right by the Enoden tracks, 4–6 min from Hase Station, with the 300-year-old Chikaramochiya at the entrance.",
+   "do_ja": [
+    "権五郎力餅を買う",
+    "鳥居の前を通る江ノ電"
+   ],
+   "do_en": [
+    "Buy Gongoro chikara-mochi",
+    "Watch the Enoden pass the torii"
+   ],
+   "route_ja": "江ノ電で長谷駅、徒歩約4〜6分",
+   "route_en": "Enoden to Hase, 4–6 min on foot",
+   "freq_ja": "江ノ電は12分ごと前後",
+   "freq_en": "Enoden about every 12 min",
+   "last_ja": "力餅家 9:00〜18:00（水曜・第3火曜休み）",
+   "last_en": "Chikaramochiya 9:00–18:00 (closed Wed and 3rd Tue)",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://co-trip.jp/article/654676",
+    "https://retty.me/restaurant/100000004111/",
+    "https://rurubu.jp/andmore/spot/80013664"
+   ],
+   "yen": 0
+  },
+  {
+   "id": "engakuji",
+   "band": "30",
+   "name_ja": "北鎌倉・円覚寺",
+   "name_en": "Engakuji, Kita-Kamakura",
+   "kind_label_ja": "禅寺",
+   "kind_label_en": "Zen temple",
+   "lat": 35.3375,
+   "lon": 139.5476,
+   "min": 15,
+   "what_ja": "北鎌倉駅のすぐ前の禅寺。秋は妙香池のまわりの紅葉。参拝は60分ほど見ます。",
+   "what_en": "A Zen temple right outside Kita-Kamakura Station; the maples around Myoko Pond in autumn. Allow about an hour.",
+   "do_ja": [
+    "山門と舎利殿のまわり",
+    "秋の妙香池"
+   ],
+   "do_en": [
+    "The gate and reliquary hall",
+    "Myoko Pond in autumn"
+   ],
+   "route_ja": "JR横須賀線で鎌倉から北鎌倉まで1駅、駅から徒歩約1分",
+   "route_en": "JR Yokosuka Line one stop to Kita-Kamakura, 1 min on foot",
+   "freq_ja": "横須賀線は10〜15分ごと",
+   "freq_en": "JR every 10–15 min",
+   "last_ja": "3〜11月8:00〜16:30、12〜2月8:00〜16:00",
+   "last_en": "Mar–Nov 8:00–16:30; Dec–Feb 8:00–16:00",
+   "cost_ja": "大人500円の掲載（300円とする掲載もあり）",
+   "cost_en": "Listed ¥500 (some say ¥300)",
+   "season_ja": "秋の紅葉",
+   "season_en": "Autumn maples",
+   "src": [
+    "https://www.mapple.net/article/55166/",
+    "https://koyo.walkerplus.com/topics/article/1156078"
+   ],
+   "yen": 500
+  },
+  {
+   "id": "kenchoji",
+   "band": "30",
+   "name_ja": "建長寺と天園ハイキングコース",
+   "name_en": "Kenchoji and the Ten'en hiking trail",
+   "kind_label_ja": "禅寺と尾根道",
+   "kind_label_en": "Zen temple and ridge trail",
+   "lat": 35.3322,
+   "lon": 139.555,
+   "min": 20,
+   "what_ja": "北鎌倉駅から徒歩15分の禅寺。裏山が天園ハイキングコースの起点で、尾根を歩いて覚園寺・鎌倉宮の方へ下りられます。",
+   "what_en": "A Zen temple 15 min from Kita-Kamakura Station; the hill behind it starts the Ten'en ridge trail, which you can follow down toward Kakuonji and Kamakuragu.",
+   "do_ja": [
+    "境内（45〜60分）",
+    "天園の尾根を歩く"
+   ],
+   "do_en": [
+    "The temple (45–60 min)",
+    "Walk the Ten'en ridge"
+   ],
+   "route_ja": "JR北鎌倉駅から徒歩約15分（鎌倉駅へも歩いて下れます）",
+   "route_en": "About 15 min on foot from JR Kita-Kamakura",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "8:30〜16:30",
+   "last_en": "8:30–16:30",
+   "cost_ja": "拝観500円",
+   "cost_en": "¥500",
+   "season_ja": "秋",
+   "season_en": "Autumn",
+   "src": [
+    "https://www.mapple.net/article/55166/",
+    "https://yamap.com/activities/29438843/article"
+   ],
+   "yen": 500
+  },
+  {
+   "id": "meigetsuin",
+   "band": "30",
+   "name_ja": "明月院（あじさい寺）",
+   "name_en": "Meigetsuin (hydrangea temple)",
+   "kind_label_ja": "あじさいの寺",
+   "kind_label_en": "Hydrangea temple",
+   "lat": 35.3365,
+   "lon": 139.552,
+   "min": 20,
+   "what_ja": "北鎌倉のあじさいの寺。6月は8:30〜17:00に延び、本堂後ろの庭（別に500円）を特別公開。7月初めは剪定で閉門します。",
+   "what_en": "Kita-Kamakura's hydrangea temple: June hours extend to 8:30–17:00 with the rear garden opened (¥500 extra); it closes for pruning in early July.",
+   "do_ja": [
+    "参道のあじさい",
+    "本堂の丸窓"
+   ],
+   "do_en": [
+    "The hydrangea-lined approach",
+    "The round window in the main hall"
+   ],
+   "route_ja": "JR北鎌倉駅から徒歩約10分",
+   "route_en": "About 10 min on foot from JR Kita-Kamakura",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "通常9:00〜16:00",
+   "last_en": "Normally 9:00–16:00",
+   "cost_ja": "大人500円、小学生300円",
+   "cost_en": "Adults ¥500, children ¥300",
+   "season_ja": "6月",
+   "season_en": "June",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar0314e594233/data.html",
+    "https://kaibutsu-blog.com/meigetsuin-ajisai-2026/"
+   ],
+   "yen": 500
+  },
+  {
+   "id": "koshigoe",
+   "band": "30",
+   "name_ja": "腰越漁港の生しらす",
+   "name_en": "Koshigoe fishing port whitebait",
+   "kind_label_ja": "しらすの港",
+   "kind_label_en": "Whitebait port",
+   "lat": 35.3086,
+   "lon": 139.4925,
+   "min": 25,
+   "what_ja": "江ノ電の腰越駅から3分の漁港前に、網元直営のしらす専門店。1月〜3月中旬は禁漁で生しらすは出ません。",
+   "what_en": "By the fishing port 3 min from Koshigoe on the Enoden, a whitebait shop run by a fishing family; no raw whitebait during the January–mid-March closed season.",
+   "do_ja": [
+    "生しらすと釜揚げの二色丼",
+    "江の島まで歩く"
+   ],
+   "do_en": [
+    "A half-raw, half-boiled whitebait bowl",
+    "Walk on to Enoshima"
+   ],
+   "route_ja": "江ノ電で腰越駅、徒歩約3分",
+   "route_en": "Enoden to Koshigoe, about 3 min on foot",
+   "freq_ja": "江ノ電は12分ごと前後",
+   "freq_en": "Enoden about every 12 min",
+   "last_ja": "1月〜3月中旬は生しらすなし",
+   "last_en": "No raw whitebait Jan–mid-March",
+   "cost_ja": "丼代のみ",
+   "cost_en": "Just the meal",
+   "season_ja": "3月中旬〜12月",
+   "season_en": "Mid-March to December",
+   "src": [
+    "https://www.nap-camp.com/mag/121513",
+    "https://tabelog.com/matome/26301/"
+   ]
+  },
+  {
+   "id": "enoshima",
+   "band": "30",
+   "name_ja": "江の島",
+   "name_en": "Enoshima",
+   "kind_label_ja": "島",
+   "kind_label_en": "Island",
+   "lat": 35.2995,
+   "lon": 139.48,
+   "min": 25,
+   "what_ja": "江ノ電で乗り換えなしの島。詳しくは江の島のページへ。",
+   "what_en": "An island on the Enoden line, no change needed — see the Enoshima page.",
+   "do_ja": [
+    "島の神社と展望",
+    "夕方の富士山"
+   ],
+   "do_en": [
+    "Shrines and lookout",
+    "Mt Fuji at sunset"
+   ],
+   "route_ja": "江ノ電で鎌倉から江ノ島駅まで約25分（乗り換えなし）",
+   "route_en": "Enoden from Kamakura to Enoshima, about 25 min, no change",
+   "freq_ja": "12分ごと前後",
+   "freq_en": "About every 12 min",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "「江の島・鎌倉フリーパス」があります",
+   "cost_en": "An Enoshima–Kamakura Freepass is sold",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://trip.pref.kanagawa.jp/transit-pass/enoshima-kamakura-freepass/12"
+   ],
+   "area": "enoshima"
+  },
+  {
+   "id": "yokohama",
+   "band": "90",
+   "name_ja": "横浜",
+   "name_en": "Yokohama",
+   "kind_label_ja": "港町",
+   "kind_label_en": "Port city",
+   "lat": 35.4437,
+   "lon": 139.638,
+   "min": 25,
+   "what_ja": "JR横須賀線で乗り換えなし。詳しくは横浜のページへ。",
+   "what_en": "Direct on the JR Yokosuka Line — see the Yokohama page.",
+   "do_ja": [
+    "中華街",
+    "みなとみらい"
+   ],
+   "do_en": [
+    "Chinatown",
+    "Minato Mirai"
+   ],
+   "route_ja": "JR横須賀線（上り・東京方面）で乗り換えなし、約25分",
+   "route_en": "JR Yokosuka Line toward Tokyo, no change, about 25 min",
+   "freq_ja": "10〜15分ごと",
+   "freq_en": "Every 10–15 min",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "JRの運賃のみ",
+   "cost_en": "JR fare only",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://timetables.jreast.co.jp/2610/timetable/tt0476/0476021.html"
+   ],
+   "area": "yokohama"
+  },
+  {
+   "id": "hakone-day",
+   "band": "day",
+   "name_ja": "箱根",
+   "name_en": "Hakone",
+   "kind_label_ja": "山の温泉地",
+   "kind_label_en": "Mountain spa",
+   "lat": 35.2324,
+   "lon": 139.1069,
+   "min": 90,
+   "what_ja": "藤沢・小田原経由で箱根へ。詳しくは箱根のページへ。",
+   "what_en": "Via Fujisawa and Odawara to Hakone — see the Hakone page.",
+   "do_ja": [
+    "登山電車とロープウェイ",
+    "温泉"
+   ],
+   "do_en": [
+    "Mountain railway and ropeway",
+    "Hot springs"
+   ],
+   "route_ja": "江ノ電で藤沢、JRまたは小田急線で小田原、箱根登山線で箱根湯本",
+   "route_en": "Enoden to Fujisawa, JR or Odakyu to Odawara, then the Hakone Tozan Line",
+   "freq_ja": "各線とも本数は多め",
+   "freq_en": "Frequent on each line",
+   "last_ja": "帰りの最終を確かめます",
+   "last_en": "Check the last train back",
+   "cost_ja": "小田急の「箱根・鎌倉パス」",
+   "cost_en": "Odakyu's Hakone–Kamakura pass",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.odakyu.jp/english/passes/hakone_kamakura/"
+   ],
+   "area": "hakone"
+  }
+ ],
+ "food": [
+  {
+   "id": "shirasu",
+   "name_ja": "生しらす丼",
+   "name_en": "Raw whitebait bowl",
+   "what_ja": "相模湾でとれたしらすを生で。釜揚げと半々の二色丼も。1月〜3月中旬は禁漁で生は出ません。",
+   "what_en": "Sagami Bay whitebait served raw, or half-and-half with boiled; no raw whitebait in the January–mid-March closed season.",
+   "order_ja": "「生しらすと釜揚げの二色丼」",
+   "order_en": "The two-colour bowl (raw and boiled)",
+   "where_ja": "腰越漁港前のしらす専門店、小町通りまわり",
+   "where_en": "Koshigoe port, around Komachi-dori",
+   "season_ja": "3月中旬〜12月",
+   "season_en": "Mid-March–December",
+   "src": [
+    "https://www.nap-camp.com/mag/121513",
+    "https://tabelog.com/matome/26301/"
+   ]
+  },
+  {
+   "id": "hato",
+   "name_ja": "鳩サブレー",
+   "name_en": "Hato Sablé dove biscuits",
+   "what_ja": "豊島屋の鳩の形のバタークッキー。鎌倉の土産の定番。",
+   "what_en": "Toshimaya's dove-shaped butter biscuits, Kamakura's standard gift.",
+   "order_ja": "鳩サブレー",
+   "order_en": "Hato Sablé",
+   "where_ja": "豊島屋本店（若宮大路）",
+   "where_en": "Toshimaya main shop",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80013690"
+   ]
+  },
+  {
+   "id": "chikaramochi",
+   "name_ja": "権五郎力餅",
+   "name_en": "Gongoro chikara-mochi",
+   "what_ja": "長谷の御霊神社の参道で約300年続く店のあんころ餅。",
+   "what_en": "Bean-paste rice cakes from a shop of some 300 years at Goryo Shrine in Hase.",
+   "order_ja": "権五郎力餅",
+   "order_en": "Gongoro chikara-mochi",
+   "where_ja": "力餅家（長谷）",
+   "where_en": "Chikaramochiya, Hase",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://co-trip.jp/article/654676"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "toshimaya",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "豊島屋 本店",
+   "name_en": "Toshimaya (main shop)",
+   "why_ja": "鳩サブレーの本店。向かいに洋菓子の「置石」、裏に和カフェ「八十小路」。",
+   "why_en": "Home of the Hato Sablé, with its Western-sweets shop Okiishi opposite and the Yasokoji café behind.",
+   "order_ja": "鳩サブレー",
+   "order_en": "Hato Sablé",
+   "hours_ja": "9:00〜19:00",
+   "hours_en": "9:00–19:00",
+   "closed_ja": "水曜（不定期）",
+   "closed_en": "Some Wednesdays",
+   "station_ja": "鎌倉駅から徒歩5分（小町2-11-19）",
+   "station_en": "5 min from Kamakura Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80013690",
+    "https://rurubu.jp/andmore/article/17212"
+   ]
+  },
+  {
+   "id": "chikaramochiya",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "力餅家",
+   "name_en": "Chikaramochiya",
+   "why_ja": "御霊神社の参道入口で約300年続く和菓子店。",
+   "why_en": "A confectioner of about 300 years at the entrance to Goryo Shrine.",
+   "order_ja": "権五郎力餅",
+   "order_en": "Gongoro chikara-mochi",
+   "hours_ja": "9:00〜18:00",
+   "hours_en": "9:00–18:00",
+   "closed_ja": "水曜・第3火曜",
+   "closed_en": "Wednesdays and 3rd Tuesdays",
+   "station_ja": "江ノ電長谷駅から徒歩4〜6分",
+   "station_en": "4–6 min from Hase Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://co-trip.jp/article/654676",
+    "https://retty.me/restaurant/100000004111/",
+    "https://rurubu.jp/andmore/spot/80013664"
+   ]
+  },
+  {
+   "id": "iwata",
+   "type": "shop",
+   "cat": "cafe",
+   "name_ja": "イワタコーヒー店",
+   "name_en": "Iwata Coffee",
+   "why_ja": "小町通り入口の80年の喫茶店。分厚いホットケーキは焼き上がりまで20〜30分。",
+   "why_en": "An 80-year-old kissaten at the mouth of Komachi-dori; its thick hotcakes take 20–30 min.",
+   "order_ja": "ホットケーキ",
+   "order_en": "Hotcakes",
+   "hours_ja": "9:30〜18:00（ホットケーキはL.O.17:00）",
+   "hours_en": "9:30–18:00 (hotcakes last order 17:00)",
+   "closed_ja": "火曜・第2水曜（祝日は営業）",
+   "closed_en": "Tuesdays and 2nd Wednesdays (open on holidays)",
+   "station_ja": "鎌倉駅東口から小町通りに入ってすぐ",
+   "station_en": "Just inside Komachi-dori from the east exit",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80013966",
+    "https://san-tatsu.jp/articles/351268/",
+    "https://co-trip.jp/article/358161/"
+   ]
+  },
+  {
+   "id": "kosuzu",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "段葛 こ寿々",
+   "name_en": "Dankazura Kosuzu",
+   "why_ja": "若宮大路の段葛沿いのそばと甘味の店。持ち帰りのわらび餅売店も。",
+   "why_en": "A soba and sweets house on the Dankazura avenue, with a takeaway warabi-mochi counter.",
+   "order_ja": "そばと、わらび餅",
+   "order_en": "Soba, then warabi-mochi",
+   "hours_ja": "11:30〜17:30（L.O.17:00）",
+   "hours_en": "11:30–17:30 (last order 17:00)",
+   "closed_ja": "月曜（祝日は翌日）",
+   "closed_en": "Mondays (Tue if a holiday)",
+   "station_ja": "鎌倉駅から若宮大路を八幡宮へ",
+   "station_en": "On Wakamiya-oji toward the shrine",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80013736",
+    "https://precious.jp/articles/-/60490"
+   ]
+  },
+  {
+   "id": "shirasuya",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "しらすや 腰越漁港前店",
+   "name_en": "Shirasuya, Koshigoe port",
+   "why_ja": "腰越漁港の前の網元直営のしらす専門店。",
+   "why_en": "A whitebait shop run by a fishing family, facing Koshigoe port.",
+   "order_ja": "生しらすと釜揚げの二色丼",
+   "order_en": "Raw-and-boiled whitebait bowl",
+   "station_ja": "江ノ電腰越駅から徒歩約3分（腰越2-10-13）",
+   "station_en": "3 min from Koshigoe Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.nap-camp.com/mag/121513"
+   ]
+  },
+  {
+   "id": "renbai",
+   "type": "shop",
+   "cat": "market",
+   "name_ja": "鎌倉市農協連即売所",
+   "name_en": "Kamakura farmers' market (Renbai)",
+   "why_ja": "農家が交代で鎌倉野菜を並べる市場。",
+   "why_en": "A market where farmers take turns selling Kamakura vegetables.",
+   "order_ja": "季節の鎌倉野菜",
+   "order_en": "Seasonal Kamakura vegetables",
+   "hours_ja": "8時ごろ〜売り切れまで",
+   "hours_en": "From about 8:00 until sold out",
+   "closed_ja": "1月1〜4日",
+   "closed_en": "1–4 January",
+   "station_ja": "鎌倉駅から徒歩約5分（小町1-13-10）",
+   "station_en": "About 5 min from Kamakura Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://serai.jp/gourmet/1290925",
+    "https://san-tatsu.jp/spots/25964/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "ajisai",
+   "months": [
+    6
+   ],
+   "name_ja": "あじさい",
+   "name_en": "Hydrangeas",
+   "when_ja": "6月（長谷寺のあじさい券は2026年6月6〜26日）",
+   "when_en": "June (Hasedera's hydrangea tickets ran 6–26 June 2026)",
+   "what_ja": "長谷寺はあじさい路に別料金500円と日時指定予約、明月院は6月に開門を延長。週末は江ノ電の駅に入場規制がかかります。",
+   "what_en": "Hasedera charges ¥500 extra with timed booking; Meigetsuin extends its June hours. Weekend crowds trigger entry limits at Enoden stations.",
+   "src": [
+    "https://tabi-mag.jp/hasedera-azisai/",
+    "https://summer.walkerplus.com/odekake/detail_e/ar0314e594233/data.html",
+    "https://tetsudo-ch.com/13028985.html"
+   ]
+  },
+  {
+   "id": "bonbori",
+   "months": [
+    8
+   ],
+   "name_ja": "ぼんぼり祭",
+   "name_en": "Bonbori lantern festival",
+   "when_ja": "立秋の前日から8月9日まで（2026年は8月6〜9日）",
+   "when_en": "From the eve of the start of autumn to 9 August (6–9 Aug in 2026)",
+   "what_ja": "鶴岡八幡宮の境内に約400基のぼんぼり。点灯は18:30〜21:00（2025年）。",
+   "what_en": "About 400 lanterns at Tsurugaoka Hachimangu, lit 18:30–21:00 (2025).",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar0314e356981/",
+    "https://kanagawa-kankou.or.jp/features/report10"
+   ]
+  },
+  {
+   "id": "yabusame",
+   "months": [
+    9
+   ],
+   "name_ja": "鶴岡八幡宮例大祭の流鏑馬",
+   "name_en": "Yabusame at the Hachimangu festival",
+   "when_ja": "9月14〜16日、流鏑馬は16日",
+   "when_en": "14–16 September; yabusame on the 16th",
+   "what_ja": "馬上から的を射る神事。2024年は中止。",
+   "what_en": "Mounted archery; cancelled in 2024.",
+   "src": [
+    "https://kaibutsu-blog.com/tsurugaoka-hachimangu-reitaisai-2026/",
+    "https://rurubu.jp/andmore/spot/20003185"
+   ]
+  },
+  {
+   "id": "koyo",
+   "months": [
+    11,
+    12
+   ],
+   "name_ja": "紅葉",
+   "name_en": "Autumn colour",
+   "when_ja": "11月下旬〜12月上旬",
+   "when_en": "Late November–early December",
+   "what_ja": "長谷寺はカエデとイチョウに日没〜19時のライトアップ、円覚寺は妙香池のまわり。",
+   "what_en": "Hasedera lights its maples and ginkgo from dusk to 19:00; Engakuji's best is around Myoko Pond.",
+   "src": [
+    "https://koyo.walkerplus.com/topics/article/1156078"
+   ]
+  },
+  {
+   "id": "shirasu-ban",
+   "months": [
+    1,
+    2,
+    3
+   ],
+   "name_ja": "しらすの禁漁",
+   "name_en": "Whitebait closed season",
+   "when_ja": "1月〜3月中旬",
+   "when_en": "January–mid-March",
+   "what_ja": "この間は生しらすが出ません。釜揚げは通年。",
+   "what_en": "No raw whitebait; boiled whitebait is served year-round.",
+   "src": [
+    "https://www.nap-camp.com/mag/121513"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "enoden-crowd",
+   "text_ja": "あじさいの週末は江ノ電が入場規制になるほど混みます。ICカードにチャージしておくか、1日乗車券「のりおりくん」をネットで買っておきます。",
+   "text_en": "On hydrangea weekends the Enoden restricts station entry; top up an IC card or buy the Noriorikun day pass online beforehand.",
+   "src": [
+    "https://tetsudo-ch.com/13028985.html"
+   ]
+  },
+  {
+   "id": "tabearuki",
+   "text_ja": "小町通りでは歩きながら食べません。買った店の前で立ち止まって食べます。",
+   "text_en": "Don't eat while walking on Komachi-dori; eat in front of the shop.",
+   "src": [
+    "https://www.nta.co.jp/media/tripa/articles/8MFXc",
+    "https://toyokeizai.net/articles/-/281500"
+   ]
+  },
+  {
+   "id": "wednesday",
+   "text_ja": "豊島屋本店と力餅家は水曜休み（力餅家は第3火曜も）、イワタコーヒーは火曜休み。",
+   "text_en": "Toshimaya and Chikaramochiya close on Wednesdays (Chikaramochiya also 3rd Tuesdays); Iwata Coffee on Tuesdays.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80013690",
+    "https://retty.me/restaurant/100000004111/",
+    "https://rurubu.jp/andmore/spot/80013966"
+   ]
+  },
+  {
+   "id": "daibutsu-inner",
+   "text_ja": "大仏の胎内拝観と御朱印は、拝観時間より早く受付が終わります。",
+   "text_en": "Entry inside the Great Buddha and the goshuin desk close earlier than the grounds.",
+   "src": [
+    "https://serai.jp/tour/222547"
+   ]
+  },
+  {
+   "id": "meigetsuin-july",
+   "text_ja": "明月院は7月初めに剪定作業で閉門します。",
+   "text_en": "Meigetsuin closes in early July for pruning.",
+   "src": [
+    "https://kaibutsu-blog.com/meigetsuin-ajisai-2026/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "classic",
+   "kind": "full",
+   "title_ja": "鎌倉の1日（北鎌倉から長谷へ）",
+   "title_en": "A day in Kamakura, Kita-Kamakura to Hase",
+   "steps": [
+    {
+     "t": "8:00",
+     "x_ja": "北鎌倉駅前の円覚寺",
+     "x_en": "Engakuji by Kita-Kamakura Station"
+    },
+    {
+     "t": "9:15",
+     "x_ja": "建長寺を抜けて鶴岡八幡宮へ歩いて下る",
+     "x_en": "Through Kenchoji and down to Tsurugaoka Hachimangu on foot"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "段葛こ寿々でそば（月曜休み）",
+     "x_en": "Soba at Kosuzu on the Dankazura (closed Mon)"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "豊島屋本店で鳩サブレー、江ノ電で長谷へ",
+     "x_en": "Hato Sablé at Toshimaya, then the Enoden to Hase"
+    },
+    {
+     "t": "13:15",
+     "x_ja": "力餅家の力餅、御霊神社",
+     "x_en": "Chikara-mochi at Chikaramochiya and Goryo Shrine"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "大仏（胎内50円）と長谷寺",
+     "x_en": "The Great Buddha (¥50 inside) and Hasedera"
+    }
+   ],
+   "src": [
+    "https://www.mapple.net/article/55166/",
+    "https://rurubu.jp/andmore/spot/80013736",
+    "https://co-trip.jp/article/654676",
+    "https://serai.jp/tour/222547"
+   ]
+  },
+  {
+   "id": "east",
+   "kind": "half",
+   "title_ja": "朝の市場と竹の庭の半日",
+   "title_en": "Morning market and bamboo grove, half day",
+   "steps": [
+    {
+     "t": "8:00",
+     "x_ja": "レンバイで鎌倉野菜、併設のパン店で朝ごはん",
+     "x_en": "Renbai farmers' market and breakfast at its bakery"
+    },
+    {
+     "t": "9:30",
+     "x_ja": "イワタコーヒーでホットケーキ（焼き上がり20〜30分）",
+     "x_en": "Hotcakes at Iwata Coffee (20–30 min bake)"
+    },
+    {
+     "t": "10:45",
+     "x_ja": "京急バスで浄明寺、報国寺の竹の庭で抹茶（600円）",
+     "x_en": "Keikyu bus to Jomyoji; matcha in Hokokuji's bamboo grove (¥600)"
+    }
+   ],
+   "src": [
+    "https://serai.jp/gourmet/1290925",
+    "https://rurubu.jp/andmore/spot/80013966",
+    "https://www.tour.ne.jp/j_spot/127366/"
+   ]
+  },
+  {
+   "id": "sea",
+   "kind": "kids",
+   "title_ja": "江ノ電で海へ（子ども連れ）",
+   "title_en": "By Enoden to the sea, with kids",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "江ノ電で長谷、大仏",
+     "x_en": "Enoden to Hase for the Great Buddha"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "御霊神社の鳥居の前を通る江ノ電を見る",
+     "x_en": "Watch the Enoden pass Goryo Shrine's torii"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "腰越で生しらす丼（3月中旬〜12月）",
+     "x_en": "Raw-whitebait bowl at Koshigoe (mid-March–December)"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "江ノ電で江の島へ",
+     "x_en": "Enoden on to Enoshima"
+    }
+   ],
+   "src": [
+    "https://serai.jp/tour/222547",
+    "https://co-trip.jp/article/654676",
+    "https://www.nap-camp.com/mag/121513"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の鎌倉",
+   "title_en": "Kamakura in the rain",
+   "steps": [
+    {
+     "t": "9:30",
+     "x_ja": "イワタコーヒーで朝",
+     "x_en": "Breakfast at Iwata Coffee"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "長谷寺（雨のあじさいの季節は予約を）",
+     "x_en": "Hasedera (book in hydrangea season)"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "段葛こ寿々でそばとわらび餅",
+     "x_en": "Soba and warabi-mochi at Kosuzu"
+    }
+   ],
+   "src": [
+    "https://rurubu.jp/andmore/spot/80013966",
+    "https://tabi-mag.jp/hasedera-azisai/",
+    "https://rurubu.jp/andmore/spot/80013736"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "bamboo",
+   "name_ja": "報国寺の竹の庭",
+   "name_en": "Hokokuji bamboo grove",
+   "text_ja": "茶席から竹林を見上げます。",
+   "text_en": "Look up into the bamboo from the tea pavilion.",
+   "best_ja": "朝の開門直後",
+   "best_en": "Right after opening",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/common/001557254.pdf"
+   ]
+  },
+  {
+   "id": "goryo-enoden",
+   "name_ja": "御霊神社の前を通る江ノ電",
+   "name_en": "The Enoden at Goryo Shrine",
+   "text_ja": "鳥居のすぐ前を電車が通ります。",
+   "text_en": "Trains pass right in front of the torii.",
+   "best_ja": "あじさいの6月",
+   "best_en": "June, with hydrangeas",
+   "src": [
+    "https://co-trip.jp/article/654676"
+   ]
+  },
+  {
+   "id": "hase-night",
+   "name_ja": "長谷寺の紅葉のライトアップ",
+   "name_en": "Hasedera autumn illumination",
+   "text_ja": "照らされたカエデとイチョウ。",
+   "text_en": "Lit maples and ginkgo.",
+   "best_ja": "11月下旬〜12月上旬の日没〜19時",
+   "best_en": "Dusk to 19:00, late Nov–early Dec",
+   "src": [
+    "https://koyo.walkerplus.com/topics/article/1156078"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "komachi-st",
+   "name_ja": "小町通り",
+   "name_en": "Komachi-dori",
+   "text_ja": "鎌倉駅東口から鶴岡八幡宮へ並行する店の通り。入口にイワタコーヒー。歩きながら食べないのがきまりです。",
+   "text_en": "The shopping lane running from the east exit toward the shrine, with Iwata Coffee at its mouth; eating while walking is not done.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80013966",
+    "https://www.nta.co.jp/media/tripa/articles/8MFXc"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-renbai",
+   "text_ja": "朝8時ごろからのレンバイで鎌倉野菜を見る（駅から5分）。",
+   "text_en": "Browse Kamakura vegetables at Renbai from about 8:00 (5 min from the station).",
+   "src": [
+    "https://serai.jp/gourmet/1290925"
+   ]
+  },
+  {
+   "id": "mh-goryo",
+   "text_ja": "長谷で降り、力餅家と御霊神社に寄る（駅から4〜6分）。",
+   "text_en": "Stop at Hase for Chikaramochiya and Goryo Shrine (4–6 min from the station).",
+   "src": [
+    "https://co-trip.jp/article/654676"
+   ]
+  },
+  {
+   "id": "mh-engakuji",
+   "text_ja": "帰りにJRを北鎌倉で降り、駅前の円覚寺（16:30まで、冬は16:00）。",
+   "text_en": "On the way back, get off the JR at Kita-Kamakura for Engakuji (to 16:30, 16:00 in winter).",
+   "src": [
+    "https://www.mapple.net/article/55166/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-hiking",
+   "text_ja": "建長寺の裏山からの天園ハイキングコースは尾根の山道で、ベビーカーや車いすでは歩けません。",
+   "text_en": "The Ten'en trail behind Kenchoji is a ridge path, not passable with strollers or wheelchairs.",
+   "src": [
+    "https://yamap.com/activities/29438843/article"
+   ]
+  },
+  {
+   "id": "acc-enoden",
+   "text_ja": "江ノ電は混む日に駅の入場が規制され、ホームに上がるまで並びます。",
+   "text_en": "On busy days Enoden stations meter entry and you queue to reach the platform.",
+   "src": [
+    "https://tetsudo-ch.com/13028985.html"
+   ]
+  }
+ ]
+}

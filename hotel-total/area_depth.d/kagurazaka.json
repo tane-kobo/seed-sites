@@ -1,0 +1,761 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "坂の下がJR・東西線・有楽町線・南北線・大江戸線の飯田橋駅、坂の上が東西線の神楽坂駅、途中の脇に大江戸線の牛込神楽坂駅。",
+  "坂の中ほどに毘沙門天の善國寺。向かいの路地が兵庫横丁、その先に芸者小道（熱海湯階段）と1954年創業の銭湯・熱海湯。",
+  "甘味は紀の善（2022年閉店、2025年7月再開）、肉まんは昭和32年創業の五十番。坂の上に隈研吾の赤城神社。"
+ ],
+ "town_en": [
+  "At the bottom of the slope is Iidabashi (JR, Tozai, Yurakucho, Namboku and Oedo lines); at the top, Kagurazaka on the Tozai Line; off to the side, Ushigome-Kagurazaka on the Oedo Line.",
+  "Halfway up is Zenkokuji (Bishamonten). Opposite, Hyogo Yokocho leads to the Geisha Lane (the Atamiyu steps) and Atamiyu, a public bath founded in 1954.",
+  "Sweets: Kinozen (closed 2022, reopened July 2025). Buns: Gojuban, since 1957. At the top, Kengo Kuma's Akagi Shrine."
+ ],
+ "sight_notes": {
+  "bishamon": {
+   "tip_ja": "7月下旬の神楽坂まつりでは境内がほおずき市の会場。門前に約50店の屋台。",
+   "tip_en": "In late July the grounds host the lantern-plant fair, with about 50 food stalls outside the gate.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar0313e71549/data.html",
+    "https://www.gotokyo.org/jp/spot/ev038/index.html"
+   ]
+  },
+  "akagi": {
+   "tip_ja": "2010年に隈研吾の設計監修で再建、2013年グッドデザイン賞。境内に「あかぎカフェ」、月に1度「あかぎマルシェ」。神楽坂駅から徒歩約1分。",
+   "tip_en": "Rebuilt under Kengo Kuma in 2010 (Good Design Award 2013). There's the Akagi Café in the grounds and a monthly market. About 1 min from Kagurazaka station.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/11173/",
+    "https://www.tv-tokyo.co.jp/adomachi/backnumber/20160227/122192.html"
+   ]
+  },
+  "hyogo": {
+   "tip_ja": "老舗の料亭が並ぶ石畳で、ドラマのロケ地。芸者小道は熱海湯の横の階段が名前の由来。",
+   "tip_en": "A cobbled lane of old ryotei often used in TV dramas. The Geisha Lane takes its other name from the steps beside Atamiyu.",
+   "src": [
+    "https://www.enjoytokyo.jp/article/108638/",
+    "https://www.kanko-shinjuku.jp/pdf/plus_v06_14.pdf",
+    "https://tabi-mag.jp/tk1717/"
+   ]
+  },
+  "korakuen": {
+   "tip_ja": "一般300円、65歳以上150円、小学生以下無料。大江戸線飯田橋駅C3出口から西門まで徒歩3分（東西線A1出口からは8分）。",
+   "tip_en": "¥300, ¥150 over-65s, under-12s free. 3 min from Oedo Line Iidabashi exit C3 to the west gate (8 min from Tozai exit A1).",
+   "src": [
+    "https://www.city.bunkyo.lg.jp/bunka/kanko/spot/teien/korakuen.html"
+   ]
+  },
+  "street": {
+   "tip_ja": "紀の善の新しい店は神楽坂2-12、旧店から坂を少し上がった所。",
+   "tip_en": "Kinozen's new shop is at Kagurazaka 2-12, a little further up than the old one.",
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/news/kagurazaka-kinozen-reopen-071625",
+    "https://www.fun-japan.jp/jp/articles/14165"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "atamiyu",
+   "band": "walk",
+   "name_ja": "熱海湯",
+   "name_en": "Atamiyu",
+   "kind_label_ja": "1954年創業の宮造り銭湯",
+   "kind_label_en": "Temple-style public bath since 1954",
+   "lat": 35.7017,
+   "lon": 139.7385,
+   "min": 5,
+   "what_ja": "路地裏の宮造りの銭湯。熱い湯とぬるい湯。",
+   "what_en": "A temple-roofed bathhouse in the back lanes, with hot and cooler baths.",
+   "do_ja": [
+    "熱い湯"
+   ],
+   "do_en": [
+    "The hot bath"
+   ],
+   "route_ja": "飯田橋駅から神楽坂を上って徒歩約5分（神楽坂3-6）",
+   "route_en": "About 5 min up the slope from Iidabashi (Kagurazaka 3-6)",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "15:00〜24:30の掲載",
+   "last_en": "Listed 15:00–24:30",
+   "cost_ja": "東京都の銭湯料金",
+   "cost_en": "Tokyo sento price",
+   "season_ja": "通年（土曜休の掲載）",
+   "season_en": "Year-round (reported closed Saturdays)",
+   "src": [
+    "https://matcha-jp.com/jp/204",
+    "https://tabi-mag.jp/tk1717/"
+   ]
+  },
+  {
+   "id": "gojuban",
+   "band": "walk",
+   "name_ja": "五十番 神楽坂本店",
+   "name_en": "Gojuban",
+   "kind_label_ja": "昭和32年創業の肉まん",
+   "kind_label_en": "Steamed buns since 1957",
+   "lat": 35.7023,
+   "lon": 139.737,
+   "min": 7,
+   "what_ja": "国産の素材の大きな肉まん・あんまん。",
+   "what_en": "Big pork and bean buns made with domestic ingredients.",
+   "do_ja": [
+    "肉まん"
+   ],
+   "do_en": [
+    "Nikuman"
+   ],
+   "route_ja": "神楽坂4-3-2、飯田橋駅から徒歩約7分",
+   "route_en": "Kagurazaka 4-3-2, about 7 min from Iidabashi",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tabi-mag.jp/tk1718/"
+   ]
+  },
+  {
+   "id": "kinozen-n",
+   "band": "walk",
+   "name_ja": "紀の善",
+   "name_en": "Kinozen",
+   "kind_label_ja": "抹茶ババロアの甘味処",
+   "kind_label_en": "Matcha bavarois",
+   "lat": 35.7003,
+   "lon": 139.7405,
+   "min": 3,
+   "what_ja": "2025年7月18日に再開。先代のおかみが開発した抹茶ババロアを再現。",
+   "what_en": "Reopened 18 July 2025, faithfully recreating the matcha bavarois developed by the former proprietress.",
+   "do_ja": [
+    "抹茶ババロア"
+   ],
+   "do_en": [
+    "Matcha bavarois"
+   ],
+   "route_ja": "飯田橋駅から徒歩約3分（神楽坂2-12）",
+   "route_en": "About 3 min from Iidabashi (Kagurazaka 2-12)",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "11:00〜19:00（入店18時まで）の掲載",
+   "last_en": "Listed 11:00–19:00 (last entry 18:00)",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/news/kagurazaka-kinozen-reopen-071625",
+    "https://www.fun-japan.jp/jp/articles/14165",
+    "https://san-tatsu.jp/spots/106895/"
+   ]
+  },
+  {
+   "id": "korakuen-n",
+   "band": "walk",
+   "name_ja": "小石川後楽園",
+   "name_en": "Koishikawa Korakuen",
+   "kind_label_ja": "大名庭園",
+   "kind_label_en": "Daimyo garden",
+   "lat": 35.7056,
+   "lon": 139.7497,
+   "min": 8,
+   "what_ja": "水戸徳川家の庭園。",
+   "what_en": "The Mito Tokugawa garden.",
+   "do_ja": [
+    "大名庭園の池"
+   ],
+   "do_en": [
+    "The daimyo garden pond"
+   ],
+   "route_ja": "飯田橋駅（東西線A1出口）から徒歩約8分",
+   "route_en": "About 8 min from Iidabashi (Tozai exit A1)",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "16:30最終入園",
+   "last_en": "Last entry 16:30",
+   "cost_ja": "300円",
+   "cost_en": "¥300",
+   "season_ja": "通年（12/29〜1/1休）",
+   "season_en": "Year-round (closed 29 Dec–1 Jan)",
+   "src": [
+    "https://www.city.bunkyo.lg.jp/bunka/kanko/spot/teien/korakuen.html"
+   ],
+   "yen": 300
+  },
+  {
+   "id": "suidobashi-k",
+   "band": "30",
+   "name_ja": "水道橋・東京ドーム",
+   "name_en": "Suidobashi",
+   "kind_label_ja": "東京ドーム",
+   "kind_label_en": "Tokyo Dome",
+   "lat": 35.702,
+   "lon": 139.7536,
+   "min": 13,
+   "what_ja": "後楽園の先。詳しくは水道橋のページへ。",
+   "what_en": "Beyond Korakuen — see the Suidobashi page.",
+   "do_ja": [
+    "東京ドーム"
+   ],
+   "do_en": [
+    "Tokyo Dome"
+   ],
+   "route_ja": "東西線とJR中央線で神楽坂駅から水道橋駅へ",
+   "route_en": "Tozai and JR Chuo lines from Kagurazaka to Suidobashi",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.city.bunkyo.lg.jp/bunka/kanko/spot/teien/korakuen.html"
+   ],
+   "area": "suidobashi"
+  },
+  {
+   "id": "jimbocho-k",
+   "band": "30",
+   "name_ja": "神保町",
+   "name_en": "Jimbocho",
+   "kind_label_ja": "古書店街",
+   "kind_label_en": "Secondhand-book district",
+   "lat": 35.6959,
+   "lon": 139.7577,
+   "min": 11,
+   "what_ja": "古書店街とカレー。詳しくは神保町のページへ。",
+   "what_en": "Bookshops and curry — see the Jimbocho page.",
+   "do_ja": [
+    "古書店街"
+   ],
+   "do_en": [
+    "Bookshops"
+   ],
+   "route_ja": "東西線と半蔵門線で神楽坂駅から神保町駅へ",
+   "route_en": "Tozai and Hanzomon lines from Kagurazaka to Jimbocho",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gotokyo.org/jp/story/walks-and-tours/kagurazaka/index.html"
+   ],
+   "area": "jimbocho"
+  },
+  {
+   "id": "haneda-k",
+   "band": "90",
+   "name_ja": "羽田空港",
+   "name_en": "Haneda Airport",
+   "kind_label_ja": "空港へ",
+   "kind_label_en": "To the airport",
+   "lat": 35.5494,
+   "lon": 139.7798,
+   "min": 43,
+   "what_ja": "東西線・JR・京急を乗り継いで羽田空港へ。",
+   "what_en": "Tozai, JR and Keikyu lines to Haneda.",
+   "do_ja": [
+    "空港"
+   ],
+   "do_en": [
+    "The airport"
+   ],
+   "route_ja": "東西線・JR山手線・京急線で神楽坂駅から羽田空港へ",
+   "route_en": "Tozai Line, JR Yamanote Line and Keikyu Line from Kagurazaka to Haneda",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gotokyo.org/jp/story/walks-and-tours/kagurazaka/index.html"
+   ],
+   "area": "haneda"
+  },
+  {
+   "id": "tokyo-k",
+   "band": "30",
+   "name_ja": "東京駅",
+   "name_en": "Tokyo Station",
+   "kind_label_ja": "丸の内",
+   "kind_label_en": "Marunouchi",
+   "lat": 35.6812,
+   "lon": 139.7671,
+   "min": 17,
+   "what_ja": "東西線と丸ノ内線で。詳しくは東京駅のページへ。",
+   "what_en": "By Tozai and Marunouchi lines — see the Tokyo Station page.",
+   "do_ja": [
+    "丸の内駅舎"
+   ],
+   "do_en": [
+    "The Marunouchi building"
+   ],
+   "route_ja": "東西線と丸ノ内線で神楽坂駅から東京駅へ",
+   "route_en": "Tozai and Marunouchi lines from Kagurazaka to Tokyo",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gotokyo.org/jp/story/walks-and-tours/kagurazaka/index.html"
+   ],
+   "area": "tokyo-station"
+  },
+  {
+   "id": "shinjuku-k",
+   "band": "30",
+   "name_ja": "新宿",
+   "name_en": "Shinjuku",
+   "kind_label_ja": "高層ビルと歌舞伎町",
+   "kind_label_en": "Towers and Kabukicho",
+   "lat": 35.6896,
+   "lon": 139.7006,
+   "min": 17,
+   "what_ja": "東西線と山手線で。詳しくは新宿のページへ。",
+   "what_en": "By Tozai and Yamanote lines — see the Shinjuku page.",
+   "do_ja": [
+    "都庁の展望室"
+   ],
+   "do_en": [
+    "The Metropolitan Government observatories"
+   ],
+   "route_ja": "東西線とJR山手線で神楽坂駅から新宿駅へ",
+   "route_en": "Tozai Line and JR Yamanote Line from Kagurazaka to Shinjuku",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gotokyo.org/jp/story/walks-and-tours/kagurazaka/index.html"
+   ],
+   "area": "shinjuku"
+  }
+ ],
+ "food": [
+  {
+   "id": "bavarois",
+   "name_ja": "紀の善の抹茶ババロア",
+   "name_en": "Kinozen's matcha bavarois",
+   "what_ja": "先代のおかみが開発した看板。2025年の再開で材料・機材・工程を再現。",
+   "what_en": "The signature developed by the former proprietress; recreated on reopening in 2025.",
+   "order_ja": "抹茶ババロア",
+   "order_en": "Matcha bavarois",
+   "where_ja": "紀の善（神楽坂2-12）",
+   "where_en": "Kinozen",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/news/kagurazaka-kinozen-reopen-071625",
+    "https://www.fun-japan.jp/jp/articles/14165"
+   ]
+  },
+  {
+   "id": "nikuman",
+   "name_ja": "五十番の肉まん",
+   "name_en": "Gojuban nikuman",
+   "what_ja": "昭和32年創業。大きな肉まん。",
+   "what_en": "Big buns since 1957.",
+   "order_ja": "肉まん・あんまん",
+   "order_en": "Pork and bean buns",
+   "where_ja": "五十番 神楽坂本店",
+   "where_en": "Gojuban",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tabi-mag.jp/tk1718/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "kinozen-s",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "紀の善",
+   "name_en": "Kinozen",
+   "why_ja": "2022年閉店、2025年7月に再開した甘味処。",
+   "why_en": "A sweet house that closed in 2022 and reopened in July 2025.",
+   "order_ja": "抹茶ババロア",
+   "order_en": "Matcha bavarois",
+   "hours_ja": "11:00〜19:00の掲載",
+   "hours_en": "Listed 11:00–19:00",
+   "station_ja": "飯田橋駅から徒歩約3分",
+   "station_en": "About 3 min from Iidabashi",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/news/kagurazaka-kinozen-reopen-071625",
+    "https://www.fun-japan.jp/jp/articles/14165",
+    "https://san-tatsu.jp/spots/106895/"
+   ]
+  },
+  {
+   "id": "gojuban-s",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "五十番 神楽坂本店",
+   "name_en": "Gojuban",
+   "why_ja": "昭和32年創業の肉まんの店。",
+   "why_en": "A bun shop since 1957.",
+   "order_ja": "肉まん",
+   "order_en": "Nikuman",
+   "station_ja": "神楽坂4-3-2",
+   "station_en": "Kagurazaka 4-3-2",
+   "checked": "2026-12-30",
+   "src": [
+    "https://tabi-mag.jp/tk1718/"
+   ]
+  },
+  {
+   "id": "akagicafe",
+   "type": "shop",
+   "cat": "cafe",
+   "name_ja": "あかぎカフェ",
+   "name_en": "Akagi Café",
+   "why_ja": "赤城神社の境内のカフェ。",
+   "why_en": "The café in Akagi Shrine's grounds.",
+   "order_ja": "境内でひと休み",
+   "order_en": "A break in the shrine grounds",
+   "station_ja": "神楽坂駅から徒歩約1分",
+   "station_en": "About 1 min from Kagurazaka station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/11173/",
+    "https://www.tv-tokyo.co.jp/adomachi/backnumber/20160227/122192.html"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "matsuri",
+   "months": [
+    7
+   ],
+   "name_ja": "神楽坂まつり（ほおずき市・阿波踊り）",
+   "name_en": "Kagurazaka Festival",
+   "when_ja": "7月下旬の4日間（2026年は7月22〜25日）",
+   "when_en": "Four days in late July (22–25 July 2026)",
+   "what_ja": "前半2日は毘沙門天のほおずき市、後半は坂道の阿波踊り。",
+   "what_en": "Lantern-plant fair at Bishamonten, then Awa-odori dancing up the slope.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar0313e71549/data.html",
+    "https://www.gotokyo.org/jp/spot/ev038/index.html"
+   ]
+  },
+  {
+   "id": "korakuen-c",
+   "months": [
+    12,
+    1
+   ],
+   "name_ja": "小石川後楽園の年末年始休園",
+   "name_en": "Korakuen New Year closure",
+   "when_ja": "12月29日〜1月1日",
+   "when_en": "29 Dec–1 Jan",
+   "what_ja": "1月2日から開園。",
+   "what_en": "Reopens 2 January.",
+   "src": [
+    "https://www.city.bunkyo.lg.jp/bunka/kanko/spot/teien/korakuen.html"
+   ]
+  },
+  {
+   "id": "marche",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "name_ja": "あかぎマルシェ",
+   "name_en": "Akagi Marche",
+   "when_ja": "毎月1回",
+   "when_en": "Once a month",
+   "what_ja": "赤城神社の境内の市。日は神社の案内で。",
+   "what_en": "A market in Akagi Shrine's grounds; dates from the shrine.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/11173/"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "korakuen-close",
+   "text_ja": "小石川後楽園は12月29日〜1月1日休園。最終入園16:30。",
+   "text_en": "Koishikawa Korakuen is closed 29 Dec–1 Jan; last entry 16:30.",
+   "src": [
+    "https://www.city.bunkyo.lg.jp/bunka/kanko/spot/teien/korakuen.html"
+   ]
+  },
+  {
+   "id": "kinozen-move",
+   "text_ja": "紀の善は2025年に場所を変えて再開（神楽坂2-12）。古い地図の旧店の場所ではありません。",
+   "text_en": "Kinozen reopened in 2025 at a new address (Kagurazaka 2-12), not the old site on older maps.",
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/news/kagurazaka-kinozen-reopen-071625"
+   ]
+  },
+  {
+   "id": "atami-sat",
+   "text_ja": "熱海湯は土曜休の掲載。週末なら日曜に。",
+   "text_en": "Atamiyu is reported closed on Saturdays — go Sunday instead.",
+   "src": [
+    "https://matcha-jp.com/jp/204"
+   ]
+  },
+  {
+   "id": "lanes",
+   "text_ja": "兵庫横丁や芸者小道の料亭は営業中の店。玄関先での撮影は控えるのがマナーです。",
+   "text_en": "The ryotei in Hyogo Yokocho and Geisha Lane are working restaurants — don't crowd their entrances for photos.",
+   "src": [
+    "https://www.kanko-shinjuku.jp/pdf/plus_v06_14.pdf"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "神楽坂を上る半日",
+   "title_en": "Up Kagurazaka in half a day",
+   "steps": [
+    {
+     "t": "13:00",
+     "x_ja": "飯田橋駅西口から神楽坂通りを上る",
+     "x_en": "Up Kagurazaka-dori from Iidabashi west exit"
+    },
+    {
+     "t": "13:15",
+     "x_ja": "紀の善で抹茶ババロア",
+     "x_en": "Matcha bavarois at Kinozen"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "毘沙門天の向かいから兵庫横丁、芸者小道",
+     "x_en": "Opposite Bishamonten into Hyogo Yokocho and the Geisha Lane"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "五十番で肉まん",
+     "x_en": "Nikuman at Gojuban"
+    },
+    {
+     "t": "15:30",
+     "x_ja": "赤城神社、神楽坂駅から東西線",
+     "x_en": "Akagi Shrine, then the Tozai Line from Kagurazaka"
+    }
+   ],
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/news/kagurazaka-kinozen-reopen-071625",
+    "https://www.enjoytokyo.jp/article/108638/",
+    "https://tabi-mag.jp/tk1717/",
+    "https://tabi-mag.jp/tk1718/",
+    "https://www.gltjp.com/ja/directory/item/11173/"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "後楽園から神楽坂、銭湯まで",
+   "title_en": "Korakuen, Kagurazaka and a public bath",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "小石川後楽園（大江戸線飯田橋駅C3出口から3分）",
+     "x_en": "Koishikawa Korakuen (3 min from Oedo exit C3)"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "神楽坂で昼",
+     "x_en": "Lunch on Kagurazaka"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "毘沙門天と兵庫横丁",
+     "x_en": "Bishamonten and Hyogo Yokocho"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "熱海湯（15時から）",
+     "x_en": "Atamiyu (from 15:00)"
+    }
+   ],
+   "src": [
+    "https://www.city.bunkyo.lg.jp/bunka/kanko/spot/teien/korakuen.html",
+    "https://www.kanko-shinjuku.jp/pdf/plus_v06_14.pdf",
+    "https://matcha-jp.com/jp/204"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "神楽坂の夜",
+   "title_en": "Kagurazaka at night",
+   "steps": [
+    {
+     "t": "18:00",
+     "x_ja": "路地の小さな店で夕食",
+     "x_en": "Dinner in a lane-side restaurant"
+    },
+    {
+     "t": "20:00",
+     "x_ja": "灯りのともる兵庫横丁の石畳",
+     "x_en": "Lamplit cobbles of Hyogo Yokocho"
+    },
+    {
+     "t": "21:00",
+     "x_ja": "熱海湯（24:30まで）で一風呂",
+     "x_en": "A soak at Atamiyu (to 24:30)"
+    }
+   ],
+   "src": [
+    "https://www.enjoytokyo.jp/article/108638/",
+    "https://matcha-jp.com/jp/204"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "hyogo-v",
+   "name_ja": "兵庫横丁の石畳",
+   "name_en": "Hyogo Yokocho cobbles",
+   "text_ja": "黒塀と料亭の灯り。",
+   "text_en": "Black fences and ryotei lanterns.",
+   "best_ja": "日没後の18時ごろ",
+   "best_en": "Around 18:00 after dark",
+   "src": [
+    "https://www.enjoytokyo.jp/article/108638/",
+    "https://www.kanko-shinjuku.jp/pdf/plus_v06_14.pdf"
+   ]
+  },
+  {
+   "id": "akagi-v",
+   "name_ja": "赤城神社のガラスの社殿",
+   "name_en": "Akagi Shrine's glass hall",
+   "text_ja": "隈研吾監修の社殿。",
+   "text_en": "The Kengo Kuma-designed hall.",
+   "best_ja": "夕方の灯り",
+   "best_en": "Evening lights",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/11173/"
+   ]
+  },
+  {
+   "id": "engetsu-v",
+   "name_ja": "小石川後楽園の池",
+   "name_en": "Korakuen's pond",
+   "text_ja": "水戸徳川家の大名庭園の池と築山。",
+   "text_en": "The pond and hills of the Mito Tokugawa garden.",
+   "best_ja": "開園直後の9時",
+   "best_en": "Right at 9:00 opening",
+   "src": [
+    "https://www.city.bunkyo.lg.jp/bunka/kanko/spot/teien/korakuen.html"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-slope",
+   "text_ja": "神楽坂は名前のとおり坂。上から下りたいなら東西線「神楽坂駅」で降りて飯田橋へ下る。",
+   "text_en": "It's a hill: to go downhill, start at Kagurazaka station (Tozai Line) and walk down to Iidabashi.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/11173/"
+   ]
+  },
+  {
+   "id": "acc-lanes",
+   "text_ja": "「芸者小道」は階段（熱海湯階段）。車いすは神楽坂通りから。",
+   "text_en": "The Geisha Lane includes steps (the Atamiyu steps); with a wheelchair stay on the main street.",
+   "src": [
+    "https://tabi-mag.jp/tk1717/"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "kagurazaka-st",
+   "name_ja": "神楽坂通り",
+   "name_en": "Kagurazaka-dori",
+   "text_ja": "飯田橋から毘沙門天を経て坂上へ。",
+   "text_en": "From Iidabashi past Bishamonten to the top.",
+   "src": [
+    "https://www.enjoytokyo.jp/article/108638/"
+   ]
+  },
+  {
+   "id": "hyogo-st",
+   "name_ja": "兵庫横丁",
+   "name_en": "Hyogo Yokocho",
+   "text_ja": "新宿区まちなみ景観賞の石畳。",
+   "text_en": "An award-winning cobbled lane.",
+   "src": [
+    "https://www.kanko-shinjuku.jp/pdf/plus_v06_14.pdf"
+   ]
+  }
+ ],
+ "baths": [
+  {
+   "id": "atamiyu-b",
+   "name_ja": "熱海湯",
+   "name_en": "Atamiyu",
+   "text_ja": "1954年創業の宮造りの銭湯。熱い湯とぬるい湯。15:00〜24:30、土曜休の掲載。",
+   "text_en": "A temple-style bathhouse since 1954 with hot and cooler pools; listed 15:00–24:30, closed Saturdays.",
+   "src": [
+    "https://matcha-jp.com/jp/204"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-akagi",
+   "text_ja": "坂の上の赤城神社とあかぎカフェ。",
+   "text_en": "Akagi Shrine and its café at the top.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/11173/"
+   ]
+  },
+  {
+   "id": "mh-atami",
+   "text_ja": "熱海湯で一風呂（15時から）。",
+   "text_en": "A soak at Atamiyu (from 15:00).",
+   "src": [
+    "https://matcha-jp.com/jp/204"
+   ]
+  },
+  {
+   "id": "mh-nikuman",
+   "text_ja": "五十番の肉まんを持ち帰りで。",
+   "text_en": "A Gojuban bun to go.",
+   "src": [
+    "https://tabi-mag.jp/tk1718/"
+   ]
+  }
+ ]
+}

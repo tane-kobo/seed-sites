@@ -1,0 +1,674 @@
+{
+ "town_ja": [
+  "和歌山県北東部、標高約800mの山上盆地の寺院の町。西の大門から壇上伽藍・金剛峯寺・千手院橋の中心部を経て、東の奥之院まで一本の通りが続きます。",
+  "816年に空海が開いた真言密教の修行の場。明治5年まで女人禁制で、高野七口の登山口のうち不動坂口の女人堂だけが今も残ります。",
+  "精進料理、胡麻豆腐、生麩。小田原通りに胡麻豆腐の店や和菓子店が並びます。"
+ ],
+ "town_en": [
+  "A town of temples in a basin about 800 m up in northeastern Wakayama: one street runs from the Daimon gate in the west past Danjo Garan, Kongobu-ji and the Senjuinbashi centre to Okunoin in the east.",
+  "Founded by Kukai in 816 as a Shingon training ground; women were barred until 1872, and of the seven entrance halls for women only the Nyonindo at Fudozaka survives.",
+  "Shojin cuisine, sesame tofu and nama-fu wheat gluten; sesame-tofu and sweet shops line Odawara-dori."
+ ],
+ "sight_notes": {
+  "okunoin": {
+   "tip_ja": "一の橋から御廟まで約2km。奥の院前バス停から歩くと10分余りで御廟に着きます。",
+   "tip_en": "Ichinohashi to the mausoleum is about 2 km; from the Okunoin-mae stop it's just over 10 minutes.",
+   "miss_ja": "修行の場のため肌の露出の多い服装は禁じられています。御廟周辺は撮影禁止。",
+   "miss_en": "Revealing clothing is not permitted; no photography around the mausoleum.",
+   "src": [
+    "https://matcha-jp.com/jp/22777",
+    "https://agora-web.jp/?p=538631"
+   ]
+  },
+  "garan": {
+   "tip_ja": "境内の散策は無料で、根本大塔の内部のみ500円（中学生以上）。",
+   "tip_en": "The grounds are free; only the Daito interior costs ¥500 (13+).",
+   "src": [
+    "https://watabi.org/articles/koyasan-guide",
+    "https://rurubu.jp/andmore/article/17327"
+   ]
+  },
+  "kongobuji": {
+   "tip_ja": "受付は16:30まで。金剛峯寺・金堂・根本大塔・徳川家霊台などを回るなら諸堂共通内拝券（2,500円の掲載）。",
+   "tip_en": "Last entry 16:30; the combined ticket (listed ¥2,500) covers Kongobu-ji, the Kondo, Daito, Tokugawa Mausoleum and others.",
+   "miss_ja": "年末年始（12月27日ごろ〜1月初め）は拝観無料になる年があります。",
+   "miss_en": "Admission has been free over the New Year period (around 27 Dec–early Jan) in some years.",
+   "src": [
+    "https://watabi.org/articles/koyasan-guide",
+    "https://www.gltjp.com/ja/directory/item/11858/",
+    "https://4travel.jp/travelogue/11859274",
+    "https://rurubu.jp/andmore/spot/80032295/hatsumode"
+   ]
+  },
+  "shukubo": {
+   "tip_ja": "宿坊では夕食に精進料理、早朝に本堂での「朝のお勤め」。",
+   "tip_en": "Temple lodgings serve shojin dinners and hold a dawn service in the main hall.",
+   "src": [
+    "https://www.gltjp.com/ja/article/item/20507/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "tokugawa",
+   "band": "walk",
+   "name_ja": "徳川家霊台",
+   "name_en": "Tokugawa Mausoleum",
+   "short_ja": "家光が建てた霊屋",
+   "short_en": "Mausolea built by Iemitsu",
+   "kind_label_ja": "霊廟",
+   "kind_label_en": "Mausoleum",
+   "lat": 34.215,
+   "lon": 135.587,
+   "min": 5,
+   "what_ja": "徳川家光が家康と秀忠を祀るため20年をかけて建てた2棟の霊屋。",
+   "what_en": "Two mausolea Tokugawa Iemitsu spent 20 years building for Ieyasu and Hidetada.",
+   "do_ja": [
+    "2棟の霊屋"
+   ],
+   "do_en": [
+    "The twin mausolea"
+   ],
+   "route_ja": "千手院橋から徒歩約5分（南海りんかんバス「浪切不動前」下車すぐ）",
+   "route_en": "About 5 min on foot from Senjuinbashi (Nankai Rinkan bus, Naminori-fudo-mae)",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "8:30〜16:30（閉門17:00）、無休",
+   "last_en": "8:30–16:30 (gate closes 17:00), open daily",
+   "cost_ja": "大人200円",
+   "cost_en": "¥200",
+   "yen": 200,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.mapple.net/article/86671/"
+   ]
+  },
+  {
+   "id": "nyonindo",
+   "band": "walk",
+   "name_ja": "女人堂",
+   "name_en": "Nyonindo",
+   "short_ja": "女人禁制の名残",
+   "short_en": "A relic of the ban on women",
+   "kind_label_ja": "史跡",
+   "kind_label_en": "Historic hall",
+   "lat": 34.2195,
+   "lon": 135.586,
+   "min": 10,
+   "what_ja": "女人禁制の時代、女性が参籠した堂。高野七口のうち不動坂口に残る唯一のもの。",
+   "what_en": "Where women stayed when barred from the mountain — the only one of seven left, at the Fudozaka entrance.",
+   "do_ja": [
+    "女人堂"
+   ],
+   "do_en": [
+    "The hall"
+   ],
+   "route_ja": "高野山駅から南海りんかんバスで「女人堂」（迂回運行時は通過）",
+   "route_en": "Nankai Rinkan bus from Koyasan station to Nyonindo (skipped when buses detour)",
+   "freq_ja": "バスは15〜30分おきほど",
+   "freq_en": "Buses about every 15–30 min",
+   "last_ja": "日中",
+   "last_en": "Daytime",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "yen": 0,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.mapple.net/article/86671/",
+    "https://www.mlit.go.jp/tagengo-db/common/001537558.docx"
+   ]
+  },
+  {
+   "id": "daimon",
+   "band": "walk",
+   "name_ja": "大門",
+   "name_en": "Daimon gate",
+   "short_ja": "高野山の西の正門",
+   "short_en": "The west main gate",
+   "kind_label_ja": "山門",
+   "kind_label_en": "Gate",
+   "lat": 34.2143,
+   "lon": 135.5717,
+   "min": 15,
+   "what_ja": "町の西端に立つ朱塗りの二層門。",
+   "what_en": "A two-storey vermilion gate at the western edge of town.",
+   "do_ja": [
+    "夕方の大門"
+   ],
+   "do_en": [
+    "The gate at dusk"
+   ],
+   "route_ja": "壇上伽藍から西へ徒歩約15分、または南海りんかんバス「大門」",
+   "route_en": "About 15 min west on foot from Danjo Garan, or the Nankai Rinkan bus to Daimon",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "終日",
+   "last_en": "At all hours",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "yen": 0,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.mapple.net/article/86671/",
+    "https://www.gltjp.com/ja/article/item/20507/"
+   ]
+  },
+  {
+   "id": "kudoyama",
+   "band": "90",
+   "name_ja": "九度山・真田庵",
+   "name_en": "Kudoyama & Sanada-an",
+   "short_ja": "真田父子の蟄居の地",
+   "short_en": "Where the Sanada lived in exile",
+   "kind_label_ja": "寺院",
+   "kind_label_en": "Temple",
+   "lat": 34.2895,
+   "lon": 135.565,
+   "min": 40,
+   "what_ja": "関ヶ原の後に真田昌幸・信繁（幸村）が蟄居した地。真田庵は九度山駅から徒歩10分。",
+   "what_en": "Where Sanada Masayuki and Nobushige (Yukimura) lived in exile after Sekigahara; Sanada-an is 10 min from Kudoyama station.",
+   "do_ja": [
+    "真田庵",
+    "真田ミュージアム"
+   ],
+   "do_en": [
+    "Sanada-an",
+    "Sanada Museum"
+   ],
+   "route_ja": "ケーブルで極楽橋、南海高野線で九度山（約40分）",
+   "route_en": "Cable car to Gokurakubashi, Nankai Koya Line to Kudoyama (about 40 min)",
+   "freq_ja": "1時間に1〜2本",
+   "freq_en": "1–2 an hour",
+   "last_ja": "昼",
+   "last_en": "Daytime",
+   "cost_ja": "南海で数百円",
+   "cost_en": "A few hundred yen",
+   "yen": 500,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/article/item/21524/",
+    "https://tabi-mag.jp/wa0074/"
+   ]
+  },
+  {
+   "id": "jisonin",
+   "band": "90",
+   "name_ja": "慈尊院",
+   "name_en": "Jison-in",
+   "short_ja": "女人高野、町石道の起点",
+   "short_en": "Women's Koya and start of the Choishi-michi",
+   "kind_label_ja": "寺院",
+   "kind_label_en": "Temple",
+   "lat": 34.2985,
+   "lon": 135.5545,
+   "min": 45,
+   "what_ja": "空海の母が住んだと伝わる寺。奥之院まで約24kmの町石道の起点。",
+   "what_en": "The temple where Kukai's mother is said to have lived; start of the 24 km Choishi-michi to Okunoin.",
+   "do_ja": [
+    "町石道の起点"
+   ],
+   "do_en": [
+    "Start of the Choishi-michi"
+   ],
+   "route_ja": "南海高野線で九度山、徒歩約20分",
+   "route_en": "Nankai Koya Line to Kudoyama, then about 20 min on foot",
+   "freq_ja": "1時間に1〜2本",
+   "freq_en": "1–2 an hour",
+   "last_ja": "昼",
+   "last_en": "Daytime",
+   "cost_ja": "境内は自由",
+   "cost_en": "Grounds open",
+   "yen": 0,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/article/item/21524/",
+    "https://www.mlit.go.jp/tagengo-db/common/001916314.pdf"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "gomadofu",
+   "name_ja": "胡麻豆腐",
+   "name_en": "Goma-dofu",
+   "what_ja": "白胡麻と吉野本葛で作る高野山の名物。精進料理の一品。",
+   "what_en": "Koyasan's speciality of white sesame and Yoshino kudzu — a staple of shojin cuisine.",
+   "order_ja": "胡麻豆腐（店内・持ち帰り）",
+   "order_en": "Goma-dofu, eat in or take away",
+   "where_ja": "濱田屋、角濱ごまとうふ総本舗",
+   "where_en": "Hamadaya, Kadohama",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://serai.jp/gourmet/297482",
+    "https://www.hotpepper.jp/strJ004657000/"
+   ]
+  },
+  {
+   "id": "shojin",
+   "name_ja": "精進料理",
+   "name_en": "Shojin ryori",
+   "what_ja": "肉や魚を使わない寺の料理。宿坊の夕食・朝食で出ます。",
+   "what_en": "Temple cuisine without meat or fish, served at temple lodgings.",
+   "order_ja": "宿坊の夕食",
+   "order_en": "Temple-lodging dinner",
+   "where_ja": "各宿坊",
+   "where_en": "Temple lodgings",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/article/item/20507/"
+   ]
+  },
+  {
+   "id": "namafu",
+   "name_ja": "生麩・麩まんじゅう",
+   "name_en": "Nama-fu & fu-manju",
+   "what_ja": "もちもちした生麩。笹で包んだ麩まんじゅうは土産物に。",
+   "what_en": "Chewy wheat gluten; bamboo-wrapped fu-manju make popular gifts.",
+   "order_ja": "笹巻あんぷ",
+   "order_en": "Sasamaki anpu",
+   "where_ja": "麩善",
+   "where_en": "Fuzen",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.jalan.net/kankou/spt_guide000000172070/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "hamadaya",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "濱田屋",
+   "name_en": "Hamadaya",
+   "why_ja": "明治創業の胡麻豆腐専門店。白胡麻と吉野本葛、高野山の水で作ります。",
+   "why_en": "A sesame-tofu maker founded in the Meiji era, using white sesame, Yoshino kudzu and Koyasan water.",
+   "order_ja": "胡麻豆腐（4個入り1,200円）",
+   "order_en": "Goma-dofu (¥1,200 for four)",
+   "station_ja": "奥之院方面、中心部から徒歩圏",
+   "station_en": "Towards Okunoin, walkable from the centre",
+   "checked": "2026-12-30",
+   "src": [
+    "https://serai.jp/gourmet/297482"
+   ]
+  },
+  {
+   "id": "kadohama",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "角濱ごまとうふ総本舗 小田原通り店",
+   "name_en": "Kadohama Goma-dofu (Odawara-dori)",
+   "why_ja": "胡麻豆腐の店。店内で胡麻豆腐料理も。",
+   "why_en": "Sesame-tofu shop with a dining room.",
+   "order_ja": "胡麻豆腐",
+   "order_en": "Goma-dofu",
+   "hours_ja": "9:30〜17:00（料理LO15:30）",
+   "hours_en": "9:30–17:00 (food LO 15:30)",
+   "closed_ja": "不定休",
+   "closed_en": "Irregular",
+   "station_ja": "千手院橋近くの小田原通り",
+   "station_en": "On Odawara-dori near Senjuinbashi",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.hotpepper.jp/strJ004657000/",
+    "https://tabiiro.jp/gourmet/s/315533-ito-kadohama-gomatofu/"
+   ]
+  },
+  {
+   "id": "fuzen",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "麩善",
+   "name_en": "Fuzen",
+   "why_ja": "生麩の店。笹巻あんぷ（麩まんじゅう）。",
+   "why_en": "A nama-fu shop known for sasamaki anpu (fu-manju).",
+   "order_ja": "笹巻あんぷ",
+   "order_en": "Sasamaki anpu",
+   "hours_ja": "9:00〜18:00の掲載（17:00とする掲載も）",
+   "hours_en": "Listed 9:00–18:00 (some say 17:00)",
+   "closed_ja": "月曜（祝日は営業）",
+   "closed_en": "Mondays (open on holidays)",
+   "station_ja": "大通りから一本入った場所、高野町高野山712",
+   "station_en": "Just off the main street (Koyasan 712)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.jalan.net/kankou/spt_guide000000172070/",
+    "https://s.tabelog.com/en/wakayama/A3001/A300103/30004355/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "rousoku",
+   "months": [
+    8
+   ],
+   "name_ja": "高野山ろうそく祭り（万燈供養会）",
+   "name_en": "Koyasan Candle Festival",
+   "when_ja": "毎年8月13日、19:00ごろから",
+   "when_en": "13 August, from about 19:00",
+   "what_ja": "一の橋から燈籠堂まで約2kmの参道両側にろうそくが並びます。20:00から燈籠堂で法会。",
+   "what_en": "Candles line both sides of the 2 km path from Ichinohashi to the Lantern Hall; a service is held there at 20:00.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/20002943",
+    "https://www.japan.travel/hk/spot/2338/"
+   ]
+  },
+  {
+   "id": "aoba",
+   "months": [
+    6
+   ],
+   "name_ja": "青葉まつり",
+   "name_en": "Aoba Festival",
+   "when_ja": "6月15日（前夜祭6月14日）、花御堂渡御は12:00から",
+   "when_en": "15 June (eve event 14 June); procession from 12:00",
+   "what_ja": "弘法大師の誕生を祝う祭り。稚児大師像を載せた花御堂の山車などが一の橋から金剛峯寺前まで約1kmを練り歩きます。",
+   "what_en": "Celebrates Kobo Daishi's birth: a flower-decked float with the child-Kukai image parades about 1 km from Ichinohashi to Kongobu-ji.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar0730e598856/data.html",
+    "https://kumanichi.com/articles/2002750"
+   ]
+  },
+  {
+   "id": "koyo-k",
+   "months": [
+    10,
+    11
+   ],
+   "name_ja": "高野山の紅葉",
+   "name_en": "Koyasan autumn colour",
+   "when_ja": "例年10月下旬〜11月上旬（色づき始め10月上旬）",
+   "when_en": "Usually late Oct–early Nov (turning from early Oct)",
+   "what_ja": "壇上伽藍の蛇腹路などでモミジ・イチョウ。見頃にライトアップ。",
+   "what_en": "Maples and ginkgo, e.g. along Danjo Garan's Jabara-michi, with illuminations at the peak.",
+   "src": [
+    "https://koyo.walkerplus.com/detail/ar0730e154708/data.html"
+   ]
+  },
+  {
+   "id": "newyear-k",
+   "months": [
+    1
+   ],
+   "name_ja": "奥之院燈籠堂の新年法会",
+   "name_en": "New Year service at the Lantern Hall",
+   "when_ja": "1月1日0時から（0〜2時ごろまで内拝可）",
+   "when_en": "From midnight on 1 January (inner hall open until about 2:00)",
+   "what_ja": "元日深夜の法会。",
+   "what_en": "A midnight New Year service.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80032295/hatsumode"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "no-temple-station",
+   "text_ja": "「高野山駅」の周辺に寺はなく、山内へは南海りんかんバスに乗り継ぎます。",
+   "text_en": "There are no temples at Koyasan station — transfer to a Nankai Rinkan bus.",
+   "src": [
+    "https://matcha-jp.com/jp/22777"
+   ]
+  },
+  {
+   "id": "dress",
+   "text_ja": "「奥之院」は修行の場で、肌の露出の多い服装は禁じられています。",
+   "text_en": "Revealing clothing is not permitted at Okunoin.",
+   "src": [
+    "https://matcha-jp.com/jp/22777"
+   ]
+  },
+  {
+   "id": "bus-detour",
+   "text_ja": "バス専用道の工事などで迂回運行になると「女人堂」など4停留所を通過します（2024年8月の例）。",
+   "text_en": "When buses detour (e.g. from August 2024), four stops including Nyonindo are skipped.",
+   "src": [
+    "https://www.mapple.net/article/86671/"
+   ]
+  },
+  {
+   "id": "last-entry",
+   "text_ja": "「金剛峯寺」の受付は16:30まで。",
+   "text_en": "Kongobu-ji's last entry is 16:30.",
+   "src": [
+    "https://watabi.org/articles/koyasan-guide",
+    "https://www.gltjp.com/ja/directory/item/11858/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "山上の半日",
+   "title_en": "Half a day on the mountain",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "高野山駅からバスで千手院橋、金剛峯寺",
+     "x_en": "Bus to Senjuinbashi; Kongobu-ji"
+    },
+    {
+     "t": "11:15",
+     "x_ja": "壇上伽藍と根本大塔",
+     "x_en": "Danjo Garan and the Daito"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "小田原通りで胡麻豆腐",
+     "x_en": "Goma-dofu on Odawara-dori"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "バスで奥の院前、御廟へ",
+     "x_en": "Bus to Okunoin-mae and the mausoleum"
+    }
+   ],
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/11858/",
+    "https://watabi.org/articles/koyasan-guide",
+    "https://www.hotpepper.jp/strJ004657000/",
+    "https://matcha-jp.com/jp/22777"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "大門から奥之院まで歩く",
+   "title_en": "Daimon to Okunoin on foot",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "大門",
+     "x_en": "Daimon gate"
+    },
+    {
+     "t": "9:30",
+     "x_ja": "壇上伽藍",
+     "x_en": "Danjo Garan"
+    },
+    {
+     "t": "10:45",
+     "x_ja": "金剛峯寺",
+     "x_en": "Kongobu-ji"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "徳川家霊台と昼食",
+     "x_en": "Tokugawa Mausoleum and lunch"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "一の橋から奥之院の参道約2km",
+     "x_en": "The 2 km Okunoin path from Ichinohashi"
+    }
+   ],
+   "src": [
+    "https://www.mapple.net/article/86671/",
+    "https://watabi.org/articles/koyasan-guide",
+    "https://www.gltjp.com/ja/directory/item/11858/",
+    "https://matcha-jp.com/jp/22777"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "宿坊の夜と朝",
+   "title_en": "Temple-lodging evening and morning",
+   "steps": [
+    {
+     "t": "17:30",
+     "x_ja": "宿坊で精進料理の夕食",
+     "x_en": "Shojin dinner at the temple"
+    },
+    {
+     "t": "19:00",
+     "x_ja": "夜の奥之院参道",
+     "x_en": "Okunoin path after dark"
+    },
+    {
+     "t": "6:00",
+     "x_ja": "本堂での朝のお勤め",
+     "x_en": "Dawn service in the main hall"
+    }
+   ],
+   "src": [
+    "https://www.gltjp.com/ja/article/item/20507/",
+    "https://matcha-jp.com/jp/22777"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日：屋内の拝観",
+   "title_en": "Rainy day: indoor halls",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "金剛峯寺の大広間と襖絵",
+     "x_en": "Kongobu-ji's halls and screens"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "根本大塔の内部",
+     "x_en": "Inside the Daito"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "角濱で胡麻豆腐料理",
+     "x_en": "Goma-dofu lunch at Kadohama"
+    }
+   ],
+   "src": [
+    "https://watabi.org/articles/koyasan-guide",
+    "https://www.hotpepper.jp/strJ004657000/"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "daito-v",
+   "name_ja": "根本大塔",
+   "name_en": "Konpon Daito",
+   "text_ja": "壇上伽藍の朱色の多宝塔。",
+   "text_en": "The vermilion pagoda of Danjo Garan.",
+   "best_ja": "10月下旬〜11月上旬の紅葉",
+   "best_en": "Late Oct–early Nov colour",
+   "src": [
+    "https://watabi.org/articles/koyasan-guide",
+    "https://koyo.walkerplus.com/detail/ar0730e154708/data.html"
+   ]
+  },
+  {
+   "id": "okunoin-v",
+   "name_ja": "奥之院の参道",
+   "name_en": "Okunoin path",
+   "text_ja": "杉木立の中に墓所が続く約2km。",
+   "text_en": "Two kilometres of graves under cedars.",
+   "best_ja": "8月13日のろうそく祭り",
+   "best_en": "Candle festival, 13 August",
+   "src": [
+    "https://rurubu.jp/andmore/spot/20002943"
+   ]
+  },
+  {
+   "id": "daimon-v",
+   "name_ja": "大門",
+   "name_en": "Daimon",
+   "text_ja": "町の西端の朱色の門。",
+   "text_en": "The vermilion gate at the western edge.",
+   "best_ja": "夕方",
+   "best_en": "Dusk",
+   "src": [
+    "https://www.mapple.net/article/86671/"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "odawara",
+   "name_ja": "小田原通り",
+   "name_en": "Odawara-dori",
+   "text_ja": "千手院橋から東へ、胡麻豆腐の店や土産物店が並ぶ通り。",
+   "text_en": "East from Senjuinbashi, lined with sesame-tofu and souvenir shops.",
+   "src": [
+    "https://www.hotpepper.jp/strJ004657000/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-tokugawa",
+   "text_ja": "徳川家霊台（200円）を見る。",
+   "text_en": "See the Tokugawa Mausoleum (¥200).",
+   "src": [
+    "https://www.mapple.net/article/86671/"
+   ]
+  },
+  {
+   "id": "mh-nyonin",
+   "text_ja": "不動坂口の「女人堂」に寄る。",
+   "text_en": "Stop at the Nyonindo at Fudozaka.",
+   "src": [
+    "https://www.mapple.net/article/86671/"
+   ]
+  },
+  {
+   "id": "mh-fu",
+   "text_ja": "麩善で笹巻あんぷを買う（月曜休み）。",
+   "text_en": "Buy sasamaki anpu at Fuzen (closed Mon).",
+   "src": [
+    "https://www.jalan.net/kankou/spt_guide000000172070/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-walk",
+   "text_ja": "主要な寺は「千手院橋」周辺に集まり、互いに徒歩5分ほど。",
+   "text_en": "Main temples cluster around Senjuinbashi, about 5 min apart.",
+   "src": [
+    "https://matcha-jp.com/jp/22777"
+   ]
+  },
+  {
+   "id": "acc-bus",
+   "text_ja": "「大門」や「奥之院」へは南海りんかんバス。",
+   "text_en": "Nankai Rinkan buses serve Daimon and Okunoin.",
+   "src": [
+    "https://matcha-jp.com/jp/22777"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

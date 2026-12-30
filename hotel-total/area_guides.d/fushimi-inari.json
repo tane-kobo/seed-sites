@@ -1,0 +1,195 @@
+{
+ "tagline_ja": "千本鳥居の稲荷山と、通天橋の紅葉の東福寺。京都駅からJRで5分",
+ "tagline_en": "Mt Inari's thousands of gates and Tofukuji's autumn ravine, 5 minutes from Kyoto Station by JR",
+ "intro_ja": "伏見稲荷大社は全国の稲荷神社の総本宮で、和銅4年（711年）2月の初午の日に鎮座したと伝わります。朱の鳥居が標高約233mの稲荷山の上まで続き、山の神蹟をめぐる「お山めぐり」は約4km・約2時間。JR奈良線の稲荷駅の目の前で、1駅北の東福寺は秋の通天橋の紅葉、その東の泉涌寺は皇室の菩提寺です。",
+ "intro_en": "Fushimi Inari Taisha is the head shrine of all Inari shrines, said to have been founded on the first Horse day of February 711. Vermilion gates climb Mt Inari (about 233 m); the full circuit of its sacred sites is about 4 km and two hours. It sits right outside JR Inari Station; one stop north, Tofukuji is famous for autumn colour from its Tsutenkyo bridge, and Sennyuji to the east is the imperial family's temple.",
+ "known_for": [
+  "temples-shrines",
+  "history",
+  "nature"
+ ],
+ "feel": {
+  "price": 1,
+  "pace": "busy",
+  "night": "quiet",
+  "best_time_ja": "鳥居は早朝か夕方、東福寺は11月中旬〜12月上旬",
+  "best_time_en": "The gates early morning or late afternoon; Tofukuji mid November–early December"
+ },
+ "stay_if_ja": [
+  "朝いちばんに鳥居を歩きたい",
+  "京都駅に近く、奈良・宇治へもJRで出たい"
+ ],
+ "stay_if_en": [
+  "You want to walk the gates first thing in the morning",
+  "You want to be near Kyoto Station with JR access to Nara and Uji"
+ ],
+ "skip_if_ja": [
+  "夜の食事や買い物を楽しみたい：参道の店は夕方に閉まり、祇園へは京阪で約18分です"
+ ],
+ "skip_if_en": [
+  "You want evening dining and shopping: the approach shops close by late afternoon; Gion is about 18 min by Keihan"
+ ],
+ "highlights": [
+  {
+   "id": "inari",
+   "name_ja": "伏見稲荷大社と千本鳥居",
+   "name_en": "Fushimi Inari Taisha & Senbon Torii",
+   "type": "sight",
+   "desc_ja": "楼門・本殿の奥から、朱の鳥居がすき間なく並ぶ「千本鳥居」が奥社奉拝所まで続きます。",
+   "desc_en": "Behind the gate and main hall, the tightly packed vermilion 'Senbon Torii' tunnel leads up to the Okusha Hohaisho.",
+   "mins": 60,
+   "cost_ja": "無料・24時間",
+   "cost_en": "Free, open 24 hours",
+   "fee": 0,
+   "when_ja": "早朝か夕方",
+   "when_en": "Early morning or late afternoon",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "access_ja": "JR奈良線の稲荷駅の目の前。京阪の伏見稲荷駅から東へ",
+   "access_en": "Right outside JR Inari Station; east from Keihan Fushimi-Inari",
+   "commons_query": "Fushimi Inari Taisha Senbon Torii",
+   "wikipedia_en": "Fushimi Inari-taisha",
+   "lat": 34.9671,
+   "lon": 135.7727
+  },
+  {
+   "id": "oyama",
+   "name_ja": "お山めぐり（稲荷山）",
+   "name_en": "Oyama-meguri (Mt Inari circuit)",
+   "type": "nature",
+   "desc_ja": "奥社奉拝所から稲荷山の三ケ峰と神蹟を鳥居のトンネルでめぐる約4kmの山道。山頂の一ノ峰は標高約233mです。",
+   "desc_en": "A 4 km trail through gate tunnels around the three peaks and sacred sites of Mt Inari, from the Okusha Hohaisho; the summit, Ichinomine, is about 233 m.",
+   "mins": 120,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "午前中（日没後は暗くなります）",
+   "when_en": "Morning (it gets dark after sunset)",
+   "book": "no",
+   "pitfalls_ja": [
+    "山道は石段が続き、ベビーカーでは上がれません"
+   ],
+   "pitfalls_en": [
+    "Long flights of stone steps — impossible with a stroller"
+   ],
+   "tags": [],
+   "commons_query": "Mount Inari torii path",
+   "wikipedia_en": "Fushimi Inari-taisha",
+   "lat": 34.9672,
+   "lon": 135.7826
+  },
+  {
+   "id": "tofukuji",
+   "name_ja": "東福寺（通天橋）",
+   "name_en": "Tofukuji (Tsutenkyo)",
+   "type": "culture",
+   "desc_ja": "渓谷「洗玉澗」にかかる通天橋から、谷を埋める紅葉を見下ろす禅寺。",
+   "desc_en": "A Zen temple where you look down from Tsutenkyo bridge onto a ravine filled with maples.",
+   "mins": 60,
+   "cost_ja": "秋は通天橋1,000円・本坊庭園600円",
+   "cost_en": "In autumn Tsutenkyo ¥1,000, gardens ¥600",
+   "fee": 1000,
+   "when_ja": "11月中旬〜12月上旬の朝",
+   "when_en": "Mornings, mid November–early December",
+   "book": "no",
+   "tags": [],
+   "access_ja": "JR・京阪の東福寺駅から南東へ徒歩約10分",
+   "access_en": "About 10 min southeast on foot from JR/Keihan Tofukuji Station",
+   "commons_query": "Tofuku-ji Tsutenkyo autumn",
+   "wikipedia_en": "Tōfuku-ji",
+   "lat": 34.9764,
+   "lon": 135.7737
+  },
+  {
+   "id": "sennyuji",
+   "name_ja": "御寺 泉涌寺",
+   "name_en": "Sennyuji (Mitera)",
+   "type": "culture",
+   "desc_ja": "皇室の菩提寺で「御寺（みてら）」と呼ばれます。大門近くの観音堂に重要文化財の楊貴妃観音坐像があります。",
+   "desc_en": "The imperial family's temple, called 'Mitera'; the Kannon hall by the main gate enshrines the Important Cultural Property Yokihi Kannon.",
+   "mins": 45,
+   "cost_ja": "伽藍拝観 大人500円",
+   "cost_en": "¥500",
+   "fee": 500,
+   "when_ja": "9:00〜16:30（12〜2月は16:00まで）",
+   "when_en": "9:00–16:30 (to 16:00 Dec–Feb)",
+   "book": "no",
+   "tags": [
+    "rainy_day"
+   ],
+   "access_ja": "JR・京阪の東福寺駅から徒歩約15分",
+   "access_en": "About 15 min on foot from Tofukuji Station",
+   "commons_query": "Sennyu-ji Kyoto",
+   "wikipedia_en": "Sennyū-ji",
+   "lat": 34.9776,
+   "lon": 135.7795
+  },
+  {
+   "id": "sando",
+   "name_ja": "稲荷の参道",
+   "name_en": "The Inari approach",
+   "type": "food",
+   "desc_ja": "楼門前の参道に、1540年創業と伝わる祢ざめ家のいなり寿司とうずらの焼き鳥、宝玉堂のきつね顔のいなりせんべいの店が並びます。",
+   "desc_en": "The approach before the gate is lined with Nezameya (said to date from 1540) for inari sushi and grilled quail, and Hogyokudo for fox-face senbei.",
+   "mins": 30,
+   "cost_ja": "いなり寿司7個1,050円前後",
+   "cost_en": "About ¥1,050 for seven inari sushi",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Fushimi Inari omotesando",
+   "wikipedia_en": "Fushimi Inari-taisha",
+   "lat": 34.9676,
+   "lon": 135.7705
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  2
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   2000
+  ],
+  "dinner": [
+   2000,
+   4000
+  ],
+  "drink": [
+   500,
+   800
+  ],
+  "cafe": [
+   500,
+   1000
+  ]
+ },
+ "local_take_ja": "地元の人は、鳥居は朝7時台に歩き、四ツ辻で引き返すか山を一周し、帰りに祢ざめ家でいなり寿司を買います。秋は1駅北の東福寺へ。",
+ "local_take_en": "Locals walk the gates around 7:00, turn back at Yotsutsuji or do the full loop, and buy inari sushi at Nezameya on the way down; in autumn they add Tofukuji, one stop north.",
+ "good_to_know_ja": [
+  "JR奈良線の快速は稲荷駅にふだん止まりません",
+  "1月は10〜18時が混雑のピーク"
+ ],
+ "good_to_know_en": [
+  "Nara Line rapids normally skip Inari Station",
+  "In January the crowds peak 10:00–18:00"
+ ],
+ "sources": [
+  "https://ja.kyoto.travel/tourism/single01.php?tourism_id=448",
+  "https://skyticket.jp/guide/407455/",
+  "https://matcha-jp.com/jp/284",
+  "https://ja.kyoto.travel/event/single.php?event_id=3967",
+  "https://rurubu.jp/andmore/spot/80026802/",
+  "https://rurubu.jp/andmore/spot/80027321",
+  "https://rurubu.jp/andmore/spot/80027318/hatsumode",
+  "https://www.westjr.co.jp/press/article/items/251017_00_press_sagano_nara.pdf",
+  "https://ja.kyoto.travel/event/single.php?event_id=3780"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

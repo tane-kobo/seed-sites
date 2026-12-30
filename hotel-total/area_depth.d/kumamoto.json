@@ -1,0 +1,720 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "加藤清正の熊本城の城下町。熊本駅から市電で城、下通・上通のアーケード、水前寺成趣園へ行けます。",
+  "城は2016年に続いて2026年7月28日の地震（最大震度7）でも被災し、石垣40か所が崩れました。8月13日に天守閣と特別見学通路が再開し、復旧の様子を上から見られます。",
+  "食べ物は熊本ラーメン（にんにくチップと焦がしにんにく油）、1934年創業の紅蘭亭の太平燕、からし蓮根、馬刺し、いきなり団子、香梅の誉の陣太鼓。"
+ ],
+ "town_en": [
+  "The castle town of Kato Kiyomasa's Kumamoto Castle; trams run from the station to the castle, the Shimotori/Kamitori arcades and Suizenji garden.",
+  "After 2016, the castle was hit again by the 28 July 2026 quake (max. intensity 7), which brought down walls in 40 places. The keep and the special walkway reopened on 13 August, letting you watch the repairs from above.",
+  "Eat Kumamoto ramen with garlic chips and burnt-garlic oil, taipien at Kouran-tei (founded 1934), karashi renkon, horse sashimi, ikinari dango and Kobai's Homare no Jindaiko."
+ ],
+ "sight_notes": {
+  "castle": {
+   "tip_ja": "2026年の再開時は9:00〜19:00（最終入園18:00）。特別見学通路から、2026年の地震で崩れた数寄屋丸二階御広間の東側の石垣が見えます。",
+   "tip_en": "As reopened in 2026: 9:00–19:00 (last entry 18:00). From the special walkway you can see the walls east of the Sukiyamaru hall that fell in the 2026 quake.",
+   "miss_ja": "小天守の入口付近は安全のため一部立ち入り禁止です。",
+   "miss_en": "Part of the area by the small keep's entrance is closed for safety.",
+   "src": [
+    "https://kumanichi.com/articles/2024556",
+    "https://kumanichi.com/articles/2023937",
+    "https://www.city.kumamoto.jp/kiji00368355/index.html"
+   ]
+  },
+  "suizenji": {
+   "tip_ja": "市電の水前寺公園電停から徒歩3〜6分。駐車場はありません。",
+   "tip_en": "3–6 min walk from Suizenji Koen tram stop; no parking.",
+   "combo_ja": "3月下旬には水前寺成趣園祭り（2026年は3月28・29日）。",
+   "combo_en": "The garden festival is in late March (28–29 March in 2026).",
+   "src": [
+    "https://www.walkerplus.com/spot/ar1043s30699/data.html",
+    "https://weathernews.jp/sakura/spot/86002/"
+   ]
+  },
+  "shimotori": {
+   "tip_ja": "紅蘭亭下通本店は通町筋電停から徒歩約3分。こむらさき上通中央店は1954年創業の店です。",
+   "tip_en": "Kouran-tei's Shimotori main shop is 3 min from Torichosuji stop; Komurasaki's Kamitori shop traces back to 1954.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80039828",
+    "https://rurubu.jp/andmore/spot/80101839"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "shinmachi",
+   "band": "walk",
+   "name_ja": "新町（森からし蓮根）",
+   "name_en": "Shinmachi (Mori karashi renkon)",
+   "short_ja": "新町",
+   "short_en": "Shinmachi",
+   "kind_label_ja": "城の西の古い町",
+   "kind_label_en": "Old town west of the castle",
+   "lat": 32.8036,
+   "lon": 130.6965,
+   "min": 10,
+   "what_ja": "城の西の古い町人町。からし蓮根の元祖とされる森からし蓮根の本店があります（考案は1632年と伝えられます）。",
+   "what_en": "The old merchant quarter west of the castle, home to Mori, the claimed originator of karashi renkon (said to have been created in 1632).",
+   "do_ja": [
+    "からし蓮根を買う"
+   ],
+   "do_en": [
+    "Buy karashi renkon"
+   ],
+   "route_ja": "熊本市電「新町」電停から徒歩1分",
+   "route_en": "1 min from Shinmachi tram stop",
+   "freq_ja": "市電は数分おき",
+   "freq_en": "Trams every few minutes",
+   "last_ja": "店の時間は媒体で違います（8〜17時、9〜19時）",
+   "last_en": "Shop hours vary by source (8–17 or 9–19)",
+   "cost_ja": "市電運賃",
+   "cost_en": "Tram fare",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 200,
+   "src": [
+    "https://tabi-mag.jp/ku0001/",
+    "https://rurubu.jp/andmore/spot/80039841"
+   ]
+  },
+  {
+   "id": "yokamon",
+   "band": "walk",
+   "name_ja": "熊本駅 肥後よかモン市場",
+   "name_en": "Higo Yokamon Ichiba (Kumamoto Station)",
+   "short_ja": "肥後よかモン市場",
+   "short_en": "Higo Yokamon Ichiba",
+   "kind_label_ja": "駅の土産と食事",
+   "kind_label_en": "Station food hall",
+   "lat": 32.7898,
+   "lon": 130.6886,
+   "min": 1,
+   "what_ja": "熊本駅1階の飲食と土産の店の集まり。天外天の熊本駅店（23時まで）や香梅の店があります。",
+   "what_en": "Food and souvenir hall on Kumamoto Station's ground floor, with Tengaiten's station shop (to 23:00) and a Kobai shop.",
+   "do_ja": [
+    "列車の前に熊本ラーメン",
+    "陣太鼓を買う"
+   ],
+   "do_en": [
+    "Kumamoto ramen before your train",
+    "Pick up Jindaiko"
+   ],
+   "route_ja": "熊本駅の中",
+   "route_en": "Inside Kumamoto Station",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "天外天熊本駅店は11:00〜23:00（LO22:30）",
+   "last_en": "Tengaiten station shop 11:00–23:00 (LO 22:30)",
+   "cost_ja": "無料（飲食代別）",
+   "cost_en": "Free (food extra)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 0,
+   "src": [
+    "https://www.walkerplus.com/article/166269/",
+    "https://osusume.mynavi.jp/articles/9661"
+   ]
+  },
+  {
+   "id": "aso",
+   "band": "90",
+   "area": "aso",
+   "name_ja": "阿蘇",
+   "name_en": "Aso",
+   "short_ja": "阿蘇",
+   "short_en": "Aso",
+   "kind_label_ja": "世界最大級のカルデラ",
+   "kind_label_en": "Giant caldera",
+   "lat": 32.9479,
+   "lon": 131.0244,
+   "min": 90,
+   "what_ja": "巨大なカルデラの中の町と、中岳の火口・草千里。",
+   "what_en": "Towns inside a vast caldera, with Nakadake's crater and the Kusasenri meadow.",
+   "do_ja": [
+    "草千里",
+    "阿蘇神社の門前町"
+   ],
+   "do_en": [
+    "Kusasenri meadow",
+    "The street before Aso Shrine"
+   ],
+   "route_ja": "JR豊肥本線（肥後大津で乗り換え）で阿蘇駅、約1時間30分・1,300円。九州横断バスなら約1時間50分・1,800円",
+   "route_en": "JR Hohi Line (change at Higo-Ozu) to Aso, about 1 h 30 min, ¥1,300; or the Kyushu Odan bus, about 1 h 50 min, ¥1,800",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "草千里へは阿蘇駅前から阿蘇山上ターミナル行きのバスに乗り換え",
+   "last_en": "For Kusasenri, change at Aso Station to the bus for Aso-sanjo Terminal",
+   "cost_ja": "1,300〜1,800円",
+   "cost_en": "¥1,300–1,800",
+   "season_ja": "春〜秋の草原",
+   "season_en": "Grasslands spring–autumn",
+   "yen": 2600,
+   "src": [
+    "https://www.bushikaku.net/article/173318/",
+    "https://www.jrkyushu.co.jp/trains/asoboy/"
+   ]
+  },
+  {
+   "id": "kusasenri",
+   "band": "day",
+   "name_ja": "草千里ヶ浜",
+   "name_en": "Kusasenri",
+   "short_ja": "草千里",
+   "short_en": "Kusasenri",
+   "kind_label_ja": "火口近くの草原",
+   "kind_label_en": "Crater-side meadow",
+   "lat": 32.8838,
+   "lon": 131.0626,
+   "min": 130,
+   "what_ja": "阿蘇の中岳の近くの草原と池。",
+   "what_en": "A meadow and pond near Aso's Nakadake crater.",
+   "do_ja": [
+    "草原を歩く",
+    "阿蘇火山博物館"
+   ],
+   "do_en": [
+    "Walk the meadow",
+    "Aso Volcano Museum"
+   ],
+   "route_ja": "熊本駅前から九州産交バスで阿蘇山上ターミナル方面（約2時間6分）、「草千里阿蘇火山博物館前」下車",
+   "route_en": "Kyushu Sanko Bus from Kumamoto Station toward Aso-sanjo Terminal (about 2 h 6 min); get off at 'Kusasenri Aso Kazan Hakubutsukan-mae'",
+   "freq_ja": "1日数便",
+   "freq_en": "A few a day",
+   "last_ja": "山上の天気と火山の規制で変わります",
+   "last_en": "Subject to weather and volcanic restrictions",
+   "cost_ja": "バス運賃（予約時に確認）",
+   "cost_en": "Bus fare (confirm when booking)",
+   "season_ja": "春〜秋",
+   "season_en": "Spring–autumn",
+   "yen": 4000,
+   "src": [
+    "https://www.bushikaku.net/article/173318/",
+    "https://skyticket.jp/bus/46/46/696/"
+   ]
+  },
+  {
+   "id": "kurokawa",
+   "band": "day",
+   "area": "kurokawa",
+   "name_ja": "黒川温泉",
+   "name_en": "Kurokawa Onsen",
+   "short_ja": "黒川温泉",
+   "short_en": "Kurokawa",
+   "kind_label_ja": "露天風呂めぐりの温泉地",
+   "kind_label_en": "Rotenburo-hopping village",
+   "lat": 33.0767,
+   "lon": 131.1356,
+   "min": 160,
+   "what_ja": "入湯手形（1枚1,500円）で宿の露天風呂を3か所めぐれる山あいの温泉地。",
+   "what_en": "A mountain spa village where a ¥1,500 'nyuto tegata' pass gets you into three inns' outdoor baths.",
+   "do_ja": [
+    "入湯手形で露天風呂めぐり"
+   ],
+   "do_en": [
+    "Bath-hop with the tegata pass"
+   ],
+   "route_ja": "熊本桜町バスターミナルから九州横断バスで黒川温泉（例：8:35発→11:15着、約2時間40分）",
+   "route_en": "Kyushu Odan bus from Kumamoto Sakuramachi Bus Terminal to Kurokawa Onsen (e.g. 8:35 → 11:15, about 2 h 40 min)",
+   "freq_ja": "1日数便（予約制）",
+   "freq_en": "A few a day (reservations)",
+   "last_ja": "帰りの例：黒川温泉16:25発→桜町18:54着",
+   "last_en": "Return example: Kurokawa 16:25 → Sakuramachi 18:54",
+   "cost_ja": "バス運賃（予約時に確認）＋入湯手形1,500円",
+   "cost_en": "Bus fare (confirm when booking) + ¥1,500 pass",
+   "season_ja": "秋の紅葉、冬",
+   "season_en": "Autumn leaves, winter",
+   "yen": 7000,
+   "src": [
+    "https://www.veltra.com/jp/japan/kumamoto/a/185548",
+    "https://activityjapan.com/publish/plan/53266"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "ramen",
+   "name_ja": "熊本ラーメン",
+   "name_en": "Kumamoto ramen",
+   "what_ja": "豚骨スープににんにくチップや焦がしにんにく油（マー油）をのせる熊本のラーメン。1954年創業のこむらさき、熊本駅近くの黒亭。",
+   "what_en": "Pork-bone ramen topped with garlic chips or burnt-garlic oil (mayu); Komurasaki dates from 1954, Kokutei sits near the station.",
+   "order_ja": "黒亭の玉子入りラーメン（卵黄2つ）",
+   "order_en": "Kokutei's tamago-iri ramen (two yolks)",
+   "where_ja": "黒亭本店（二本木）、こむらさき上通中央店",
+   "where_en": "Kokutei main shop (Nihongi); Komurasaki Kamitori",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14168/",
+    "https://rurubu.jp/andmore/spot/80101839"
+   ]
+  },
+  {
+   "id": "taipien",
+   "name_ja": "太平燕（タイピーエン）",
+   "name_en": "Taipien",
+   "what_ja": "鶏ガラと豚骨の白濁スープに緑豆の春雨と海鮮・野菜、揚げ卵をのせる熊本の中華。福建の料理が元とされます。",
+   "what_en": "Kumamoto's Chinese noodle soup: mung-bean glass noodles, seafood, vegetables and fried egg in a cloudy chicken-and-pork broth, said to derive from Fujian cooking.",
+   "order_ja": "太平燕",
+   "order_en": "Taipien",
+   "where_ja": "紅蘭亭下通本店（1934年創業）",
+   "where_en": "Kouran-tei Shimotori (founded 1934)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80039828",
+    "https://tabelog.com/matome/15761/"
+   ]
+  },
+  {
+   "id": "renkon",
+   "name_ja": "からし蓮根",
+   "name_en": "Karashi renkon",
+   "what_ja": "蓮根の穴に辛子味噌を詰めて揚げたもの。細川忠利のために考案されたと伝えられます。",
+   "what_en": "Lotus root stuffed with mustard miso and fried, said to have been created for lord Hosokawa Tadatoshi.",
+   "order_ja": "からし蓮根（切って食べる）",
+   "order_en": "Karashi renkon, sliced",
+   "where_ja": "元祖森からし蓮根（新町）",
+   "where_en": "Ganso Mori Karashi Renkon (Shinmachi)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tabi-mag.jp/ku0001/"
+   ]
+  },
+  {
+   "id": "ikinari",
+   "name_ja": "いきなり団子",
+   "name_en": "Ikinari dango",
+   "what_ja": "輪切りのさつまいもと餡を生地で包んで蒸す熊本の郷土菓子。",
+   "what_en": "Kumamoto's steamed bun of sliced sweet potato and bean paste in dough.",
+   "order_ja": "蒸したてを1つ",
+   "order_en": "One fresh from the steamer",
+   "where_ja": "長寿庵春日店（隣の工場からできたて）など",
+   "where_en": "Chojuan Kasuga shop (fresh from the adjoining kitchen) and others",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/16535/",
+    "https://kumanichi.com/articles/1928491"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "kokutei",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "熊本ラーメン 黒亭 本店",
+   "name_en": "Kokutei main shop",
+   "why_ja": "初代のおかみが考えた、黄身の濃い卵黄2つをのせる玉子入りラーメンの店。",
+   "why_en": "Famous for tamago-iri ramen with two rich yolks, devised by the first proprietress.",
+   "order_ja": "玉子入りラーメン",
+   "order_en": "Tamago-iri ramen",
+   "hours_ja": "10:30〜20:30ごろ",
+   "hours_en": "About 10:30–20:30",
+   "closed_ja": "媒体で違います（第1・3木曜／無休）",
+   "closed_en": "Sources differ (1st & 3rd Thu / none)",
+   "station_ja": "JR熊本駅から徒歩約5分（西区二本木）",
+   "station_en": "About 5 min from JR Kumamoto Station (Nihongi)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14168/",
+    "https://retty.me/restaurant/100000050495/"
+   ]
+  },
+  {
+   "id": "komurasaki",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "こむらさき 上通中央店",
+   "name_en": "Komurasaki, Kamitori",
+   "why_ja": "1954年創業の熊本ラーメンの老舗。",
+   "why_en": "A Kumamoto ramen institution founded in 1954.",
+   "order_ja": "王様ラーメン",
+   "order_en": "Osama ramen",
+   "hours_ja": "11:00〜16:00、18:00〜22:00ごろ",
+   "hours_en": "About 11:00–16:00, 18:00–22:00",
+   "closed_ja": "媒体で違います（無休／月曜）",
+   "closed_en": "Sources differ (none / Mondays)",
+   "station_ja": "上通アーケード（通町筋電停から徒歩圏）",
+   "station_en": "Kamitori arcade, walkable from Torichosuji stop",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80101839",
+    "https://retty.me/restaurant/100000044174/"
+   ]
+  },
+  {
+   "id": "kouran",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "紅蘭亭 下通本店",
+   "name_en": "Kouran-tei, Shimotori",
+   "why_ja": "1934年創業。熊本の太平燕の元祖とされる中華料理店。",
+   "why_en": "Founded 1934, regarded as the originator of Kumamoto taipien.",
+   "order_ja": "太平燕",
+   "order_en": "Taipien",
+   "hours_ja": "11:00〜21:00（LO20:00）",
+   "hours_en": "11:00–21:00 (LO 20:00)",
+   "station_ja": "通町筋電停から徒歩約3分（安政町）",
+   "station_en": "About 3 min from Torichosuji tram stop (Anseimachi)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80039828",
+    "https://www.gltjp.com/ja/directory/item/16566/"
+   ]
+  },
+  {
+   "id": "mori",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "元祖森からし蓮根 本店",
+   "name_en": "Ganso Mori Karashi Renkon",
+   "why_ja": "からし蓮根を考えた細川家の賄方・森平五郎の流れをくむと伝える店。",
+   "why_en": "Traces itself to Mori Heigoro, the Hosokawa household cook credited with inventing karashi renkon.",
+   "order_ja": "からし蓮根",
+   "order_en": "Karashi renkon",
+   "station_ja": "市電「新町」電停から徒歩1分",
+   "station_en": "1 min from Shinmachi tram stop",
+   "checked": "2026-12-30",
+   "src": [
+    "https://tabi-mag.jp/ku0001/",
+    "https://rurubu.jp/andmore/spot/80039841"
+   ]
+  },
+  {
+   "id": "kobai",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "お菓子の香梅 白山本店",
+   "name_en": "Kobai, Hakusan main shop",
+   "why_ja": "1949年創業。1958年に出した誉の陣太鼓（小豆餡と求肥）は熊本の土産の定番です。",
+   "why_en": "Founded 1949; its Homare no Jindaiko (bean paste and gyuhi, since 1958) is Kumamoto's standard gift.",
+   "order_ja": "誉の陣太鼓",
+   "order_en": "Homare no Jindaiko",
+   "station_ja": "中央区白山（熊本駅の肥後よかモン市場にも店）",
+   "station_en": "Hakusan, Chuo-ku (also in the station's Higo Yokamon Ichiba)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://osusume.mynavi.jp/articles/9661",
+    "https://jafmate.jp/drive/must-buy-souvenir_20250922.html"
+   ]
+  },
+  {
+   "id": "suganoya",
+   "type": "shop",
+   "cat": "izakaya",
+   "name_ja": "菅乃屋 銀座通り店",
+   "name_en": "Suganoya, Ginza-dori",
+   "why_ja": "熊本県だけに出す馬肉専門店。",
+   "why_en": "A horse-meat specialist with branches only in Kumamoto.",
+   "order_ja": "馬刺しの盛り合わせ",
+   "order_en": "Assorted horse sashimi",
+   "hours_ja": "11:30〜15:00、17:00〜22:00",
+   "hours_en": "11:30–15:00, 17:00–22:00",
+   "closed_ja": "不定休",
+   "closed_en": "Irregular",
+   "station_ja": "ダイワロイネットホテル熊本銀座通り2階",
+   "station_en": "2F, Daiwa Roynet Hotel Kumamoto Ginza-dori",
+   "checked": "2026-12-30",
+   "src": [
+    "https://hitosara.com/0031529853/course.html",
+    "https://osusume.mynavi.jp/articles/9661"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "sakura",
+   "months": [
+    3,
+    4
+   ],
+   "name_ja": "熊本城・水前寺の桜",
+   "name_en": "Cherry blossom at the castle and Suizenji",
+   "when_ja": "3月下旬〜4月上旬（水前寺成趣園祭りは2026年3月28・29日）",
+   "when_en": "Late March–early April (Suizenji garden festival 28–29 March in 2026)",
+   "what_ja": "城と大名庭園が桜で埋まります。",
+   "what_en": "Blossom fills the castle grounds and the lords' garden.",
+   "src": [
+    "https://weathernews.jp/sakura/spot/86002/"
+   ]
+  },
+  {
+   "id": "hinokuni",
+   "months": [
+    8
+   ],
+   "name_ja": "火の国まつり「おてもやん総おどり」",
+   "name_en": "Hi-no-Kuni Festival 'Otemoyan' dance",
+   "when_ja": "8月第1週の土曜日の夜（2026年は8月1日）",
+   "when_en": "Saturday night of the first week of August (1 Aug in 2026)",
+   "what_ja": "1978年から続く夏祭り。約4,800人が中心街を踊ります。18:15〜21:30ごろ交通規制、市電も一部運休。",
+   "what_en": "A summer festival since 1978; around 4,800 dancers fill downtown. Roads close about 18:15–21:30 and some trams stop.",
+   "src": [
+    "https://kumanichi.com/articles/2018548",
+    "https://kumanichi.com/articles/1850344"
+   ]
+  },
+  {
+   "id": "newyear",
+   "months": [
+    1
+   ],
+   "name_ja": "熊本城の元日無料公開",
+   "name_en": "Free New Year's Day entry to the castle",
+   "when_ja": "1月1日（2026年は9:00〜17:00）",
+   "when_en": "1 January (9:00–17:00 in 2026)",
+   "what_ja": "元日だけ入園料が無料。2日からは通常料金です。",
+   "what_en": "Entry is free on New Year's Day only; normal fees from the 2nd.",
+   "src": [
+    "https://www.city.kumamoto.jp/kiji00368355/index.html"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "quake",
+   "text_ja": "2026年7月28日の地震で熊本城は石垣40か所が崩れ、天守閣の床に段差が出ました。8月13日に再開しましたが、一部は立ち入り禁止。行く前に熊本市の発表を見ます。",
+   "text_en": "The 28 July 2026 quake brought down castle walls in 40 places and buckled the keep's floor. It reopened on 13 August with some areas closed — check Kumamoto City's notices before you go.",
+   "src": [
+    "https://kumanichi.com/articles/2024556",
+    "https://kumanichi.com/articles/2023937",
+    "https://www.city.kumamoto.jp/kiji00368355/index.html"
+   ]
+  },
+  {
+   "id": "shinkansen",
+   "text_ja": "九州新幹線は2026年9月18日に全線再開しましたが、新八代付近は徐行で8分ほど余計にかかります。在来線の鹿児島線（宇土〜八代）は別に確かめます。",
+   "text_en": "The Kyushu Shinkansen fully reopened on 18 Sept 2026, but slow running near Shin-Yatsushiro adds about 8 minutes; check the conventional Kagoshima Line (Uto–Yatsushiro) separately.",
+   "src": [
+    "https://kumanichi.com/articles/2037243",
+    "https://kumanichi.com/articles/2029689"
+   ]
+  },
+  {
+   "id": "festival-tram",
+   "text_ja": "火の国まつりの「おてもやん総おどり」の夜（8月第1土曜）は中心街が交通規制、市電も一部区間が運休します。",
+   "text_en": "On the 'Otemoyan' dance night (first Saturday of August) downtown roads close and part of the tram line stops.",
+   "src": [
+    "https://kumanichi.com/articles/2018548"
+   ]
+  },
+  {
+   "id": "hours-differ",
+   "text_ja": "黒亭・こむらさきは定休日の情報が媒体で食い違います。電話（黒亭096-352-1648）で確かめます。",
+   "text_en": "Closing days for Kokutei and Komurasaki differ between listings — phone ahead (Kokutei 096-352-1648).",
+   "src": [
+    "https://www.gltjp.com/zh-hant/directory/item/14168/",
+    "https://retty.me/restaurant/100000050495/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "城と城下の半日",
+   "title_en": "Castle and castle-town half day",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "熊本城の特別見学通路から天守閣",
+     "x_en": "Kumamoto Castle via the special walkway to the keep"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "桜の馬場 城彩苑の桜の小路",
+     "x_en": "Sakura no Koji at Josaien"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "市電で通町筋、紅蘭亭で太平燕",
+     "x_en": "Tram to Torichosuji; taipien at Kouran-tei"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "下通・上通のアーケードを歩く",
+     "x_en": "Walk the Shimotori and Kamitori arcades"
+    }
+   ],
+   "src": [
+    "https://kumanichi.com/articles/2024556",
+    "https://kumanichi.com/articles/2023937",
+    "https://www.city.kumamoto.jp/kiji00368355/index.html",
+    "https://rurubu.jp/andmore/spot/80039828"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "市電で回る熊本の1日",
+   "title_en": "A day by tram",
+   "steps": [
+    {
+     "t": "8:30",
+     "x_ja": "市電で水前寺公園、水前寺成趣園",
+     "x_en": "Tram to Suizenji Koen; Suizenji Jojuen"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "市電で熊本城・市役所前、熊本城",
+     "x_en": "Tram to Kumamoto-jo/Shiyakusho-mae; the castle"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "新町で森からし蓮根",
+     "x_en": "Karashi renkon at Mori in Shinmachi"
+    },
+    {
+     "t": "18:00",
+     "x_ja": "菅乃屋で馬刺し",
+     "x_en": "Horse sashimi at Suganoya"
+    },
+    {
+     "t": "20:30",
+     "x_ja": "こむらさきで締めのラーメン",
+     "x_en": "A late bowl at Komurasaki"
+    }
+   ],
+   "src": [
+    "https://www.walkerplus.com/spot/ar1043s30699/data.html",
+    "https://tabi-mag.jp/ku0001/",
+    "https://hitosara.com/0031529853/course.html"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日：屋根の下",
+   "title_en": "Rainy day under cover",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "熊本城の天守閣の展示",
+     "x_en": "Exhibits inside the castle keep"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "城彩苑で昼",
+     "x_en": "Lunch at Josaien"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "下通・上通のアーケード",
+     "x_en": "The covered arcades"
+    },
+    {
+     "t": "17:00",
+     "x_ja": "熊本駅の肥後よかモン市場で土産",
+     "x_en": "Gifts at Higo Yokamon Ichiba in the station"
+    }
+   ],
+   "src": [
+    "https://www.funliday.com/pois/26508975?hl=ja",
+    "https://www.walkerplus.com/article/166269/"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-walkway",
+   "name_ja": "熊本城の特別見学通路",
+   "name_en": "Castle special walkway",
+   "text_ja": "高さのある通路から、崩れた石垣と復旧工事を見下ろします。",
+   "text_en": "Look down on fallen walls and the repair work from the raised walkway.",
+   "best_ja": "朝の開園直後",
+   "best_en": "Right after opening",
+   "src": [
+    "https://kumanichi.com/articles/2024556",
+    "https://kumanichi.com/articles/2023937",
+    "https://www.city.kumamoto.jp/kiji00368355/index.html"
+   ]
+  },
+  {
+   "id": "v-suizenji",
+   "name_ja": "水前寺成趣園の池",
+   "name_en": "Suizenji pond",
+   "text_ja": "阿蘇の伏流水の澄んだ池と築山。",
+   "text_en": "The clear Aso spring-fed pond and its mound.",
+   "best_ja": "朝",
+   "best_en": "Morning",
+   "src": [
+    "https://www.jeepe.jp/ja/articles/suizenji-jojuen-1327"
+   ]
+  },
+  {
+   "id": "v-tenshu",
+   "name_ja": "天守閣の最上階",
+   "name_en": "Top of the keep",
+   "text_ja": "熊本の市街と、晴れた日は遠くの阿蘇の山並み。",
+   "text_en": "The city and, on clear days, the distant Aso range.",
+   "best_ja": "晴れた日",
+   "best_en": "Clear days",
+   "src": [
+    "https://kumanichi.com/articles/2024825"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "arcade",
+   "name_ja": "下通・上通",
+   "name_en": "Shimotori and Kamitori",
+   "text_ja": "通町筋をはさむアーケード。紅蘭亭、こむらさきがあります。",
+   "text_en": "Arcades either side of Torichosuji with Kouran-tei and Komurasaki.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80039828",
+    "https://rurubu.jp/andmore/spot/80101839"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-station",
+   "text_ja": "熊本駅の肥後よかモン市場で天外天のラーメン（23時まで）。",
+   "text_en": "Ramen at Tengaiten in the station's Yokamon Ichiba (to 23:00).",
+   "src": [
+    "https://www.walkerplus.com/article/166269/"
+   ]
+  },
+  {
+   "id": "mh-josaien",
+   "text_ja": "城彩苑の桜の小路で食べ歩き。",
+   "text_en": "Snack along Sakura no Koji at Josaien.",
+   "src": [
+    "https://www.funliday.com/pois/26508975?hl=ja"
+   ]
+  },
+  {
+   "id": "mh-kokutei",
+   "text_ja": "駅から徒歩5分の黒亭で玉子入りラーメン。",
+   "text_en": "Tamago-iri ramen at Kokutei, 5 min from the station.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14168/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-castle",
+   "text_ja": "熊本城の特別見学通路は高さのある通路で、2026年の地震の後は小天守入口付近など一部が立ち入り禁止です。",
+   "text_en": "The castle walkway is elevated; since the 2026 quake some spots, such as by the small keep's entrance, are closed.",
+   "src": [
+    "https://kumanichi.com/articles/2024556",
+    "https://kumanichi.com/articles/2023937",
+    "https://www.city.kumamoto.jp/kiji00368355/index.html"
+   ]
+  },
+  {
+   "id": "acc-suizenji",
+   "text_ja": "水前寺成趣園には駐車場がありません。市電の水前寺公園電停から歩きます。",
+   "text_en": "Suizenji Jojuen has no parking; walk from Suizenji Koen tram stop.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar1043s30699/data.html"
+   ]
+  }
+ ]
+}

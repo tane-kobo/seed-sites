@@ -1,0 +1,963 @@
+{
+ "town_ja": [
+  "那珂川と博多川に挟まれた中洲と、東岸の川端・祇園。中洲は九州最大の歓楽街で、夜は那珂川沿いの清流公園の周りに屋台が並びます。",
+  "川端通商店街の先に博多総鎮守の櫛田神社。境内と上川端の川端ぜんざい広場には博多祇園山笠の飾り山が一年中立ち、7月15日4時59分にここから追い山が走ります。",
+  "博多ひとくち餃子の宝雲亭（1949年）、辛子明太子のふくや中洲本店（1948年創業）、和菓子の鈴懸本店（1923年創業）が歩いて回れる範囲にあります。"
+ ],
+ "town_en": [
+  "The island of Nakasu between the Naka and Hakata rivers, with Kawabata and Gion on the east bank. Nakasu is Kyushu's largest entertainment district; at night yatai stalls line the Naka River around Seiryu Park.",
+  "Past the Kawabata arcade is Kushida Shrine, Hakata's guardian shrine. A Yamakasa float stands in its grounds and at Kawabata Zenzai Hiroba all year, and the Oiyama race leaves the shrine at 4:59am on 15 July.",
+  "Houn-tei, birthplace of bite-size Hakata gyoza (1949), Fukuya's Nakasu shop (mentaiko, founded 1948) and Suzukake's main shop (wagashi, founded 1923) are all within walking distance."
+ ],
+ "sight_notes": {
+  "kushida": {
+   "tip_ja": "七隈線の櫛田神社前駅から徒歩約3分。飾り山は境内で一年中（6月の入れ替え期を除く）。",
+   "tip_en": "About 3 min from Kushida-jinja-mae (Nanakuma Line). The float is on show all year except the June changeover.",
+   "miss_ja": "境内の博多歴史館と、山笠の追い山の出発点「清道」。",
+   "miss_en": "The shrine's Hakata History Museum and the 'Seido' marker where the Oiyama race turns.",
+   "combo_ja": "向かいの博多町家ふるさと館（一般200円）と合わせて回れます。",
+   "combo_en": "Pair with the Hakata Machiya Folk Museum opposite (¥200).",
+   "src": [
+    "https://www.crossroadfukuoka.jp/feature/kushidashrine",
+    "https://www.city.fukuoka.lg.jp/hakataku/t-shinko/luw/kushida.html",
+    "https://www.gltjp.com/ja/directory/item/12747/",
+    "https://www.crossroadfukuoka.jp/event/11456"
+   ]
+  },
+  "yatai": {
+   "tip_ja": "開店はおおむね18時半〜19時、深夜1時前後まで。開店直後が座りやすい時間です。雨の日は休む店があります。",
+   "tip_en": "Most open around 18:30–19:00 and run to about 1am; just after opening is easiest for a seat. Some close in rain.",
+   "miss_ja": "屋台は1軒で長居せず、数品で次へ移るのが一般的な使い方です。",
+   "miss_en": "The usual way is a few dishes at one stall, then on to the next.",
+   "src": [
+    "https://www.walkerplus.com/article/156751/",
+    "https://www.walkerplus.com/article/113466/",
+    "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00001250.html?id=j8"
+   ]
+  },
+  "kawabata": {
+   "tip_ja": "川端ぜんざい広場の飾り山はアーケードの中ほど。ぜんざいは金・土・日・祝日と山笠期間（7月1〜14日）に営業、450円。",
+   "tip_en": "Kawabata Zenzai Hiroba's float is midway along the arcade; zenzai is served Fri–Sun, holidays and 1–14 July, ¥450.",
+   "src": [
+    "https://www.crossroadfukuoka.jp/tw/spot/10006",
+    "https://4travel.jp/dm_shisetsu/10188194"
+   ]
+  },
+  "canal": {
+   "tip_ja": "噴水ショーは地下1階の運河。イベントや点検で休むことがあるので時刻は当日確かめます。",
+   "tip_en": "Fountain shows are on the basement canal; check the day's times — they pause for events and maintenance.",
+   "src": [
+    "https://www.crossroadfukuoka.jp/spot/12311",
+    "https://www.trvlogue.com/ja/fukuoka-canal-city-fountain-show"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "machiya",
+   "band": "walk",
+   "name_ja": "「博多町家」ふるさと館",
+   "name_en": "Hakata Machiya Folk Museum",
+   "short_ja": "ふるさと館",
+   "short_en": "Machiya Museum",
+   "kind_label_ja": "明治の博多の町家",
+   "kind_label_en": "Meiji-era Hakata townhouse",
+   "lat": 33.5937,
+   "lon": 130.4114,
+   "min": 5,
+   "what_ja": "櫛田神社の向かい。明治中期の町家を移築した建物と、博多織・山笠など博多の暮らしの展示。",
+   "what_en": "Opposite Kushida Shrine: a relocated mid-Meiji townhouse and exhibits on Hakata life, from Hakata-ori weaving to Yamakasa.",
+   "do_ja": [
+    "移築された町家",
+    "博多織・博多人形の展示"
+   ],
+   "do_en": [
+    "The relocated townhouse",
+    "Hakata-ori and Hakata doll exhibits"
+   ],
+   "route_ja": "地下鉄七隈線の櫛田神社前駅から徒歩約3分、空港線の祇園駅から徒歩約5分",
+   "route_en": "About 3 min from Kushida-jinja-mae (Nanakuma Line), 5 min from Gion (Airport Line)",
+   "freq_ja": "地下鉄は数分おき",
+   "freq_en": "Subway every few minutes",
+   "last_ja": "10:00〜18:00（展示棟は17:30まで）、第4月曜（祝日なら翌平日）と12月29〜31日休み",
+   "last_en": "10:00–18:00 (exhibit hall to 17:30); closed 4th Monday (next weekday if a holiday) and 29–31 Dec",
+   "cost_ja": "一般200円",
+   "cost_en": "¥200",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 200,
+   "official_url": "https://hakatamachiya.com/",
+   "src": [
+    "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00000601.html",
+    "https://www.crossroadfukuoka.jp/spot/10019",
+    "https://www.crossroadfukuoka.jp/event/11456"
+   ]
+  },
+  {
+   "id": "tochoji",
+   "band": "walk",
+   "name_ja": "東長寺と福岡大仏",
+   "name_en": "Tocho-ji and the Fukuoka Great Buddha",
+   "short_ja": "東長寺",
+   "short_en": "Tocho-ji",
+   "kind_label_ja": "寺町の大仏",
+   "kind_label_en": "Temple-quarter Buddha",
+   "lat": 33.596,
+   "lon": 130.4134,
+   "min": 8,
+   "what_ja": "弘法大師が開いたと伝わる真言宗の寺。木造の大きな釈迦如来坐像「福岡大仏」と、台座の中の暗闇を歩く「地獄・極楽めぐり」があります。",
+   "what_en": "A Shingon temple said to have been founded by Kobo Daishi, with a huge seated wooden Buddha and the dark 'Hell and Paradise' passage inside its base.",
+   "do_ja": [
+    "大仏殿で福岡大仏を見上げる",
+    "台座の中の地獄・極楽めぐり",
+    "向かいの承天寺の「饂飩蕎麦発祥之地」の碑"
+   ],
+   "do_en": [
+    "Look up at the Great Buddha",
+    "Walk the Hell and Paradise passage in its base",
+    "The 'birthplace of udon and soba' stone at Joten-ji opposite"
+   ],
+   "route_ja": "地下鉄空港線の祇園駅から徒歩約1分（中洲川端駅から1駅）",
+   "route_en": "About 1 min from Gion Station on the Airport Line, one stop from Nakasu-Kawabata",
+   "freq_ja": "地下鉄は数分おき",
+   "freq_en": "Subway every few minutes",
+   "last_ja": "大仏殿は9:00〜17:00ごろ（最終入場16:45）",
+   "last_en": "Buddha hall about 9:00–17:00 (last entry 16:45)",
+   "cost_ja": "境内は無料（大仏の拝観は有料）",
+   "cost_en": "Grounds free; small fee for the Buddha hall",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 0,
+   "src": [
+    "https://www.walkerplus.com/article/120116/",
+    "https://www.gltjp.com/ja/directory/item/13374/"
+   ]
+  },
+  {
+   "id": "riverain",
+   "band": "walk",
+   "name_ja": "博多リバレイン（福岡アジア美術館・アンパンマンこどもミュージアム）",
+   "name_en": "Hakata Riverain (Asian Art Museum, Anpanman Museum)",
+   "short_ja": "リバレイン",
+   "short_en": "Riverain",
+   "kind_label_ja": "雨の日の美術館・子ども",
+   "kind_label_en": "Rainy-day museums",
+   "lat": 33.5947,
+   "lon": 130.4058,
+   "min": 1,
+   "what_ja": "川端通商店街の北端の複合ビル。アジアの近現代美術を集めた福岡アジア美術館と、1歳から入れる福岡アンパンマンこどもミュージアムが入っています。",
+   "what_en": "The complex at the north end of the Kawabata arcade, home to the Fukuoka Asian Art Museum of modern Asian art and the Fukuoka Anpanman Children's Museum (ages 1 and up).",
+   "do_ja": [
+    "福岡アジア美術館",
+    "子ども連れはアンパンマンこどもミュージアム"
+   ],
+   "do_en": [
+    "Fukuoka Asian Art Museum",
+    "The Anpanman Children's Museum with small kids"
+   ],
+   "route_ja": "福岡市地下鉄空港線・箱崎線の中洲川端駅に直結",
+   "route_en": "Directly connected to Nakasu-Kawabata Station (Airport and Hakozaki subway lines)",
+   "freq_ja": "地下鉄は数分おき",
+   "freq_en": "Subway every few minutes",
+   "last_ja": "アンパンマンこどもミュージアムは12月31日・1月1日とメンテナンス日が休み",
+   "last_en": "The Anpanman museum closes 31 Dec, 1 Jan and on maintenance days",
+   "cost_ja": "アンパンマンこどもミュージアム 1歳以上 1,800〜2,200円（日によって変わります）",
+   "cost_en": "Anpanman museum ¥1,800–2,200 for ages 1+ (varies by date)",
+   "season_ja": "雨の日",
+   "season_en": "Rainy days",
+   "yen": 2000,
+   "src": [
+    "https://www.walkerplus.com/spot/ar1040s80336/price.html",
+    "https://www.crossroadfukuoka.jp/spot/11346"
+   ]
+  },
+  {
+   "id": "canal-nb",
+   "band": "walk",
+   "name_ja": "キャナルシティ博多の噴水ショー",
+   "name_en": "Canal City fountain show",
+   "short_ja": "キャナルシティ",
+   "short_en": "Canal City",
+   "kind_label_ja": "運河の噴水",
+   "kind_label_en": "Canal fountains",
+   "lat": 33.5897,
+   "lon": 130.4108,
+   "min": 10,
+   "what_ja": "運河を引き込んだ商業施設。地下1階の運河で定時の噴水ショー。",
+   "what_en": "A canal-side complex with scheduled fountain shows over the basement canal.",
+   "do_ja": [
+    "地下1階の噴水ショー",
+    "雨の日の買い物"
+   ],
+   "do_en": [
+    "The basement fountain show",
+    "Rainy-day shopping"
+   ],
+   "route_ja": "地下鉄七隈線の櫛田神社前駅から徒歩約3分。中洲からは博多川を渡って歩けます",
+   "route_en": "About 3 min from Kushida-jinja-mae (Nanakuma Line); walk over the Hakata River from Nakasu",
+   "freq_ja": "地下鉄は数分おき",
+   "freq_en": "Subway every few minutes",
+   "last_ja": "噴水は点検やイベントで休むことがあります",
+   "last_en": "Fountains pause for maintenance or events",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 0,
+   "official_url": "https://canalcity.co.jp/",
+   "src": [
+    "https://www.crossroadfukuoka.jp/spot/12311",
+    "https://www.trvlogue.com/ja/fukuoka-canal-city-fountain-show"
+   ]
+  },
+  {
+   "id": "rakusuien",
+   "band": "walk",
+   "name_ja": "楽水園",
+   "name_en": "Rakusuien Garden",
+   "short_ja": "楽水園",
+   "short_en": "Rakusuien",
+   "kind_label_ja": "池泉回遊式の庭と茶室",
+   "kind_label_en": "Stroll garden and tea room",
+   "lat": 33.587,
+   "lon": 130.4134,
+   "min": 10,
+   "what_ja": "明治時代の博多の商人の別荘跡を生かした池泉回遊式庭園と茶室。",
+   "what_en": "A stroll garden and tea room on the site of a Meiji-era Hakata merchant's villa.",
+   "do_ja": [
+    "庭を一周",
+    "茶室で抹茶"
+   ],
+   "do_en": [
+    "Circle the garden",
+    "Matcha in the tea room"
+   ],
+   "route_ja": "地下鉄七隈線の櫛田神社前駅からキャナルシティ博多を抜けて南東へ徒歩約10分（住吉）",
+   "route_en": "About 10 min walk south-east from Kushida-jinja-mae Station (Nanakuma Line) via Canal City (Sumiyoshi)",
+   "freq_ja": "徒歩",
+   "freq_en": "On foot",
+   "last_ja": "開園時間・休園日は公式で確かめます",
+   "last_en": "Check opening hours and closing days",
+   "cost_ja": "入園料は公式で確かめます",
+   "cost_en": "Check the entry fee",
+   "season_ja": "紅葉の秋",
+   "season_en": "Autumn colour",
+   "yen": 100,
+   "src": [
+    "https://www.crossroadfukuoka.jp/spot/10846"
+   ]
+  },
+  {
+   "id": "yanagibashi",
+   "band": "30",
+   "name_ja": "柳橋連合市場",
+   "name_en": "Yanagibashi Rengo Market",
+   "short_ja": "柳橋市場",
+   "short_en": "Yanagibashi",
+   "kind_label_ja": "博多の台所",
+   "kind_label_en": "Fukuoka's kitchen",
+   "lat": 33.5843,
+   "lon": 130.4033,
+   "min": 10,
+   "what_ja": "「博多の台所」と呼ばれる、鮮魚・干物・練り物の店が短い通りに並ぶ市場。朝8時ごろから夕方まで、日曜・祝日は休みです。",
+   "what_en": "Known as 'Hakata's kitchen': a short covered lane of fishmongers, dried fish and fishcake shops, open from about 8:00 to late afternoon, closed Sundays and holidays.",
+   "do_ja": [
+    "朝のうちに市場を歩く",
+    "練り物や明太子を少しずつ買う"
+   ],
+   "do_en": [
+    "Walk it in the morning",
+    "Pick up fishcakes or mentaiko"
+   ],
+   "route_ja": "中洲から那珂川沿いを南へ歩いて約15分。地下鉄なら七隈線の櫛田神社前駅から渡辺通駅へ、徒歩約3分",
+   "route_en": "About 15 min walk south along the Naka River, or Nanakuma Line from Kushida-jinja-mae to Watanabe-dori, then 3 min on foot",
+   "freq_ja": "七隈線は数分おき",
+   "freq_en": "Nanakuma Line every few minutes",
+   "last_ja": "店は夕方に閉まります。日曜・祝日休み",
+   "last_en": "Shops close by late afternoon; closed Sundays and holidays",
+   "cost_ja": "見て歩くのは無料",
+   "cost_en": "Free to browse",
+   "season_ja": "通年（冬は魚が多い）",
+   "season_en": "Year-round",
+   "yen": 0,
+   "src": [
+    "https://www.crossroadfukuoka.jp/spot/12640",
+    "https://co-trip.jp/spot/913557"
+   ]
+  },
+  {
+   "id": "nokonoshima",
+   "band": "90",
+   "name_ja": "能古島",
+   "name_en": "Nokonoshima Island",
+   "short_ja": "能古島",
+   "short_en": "Nokonoshima",
+   "kind_label_ja": "花の島",
+   "kind_label_en": "Flower island",
+   "lat": 33.6268,
+   "lon": 130.3036,
+   "min": 50,
+   "what_ja": "姪浜から船で10分の博多湾の島。島の北の「のこのしまアイランドパーク」で、春は菜の花、秋はコスモスの斜面越しに海を見ます。",
+   "what_en": "An island ten minutes by boat from Meinohama. At Nokonoshima Island Park on its north side, slopes of rapeseed (spring) and cosmos (autumn) run down to the sea.",
+   "do_ja": [
+    "のこのしまアイランドパークの花畑",
+    "渡船場の近くを歩く"
+   ],
+   "do_en": [
+    "The flower slopes at Nokonoshima Island Park",
+    "Stroll around the ferry landing"
+   ],
+   "route_ja": "地下鉄空港線で中洲川端駅から姪浜駅、西鉄バスで姪浜渡船場 → 福岡市営渡船で能古島（10分）→ 島内バスでアイランドパーク（約13分）",
+   "route_en": "Airport Line from Nakasu-Kawabata to Meinohama, Nishitetsu bus to the ferry terminal → city ferry to Nokonoshima (10 min) → island bus to the Island Park (about 13 min)",
+   "freq_ja": "渡船は1日21〜23便、おおむね1時間に1本",
+   "freq_en": "21–23 ferries a day, roughly hourly",
+   "last_ja": "島内バスと船の時刻を合わせて帰りを決めます",
+   "last_en": "Match the island bus to the ferry times before you set off back",
+   "cost_ja": "バス・渡船・島内バス・入園料（公式で確認）",
+   "cost_en": "Bus, ferry, island bus and park entry (check official fares)",
+   "season_ja": "菜の花（3〜4月）、コスモス（9〜10月）",
+   "season_en": "Rapeseed Mar–Apr, cosmos Sep–Oct",
+   "yen": 2500,
+   "src": [
+    "https://www.city.fukuoka.lg.jp/kowan/koei/hakata-port/ferry.html",
+    "https://www.knt.co.jp/meito/sp/nokonoshima/"
+   ]
+  },
+  {
+   "id": "dazaifu",
+   "band": "90",
+   "area": "dazaifu",
+   "name_ja": "太宰府天満宮（直行バス「旅人」）",
+   "name_en": "Dazaifu Tenmangu (by the 'Tabito' direct bus)",
+   "short_ja": "太宰府",
+   "short_en": "Dazaifu",
+   "kind_label_ja": "学問の神様",
+   "kind_label_en": "Shrine town",
+   "lat": 33.5215,
+   "lon": 130.5349,
+   "min": 40,
+   "what_ja": "菅原道真をまつる天満宮と、梅ヶ枝餅の店が並ぶ参道。博多駅からは乗り換えなしの西鉄の直行バスで行けます。",
+   "what_en": "The shrine to Sugawara no Michizane and its approach lined with umegae-mochi stalls; from Hakata a Nishitetsu direct bus runs with no change.",
+   "do_ja": [
+    "参道で焼きたての梅ヶ枝餅",
+    "本殿の裏の梅（2月）と九州国立博物館"
+   ],
+   "do_en": [
+    "A hot umegae-mochi on the approach",
+    "Plum blossom behind the main hall (Feb) and the Kyushu National Museum"
+   ],
+   "route_ja": "地下鉄で天神へ出て西鉄天神大牟田線・太宰府線で太宰府駅、または博多バスターミナルから西鉄の直行バス「旅人」",
+   "route_en": "Subway to Tenjin, then the Nishitetsu Tenjin-Omuta and Dazaifu lines to Dazaifu; or the Nishitetsu 'Tabito' bus from Hakata Bus Terminal",
+   "freq_ja": "1日に平日56便・土日祝73便",
+   "freq_en": "56 runs a day on weekdays, 73 at weekends and holidays",
+   "last_ja": "支払いは交通系ICカード・クレジットカードのタッチ決済などのキャッシュレス。電車で帰るなら西鉄の太宰府駅から天神へ",
+   "last_en": "Payment is cashless — IC transit cards or contactless credit cards. To return by train, take Nishitetsu from Dazaifu Station to Tenjin",
+   "cost_ja": "運賃は西鉄の案内で確かめます",
+   "cost_en": "Check the fare with Nishitetsu",
+   "season_ja": "梅は2月、受験の時期は混みます",
+   "season_en": "Plum blossom in February; crowded in exam season",
+   "yen": 1400,
+   "src": [
+    "https://san-tatsu.jp/pressrelease/446396/",
+    "https://mb.jorudan.co.jp/os/bexp/line/2149/"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "yatai-ramen",
+   "name_ja": "屋台の博多ラーメンとおでん",
+   "name_en": "Yatai ramen and oden",
+   "what_ja": "豚骨ラーメン、おでん、焼き鳥。屋台ごとに得意の一品があります。",
+   "what_en": "Tonkotsu ramen, oden and yakitori; each stall has its own speciality.",
+   "order_ja": "ラーメンは締めに",
+   "order_en": "Ramen to finish",
+   "where_ja": "清流公園の周りの屋台",
+   "where_en": "Stalls around Seiryu Park",
+   "season_ja": "通年の夜",
+   "season_en": "Evenings year-round",
+   "src": [
+    "https://www.walkerplus.com/article/156751/",
+    "https://www.walkerplus.com/article/113466/"
+   ]
+  },
+  {
+   "id": "gyoza",
+   "name_ja": "博多ひとくち餃子",
+   "name_en": "Hakata bite-size gyoza",
+   "what_ja": "小ぶりの焼き餃子を鉄鍋で。",
+   "what_en": "Small pan-fried gyoza.",
+   "order_ja": "ひとくち餃子",
+   "order_en": "Bite-size gyoza",
+   "where_ja": "宝雲亭 中洲本店",
+   "where_en": "Houn-tei, Nakasu",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.tablecheck.com/hountei-nakasu"
+   ]
+  },
+  {
+   "id": "mentaiko",
+   "name_ja": "辛子明太子",
+   "name_en": "Karashi mentaiko",
+   "what_ja": "スケトウダラの卵を唐辛子の調味液に漬けたもの。",
+   "what_en": "Pollock roe marinated in chilli seasoning.",
+   "order_ja": "辛さを選んで少量から",
+   "order_en": "Pick a heat level; buy small",
+   "where_ja": "ふくや 中洲本店",
+   "where_en": "Fukuya Nakasu",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.crossroadfukuoka.jp/spot/16978",
+    "https://www.walkerplus.com/article/119775/"
+   ]
+  },
+  {
+   "id": "zenzai",
+   "name_ja": "川端ぜんざい",
+   "name_en": "Kawabata zenzai",
+   "what_ja": "大正初期に上川端で始まり、商店街が復活させた甘いぜんざい。",
+   "what_en": "Sweet red-bean soup first sold in Kamikawabata in the early Taisho era and revived by the arcade.",
+   "order_ja": "ぜんざい（夏はぜんざい氷）",
+   "order_en": "Zenzai (shaved-ice version in summer)",
+   "where_ja": "川端ぜんざい広場",
+   "where_en": "Kawabata Zenzai Hiroba",
+   "season_ja": "金・土・日・祝",
+   "season_en": "Fri–Sun and holidays",
+   "src": [
+    "https://www.crossroadfukuoka.jp/tw/spot/10006",
+    "https://4travel.jp/dm_shisetsu/10188194"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "zenzai-shop",
+   "cat": "sweets",
+   "name_ja": "川端ぜんざい広場",
+   "name_en": "Kawabata Zenzai Hiroba",
+   "why_ja": "大正初期創業の「川端ぜんざい」を上川端商店街が復活させた店。店内に飾り山を一年中展示。",
+   "why_en": "The arcade's revival of Kawabata Zenzai, founded in the early Taisho era; a Yamakasa float is displayed inside all year.",
+   "order_ja": "ぜんざい",
+   "order_en": "Zenzai",
+   "price_ja": "450円",
+   "price_en": "¥450",
+   "hours_ja": "11:00〜18:00",
+   "hours_en": "11:00–18:00",
+   "closed_ja": "月〜木（山笠期間の7月1〜14日は毎日営業）",
+   "closed_en": "Mon–Thu (open daily 1–14 July)",
+   "station_ja": "地下鉄中洲川端駅から徒歩約3分",
+   "station_en": "About 3 min from Nakasu-Kawabata Station",
+   "src": [
+    "https://www.crossroadfukuoka.jp/tw/spot/10006",
+    "https://4travel.jp/dm_shisetsu/10188194",
+    "https://canalcity.co.jp/files/gourmet_medleyrelay_japanese.pdf"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "suzukake",
+   "cat": "sweets",
+   "name_ja": "鈴懸 本店",
+   "name_en": "Suzukake main shop",
+   "why_ja": "1923年創業の博多の和菓子店。本店には茶舗（喫茶）があり、店舗販売だけの鈴乃最中も。",
+   "why_en": "Hakata wagashi maker founded in 1923; the main shop has a tea room and sells the shop-only Suzu-no-monaka.",
+   "order_ja": "鈴乃最中、茶舗のパフェ",
+   "order_en": "Suzu-no-monaka; a parfait in the tea room",
+   "hours_ja": "9:00〜20:00（喫茶11:00〜、媒体で違うので公式で確認）",
+   "hours_en": "9:00–20:00 (tea room from 11:00; sources differ)",
+   "station_ja": "地下鉄中洲川端駅5番出口からすぐ（上川端町）",
+   "station_en": "Next to exit 5 of Nakasu-Kawabata Station",
+   "official_url": "https://www.suzukake.co.jp/",
+   "src": [
+    "https://www.shift.jp.org/guide/fukuoka/others/suzukake.html",
+    "https://co-trip.jp/article/75095/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "fukuya",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "味の明太子ふくや 中洲本店",
+   "name_en": "Fukuya Nakasu main shop",
+   "why_ja": "1948年創業。創業者が辛子明太子を考案し、この中洲で売り始めたとされる明太子の元祖の店です。",
+   "why_en": "Founded in 1948; its founder is credited with inventing karashi mentaiko and first selling it here in Nakasu.",
+   "order_ja": "味の明太子（辛さを選べます）",
+   "order_en": "Aji-no-mentaiko (choose your heat level)",
+   "hours_ja": "平日9:00〜22:00ごろ、土日祝は短縮（媒体で違うので公式で確認）",
+   "hours_en": "Weekdays about 9:00–22:00, shorter at weekends (sources differ; check official)",
+   "closed_ja": "無休",
+   "closed_en": "Open daily",
+   "station_ja": "地下鉄中洲川端駅から徒歩約5分（中洲2丁目）",
+   "station_en": "About 5 min from Nakasu-Kawabata subway station (Nakasu 2-chome)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.crossroadfukuoka.jp/spot/16978",
+    "https://www.walkerplus.com/article/119775/"
+   ],
+   "official_url": "https://www.fukuya.com/"
+  },
+  {
+   "id": "hountei",
+   "type": "shop",
+   "cat": "izakaya",
+   "name_ja": "宝雲亭 中洲本店",
+   "name_en": "Houn-tei Nakasu main shop",
+   "why_ja": "満州から戻った初代が昭和24年（1949年）に開いた、博多ひとくち餃子の発祥とされる店。にら玉や酢もつなどのつまみもあります。",
+   "why_en": "Opened in 1949 by a founder back from Manchuria and credited as the birthplace of Hakata bite-size gyoza; also serves chive omelette and vinegared offal.",
+   "order_ja": "ひとくち餃子",
+   "order_en": "Bite-size gyoza",
+   "station_ja": "地下鉄中洲川端駅から徒歩約5分（中洲2丁目）",
+   "station_en": "About 5 min from Nakasu-Kawabata subway station (Nakasu 2-chome)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.tablecheck.com/hountei-nakasu"
+   ]
+  },
+  {
+   "id": "brasileiro",
+   "type": "shop",
+   "cat": "cafe",
+   "name_ja": "ブラジレイロ",
+   "name_en": "Café Brasileiro",
+   "why_ja": "昭和9年（1934年）にブラジルのコーヒー局が開いた喫茶店が始まりで、福岡で最も古い喫茶店とされます。名物は1日15食限定のミンチカツレツ。",
+   "why_en": "Opened in 1934 by Brazil's coffee bureau and regarded as Fukuoka's oldest coffee house; its signature is the minced-meat cutlet, limited to 15 a day.",
+   "order_ja": "ブレンドコーヒー、ミンチカツレツ（予約が安心）",
+   "order_en": "House blend; the minced cutlet (reserve ahead)",
+   "hours_ja": "10:00〜19:00ごろ（LO 18:30）",
+   "hours_en": "About 10:00–19:00 (last order 18:30)",
+   "closed_ja": "日曜・祝日",
+   "closed_en": "Sundays and holidays",
+   "station_ja": "博多区店屋町。地下鉄呉服町駅・中洲川端駅から徒歩圏",
+   "station_en": "Tenya-machi, Hakata-ku; walkable from Gofukumachi or Nakasu-Kawabata stations",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/article/8840",
+    "https://www.crossroadfukuoka.jp/feature/kissaten",
+    "https://www.walkerplus.com/article/170287/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "dontaku",
+   "months": [
+    5
+   ],
+   "name_ja": "博多どんたく港まつり",
+   "name_en": "Hakata Dontaku Port Festival",
+   "when_ja": "毎年5月3・4日",
+   "when_en": "3–4 May every year",
+   "what_ja": "博多松囃子（9〜17時）と、明治通りのどんたく広場のパレード（3日13〜19時、4日14〜19時）。",
+   "what_en": "The Hakata Matsubayashi procession (9:00–17:00) and the parade along Meiji-dori (13:00–19:00 on the 3rd, 14:00–19:00 on the 4th).",
+   "src": [
+    "https://www.city.fukuoka.lg.jp/shicho/koho/fsdweb/reiwa8_dayori/0501/0201.html",
+    "https://hugkum.sho.jp/582269"
+   ]
+  },
+  {
+   "id": "yamakasa",
+   "months": [
+    7
+   ],
+   "name_ja": "博多祇園山笠",
+   "name_en": "Hakata Gion Yamakasa",
+   "when_ja": "毎年7月1〜15日。追い山は15日午前4時59分",
+   "when_en": "1–15 July every year; the Oiyama race starts at 4:59am on the 15th",
+   "what_ja": "櫛田神社と市内各所に飾り山笠が立ち、15日早朝に舁き山笠が櫛田神社から約5kmを駆けます。櫛田入りは中洲・川端の見物の中心。",
+   "what_en": "Decorated floats stand at Kushida Shrine and around the city; at dawn on the 15th the racing floats run about 5 km from the shrine. The run into Kushida is the focal point for spectators.",
+   "src": [
+    "https://www.city.fukuoka.lg.jp/shisei/kouhou-hodo/hodo-happyo/2026/documents/20260527_yamakasa.pdf",
+    "https://www.crossroadfukuoka.jp/feature/yamakasa"
+   ]
+  },
+  {
+   "id": "jazz",
+   "months": [
+    9
+   ],
+   "name_ja": "中洲ジャズ",
+   "name_en": "Nakasu Jazz",
+   "when_ja": "毎年9月の週末（2026年は9月12・13日、17:00〜22:00）",
+   "when_en": "A September weekend (12–13 Sept in 2026, 17:00–22:00)",
+   "what_ja": "中洲の通りと那珂川沿いに野外ステージが並ぶ無料の音楽祭。",
+   "what_en": "A free music festival with outdoor stages along Nakasu's streets and the river.",
+   "src": [
+    "https://www.fukuoka-now.com/en/event/nakasu-jazz-2026/",
+    "https://www.fukuoka-now.com/en/event/nakasujazz-2025/"
+   ]
+  },
+  {
+   "id": "okunchi",
+   "months": [
+    10
+   ],
+   "name_ja": "博多おくんち",
+   "name_en": "Hakata Okunchi",
+   "when_ja": "毎年10月23・24日",
+   "when_en": "23–24 October every year",
+   "what_ja": "櫛田神社の秋の大祭。牛車に引かれた神輿の御神幸行列と、夕方の千灯明。",
+   "what_en": "Kushida Shrine's autumn festival: an ox-drawn portable-shrine procession and lantern lighting in the evening.",
+   "src": [
+    "https://tabi-mag.jp/hakataokunchi/",
+    "https://rurubu.jp/andmore/spot/20000206"
+   ]
+  },
+  {
+   "id": "setsubun",
+   "months": [
+    2
+   ],
+   "name_ja": "櫛田神社の節分大祭",
+   "name_en": "Setsubun at Kushida",
+   "when_ja": "節分（2月3日前後）",
+   "when_en": "Around 3 February",
+   "what_ja": "楼門に大きなお多福面が飾られ、口をくぐって福を願います。",
+   "what_en": "A giant Otafuku mask goes up on the gate; visitors walk through its mouth for luck.",
+   "src": [
+    "https://www.crossroadfukuoka.jp/feature/kushidashrine"
+   ]
+  },
+  {
+   "id": "newyear",
+   "months": [
+    1
+   ],
+   "name_ja": "博多町家ふるさと館の正月開館",
+   "name_en": "New Year at the Machiya Museum",
+   "when_ja": "1月初め",
+   "when_en": "Early January",
+   "what_ja": "正月のしつらえと催し（2026年は一般200円）。",
+   "what_en": "New Year displays and events (¥200 in 2026).",
+   "src": [
+    "https://www.crossroadfukuoka.jp/event/11456"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "yatai-rain",
+   "text_ja": "屋台は雨や強風の日に休む店があり、開店は18時半〜19時が中心。早い時間に行っても準備中のことがあります。",
+   "text_en": "Some yatai close in rain or wind, and most open around 18:30–19:00 — arrive earlier and they may still be setting up.",
+   "src": [
+    "https://www.walkerplus.com/article/156751/",
+    "https://www.walkerplus.com/article/113466/"
+   ]
+  },
+  {
+   "id": "kazari-june",
+   "text_ja": "櫛田神社の飾り山は6月の入れ替え期は見られません。",
+   "text_en": "Kushida's float can't be seen during the June changeover.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/12747/",
+    "https://www.city.fukuoka.lg.jp/hakataku/t-shinko/luw/kushida.html"
+   ]
+  },
+  {
+   "id": "zenzai-days",
+   "text_ja": "川端ぜんざい広場は金・土・日・祝日だけの営業（山笠期間は毎日）。",
+   "text_en": "Kawabata Zenzai Hiroba opens only Fri–Sun and holidays (daily during Yamakasa).",
+   "src": [
+    "https://www.crossroadfukuoka.jp/tw/spot/10006"
+   ]
+  },
+  {
+   "id": "oiyama",
+   "text_ja": "追い山は7月15日の4時59分スタート。櫛田神社の桟敷席は前売りで、周りの沿道は深夜から人が集まります。",
+   "text_en": "Oiyama starts at 4:59am on 15 July; Kushida's stands are pre-sold and the streets fill from the small hours.",
+   "src": [
+    "https://www.crossroadfukuoka.jp/feature/yamakasa",
+    "https://www.gltjp.com/ja/directory/item/12747/"
+   ]
+  },
+  {
+   "id": "machiya-mon",
+   "text_ja": "博多町家ふるさと館は第4月曜休み（祝日なら翌平日）。",
+   "text_en": "The Machiya Museum closes on the 4th Monday (next weekday if a holiday).",
+   "src": [
+    "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00000601.html"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "山笠の町を歩く半日",
+   "title_en": "Half day: the Yamakasa town",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "中洲川端駅から川端通商店街へ。川端ぜんざい広場の飾り山",
+     "x_en": "From Nakasu-Kawabata into the arcade; the float at Kawabata Zenzai Hiroba"
+    },
+    {
+     "t": "10:40",
+     "x_ja": "櫛田神社の飾り山と清道",
+     "x_en": "Kushida Shrine's float and the Seido marker"
+    },
+    {
+     "t": "11:20",
+     "x_ja": "博多町家ふるさと館（200円）",
+     "x_en": "Hakata Machiya Folk Museum (¥200)"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "祇園の東長寺と福岡大仏",
+     "x_en": "Tocho-ji and the Great Buddha in Gion"
+    }
+   ],
+   "src": [
+    "https://www.crossroadfukuoka.jp/tw/spot/10006",
+    "https://www.crossroadfukuoka.jp/feature/kushidashrine",
+    "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00000601.html",
+    "https://www.walkerplus.com/article/120116/"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "中洲の夜：餃子から屋台へ",
+   "title_en": "Nakasu night: gyoza, then yatai",
+   "steps": [
+    {
+     "t": "18:00",
+     "x_ja": "宝雲亭でひとくち餃子",
+     "x_en": "Bite-size gyoza at Houn-tei"
+    },
+    {
+     "t": "19:00",
+     "x_ja": "那珂川沿いの屋台へ（開店直後が座りやすい）",
+     "x_en": "The riverside yatai (easiest just after opening)"
+    },
+    {
+     "t": "20:30",
+     "x_ja": "2軒目の屋台で締めのラーメン",
+     "x_en": "A second stall for ramen"
+    },
+    {
+     "t": "21:30",
+     "x_ja": "キャナルシティの夜の噴水",
+     "x_en": "Canal City's evening fountains"
+    }
+   ],
+   "src": [
+    "https://www.tablecheck.com/hountei-nakasu",
+    "https://www.walkerplus.com/article/156751/",
+    "https://www.trvlogue.com/ja/fukuoka-canal-city-fountain-show"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日：屋根の下だけで",
+   "title_en": "Rainy day under cover",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "博多リバレインの福岡アジア美術館",
+     "x_en": "Fukuoka Asian Art Museum in Riverain"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "川端通商店街のアーケードを歩く",
+     "x_en": "Walk the Kawabata arcade"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "キャナルシティ博多",
+     "x_en": "Canal City Hakata"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "鈴懸本店の茶舗",
+     "x_en": "Tea at Suzukake's main shop"
+    }
+   ],
+   "src": [
+    "https://www.crossroadfukuoka.jp/spot/11346",
+    "https://www.crossroadfukuoka.jp/tw/spot/10006",
+    "https://www.crossroadfukuoka.jp/spot/12311",
+    "https://co-trip.jp/article/75095/"
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "子ども連れ",
+   "title_en": "With kids",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "アンパンマンこどもミュージアム（リバレイン）",
+     "x_en": "Anpanman Children's Museum (Riverain)"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "川端ぜんざい広場（週末）",
+     "x_en": "Kawabata Zenzai Hiroba (weekends)"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "キャナルシティの噴水ショー",
+     "x_en": "Canal City fountain show"
+    }
+   ],
+   "src": [
+    "https://www.walkerplus.com/spot/ar1040s80336/price.html",
+    "https://www.crossroadfukuoka.jp/tw/spot/10006",
+    "https://www.crossroadfukuoka.jp/spot/12311"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-nakagawa",
+   "name_ja": "那珂川の屋台の灯り",
+   "name_en": "Yatai lights on the Naka River",
+   "text_ja": "春吉橋・清流公園の側から、川面に映る中洲のネオンと屋台の灯り。",
+   "text_en": "Nakasu's neon and the stall lights reflected in the river from the Seiryu Park side.",
+   "best_ja": "19時以降",
+   "best_en": "After 19:00",
+   "src": [
+    "https://www.walkerplus.com/article/113466/"
+   ]
+  },
+  {
+   "id": "v-kazari",
+   "name_ja": "櫛田神社の飾り山",
+   "name_en": "Kushida's Yamakasa float",
+   "text_ja": "高さ10m級の飾り山笠を境内で間近に。",
+   "text_en": "A towering decorated float, close up in the grounds.",
+   "best_ja": "朝の空いた時間",
+   "best_en": "Quiet early morning",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/12747/"
+   ]
+  },
+  {
+   "id": "v-canal",
+   "name_ja": "キャナルシティの運河",
+   "name_en": "Canal City's canal",
+   "text_ja": "曲線の建物に囲まれた運河と噴水。",
+   "text_en": "The canal and fountains framed by curving buildings.",
+   "best_ja": "夜の噴水ショー",
+   "best_en": "Evening fountain show",
+   "src": [
+    "https://www.trvlogue.com/ja/fukuoka-canal-city-fountain-show"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "st-kawabata",
+   "name_ja": "川端通商店街",
+   "name_en": "Kawabata arcade",
+   "text_ja": "博多リバレインからキャナルシティ近くまでのアーケード。飾り山、川端ぜんざい、昔からの商店。",
+   "text_en": "The arcade from Riverain toward Canal City: a float, Kawabata zenzai and long-standing shops.",
+   "src": [
+    "https://4travel.jp/dm_shisetsu/10188194",
+    "https://www.crossroadfukuoka.jp/tw/spot/10006"
+   ]
+  }
+ ],
+ "baths": [],
+ "more_hour": [
+  {
+   "id": "mh-machiya",
+   "text_ja": "博多町家ふるさと館で博多織の実演（200円）。",
+   "text_en": "Hakata-ori demonstrations at the Machiya Museum (¥200).",
+   "src": [
+    "https://www.city.fukuoka.lg.jp/d1w_reiki/reiki_honbun/q003RG00000601.html",
+    "https://www.crossroadfukuoka.jp/event/11456"
+   ]
+  },
+  {
+   "id": "mh-tochoji",
+   "text_ja": "東長寺の福岡大仏と地獄・極楽めぐり（祇園駅すぐ）。",
+   "text_en": "Tocho-ji's Great Buddha and Hell-and-Paradise passage (by Gion Station).",
+   "src": [
+    "https://www.walkerplus.com/article/120116/"
+   ]
+  },
+  {
+   "id": "mh-fukuya",
+   "text_ja": "ふくや中洲本店で明太子を辛さ違いで少量ずつ。",
+   "text_en": "Small packs of mentaiko in different heat levels at Fukuya Nakasu.",
+   "src": [
+    "https://www.crossroadfukuoka.jp/spot/16978",
+    "https://www.walkerplus.com/article/119775/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-riverain",
+   "text_ja": "博多リバレインは中洲川端駅に直結。川端通商店街はアーケードで雨にぬれずに歩けます。",
+   "text_en": "Hakata Riverain connects directly to Nakasu-Kawabata Station, and the arcade is covered end to end.",
+   "src": [
+    "https://www.crossroadfukuoka.jp/spot/11346",
+    "https://4travel.jp/dm_shisetsu/10188194"
+   ]
+  },
+  {
+   "id": "acc-yatai",
+   "text_ja": "屋台は長椅子の席で段差のある路上です。車いすやベビーカーは開店直後の18時半〜19時の空いた時間が動きやすい時間です。",
+   "text_en": "Yatai have bench seating on the kerbside; wheelchairs and strollers manage best just after opening, around 18:30–19:00.",
+   "src": [
+    "https://www.walkerplus.com/article/113466/"
+   ]
+  }
+ ],
+ "media": {
+  "articles": [
+   {
+    "url": "https://www.walkerplus.com/article/156751/",
+    "title": "福岡屋台といったらやっぱりココ!中洲の人気屋台6軒",
+    "site": "ウォーカープラス",
+    "type": "media",
+    "why": "中洲の屋台ごとの営業時間と名物。",
+    "checked": "2026-12-30"
+   },
+   {
+    "url": "https://www.crossroadfukuoka.jp/feature/kushidashrine",
+    "title": "博多の守り神「櫛田神社」とは?",
+    "site": "クロスロードふくおか",
+    "type": "media",
+    "why": "境内の飾り山・博多歴史館など見どころの整理。",
+    "checked": "2026-12-30"
+   },
+   {
+    "url": "https://www.crossroadfukuoka.jp/feature/yamakasa",
+    "title": "博多の夏を駆け抜ける魂の祭り、博多祇園山笠",
+    "site": "クロスロードふくおか",
+    "type": "media",
+    "why": "山笠の日程と見物の場所。",
+    "checked": "2026-12-30"
+   },
+   {
+    "url": "https://www.nippon.com/ja/views/b01302/",
+    "title": "「いざ、日本の祭りへ」(2) 博多祇園山笠と博多ガイド",
+    "site": "nippon.com",
+    "type": "media",
+    "why": "山笠の成り立ちと町の流（ながれ）の仕組み。",
+    "checked": "2026-12-30"
+   },
+   {
+    "url": "https://co-trip.jp/article/75095/",
+    "title": "本店にしかない茶舗でいただく、名物パフェ。「鈴懸」",
+    "site": "ことりっぷ",
+    "type": "media",
+    "why": "鈴懸本店の茶舗の紹介。",
+    "checked": "2026-12-30"
+   }
+  ]
+ },
+ "checked": "2026-12-30",
+ "status": "verified"
+}

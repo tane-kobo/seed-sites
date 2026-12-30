@@ -1,0 +1,632 @@
+{
+ "town_ja": [
+  "琵琶湖東岸、JR彦根駅の西に彦根城と玄宮園、城の南に夢京橋キャッスルロードと四番町スクエア、城の東側の堀端に埋木舎。",
+  "井伊家の城下町。幕末の大老・井伊直弼は藩主になる前の青年期を埋木舎で過ごしました。ひこにゃんは2006年に築城400年祭のキャラクターとして誕生しました。",
+  "近江牛の老舗、和風だしに酢をかけて食べる近江ちゃんぽん。"
+ ],
+ "town_en": [
+  "On Lake Biwa's east shore: the castle and Genkyu-en west of JR Hikone station, Castle Road and Yonbancho Square south of the castle, Umoregi-no-ya on the moat.",
+  "The Ii clan's castle town; the Edo-era Great Elder Ii Naosuke lived at Umoregi-no-ya before becoming lord. Hikonyan was born in 2006 as mascot of the castle's 400th anniversary.",
+  "Omi beef houses and Omi champon — noodles in Japanese broth, eaten with a splash of vinegar."
+ ],
+ "sight_notes": {
+  "hikonejo": {
+   "tip_ja": "「ひこにゃん」は天守前広場や彦根城博物館に登場。時刻は当日の案内で確認。",
+   "tip_en": "Hikonyan appears at the keep plaza or museum; check times on the day.",
+   "miss_ja": "最終入場は16:30。博物館休室時はセット券の販売がありません。",
+   "miss_en": "Last entry 16:30; the museum set ticket isn't sold when the museum is closed.",
+   "src": [
+    "https://www.city.hikone.lg.jp/kakuka/kanko_bunka/8/2_1/3/4586.html",
+    "https://www.city.hikone.lg.jp/shisei/koho/press_release/10/6/4/24856.html",
+    "https://www.ana.co.jp/ja/be/japan-travel-planner/shiga/0000005.html"
+   ]
+  },
+  "genkyuen": {
+   "tip_ja": "秋の「錦秋の玄宮園ライトアップ」（2026年は11月14〜29日、18:00〜21:00）、9〜10月の「観月の夕べ」。",
+   "tip_en": "Autumn illuminations (14–29 Nov 2026, 18:00–21:00) and moon-viewing evenings in Sept–Oct.",
+   "miss_ja": "夜間公開は昼の入場券では入れません（大人900円）。",
+   "miss_en": "Day tickets aren't valid for evening openings (¥900).",
+   "src": [
+    "https://www.hikoneshi.com/event/article/c/kinshu",
+    "https://www.hikoneshi.com/event/article/c/kangetsu"
+   ]
+  },
+  "castleroad": {
+   "tip_ja": "「彦根城」「キャッスルロード」「四番町スクエア」が市内の観光客の8割強を占めるとされます。",
+   "tip_en": "Castle, Castle Road and Yonbancho account for over 80% of Hikone's visitors.",
+   "src": [
+    "https://www.biwako-visitors.jp/photo/detail/11401",
+    "https://www.city.hikone.lg.jp/material/files/group/38/kankoshinkokeikaku_minaosiban.pdf"
+   ]
+  },
+  "yonbancho": {
+   "tip_ja": "2006年5月に街開き。ガス燈の町並み。",
+   "tip_en": "Opened May 2006, lined with gas lamps.",
+   "src": [
+    "https://www.hikoneshi.com/sightseeing/article/yonbancho",
+    "https://www.biwako-visitors.jp/spot/detail/10520/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "umoregi",
+   "band": "walk",
+   "name_ja": "埋木舎",
+   "name_en": "Umoregi-no-ya",
+   "short_ja": "井伊直弼の青年期の住まい",
+   "short_en": "Ii Naosuke's youthful home",
+   "kind_label_ja": "史跡",
+   "kind_label_en": "Historic house",
+   "lat": 35.2735,
+   "lon": 136.2545,
+   "min": 5,
+   "what_ja": "井伊直弼が青春時代を過ごした屋敷。",
+   "what_en": "The house where Ii Naosuke spent his youth.",
+   "do_ja": [
+    "屋敷"
+   ],
+   "do_en": [
+    "The residence"
+   ],
+   "route_ja": "彦根城の佐和口から堀沿いに徒歩約5分",
+   "route_en": "About 5 min along the moat from the castle's Sawaguchi gate",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "公開時期は事前に確認",
+   "last_en": "Check opening periods",
+   "cost_ja": "有料",
+   "cost_en": "Paid entry",
+   "yen": 0,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.city.hikone.lg.jp/kakuka/kanko_bunka/5/hikonefilmcomission/roke-syonsyokai/hikonejohikonejosyuhen/22108.html"
+   ]
+  },
+  {
+   "id": "sennaritei",
+   "band": "walk",
+   "name_ja": "近江牛レストラン 千成亭",
+   "name_en": "Sennaritei (Omi beef)",
+   "short_ja": "近江牛の老舗",
+   "short_en": "Omi beef specialist",
+   "kind_label_ja": "近江牛",
+   "kind_label_en": "Omi beef",
+   "lat": 35.269,
+   "lon": 136.26,
+   "min": 10,
+   "what_ja": "しゃぶしゃぶやすき焼きで近江牛を出すレストラン。",
+   "what_en": "Omi beef as shabu-shabu or sukiyaki.",
+   "do_ja": [
+    "すき焼き",
+    "しゃぶしゃぶ"
+   ],
+   "do_en": [
+    "Sukiyaki",
+    "Shabu-shabu"
+   ],
+   "route_ja": "JR彦根駅から徒歩圏（彦根市戸賀町）",
+   "route_en": "Walkable from JR Hikone (Toga-cho)",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "昼11:00〜15:00、夜17:00〜21:30、水曜休みの掲載",
+   "last_en": "11:00–15:00, 17:00–21:30; closed Wednesdays (listed)",
+   "cost_ja": "店で確認",
+   "cost_en": "Check on site",
+   "yen": 0,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/12249/",
+    "https://rurubu.jp/andmore/spot/80025511"
+   ]
+  },
+  {
+   "id": "nagahama-h",
+   "band": "30",
+   "name_ja": "長浜（黒壁スクエア）",
+   "name_en": "Nagahama (Kurokabe Square)",
+   "short_ja": "黒壁の町並み",
+   "short_en": "Black-walled streets",
+   "kind_label_ja": "町並み",
+   "kind_label_en": "Old town",
+   "lat": 35.3795,
+   "lon": 136.2645,
+   "min": 22,
+   "what_ja": "黒壁スクエアと長浜城。",
+   "what_en": "Kurokabe Square and Nagahama Castle.",
+   "do_ja": [
+    "黒壁スクエア"
+   ],
+   "do_en": [
+    "Kurokabe Square"
+   ],
+   "route_ja": "JR琵琶湖線・北陸線で彦根から長浜（約22分）",
+   "route_en": "JR Biwako/Hokuriku Line from Hikone to Nagahama (about 22 min)",
+   "freq_ja": "1時間に2〜3本",
+   "freq_en": "2–3 an hour",
+   "last_ja": "昼",
+   "last_en": "Daytime",
+   "cost_ja": "JRで数百円",
+   "cost_en": "A few hundred yen",
+   "yen": 330,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://matcha-jp.com/jp/24191"
+   ],
+   "area": "nagahama"
+  },
+  {
+   "id": "omihachiman-h",
+   "band": "30",
+   "name_ja": "近江八幡",
+   "name_en": "Omi-Hachiman",
+   "short_ja": "八幡堀と近江商人の町",
+   "short_en": "Canal and merchant town",
+   "kind_label_ja": "町並み",
+   "kind_label_en": "Old town",
+   "lat": 35.138,
+   "lon": 136.088,
+   "min": 25,
+   "what_ja": "八幡堀と新町通りの町並み。",
+   "what_en": "The Hachiman canal and Shinmachi-dori.",
+   "do_ja": [
+    "八幡堀"
+   ],
+   "do_en": [
+    "Hachiman canal"
+   ],
+   "route_ja": "JR琵琶湖線で彦根から近江八幡（約25分）",
+   "route_en": "JR Biwako Line from Hikone to Omi-Hachiman (about 25 min)",
+   "freq_ja": "1時間に3〜4本",
+   "freq_en": "3–4 an hour",
+   "last_ja": "昼",
+   "last_en": "Daytime",
+   "cost_ja": "JRで数百円",
+   "cost_en": "A few hundred yen",
+   "yen": 420,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.mapple.net/region/a0501020000/collection/"
+   ],
+   "area": "omihachiman"
+  },
+  {
+   "id": "kyoto-h",
+   "band": "90",
+   "name_ja": "京都駅",
+   "name_en": "Kyoto Station",
+   "short_ja": "新幹線で約35分",
+   "short_en": "About 35 min by shinkansen",
+   "kind_label_ja": "都市",
+   "kind_label_en": "City",
+   "lat": 34.9858,
+   "lon": 135.7588,
+   "min": 35,
+   "what_ja": "米原から東海道新幹線で京都へ。",
+   "what_en": "Via Maibara on the Tokaido Shinkansen.",
+   "do_ja": [
+    "京都駅周辺"
+   ],
+   "do_en": [
+    "Around Kyoto Station"
+   ],
+   "route_ja": "JR琵琶湖線で米原、東海道新幹線で京都（約35分）",
+   "route_en": "JR to Maibara, then Tokaido Shinkansen to Kyoto (about 35 min)",
+   "freq_ja": "新幹線は1時間に数本",
+   "freq_en": "Several shinkansen an hour",
+   "last_ja": "夜まで本数があります",
+   "last_en": "Trains run late",
+   "cost_ja": "新幹線利用で数千円",
+   "cost_en": "A few thousand yen with shinkansen",
+   "yen": 2500,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://matcha-jp.com/jp/24191"
+   ],
+   "area": "kyoto-station"
+  }
+ ],
+ "food": [
+  {
+   "id": "omigyu",
+   "name_ja": "近江牛",
+   "name_en": "Omi beef",
+   "what_ja": "きめ細かな霜降りの近江牛。すき焼き、しゃぶしゃぶ、ステーキで。",
+   "what_en": "Finely marbled Omi beef, as sukiyaki, shabu-shabu or steak.",
+   "order_ja": "すき焼き",
+   "order_en": "Sukiyaki",
+   "where_ja": "千成亭、せんなり亭 伽羅",
+   "where_en": "Sennaritei, Sennaritei Kyara",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/12249/",
+    "https://www.nap-camp.com/mag/2216"
+   ]
+  },
+  {
+   "id": "champon",
+   "name_ja": "近江ちゃんぽん",
+   "name_en": "Omi champon",
+   "what_ja": "和風だしの澄んだスープに野菜たっぷり。途中で酢をかけて食べます。",
+   "what_en": "Clear Japanese-style broth with plenty of vegetables, eaten with a splash of vinegar.",
+   "order_ja": "近江ちゃんぽん",
+   "order_en": "Omi champon",
+   "where_ja": "近江ちゃんぽん亭 本店など",
+   "where_en": "Omi Champon-tei main shop and others",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tabelog.com/matome/14008/",
+    "https://www.nap-camp.com/mag/2216"
+   ]
+  },
+  {
+   "id": "akakonnyaku",
+   "name_ja": "赤こんにゃく",
+   "name_en": "Red konnyaku",
+   "what_ja": "織田信長にちなむとされる近江の赤いこんにゃく。",
+   "what_en": "Omi's red konnyaku, linked by legend to Oda Nobunaga.",
+   "order_ja": "煮物",
+   "order_en": "Simmered",
+   "where_ja": "城下の食事処",
+   "where_en": "Restaurants in town",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.nap-camp.com/mag/2216"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "sennaritei",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "近江牛レストラン 千成亭",
+   "name_en": "Sennaritei",
+   "why_ja": "近江牛のすき焼き・しゃぶしゃぶ。",
+   "why_en": "Omi beef sukiyaki and shabu-shabu.",
+   "order_ja": "すき焼き",
+   "order_en": "Sukiyaki",
+   "hours_ja": "11:00〜15:00、17:00〜21:30",
+   "hours_en": "11:00–15:00, 17:00–21:30",
+   "closed_ja": "水曜",
+   "closed_en": "Wednesdays",
+   "station_ja": "彦根市戸賀町",
+   "station_en": "Toga-cho, Hikone",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/12249/",
+    "https://rurubu.jp/andmore/spot/80025511"
+   ]
+  },
+  {
+   "id": "kyara",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "せんなり亭 伽羅",
+   "name_en": "Sennaritei Kyara",
+   "why_ja": "キャッスルロード界隈（本町）の近江牛料理店。",
+   "why_en": "An Omi-beef restaurant in Honmachi near Castle Road.",
+   "order_ja": "近江牛料理",
+   "order_en": "Omi beef dishes",
+   "hours_ja": "11:30〜15:00、17:00〜21:30",
+   "hours_en": "11:30–15:00, 17:00–21:30",
+   "closed_ja": "火曜",
+   "closed_en": "Tuesdays",
+   "station_ja": "彦根市本町",
+   "station_en": "Honmachi, Hikone",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/12249/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "sakura-h",
+   "months": [
+    4
+   ],
+   "name_ja": "彦根城の桜",
+   "name_en": "Castle cherry blossom",
+   "when_ja": "4月上旬",
+   "when_en": "Early April",
+   "what_ja": "堀と天守の桜。",
+   "what_en": "Cherries along the moats and keep.",
+   "src": [
+    "https://matcha-jp.com/jp/24191"
+   ]
+  },
+  {
+   "id": "kangetsu",
+   "months": [
+    9,
+    10
+   ],
+   "name_ja": "玄宮園 観月の夕べ",
+   "name_en": "Genkyu-en moon-viewing evenings",
+   "when_ja": "9月下旬〜10月上旬の土日祝（2026年は9月19日〜10月4日）、18:00〜21:00",
+   "when_en": "Weekends/holidays late Sept–early Oct (19 Sept–4 Oct 2026), 18:00–21:00",
+   "what_ja": "夜の大名庭園。当日券大人900円。",
+   "what_en": "The garden at night; ¥900 on the day.",
+   "src": [
+    "https://www.hikoneshi.com/event/article/c/kangetsu",
+    "https://www.city.hikone.lg.jp/material/files/group/38/puresuyorunozin.pdf"
+   ]
+  },
+  {
+   "id": "kinshu",
+   "months": [
+    11
+   ],
+   "name_ja": "錦秋の玄宮園ライトアップ",
+   "name_en": "Genkyu-en autumn illumination",
+   "when_ja": "11月中旬〜下旬（2026年は11月14〜29日）、18:00〜21:00",
+   "when_en": "Mid–late Nov (14–29 Nov 2026), 18:00–21:00",
+   "what_ja": "紅葉の夜間公開。大人900円。",
+   "what_en": "Autumn leaves lit up; ¥900.",
+   "src": [
+    "https://www.hikoneshi.com/event/article/c/kinshu"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "night-ticket",
+   "text_ja": "玄宮園の夜間公開は昼の「入場券」では入れず、別料金。",
+   "text_en": "Day tickets aren't valid for Genkyu-en's evening openings.",
+   "src": [
+    "https://www.hikoneshi.com/event/article/c/kinshu"
+   ]
+  },
+  {
+   "id": "set-ticket",
+   "text_ja": "「セット券」（1,500円）は博物館の休室時は販売されません。",
+   "text_en": "The ¥1,500 set ticket isn't sold when the museum is closed.",
+   "src": [
+    "https://www.city.hikone.lg.jp/shisei/koho/press_release/10/6/4/24856.html"
+   ]
+  },
+  {
+   "id": "last-entry-h",
+   "text_ja": "彦根城の最終入場は16:30。",
+   "text_en": "Last entry at Hikone Castle is 16:30.",
+   "src": [
+    "https://www.city.hikone.lg.jp/kakuka/kanko_bunka/8/2_1/3/4586.html"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "城と城下",
+   "title_en": "Castle and town",
+   "steps": [
+    {
+     "t": "8:30",
+     "x_ja": "彦根城の天守（開門直後）",
+     "x_en": "The keep at opening"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "玄宮園",
+     "x_en": "Genkyu-en"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "埋木舎",
+     "x_en": "Umoregi-no-ya"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "キャッスルロードで昼食",
+     "x_en": "Lunch on Castle Road"
+    }
+   ],
+   "src": [
+    "https://www.city.hikone.lg.jp/kakuka/kanko_bunka/8/2_1/3/4586.html",
+    "https://www.biwako-visitors.jp/spot/detail/1666/",
+    "https://www.city.hikone.lg.jp/kakuka/kanko_bunka/5/hikonefilmcomission/roke-syonsyokai/hikonejohikonejosyuhen/22108.html",
+    "https://www.biwako-visitors.jp/photo/detail/11401"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "彦根と長浜",
+   "title_en": "Hikone and Nagahama",
+   "steps": [
+    {
+     "t": "8:30",
+     "x_ja": "彦根城と玄宮園",
+     "x_en": "Castle and Genkyu-en"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "四番町スクエアで近江ちゃんぽん",
+     "x_en": "Omi champon at Yonbancho"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "JRで長浜へ（約22分）",
+     "x_en": "JR to Nagahama (22 min)"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "黒壁スクエア",
+     "x_en": "Kurokabe Square"
+    }
+   ],
+   "src": [
+    "https://www.city.hikone.lg.jp/kakuka/kanko_bunka/8/2_1/3/4586.html",
+    "https://www.hikoneshi.com/sightseeing/article/yonbancho",
+    "https://matcha-jp.com/jp/24191"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "秋の夜の玄宮園",
+   "title_en": "Genkyu-en on an autumn night",
+   "steps": [
+    {
+     "t": "17:00",
+     "x_ja": "千成亭で近江牛",
+     "x_en": "Omi beef at Sennaritei"
+    },
+    {
+     "t": "18:30",
+     "x_ja": "玄宮園の夜間公開（900円）",
+     "x_en": "Genkyu-en evening opening (¥900)"
+    },
+    {
+     "t": "20:00",
+     "x_ja": "四番町スクエアのガス燈",
+     "x_en": "Gas lamps at Yonbancho"
+    }
+   ],
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/12249/",
+    "https://www.hikoneshi.com/event/article/c/kinshu",
+    "https://www.hikoneshi.com/sightseeing/article/yonbancho"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "tenshu-v",
+   "name_ja": "天守",
+   "name_en": "The keep",
+   "text_ja": "江戸時代から残る国宝の天守。",
+   "text_en": "The original Edo-period keep.",
+   "best_ja": "4月上旬の桜",
+   "best_en": "Early-April blossom",
+   "src": [
+    "https://www.city.hikone.lg.jp/kakuka/kanko_bunka/8/2_1/3/4586.html"
+   ]
+  },
+  {
+   "id": "genkyu-v",
+   "name_ja": "玄宮園から見る天守",
+   "name_en": "Keep from Genkyu-en",
+   "text_ja": "池越しに天守。",
+   "text_en": "The keep across the pond.",
+   "best_ja": "11月のライトアップ",
+   "best_en": "November illumination",
+   "src": [
+    "https://www.biwako-visitors.jp/spot/detail/1666/",
+    "https://www.hikoneshi.com/event/article/c/kinshu"
+   ]
+  },
+  {
+   "id": "gaslamp",
+   "name_ja": "四番町スクエアのガス燈",
+   "name_en": "Yonbancho gas lamps",
+   "text_ja": "大正ロマンの町並み。",
+   "text_en": "Taisho-romantic streetscape.",
+   "best_ja": "夕方",
+   "best_en": "Dusk",
+   "src": [
+    "https://www.hikoneshi.com/sightseeing/article/yonbancho"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "castleroad-st",
+   "name_ja": "夢京橋キャッスルロード",
+   "name_en": "Castle Road",
+   "text_ja": "京橋から南へ、町屋風に統一された通り。",
+   "text_en": "South from Kyobashi, in uniform townhouse style.",
+   "src": [
+    "https://www.biwako-visitors.jp/photo/detail/11401"
+   ]
+  },
+  {
+   "id": "yonbancho-st",
+   "name_ja": "四番町スクエア",
+   "name_en": "Yonbancho Square",
+   "text_ja": "キャッスルロードの東、大正風の商業エリア。",
+   "text_en": "Taisho-style quarter east of Castle Road.",
+   "src": [
+    "https://www.biwako-visitors.jp/spot/detail/10520/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-genkyu",
+   "text_ja": "彦根城の券で玄宮園にも入る。",
+   "text_en": "Use your castle ticket for Genkyu-en too.",
+   "src": [
+    "https://www.city.hikone.lg.jp/shisei/koho/press_release/10/6/4/24856.html"
+   ]
+  },
+  {
+   "id": "mh-umoregi",
+   "text_ja": "堀端の「埋木舎」を見る。",
+   "text_en": "See Umoregi-no-ya on the moat.",
+   "src": [
+    "https://www.city.hikone.lg.jp/kakuka/kanko_bunka/5/hikonefilmcomission/roke-syonsyokai/hikonejohikonejosyuhen/22108.html"
+   ]
+  },
+  {
+   "id": "mh-champon",
+   "text_ja": "近江ちゃんぽんに酢をかけて食べる。",
+   "text_en": "Try Omi champon with vinegar.",
+   "src": [
+    "https://tabelog.com/matome/14008/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-walk-h",
+   "text_ja": "JR彦根駅から「彦根城」まで徒歩約15分。",
+   "text_en": "About 15 min on foot from JR Hikone to the castle.",
+   "src": [
+    "https://www.city.hikone.lg.jp/material/files/group/4/R8-11-2_press-release_flyer.pdf"
+   ]
+  },
+  {
+   "id": "acc-steps",
+   "text_ja": "「天守」までは石段の登りがあります。",
+   "text_en": "The keep is reached by stone steps.",
+   "src": [
+    "https://www.city.hikone.lg.jp/kakuka/kanko_bunka/8/2_1/3/4586.html"
+   ]
+  }
+ ],
+ "media": {
+  "articles": [
+   {
+    "url": "https://www.hikoneshi.com/sightseeing/article/yonbancho",
+    "title": "四番町スクエア",
+    "site": "彦根観光協会",
+    "type": "media",
+    "why_ja": "四番町スクエアの成り立ちと店の案内。",
+    "why_en": "Background and shops of Yonbancho Square.",
+    "checked": "2026-12-30"
+   },
+   {
+    "url": "https://matcha-jp.com/jp/24191",
+    "title": "彦根を100%楽しむ！観光スポット&ご当地グルメおすすめ11選",
+    "site": "MATCHA",
+    "type": "media",
+    "why_ja": "城・城下・ご当地グルメを1ページで把握できます。",
+    "why_en": "Castle, town and local food on one page.",
+    "checked": "2026-12-30"
+   }
+  ]
+ },
+ "checked": "2026-12-30",
+ "status": "verified"
+}

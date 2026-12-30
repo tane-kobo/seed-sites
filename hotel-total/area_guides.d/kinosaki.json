@@ -1,0 +1,161 @@
+{
+ "tagline_ja": "浴衣で歩く7つの外湯（1日入浴パスポート1,500円）、大谿川の柳並木、ロープウェイで大師山と温泉寺、冬の松葉ガニ、約300年続く麦わら細工",
+ "tagline_en": "Seven public baths to walk between in yukata (¥1,500 day pass), the willow-lined Otani river, the ropeway up Mt Daishi to Onsen-ji, winter snow crab, and 300-year-old straw marquetry",
+ "intro_ja": "城崎温泉は兵庫県北部、円山川の河口近くの温泉町です。JR城崎温泉駅から大谿川沿いに旅館と7つの外湯が並び、浴衣と下駄で外湯をめぐるのがこの町の過ごし方として知られます。宿泊者は宿で外湯の入浴券を受け取れ、日帰りは各外湯の窓口で1日入浴パスポート（大人1,500円）を買えます。冬は近くの津居山港などで水揚げされる松葉ガニの季節です。",
+ "intro_en": "Kinosaki Onsen is a spa town in northern Hyogo near the mouth of the Maruyama river. Inns and seven public baths line the Otani river from JR Kinosaki-Onsen station, and touring the baths in yukata and geta is the town's signature pastime. Overnight guests receive bath passes from their inn; day visitors can buy a one-day pass (¥1,500) at any bath. Winter brings snow crab landed at nearby ports such as Tsuiyama.",
+ "known_for": [
+  "onsen",
+  "food",
+  "culture",
+  "history"
+ ],
+ "feel": {
+  "price": 3,
+  "pace": "lively",
+  "night": "moderate",
+  "best_time_ja": "カニは11月上旬〜3月。外湯めぐりは夕方から夜",
+  "best_time_en": "Crab from early November to March; bath-hopping in the evening"
+ },
+ "stay_if_ja": [
+  "宿に泊まって夜の外湯めぐりをしたい",
+  "冬に松葉ガニの宿に泊まりたい"
+ ],
+ "stay_if_en": [
+  "Staying overnight to tour the baths at night",
+  "A winter crab-dinner stay"
+ ],
+ "skip_if_ja": [
+  "年末年始にカニを目当てにする：12月末〜1月中旬はカニ漁が休みで、カニのプランを外す宿があります"
+ ],
+ "skip_if_en": [
+  "Crab at New Year — fishing pauses from late December to mid-January and some inns exclude crab plans"
+ ],
+ "highlights": [
+  {
+   "id": "sotoyu",
+   "name_ja": "外湯めぐり",
+   "name_en": "Public-bath tour",
+   "type": "onsen",
+   "desc_ja": "駅に近い順に地蔵湯（徒歩約5分）、柳湯（約7分）、一の湯（約8分）、御所の湯（約10分）、まんだら湯（約15分）、鴻の湯（約20分）、さとの湯（駅すぐ）。御所の湯には外湯で唯一の全面露天風呂。",
+   "desc_en": "From the station: Jizo-yu (about 5 min), Yanagi-yu (7), Ichi-no-yu (8), Gosho-no-yu (10), Mandara-yu (15), Kou-no-yu (20) and Sato-no-yu by the station; Gosho-no-yu has the only fully open-air bath.",
+   "mins": 180,
+   "cost_ja": "1日入浴パスポート「ゆめぱ」大人1,500円（宿泊者は宿で入浴券）",
+   "cost_en": "Day pass 'Yumepa' ¥1,500 (overnight guests get passes from their inn)",
+   "fee": 1500,
+   "when_ja": "外湯ごとに営業時間と定休日が異なります",
+   "when_en": "Each bath has its own hours and closing day",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Kinosaki Onsen",
+   "wikipedia_en": "Kinosaki, Hyōgo",
+   "lat": 35.6262,
+   "lon": 134.81
+  },
+  {
+   "id": "ropeway",
+   "name_ja": "城崎温泉ロープウェイと温泉寺",
+   "name_en": "Kinosaki Ropeway & Onsen-ji",
+   "type": "sight",
+   "desc_ja": "大師山の山頂へ。中間駅で城崎温泉の守護寺とされる温泉寺の本堂に立ち寄れます。",
+   "desc_en": "To the top of Mt Daishi, stopping at the middle station for Onsen-ji, regarded as the spa's guardian temple.",
+   "mins": 60,
+   "cost_ja": "山頂往復1,200円、子ども600円",
+   "cost_en": "Return to the top ¥1,200; children ¥600",
+   "fee": 1200,
+   "when_ja": "9:10〜16:50（上り最終）、毎時10・30・50分発。第2・4木曜休み（祝日は営業）",
+   "when_en": "9:10–16:50 (last up), departures at :10, :30, :50; closed 2nd and 4th Thursdays (open on holidays)",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Kinosaki Onsen Ropeway",
+   "wikipedia_en": "",
+   "lat": 35.628,
+   "lon": 134.805
+  },
+  {
+   "id": "mugiwara",
+   "name_ja": "城崎麦わら細工伝承館",
+   "name_en": "Kinosaki Straw Marquetry Museum",
+   "type": "culture",
+   "desc_ja": "約300年前に湯治客が伝えたとされる麦わら細工の展示・製作体験・販売。兵庫県伝統的工芸品（1993年指定）。",
+   "desc_en": "Displays, workshops and sales of the straw marquetry said to have been introduced by a spa guest about 300 years ago; a Hyogo traditional craft (1993).",
+   "mins": 60,
+   "cost_ja": "",
+   "cost_en": "",
+   "fee": 0,
+   "when_ja": "10:00〜16:00、水曜休み（祝日なら翌日）",
+   "when_en": "10:00–16:00; closed Wednesdays (next day after a holiday)",
+   "book": "no",
+   "tags": [
+    "rainy_day",
+    "kids_ok"
+   ],
+   "commons_query": "Kinosaki mugiwara zaiku",
+   "wikipedia_en": "",
+   "lat": 35.6265,
+   "lon": 134.8065
+  },
+  {
+   "id": "kani",
+   "name_ja": "松葉ガニ",
+   "name_en": "Matsuba snow crab",
+   "type": "dining",
+   "desc_ja": "11月上旬から3月まで、多くの宿や店がカニを出します。津居山港で水揚げされたカニは青いタグで見分けられます。",
+   "desc_en": "From early November to March many inns and restaurants serve crab; crab landed at Tsuiyama port carries a blue tag.",
+   "mins": 120,
+   "cost_ja": "",
+   "cost_en": "",
+   "fee": 0,
+   "when_ja": "11月上旬〜3月",
+   "when_en": "Early November to March",
+   "book": "recommended",
+   "tags": [],
+   "commons_query": "Matsuba crab",
+   "wikipedia_en": "",
+   "lat": 35.6255,
+   "lon": 134.812
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  2
+ ],
+ "budget": {
+  "lunch": [
+   1500,
+   4000
+  ],
+  "dinner": [
+   5000,
+   20000
+  ],
+  "drink": [
+   600,
+   1000
+  ],
+  "cafe": [
+   500,
+   1000
+  ]
+ },
+ "local_take_ja": "外湯は湯ごとに定休日が異なり、毎日すべてが開いているわけではありません。冬のカニは11月上旬から3月までですが、年末年始は漁が休みになるため、12月末から1月中旬はカニのプランを除外する宿があります。日帰りでも1日入浴パスポートで複数の外湯に入れます。",
+ "local_take_en": "Each bath has its own closing day, so not all seven are open every day. Crab runs from early November to March, but fishing pauses over New Year and some inns exclude crab plans from late December to mid-January. Day visitors can use the one-day pass for several baths.",
+ "good_to_know_ja": [
+  "JR山陰本線の城崎温泉駅が温泉街の入口。駅前にさとの湯",
+  "外湯のタオルやアメニティは別料金のため持参が便利"
+ ],
+ "good_to_know_en": [
+  "JR Kinosaki-Onsen station on the San'in Line is the gateway, with Sato-no-yu outside",
+  "Towels and toiletries cost extra at the baths — bring your own"
+ ],
+ "sources": [
+  "https://tabiiro.jp/onsen/article/kinosaki-hotspring/",
+  "https://www.gltjp.com/ja/article/item/20291/",
+  "https://rurubu.jp/andmore/spot/80030438",
+  "https://www.rurubu.travel/theme/shunaji/kani/",
+  "https://co-trip.jp/article/716859",
+  "https://www.mlit.go.jp/tagengo-db/R1-01185.html"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

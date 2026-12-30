@@ -1,0 +1,1119 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "国宝・世界遺産の姫路城の城下町。JR姫路駅の北口から大通りの先に天守が見えます。",
+  "播磨の中心の街で、ここから書写山・龍野・室津・坂越・家島へバス・電車・船で日帰りできます。",
+  "食べ物は生姜醤油の姫路おでん、駅のホームのえきそば、喫茶店のアーモンドトースト、冬の室津の牡蠣。"
+ ],
+ "town_en": [
+  "Castle town of Himeji Castle, a National Treasure and World Heritage Site; the keep is in view as you leave the JR station's north exit.",
+  "The hub of the Harima region, with day trips by bus, local train and ferry to Mt Shosha, Tatsuno, Murotsu, Sakoshi and the Ieshima islands.",
+  "Eat oden with ginger soy sauce, 'ekisoba' noodles on the station platform, almond toast at old coffee shops, and Murotsu oysters in winter."
+ ],
+ "sight_notes": {
+  "castle": {
+   "tip_ja": "9:00の開城に合わせて入り、天守を先に見てから、帰りに西の丸の百間廊下（長い廊下の櫓）と化粧櫓へ回ると、列を避けられます。所要は天守と西の丸で約2時間です。",
+   "tip_en": "Be at the gate for the 9:00 opening, do the keep first, then walk back through the West Bailey's long Hyakken Rōka corridor and the Keshō Yagura on the way out; allow about two hours.",
+   "miss_ja": "西の丸の百間廊下は入城券で入れますが、天守だけ見て帰る人が多く、見落とされがちです。",
+   "miss_en": "The West Bailey corridor is included in the ticket, yet most visitors leave after the keep and never see it.",
+   "combo_ja": "市外の人は、城だけで2,500円、好古園との共通券は2,600円。好古園にも行くなら共通券が得です。",
+   "combo_en": "For non-residents the castle alone is ¥2,500 and the combined castle + Kokoen ticket ¥2,600, so the garden costs just ¥100 more.",
+   "src": [
+    "https://www.japan-guide.com/e/e3501.html",
+    "https://www.pricey.jp/web/articles/4624",
+    "https://www.kobe-np.co.jp/news/society/202603/0020075418.shtml"
+   ]
+  },
+  "kokoen": {
+   "tip_ja": "城の見学のあとに西の丸から下りると、すぐ好古園の入口です。茶室の双樹庵でお茶を飲めます。11月は紅葉で、夜間の公開がある年もあります。",
+   "tip_en": "Coming down from the castle's West Bailey puts you right at Kokoen's gate. The Sōjuan teahouse serves matcha; in November the maples turn, with evening openings in some years.",
+   "src": [
+    "https://www.himeji-machishin.jp/ryokka/kokoen/download/images/pamph/japanese.pdf",
+    "https://rurubu.jp/andmore/spot/80029877/koyo"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "shosha",
+   "name_ja": "書寫山圓教寺",
+   "name_en": "Mt Shosha (Engyō-ji Temple)",
+   "kind_label_ja": "山の上の寺",
+   "kind_label_en": "Mountain temple",
+   "lat": 34.8886,
+   "lon": 134.662,
+   "min": 50,
+   "what_ja": "966年開山と伝わる天台宗の山寺。木造の舞台造りの摩尼殿と、大講堂・食堂・常行堂が囲む「三之堂」があり、映画『ラスト サムライ』の撮影地にもなりました。",
+   "what_en": "A Tendai mountain temple said to date from 966, with the stilted wooden Maniden hall and the three great halls of the Mitsunodō courtyard; scenes of 'The Last Samurai' were filmed here.",
+   "do_ja": [
+    "ロープウェイ山上駅から参道を歩き、摩尼殿へ（約20分）",
+    "さらに奥の三之堂の大きな木造の堂を見る",
+    "秋は紅葉、冬は人が少なく静か"
+   ],
+   "do_en": [
+    "Walk the forest path from the upper ropeway station to Maniden (about 20 min)",
+    "Continue to the massive wooden halls of the Mitsunodō",
+    "Autumn colour in November; very quiet in winter"
+   ],
+   "route_ja": "JR姫路駅の北口バスターミナル10番のりばから神姫バス8系統「書写山ロープウェイ」行き（約28分・280円）→ 書写山ロープウェイ（約4分）→ 山上駅から徒歩約20分で摩尼殿",
+   "route_en": "Shinki Bus route 8 from stop 10 at Himeji Station's north bus terminal to 'Shosha Ropeway' (about 28 min, ¥280) → Mt Shosha Ropeway (about 4 min) → 20 min walk to Maniden",
+   "freq_ja": "バスはおおむね20分に1本",
+   "freq_en": "Buses roughly every 20 min",
+   "last_ja": "ロープウェイの最終は季節で変わり、夕方まで。山上は暗くなるのが早いので、16時台には下りを考えます",
+   "last_en": "The last ropeway down varies by season and runs only until early evening; plan to head down by around 16:00",
+   "cost_ja": "バス往復 約560円 ＋ ロープウェイ往復 1,200円 ＋ 志納金 500円。駅前の神姫バス案内所でバスとロープウェイの割引券あり",
+   "cost_en": "Bus about ¥560 return + ropeway ¥1,200 return + temple entry ¥500; discounted bus + ropeway tickets at the Shinki Bus office by the station",
+   "season_ja": "秋（11月）",
+   "season_en": "Autumn (Nov)",
+   "yen": 2260,
+   "src": [
+    "https://mt-shosha.info/en.html",
+    "https://www.japan-guide.com/e/e3503.html",
+    "https://www.hyogo-tourism.jp/world/spot/detail_1050.html",
+    "https://www.hyogo-tourism.jp/world/feature/detail_105.html"
+   ],
+   "band": "30"
+  },
+  {
+   "id": "tatsuno",
+   "name_ja": "龍野の城下町（うすくち醤油と揖保乃糸）",
+   "name_en": "Tatsuno castle town (light soy sauce and Ibonoito noodles)",
+   "kind_label_ja": "醤油の城下町",
+   "kind_label_en": "Soy-sauce castle town",
+   "lat": 34.8635,
+   "lon": 134.5455,
+   "min": 40,
+   "what_ja": "脇坂家5万石の城下町で「播磨の小京都」と呼ばれます。うすくち醤油の発祥の地で、ヒガシマル醤油の旧本社が資料館になっています。そうめん「揖保乃糸」の産地でもあります。",
+   "what_en": "The former castle town of the Wakisaka lords, nicknamed the 'Little Kyoto of Harima'. It is the home of usukuchi (light) soy sauce — Higashimaru's old head office is now a museum — and of Ibonoito somen noodles.",
+   "do_ja": [
+    "うすくち龍野醤油資料館（入館10円、月曜休み、9:00〜17:00）",
+    "白壁と醤油蔵の町並みと龍野城（無料）を歩く",
+    "揖保乃糸資料館 そうめんの里（300円、月曜休み。東觜崎駅から徒歩約15分）でそうめんを食べる"
+   ],
+   "do_en": [
+    "Usukuchi Tatsuno Soy Sauce Museum (¥10, closed Mondays, 9:00–17:00)",
+    "Walk the white-walled streets and soy-sauce warehouses up to Tatsuno Castle (free)",
+    "Somen at the Ibonoito Museum (¥300, closed Mondays; 15 min walk from Higashi-Hizaki Station)"
+   ],
+   "route_ja": "JR姫路駅から姫新線で本竜野駅（約20分）→ 揖保川を渡って城下町まで徒歩約15〜20分。そうめんの里へは姫新線で東觜崎駅（姫路から約25分）",
+   "route_en": "JR Kishin Line from Himeji to Hon-Tatsuno (about 20 min), then 15–20 min on foot across the Ibo River to the old town; for the Ibonoito museum ride on to Higashi-Hizaki (about 25 min from Himeji)",
+   "freq_ja": "本数は多くありません。JR西日本の時刻表で行きと帰りを確かめます",
+   "freq_en": "Trains are not frequent — check both directions on JR West's timetable",
+   "last_ja": "資料館は月曜休み（祝日なら翌日）。夕方の17時で閉まるので午前に出るのが確実です",
+   "last_en": "The museums close on Mondays (Tuesday after a holiday Monday) and at 17:00 — go in the morning",
+   "cost_ja": "JR往復 約1,000円 ＋ 入館料10〜300円",
+   "cost_en": "JR return about ¥1,000 + museums ¥10–300",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 1300,
+   "src": [
+    "https://rurubu.jp/andmore/spot/80031094",
+    "https://tabi-mag.jp/hg0137/",
+    "https://www.mapple.net/article/107654/",
+    "https://rurubu.jp/andmore/spot/80031066",
+    "https://today.line.me/tw/v2/amp/article/jnLxNa"
+   ],
+   "band": "30"
+  },
+  {
+   "id": "murotsu",
+   "name_ja": "室津（古い港町と冬の牡蠣）",
+   "name_en": "Murotsu (old port town, winter oysters)",
+   "kind_label_ja": "港町",
+   "kind_label_en": "Port town",
+   "lat": 34.7573,
+   "lon": 134.5079,
+   "min": 50,
+   "what_ja": "奈良時代に「摂播五泊」の一つに定められた港町です。江戸時代は西国大名の参勤交代や朝鮮通信使が船を乗り降りした宿場で、豪商・嶋屋の建物が室津海駅館として公開されています。近年は粒の大きい養殖の牡蠣で知られます。",
+   "what_en": "Designated one of five official harbours of the Settsu–Harima coast in the 8th century, Murotsu was where western daimyo and Korean embassies landed in the Edo period; the merchant house of the Shimaya family is now the Murotsu Kaieki-kan museum. Today it is known for large farmed oysters.",
+   "do_ja": [
+    "室津海駅館（9:30〜17:00、月曜休み）で港の歴史を見る",
+    "浄運寺の山門から播磨灘を見下ろす",
+    "冬は港の近くの店で焼き牡蠣・牡蠣料理"
+   ],
+   "do_en": [
+    "Murotsu Kaieki-kan (9:30–17:00, closed Mondays) for the port's history",
+    "The view over the Harima Sea framed by Jōun-ji's gate",
+    "Grilled oysters and oyster dishes near the harbour in winter"
+   ],
+   "route_ja": "山陽電車の山陽姫路駅から飾磨で網干線に乗り換えて山陽網干駅 → 神姫バス「大浦」行きで「室津」下車（バスの所要は案内により約10〜25分）",
+   "route_en": "Sanyo Railway from Sanyo-Himeji, changing at Shikama to the Aboshi Line, to Sanyo-Aboshi → Shinki Bus bound for 'Ōura' to 'Murotsu' (listed at 10–25 min depending on the source)",
+   "freq_ja": "バスは本数が少なく、1時間に1本以下の時間帯があります",
+   "freq_en": "Buses are infrequent — under one an hour at times",
+   "last_ja": "行く前に帰りのバスの時刻を確かめます。夕方以降は便がさらに減ります",
+   "last_en": "Check the return bus times before you go; services thin out further in the evening",
+   "cost_ja": "電車とバスの往復 約1,500円",
+   "cost_en": "Train + bus about ¥1,500 return",
+   "season_ja": "冬（牡蠣）",
+   "season_en": "Winter (oysters)",
+   "season_note_ja": "牡蠣は冬。漁港のイベントの日程は年ごとに違います",
+   "season_note_en": "Oysters are a winter thing; harbour events change dates every year",
+   "yen": 1500,
+   "src": [
+    "https://www.gyokou.or.jp/100sen/pdf/100sen_066.pdf",
+    "https://web.pref.hyogo.lg.jp/nk16/gyokousyoukai/murotu.html",
+    "https://aumo.jp/areas/1271?page=4",
+    "https://www.kobe-np.co.jp/news/seiban/202305/0016302301.shtml"
+   ],
+   "band": "90"
+  },
+  {
+   "id": "ieshima",
+   "name_ja": "家島（家島諸島）",
+   "name_en": "Ieshima Islands",
+   "kind_label_ja": "瀬戸内の島",
+   "kind_label_en": "Inland Sea islands",
+   "lat": 34.68,
+   "lon": 134.533,
+   "min": 60,
+   "what_ja": "姫路港の沖の播磨灘に浮かぶ島々で、漁業と採石の島です。真浦港の周りに漁師町の路地と、海に面した家島神社があります。",
+   "what_en": "Fishing and quarrying islands in the Harima Sea off Himeji Port, with fishing-village lanes around Maura harbour and the seaside Ieshima Shrine.",
+   "do_ja": [
+    "真浦港から漁師町の路地と家島神社を歩く",
+    "島の食堂で地元の魚",
+    "帰りの船から姫路の海岸線を見る"
+   ],
+   "do_en": [
+    "Walk the fishing-village lanes from Maura harbour to Ieshima Shrine",
+    "Local fish at an island diner",
+    "Watch the Himeji coast from the ferry on the way back"
+   ],
+   "route_ja": "JR姫路駅北口の1番のりばから神姫バス「姫路港」行き（約20分）→ 高速船「高速いえしま」または「高福ライナー」で家島（約30分）",
+   "route_en": "Shinki Bus from stop 1 at Himeji Station's north exit to 'Himeji Port' (about 20 min) → 'Kōsoku Ieshima' or 'Kōfuku Liner' fast boat to Ieshima (about 30 min)",
+   "freq_ja": "姫路港〜家島は2社が運航し、時刻表も切符も別です（高速いえしまの新造船は平日の朝夕に計4往復など）",
+   "freq_en": "Two companies run Himeji Port–Ieshima on separate timetables and tickets (e.g. Kōsoku Ieshima's new boat makes four weekday round trips, mornings and evenings)",
+   "last_ja": "船の会社ごとに切符と時刻が別です。帰りの最終便を先に確かめます",
+   "last_en": "Each boat company sells its own tickets on its own timetable — check the last sailing back first",
+   "cost_ja": "船の往復 2,640円。バスと船のセットの「しま遊びきっぷ」は大人2,200円（神姫バス姫路駅前案内所など、2027年3月31日まで）",
+   "cost_en": "Boat ¥2,640 return; the 'Shima Asobi Kippu' bus + boat ticket is ¥2,200 for adults (Shinki Bus office at Himeji Station, until 31 March 2027)",
+   "season_ja": "春〜秋",
+   "season_en": "Spring to autumn",
+   "yen": 2200,
+   "src": [
+    "https://wwwtb.mlit.go.jp/kobe/content/000356560.pdf",
+    "https://wwwtb.mlit.go.jp/kobe/00001_01014.html",
+    "https://www.kobe-np.co.jp/news/himeji/202502/0018630552.shtml"
+   ],
+   "band": "90"
+  },
+  {
+   "id": "sakoshi",
+   "name_ja": "坂越（北前船の港町）",
+   "name_en": "Sakoshi (Kitamaebune port town)",
+   "kind_label_ja": "港町",
+   "kind_label_en": "Port town",
+   "lat": 34.7555,
+   "lon": 134.417,
+   "min": 45,
+   "what_ja": "北前船の寄港地として栄えた赤穂市の港町で、日本遺産の構成資産です。1601年創業の奥藤酒造、1832年築の旧坂越浦会所、大避神社の船絵馬（最古は1722年）が残ります。",
+   "what_en": "A Kitamaebune trading port in Akō, now part of a Japan Heritage story: Okutō Sake Brewery (founded 1601), the 1832 harbour office and Ōsake Shrine with ship votive paintings dating back to 1722.",
+   "do_ja": [
+    "坂越の大道（古い町並み）を港まで歩く",
+    "奥藤酒造で地酒",
+    "冬は牡蠣、10月第2日曜は坂越の船祭り"
+   ],
+   "do_en": [
+    "Walk the old main street down to the harbour",
+    "Local sake at Okutō Brewery",
+    "Oysters in winter; the Sakoshi boat festival on the second Sunday of October"
+   ],
+   "route_ja": "JR姫路駅から山陽本線で相生（約20分）、赤穂線に乗り換えて坂越駅（約10分。直通の列車もあります）→ 町並みへ徒歩約15分、またはバスで「坂越港」",
+   "route_en": "JR Sanyo Line from Himeji to Aioi (about 20 min), change to the Akō Line for Sakoshi (about 10 min; some trains run through) → 15 min walk to the old town or a bus to 'Sakoshi-kō'",
+   "freq_ja": "本数は多くありません。相生での乗り換え時間を時刻表で確かめます",
+   "freq_en": "Not frequent — check the Aioi connection on the timetable",
+   "last_ja": "相生での乗り換えの待ち時間に注意。播州赤穂駅（赤穂城跡・大石神社）と組み合わせられます",
+   "last_en": "Watch the connection times at Aioi; easy to combine with Banshū-Akō (Akō Castle ruins, Ōishi Shrine)",
+   "cost_ja": "JR往復 約1,800円",
+   "cost_en": "JR return about ¥1,800",
+   "season_ja": "冬（牡蠣）・10月（船祭り）",
+   "season_en": "Winter (oysters), October (boat festival)",
+   "yen": 1800,
+   "src": [
+    "https://tabi-mag.jp/hg0556",
+    "https://www.hankyu-travel.com/japan-heritage/77/",
+    "https://www.walkerplus.com/article/150185/",
+    "https://ekitan.com/transit/fare/sf-5843/st-5347"
+   ],
+   "band": "90"
+  },
+  {
+   "id": "akashi",
+   "name_ja": "明石（魚の棚と明石焼）",
+   "name_en": "Akashi (Uonotana market, Akashi-yaki)",
+   "kind_label_ja": "魚の市場",
+   "kind_label_en": "Fish market street",
+   "lat": 34.6478,
+   "lon": 134.9925,
+   "min": 25,
+   "area": "akashi",
+   "what_ja": "明石海峡の魚が並ぶ商店街「魚の棚」があり、明石だこと、地元で「玉子焼」と呼ぶ明石焼の街です。",
+   "what_en": "Home of the Uonotana market street, stocked from the Akashi Strait, famous for Akashi octopus and for Akashi-yaki — the egg dumplings locals simply call 'tamagoyaki'.",
+   "do_ja": [
+    "魚の棚で干しだこ・焼き穴子・練り物を見る",
+    "明石焼をだしにつけて食べる",
+    "明石城跡（駅の北）を歩く"
+   ],
+   "do_en": [
+    "Browse Uonotana for dried octopus, grilled conger eel and fish cakes",
+    "Eat Akashi-yaki dipped in dashi",
+    "Walk Akashi Castle park just north of the station"
+   ],
+   "route_ja": "JR姫路駅から山陽線（JR神戸線）の新快速で明石駅（約25分、乗り換えなし）→ 魚の棚へ徒歩約5分",
+   "route_en": "JR Sanyo (Kobe) Line special rapid from Himeji to Akashi (about 25 min, no change) → 5 min walk to Uonotana",
+   "freq_ja": "JR神戸線は新快速・普通が日中も多く走ります",
+   "freq_en": "The JR Kobe Line runs special rapids and locals frequently all day",
+   "last_ja": "魚の棚は木曜休みの店が多く、18時ごろには閉まり始めます",
+   "last_en": "Many Uonotana shops close on Thursdays and start shutting around 18:00",
+   "cost_ja": "JR往復 約1,700円 ＋ 明石焼 1人前 約700〜1,000円",
+   "cost_en": "JR return about ¥1,700 + Akashi-yaki about ¥700–1,000 a serving",
+   "season_ja": "通年（木曜以外）",
+   "season_en": "Year-round (not Thursdays)",
+   "yen": 2600,
+   "src": [
+    "https://www.navitime.co.jp/category/0205/28203/",
+    "https://aumo.jp/articles/67161",
+    "https://www.jalan.net/kankou/spt_guide000000191244/"
+   ],
+   "band": "30"
+  },
+  {
+   "id": "shiota",
+   "name_ja": "塩田温泉",
+   "name_en": "Shiota Onsen",
+   "kind_label_ja": "温泉",
+   "kind_label_en": "Hot spring",
+   "lat": 34.9437,
+   "lon": 134.6528,
+   "min": 35,
+   "what_ja": "姫路市の北、夢前川沿いの小さな温泉地で、奈良時代の発見と伝わり、江戸時代から湯治場でした。日帰りの入浴を受け付ける宿があります。",
+   "what_en": "A small spa north of Himeji on the Yumesaki River, said to have been found in the 8th century and used as a curative spa since the Edo period; some inns take day bathers.",
+   "do_ja": [
+    "城の見学のあとに日帰りで温泉",
+    "夢前川沿いの田園を歩く"
+   ],
+   "do_en": [
+    "A day-trip soak after the castle",
+    "Walk the farmland along the Yumesaki River"
+   ],
+   "route_ja": "JR姫路駅から神姫バス「前之庄」行きで「塩田」下車（約35分）",
+   "route_en": "Shinki Bus bound for 'Maenoshō' from Himeji Station to 'Shiota' (about 35 min)",
+   "freq_ja": "本数は多くありません。神姫バスの時刻表で確かめます",
+   "freq_en": "Infrequent — check Shinki Bus's timetable",
+   "last_ja": "日帰り入浴の時間は宿ごとに違います。行く前に宿に確かめます",
+   "last_en": "Day-bathing hours differ by inn; check before you go",
+   "cost_ja": "バス往復 約1,300円 ＋ 入浴料",
+   "cost_en": "Bus about ¥1,300 return + bath fee",
+   "season_ja": "冬",
+   "season_en": "Winter",
+   "yen": 2500,
+   "src": [
+    "https://rurubu.jp/andmore/spot/70001958",
+    "https://www.yukoyuko.net/onsen/0062"
+   ],
+   "band": "30"
+  },
+  {
+   "id": "otokoyama",
+   "band": "walk",
+   "name_ja": "男山配水池公園",
+   "name_en": "Otokoyama Haisuichi Park",
+   "short_ja": "男山",
+   "short_en": "Otokoyama",
+   "kind_label_ja": "城の眺め",
+   "kind_label_en": "Castle viewpoint",
+   "lat": 34.8418,
+   "lon": 134.6855,
+   "min": 25,
+   "what_ja": "城の北西の高台の公園で、大天守と3つの小天守をすべて一度に見られる「姫路城十景」の一つです。198段の階段を上ります。",
+   "what_en": "A hilltop park northwest of the castle — one of the official 'Ten Views of Himeji Castle' and the only one where the main keep and all three smaller keeps line up. Reached by 198 steps.",
+   "do_ja": [
+    "午後〜夕方、西日の当たる天守を見る",
+    "夜はライトアップの天守を見下ろす"
+   ],
+   "do_en": [
+    "The keep in afternoon light",
+    "The illuminated castle after dark"
+   ],
+   "route_ja": "姫路城の北西、好古園の北から徒歩約10分（JR姫路駅からは徒歩約25分）",
+   "route_en": "About 10 min on foot north of Kokoen (about 25 min from JR Himeji)",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "Walkable",
+   "last_ja": "夜は足元が暗いので明かりを用意します",
+   "last_en": "Bring a light for the steps after dark",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "通年・夕方",
+   "season_en": "Year-round, late afternoon",
+   "yen": 0,
+   "src": [
+    "https://tabi-mag.jp/hg0239/",
+    "https://tabi-mag.jp/himejicastle-tenviews/",
+    "https://4travel.jp/dm_shisetsu/11368413"
+   ]
+  },
+  {
+   "id": "rekihaku",
+   "band": "walk",
+   "name_ja": "兵庫県立歴史博物館",
+   "name_en": "Hyogo Prefectural Museum of History",
+   "short_ja": "歴史博物館",
+   "short_en": "History museum",
+   "kind_label_ja": "博物館（雨の日）",
+   "kind_label_en": "Museum (rainy day)",
+   "lat": 34.8435,
+   "lon": 134.6965,
+   "min": 25,
+   "what_ja": "姫路城の北東にある県立の博物館で、城と兵庫の歴史を展示しています。常設展は一般200円、高校生以下は無料です。",
+   "what_en": "The prefectural history museum just northeast of the castle, covering the castle and Hyogo's past. Permanent galleries ¥200, free for high-school age and under.",
+   "do_ja": [
+    "城の見学の前に、城の造りと歴史を見ておく",
+    "雨の日の代わり"
+   ],
+   "do_en": [
+    "Read up on how the castle was built before you go in",
+    "A rainy-day alternative"
+   ],
+   "route_ja": "姫路城の東側の道を北へ、城の入口から徒歩約10分",
+   "route_en": "About 10 min on foot north along the castle's east side",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "Walkable",
+   "last_ja": "月曜休み（祝日なら翌日）、年末年始も休み",
+   "last_en": "Closed Mondays (Tuesday after a holiday) and over New Year",
+   "cost_ja": "常設展 200円（高校生以下無料）。特別展は別料金",
+   "cost_en": "Permanent galleries ¥200 (free under 18); special exhibitions extra",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 200,
+   "src": [
+    "https://www.museum.or.jp/museum/5673",
+    "https://rurubu.jp/andmore/spot/80029873"
+   ]
+  },
+  {
+   "id": "takeda",
+   "band": "day",
+   "name_ja": "竹田城跡（天空の城）",
+   "name_en": "Takeda Castle ruins ('castle in the sky')",
+   "short_ja": "竹田城跡",
+   "short_en": "Takeda",
+   "kind_label_ja": "山城の跡",
+   "kind_label_en": "Mountaintop castle ruins",
+   "lat": 35.3006,
+   "lon": 134.829,
+   "min": 90,
+   "what_ja": "標高約350mの山の上に石垣だけが残る城跡で、秋の明け方に雲海の上に浮かんで見えることから「天空の城」と呼ばれます。",
+   "what_en": "Stone walls on a 350 m summit; on autumn dawns the ruins seem to float above a sea of cloud, hence the 'castle in the sky'.",
+   "do_ja": [
+    "石垣の上から但馬の山並みを見る",
+    "雲海は向かいの立雲峡の展望台から（明け方〜8時ごろ、条件がそろった日だけ）"
+   ],
+   "do_en": [
+    "The view over the Tajima mountains from the walls",
+    "For the sea of cloud, watch from Ritsuunkyo opposite (dawn to about 8:00, only on the right days)"
+   ],
+   "route_ja": "JR姫路駅から播但線で竹田駅（約1時間30分）→ 周遊の「天空バス」かタクシーで中腹へ、舗装道を約15分歩く",
+   "route_en": "JR Bantan Line from Himeji to Takeda (about 1 h 30 min) → 'Tenkū Bus' loop bus or taxi to the mid-slope stop, then 15 min up a paved path",
+   "freq_ja": "播但線は本数が少なく、寺前で乗り換えることがあります",
+   "freq_en": "Bantan Line trains are infrequent and may need a change at Teramae",
+   "last_ja": "中腹の駐車場から先にトイレはありません。早朝の登山道には明かりがありません",
+   "last_en": "No toilets beyond the mid-slope car park, and no lights on the trails at dawn",
+   "cost_ja": "JR往復 約3,000円 ＋ バス ＋ 入城の協力金",
+   "cost_en": "JR return about ¥3,000 + bus + entry fee",
+   "season_ja": "秋（9月下旬〜11月下旬の雲海）",
+   "season_en": "Autumn (cloud seas late Sep–late Nov)",
+   "yen": 4000,
+   "src": [
+    "https://www.nippon.com/ja/guide-to-japan/gu900055/",
+    "https://rurubu.jp/andmore/article/20448",
+    "https://www.gltjp.com/ja/article/item/20448"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "oden",
+   "name_ja": "姫路おでん",
+   "name_en": "Himeji oden",
+   "what_ja": "おでんに、濃口醤油におろし生姜を混ぜた「生姜醤油」をかけたり、つけたりして食べます。昭和の初めからの食べ方で、市内に出す店が約100軒あります。",
+   "what_en": "Oden eaten with ginger soy sauce — dark soy with grated ginger — poured over or used as a dip. A Himeji habit since the early Showa era, served at around 100 places in the city.",
+   "order_ja": "「姫路おでんで」と頼むと生姜醤油が付きます。大根・玉子・牛すじ・練り物が定番",
+   "order_en": "Ask for it 'Himeji-style' to get the ginger soy; daikon, egg, beef tendon and fish cakes are standard",
+   "where_ja": "駅の北の居酒屋・おでん店、駅の中の食堂",
+   "where_en": "Izakaya and oden bars north of the station, and canteens inside it",
+   "season_ja": "通年（冬が本番）",
+   "season_en": "Year-round, best in winter",
+   "src": [
+    "https://news.mynavi.jp/article/20131124-oden/",
+    "https://serai.jp/gourmet/1250495",
+    "https://toretabi.jp/gourmet/local_vol01/02.html"
+   ]
+  },
+  {
+   "id": "ekisoba",
+   "name_ja": "えきそば",
+   "name_en": "Ekisoba",
+   "what_ja": "和風のだしに、そばではなくかん水入りの中華麺を入れた、姫路駅のホームの名物です。1949年に今の形になりました。",
+   "what_en": "Himeji Station's platform noodles: Japanese dashi broth with Chinese-style alkaline noodles instead of soba, in this form since 1949.",
+   "order_ja": "いちばん人気は天ぷらえきそば（客の約7割が頼む）",
+   "order_en": "Tempura ekisoba — ordered by about 70% of customers",
+   "where_ja": "JR姫路駅の在来線のホームと改札の周り（まねき）",
+   "where_en": "On the JR local-line platforms and by the gates (run by Maneki)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://trafficnews.jp/post/86875",
+    "https://www.daily.co.jp/society/life/2018/06/04/0011322940.shtml",
+    "https://gigazine.net/news/20250316-maneki-ekisoba"
+   ]
+  },
+  {
+   "id": "almond",
+   "name_ja": "アーモンドトースト",
+   "name_en": "Almond toast",
+   "what_ja": "バターにアーモンドの粉と砂糖を混ぜた「アーモンドバター」を厚く塗って焼いたトーストで、姫路を中心とする播州の喫茶店の朝の定番です。",
+   "what_en": "Thick toast spread with almond butter (butter, ground almonds and sugar) — the standard breakfast at coffee shops across Harima, centred on Himeji.",
+   "order_ja": "朝は飲み物にトーストが付く「モーニング」で頼むと安く済みます",
+   "order_en": "Order it with a drink as a 'morning set' before about 11:00 for the best value",
+   "where_ja": "駅の北のみゆき通り周辺の喫茶店。アーモンドバターは駅の中の店でも土産に売っています",
+   "where_en": "Coffee shops around the Miyuki-dori arcade; jars of almond butter are sold in the station as souvenirs",
+   "season_ja": "通年（朝）",
+   "season_en": "Year-round, mornings",
+   "src": [
+    "https://tanosu.com/cafe/3578/",
+    "https://www.athome.co.jp/vox/jtown/all/72091/",
+    "https://ichioshi.smt.docomo.ne.jp/articles/limited/38407"
+   ]
+  },
+  {
+   "id": "anago",
+   "name_ja": "穴子（焼き穴子・穴子めし）",
+   "name_en": "Conger eel (anago)",
+   "what_ja": "瀬戸内の穴子は姫路・明石の名物で、焼き穴子、穴子めし、佃煮で食べます。",
+   "what_en": "Inland Sea conger eel is a Himeji and Akashi speciality — grilled, on rice, or simmered as tsukudani.",
+   "order_ja": "焼き穴子をのせた穴子めし、駅弁なら穴子めしの弁当",
+   "order_en": "Anago-meshi (grilled eel on rice), or the anago bento at the station",
+   "where_ja": "駅の周りの和食店・寿司店、飾磨の港の焼き穴子の店。駅弁は「まねき」の穴子めし",
+   "where_en": "Japanese and sushi restaurants near the station, grilled-eel shops by Shikama port, and Maneki's anago bento at the station",
+   "season_ja": "通年（夏が旬）",
+   "season_en": "Year-round, best in summer",
+   "src": [
+    "https://tabelog.com/matome/18865/",
+    "https://tanosu.com/gourmet/2928/",
+    "https://tabiiro.jp/gourmet/s/310506-himeji-maneki/"
+   ]
+  },
+  {
+   "id": "oysters",
+   "name_ja": "西播磨の牡蠣",
+   "name_en": "West Harima oysters",
+   "what_ja": "室津・坂越・相生・網干など西播磨の湾は牡蠣の養殖が盛んで、室津の牡蠣は粒が大きく、焼いても縮みにくいとされます。",
+   "what_en": "The bays of west Harima — Murotsu, Sakoshi, Aioi, Aboshi — farm oysters; Murotsu's are known for being large and shrinking little when grilled.",
+   "order_ja": "焼き牡蠣、カキオコ（牡蠣のお好み焼き）、牡蠣フライ",
+   "order_en": "Grilled oysters, oyster okonomiyaki, fried oysters",
+   "where_ja": "室津・坂越の港の近くの店と、冬だけ開く「かき小屋」",
+   "where_en": "Harbour-side restaurants in Murotsu and Sakoshi, and winter-only oyster shacks",
+   "season_ja": "冬",
+   "season_en": "Winter",
+   "src": [
+    "https://www.gyokou.or.jp/100sen/pdf/100sen_066.pdf",
+    "https://tanosu.com/gourmet/28474/"
+   ]
+  },
+  {
+   "id": "bansyu-ramen",
+   "name_ja": "播州ラーメン",
+   "name_en": "Banshū ramen",
+   "what_ja": "鶏ガラ・豚骨・野菜の甘めの醤油スープに細いちぢれ麺。戦後に播州織の工場で働いた女性たちの好みに合わせて、北の西脇市で生まれました。",
+   "what_en": "A sweetish soy broth of chicken, pork and vegetables with thin wavy noodles, born in post-war Nishiwaki to suit the tastes of the women working in its textile mills.",
+   "order_ja": "基本のラーメン。甘さが特徴なので、まず何も足さずに",
+   "order_en": "The basic bowl — try it before adding anything; the sweetness is the point",
+   "where_ja": "本場は西脇市（姫路から車で約1時間）。姫路の市内にも出す店があります",
+   "where_en": "The home turf is Nishiwaki, about an hour north; some Himeji shops serve it too",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.mapple.net/article/284217/",
+    "https://retty.me/theme/101969500/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "gozasoro",
+   "type": "shop",
+   "name_ja": "御座候",
+   "name_en": "Gozasōrō",
+   "why_ja": "姫路で1950年ごろに創業した回転焼き（今川焼き）の店で、店名がそのまま商品の名前になっています。十勝産の小豆の赤あんが定番です。",
+   "why_en": "The Himeji-born maker of kaitenyaki (filled griddle cakes), founded around 1950 — the shop name is also the name of the cake. Red bean from Tokachi azuki is the classic.",
+   "order_ja": "赤あん・白あん",
+   "order_en": "Red bean (aka-an) or white bean (shiro-an)",
+   "hours_ja": "9:00〜20:00（姫路駅店）",
+   "hours_en": "9:00–20:00 (Himeji Station shop)",
+   "station_ja": "JR姫路駅の構内（姫路駅店）。市内に山陽店など9店",
+   "station_en": "Inside JR Himeji Station; nine shops in the city including at Sanyo-Himeji",
+   "lat": 34.827,
+   "lon": 134.6905,
+   "checked": "2026-12-30",
+   "src": [
+    "https://tanosu.com/gourmet/13251/",
+    "https://www.kobe-np.co.jp/news/himeji/202612/0021133796.shtml",
+    "https://www.kobe-np.co.jp/news/sougou/202007/sp/0013544651.shtml?pg=amp"
+   ],
+   "cat": "sweets"
+  },
+  {
+   "id": "maneki-ekisoba",
+   "type": "shop",
+   "name_ja": "まねきのえきそば",
+   "name_en": "Maneki Ekisoba",
+   "why_ja": "姫路の駅弁の老舗「まねき食品」が、1949年からJR姫路駅のホームで出している立ち食いの店です。",
+   "why_en": "The stand-up noodle counters run on JR Himeji Station's platforms since 1949 by Maneki, Himeji's long-established station-bento maker.",
+   "order_ja": "天ぷらえきそば",
+   "order_en": "Tempura ekisoba",
+   "station_ja": "JR姫路駅の在来線の上り・下りのホーム",
+   "station_en": "JR Himeji Station, on both local-line platforms",
+   "lat": 34.8268,
+   "lon": 134.6905,
+   "checked": "2026-12-30",
+   "src": [
+    "https://trafficnews.jp/post/86875",
+    "https://www.daily.co.jp/society/life/2018/06/04/0011322940.shtml"
+   ],
+   "cat": "food"
+  },
+  {
+   "id": "teishu",
+   "type": "shop",
+   "name_ja": "おでん 停主",
+   "name_en": "Oden Teishu",
+   "why_ja": "60年以上続く姫路おでんの老舗で、今は3代目。2026年8月1日に改装して営業を再開しました。",
+   "why_en": "A Himeji oden institution for more than 60 years, now run by the third generation; reopened after renovation on 1 August 2026.",
+   "order_ja": "生姜醤油で食べるおでんの盛り合わせ",
+   "order_en": "An oden assortment with ginger soy",
+   "station_ja": "山陽姫路駅の近く",
+   "station_en": "Near Sanyo-Himeji Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://tanosu.com/gourmet/223527/",
+    "https://serai.jp/gourmet/1250495"
+   ],
+   "cat": "izakaya"
+  },
+  {
+   "id": "hamamoto",
+   "type": "shop",
+   "name_ja": "はまもとコーヒー",
+   "name_en": "Hamamoto Coffee",
+   "why_ja": "姫路駅から歩いて約5分の喫茶店で、食べログの喫茶店百名店に選ばれ、モーニングのアーモンドトーストで知られます。",
+   "why_en": "A coffee shop about 5 min from Himeji Station, listed among Tabelog's top 100 kissaten and known for its almond-toast breakfast.",
+   "order_ja": "モーニングのアーモンドトースト",
+   "order_en": "Almond toast with the morning set",
+   "station_ja": "JR姫路駅から徒歩約5分",
+   "station_en": "About 5 min on foot from JR Himeji",
+   "checked": "2026-12-30",
+   "src": [
+    "https://tabelog.com/matome/21710/",
+    "https://ichioshi.smt.docomo.ne.jp/articles/limited/38407"
+   ],
+   "cat": "cafe"
+  },
+  {
+   "id": "yokoi",
+   "type": "shop",
+   "name_ja": "よこ井（明石）",
+   "name_en": "Yokoi (Akashi)",
+   "why_ja": "1952年創業の明石焼の老舗で、元祖とされる向井流の味を守る店として紹介されています。明石の魚の棚にあります。",
+   "why_en": "An Akashi-yaki shop founded in 1952, described as keeping the original Mukai-style recipe; in Akashi's Uonotana market.",
+   "order_ja": "明石焼（玉子焼）をだしで",
+   "order_en": "Akashi-yaki in dashi",
+   "hours_ja": "10:00〜17:00",
+   "hours_en": "10:00–17:00",
+   "closed_ja": "木曜（祝日は営業）",
+   "closed_en": "Thursdays (open on holidays)",
+   "station_ja": "JR明石駅から徒歩約5分",
+   "station_en": "About 5 min on foot from JR Akashi",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.navitime.co.jp/category/0205/28203/",
+    "https://aumo.jp/articles/67161"
+   ],
+   "cat": "food"
+  },
+  {
+   "id": "iseya",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "伊勢屋本店（玉椿）",
+   "name_en": "Iseya Honten (Tamatsubaki)",
+   "why_ja": "1702年創業の和菓子店で、姫路藩の御用菓子から始まりました。黄身餡を求肥で包んだ銘菓「玉椿」は、藩主と将軍家の娘の婚礼を祝って作られたと伝わります。",
+   "why_en": "A confectioner founded in 1702 as purveyor to the Himeji domain. Its 'Tamatsubaki' — yolk bean paste in soft gyūhi — is said to have been created for a lord's marriage to a shogun's daughter.",
+   "order_ja": "玉椿（1個から買えます）",
+   "order_en": "Tamatsubaki (sold singly)",
+   "station_ja": "西二階町の本店（JR姫路駅から徒歩約10分）",
+   "station_en": "Main shop on Nishi-Nikaimachi, about 10 min walk from JR Himeji",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.kobe-np.co.jp/news/himeji/202205/0015295766.shtml",
+    "https://tabiiro.jp/shopping/s/600061-himeji-iseyahonten/",
+    "https://www.kobe-np.co.jp/news/himeji/202401/0017236159.shtml"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "sakura",
+   "months": [
+    3,
+    4
+   ],
+   "name_ja": "姫路城の桜",
+   "name_en": "Cherry blossoms at Himeji Castle",
+   "when_ja": "3月下旬〜4月上旬",
+   "when_en": "Late March to early April",
+   "what_ja": "城の周りで約1,000本の桜が咲き、入城と天守に列ができます。年により1週間以上ずれます。",
+   "what_en": "Around a thousand trees bloom around the castle, with queues at the gate and keep; dates shift by a week or more year to year.",
+   "src": [
+    "https://www.japan-guide.com/e/e3501.html",
+    "https://japan-guide.com/blog/sakura15/150410_himeji.html"
+   ]
+  },
+  {
+   "id": "yukata",
+   "months": [
+    6
+   ],
+   "name_ja": "姫路ゆかたまつり",
+   "name_en": "Himeji Yukata Festival",
+   "when_ja": "6月下旬（2026年は6月20・21日、16:30〜21:30）",
+   "when_en": "Late June (20–21 June in 2026, 16:30–21:30)",
+   "what_ja": "長壁神社の祭りで、ゆかたを着て行くと城の周りの施設が無料になる年があります。夜店が並び、交通規制があります。",
+   "what_en": "The Osakabe Shrine festival; visitors in yukata have had free entry to castle-area sites, with night stalls and road closures.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar0728e600829/",
+    "https://rurubu.jp/andmore/spot/20002284"
+   ]
+  },
+  {
+   "id": "sakoshi-fune",
+   "months": [
+    10
+   ],
+   "name_ja": "坂越の船祭り（赤穂市）",
+   "name_en": "Sakoshi Boat Festival (Akō)",
+   "when_ja": "10月第2日曜",
+   "when_en": "Second Sunday of October",
+   "what_ja": "瀬戸内三大船祭りの一つで、国の重要無形民俗文化財。和船が神輿を乗せて坂越湾を渡ります。",
+   "what_en": "One of the Inland Sea's three great boat festivals and an Important Intangible Folk Cultural Property: decorated boats carry the shrine's palanquin across Sakoshi Bay.",
+   "src": [
+    "https://tabi-mag.jp/sakoshi-tunamatsuri/",
+    "https://www.kobe-np.co.jp/news/sougou/202210/0015710015.shtml"
+   ]
+  },
+  {
+   "id": "nada",
+   "months": [
+    10
+   ],
+   "name_ja": "灘のけんか祭り（松原八幡神社）",
+   "name_en": "Nada Fighting Festival (Matsubara Hachiman Shrine)",
+   "when_ja": "毎年10月14日（宵宮）・15日（本宮）",
+   "when_en": "Every 14 (eve) and 15 October",
+   "what_ja": "3基の神輿をぶつけ合う「神輿合わせ」で知られる、兵庫県の重要無形民俗文化財の祭りです。2日間で十数万人が集まります。山陽電車の白浜の宮駅から徒歩約5分。",
+   "what_en": "Famous for three portable shrines smashed together; a Hyogo Important Intangible Folk Cultural Property drawing over 100,000 people in two days. 5 min walk from Sanyo Railway's Shirahamanomiya Station.",
+   "src": [
+    "https://canon.jp/biz/solution/contentspromotion/matsurito/matsuri/nadanokenka",
+    "https://www.kobe-np.co.jp/news/himeji/202610/0020929968.shtml",
+    "https://tanosu.com/trip/2861/"
+   ]
+  },
+  {
+   "id": "koyo",
+   "months": [
+    11
+   ],
+   "name_ja": "好古園と書写山の紅葉",
+   "name_en": "Autumn colour at Kokoen and Mt Shosha",
+   "when_ja": "11月中旬〜下旬",
+   "when_en": "Mid to late November",
+   "what_ja": "好古園は夜間の公開がある年があり、書写山は摩尼殿の周りが色づきます。",
+   "what_en": "Kokoen opens in the evening in some years; the maples around Shosha's Maniden turn red.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80029877/koyo",
+    "https://rurubu.jp/andmore/spot/80029910/koyo"
+   ]
+  },
+  {
+   "id": "kaki",
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "name_ja": "西播磨の牡蠣",
+   "name_en": "West Harima oyster season",
+   "when_ja": "冬",
+   "when_en": "Winter",
+   "what_ja": "室津・坂越の港の近くで焼き牡蠣・かき小屋。",
+   "what_en": "Grilled oysters and oyster shacks around Murotsu and Sakoshi harbours.",
+   "src": [
+    "https://www.gyokou.or.jp/100sen/pdf/100sen_066.pdf",
+    "https://tanosu.com/gourmet/28474/"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "entry16",
+   "text_ja": "姫路城の入城は16:00まで。12月29・30日は城も好古園も休みです。",
+   "text_en": "Last entry to the castle is 16:00, and both the castle and Kokoen close on 29–30 December.",
+   "src": [
+    "https://watabi.org/articles/himeji-castle-guide",
+    "https://www.himeji-machishin.jp/ryokka/kokoen/download/images/pamph/japanese.pdf"
+   ]
+  },
+  {
+   "id": "price",
+   "text_ja": "2026年3月から、市外の18歳以上の入城料は2,500円です（市民は1,000円）。好古園に行くなら共通券の2,600円が得です。",
+   "text_en": "Since March 2026 the castle costs ¥2,500 for non-residents aged 18+ (¥1,000 for residents); the ¥2,600 castle + Kokoen ticket is the better buy.",
+   "src": [
+    "https://www.kobe-np.co.jp/news/society/202603/0020075418.shtml",
+    "https://www.pricey.jp/web/articles/4624"
+   ]
+  },
+  {
+   "id": "sanyo",
+   "text_ja": "JR姫路駅と山陽電車の山陽姫路駅は別の駅です。室津・灘（けんか祭り）は山陽電車、龍野は姫新線、坂越は赤穂線と、行き先ごとに乗る会社が違います。",
+   "text_en": "JR Himeji and Sanyo Railway's Sanyo-Himeji are different stations. Murotsu and Nada use Sanyo Railway, Tatsuno the JR Kishin Line, Sakoshi the JR Akō Line.",
+   "src": [
+    "https://mb.jorudan.co.jp/os/eki/sanyo-aboshi/",
+    "https://canon.jp/biz/solution/contentspromotion/matsurito/matsuri/nadanokenka"
+   ]
+  },
+  {
+   "id": "bus",
+   "text_ja": "室津・塩田温泉へのバスは本数が少なく、帰りの便を先に確かめないと1時間以上待つことがあります。",
+   "text_en": "Buses to Murotsu and Shiota Onsen are sparse — check the return times first or you may wait over an hour.",
+   "src": [
+    "https://aumo.jp/areas/1271?page=4",
+    "https://rurubu.jp/andmore/spot/70001958"
+   ]
+  },
+  {
+   "id": "monday",
+   "text_ja": "龍野の醤油・そうめんの資料館、室津海駅館は月曜休みです。周辺へは月曜を避けます。",
+   "text_en": "Tatsuno's soy-sauce and somen museums and the Murotsu Kaieki-kan close on Mondays — avoid Mondays for these trips.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80031094",
+    "https://rurubu.jp/andmore/spot/80031066",
+    "https://aumo.jp/areas/1271?page=4"
+   ]
+  },
+  {
+   "id": "thursday",
+   "text_ja": "明石の魚の棚は木曜休みの店が多くあります。",
+   "text_en": "Many shops in Akashi's Uonotana close on Thursdays.",
+   "src": [
+    "https://www.navitime.co.jp/category/0205/28203/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "城と庭園の半日",
+   "title_en": "Castle and garden half day",
+   "steps": [
+    {
+     "t": "8:30",
+     "x_ja": "駅の北の喫茶店でアーモンドトーストのモーニング",
+     "x_en": "Almond-toast breakfast at a coffee shop north of the station"
+    },
+    {
+     "t": "9:00",
+     "x_ja": "姫路城の開城と同時に入り、天守へ",
+     "x_en": "Enter Himeji Castle at opening and climb the keep"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "西の丸の百間廊下と化粧櫓",
+     "x_en": "West Bailey corridor and Keshō Yagura"
+    },
+    {
+     "t": "11:15",
+     "x_ja": "好古園（共通券）を一周",
+     "x_en": "Loop Kokoen on the combined ticket"
+    },
+    {
+     "t": "12:15",
+     "x_ja": "駅へ戻り、えきそばか姫路おでんで昼食",
+     "x_en": "Back to the station for ekisoba or Himeji oden"
+    }
+   ],
+   "note_ja": "桜の時季と週末は、城だけで30分以上長くかかることがあります。",
+   "note_en": "In cherry-blossom season and at weekends the castle alone can take 30+ minutes longer.",
+   "src": [
+    "https://www.japan-guide.com/e/e3501.html"
+   ]
+  },
+  {
+   "id": "shosha-day",
+   "kind": "full",
+   "title_ja": "姫路城と書写山の1日",
+   "title_en": "Himeji Castle and Mt Shosha in a day",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "姫路城（天守と西の丸）",
+     "x_en": "Himeji Castle (keep and West Bailey)"
+    },
+    {
+     "t": "11:15",
+     "x_ja": "好古園",
+     "x_en": "Kokoen"
+    },
+    {
+     "t": "12:15",
+     "x_ja": "城の近くで昼食",
+     "x_en": "Lunch near the castle"
+    },
+    {
+     "t": "13:15",
+     "x_ja": "「姫路城大手門前」から神姫バス8系統で書写山ロープウェイへ",
+     "x_en": "Shinki Bus 8 from 'Himeji-jō Ōtemon-mae' to the Shosha Ropeway"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "ロープウェイで上り、摩尼殿と三之堂",
+     "x_en": "Ropeway up; Maniden and the Mitsunodō halls"
+    },
+    {
+     "t": "16:15",
+     "x_ja": "ロープウェイで下りる（最終の時刻を確かめる）",
+     "x_en": "Ropeway down (check the last car)"
+    },
+    {
+     "t": "17:30",
+     "x_ja": "姫路駅の北で姫路おでんの夕食",
+     "x_en": "Himeji oden dinner north of the station"
+    }
+   ],
+   "src": [
+    "https://mt-shosha.info/en.html",
+    "https://www.japan-guide.com/e/e3503.html"
+   ]
+  },
+  {
+   "id": "tatsuno-day",
+   "kind": "full",
+   "title_ja": "姫路城と龍野の城下町（火〜日曜）",
+   "title_en": "Himeji Castle and Tatsuno (Tuesday to Sunday)",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "姫路城",
+     "x_en": "Himeji Castle"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "駅でえきそば、姫新線で本竜野へ",
+     "x_en": "Ekisoba at the station, then the Kishin Line to Hon-Tatsuno"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "城下町を歩き、うすくち龍野醤油資料館",
+     "x_en": "Walk the old town; Usukuchi Tatsuno Soy Sauce Museum"
+    },
+    {
+     "t": "14:30",
+     "x_ja": "龍野城と白壁の町並み",
+     "x_en": "Tatsuno Castle and the white-walled streets"
+    },
+    {
+     "t": "16:00",
+     "x_ja": "姫新線で姫路へ戻る",
+     "x_en": "Kishin Line back to Himeji"
+    }
+   ],
+   "note_ja": "月曜は資料館が休みです。",
+   "note_en": "The museums are closed on Mondays.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80031094",
+    "https://www.mapple.net/article/107654/"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日の姫路",
+   "title_en": "Himeji on a rainy day",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "姫路城の天守（中は屋根の下。傘は袋に入れて持つ）",
+     "x_en": "Himeji Castle keep (indoors; carry your umbrella in a bag)"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "兵庫県立歴史博物館（月曜休み）",
+     "x_en": "Hyogo Prefectural Museum of History (closed Mondays)"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "アーケードのみゆき通りを歩いて駅へ。伊勢屋本店で玉椿",
+     "x_en": "Walk the covered Miyuki-dori back; Tamatsubaki at Iseya Honten"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "新快速で明石へ（約25分）、魚の棚と明石焼（木曜は休みの店が多い）",
+     "x_en": "Special rapid to Akashi (about 25 min) for Uonotana and Akashi-yaki (many shops shut on Thursdays)"
+    }
+   ],
+   "src": [
+    "https://www.museum.or.jp/museum/5673",
+    "https://www.navitime.co.jp/category/0205/28203/"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "夕方から夜",
+   "title_en": "Late afternoon into the evening",
+   "steps": [
+    {
+     "t": "16:00",
+     "x_ja": "男山配水池公園で西日の天守",
+     "x_en": "Otokoyama Park for the keep in evening light"
+    },
+    {
+     "t": "17:30",
+     "x_ja": "日が暮れたら駅の展望デッキからライトアップの天守",
+     "x_en": "After dark, the lit-up keep from the station deck"
+    },
+    {
+     "t": "18:30",
+     "x_ja": "駅の北で姫路おでん（停主など）と地酒",
+     "x_en": "Himeji oden (Teishu and others) with local sake north of the station"
+    }
+   ],
+   "src": [
+    "https://tabi-mag.jp/hg0239/",
+    "https://tanosu.com/gourmet/223527/"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "castleview",
+   "name_ja": "JR姫路駅北口の展望デッキ「キャッスルビュー」",
+   "name_en": "Castle View deck, JR Himeji north exit",
+   "text_ja": "駅の2階にある展望デッキで、並木にさえぎられずに天守を正面から見られます。城までは直線で約1.4kmです。",
+   "text_en": "A first-floor deck at the station with a clear, tree-free view straight up the avenue to the keep, about 1.4 km away.",
+   "best_ja": "着いてすぐ。夜はライトアップ",
+   "best_en": "Right on arrival; illuminated at night",
+   "src": [
+    "https://www.nippon.com/articles/-/29818",
+    "https://tabi-mag.jp/himejicastle-tenviews/"
+   ]
+  },
+  {
+   "id": "otokoyama-v",
+   "name_ja": "男山配水池公園",
+   "name_en": "Otokoyama Haisuichi Park",
+   "text_ja": "大天守と3つの小天守がすべて見える唯一の「姫路城十景」。198段の階段の上です。",
+   "text_en": "The only one of the 'Ten Views' that shows the main keep and all three small keeps; 198 steps up.",
+   "best_ja": "午後〜夕方（西日）・夜",
+   "best_en": "Afternoon to dusk, or after dark",
+   "src": [
+    "https://tabi-mag.jp/hg0239/",
+    "https://tabi-mag.jp/himejicastle-tenviews/"
+   ]
+  },
+  {
+   "id": "maniden-v",
+   "name_ja": "書写山 摩尼殿の舞台",
+   "name_en": "Maniden hall, Mt Shosha",
+   "text_ja": "木組みの舞台造りの堂を下から見上げる構図が定番です。",
+   "text_en": "The classic shot looks up at the hall's timber stilts from the path below.",
+   "best_ja": "11月の紅葉",
+   "best_en": "November colours",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80029910/koyo"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "miyuki",
+   "name_ja": "みゆき通り・西二階町",
+   "name_en": "Miyuki-dori and Nishi-Nikaimachi arcades",
+   "text_ja": "駅から城へ大手前通りと並んで延びるアーケードで、伊勢屋本店などの老舗の和菓子店や喫茶店があります。雨の日も濡れずに城の近くまで歩けます。",
+   "text_en": "Covered arcades running parallel to Otemae-dori from the station toward the castle, with old confectioners like Iseya and kissaten; you can walk most of the way to the castle dry.",
+   "src": [
+    "https://tabiiro.jp/shopping/s/600061-himeji-iseyahonten/",
+    "https://tanosu.com/cafe/3578/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-castleview",
+   "text_ja": "新幹線を待つ間に、北口の展望デッキから天守を見る（駅の中、無料）。",
+   "text_en": "Waiting for a shinkansen? Step out to the north-exit deck for a free view of the keep.",
+   "src": [
+    "https://www.nippon.com/articles/-/29818"
+   ]
+  },
+  {
+   "id": "mh-ekisoba",
+   "text_ja": "在来線のホームでえきそばを1杯。発車の合間に食べられます。",
+   "text_en": "A bowl of ekisoba on the local-line platform between trains.",
+   "src": [
+    "https://trafficnews.jp/post/86875"
+   ]
+  },
+  {
+   "id": "mh-iseya",
+   "text_ja": "西二階町の伊勢屋本店で、1702年創業の店の玉椿を買う（駅から徒歩約10分）。",
+   "text_en": "Walk 10 min to Iseya Honten (est. 1702) for Tamatsubaki to take home.",
+   "src": [
+    "https://tabiiro.jp/shopping/s/600061-himeji-iseyahonten/"
+   ]
+  },
+  {
+   "id": "mh-rekihaku",
+   "text_ja": "城を見たあとに時間があれば、兵庫県立歴史博物館（200円、月曜休み）。",
+   "text_en": "Time after the castle? The prefectural history museum (¥200, closed Mondays).",
+   "src": [
+    "https://www.museum.or.jp/museum/5673"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-keep",
+   "text_ja": "姫路城の天守は靴を脱いで急な木の階段を上ります。ベビーカーは入口で預け、車いすでは天守に入れません。城の敷地の坂も急です。",
+   "text_en": "At Himeji Castle the keep means shoes off and steep wooden stairs; strollers are left at the entrance and wheelchairs cannot go up. The castle grounds are also steeply sloped.",
+   "src": [
+    "https://www.japan-guide.com/e/e3501.html"
+   ]
+  },
+  {
+   "id": "acc-otokoyama",
+   "text_ja": "男山配水池公園は198段の階段だけです。",
+   "text_en": "Otokoyama Park is reached only by 198 steps.",
+   "src": [
+    "https://tabi-mag.jp/hg0239/"
+   ]
+  },
+  {
+   "id": "acc-shosha",
+   "text_ja": "書写山はロープウェイの山上駅から摩尼殿まで山道を約20分歩きます。",
+   "text_en": "On Mt Shosha it is a 20-minute walk on a mountain path from the upper ropeway station to Maniden.",
+   "src": [
+    "https://mt-shosha.info/en.html"
+   ]
+  }
+ ]
+}

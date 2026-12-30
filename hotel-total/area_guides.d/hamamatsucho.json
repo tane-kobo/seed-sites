@@ -3,7 +3,13 @@
  "tagline_en": "Zojo-ji, Tokyo Tower and Hama-rikyu — and the monorail to Haneda",
  "intro_ja": "浜松町・大門は、徳川家の菩提寺の増上寺と、その背後にそびえる東京タワーへ歩いて行ける地区です。海側には大名庭園の浜離宮があり、羽田空港へのモノレールが浜松町駅から出ています。大きな繁華街はありませんが、移動と観光のバランスのよい場所です。",
  "intro_en": "Hamamatsucho and Daimon sit within walking distance of Zojo-ji, the Tokugawa shoguns' family temple, with Tokyo Tower rising behind it. Hama-rikyu, a feudal lord's garden, lies towards the bay, and the monorail to Haneda starts at Hamamatsucho Station. There's no big nightlife district, but it balances sightseeing with easy transport.",
- "known_for": ["temples-shrines", "views", "history", "nature", "business"],
+ "known_for": [
+  "temples-shrines",
+  "views",
+  "history",
+  "nature",
+  "business"
+ ],
  "feel": {
   "price": 2,
   "pace": "calm",
@@ -48,7 +54,10 @@
     "The Treasure Gallery is closed on Tuesdays",
     "The main Sangedatsumon gate is under restoration until around 2032"
    ],
-   "tags": ["kids_ok", "stroller_ok"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
    "access_ja": "御成門駅（都営三田線）から徒歩約3分、大門駅から約5分、浜松町駅から約10分",
    "access_en": "About 3 min on foot from Onarimon (Toei Mita Line), 5 min from Daimon, 10 min from Hamamatsucho",
    "commons_query": "Zojoji temple Tokyo Tower",
@@ -74,7 +83,10 @@
    "pitfalls_en": [
     "The Top Deck Tour is by timed reservation"
    ],
-   "tags": ["kids_ok", "rainy_day"],
+   "tags": [
+    "kids_ok",
+    "rainy_day"
+   ],
    "access_ja": "増上寺の境内を抜けて徒歩約5分",
    "access_en": "About 5 min on foot through the Zojo-ji grounds",
    "commons_query": "Tokyo Tower Shiba Park",
@@ -97,7 +109,10 @@
    "book": "no",
    "tip_ja": "園内の乗り場から、隅田川の水上バスで浅草へ行けます。",
    "tip_en": "A water-bus pier inside the garden connects to Asakusa up the Sumida River.",
-   "tags": ["kids_ok", "stroller_ok"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
    "commons_query": "Hama-rikyu Gardens Nakajima teahouse",
    "wikipedia_en": "Hama-rikyu Gardens",
    "lat": 35.66,
@@ -116,7 +131,10 @@
    "cost_en": "Free",
    "fee": 0,
    "book": "no",
-   "tags": ["kids_ok", "stroller_ok"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
    "commons_query": "Shiba Park Tokyo Tower",
    "wikipedia_en": "Shiba Park",
    "lat": 35.6555,
@@ -124,7 +142,11 @@
    "walk_min_from_base": null
   }
  ],
- "half_day": [0, 3, 1],
+ "half_day": [
+  0,
+  3,
+  1
+ ],
  "eat_buy": [
   {
    "id": "e1",
@@ -146,10 +168,22 @@
   }
  ],
  "budget": {
-  "lunch": [900, 2000],
-  "dinner": [3000, 6000],
-  "drink": [500, 1000],
-  "cafe": [500, 1100]
+  "lunch": [
+   900,
+   2000
+  ],
+  "dinner": [
+   3000,
+   6000
+  ],
+  "drink": [
+   500,
+   1000
+  ],
+  "cafe": [
+   500,
+   1100
+  ]
  },
  "access": {
   "airports": [
@@ -206,8 +240,8 @@
    "area": "roppongi"
   }
  ],
- "local_take_ja": "地元の人は、増上寺の境内を抜けて東京タワーへ歩きます。タワーを上るより、芝公園から見上げるタワーのほうが好きという人も多いです。",
- "local_take_en": "Locals walk to Tokyo Tower through the Zojo-ji grounds — and many prefer looking up at it from Shiba Park to going up it.",
+ "local_take_ja": "増上寺の境内を抜けて東京タワーへ歩くのが定番の順路です。芝公園からは、タワーを真下から見上げる構図になります。",
+ "local_take_en": "The classic route walks through Zojoji's grounds to Tokyo Tower; Shiba Park gives the view straight up at the tower.",
  "good_to_know_ja": [
   "JRの浜松町駅と、地下鉄の大門駅は同じ場所にあり、地下でつながっています",
   "竹芝の桟橋から伊豆諸島への船が出ています"

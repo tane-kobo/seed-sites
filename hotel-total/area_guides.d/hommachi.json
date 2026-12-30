@@ -1,0 +1,225 @@
+{
+ "tagline_ja": "御堂筋の名の由来の南北の御堂、薬の町・道修町、問屋の船場センタービル。大阪の商人の町の真ん中",
+ "tagline_en": "The merchant heart of Osaka: the two temples that named Midosuji, the medicine street of Doshomachi and the 1 km wholesale arcade",
+ "intro_ja": "本町は、豊臣秀吉が城下町に堺の商人を集めた「船場」の中心です。御堂筋の名の由来になった北御堂と南御堂、薬の神さまの少彦名神社と製薬会社の並ぶ道修町、1931年の綿業会館などの近代建築、高速道路の下に約1km続く船場センタービルがあります。平日はビジネス街で、週末は静かです。",
+ "intro_en": "Hommachi is the centre of Senba, the merchant town Toyotomi Hideyoshi built by bringing traders from Sakai. Here are the two temples that gave Midosuji its name, the medicine-trade street of Doshomachi with its shrine to the god of medicine, 1930s landmarks like the Mengyo Kaikan, and the kilometre-long Senba Center Building under an expressway. Busy with offices on weekdays, quiet at weekends.",
+ "known_for": [
+  "business",
+  "history",
+  "temples-shrines",
+  "shopping",
+  "local-life"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "lively",
+  "night": "quiet",
+  "best_time_ja": "平日の昼（店が開いていて、近代建築の公開日もある）。イチョウは11月下旬",
+  "best_time_en": "Weekday daytime, when shops and buildings are open; ginkgoes in late November"
+ },
+ "stay_if_ja": [
+  "御堂筋線・中央線・四つ橋線の3線で、梅田・なんば・大阪港へ乗り換えなしで出たい",
+  "夜は静かな場所に泊まりたい"
+ ],
+ "stay_if_en": [
+  "Three subway lines with no-change rides to Umeda, Namba and Osaka Bay",
+  "A quiet base at night"
+ ],
+ "skip_if_ja": [
+  "夜に飲み歩きたい：店の多くは平日の夜と昼だけで、週末は閉まります"
+ ],
+ "skip_if_en": [
+  "You want nightlife on the doorstep — many places close at weekends"
+ ],
+ "highlights": [
+  {
+   "id": "midou",
+   "name_ja": "南御堂・北御堂と芭蕉終焉の地",
+   "name_en": "Minami-Mido, Kita-Mido and Basho's last days",
+   "type": "culture",
+   "desc_ja": "御堂筋の名の由来の2つの寺。南御堂（難波別院）の庭には芭蕉の最期の句「旅に病んで夢は枯野をかけ廻る」の碑があり、近くの御堂筋の中央分離帯に「芭蕉翁終焉ノ地」の碑があります。北御堂（本願寺津村別院）は1597年に今の地に坊舎が建ったのが始まりです。",
+   "desc_en": "The two temples that named Midosuji. Minami-Mido's garden holds a stone with Basho's last haiku ('Ill on a journey, my dreams wander withered fields'), and a marker on Midosuji's median notes that he died nearby; Kita-Mido has stood on its site since 1597.",
+   "mins": 30,
+   "cost_ja": "参拝無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [
+    "stroller_ok"
+   ],
+   "commons_query": "Namba Betsuin Minami Mido",
+   "wikipedia_en": "Nanba Betsuin",
+   "lat": 34.6812,
+   "lon": 135.5013
+  },
+  {
+   "id": "ikasuri",
+   "name_ja": "坐摩神社（いかすりじんじゃ）",
+   "name_en": "Ikasuri Shrine",
+   "type": "culture",
+   "desc_ja": "摂津国一宮とされる神社で、秀吉の大坂城築城まで大川の河口の渡辺津にありました。境内の西に陶器問屋の守り神の陶器神社があり、7月の「大阪せともの祭」では器の供養と特売市が開かれます。",
+   "desc_en": "Counted as the first shrine of old Settsu province; it stood at the Watanabe river port until Hideyoshi built Osaka Castle. On its west side is the Toki (ceramics) shrine of the old pottery wholesalers, whose July festival blesses chipped dishes and holds a crockery sale.",
+   "mins": 20,
+   "cost_ja": "参拝無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [
+    "stroller_ok"
+   ],
+   "commons_query": "Ikasuri Shrine Osaka",
+   "wikipedia_en": "Ikasuri Shrine",
+   "lat": 34.6809,
+   "lon": 135.4985
+  },
+  {
+   "id": "sukunahiko",
+   "name_ja": "少彦名神社と道修町",
+   "name_en": "Sukunahikona Shrine & Doshomachi",
+   "type": "culture",
+   "desc_ja": "江戸時代から薬の問屋が集まり、今も製薬会社の並ぶ道修町の「神農さん」。1780年の創建とされ、社務所の3階に「くすりの道修町資料館」があります。11月22・23日の神農祭で病除けの張子の虎を授けます。",
+   "desc_en": "'Shinno-san', the shrine of Doshomachi, where medicine wholesalers have gathered since the Edo period and drug companies still have offices. Founded in about 1780; the Doshomachi medicine museum is on the third floor of its office, and the 22–23 November Shinno festival hands out papier-mâché tigers against illness.",
+   "mins": 30,
+   "cost_ja": "参拝・資料館とも無料",
+   "cost_en": "Shrine and museum free",
+   "fee": 0,
+   "when_ja": "資料館 10:00〜16:00、日曜・祝日休み（土曜は事前申し込み）",
+   "when_en": "Museum 10:00–16:00; closed Sun and holidays (Saturdays by appointment)",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Sukunahikona Shrine Doshomachi",
+   "wikipedia_en": "Dōshōmachi",
+   "lat": 34.6894,
+   "lon": 135.5052
+  },
+  {
+   "id": "mengyo",
+   "name_ja": "綿業会館",
+   "name_en": "Mengyo Kaikan (Cotton Industry Hall)",
+   "type": "sight",
+   "desc_ja": "綿業で栄えた大阪の会員制クラブとして1931年に完成した建物で、2003年に国の重要文化財。原則第4土曜の一般見学会で、吹き抜けの談話室（ジャコビアン様式）や設計者の渡辺節のタイルの壁を見られます。",
+   "desc_en": "A members' club completed in 1931 when cotton made Osaka rich, an Important Cultural Property since 2003. Public tours, usually on the fourth Saturday, show the double-height Jacobean lounge and its tile tapestry by architect Watanabe Setsu.",
+   "mins": 60,
+   "cost_ja": "見学のみ500円（食事付きの回もあり。公式で確認）",
+   "cost_en": "Tour only ¥500 (sessions with lunch also run; check official)",
+   "fee": 500,
+   "when_ja": "原則第4土曜、要予約",
+   "when_en": "Usually the fourth Saturday, booking required",
+   "book": "required",
+   "tags": [],
+   "commons_query": "Mengyo Kaikan Osaka",
+   "wikipedia_en": "Mengyo Kaikan",
+   "lat": 34.6862,
+   "lon": 135.5038
+  },
+  {
+   "id": "senbacenter",
+   "name_ja": "船場センタービル",
+   "name_en": "Senba Center Building",
+   "type": "shopping",
+   "desc_ja": "1970年に開業した、上を阪神高速と一般道が走る約930m（10棟）のビル。服の卸を中心に約800店があり、小売りもします。地下2階に飲食街「ジョイ船場50」。",
+   "desc_en": "Opened in 1970, ten linked buildings stretching about 930 m with an expressway and city road on the roof. Some 800 mainly clothing wholesalers, most of whom also sell retail; the 'Joy Senba 50' restaurant row is on B2.",
+   "mins": 60,
+   "cost_ja": "無料（買い物は別）",
+   "cost_en": "Free (shopping extra)",
+   "fee": 0,
+   "when_ja": "店は9:00〜18:00ごろ、飲食店は22:00ごろまで。日曜・祝日は休む店が多い",
+   "when_en": "Shops about 9:00–18:00, restaurants to about 22:00; many close Sun and holidays",
+   "book": "no",
+   "tags": [
+    "rainy_day"
+   ],
+   "commons_query": "Semba Center Building",
+   "wikipedia_en": "Semba Center Building",
+   "lat": 34.6822,
+   "lon": 135.5045
+  },
+  {
+   "id": "utsubo",
+   "name_ja": "靱公園",
+   "name_en": "Utsubo Park",
+   "type": "nature",
+   "desc_ja": "本町の西の、東西に細長い公園。東園のバラ園に約160〜170品種・3,400株。春は5月上旬〜6月上旬、秋は10月に咲きます。",
+   "desc_en": "A long, narrow park west of Hommachi; the rose garden in its east section has about 3,400 bushes of 160–170 varieties, blooming early May–early June and again in October.",
+   "mins": 45,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
+   "commons_query": "Utsubo Park rose garden",
+   "wikipedia_en": "Utsubo Park",
+   "lat": 34.6858,
+   "lon": 135.4935
+  },
+  {
+   "id": "nanbajinja",
+   "name_ja": "難波神社",
+   "name_en": "Nanba Shrine",
+   "type": "culture",
+   "desc_ja": "1811年に植村文楽軒が境内で人形浄瑠璃の小屋を開き、「文楽」の名がここから生まれました。鳥居の右に「稲荷社文楽座跡」の碑。7月20・21日の氷室祭では砕いた氷が配られます。",
+   "desc_en": "In 1811 Uemura Bunrakuken opened a puppet theatre in the grounds, and 'bunraku' takes its name from him; a stone right of the torii marks the site. At the 20–21 July Himuro festival crushed ice is handed out.",
+   "mins": 20,
+   "cost_ja": "参拝無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [],
+   "commons_query": "Nanba Shrine Osaka",
+   "wikipedia_en": "Nanba Shrine",
+   "lat": 34.6792,
+   "lon": 135.4998
+  }
+ ],
+ "half_day": [
+  5,
+  0,
+  1,
+  2,
+  3
+ ],
+ "budget": {
+  "lunch": [
+   900,
+   2000
+  ],
+  "dinner": [
+   2500,
+   6000
+  ],
+  "drink": [
+   500,
+   900
+  ],
+  "cafe": [
+   500,
+   1000
+  ]
+ },
+ "local_take_ja": "船場の人は、昼は大阪寿司の吉野寿司やうどんすきの美々卯、11月22日は道修町の神農さんへ張子の虎を受けに行きます。御堂筋のイチョウの黄葉は本町から心斎橋の間が一番歩きやすい区間です。",
+ "local_take_en": "Senba locals lunch on Osaka-style pressed sushi at Yoshino Sushi or udon-suki at Mimiu, and on 22 November queue at Doshomachi's Shinno shrine for a paper tiger. The best stretch to walk Midosuji's ginkgoes is Hommachi to Shinsaibashi.",
+ "good_to_know_ja": [
+  "本町駅は御堂筋線・中央線・四つ橋線の3線。四つ橋線のホームは西に離れていて、乗り換えに数分歩きます",
+  "船場センタービルは本町駅・堺筋本町駅と地下でつながっています"
+ ],
+ "good_to_know_en": [
+  "Hommachi Station serves the Midosuji, Chuo and Yotsubashi lines; the Yotsubashi platforms are a few minutes' walk west",
+  "Senba Center Building connects underground with Hommachi and Sakaisuji-Hommachi stations"
+ ],
+ "sources": [
+  "https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000116/116189/013_midousujitte.pdf",
+  "https://www.mlit.go.jp/tagengo-db/en/R3-00491.html",
+  "https://tabi-mag.jp/os0193/",
+  "https://osaka-info.jp/experience/ja/osaka/spot/555",
+  "https://osaka-info.jp/spot/mengyo-kaikan/",
+  "https://www.gltjp.com/ja/directory/item/16992/",
+  "https://www.city.osaka.lg.jp/toshiseibi/cmsfiles/contents/0000266/266754/SEMBA_CENTER_BUILDING.pdf",
+  "https://report.iko-yo.net/articles/18551",
+  "https://osaka-info.jp/spot/nanbajinja/"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

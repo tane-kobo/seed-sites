@@ -1,0 +1,361 @@
+{
+ "checked": "2026-12-30",
+ "short_ja": "初詣・雪と氷の祭り・カニと寒ブリ",
+ "short_en": "Shrine visits, snow and ice festivals, crab season",
+ "lead_ja": "1月は三が日の初詣で始まり、4日を過ぎると旅行者の少ない時期に入ります。太平洋側の東京・大阪・京都は晴れて乾いた日が多く、富士山がもっとも見えやすい季節。日本海側と北海道・東北は雪が深く、雪見の温泉、樹氷、流氷、雪の合掌造りの季節です。北陸・山陰のカニと氷見の寒ブリが旬を迎えます。",
+ "lead_en": "January opens with hatsumode crowds on 1–3 January, then quietens into one of the least-visited months. The Pacific side — Tokyo, Osaka, Kyoto — is mostly dry and clear, the best season for Mt Fuji views. The Sea of Japan side, Hokkaido and Tohoku are deep in snow: snow-view onsen, frost-covered 'snow monsters', drift ice and snow-covered gassho farmhouses. Snow crab in Hokuriku and San'in and Himi's winter yellowtail are at their best.",
+ "wear_ja": "東京・大阪・京都は晴れて乾いた日が多い一方、朝晩は冷え込み風も冷たいため、厚手のコートと手袋。北海道・東北・北陸の雪の町は、底に溝のある防水の靴が必要です（札幌では凍った歩道での転倒による救急搬送が12月と1月に集中します）。",
+ "wear_en": "Tokyo, Osaka and Kyoto are mostly dry and clear but cold mornings and evenings and a chilly wind call for a heavy coat and gloves. In the snow towns of Hokkaido, Tohoku and Hokuriku you need waterproof shoes with deep-tread soles (in Sapporo, ambulance calls for falls on icy pavements peak in December and January).",
+ "book_ja": "1月4日以降は宿の値段が下がりやすい時期。ただし成人の日の3連休（2027年は1月9〜11日）と、雪まつりの週・スキー場の宿は早く埋まります。",
+ "book_en": "From 4 January hotel prices tend to drop. Exceptions: the Coming of Age Day weekend (9–11 Jan 2027), snow-festival weeks and ski-resort lodging, which fill early.",
+ "items": [
+  {
+   "id": "newyear-feature",
+   "cat": "caution",
+   "region": "all",
+   "pick": true,
+   "feature": "new-year",
+   "name_ja": "1月1〜3日は多くの施設が休み",
+   "name_en": "1–3 January: many places are closed",
+   "when_ja": "毎年1月1〜3日（施設により12月29日から）",
+   "when_en": "1–3 January every year (from 29 Dec at some venues)",
+   "kind": "rule",
+   "what_ja": "銀行の窓口・博物館・城・庭園・個人経営の店の多くが休みます。休みの日付と開いている所は年末年始の特集にまとめています。",
+   "what_en": "Bank counters, museums, castles, gardens and many family-run shops close. Dates and what stays open are in the New Year feature.",
+   "src": [
+    "https://limo.media/articles/-/154171?page=4",
+    "https://kyodonewsprwire.jp/corp/shioj/13474/"
+   ]
+  },
+  {
+   "id": "yamayaki-2027",
+   "cat": "festival",
+   "region": "kansai",
+   "area": "nara",
+   "depth": [
+    "nara/yamayaki"
+   ],
+   "pick": true,
+   "name_ja": "若草山焼き（奈良）",
+   "name_en": "Wakakusa Yamayaki — burning the hillside (Nara)",
+   "when_ja": "2027年1月23日（土）。17:40 野上神社の祭典、18:15 花火、18:30 一斉点火。荒天中止・順延なし",
+   "when_en": "Sat 23 Jan 2027: 17:40 ceremony at Noborikami Shrine, 18:15 fireworks, 18:30 the hillside is lit. Cancelled in bad weather, no postponement",
+   "kind": "announced",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "what_ja": "毎年1月の第4土曜。若草山の斜面の枯れ草に火を入れ、山全体が燃える様子を奈良公園から見ます。山麓の有料観覧エリアは早割2,000円（1月15日まで）・予約2,500円・当日3,000円で、2026年11月20日から販売しています。",
+   "what_en": "Held on the fourth Saturday of January: the dead grass on Mt Wakakusa is set alight and the whole hillside burns, watched from Nara Park. Paid viewing at the foot of the hill costs ¥2,000 early-bird (to 15 Jan), ¥2,500 booked later or ¥3,000 on the day; sales opened on 20 Nov 2026.",
+   "src": [
+    "https://www.pref.nara.lg.jp/documents/26127/20260909084235.pdf",
+    "https://www.haveagood-holiday.com/zh-TW/articles/wakakusa-yamayaki-2027-paid-viewing-tickets"
+   ]
+  },
+  {
+   "id": "sumo-hatsu",
+   "cat": "event",
+   "region": "kanto",
+   "area": "ryogoku",
+   "ref": "ryogoku/calendar/basho",
+   "name_ja": "大相撲一月場所（初場所・両国国技館）",
+   "name_en": "January Grand Sumo Tournament (Ryogoku Kokugikan)",
+   "when_ja": "2027年1月10日（日）〜24日（日）の15日間",
+   "when_en": "Sun 10 – Sun 24 January 2027 (15 days)",
+   "kind": "announced",
+   "start": "2027-01-10",
+   "end": "2027-01-24",
+   "pick": true
+  },
+  {
+   "id": "toka-ebisu",
+   "cat": "festival",
+   "region": "kansai",
+   "ref": "namba/calendar/ebisu",
+   "kind": "rule"
+  },
+  {
+   "id": "shirakawago-light",
+   "cat": "event",
+   "region": "chubu",
+   "ref": "shirakawago/calendar/lightup",
+   "kind": "announced",
+   "start": "2027-01-11",
+   "end": "2027-01-31",
+   "pick": true
+  },
+  {
+   "id": "seijin",
+   "cat": "caution",
+   "region": "all",
+   "name_ja": "成人の日の3連休（1月9〜11日）",
+   "name_en": "Coming of Age Day weekend (9–11 January)",
+   "when_ja": "1月の第2月曜（2027年は1月11日）",
+   "when_en": "Second Monday of January (11 Jan 2027)",
+   "kind": "rule",
+   "what_ja": "スキー場・温泉地の宿が混み、東海道・山陽新幹線の「のぞみ」は9〜11日も全席指定になります。",
+   "what_en": "Ski resorts and onsen inns fill up, and Tokaido/Sanyo Shinkansen Nozomi trains are all-reserved again on 9–11 January.",
+   "src": [
+    "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+    "https://railway.jr-central.co.jp/nozomi/index.html"
+   ]
+  },
+  {
+   "id": "zao-juhyo",
+   "cat": "nature",
+   "region": "tohoku",
+   "pick": true,
+   "name_ja": "蔵王の樹氷とライトアップ（山形）",
+   "name_en": "Zao's 'snow monsters' and night illumination (Yamagata)",
+   "when_ja": "樹氷は12月下旬〜3月上旬（例年の目安）。ライトアップは2026年12月26日〜2027年2月23日の金土日・祝日など、17:00〜21:00",
+   "when_en": "Rime-ice trees late Dec – early Mar (typical). Night illumination 26 Dec 2026 – 23 Feb 2027 on Fri–Sun, holidays and selected days, 17:00–21:00",
+   "kind": "typical",
+   "what_ja": "強い季節風で木に氷と雪が張りつき、怪物のような形になります。蔵王温泉から蔵王ロープウェイのゴンドラを乗り継いで地蔵山頂駅へ。駅舎のレストランからも眺められます。夜は1月8日・15日など開催のない日があり、悪天候の日は中止。前シーズンの夜の運行は最終の上り受付が19:50でした。",
+   "what_en": "Strong winter monsoon winds plaster the firs with ice and snow until they look like monsters. Ride the Zao Ropeway gondolas from Zao Onsen up to Jizo Sancho station; the station restaurant also has a view. There is no night illumination on some dates (e.g. 8 and 15 Jan), and it is cancelled in bad weather. Last season the last ascent at night was 19:50.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/20003870",
+    "https://www.nta.co.jp/kokunai/special/eventinfo/10649059.htm",
+    "https://tabi-mag.jp/zao-lightup/"
+   ]
+  },
+  {
+   "id": "drift-ice",
+   "cat": "nature",
+   "region": "hokkaido",
+   "months": [
+    2
+   ],
+   "pick": true,
+   "name_ja": "流氷と砕氷船（網走・紋別）",
+   "name_en": "Drift ice and icebreaker cruises (Abashiri, Monbetsu)",
+   "when_ja": "流氷初日は例年1月下旬〜2月上旬、見頃は2月中旬〜3月上旬（例年の目安）。網走の砕氷船「おーろら」は2027年1月20日〜3月14日",
+   "when_en": "Ice usually first sighted late Jan – early Feb; best mid-Feb to early Mar (typical). Abashiri's Aurora icebreaker runs 20 Jan – 14 Mar 2027",
+   "kind": "typical",
+   "what_ja": "オホーツク海の沖から流れてくる海氷を、網走の観光砕氷船「おーろら」（約1時間）や紋別の「ガリンコ号」から見ます。流氷が岸に来ない日は見られないことがあり、到来の時期も年によって大きくずれます。船上ではオジロワシが見られることもあります。",
+   "what_en": "Sea ice drifting down the Sea of Okhotsk is seen from Abashiri's Aurora icebreaker (about 1 hour) or Monbetsu's Garinko. On days when the ice stays offshore it may not be seen at all, and arrival varies widely from year to year. White-tailed eagles are sometimes seen from the deck.",
+   "src": [
+    "https://www.hankyu-travel.com/kokunai/ryuhyo/?id=tyo",
+    "https://www.veltra.com/jp/a/163100",
+    "https://www.hokkaido-np.co.jp/article/973605/"
+   ]
+  },
+  {
+   "id": "shikotsu-ice",
+   "cat": "event",
+   "region": "hokkaido",
+   "area": "sapporo",
+   "months": [
+    2
+   ],
+   "name_ja": "千歳・支笏湖氷濤まつり",
+   "name_en": "Lake Shikotsu Ice Festival (Chitose)",
+   "when_ja": "2027年1月30日（土）〜2月23日（火・祝）、10:00〜20:00（ライトアップ16:30から）",
+   "when_en": "Sat 30 Jan – Tue 23 Feb 2027, 10:00–20:00 (lit from 16:30)",
+   "kind": "announced",
+   "start": "2027-01-30",
+   "end": "2027-02-23",
+   "what_ja": "支笏湖の湖水をかけて凍らせた氷の像と洞窟が並び、夕方からは色のついた光で照らされます。期間中は無休で、天候により時間の変更・中止があります。",
+   "what_en": "Sculptures and caves made by spraying lake water until it freezes, lit in colour from late afternoon. Open daily during the festival; hours may change or the event may close in bad weather.",
+   "src": [
+    "https://www.visit-hokkaido.jp/event/detail_11029.html",
+    "https://www.nta.co.jp/kokunai/special/eventinfo/10651071.htm"
+   ]
+  },
+  {
+   "id": "okinawa-sakura",
+   "cat": "nature",
+   "region": "okinawa",
+   "area": "naha",
+   "pick": true,
+   "name_ja": "日本一早い桜（沖縄・本部町八重岳）",
+   "name_en": "Japan's first cherry blossoms (Mt Yae, Motobu, Okinawa)",
+   "when_ja": "例年1月中旬に開花（例年の目安）。もとぶ八重岳桜まつりは2026年が1月17日〜2月1日",
+   "when_en": "Usually blooms mid-January (typical). The Motobu Yaedake festival ran 17 Jan – 1 Feb in 2026",
+   "kind": "typical",
+   "what_ja": "沖縄の桜は濃い桃色のカンヒザクラで、北の山から南へ咲き下ります（本州とは逆の順）。標高453mの八重岳の一帯に約7,000本。主会場の八重岳桜の森公園は無料で、那覇空港から車で約2時間（沖縄自動車道の許田ICから約40分）です。",
+   "what_en": "Okinawa's cherry is the deep-pink Kanhizakura, which blooms from the northern hills southwards — the opposite order to mainland Japan. About 7,000 trees cover Mt Yae (453 m). The main venue, Yaedake Sakura-no-Mori Park, is free and about two hours by car from Naha Airport (about 40 min from the Kyoda IC on the Okinawa Expressway).",
+   "src": [
+    "https://rurubu.jp/andmore/spot/20004069",
+    "https://ryukyushimpo.jp/living/entry-2695804.html",
+    "https://rurubu.jp/andmore/spot/80093594/sakura"
+   ]
+  },
+  {
+   "id": "crab",
+   "cat": "food",
+   "region": "chubu",
+   "areas": [
+    "kanazawa"
+   ],
+   "months": [
+    2,
+    3,
+    11,
+    12
+   ],
+   "pick": true,
+   "name_ja": "越前がに・松葉がに（ズワイガニ）",
+   "name_en": "Snow crab — Echizen and Matsuba crab",
+   "when_ja": "雄は毎年11月6日〜3月20日。雌（せいこがに・香箱がに）は福井では12月31日まで",
+   "when_en": "Males 6 Nov – 20 Mar every year; females (seikogani/kobakogani) only until 31 Dec in Fukui",
+   "kind": "rule",
+   "what_ja": "同じズワイガニを福井では「越前がに」、石川では「加能ガニ」、京都・兵庫・鳥取・島根では「松葉がに」と呼びます。越前がには脚の黄色いタグが目印（越前町漁協が1997年に始め、今は雌のせいこがににも付きます）。2月中旬からは脱皮して間もない甲羅の柔らかい雄「水がに」が出回り、遠くへ送りにくいため、地元では茹でた脚を束ねて売られます。",
+   "what_en": "The same snow crab is called Echizen crab in Fukui, Kano crab in Ishikawa and Matsuba crab in Kyoto, Hyogo, Tottori and Shimane. Echizen crab carries a yellow leg tag (started by the Echizen town fishing co-op in 1997, now also on female seikogani). From mid-February soft-shelled, recently moulted males called 'mizugani' appear; they travel badly, so locally they are sold as bundles of boiled legs.",
+   "src": [
+    "https://www.pref.fukui.lg.jp/doc/nourinbu/majoritem/majoritem_d/fil/kani.pdf",
+    "https://tabi-mag.jp/echizenngani/",
+    "https://www.nta.co.jp/media/tripa/articles/MqE40",
+    "https://www.pref.fukui.lg.jp/doc/suisan/ryutsu/jizakana_d/fil/hyoushi-4p.pdf"
+   ]
+  },
+  {
+   "id": "himi-buri",
+   "cat": "food",
+   "region": "chubu",
+   "area": "toyama",
+   "months": [
+    12,
+    2
+   ],
+   "name_ja": "氷見の寒ブリ（富山）",
+   "name_en": "Himi winter yellowtail (Toyama)",
+   "when_ja": "例年12月〜2月ごろ。開始は「ひみ寒ぶり宣言」で決まる",
+   "when_en": "Usually December to February; the season opens with the 'Himi Kanburi Declaration'",
+   "kind": "typical",
+   "what_ja": "富山湾の定置網で獲れた大型のブリを、生産者・仲買人・漁協の判定委員会が型・大きさ・量を見て「ひみ寒ぶり」と宣言します（2023年は12月23日、2016年は11月25日）。宣言が出ない年もあり、その冬は「ひみ寒ぶり」の名前では売られません。氷見漁港の周辺の食堂で刺身・ぶりしゃぶに。",
+   "what_en": "When the set nets of Toyama Bay land large yellowtail of the right size and number, a panel of fishers, brokers and the co-op declares the 'Himi kanburi' season (23 Dec in 2023, 25 Nov in 2016). In some winters no declaration is made and nothing is sold under the name. Eaten as sashimi or buri-shabu around Himi fishing port.",
+   "src": [
+    "https://kyodonewsprwire.jp/release/202312234739",
+    "https://kyodonewsprwire.jp/release/201611296684",
+    "https://www.furusato-tax.jp/feature/detail/16205/14169"
+   ]
+  },
+  {
+   "id": "oyster-crisis",
+   "cat": "caution",
+   "region": "chugoku",
+   "area": "hiroshima",
+   "areas": [
+    "himeji"
+   ],
+   "months": [
+    2,
+    12
+   ],
+   "name_ja": "瀬戸内の牡蠣は今季、大きく不足",
+   "name_en": "Seto Inland Sea oysters are scarce this season",
+   "when_ja": "2026〜27年の冬（12月11日時点の広島県の調査）",
+   "when_en": "Winter 2026–27 (Hiroshima Prefecture survey, 11 Dec)",
+   "kind": "announced",
+   "what_ja": "高水温などで瀬戸内海の各県で養殖牡蠣が大量に死に、広島県中部の出荷は平年の1〜2割、西部（宮島の対岸）は4〜9割にとどまっています。牡蠣の催しの中止が相次ぎ、たつの市（室津）も2026年2月の「たつのかきフェア」を中止しました。牡蠣小屋・牡蠣料理の店は、出かける前に営業と提供を確かめます。",
+   "what_en": "High sea temperatures and other factors killed large numbers of farmed oysters across the Seto Inland Sea. Shipments from central Hiroshima are at 10–20% of a normal year and the western area (opposite Miyajima) at 40–90%. Oyster events have been cancelled — Tatsuno (Murotsu) called off its February 2026 oyster fair. Check that oyster huts and restaurants are open and serving before you go.",
+   "src": [
+    "https://www.pref.hiroshima.lg.jp/uploaded/attachment/692728.pdf",
+    "https://news.web.nhk/newsweb/na/nd-20261215de91775",
+    "https://www.kobe-np.co.jp/news/society/202601/0019895270.shtml"
+   ]
+  },
+  {
+   "id": "itoshima-oyster",
+   "cat": "food",
+   "region": "kyushu",
+   "ref": "hakata/calendar/oysters",
+   "name_ja": "糸島の牡蠣小屋（福岡）",
+   "name_en": "Itoshima oyster huts (Fukuoka)"
+  },
+  {
+   "id": "snow-disruption",
+   "cat": "caution",
+   "region": "all",
+   "months": [
+    2,
+    12
+   ],
+   "name_ja": "大雪の日は鉄道・空港が長く止まる",
+   "name_en": "Heavy snow can stop trains and airports for hours",
+   "kind": "rule",
+   "what_ja": "強い寒波の日は、新幹線・特急の運休や遅れ、北海道では空港と札幌圏の鉄道が止まることがあります（新千歳空港では2026年1月に約9千人が空港で夜を明かしました）。雪の地方へ移動する日は前日にJR各社の運行情報を確かめ、乗り継ぎに余裕を取ります。新幹線・特急が運休、または2時間以上遅れた場合は特急券の払いもどしがあります。",
+   "what_en": "Strong cold waves can cancel or delay shinkansen and limited expresses, and in Hokkaido can halt the airport and Sapporo-area trains (about 9,000 people were stranded overnight at New Chitose Airport in January 2026). Check JR service updates the day before travelling into snow country and leave slack in connections. Limited-express charges are refunded if a train is cancelled or arrives 2+ hours late.",
+   "src": [
+    "https://www.hokkaido-np.co.jp/article/1434425/",
+    "https://www.jreast.co.jp/aas/shin20261224-01-dia053.pdf"
+   ]
+  },
+  {
+   "id": "icy-sapporo",
+   "cat": "tip",
+   "region": "hokkaido",
+   "area": "sapporo",
+   "areas": [
+    "odori",
+    "susukino",
+    "otaru"
+   ],
+   "months": [
+    2,
+    12
+   ],
+   "name_ja": "札幌の凍った歩道",
+   "name_en": "Icy pavements in Sapporo",
+   "when_ja": "12月〜2月（転倒は12月と1月に集中）",
+   "when_en": "December–February (falls peak in December and January)",
+   "kind": "typical",
+   "what_ja": "札幌市消防局の集計では、雪道の転倒で救急搬送される人は年に約2,000人で、12月と1月に集中します。2026年の冬は11月からの搬送が前年の約2倍で、過去10年で最多でした。市は地下鉄駅の周辺など人通りの多い歩道に砂を撒いています。",
+   "what_en": "Sapporo Fire Bureau records around 2,000 ambulance calls a year for falls on snowy roads, concentrated in December and January; in winter 2026 the count from November was about double the previous year, the highest in ten years. The city spreads sand on busy pavements such as those around subway stations.",
+   "src": [
+    "https://www.city.sapporo.jp/shobo/kyukyu/yukimiti/documents/r8yukimitijikotenntou.pdf",
+    "https://www.hokkaido-np.co.jp/article/1195419/"
+   ]
+  },
+  {
+   "id": "fuji-winter",
+   "cat": "nature",
+   "region": "kanto",
+   "ref": "kawaguchiko/calendar/winter-fuji"
+  },
+  {
+   "id": "snowmonkey",
+   "cat": "nature",
+   "region": "chubu",
+   "ref": "yudanaka/calendar/snowmonkey",
+   "pick": true
+  },
+  {
+   "id": "ginzan-ban",
+   "cat": "caution",
+   "region": "tohoku",
+   "ref": "ginzan/calendar/winter"
+  },
+  {
+   "id": "luminarie",
+   "cat": "event",
+   "region": "kansai",
+   "ref": "kobe/calendar/luminarie",
+   "start": "2027-01-29",
+   "end": "2027-02-07",
+   "kind": "announced",
+   "months": [
+    2
+   ]
+  },
+  {
+   "id": "shimonoseki-fuku",
+   "cat": "food",
+   "region": "chugoku",
+   "months": [
+    2,
+    12
+   ],
+   "name_ja": "下関のふく（ふぐ）と唐戸市場",
+   "name_en": "Shimonoseki fugu ('fuku') and Karato Market",
+   "when_ja": "唐戸市場は月〜土曜 5:00〜15:00、日曜・祝日 8:00〜15:00。「活きいき馬関街」は毎週末と祝日",
+   "when_en": "Karato Market: Mon–Sat 5:00–15:00, Sun & holidays 8:00–15:00; the 'Ikiiki Bakangai' food stalls run at weekends and on holidays",
+   "kind": "rule",
+   "what_ja": "下関ではふぐを「ふく」と呼びます。南風泊（はえどまり）市場は全国から集まる天然ふくの大部分を扱う専門の市場で、セリで落札されたふくは水槽で生かして出荷されます。旅行者が食べに寄るのは関門海峡に面した唐戸市場で、週末と祝日の「活きいき馬関街」では寿司やふくの料理の屋台が並びます。",
+   "what_en": "In Shimonoseki fugu is called 'fuku'. Haedomari Market, a specialist auction handling most of Japan's wild fugu, keeps the fish alive in tanks after sale. Visitors eat at Karato Market on the Kanmon Strait, where the 'Ikiiki Bakangai' stalls sell sushi and fugu dishes at weekends and on holidays.",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/en/R5-00679.html",
+    "https://yamaguchi-tourism.jp/blog/detail_176.html",
+    "https://yamaguchi-tourism.jp/blog/detail_387.html"
+   ]
+  }
+ ]
+}

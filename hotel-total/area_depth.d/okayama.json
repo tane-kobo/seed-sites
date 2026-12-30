@@ -1,0 +1,622 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "池田家の城下町。旭川をはさんで黒い岡山城と大名庭園の後楽園が向き合い、岡山駅から路面電車で約5分の「城下」で降ります。",
+  "山陽新幹線と、四国へ渡る瀬戸大橋線、直島への宇野みなと線の乗換駅。倉敷へは在来線で乗り換えなしです。",
+  "食べ物は1931年創業の野村が始めたデミカツ丼、1856年に始まった廣榮堂のきびだんご、ばら寿司、7〜8月の白桃。"
+ ],
+ "town_en": [
+  "The Ikeda castle town: the black castle and the Korakuen garden face each other across the Asahi River, a 5-minute tram ride to 'Shiroshita'.",
+  "It's where the Sanyo Shinkansen meets the Seto-Ohashi Line to Shikoku and the Uno-Minato Line toward Naoshima; Kurashiki is a direct local train away.",
+  "Eat demi-katsu-don (pioneered by Nomura, founded 1931), Koeido's kibi dango (since 1856), bara-zushi, and white peaches in July–August."
+ ],
+ "sight_notes": {
+  "korakuen": {
+   "tip_ja": "路面電車（東山行き）約5分の「城下」から徒歩約10分。岡山駅1番のりばの藤原団地行きバスなら約15分「後楽園前」下車すぐ。",
+   "tip_en": "Tram (bound for Higashiyama) about 5 min to Shiroshita, then 10 min on foot; or bus from stop 1 at Okayama Station (for Fujiwara Danchi) about 15 min to 'Korakuen-mae'.",
+   "combo_ja": "岡山城との共通券（2026年は720円）。元日は入園無料の「初春祭」。",
+   "combo_en": "Joint ticket with the castle (¥720 in 2026); free entry on New Year's Day for the Hatsuharu festival.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0833s45021/price.html",
+    "https://www.okayama-kanko.jp/business/spot/10001",
+    "https://okayama-korakuen.jp/material/files/group/2/reiwahatunenhatuharusaitirasi.pdf"
+   ]
+  },
+  "castle": {
+   "tip_ja": "天守の入場料は2026年4月1日から大人500円に改定。12月29〜31日は休館、元日は無料開放と「烏城初夢まつり」。",
+   "tip_en": "Keep entry rose to ¥500 from 1 April 2026. Closed 29–31 December; free on New Year's Day with the 'Ujo Hatsuyume' festival.",
+   "src": [
+    "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000078/78385/05_tenshukaku.pdf",
+    "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000087/87492/20261214_7_hatsuyume.pdf"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "kibitsu",
+   "band": "30",
+   "name_ja": "吉備津神社",
+   "name_en": "Kibitsu Shrine",
+   "short_ja": "吉備津神社",
+   "short_en": "Kibitsu Shrine",
+   "kind_label_ja": "桃太郎ゆかりの神社",
+   "kind_label_en": "Momotaro-linked shrine",
+   "lat": 34.6703,
+   "lon": 133.8505,
+   "min": 30,
+   "what_ja": "桃太郎伝説ゆかりの神社。1573年から約20年かけて造られた約360〜400mの回廊がまっすぐ延びます。",
+   "what_en": "A shrine tied to the Momotaro legend, with a 360–400 m covered corridor built over about 20 years from 1573.",
+   "do_ja": [
+    "回廊を歩く",
+    "6月のアジサイ"
+   ],
+   "do_en": [
+    "Walk the corridor",
+    "Hydrangeas in June"
+   ],
+   "route_ja": "JR吉備線（桃太郎線）で吉備津駅 → 徒歩10分",
+   "route_en": "JR Kibi (Momotaro) Line to Kibitsu → 10 min walk",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "御竈殿は金曜休み",
+   "last_en": "The Okamaden hall is closed Fridays",
+   "cost_ja": "JR運賃、参拝無料",
+   "cost_en": "JR fare; shrine free",
+   "season_ja": "4月ボタン、5月サツキ、6月アジサイ",
+   "season_en": "Peonies Apr, azaleas May, hydrangeas Jun",
+   "yen": 500,
+   "src": [
+    "https://www.okayama-kanko.jp/spot/10047",
+    "https://rurubu.jp/andmore/spot/80033669",
+    "https://www.travel.co.jp/guide/article/27034/"
+   ]
+  },
+  {
+   "id": "kurashiki",
+   "band": "30",
+   "area": "kurashiki",
+   "name_ja": "倉敷美観地区",
+   "name_en": "Kurashiki Bikan district",
+   "short_ja": "倉敷",
+   "short_en": "Kurashiki",
+   "kind_label_ja": "白壁の蔵の町",
+   "kind_label_en": "White-storehouse town",
+   "lat": 34.5955,
+   "lon": 133.7717,
+   "min": 18,
+   "what_ja": "倉敷川沿いの白壁の蔵と大原美術館。",
+   "what_en": "White storehouses on the Kurashiki River and the Ohara Museum.",
+   "do_ja": [
+    "大原美術館",
+    "川舟流し"
+   ],
+   "do_en": [
+    "Ohara Museum",
+    "River boats"
+   ],
+   "route_ja": "JR山陽線で倉敷駅（乗り換えなし）→ 徒歩15分",
+   "route_en": "JR Sanyo Line to Kurashiki (no change) → 15 min walk",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "大原美術館は月曜休み",
+   "last_en": "Ohara Museum closed Mondays",
+   "cost_ja": "JR運賃",
+   "cost_en": "JR fare",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 700,
+   "src": [
+    "https://www.museum.or.jp/museum/6129"
+   ]
+  },
+  {
+   "id": "uno",
+   "band": "90",
+   "name_ja": "宇野港",
+   "name_en": "Uno Port",
+   "short_ja": "宇野港",
+   "short_en": "Uno Port",
+   "kind_label_ja": "島への港",
+   "kind_label_en": "Island ferry port",
+   "lat": 34.4904,
+   "lon": 133.9535,
+   "min": 44,
+   "what_ja": "直島・豊島へ船が出る港。瀬戸内国際芸術祭の作品が港に置かれています。",
+   "what_en": "The port for Naoshima and Teshima, with Setouchi Triennale artworks on the quay.",
+   "do_ja": [
+    "港のアート",
+    "直島への船"
+   ],
+   "do_en": [
+    "Quayside art",
+    "Ferries to Naoshima"
+   ],
+   "route_ja": "JR宇野みなと線で宇野駅（約44〜54分）",
+   "route_en": "JR Uno-Minato Line to Uno (about 44–54 min)",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "便によって茶屋町で乗り換え",
+   "last_en": "Some trains need a change at Chayamachi",
+   "cost_ja": "JR運賃",
+   "cost_en": "JR fare",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 1200,
+   "src": [
+    "https://www.okayama-kanko.jp/course/detail_101274.html"
+   ]
+  },
+  {
+   "id": "naoshima",
+   "band": "day",
+   "area": "naoshima",
+   "name_ja": "直島",
+   "name_en": "Naoshima",
+   "short_ja": "直島",
+   "short_en": "Naoshima",
+   "kind_label_ja": "アートの島",
+   "kind_label_en": "Art island",
+   "lat": 34.4586,
+   "lon": 133.9958,
+   "min": 75,
+   "what_ja": "美術館と屋外の作品が点在する瀬戸内の島。",
+   "what_en": "An Inland Sea island scattered with museums and outdoor art.",
+   "do_ja": [
+    "島の美術館",
+    "宮浦港の作品"
+   ],
+   "do_en": [
+    "Island museums",
+    "Art at Miyanoura Port"
+   ],
+   "route_ja": "宇野港から四国汽船のフェリー約20分・旅客船約15分で宮浦港",
+   "route_en": "Shikoku Kisen ferry (about 20 min) or fast boat (about 15 min) from Uno to Miyanoura",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "帰りの最終便を先に確かめます",
+   "last_en": "Check the last boat back first",
+   "cost_ja": "宇野〜宮浦 大人片道370円",
+   "cost_en": "Uno–Miyanoura ¥370 one way",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 2500,
+   "src": [
+    "https://www.okayama-kanko.jp/course/detail_101274.html"
+   ]
+  },
+  {
+   "id": "kojima",
+   "band": "90",
+   "name_ja": "児島・鷲羽山",
+   "name_en": "Kojima and Washuzan",
+   "short_ja": "児島",
+   "short_en": "Kojima",
+   "kind_label_ja": "ジーンズの町と瀬戸大橋",
+   "kind_label_en": "Jeans town and bridge views",
+   "lat": 34.4752,
+   "lon": 133.8086,
+   "min": 30,
+   "what_ja": "国産ジーンズ発祥の児島と、瀬戸大橋を見下ろす鷲羽山。",
+   "what_en": "Kojima, birthplace of Japanese jeans, and Washuzan above the Seto Ohashi.",
+   "do_ja": [
+    "児島ジーンズストリート",
+    "金・土・祝前日の鷲羽山夕景鑑賞バス（540円）"
+   ],
+   "do_en": [
+    "Kojima Jeans Street",
+    "Washuzan sunset bus Fri/Sat/holiday eves (¥540)"
+   ],
+   "route_ja": "JR瀬戸大橋線（快速マリンライナー）で児島駅",
+   "route_en": "JR Seto-Ohashi Line (Marine Liner rapid) to Kojima",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "児島ジーンズバスは金〜日・祝",
+   "last_en": "Jeans Bus Fri–Sun and holidays",
+   "cost_ja": "JR運賃",
+   "cost_en": "JR fare",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 1200,
+   "src": [
+    "https://skyticket.jp/guide/537898/",
+    "https://www.okayama-kanko.jp/spot/10327"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "demikatsu",
+   "name_ja": "デミカツ丼",
+   "name_en": "Demi-katsu-don",
+   "what_ja": "ご飯にとんかつとデミグラスソースをかける岡山のカツ丼。野村の初代が帝国ホテルのデミグラスソースから考えたとされます。",
+   "what_en": "Okayama's katsu-don with demi-glace instead of egg — Nomura's founder is said to have been inspired by the Imperial Hotel's sauce.",
+   "order_ja": "ロースカツ丼",
+   "order_en": "Loin katsu-don",
+   "where_ja": "カツ丼 野村（平和町）",
+   "where_en": "Katsudon Nomura (Heiwa-cho)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80033626",
+    "https://www.okayama-kanko.jp/okatabi/538/page"
+   ]
+  },
+  {
+   "id": "kibidango",
+   "name_ja": "きびだんご",
+   "name_en": "Kibi dango",
+   "what_ja": "求肥でつくる岡山の菓子。廣榮堂は1856年に瀬戸物屋から菓子屋に転じて始めました。",
+   "what_en": "Okayama's soft gyuhi sweet; Koeido switched from selling pottery to sweets to make it in 1856.",
+   "order_ja": "元祖きびだんご",
+   "order_en": "Original kibi dango",
+   "where_ja": "廣榮堂本店（中区中納言町）",
+   "where_en": "Koeido main shop (Chunagon-cho)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tabi-mag.jp/ok0245/",
+    "https://www.okayama-kanko.jp/okatabi/detail_1695.html"
+   ]
+  },
+  {
+   "id": "peach",
+   "name_ja": "岡山の白桃",
+   "name_en": "Okayama white peaches",
+   "what_ja": "岡山の白桃は品種を変えながら6〜9月に出荷されます。7〜8月は白桃とマスカットのパフェ。",
+   "what_en": "Okayama white peaches ship from June to September as varieties change; July–August brings peach-and-muscat parfaits.",
+   "order_ja": "白桃のパフェ",
+   "order_en": "White-peach parfait",
+   "where_ja": "岡山駅のさんすて岡山など",
+   "where_en": "Sun Station Terrace at the station and elsewhere",
+   "season_ja": "7〜8月",
+   "season_en": "July–August",
+   "src": [
+    "https://www.okayama-kanko.jp/okatabi/267/page",
+    "https://tabelog.com/matome/27291/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "nomura",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "カツ丼 野村",
+   "name_en": "Katsudon Nomura",
+   "why_ja": "1931年に野村食堂として創業。デミカツ丼の発祥の店とされます。",
+   "why_en": "Opened as Nomura Shokudo in 1931; regarded as the birthplace of demi-katsu-don.",
+   "order_ja": "ロースカツ丼",
+   "order_en": "Loin katsu-don",
+   "hours_ja": "11:00〜15:00（土日祝は夜17:00〜20:30も）",
+   "hours_en": "11:00–15:00 (also 17:00–20:30 weekends & holidays)",
+   "closed_ja": "月曜（祝日なら翌日）",
+   "closed_en": "Mondays (next day if a holiday)",
+   "station_ja": "岡山駅から徒歩圏（北区平和町1-10）",
+   "station_en": "Walkable from Okayama Station (1-10 Heiwa-cho)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80033626",
+    "https://www.okayama-kanko.jp/spot/detail_14346.html"
+   ]
+  },
+  {
+   "id": "koeido",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "廣榮堂本店",
+   "name_en": "Koeido main shop",
+   "why_ja": "1856年にきびだんごを始めた店。家老の伊木三猿斎の指導で求肥製にしたと伝えます。",
+   "why_en": "Began making kibi dango in 1856, reportedly switching to gyuhi on the advice of senior retainer Iki Sanenzai.",
+   "order_ja": "元祖きびだんご",
+   "order_en": "Original kibi dango",
+   "station_ja": "中区中納言町（路面電車で東山方面）",
+   "station_en": "Chunagon-cho, Naka-ku (tram toward Higashiyama)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://tabi-mag.jp/ok0245/",
+    "https://www.okayama-kanko.jp/okatabi/detail_1695.html"
+   ]
+  },
+  {
+   "id": "asazuki",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "中華そば 浅月 本店",
+   "name_en": "Chuka Soba Asazuki main shop",
+   "why_ja": "岡山駅西口近くの路地の、黄色い看板と白い暖簾の中華そばの店。",
+   "why_en": "A chuka-soba shop in a lane near Okayama Station's west exit, marked by a yellow sign and white noren.",
+   "order_ja": "中華そば",
+   "order_en": "Chuka soba",
+   "station_ja": "岡山駅西口から徒歩圏（電話086-252-1400）",
+   "station_en": "Near Okayama Station west exit (tel 086-252-1400)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://ssl.tabelog.com/en/okayama/A3301/A330101/33000393/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "eyo",
+   "months": [
+    2
+   ],
+   "name_ja": "西大寺会陽（はだか祭り）",
+   "name_en": "Saidaiji Eyo naked festival",
+   "when_ja": "2月第3土曜（2026年は2月21日、宝木投下22:00）",
+   "when_en": "Third Saturday of February (21 Feb 2026; sacred sticks thrown at 22:00)",
+   "what_ja": "まわし姿の男たちが宝木を奪い合います。",
+   "what_en": "Men in loincloths scramble for sacred wooden sticks.",
+   "src": [
+    "https://www.okayama-kanko.jp/event/12845"
+   ]
+  },
+  {
+   "id": "uraja",
+   "months": [
+    8
+   ],
+   "name_ja": "おかやま桃太郎まつり「うらじゃ」",
+   "name_en": "Okayama Momotaro Festival 'Uraja'",
+   "when_ja": "8月下旬の土日（2026年は8月22・23日）",
+   "when_en": "A late-August weekend (22–23 Aug 2026)",
+   "what_ja": "鬼の化粧で踊る祭り。ハレまち通り・市役所筋は交通規制。",
+   "what_en": "Dancers in demon make-up; Hare-machi-dori and Shiyakusho-suji close to traffic.",
+   "src": [
+    "https://www.okayama-kanko.jp/event/12447"
+   ]
+  },
+  {
+   "id": "peach",
+   "months": [
+    7,
+    8
+   ],
+   "name_ja": "白桃の旬",
+   "name_en": "White-peach season",
+   "when_ja": "7〜8月が中心（出荷は6〜9月）",
+   "when_en": "Mainly July–August (shipping June–September)",
+   "what_ja": "白桃とマスカットのパフェが出ます。",
+   "what_en": "Peach-and-muscat parfaits appear.",
+   "src": [
+    "https://tabelog.com/matome/27291/"
+   ]
+  },
+  {
+   "id": "newyear",
+   "months": [
+    1
+   ],
+   "name_ja": "元日の無料開放",
+   "name_en": "Free New Year's Day",
+   "when_ja": "1月1日",
+   "when_en": "1 January",
+   "what_ja": "後楽園は「初春祭」で入園無料、岡山城天守も無料。",
+   "what_en": "Free entry to Korakuen (Hatsuharu festival) and the castle keep.",
+   "src": [
+    "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000087/87492/20261214_7_hatsuyume.pdf",
+    "https://okayama-korakuen.jp/material/files/group/2/reiwahatunenhatuharusaitirasi.pdf"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "castle-yearend",
+   "text_ja": "岡山城天守は12月29〜31日休館。入場料は2026年4月から500円で、古い案内には400円と残っています。",
+   "text_en": "The castle keep is closed 29–31 December; entry has been ¥500 since April 2026, though older listings still say ¥400.",
+   "src": [
+    "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000078/78385/05_tenshukaku.pdf",
+    "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000087/87492/20261214_7_hatsuyume.pdf"
+   ]
+  },
+  {
+   "id": "nomura-monday",
+   "text_ja": "カツ丼 野村は月曜休み、平日は昼だけ（15時まで）。",
+   "text_en": "Katsudon Nomura closes Mondays and opens only for lunch (to 15:00) on weekdays.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80033626"
+   ]
+  },
+  {
+   "id": "uno-change",
+   "text_ja": "宇野みなと線は便によって茶屋町で乗り換えがあり、岡山〜宇野が44分の便も54分の便もあります。",
+   "text_en": "Some Uno-Minato Line trains need a change at Chayamachi; Okayama–Uno takes 44 or 54 minutes depending on the train.",
+   "src": [
+    "https://www.okayama-kanko.jp/course/detail_101274.html"
+   ]
+  },
+  {
+   "id": "korakuen-hours",
+   "text_ja": "後楽園は10月1日〜3月19日は17時閉園（最終入園16:45）。",
+   "text_en": "Korakuen closes at 17:00 from 1 Oct to 19 Mar (last entry 16:45).",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0833s45021/price.html",
+    "https://www.okayama-kanko.jp/business/spot/10001"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "後楽園と岡山城",
+   "title_en": "Korakuen and the castle",
+   "steps": [
+    {
+     "t": "8:00",
+     "x_ja": "路面電車で城下、後楽園",
+     "x_en": "Tram to Shiroshita; Korakuen"
+    },
+    {
+     "t": "9:30",
+     "x_ja": "旭川を渡って岡山城の天守",
+     "x_en": "Across the river to the castle keep"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "廣榮堂本店できびだんご",
+     "x_en": "Kibi dango at Koeido"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "野村でデミカツ丼",
+     "x_en": "Demi-katsu-don at Nomura"
+    }
+   ],
+   "src": [
+    "https://www.walkerplus.com/spot/ar0833s45021/price.html",
+    "https://www.okayama-kanko.jp/business/spot/10001",
+    "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000078/78385/05_tenshukaku.pdf",
+    "https://rurubu.jp/andmore/spot/80033626"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "岡山から直島へ",
+   "title_en": "Okayama to Naoshima",
+   "steps": [
+    {
+     "t": "8:00",
+     "x_ja": "JR宇野みなと線で宇野（約44分）",
+     "x_en": "JR Uno-Minato Line to Uno (about 44 min)"
+    },
+    {
+     "t": "9:00",
+     "x_ja": "フェリーで直島の宮浦港（約20分・370円）",
+     "x_en": "Ferry to Miyanoura, Naoshima (about 20 min, ¥370)"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "島の美術館を回る",
+     "x_en": "The island's museums"
+    },
+    {
+     "t": "16:00",
+     "x_ja": "船とJRで岡山へ",
+     "x_en": "Boat and JR back to Okayama"
+    }
+   ],
+   "src": [
+    "https://www.okayama-kanko.jp/course/detail_101274.html"
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "子ども連れ：桃太郎の岡山",
+   "title_en": "With kids: Momotaro's Okayama",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "後楽園の芝生（高校生以下無料）",
+     "x_en": "Korakuen's lawns (free for under-18s)"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "岡山城（中学生以下無料）",
+     "x_en": "Okayama Castle (free for junior high and under)"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "JR桃太郎線で吉備津神社の回廊",
+     "x_en": "JR Momotaro Line to Kibitsu Shrine's corridor"
+    },
+    {
+     "t": "15:30",
+     "x_ja": "きびだんごを買って帰る",
+     "x_en": "Buy kibi dango on the way back"
+    }
+   ],
+   "src": [
+    "https://www.walkerplus.com/spot/ar0833s45021/price.html",
+    "https://www.okayama-kanko.jp/business/spot/10001",
+    "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000078/78385/05_tenshukaku.pdf",
+    "https://www.okayama-kanko.jp/spot/10047"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-korakuen",
+   "name_ja": "後楽園の唯心山",
+   "name_en": "Yuishinzan mound, Korakuen",
+   "text_ja": "芝生と池の向こうに黒い岡山城。",
+   "text_en": "The black castle beyond lawns and pond.",
+   "best_ja": "朝の開園直後",
+   "best_en": "Right after opening",
+   "src": [
+    "https://www.okayama-kanko.jp/business/spot/10001"
+   ]
+  },
+  {
+   "id": "v-corridor",
+   "name_ja": "吉備津神社の回廊",
+   "name_en": "Kibitsu corridor",
+   "text_ja": "まっすぐ延びる360〜400mの屋根つきの回廊。",
+   "text_en": "A straight 360–400 m covered corridor.",
+   "best_ja": "6月のアジサイ",
+   "best_en": "June hydrangeas",
+   "src": [
+    "https://www.travel.co.jp/guide/article/27034/"
+   ]
+  },
+  {
+   "id": "v-castle",
+   "name_ja": "岡山城と旭川",
+   "name_en": "Castle and Asahi River",
+   "text_ja": "川越しの黒い天守。",
+   "text_en": "The black keep across the river.",
+   "best_ja": "夕方",
+   "best_en": "Late afternoon",
+   "src": [
+    "https://www.city.okayama.jp/shisei/cmsfiles/contents/0000078/78385/05_tenshukaku.pdf"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-nomura",
+   "text_ja": "駅から歩いて野村のデミカツ丼（月曜休み）。",
+   "text_en": "Walk from the station for Nomura's demi-katsu-don (closed Mon).",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80033626"
+   ]
+  },
+  {
+   "id": "mh-asazuki",
+   "text_ja": "西口の浅月で中華そば。",
+   "text_en": "Chuka soba at Asazuki by the west exit.",
+   "src": [
+    "https://ssl.tabelog.com/en/okayama/A3301/A330101/33000393/"
+   ]
+  },
+  {
+   "id": "mh-tram",
+   "text_ja": "路面電車で城下まで5分、後楽園を一回り。",
+   "text_en": "Five minutes by tram to Shiroshita and a loop of Korakuen.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0833s45021/price.html"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-korakuen",
+   "text_ja": "後楽園は芝生と平らな園路が中心で、ベビーカーでも回れます。バス停「後楽園前」からすぐです。",
+   "text_en": "Korakuen is mostly lawns and flat paths, fine with a stroller; the Korakuen-mae bus stop is right outside.",
+   "src": [
+    "https://www.okayama-kanko.jp/business/spot/10001"
+   ]
+  },
+  {
+   "id": "acc-bus",
+   "text_ja": "歩くと岡山駅から後楽園まで約25分。岡山駅1番のりばのバスなら「後楽園前」で降りてすぐ。",
+   "text_en": "It's a 25-minute walk from the station to Korakuen; the bus from stop 1 drops you at 'Korakuen-mae'.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0833s45021/price.html"
+   ]
+  }
+ ]
+}

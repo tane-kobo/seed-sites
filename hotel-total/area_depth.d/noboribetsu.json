@@ -1,0 +1,759 @@
+{
+ "town_ja": [
+  "登別温泉は支笏洞爺国立公園の中、地獄谷の火口から硫黄泉・食塩泉・鉄泉など9種類ともいわれる湯が湧く温泉地で、1日約1万トンの湯量で知られます。",
+  "温泉街は極楽通りの1本道で、奥に地獄谷と大湯沼の遊歩道、上にクマ牧場のロープウェイ。JR登別駅（海側）とは道南バスで約15分離れていて、駅のそばに水族館のニクスがあります。",
+  "鬼と閻魔の町で、閻魔堂のからくりと、8月最終週末の地獄まつり。食は地獄ラーメンと登別閻魔やきそば、夕食は宿が中心です。"
+ ],
+ "town_en": [
+  "Noboribetsu, inside Shikotsu-Toya National Park, draws sulphur, saline, iron and other springs — said to be nine types — from the Jigokudani crater, about 10,000 tonnes a day.",
+  "The town is one street, Gokuraku-dori, with the Jigokudani and Oyunuma boardwalks at the top and the Bear Park ropeway above. JR Noboribetsu Station is down on the coast, about 15 min by Donan Bus, next to the Nixe aquarium.",
+  "It's a town of demons and King Enma: the Enmado mechanical show and the Hell Festival on the last weekend of August. Eat 'hell ramen' and Enma yakisoba; dinner is mostly at the hotels."
+ ],
+ "sight_notes": {
+  "jigokudani": {
+   "tip_ja": "温泉街の極楽通りの突き当たりから歩いて約10分。木道の先の鉄泉池は湯が噴き上がる間欠泉。",
+   "tip_en": "About 10 min on foot from the top of Gokuraku-dori; the Tessen-ike pool at the end of the boardwalk erupts periodically.",
+   "miss_ja": "地獄谷から大湯沼・天然足湯まで遊歩道で約45分。冬は通行止めのことがあります。",
+   "miss_en": "The trail on to Oyunuma and the foot-bath river takes about 45 min, and may close in winter.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/16738/",
+    "https://www.visit-hokkaido.jp/spot/detail_11428.html",
+    "https://www.mlit.go.jp/tagengo-db/common/001641464.pdf"
+   ]
+  },
+  "oyunuma": {
+   "tip_ja": "大湯沼から下った川の岸に腰かける天然の足湯。タオルを持って行きます。",
+   "tip_en": "Sit on the bank of the stream below Oyunuma and dip your feet — bring a towel.",
+   "miss_ja": "大湯沼の駐車場は冬期間閉鎖。",
+   "miss_en": "The Oyunuma car park closes in winter.",
+   "src": [
+    "https://www.visit-hokkaido.jp/spot/detail_11428.html",
+    "https://livejapan.com/ja/in-hokkaido/in-pref-hokkaido/in-noboribetsu_lake-toya/article-a1000344/"
+   ]
+  },
+  "kuma": {
+   "tip_ja": "ロープウェイは温泉街の上の山麓駅から約7分。山頂から倶多楽湖も見えます。",
+   "tip_en": "The ropeway climbs about 7 min from the base station above town; Lake Kuttara is visible from the top.",
+   "miss_ja": "強風や点検でロープウェイが止まると休園になります。料金・時間は掲載で違うので公式で確かめます。",
+   "miss_en": "If wind or maintenance stops the ropeway the park closes; prices and hours differ between sources — check.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail/ar0101s03779/data.html",
+    "https://rurubu.jp/andmore/spot/80001234",
+    "https://www.visit-hokkaido.jp/spot/detail_10158.html"
+   ]
+  },
+  "enmado": {
+   "tip_ja": "地獄の審判のからくりは1日6〜7回、時刻はお堂の前に掲示。",
+   "tip_en": "The 'Judgement of Hell' runs six or seven times a day; times are posted at the hall.",
+   "miss_ja": "8月最終の土・日の地獄まつりでは閻魔大王が堂を出て極楽通りで審判をします。",
+   "miss_en": "On the last weekend of August Enma leaves the hall to judge passers-by on Gokuraku-dori.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80001215",
+    "https://www.visit-hokkaido.jp/event/detail_11444.html"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "sagiri",
+   "band": "walk",
+   "name_ja": "夢元さぎり湯",
+   "name_en": "Yumoto Sagiri-yu (public bath)",
+   "kind_label_ja": "温泉の銭湯",
+   "kind_label_en": "Onsen bathhouse",
+   "lat": 42.4606,
+   "lon": 141.1645,
+   "min": 3,
+   "what_ja": "温泉街の中の源泉かけ流しの銭湯。宿の日帰り入浴より安く、2種類の泉質に入れます。",
+   "what_en": "A spring-fed public bath in the middle of town — cheaper than hotel day bathing, with two spring types.",
+   "do_ja": [
+    "2種類の源泉",
+    "サウナと水風呂"
+   ],
+   "do_en": [
+    "Two kinds of spring water",
+    "Sauna and cold plunge"
+   ],
+   "route_ja": "登別温泉バスターミナルから徒歩約3分",
+   "route_en": "About 3 min on foot from Noboribetsu Onsen bus terminal",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "Walkable",
+   "last_ja": "9:00〜21:00（受付20:30まで）、無休",
+   "last_en": "9:00–21:00 (last entry 20:30), open daily",
+   "cost_ja": "500円から、バスタオル200円",
+   "cost_en": "From ¥500; bath towel ¥200",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 500,
+   "src": [
+    "https://koyo.walkerplus.com/onsen/detail/ar0101s19373/data.html",
+    "https://rurubu.jp/andmore/spot/80001231"
+   ]
+  },
+  {
+   "id": "nixe",
+   "band": "30",
+   "name_ja": "登別マリンパークニクス",
+   "name_en": "Noboribetsu Marine Park Nixe",
+   "kind_label_ja": "城の水族館",
+   "kind_label_en": "Castle aquarium",
+   "lat": 42.451,
+   "lon": 141.182,
+   "min": 20,
+   "what_ja": "デンマークの城を模した建物の水族館。イワシの大水槽と、1日2回のペンギンパレード。",
+   "what_en": "An aquarium in a mock Danish castle, with a huge sardine tank and a penguin parade twice a day.",
+   "do_ja": [
+    "ペンギンパレード",
+    "城の塔の展望"
+   ],
+   "do_en": [
+    "Penguin parade",
+    "Castle tower view"
+   ],
+   "route_ja": "温泉街から道南バスでJR登別駅（約15分）、駅から徒歩約5分",
+   "route_en": "Donan Bus from the onsen to JR Noboribetsu Station (about 15 min), then 5 min on foot",
+   "freq_ja": "バスは1時間に1〜2本（時刻表で確かめます）",
+   "freq_en": "1–2 buses an hour (check the timetable)",
+   "last_ja": "9:00〜17:00（チケットは16:30まで）",
+   "last_en": "9:00–17:00 (tickets until 16:30)",
+   "cost_ja": "大人3,000〜3,200円（公式で確認）、4歳〜小学生1,600円",
+   "cost_en": "Adults ¥3,000–3,200 (check), children ¥1,600",
+   "season_ja": "通年（4月に数日の保守休園）",
+   "season_en": "Year-round (a few maintenance days in April)",
+   "yen": 3200,
+   "src": [
+    "https://rurubu.jp/andmore/spot/80001220",
+    "https://summer.walkerplus.com/odekake/detail/ar0101s03752/data.html",
+    "https://www.visit-hokkaido.jp/access/in_hokkaido_1_1_1.html"
+   ]
+  },
+  {
+   "id": "date",
+   "band": "30",
+   "name_ja": "登別伊達時代村",
+   "name_en": "Edo Wonderland Noboribetsu Date Jidaimura",
+   "kind_label_ja": "江戸の町のテーマパーク",
+   "kind_label_en": "Edo-period theme park",
+   "lat": 42.46,
+   "lon": 141.194,
+   "min": 20,
+   "what_ja": "江戸の町並みを再現したテーマパーク。忍者や花魁の芝居小屋があり、子ども連れに向きます。",
+   "what_en": "A recreated Edo-period town with ninja and courtesan theatre shows — good with kids.",
+   "do_ja": [
+    "忍者の芝居",
+    "江戸の衣装の体験"
+   ],
+   "do_en": [
+    "Ninja show",
+    "Dress in Edo costume"
+   ],
+   "route_ja": "温泉街と登別駅の間（中登別町）。道南バスで途中下車、または車・タクシーで約10分",
+   "route_en": "Between the onsen and the station (Naka-Noboribetsu); get off the Donan Bus partway, or about 10 min by car/taxi",
+   "freq_ja": "バスは1時間に1〜2本",
+   "freq_en": "1–2 buses an hour",
+   "last_ja": "3月下旬〜10月 9:00〜17:00、11月〜3月中旬 9:00〜16:00（入村は1時間前まで）",
+   "last_en": "Late March–October 9:00–17:00; November–mid-March 9:00–16:00 (entry until an hour before)",
+   "cost_ja": "大人3,300円、小学生1,700円",
+   "cost_en": "Adults ¥3,300, children ¥1,700",
+   "season_ja": "通年（冬に数日の保守休村）",
+   "season_en": "Year-round (a few winter maintenance days)",
+   "yen": 3300,
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail/ar0101s03672/data.html"
+   ]
+  },
+  {
+   "id": "kuttara",
+   "band": "30",
+   "name_ja": "倶多楽湖",
+   "name_en": "Lake Kuttara",
+   "kind_label_ja": "火口の湖",
+   "kind_label_en": "Crater lake",
+   "lat": 42.4985,
+   "lon": 141.1735,
+   "min": 20,
+   "what_ja": "周囲約8kmのほぼ円い火口湖。透明度が高く、湖岸に建物がほとんどありません。",
+   "what_en": "A nearly round crater lake about 8 km around, famous for clear water and almost no buildings on its shore.",
+   "do_ja": [
+    "展望台から湖を見下ろす",
+    "クマ牧場の山頂からも見えます"
+   ],
+   "do_en": [
+    "Look down from the lookout",
+    "Also visible from the Bear Park summit"
+   ],
+   "route_ja": "車・タクシーで登別温泉から約15〜20分（路線バスはありません）。クマ牧場のロープウェイの山頂からも見えます",
+   "route_en": "About 15–20 min by car or taxi (no bus); also visible from the Bear Park ropeway summit",
+   "freq_ja": "路線バスなし",
+   "freq_en": "No bus",
+   "last_ja": "冬期間（11月〜4月下旬）は道路が通行止め",
+   "last_en": "Road closed November to late April",
+   "cost_ja": "駐車場無料（20台）",
+   "cost_en": "Free parking (20 cars)",
+   "season_ja": "5〜10月",
+   "season_en": "May–October",
+   "src": [
+    "https://www.visit-hokkaido.jp/spot/detail_12253.html",
+    "https://rurubu.jp/andmore/spot/80001234"
+   ]
+  },
+  {
+   "id": "karurusu",
+   "band": "30",
+   "name_ja": "カルルス温泉",
+   "name_en": "Karurusu Onsen",
+   "kind_label_ja": "山の湯治場",
+   "kind_label_en": "Mountain spa hamlet",
+   "lat": 42.5333,
+   "lon": 141.1122,
+   "min": 20,
+   "what_ja": "登別温泉の北西約8km、無色透明の湯の小さな温泉地。冬はスキー場があります。",
+   "what_en": "A small spa hamlet of clear water about 8 km north-west of Noboribetsu, with a ski hill in winter.",
+   "do_ja": [
+    "静かな宿の日帰り入浴",
+    "冬のサンライバスキー場"
+   ],
+   "do_en": [
+    "Quiet day bathing",
+    "Sunlight ski hill in winter"
+   ],
+   "route_ja": "車で登別温泉から約20分。道南バスの路線は本数が少ないので時刻表で確かめます",
+   "route_en": "About 20 min by car; Donan Bus runs only a few times a day — check the timetable",
+   "freq_ja": "バスは1日数本",
+   "freq_en": "A few buses a day",
+   "last_ja": "帰りのバスの時刻を先に確かめます",
+   "last_en": "Check the return bus first",
+   "cost_ja": "日帰り入浴は宿ごと",
+   "cost_en": "Day bathing varies by inn",
+   "season_ja": "通年（2月に冬まつり）",
+   "season_en": "Year-round (winter festival in February)",
+   "src": [
+    "https://www.visit-hokkaido.jp/spa/spot/detail_12024.html",
+    "https://www.visit-hokkaido.jp/event/detail_11041.html"
+   ]
+  },
+  {
+   "id": "upopoy",
+   "band": "90",
+   "area": "shiraoi",
+   "name_ja": "ウポポイ（民族共生象徴空間）",
+   "name_en": "Upopoy National Ainu Museum and Park",
+   "kind_label_ja": "アイヌ文化の国立施設",
+   "kind_label_en": "National Ainu museum & park",
+   "lat": 42.556,
+   "lon": 141.354,
+   "min": 45,
+   "what_ja": "ポロト湖畔の国立アイヌ民族博物館と、伝統の踊り・コタン（集落）の体験。",
+   "what_en": "The National Ainu Museum on Lake Poroto with traditional dance and a reconstructed kotan village.",
+   "do_ja": [
+    "国立アイヌ民族博物館",
+    "古式舞踊の公演"
+   ],
+   "do_en": [
+    "National Ainu Museum",
+    "Traditional dance performance"
+   ],
+   "route_ja": "道南バスでJR登別駅、JR室蘭本線（特急すずらん・北斗または普通列車）で白老駅、徒歩約10分",
+   "route_en": "Donan Bus to JR Noboribetsu, then the JR Muroran Line (Suzuran/Hokuto limited express or local) to Shiraoi and about 10 min on foot",
+   "freq_ja": "列車は1時間に1〜2本",
+   "freq_en": "1–2 trains an hour",
+   "last_ja": "4〜10月 9:00〜18:00、11〜3月 9:00〜17:00（入場は1時間前まで）。月曜休み、12月28日〜1月4日休み",
+   "last_en": "9:00–18:00 Apr–Oct, 9:00–17:00 Nov–Mar (last entry an hour before); closed Mondays and 28 Dec–4 Jan",
+   "cost_ja": "入場 大人1,200円、高校生600円、中学生以下無料",
+   "cost_en": "Adults ¥1,200, high-school ¥600, under-16s free",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 1200,
+   "src": [
+    "https://ainu-upopoy.go.jp/en/?p=447",
+    "https://ainu-upopoy.go.jp/wp/wp-content/uploads/2026/04/865b46787894ca6fa0a47bb486ccc717-1.pdf"
+   ]
+  },
+  {
+   "id": "toya",
+   "band": "day",
+   "area": "toya",
+   "name_ja": "洞爺湖",
+   "name_en": "Lake Toya",
+   "kind_label_ja": "カルデラ湖と温泉",
+   "kind_label_en": "Caldera lake & onsen",
+   "lat": 42.5636,
+   "lon": 140.819,
+   "min": 80,
+   "what_ja": "中島の浮かぶカルデラ湖と、有珠山・昭和新山。4月下旬〜10月は毎晩、湖上の花火。",
+   "what_en": "A caldera lake with islands, Mt Usu and Showa-Shinzan; fireworks over the lake every night from late April to October.",
+   "do_ja": [
+    "湖の遊覧船",
+    "有珠山ロープウェイ",
+    "湖上の花火"
+   ],
+   "do_en": [
+    "Lake cruise",
+    "Mt Usu ropeway",
+    "Fireworks"
+   ],
+   "route_ja": "JR登別駅から室蘭本線の特急北斗で洞爺駅、道南バスで洞爺湖温泉",
+   "route_en": "Limited express Hokuto from JR Noboribetsu to Toya, then Donan Bus to Toyako Onsen",
+   "freq_ja": "特急は1〜2時間に1本",
+   "freq_en": "Limited express every 1–2 hours",
+   "last_ja": "帰りの特急の時刻を先に確かめます",
+   "last_en": "Check the last train back",
+   "cost_ja": "JR 特急利用で片道2,000円台",
+   "cost_en": "JR about ¥2,000+ with limited-express fee",
+   "season_ja": "4月下旬〜10月（花火）",
+   "season_en": "Late April to October (fireworks)",
+   "src": [
+    "https://www.visit-hokkaido.jp/access/in_hokkaido_1_1_1.html"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "jigoku-ramen",
+   "name_ja": "地獄ラーメン",
+   "name_en": "'Hell' ramen",
+   "what_ja": "味の大王 登別温泉店の辛いラーメン。辛さは「0丁目」から「丁目」を上げるごとに南蛮を足していきます。",
+   "what_en": "The spicy ramen of Aji no Daio's Noboribetsu shop — heat goes up by 'chome' (blocks) from 0, a spoon of chilli each.",
+   "order_ja": "地獄ラーメン（まずは1〜3丁目）",
+   "order_en": "Hell ramen — start at 1–3 chome",
+   "where_ja": "味の大王 登別温泉店（バスターミナルのそば）",
+   "where_en": "Aji no Daio, by the onsen bus terminal",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.mapple.net/spot/1010839/",
+    "https://rurubu.jp/andmore/spot/80001216"
+   ]
+  },
+  {
+   "id": "enma-yakisoba",
+   "name_ja": "登別閻魔やきそば",
+   "name_en": "Noboribetsu Enma yakisoba",
+   "what_ja": "2015年に登別の新しいご当地グルメとして作られた、ピリ辛の赤い焼きそば。",
+   "what_en": "A spicy red yakisoba created in 2015 as Noboribetsu's new local dish.",
+   "order_ja": "閻魔やきそば",
+   "order_en": "Enma yakisoba",
+   "where_ja": "温泉街の提供店（のぼりの出ている店）",
+   "where_en": "Shops in town showing the Enma yakisoba banner",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.hokkaido-np.co.jp/movies/detail/5293480394001/"
+   ]
+  },
+  {
+   "id": "onsen-dinner",
+   "name_ja": "宿の夕食",
+   "name_en": "Hotel dinner",
+   "what_ja": "大きな温泉ホテルのビュッフェや会席が中心。夜遅く開く店は少なめです。",
+   "what_en": "Mostly buffets and kaiseki at the big hotels; few places stay open late.",
+   "order_ja": "夕食つきの宿泊プラン",
+   "order_en": "A stay with dinner",
+   "where_ja": "各宿",
+   "where_en": "Your hotel",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://livejapan.com/ja/in-hokkaido/in-pref-hokkaido/in-noboribetsu_lake-toya/article-a1000344/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "daio",
+   "cat": "food",
+   "name_ja": "味の大王 登別温泉店",
+   "name_en": "Aji no Daio (Noboribetsu Onsen)",
+   "why_ja": "地獄ラーメンの店。辛さを「丁目」で選び、最高記録が店に張り出されています。",
+   "why_en": "Home of hell ramen: you pick the heat in 'chome', and the record holders are posted on the wall.",
+   "order_ja": "地獄ラーメン",
+   "order_en": "Hell ramen",
+   "hours_ja": "11:30〜15:00ごろ（店で確認）",
+   "hours_en": "About 11:30–15:00 (check)",
+   "closed_ja": "火曜または不定休（掲載で違う）",
+   "station_ja": "登別温泉バスターミナルのすぐそば（登別温泉町29-9）",
+   "station_en": "Right by the onsen bus terminal",
+   "src": [
+    "https://www.mapple.net/spot/1010839/",
+    "https://rurubu.jp/andmore/spot/80001216"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "fujisaki",
+   "cat": "souvenir",
+   "name_ja": "藤崎わさび園",
+   "name_en": "Fujisaki Wasabi-en",
+   "why_ja": "登別温泉で本わさびを110年育ててきた4代続く店。極楽通りに売店があります。",
+   "why_en": "A family business that has grown real wasabi at Noboribetsu for 110 years, four generations; its shop is on Gokuraku-dori.",
+   "order_ja": "わさび漬け、わさびの茎の醤油漬け「鬼づけ」",
+   "order_en": "Wasabi-zuke; 'Onizuke' wasabi stems in soy sauce",
+   "hours_ja": "店で確認",
+   "hours_en": "Check hours",
+   "station_ja": "極楽通り（登別温泉バスターミナルから徒歩数分）",
+   "station_en": "On Gokuraku-dori, a few minutes from the bus terminal",
+   "src": [
+    "https://www.hokkaido-np.co.jp/article/1251119/",
+    "https://www.walkerplus.com/article/118804"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  }
+ ],
+ "calendar": [
+  {
+   "id": "yumatsuri",
+   "months": [
+    2
+   ],
+   "name_ja": "登別温泉湯まつり",
+   "name_en": "Noboribetsu Onsen Yu Matsuri",
+   "when_ja": "2月上旬の2日間（2026年は2月3・4日）",
+   "when_en": "Two days in early February (3–4 Feb 2026)",
+   "what_ja": "深夜の「源泉湯かけ合戦」で、下帯姿の若者が約50℃の湯をかけ合います。無料。",
+   "what_en": "The late-night 'hot-spring water fight': young men in loincloths drench each other in water of about 50°C. Free.",
+   "src": [
+    "https://www.visit-hokkaido.jp/event/detail_11187.html"
+   ]
+  },
+  {
+   "id": "karurusu-fest",
+   "months": [
+    2
+   ],
+   "name_ja": "カルルス温泉冬まつり",
+   "name_en": "Karurusu Onsen winter festival",
+   "when_ja": "2月",
+   "when_en": "February",
+   "what_ja": "山あいのカルルス温泉の雪の祭り。",
+   "what_en": "A snow festival at the mountain spa of Karurusu.",
+   "src": [
+    "https://www.visit-hokkaido.jp/event/detail_11041.html"
+   ]
+  },
+  {
+   "id": "jigokumatsuri",
+   "months": [
+    8
+   ],
+   "name_ja": "登別地獄まつり",
+   "name_en": "Noboribetsu Hell Festival",
+   "when_ja": "毎年8月の最終土・日（2026年は8月29・30日）",
+   "when_en": "Last Saturday and Sunday of August (29–30 Aug 2026)",
+   "what_ja": "高さ約6mの「エンマからくり山車」が極楽通りを練り歩き、閻魔大王が堂を出て審判をします。無料。",
+   "what_en": "A 6 m mechanical Enma float parades Gokuraku-dori and King Enma leaves his hall to judge. Free.",
+   "src": [
+    "https://www.visit-hokkaido.jp/event/detail_11444.html",
+    "https://rurubu.jp/andmore/spot/20003070"
+   ]
+  },
+  {
+   "id": "koyo",
+   "months": [
+    10
+   ],
+   "name_ja": "地獄谷・大湯沼の紅葉",
+   "name_en": "Autumn colour at Jigokudani and Oyunuma",
+   "when_ja": "10月",
+   "when_en": "October",
+   "what_ja": "火口の周りの木々が色づき、湯けむりと重なります。",
+   "what_en": "The crater rim turns red and gold behind the steam.",
+   "src": [
+    "https://www.visit-hokkaido.jp/spot/detail_11428.html"
+   ]
+  },
+  {
+   "id": "kuttara-season",
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "name_ja": "倶多楽湖への道が通れる時期",
+   "name_en": "Lake Kuttara road open",
+   "when_ja": "5月〜10月（11月〜4月下旬は通行止め）",
+   "when_en": "May–October (closed November to late April)",
+   "what_ja": "車で火口湖の展望台へ。",
+   "what_en": "Drive up to the crater-lake lookout.",
+   "src": [
+    "https://www.visit-hokkaido.jp/spot/detail_12253.html"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "airbus",
+   "text_ja": "新千歳空港からの直行バス「高速登別温泉エアポート号」は完全予約制で、始発の2時間前までにウェブで予約します。片道1,800円。",
+   "text_en": "The direct New Chitose bus (Highway Noboribetsu Onsen Airport-go) is reservation-only — book online at least two hours before the first departure; ¥1,800 one way.",
+   "src": [
+    "https://newt.net/jpn/hokkaido/mag-608801012",
+    "https://mb.jorudan.co.jp/os/blim/cts/0879/"
+   ]
+  },
+  {
+   "id": "station-far",
+   "text_ja": "JR登別駅は温泉街から離れた海側にあり、道南バスで約15分。温泉旅館は駅周辺にはありません。",
+   "text_en": "JR Noboribetsu Station is down on the coast, about 15 min by Donan Bus from the onsen town ; the onsen hotels are not near the station.",
+   "src": [
+    "https://www.visit-hokkaido.jp/access/in_hokkaido_1_1_1.html",
+    "https://rurubu.jp/andmore/spot/80001216"
+   ]
+  },
+  {
+   "id": "winter-paths",
+   "text_ja": "冬は地獄谷から大湯沼への遊歩道が通行止めになることがあり、大湯沼の駐車場は閉鎖。倶多楽湖への道は11月〜4月下旬は通れません。",
+   "text_en": "In winter the Jigokudani–Oyunuma trail may close, the Oyunuma car park shuts, and the road to Lake Kuttara is closed from November to late April.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/16738/",
+    "https://www.visit-hokkaido.jp/spot/detail_11428.html",
+    "https://www.visit-hokkaido.jp/spot/detail_12253.html"
+   ]
+  },
+  {
+   "id": "ropeway-wind",
+   "text_ja": "クマ牧場は強風や点検でロープウェイが止まると休園。料金は掲載で2,650〜3,200円と違うので公式で確かめます。",
+   "text_en": "The Bear Park closes when wind or maintenance stops the ropeway; published prices range from ¥2,650 to ¥3,200 — check.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail/ar0101s03779/data.html",
+    "https://rurubu.jp/andmore/spot/80001234"
+   ]
+  },
+  {
+   "id": "parking",
+   "text_ja": "地獄谷の駐車場は有料（普通車1日500円の掲載あり）。8月の地獄まつりは満車になるので公共交通で。",
+   "text_en": "Jigokudani parking is paid (about ¥500 a day listed) and fills during the August festival — come by bus.",
+   "src": [
+    "https://www.rinya.maff.go.jp/j/kokuyu_rinya/kokumin_mori/katuyo/reku/rekumori/noboribetsu.html",
+    "https://www.visit-hokkaido.jp/event/detail_11444.html"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "地獄谷から天然の足湯へ（半日）",
+   "title_en": "Jigokudani to the natural foot bath",
+   "steps": [
+    {
+     "t": "8:00",
+     "x_ja": "極楽通りの閻魔堂の前を通り、地獄谷の木道へ",
+     "x_en": "Past Enmado on Gokuraku-dori to the Jigokudani boardwalk"
+    },
+    {
+     "t": "8:30",
+     "x_ja": "鉄泉池の間欠泉",
+     "x_en": "Tessen-ike geyser pool"
+    },
+    {
+     "t": "9:00",
+     "x_ja": "遊歩道で大湯沼へ（約45分、冬は通行止めのことあり）",
+     "x_en": "Trail to Oyunuma (about 45 min; may close in winter)"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "大湯沼川天然足湯で足をつける",
+     "x_en": "Soak your feet in the foot-bath river"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "温泉街に戻り、味の大王で地獄ラーメン",
+     "x_en": "Back to town for hell ramen at Aji no Daio"
+    }
+   ],
+   "src": [
+    "https://rurubu.jp/andmore/spot/80001215",
+    "https://www.gltjp.com/ja/directory/item/16738/",
+    "https://www.visit-hokkaido.jp/spot/detail_11428.html",
+    "https://www.mapple.net/spot/1010839/"
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "子ども連れの1日",
+   "title_en": "A day with kids",
+   "steps": [
+    {
+     "t": "9:30",
+     "x_ja": "ロープウェイでクマ牧場（約7分）",
+     "x_en": "Ropeway to the Bear Park (about 7 min)"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "閻魔堂のからくり「地獄の審判」",
+     "x_en": "The 'Judgement of Hell' at Enmado"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "道南バスで登別駅、ニクスのペンギンパレード",
+     "x_en": "Donan Bus to the station and Nixe's penguin parade"
+    },
+    {
+     "t": "15:30",
+     "x_ja": "温泉街に戻り夢元さぎり湯",
+     "x_en": "Back up for a soak at Sagiri-yu"
+    }
+   ],
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail/ar0101s03779/data.html",
+    "https://rurubu.jp/andmore/spot/80001215",
+    "https://rurubu.jp/andmore/spot/80001220",
+    "https://koyo.walkerplus.com/onsen/detail/ar0101s19373/data.html"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨・雪の日",
+   "title_en": "Rain or snow",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "宿の大浴場で湯めぐり",
+     "x_en": "Bath-hop in your hotel"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "温泉街で閻魔やきそば",
+     "x_en": "Enma yakisoba in town"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "登別伊達時代村の屋内の芝居小屋",
+     "x_en": "Indoor shows at Date Jidaimura"
+    },
+    {
+     "t": "16:00",
+     "x_ja": "夢元さぎり湯",
+     "x_en": "Sagiri-yu bathhouse"
+    }
+   ],
+   "src": [
+    "https://www.hokkaido-np.co.jp/movies/detail/5293480394001/",
+    "https://summer.walkerplus.com/odekake/detail/ar0101s03672/data.html",
+    "https://koyo.walkerplus.com/onsen/detail/ar0101s19373/data.html"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-jigoku",
+   "name_ja": "地獄谷の展望台",
+   "name_en": "Jigokudani lookout",
+   "text_ja": "灰色の火口から噴気が上がる谷を見下ろします。",
+   "text_en": "Down over the grey crater and its steaming vents.",
+   "best_ja": "朝（人が少なく、冬は湯けむりが濃い）",
+   "best_en": "Early morning — fewer people, thicker steam in winter",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/16738/",
+    "https://www.visit-hokkaido.jp/spot/detail_11428.html"
+   ]
+  },
+  {
+   "id": "v-oyunuma",
+   "name_ja": "大湯沼の展望台",
+   "name_en": "Oyunuma lookout",
+   "text_ja": "日和山の麓の、湯けむりの立つ灰色の沼。",
+   "text_en": "The steaming grey lake beneath Mt Hiyori.",
+   "best_ja": "10月の紅葉",
+   "best_en": "October colours",
+   "src": [
+    "https://www.visit-hokkaido.jp/spot/detail_11428.html"
+   ]
+  },
+  {
+   "id": "v-kuma",
+   "name_ja": "クマ牧場の山頂",
+   "name_en": "Bear Park summit",
+   "text_ja": "標高約550mから倶多楽湖と太平洋。",
+   "text_en": "From 550 m, Lake Kuttara and the Pacific.",
+   "best_ja": "晴れた日の昼",
+   "best_en": "Clear days",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80001234"
+   ]
+  }
+ ],
+ "baths": [
+  {
+   "id": "b-sagiri",
+   "name_ja": "夢元さぎり湯",
+   "name_en": "Yumoto Sagiri-yu",
+   "text_ja": "温泉街の源泉かけ流しの銭湯。",
+   "text_en": "Spring-fed public bath in town.",
+   "cost_ja": "500円から",
+   "hours_ja": "9:00〜21:00（受付20:30まで）",
+   "closed_ja": "無休",
+   "src": [
+    "https://koyo.walkerplus.com/onsen/detail/ar0101s19373/data.html",
+    "https://rurubu.jp/andmore/spot/80001231"
+   ]
+  },
+  {
+   "id": "b-ashiyu",
+   "name_ja": "大湯沼川天然足湯",
+   "name_en": "Oyunuma River natural foot bath",
+   "text_ja": "温泉が流れ込む川の岸に腰かける無料の足湯。",
+   "text_en": "A free foot bath in a hot-spring stream.",
+   "cost_ja": "無料",
+   "hours_ja": "日中（冬は遊歩道の通行止めに注意）",
+   "closed_ja": "冬は行けないことがあります",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/16738/",
+    "https://www.visit-hokkaido.jp/spot/detail_11428.html"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-enma",
+   "text_ja": "閻魔堂のからくりの時刻に合わせて極楽通りを歩く。",
+   "text_en": "Time a stroll on Gokuraku-dori with the Enmado show.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80001215"
+   ]
+  },
+  {
+   "id": "mh-sagiri",
+   "text_ja": "バスの前に夢元さぎり湯でひと風呂（500円から）。",
+   "text_en": "A quick soak at Sagiri-yu before your bus (from ¥500).",
+   "src": [
+    "https://koyo.walkerplus.com/onsen/detail/ar0101s19373/data.html"
+   ]
+  },
+  {
+   "id": "mh-oyu",
+   "text_ja": "地獄谷の先の大湯沼まで足をのばす（遊歩道で約45分）。",
+   "text_en": "Carry on from Jigokudani to Oyunuma (about 45 min on the trail).",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/16738/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-boardwalk",
+   "text_ja": "地獄谷の入口の木道は平らな区間がありますが、奥と大湯沼への遊歩道は階段と坂が続きます。",
+   "text_en": "The first part of the Jigokudani boardwalk is fairly level; beyond it and on to Oyunuma there are steps and slopes.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/16738/",
+    "https://www.mlit.go.jp/tagengo-db/common/001641464.pdf"
+   ]
+  },
+  {
+   "id": "acc-ropeway",
+   "text_ja": "クマ牧場へはロープウェイ（約7分）で上がります。",
+   "text_en": "The Bear Park is reached by ropeway (about 7 min).",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80001234"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

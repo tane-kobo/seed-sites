@@ -1,0 +1,132 @@
+{
+ "tagline_ja": "旭山動物園と醤油の旭川ラーメン。大雪山・美瑛・富良野への入口の街",
+ "tagline_en": "Asahiyama Zoo and soy-sauce Asahikawa ramen — the gateway city to Daisetsuzan, Biei and Furano",
+ "intro_ja": "旭川は北海道で2番目に大きな街で、旭山動物園と、魚と豚のだしの醤油味の旭川ラーメンで知られます。駅の北口から延びる平和通買物公園は2月の冬まつりの会場です。JR富良野線で美瑛・富良野へ、バスで旭岳・層雲峡へ出る道北の旅の基地になります。",
+ "intro_en": "Asahikawa, Hokkaido's second city, is known for Asahiyama Zoo and Asahikawa ramen — a soy-sauce broth of fish and pork stock. The Heiwa-dori Kaimono Koen pedestrian street runs from the station and hosts the Winter Festival in February. It's the base for the JR Furano Line to Biei and Furano, and buses to Asahidake and Sounkyo.",
+ "known_for": [
+  "family",
+  "dining",
+  "nature",
+  "local-life"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "moderate",
+  "night": "lively",
+  "best_time_ja": "2月の冬まつりと冬の動物園、7月の美瑛・富良野の花",
+  "best_time_en": "The Winter Festival and the zoo's winter penguin walk in February; flowers in Biei and Furano in July"
+ },
+ "stay_if_ja": "旭山動物園と美瑛・富良野・大雪山を、列車とバスで回る人",
+ "stay_if_en": "You're doing Asahiyama Zoo, Biei, Furano and Daisetsuzan by train and bus",
+ "skip_if_ja": "街の中に見どころの多い所に泊まりたい人（観光は郊外が中心です）",
+ "skip_if_en": "You want sights on your doorstep — most of the sightseeing is out of town",
+ "highlights": [
+  {
+   "id": "zoo",
+   "name_ja": "旭山動物園",
+   "name_en": "Asahiyama Zoo",
+   "type": "experience",
+   "desc_ja": "動物の動きを見せる「行動展示」で知られる動物園。ペンギン館の水中トンネル、ほっきょくぐま館、冬はペンギンの散歩。",
+   "desc_en": "The zoo famous for 'behavioural exhibits': the penguin underwater tunnel, the polar bear house and, in winter, the penguin walk.",
+   "mins": 180,
+   "cost_ja": "高校生以上1,000円、中学生以下無料",
+   "cost_en": "¥1,000 (16+), free under 16",
+   "fee": 1000,
+   "when_ja": "夏 9:30〜17:15、冬 10:30〜15:30。4月と11月に休園期間",
+   "when_en": "Summer 9:30–17:15, winter 10:30–15:30; closed for weeks in April and November",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Asahiyama Zoo",
+   "wikipedia_en": "Asahiyama Zoo",
+   "lat": 43.7686,
+   "lon": 142.48
+  },
+  {
+   "id": "kaimono",
+   "name_ja": "平和通買物公園",
+   "name_en": "Heiwa-dori Kaimono Koen",
+   "type": "shopping",
+   "desc_ja": "旭川駅の北口からまっすぐ延びる歩行者専用の商店街。2月の冬まつりの会場です。",
+   "desc_en": "A car-free shopping street running straight from the station's north exit; a Winter Festival venue in February.",
+   "mins": 30,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "通年",
+   "when_en": "Year-round",
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
+   "commons_query": "Heiwa-dori Kaimono Koen Asahikawa",
+   "wikipedia_en": "Asahikawa",
+   "lat": 43.7686,
+   "lon": 142.36
+  },
+  {
+   "id": "ramenmura",
+   "name_ja": "あさひかわラーメン村",
+   "name_en": "Asahikawa Ramen Village",
+   "type": "dining",
+   "desc_ja": "旭川の有名店7〜8軒が集まったラーメンの館。青葉・山頭火・梅光軒などを1か所で食べ比べられます。",
+   "desc_en": "Seven or eight famous Asahikawa ramen shops under one roof — Aoba, Santoka, Baikohken and more.",
+   "mins": 60,
+   "cost_ja": "1杯1,000円前後から",
+   "cost_en": "From about ¥1,000 a bowl",
+   "when_ja": "11:00〜20:00",
+   "when_en": "11:00–20:00",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Asahikawa Ramen Village",
+   "wikipedia_en": "Asahikawa ramen",
+   "lat": 43.788,
+   "lon": 142.41
+  }
+ ],
+ "half_day": [
+  0,
+  1
+ ],
+ "budget": {
+  "lunch": [
+   900,
+   1800
+  ],
+  "dinner": [
+   2000,
+   5000
+  ],
+  "drink": [
+   450,
+   800
+  ],
+  "cafe": [
+   400,
+   800
+  ]
+ },
+ "local_take_ja": "ラーメンは駅から徒歩圏の1947年創業「青葉」、夜は5・7小路ふらりーとの「ぎんねこ」の新子焼きが定番です。",
+ "local_take_en": "Ramen at Aoba (since 1947), within walking distance of the station, and shinko-yaki at Ginneko in the Furarito alley in the evening are the established choices.",
+ "good_to_know_ja": [
+  "旭山動物園は4月と11月に休園期間があり、12月30日〜1月1日も休み",
+  "動物園へは旭川駅前から旭川電気軌道バス41・47番で約40分"
+ ],
+ "good_to_know_en": [
+  "Asahiyama Zoo closes for spells in April and November, and 30 Dec–1 Jan",
+  "Asahikawa Denki Kido buses 41 and 47 reach the zoo in about 40 min from the station"
+ ],
+ "sources": [
+  "https://summer.walkerplus.com/odekake/detail/ar0101s03784/data.html",
+  "https://www.nta.co.jp/kokunai/hokkaido/asahiyama/",
+  "https://www.visit-hokkaido.jp/event/detail_11013.html",
+  "https://www.visit-hokkaido.jp/spot/detail_11227.html",
+  "https://rurubu.jp/andmore/spot/80000752"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

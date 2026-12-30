@@ -1,0 +1,51 @@
+{
+ "id": "shimoda",
+ "name_ja": "下田",
+ "name_en": "Shimoda",
+ "prefecture_ja": "静岡県",
+ "prefecture_en": "Shizuoka",
+ "region": "chubu",
+ "tags": [
+  "resort"
+ ],
+ "page_en": "https://tane-kobo.github.io/seed-sites/hotel-total/en/area/shimoda.html",
+ "page_ja": "https://tane-kobo.github.io/seed-sites/hotel-total/area/shimoda.html",
+ "generated": "2026-12-30",
+ "lodging_tax": [],
+ "taxi_fare": null,
+ "base_station": {
+  "name_ja": "伊豆急下田",
+  "name_en": "伊豆急下田",
+  "lat": 34.67969,
+  "lon": 138.94429,
+  "operators": [
+   "伊豆急行"
+  ]
+ },
+ "stations_within_10min_walk": 1,
+ "stations_within_20min_walk": 1,
+ "same_name_stations": [],
+ "sights": [
+  {
+   "name_en": "Shirahama Beach",
+   "name_ja": "白浜海岸",
+   "nearest_station_ja": "伊豆急下田",
+   "straight_line_m_from_base": 0
+  },
+  {
+   "name_en": "Perry Road",
+   "name_ja": "ペリーロード",
+   "nearest_station_ja": "伊豆急下田",
+   "straight_line_m_from_base": 0
+  }
+ ],
+ "walk_assumption": "80 m per minute; straight-line distance between station coordinates",
+ "sources": [
+  {
+   "what": "stations and lines",
+   "name": "Based on National Land Numerical Information (Railway data, N02-24), MLIT Japan",
+   "license": "CC BY 4.0",
+   "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2024.html"
+  }
+ ]
+}

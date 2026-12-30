@@ -1,0 +1,68 @@
+{
+ "id": "yanagawa",
+ "name_ja": "柳川",
+ "name_en": "Yanagawa",
+ "prefecture_ja": "福岡県",
+ "prefecture_en": "Fukuoka",
+ "region": "kyushu",
+ "tags": [
+  "heritage"
+ ],
+ "page_en": "https://tane-kobo.github.io/seed-sites/hotel-total/en/area/yanagawa.html",
+ "page_ja": "https://tane-kobo.github.io/seed-sites/hotel-total/area/yanagawa.html",
+ "generated": "2026-12-30",
+ "lodging_tax": [
+  {
+   "id": "fukuoka-pref",
+   "name_ja": "福岡県",
+   "name_en": "Fukuoka Prefecture",
+   "kind": "lodging",
+   "status": "active",
+   "current": {
+    "brackets": [
+     {
+      "min_price": 0,
+      "max_price": null,
+      "tax": 200
+     }
+    ],
+    "rate": null,
+    "cap": null
+   },
+   "upcoming": [],
+   "price_basis": "宿泊料金（1人1泊）",
+   "source_url": "https://www.pref.fukuoka.lg.jp/contents/syukuhakuzei.html",
+   "checked": "2026-12-29"
+  }
+ ],
+ "taxi_fare": null,
+ "base_station": {
+  "name_ja": "西鉄柳川",
+  "name_en": "西鉄柳川",
+  "lat": 33.16511,
+  "lon": 130.41924,
+  "operators": [
+   "西日本鉄道"
+  ]
+ },
+ "stations_within_10min_walk": 1,
+ "stations_within_20min_walk": 2,
+ "same_name_stations": [],
+ "sights": [
+  {
+   "name_en": "River Boat Tour",
+   "name_ja": "川下り",
+   "nearest_station_ja": "西鉄柳川",
+   "straight_line_m_from_base": 0
+  }
+ ],
+ "walk_assumption": "80 m per minute; straight-line distance between station coordinates",
+ "sources": [
+  {
+   "what": "stations and lines",
+   "name": "Based on National Land Numerical Information (Railway data, N02-24), MLIT Japan",
+   "license": "CC BY 4.0",
+   "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2024.html"
+  }
+ ]
+}

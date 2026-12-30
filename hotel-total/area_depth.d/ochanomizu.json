@@ -1,0 +1,476 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "JR中央線・総武線、丸ノ内線の御茶ノ水駅と千代田線の新御茶ノ水駅。東京駅へ中央線で約4分、新宿へ約8分、水道橋へ約2分。",
+  "神田川の谷をはさみ、南にニコライ堂（1891年）、北に湯島聖堂と神田明神。",
+  "神田明神の神田祭は奇数年の5月が本祭り（2025年は5月10日に神幸祭、11日に神輿宮入）。"
+ ],
+ "town_en": [
+  "Ochanomizu (JR Chuo/Sobu, Marunouchi) and Shin-Ochanomizu (Chiyoda). Tokyo Station about 4 min, Shinjuku about 8, Suidobashi about 2.",
+  "Across the Kanda River gorge: Nikolai-do (1891) to the south, Yushima Seido and Kanda Myojin to the north.",
+  "Kanda Myojin's full Kanda Matsuri falls in May of odd years (2025: procession on 10 May, mikoshi on 11 May)."
+ ],
+ "sight_notes": {
+  "nikolai": {
+   "tip_ja": "聖堂内の見学は献金300円程度。見学できるのは聖堂内の一部で、撮影は禁止。",
+   "tip_en": "About ¥300 donation to enter; only part of the interior is open and photography is not allowed.",
+   "miss_ja": "正式名称は日本ハリストス正教会教団 東京復活大聖堂。重要文化財。",
+   "miss_en": "Formally the Holy Resurrection Cathedral of the Orthodox Church in Japan; an Important Cultural Property.",
+   "src": [
+    "https://visit-chiyoda.tokyo/app/spot/detail/470",
+    "https://www.gltjp.com/ja/directory/item/12406/"
+   ]
+  },
+  "yushima": {
+   "tip_ja": "構内は無料。開門9:00（9:30の掲載もあり）〜17:00、冬期は16:00まで。大成殿は土日祝の10時から（祭事の日は不可、内部は有料）。",
+   "tip_en": "Grounds free; open 9:00 (some list 9:30) to 17:00, 16:00 in winter. The main hall opens weekends/holidays from 10:00 (not on ceremony days; paid).",
+   "miss_ja": "8月13〜17日と12月29〜31日は休み。",
+   "miss_en": "Closed 13–17 August and 29–31 December.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s568541/data.html",
+    "https://www.city.bunkyo.lg.jp/bunka/kanko/spot/shiseki/yushimaseido.html",
+    "https://rurubu.jp/andmore/spot/80011280"
+   ]
+  },
+  "kandamatsuri": {
+   "tip_ja": "本祭りは奇数年、偶数年は蔭祭で大きな行列はない。2027年は本祭りの年。日程は神田明神の発表を確かめます。",
+   "tip_en": "The full festival is in odd years; even years are low-key. 2027 is a main year — confirm dates with Kanda Myojin.",
+   "src": [
+    "https://visit-chiyoda.tokyo/kandamatsuri/",
+    "https://www.timeout.jp/tokyo/ja/things-to-do/kanda-matsuri",
+    "https://matcha-jp.com/jp/3969"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "nik-n",
+   "band": "walk",
+   "name_ja": "ニコライ堂",
+   "name_en": "Nikolai-do",
+   "kind_label_ja": "ドームの大聖堂",
+   "kind_label_en": "Domed cathedral",
+   "lat": 35.6974,
+   "lon": 139.7656,
+   "min": 2,
+   "what_ja": "1891年完成の正教会の大聖堂。",
+   "what_en": "An Orthodox cathedral completed in 1891.",
+   "do_ja": [
+    "聖堂内の見学"
+   ],
+   "do_en": [
+    "Interior visit"
+   ],
+   "route_ja": "御茶ノ水駅聖橋口から徒歩約2分",
+   "route_en": "About 2 min from Hijiri-bashi Exit",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "献金300円程度",
+   "cost_en": "About ¥300 donation",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://visit-chiyoda.tokyo/app/spot/detail/470",
+    "https://www.gltjp.com/ja/directory/item/12406/"
+   ],
+   "yen": 300
+  },
+  {
+   "id": "yu-n",
+   "band": "walk",
+   "name_ja": "湯島聖堂",
+   "name_en": "Yushima Seido",
+   "kind_label_ja": "聖橋の北の聖堂",
+   "kind_label_en": "Confucian shrine across the bridge",
+   "lat": 35.7006,
+   "lon": 139.7667,
+   "min": 2,
+   "what_ja": "江戸の学問所の流れをくむ孔子廟。",
+   "what_en": "A Confucian shrine descended from the Edo academy.",
+   "do_ja": [
+    "大成殿（土日祝）"
+   ],
+   "do_en": [
+    "Main hall (weekends)"
+   ],
+   "route_ja": "JR御茶ノ水駅から徒歩2分",
+   "route_en": "2 min from JR Ochanomizu",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "9:00〜17:00（冬期16:00）",
+   "last_en": "9:00–17:00 (16:00 winter)",
+   "cost_ja": "構内無料",
+   "cost_en": "Grounds free",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s568541/data.html",
+    "https://www.city.bunkyo.lg.jp/bunka/kanko/spot/shiseki/yushimaseido.html"
+   ],
+   "yen": 0
+  },
+  {
+   "id": "suidobashi-och",
+   "band": "30",
+   "name_ja": "水道橋",
+   "name_en": "Suidobashi",
+   "kind_label_ja": "東京ドーム",
+   "kind_label_en": "Tokyo Dome",
+   "lat": 35.7021,
+   "lon": 139.7533,
+   "min": 2,
+   "what_ja": "詳しくは水道橋のページへ。",
+   "what_en": "See the Suidobashi page.",
+   "do_ja": [
+    "東京ドーム"
+   ],
+   "do_en": [
+    "Tokyo Dome"
+   ],
+   "route_ja": "JR総武線で御茶ノ水駅から水道橋駅",
+   "route_en": "JR Sobu from Ochanomizu to Suidobashi",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s568541/data.html"
+   ],
+   "area": "suidobashi"
+  },
+  {
+   "id": "asakusabashi-och",
+   "band": "30",
+   "name_ja": "浅草橋",
+   "name_en": "Asakusabashi",
+   "kind_label_ja": "問屋街",
+   "kind_label_en": "Wholesale streets",
+   "lat": 35.6974,
+   "lon": 139.7865,
+   "min": 4,
+   "what_ja": "詳しくは浅草橋のページへ。",
+   "what_en": "See the Asakusabashi page.",
+   "do_ja": [
+    "問屋街"
+   ],
+   "do_en": [
+    "Wholesale streets"
+   ],
+   "route_ja": "JR総武線で御茶ノ水駅から浅草橋駅",
+   "route_en": "JR Sobu from Ochanomizu to Asakusabashi",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s568541/data.html"
+   ],
+   "area": "asakusabashi"
+  },
+  {
+   "id": "jimbocho-och",
+   "band": "30",
+   "name_ja": "神保町",
+   "name_en": "Jimbocho",
+   "kind_label_ja": "古書店街",
+   "kind_label_en": "Book town",
+   "lat": 35.6959,
+   "lon": 139.7577,
+   "min": 11,
+   "what_ja": "詳しくは神保町のページへ。",
+   "what_en": "See the Jimbocho page.",
+   "do_ja": [
+    "古書店街"
+   ],
+   "do_en": [
+    "Book town"
+   ],
+   "route_ja": "徒歩、または丸ノ内線・都営新宿線",
+   "route_en": "Walk, or Marunouchi + Shinjuku lines",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s568541/data.html"
+   ],
+   "area": "jimbocho"
+  },
+  {
+   "id": "nihonbashi-och",
+   "band": "30",
+   "name_ja": "日本橋",
+   "name_en": "Nihonbashi",
+   "kind_label_ja": "老舗",
+   "kind_label_en": "Old shops",
+   "lat": 35.684,
+   "lon": 139.774,
+   "min": 13,
+   "what_ja": "詳しくは日本橋のページへ。",
+   "what_en": "See the Nihonbashi page.",
+   "do_ja": [
+    "老舗"
+   ],
+   "do_en": [
+    "Old shops"
+   ],
+   "route_ja": "JR中央線と銀座線",
+   "route_en": "JR Chuo + Ginza Line",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s568541/data.html"
+   ],
+   "area": "nihonbashi"
+  }
+ ],
+ "calendar": [
+  {
+   "id": "kanda-c",
+   "months": [
+    5
+   ],
+   "name_ja": "神田祭（本祭り）",
+   "name_en": "Kanda Matsuri",
+   "when_ja": "奇数年の5月（2027年は本祭り）",
+   "when_en": "May of odd years (main year in 2027)",
+   "what_ja": "神幸祭と町会神輿の宮入。",
+   "what_en": "Procession and mikoshi entering the shrine.",
+   "src": [
+    "https://visit-chiyoda.tokyo/kandamatsuri/",
+    "https://www.timeout.jp/tokyo/ja/things-to-do/kanda-matsuri"
+   ]
+  },
+  {
+   "id": "yu-close",
+   "months": [
+    8
+   ],
+   "name_ja": "湯島聖堂の夏季休業",
+   "name_en": "Yushima Seido summer closure",
+   "when_ja": "8月13〜17日",
+   "when_en": "13–17 Aug",
+   "what_ja": "構内に入れない。",
+   "what_en": "Grounds closed.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s568541/data.html"
+   ]
+  },
+  {
+   "id": "yu-close2",
+   "months": [
+    12
+   ],
+   "name_ja": "湯島聖堂の年末休業",
+   "name_en": "Yushima Seido year-end closure",
+   "when_ja": "12月29〜31日",
+   "when_en": "29–31 Dec",
+   "what_ja": "構内に入れない。",
+   "what_en": "Grounds closed.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s568541/data.html"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "taisei",
+   "text_ja": "湯島聖堂の大成殿は土日祝のみ公開。平日は外観だけ。",
+   "text_en": "Yushima Seido's main hall opens only on weekends and holidays.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s568541/data.html",
+    "https://rurubu.jp/andmore/spot/80011280"
+   ]
+  },
+  {
+   "id": "nik-photo",
+   "text_ja": "ニコライ堂の聖堂内は撮影禁止。",
+   "text_en": "No photography inside Nikolai-do.",
+   "src": [
+    "https://visit-chiyoda.tokyo/app/spot/detail/470"
+   ]
+  },
+  {
+   "id": "kage",
+   "text_ja": "偶数年の神田祭は蔭祭で、神幸祭・神輿宮入は行われない。",
+   "text_en": "In even years the Kanda Matsuri has no procession or mikoshi entry.",
+   "src": [
+    "https://matcha-jp.com/jp/3969"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "聖橋をはさむ二つの聖堂",
+   "title_en": "Two shrines across Hijiri-bashi",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "湯島聖堂（土日祝は大成殿）",
+     "x_en": "Yushima Seido (main hall at weekends)"
+    },
+    {
+     "t": "10:45",
+     "x_ja": "聖橋を渡りニコライ堂（献金300円程度）",
+     "x_en": "Cross Hijiri-bashi to Nikolai-do (about ¥300)"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "神保町の古書店街へ歩く（約0.8km）",
+     "x_en": "Walk to Jimbocho's bookshops (about 0.8 km)"
+    }
+   ],
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s568541/data.html",
+    "https://visit-chiyoda.tokyo/app/spot/detail/470"
+   ]
+  },
+  {
+   "id": "festival",
+   "kind": "full",
+   "title_ja": "神田祭の日（奇数年5月）",
+   "title_en": "Kanda Matsuri day (odd-year May)",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "神田明神へ",
+     "x_en": "To Kanda Myojin"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "町会神輿の宮入",
+     "x_en": "Neighbourhood mikoshi entering"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "湯島聖堂で休憩",
+     "x_en": "Rest at Yushima Seido"
+    }
+   ],
+   "src": [
+    "https://visit-chiyoda.tokyo/kandamatsuri/",
+    "https://www.walkerplus.com/spot/ar0313s568541/data.html"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日の御茶ノ水",
+   "title_en": "Rainy Ochanomizu",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "ニコライ堂の聖堂内",
+     "x_en": "Nikolai-do interior"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "中央線で水道橋へ約2分",
+     "x_en": "Chuo Line to Suidobashi, 2 min"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "東京ドームシティの屋内施設",
+     "x_en": "Indoor Tokyo Dome City"
+    }
+   ],
+   "src": [
+    "https://visit-chiyoda.tokyo/app/spot/detail/470",
+    "https://www.walkerplus.com/spot/ar0313s568541/data.html"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "hijiri",
+   "name_ja": "聖橋から見る神田川の谷",
+   "name_en": "Kanda River gorge from Hijiri-bashi",
+   "text_ja": "谷の下を電車が交差する。",
+   "text_en": "Trains cross in the gorge below.",
+   "best_ja": "夕方",
+   "best_en": "Late afternoon",
+   "src": [
+    "https://www.city.bunkyo.lg.jp/bunka/kanko/spot/shiseki/yushimaseido.html"
+   ]
+  },
+  {
+   "id": "dome",
+   "name_ja": "ニコライ堂のドーム",
+   "name_en": "Nikolai-do's dome",
+   "text_ja": "1891年完成の大聖堂のドーム。",
+   "text_en": "The 1891 cathedral dome.",
+   "best_ja": "午前",
+   "best_en": "Mornings",
+   "src": [
+    "https://visit-chiyoda.tokyo/app/spot/detail/470"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-jimbo",
+   "text_ja": "神保町の古書店街へ歩く（約0.8km）。",
+   "text_en": "Walk to Jimbocho's bookshops (about 0.8 km).",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s568541/data.html"
+   ]
+  },
+  {
+   "id": "mh-suido",
+   "text_ja": "中央線で水道橋へ約2分。",
+   "text_en": "Chuo Line to Suidobashi, about 2 min.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s568541/data.html"
+   ]
+  },
+  {
+   "id": "mh-asa",
+   "text_ja": "総武線で浅草橋へ約4分。",
+   "text_en": "Sobu Line to Asakusabashi, about 4 min.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s568541/data.html"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-slope",
+   "text_ja": "御茶ノ水は谷の街で、聖橋の両側とも坂と階段がある。",
+   "text_en": "Ochanomizu is built on slopes; both ends of Hijiri-bashi have hills and steps.",
+   "src": [
+    "https://www.city.bunkyo.lg.jp/bunka/kanko/spot/shiseki/yushimaseido.html"
+   ]
+  },
+  {
+   "id": "acc-yu",
+   "text_ja": "湯島聖堂の構内は石段がある。",
+   "text_en": "Yushima Seido's grounds have stone steps.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s568541/data.html"
+   ]
+  }
+ ]
+}

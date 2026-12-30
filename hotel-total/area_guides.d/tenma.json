@@ -1,0 +1,181 @@
+{
+ "tagline_ja": "約2.6kmの天神橋筋商店街、天神祭の大阪天満宮、高架下の飲み屋と中崎町の長屋のカフェ。梅田の東隣",
+ "tagline_en": "Japan's longest shopping arcade (2.6 km), the Tenjin Festival shrine, bars under the tracks and Nakazakicho's row-house cafés — next door to Umeda",
+ "intro_ja": "天満は、949年創建の大阪天満宮の門前町から育った下町です。天神橋1丁目から7丁目まで約2.6km、約600店の天神橋筋商店街が南北に続き、JR天満駅のまわりは昼から開く立ち飲みや居酒屋の飲み屋街。西の中崎町には古い長屋を使ったカフェや雑貨の店が路地に点在します。",
+ "intro_en": "Tenma grew up as the town outside Osaka Tenmangu shrine, founded in 949. The Tenjinbashi-suji arcade runs about 2.6 km north–south with some 600 shops, JR Tenma Station is ringed by standing bars and izakaya that open from midday, and to the west Nakazakicho's lanes hide cafés and shops in old row houses.",
+ "known_for": [
+  "local-life",
+  "street-food",
+  "nightlife",
+  "shopping",
+  "temples-shrines"
+ ],
+ "feel": {
+  "price": 1,
+  "pace": "lively",
+  "night": "busy",
+  "best_time_ja": "昼から夜。天神祭は7月24・25日",
+  "best_time_en": "Midday into the night; Tenjin Festival 24–25 July"
+ },
+ "stay_if_ja": [
+  "安くて活気のある下町で食べ歩き・飲み歩きをしたい",
+  "梅田に1駅で出られる、少し安い宿がいい"
+ ],
+ "stay_if_en": [
+  "Cheap, lively eating and drinking in an old downtown",
+  "Lower hotel prices one stop from Umeda"
+ ],
+ "skip_if_ja": [
+  "静かな夜がいい：天満駅の周りは夜遅くまでにぎやかです"
+ ],
+ "skip_if_en": [
+  "You want quiet nights — the streets round Tenma Station stay noisy late"
+ ],
+ "highlights": [
+  {
+   "id": "tenjinbashisuji",
+   "name_ja": "天神橋筋商店街",
+   "name_en": "Tenjinbashi-suji arcade",
+   "type": "shopping",
+   "desc_ja": "天神橋1丁目から7丁目まで約2.6km、日本一長いとされる屋根付きの商店街。端から端まで歩くと約40分。1955年創業の中村屋のコロッケ、寿司の春駒など、食べ物の店が多いのが特徴です。",
+   "desc_en": "About 2.6 km of covered arcade from Tenjinbashi 1-chome to 7-chome — billed as Japan's longest; walking end to end takes about 40 min. Food stalls dominate, from Nakamuraya's croquettes (founded 1955) to the sushi of Harukoma.",
+   "mins": 90,
+   "cost_ja": "無料（買い物は別）",
+   "cost_en": "Free (shopping extra)",
+   "fee": 0,
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
+   "commons_query": "Tenjinbashisuji shopping street",
+   "wikipedia_en": "Tenjinbashisuji Shopping Street",
+   "lat": 34.703,
+   "lon": 135.5115
+  },
+  {
+   "id": "tenmangu",
+   "name_ja": "大阪天満宮",
+   "name_en": "Osaka Tenmangu",
+   "type": "culture",
+   "desc_ja": "949年創建、菅原道真をまつる「天満の天神さん」。7月25日の夜、大川に約100隻の船が出る船渡御と奉納花火の「天神祭」は日本三大祭の一つです。境内の横に落語の定席「天満天神繁昌亭」。",
+   "desc_en": "'Tenma's Tenjin-san', founded in 949 and dedicated to Sugawara no Michizane. On the night of 25 July around 100 boats take to the Okawa river with fireworks for the Tenjin Festival, one of Japan's three great festivals. The Hanjotei rakugo theatre is beside the grounds.",
+   "mins": 30,
+   "cost_ja": "参拝無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [
+    "stroller_ok"
+   ],
+   "commons_query": "Osaka Tenmangu",
+   "wikipedia_en": "Ōsaka Tenmangū",
+   "lat": 34.6957,
+   "lon": 135.5125
+  },
+  {
+   "id": "konjyakukan",
+   "name_ja": "大阪くらしの今昔館",
+   "name_en": "Osaka Museum of Housing and Living",
+   "type": "culture",
+   "desc_ja": "ビルの9階に、天保年間（1830〜1844年）の大坂の町並みを実物大で再現した博物館。ボランティアの「町家衆」が案内します。",
+   "desc_en": "A full-size reconstruction of an Osaka street of the 1830s on the 9th floor of a building, with volunteer guides.",
+   "mins": 90,
+   "cost_ja": "常設展 一般600円、高校・大学生300円",
+   "cost_en": "Permanent exhibition ¥600; students ¥300",
+   "fee": 600,
+   "when_ja": "10:00〜17:00（入館16:30まで）、火曜休み。2026年9月1日〜12月31日は改修で休館",
+   "when_en": "10:00–17:00 (last entry 16:30), closed Tuesdays; closed for renovation 1 Sep–31 Dec 2026",
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "rainy_day"
+   ],
+   "commons_query": "Osaka Museum of Housing and Living",
+   "wikipedia_en": "Osaka Museum of Housing and Living",
+   "lat": 34.71081,
+   "lon": 135.51123
+  },
+  {
+   "id": "tenma-bars",
+   "name_ja": "天満駅のまわりの飲み屋街",
+   "name_en": "Bar streets around Tenma Station",
+   "type": "nightlife",
+   "desc_ja": "JR天満駅の北と東の路地に、昼から開く大衆酒場・立ち飲み・焼鳥・海鮮の店が密集します。1人でも入りやすい店が多い街です。",
+   "desc_en": "Lanes north and east of JR Tenma Station packed with taverns, standing bars, yakitori and seafood places, many open from midday and easy to enter alone.",
+   "mins": 90,
+   "when_ja": "昼〜深夜",
+   "when_en": "Midday until late",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Tenma Osaka izakaya",
+   "wikipedia_en": "Tenma, Osaka",
+   "lat": 34.70545,
+   "lon": 135.51157
+  },
+  {
+   "id": "nakazakicho",
+   "name_ja": "中崎町の路地",
+   "name_en": "Nakazakicho lanes",
+   "type": "culture",
+   "desc_ja": "梅田から東へ歩いて約10分。古い長屋や家が残る路地に、長屋を改装したカフェ・雑貨・古着の小さな店が点在します。",
+   "desc_en": "About 10 min east of Umeda on foot: lanes of old row houses converted into small cafés, craft and vintage shops.",
+   "mins": 60,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [],
+   "commons_query": "Nakazakicho Osaka",
+   "wikipedia_en": "Nakazakichō Station",
+   "lat": 34.70667,
+   "lon": 135.50493
+  }
+ ],
+ "half_day": [
+  4,
+  0,
+  1,
+  3
+ ],
+ "budget": {
+  "lunch": [
+   700,
+   1500
+  ],
+  "dinner": [
+   1800,
+   4000
+  ],
+  "drink": [
+   300,
+   700
+  ],
+  "cafe": [
+   500,
+   900
+  ]
+ },
+ "local_take_ja": "地元の人は天神橋筋を食べ歩き、中村屋のコロッケを1個ずつ買い、春駒の行列に並びます。夜は天満駅の高架の周りで、昼から開いている立ち飲みをはしごします。",
+ "local_take_en": "Locals graze up Tenjinbashi-suji buying single croquettes at Nakamuraya and queue for Harukoma's sushi; at night they hop between the standing bars around Tenma Station's tracks, many open since midday.",
+ "good_to_know_ja": [
+  "JR天満駅（大阪環状線）と、Osaka Metroの扇町駅（堺筋線）はすぐ隣。大阪天満宮へはJR東西線の大阪天満宮駅か地下鉄の南森町駅",
+  "造幣局の桜の通り抜け（4月）は事前申し込み制です"
+ ],
+ "good_to_know_en": [
+  "JR Tenma (Loop Line) is next to Ogimachi subway station (Sakaisuji Line); for the shrine use JR Osakatenmangu or Minami-morimachi",
+  "The Mint's April cherry walk needs advance booking"
+ ],
+ "sources": [
+  "https://www.gltjp.com/ja/directory/item/11625/",
+  "https://www.mapple.net/article/5333/",
+  "https://www.gltjp.com/ja/directory/item/12016/",
+  "https://osaka-info.jp/spot/osaka-museum-housing-living/",
+  "https://www.museum.or.jp/museum/11495",
+  "https://aumo.jp/articles/51617",
+  "https://co-trip.jp/article/705128"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

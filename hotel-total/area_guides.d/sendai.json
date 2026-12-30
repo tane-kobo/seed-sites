@@ -1,0 +1,154 @@
+{
+ "tagline_ja": "伊達政宗の城下町。牛たん、ずんだ、ケヤキ並木の定禅寺通",
+ "tagline_en": "Date Masamune's castle town — beef tongue, edamame sweets and the zelkova-lined Jozenji-dori",
+ "intro_ja": "仙台は東北最大の街で、伊達政宗が開いた城下町です。仙台駅から観光ループバス「るーぷる仙台」で政宗の霊廟の瑞鳳殿と仙台城跡（青葉山）を回り、夜は国分町で発祥の牛たん焼きを食べます。松島、秋保温泉、山寺へは1時間前後の日帰り圏です。",
+ "intro_en": "Sendai, Tohoku's largest city, is the castle town founded by Date Masamune. From the station the Loople sightseeing bus loops to his mausoleum Zuihoden and the castle ruins on Aobayama; at night, eat grilled beef tongue in Kokubuncho where it began. Matsushima, Akiu Onsen and Yamadera are each about an hour away.",
+ "known_for": [
+  "history",
+  "dining",
+  "nature",
+  "shopping"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "moderate",
+  "night": "lively",
+  "best_time_ja": "8月6〜8日の七夕まつり、12月の光のページェント、せり鍋の冬",
+  "best_time_en": "The Tanabata festival (6–8 August), the Pageant of Starlight in December, and seri-nabe season in winter"
+ },
+ "stay_if_ja": "東北の旅の基地にしたい人。松島・山寺・秋保へ日帰りで出る人",
+ "stay_if_en": "You want a Tohoku base for day trips to Matsushima, Yamadera and Akiu",
+ "skip_if_ja": "古い町並みを歩きたい人（空襲で城下町の建物はほとんど残っていません）",
+ "skip_if_en": "You want old streetscapes — wartime bombing left little of the castle town standing",
+ "highlights": [
+  {
+   "id": "zuihoden",
+   "name_ja": "瑞鳳殿",
+   "name_en": "Zuihoden (Date Masamune's mausoleum)",
+   "type": "culture",
+   "desc_ja": "伊達政宗の霊廟。杉木立の石段の上に、極彩色の桃山様式の建物が建ちます。",
+   "desc_en": "Masamune's mausoleum: a brilliantly painted Momoyama-style hall at the top of stone steps through cedars.",
+   "mins": 45,
+   "cost_ja": "一般570円",
+   "cost_en": "Adults ¥570",
+   "fee": 570,
+   "when_ja": "2〜11月 9:00〜16:50、12〜1月 9:00〜16:20",
+   "when_en": "Feb–Nov 9:00–16:50; Dec–Jan 9:00–16:20",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Zuihoden Sendai",
+   "wikipedia_en": "Zuihōden",
+   "lat": 38.2509,
+   "lon": 140.8795
+  },
+  {
+   "id": "aobajo",
+   "name_ja": "仙台城跡（青葉山）",
+   "name_en": "Sendai Castle ruins (Aobayama)",
+   "type": "sight",
+   "desc_ja": "政宗の騎馬像が立つ城跡の高台。仙台の街と太平洋まで見渡せます。",
+   "desc_en": "The castle-site hilltop with Masamune's equestrian statue, looking over the city to the Pacific.",
+   "mins": 45,
+   "cost_ja": "城跡は無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "晴れた日の昼、夜景も",
+   "when_en": "Clear days; also night views",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Sendai Castle Date Masamune statue",
+   "wikipedia_en": "Sendai Castle",
+   "lat": 38.2527,
+   "lon": 140.8564
+  },
+  {
+   "id": "jozenji",
+   "name_ja": "定禅寺通",
+   "name_en": "Jozenji-dori",
+   "type": "sight",
+   "desc_ja": "4列のケヤキ並木の大通り。12月は光のページェントで約48万球が灯ります。",
+   "desc_en": "A boulevard under four rows of zelkovas; in December about 480,000 lights make the Pageant of Starlight.",
+   "mins": 30,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "新緑の5月、12月の夜",
+   "when_en": "Fresh green in May; December evenings",
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
+   "commons_query": "Jozenji-dori Sendai",
+   "wikipedia_en": "Jōzenji-dōri",
+   "lat": 38.2652,
+   "lon": 140.8705
+  },
+  {
+   "id": "asaichi",
+   "name_ja": "仙台朝市",
+   "name_en": "Sendai Asaichi market",
+   "type": "shopping",
+   "desc_ja": "駅の西口から歩ける、魚・野菜・総菜の店が約70m並ぶ「仙台の台所」。",
+   "desc_en": "'Sendai's kitchen': a short lane of fish, produce and deli stalls a walk from the west exit.",
+   "mins": 30,
+   "cost_ja": "食べ歩き数百円から",
+   "cost_en": "Snacks from a few hundred yen",
+   "when_ja": "8:00〜18:00ごろ、日曜・祝日休み（一部営業）",
+   "when_en": "About 8:00–18:00; closed Sundays and holidays (some stalls open)",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Sendai Asaichi",
+   "wikipedia_en": "Sendai",
+   "lat": 38.2588,
+   "lon": 140.8786
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  2
+ ],
+ "budget": {
+  "lunch": [
+   1200,
+   2500
+  ],
+  "dinner": [
+   2500,
+   5000
+  ],
+  "drink": [
+   500,
+   800
+  ],
+  "cafe": [
+   450,
+   900
+  ]
+ },
+ "local_take_ja": "地元の人は、牛たんは駅の「牛たん通り」で済ませず、国分町の老舗まで歩くよう勧めます。冬はせり鍋が楽しみ。",
+ "local_take_en": "Locals say don't stop at the station's Gyutan-dori: walk to the old Kokubuncho shops. In winter, look for seri-nabe.",
+ "good_to_know_ja": [
+  "るーぷる仙台は一周約70分。3回以上乗るなら1日乗車券（630円）",
+  "仙台朝市は日曜・祝日がほぼ休み"
+ ],
+ "good_to_know_en": [
+  "The Loople takes about 70 min per loop; buy the ¥630 day pass if riding three times or more",
+  "Sendai Asaichi mostly closes on Sundays and holidays"
+ ],
+ "sources": [
+  "https://loople-sendai.jp/about/",
+  "https://www.jalan.net/kankou/spt_04100aj2200023239/",
+  "https://rurubu.jp/andmore/spot/80003270",
+  "https://rurubu.jp/andmore/spot/80003251",
+  "https://tetsudo-ch.com/13044347.html",
+  "https://media.jreast.co.jp/articles/4395"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

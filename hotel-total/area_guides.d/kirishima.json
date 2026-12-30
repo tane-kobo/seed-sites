@@ -1,0 +1,142 @@
+{
+ "tagline_ja": "国宝の朱塗りの霧島神宮と、山あいに湯けむりの上がる霧島温泉郷。温泉の滝と100円の足湯",
+ "tagline_en": "The vermilion, National Treasure Kirishima Jingu and the steaming mountain spa villages of Kirishima — with a waterfall of hot-spring water and a ¥100 foot bath",
+ "intro_ja": "霧島は、鹿児島と宮崎の県境に連なる霧島連山の南の麓です。老杉に囲まれた霧島神宮の社殿は2022年に国宝になりました。そこから山を上ると、丸尾・硫黄谷・新湯など硫黄の湯の宿が点在する霧島温泉郷。JR日豊本線の霧島神宮駅からバスで入ります。",
+ "intro_en": "Kirishima lies at the southern foot of the Kirishima range on the Kagoshima–Miyazaki border. The shrine buildings of Kirishima Jingu, among ancient cedars, became a National Treasure in 2022. Further up are the sulphur-spring inns of Kirishima Onsen — Maruo, Iodani, Shinyu and more. Buses run from Kirishima-Jingu Station on the JR Nippo Line.",
+ "known_for": [
+  "onsen",
+  "shrines",
+  "nature",
+  "volcano"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "slow",
+  "night": "quiet",
+  "best_time_ja": "ミヤマキリシマの5〜6月、紅葉の11月",
+  "best_time_en": "Kirishima azaleas May–June; autumn colour in November"
+ },
+ "stay_if_ja": [
+  "硫黄の湯の山の宿に泊まりたい",
+  "朝の静かな霧島神宮を歩きたい"
+ ],
+ "stay_if_en": [
+  "A night at a sulphur-spring mountain inn",
+  "Walking Kirishima Jingu in the quiet morning"
+ ],
+ "skip_if_ja": [
+  "山に登るのが目的：新燃岳は噴火警戒レベル2で、登山道に規制があります"
+ ],
+ "skip_if_en": [
+  "If climbing is the goal — Shinmoedake is at alert level 2 and trails are restricted"
+ ],
+ "highlights": [
+  {
+   "id": "jingu",
+   "name_ja": "霧島神宮",
+   "name_en": "Kirishima Jingu",
+   "type": "culture",
+   "desc_ja": "天孫降臨の神話の瓊瓊杵尊をまつる神社。老杉に囲まれた朱塗りの本殿・幣殿・拝殿は2022年に国宝に。樹齢800年を超える御神木の杉があります。",
+   "desc_en": "The shrine of Ninigi of the heavenly-descent myth; its vermilion main hall, offering hall and worship hall among old cedars were designated a National Treasure in 2022. A sacred cedar over 800 years old stands in the grounds.",
+   "mins": 45,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "朝が静か",
+   "when_en": "Quietest in the morning",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Kirishima Jingu",
+   "wikipedia_en": "Kirishima-jingū",
+   "lat": 31.859,
+   "lon": 130.871
+  },
+  {
+   "id": "ichiba",
+   "name_ja": "霧島温泉市場",
+   "name_en": "Kirishima Onsen Market",
+   "type": "experience",
+   "desc_ja": "丸尾の交差点にある温泉郷の入口の市場。温泉の蒸気で作る温泉たまご（100円）と、100円の足湯があります。",
+   "desc_en": "The market at the Maruo crossroads at the entrance to the spa villages, with eggs steamed by the hot springs (¥100) and a ¥100 foot bath.",
+   "mins": 30,
+   "cost_ja": "足湯100円（子ども50円）、温泉たまご100円",
+   "cost_en": "Foot bath ¥100 (children ¥50); onsen egg ¥100",
+   "fee": 100,
+   "when_ja": "足湯は火曜休み",
+   "when_en": "Foot bath closed Tuesdays",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Kirishima Onsen",
+   "wikipedia_en": "Kirishima, Kagoshima",
+   "lat": 31.8931,
+   "lon": 130.8271
+  },
+  {
+   "id": "maruotaki",
+   "name_ja": "丸尾滝",
+   "name_en": "Maruo Falls",
+   "type": "nature",
+   "desc_ja": "高さ23m・幅16mの滝。上流の温泉の湯が集まって流れ落ちる「温泉の滝」で、滝つぼが青く見えることも。冬は湯気が立ちます。",
+   "desc_en": "A 23 m-high, 16 m-wide waterfall fed by hot-spring water from upstream, so the pool can look blue and it steams in winter.",
+   "mins": 20,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "いつでも（冬の朝は湯気）",
+   "when_en": "Any time (steam on winter mornings)",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Maruo Falls Kirishima",
+   "wikipedia_en": "Kirishima, Kagoshima",
+   "lat": 31.8931,
+   "lon": 130.8271
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  2
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   2500
+  ],
+  "dinner": [
+   2500,
+   6000
+  ],
+  "drink": [
+   500,
+   800
+  ],
+  "cafe": [
+   500,
+   900
+  ]
+ },
+ "local_take_ja": "朝に霧島神宮を参拝し、昼に黒豚料理、丸尾で温泉たまごと足湯、夕方に新湯や硫黄谷の硫黄泉という順路が組みやすい一日です。",
+ "local_take_en": "A practical day runs from Kirishima Jingu in the morning to Kurobuta pork at lunch, an onsen egg and foot bath at Maruo, and the sulphur springs of Shinyu or Iodani in the evening.",
+ "good_to_know_ja": [
+  "霧島神宮駅から霧島いわさきホテル行きのバスで「霧島神宮」まで約15分、「丸尾」まで約28分",
+  "嘉例川駅の駅弁「百年の旅物語 かれい川」は土日祝だけ、10時頃から数量限定"
+ ],
+ "good_to_know_en": [
+  "From Kirishima-Jingu Station, buses for Kirishima Iwasaki Hotel reach 'Kirishima Jingu' in about 15 min and 'Maruo' in about 28 min",
+  "Kareigawa Station's ekiben is sold only on weekends and holidays, from about 10:00 in limited numbers"
+ ],
+ "sources": [
+  "https://www.knt.co.jp/travelguide/kokunai/111/",
+  "https://www.mapple.net/article/15332/",
+  "https://rurubu.jp/andmore/spot/80041939",
+  "https://rurubu.jp/andmore/spot/80041979",
+  "https://www.jeepe.jp/ja/articles/kareigawa-station-2598",
+  "https://www.data.jma.go.jp/vois/data/report/activity_info/551.html"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

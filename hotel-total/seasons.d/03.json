@@ -1,0 +1,113 @@
+{
+ "short_ja": "お水取り・桜前線の始まり・春休み",
+ "short_en": "Omizutori, the first cherry blossoms, spring break",
+ "lead_ja": "3月は奈良・東大寺のお水取りで始まり、月の後半に九州・四国・東京・名古屋・京都・大阪で桜が咲き始めます（平年の開花は福岡・高知3月22日、東京・名古屋3月24日、大阪3月27日）。梅と早咲きの桜が終わり、桜の名所と宿がもっとも混み合う時期に入ります。大阪では大相撲三月場所、東京では東京マラソンがあります。",
+ "lead_en": "March opens with Omizutori at Todaiji in Nara; in the second half cherry blossoms open in Kyushu, Shikoku, Tokyo, Nagoya, Kyoto and Osaka (average first-bloom dates: Fukuoka and Kochi 22 March, Tokyo and Nagoya 24 March, Osaka 27 March). Plum and early cherries give way to the main bloom, when blossom spots and hotels are at their busiest. Osaka hosts the March sumo tournament and Tokyo its marathon.",
+ "wear_ja": "寒い日と暖かい日が入れ替わる時期で、脱ぎ着しやすい上着を。夜桜は冷えるため、もう1枚あると安心です。",
+ "wear_en": "Cold and mild days alternate — bring layers you can take off. Evening blossom viewing gets chilly, so pack an extra layer.",
+ "book_ja": "桜の見頃の週末と春分の日の3連休（2027年は3月20〜22日）は、京都・東京の宿が早く埋まります。開花予想は1月中旬から各社が発表します。",
+ "book_en": "Blossom-peak weekends and the Vernal Equinox long weekend (20–22 March 2027) fill Kyoto and Tokyo hotels early. Bloom forecasts are published from mid-January.",
+ "items": [
+  {
+   "id": "sakura-front",
+   "cat": "nature",
+   "region": "all",
+   "pick": true,
+   "feature": "sakura",
+   "name_ja": "桜前線（九州・四国・本州の平野部）",
+   "name_en": "The cherry-blossom front (Kyushu, Shikoku, mainland lowlands)",
+   "when_ja": "平年の開花：福岡・高知3月22日、東京・名古屋3月24日、広島3月25日、鹿児島3月26日、大阪3月27日。満開は開花のおよそ1週間後",
+   "when_en": "Average first bloom: Fukuoka & Kochi 22 Mar, Tokyo & Nagoya 24 Mar, Hiroshima 25 Mar, Kagoshima 26 Mar, Osaka 27 Mar. Full bloom about a week later",
+   "kind": "typical",
+   "what_ja": "気象庁の平年値（1991〜2020年の平均）。年によって1週間以上前後します。各地の名所と見頃の目安は桜の特集にまとめています。",
+   "what_en": "Japan Meteorological Agency averages (1991–2020); actual dates shift by a week or more. Spots and timing by region are in the cherry-blossom feature.",
+   "src": [
+    "https://weathernews.jp/sakura/news/kaikaforecast/",
+    "https://www.data.jma.go.jp/sakura/data/sakura003_04.html",
+    "https://www.jma-net.go.jp/takamatsu/3_bousai/shizengenshou/kikou/change_shikoku/sakura/change_shikoku_sakura.html"
+   ]
+  },
+  {
+   "id": "omizutori",
+   "cat": "festival",
+   "region": "kansai",
+   "ref": "nara/calendar/omizutori",
+   "kind": "rule",
+   "pick": true
+  },
+  {
+   "id": "sumo-haru",
+   "cat": "event",
+   "region": "kansai",
+   "ref": "namba/calendar/sumo",
+   "kind": "announced",
+   "start": "2027-03-14",
+   "end": "2027-03-28"
+  },
+  {
+   "id": "tokyo-marathon",
+   "cat": "event",
+   "region": "kanto",
+   "area": "shinjuku",
+   "areas": [
+    "tokyo-station",
+    "asakusa"
+   ],
+   "name_ja": "東京マラソン2027",
+   "name_en": "Tokyo Marathon 2027",
+   "when_ja": "2027年3月7日（日）。定員4万人",
+   "when_en": "Sun 7 March 2027; 40,000 runners",
+   "kind": "announced",
+   "start": "2027-03-07",
+   "end": "2027-03-07",
+   "what_ja": "都庁前をスタートし、東京駅前の行幸通りがフィニッシュ。前回はスタート周辺で6時ごろ、フィニッシュ周辺で7時ごろから交通規制が始まり、コースは車で横断できませんでした。当日の朝はタクシーやバスの移動を避け、地下鉄を使います。",
+   "what_en": "Starts at the Tokyo Metropolitan Government Building and finishes on Gyoko-dori in front of Tokyo Station. Last time, road closures began around 6:00 near the start and 7:00 near the finish, and vehicles could not cross the course. On the morning, use the subway rather than taxis or buses.",
+   "src": [
+    "https://www.marathon.tokyo/media/press-release/pdf/8853873af9463fc16da0fa0e4279388f7ae5a144.pdf",
+    "https://www.watch.impress.co.jp/docs/news/2089186.html"
+   ]
+  },
+  {
+   "id": "shunbun",
+   "cat": "caution",
+   "region": "all",
+   "name_ja": "春分の日の3連休",
+   "name_en": "Vernal Equinox long weekend",
+   "when_ja": "2027年は3月20日（土）〜22日（月・振替休日）",
+   "when_en": "Sat 20 – Mon 22 March 2027 (substitute holiday)",
+   "kind": "announced",
+   "start": "2027-03-20",
+   "end": "2027-03-22",
+   "what_ja": "春分の日（21日）が日曜のため翌22日が休みになり、3連休になります。お彼岸の墓参りと桜の見頃の始まりが重なり、新幹線・観光地が混みます。",
+   "what_en": "The equinox (21st) falls on a Sunday, so Monday the 22nd is a substitute holiday. Higan grave visits and the start of the blossom season make trains and sights busy.",
+   "src": [
+    "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
+   ]
+  },
+  {
+   "id": "kawazu3",
+   "cat": "nature",
+   "region": "kanto",
+   "mref": "02/kawazu"
+  },
+  {
+   "id": "mito3",
+   "cat": "nature",
+   "region": "kanto",
+   "mref": "02/mito-ume"
+  },
+  {
+   "id": "shiozake",
+   "cat": "caution",
+   "region": "kanto",
+   "ref": "kamakura/calendar/shirasu-ban"
+  },
+  {
+   "id": "torokko-new",
+   "cat": "event",
+   "region": "kansai",
+   "ref": "arashiyama/calendar/torokko-new"
+  }
+ ],
+ "checked": "2026-12-30"
+}

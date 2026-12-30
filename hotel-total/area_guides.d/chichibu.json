@@ -1,0 +1,139 @@
+{
+ "tagline_ja": "12月の秩父夜祭の屋台と冬花火、春の芝桜、長瀞の川下り、豚みそ丼とわらじかつ",
+ "tagline_en": "The December night festival's floats and winter fireworks, spring moss phlox, river boats at Nagatoro, and Chichibu's pork-miso and waraji cutlet bowls",
+ "intro_ja": "秩父は、埼玉県西部の山に囲まれた盆地の町です。12月2・3日の秩父夜祭は日本三大曳山祭の一つで、提灯を灯した屋台と冬の花火で知られます。4月中旬〜5月初めは羊山公園の芝桜の丘、北の長瀞では荒川をくだるライン下り。食べ物は野さかの豚みそ丼と、わらじのように大きいカツの「わらじかつ丼」。西武線の西武秩父駅と秩父鉄道の秩父駅が町の入口です。",
+ "intro_en": "Chichibu is a basin town ringed by mountains in western Saitama. Its night festival on 2–3 December is one of Japan's three great float festivals, famous for lantern-lit floats and winter fireworks. From mid-April to early May the Hitsujiyama hill turns pink with moss phlox, and to the north boats run down the Arakawa at Nagatoro. Eat Nosaka's pork-miso bowl and the sandal-sized 'waraji katsu' cutlets. The gateways are Seibu-Chichibu Station (Seibu line) and Chichibu Station (Chichibu Railway).",
+ "known_for": [
+  "festivals",
+  "nature",
+  "local-food"
+ ],
+ "feel": {
+  "price": 1,
+  "pace": "calm",
+  "night": "quiet",
+  "best_time_ja": "12月2・3日の夜祭、4月中旬〜5月初めの芝桜",
+  "best_time_en": "The night festival on 2–3 December; moss phlox mid-April to early May"
+ },
+ "stay_if_ja": [
+  "夜祭の花火を最後まで見たい",
+  "長瀞と秩父を2日かけて回りたい"
+ ],
+ "stay_if_en": [
+  "You want to watch the festival fireworks to the end",
+  "You want two days for Nagatoro and Chichibu"
+ ],
+ "skip_if_ja": [
+  "夜祭の日に宿を取らずに混雑の中を往復する"
+ ],
+ "skip_if_en": [
+  "You'd do the festival as a crowded day trip with no room booked"
+ ],
+ "highlights": [
+  {
+   "id": "yomatsuri",
+   "name_ja": "秩父夜祭と秩父神社",
+   "name_en": "Chichibu Night Festival and Chichibu Shrine",
+   "type": "culture",
+   "desc_ja": "12月2日が宵宮、3日が大祭。提灯の屋台が曳かれ、3日は冬の花火。秩父神社は秩父鉄道の秩父駅から徒歩約3分。",
+   "desc_en": "Eve on 2 December, main day on the 3rd: lantern-lit floats are hauled through town and fireworks light the winter sky. Chichibu Shrine is about 3 min from Chichibu Station.",
+   "mins": 180,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "12月2・3日",
+   "when_en": "2–3 December",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Chichibu Night Festival",
+   "wikipedia_en": "Chichibu Night Festival",
+   "lat": 35.9975,
+   "lon": 139.085
+  },
+  {
+   "id": "shibazakura",
+   "name_ja": "羊山公園 芝桜の丘",
+   "name_en": "Hitsujiyama Park moss phlox",
+   "type": "nature",
+   "desc_ja": "4月中旬〜5月初めに丘が芝桜で染まる。",
+   "desc_en": "The hill turns pink with moss phlox from mid-April to early May.",
+   "mins": 90,
+   "cost_ja": "大人300円（500円の掲載も）、中学生以下無料",
+   "cost_en": "Adults ¥300 (some list ¥500); under-16s free",
+   "fee": 300,
+   "when_ja": "見頃の期間 8:00〜17:00",
+   "when_en": "8:00–17:00 in season",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Hitsujiyama Park shibazakura",
+   "wikipedia_en": "Hitsujiyama Park",
+   "lat": 35.987,
+   "lon": 139.095
+  },
+  {
+   "id": "nagatoro",
+   "name_ja": "長瀞ライン下り",
+   "name_en": "Nagatoro river boats",
+   "type": "nature",
+   "desc_ja": "荒川を船でくだる。A・Bコース各約3km、約20分。",
+   "desc_en": "Boats down the Arakawa: courses A and B, each about 3 km and 20 min.",
+   "mins": 60,
+   "cost_ja": "大人2,000円（繁忙期2,200円）",
+   "cost_en": "Adults ¥2,000 (¥2,200 peak)",
+   "fee": 2000,
+   "when_ja": "3月上旬〜12月上旬 9:00〜16:00ごろ（1〜2月はこたつ舟）",
+   "when_en": "Early March–early December, 9:00–about 16:00 (kotatsu boats Jan–Feb)",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Nagatoro river boat",
+   "wikipedia_en": "Nagatoro, Saitama",
+   "lat": 36.1,
+   "lon": 139.11
+  }
+ ],
+ "half_day": [
+  1,
+  0
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   1800
+  ],
+  "dinner": [
+   2000,
+   4000
+  ],
+  "drink": [
+   500,
+   800
+  ],
+  "cafe": [
+   500,
+   1000
+  ]
+ },
+ "local_take_ja": "昼食の定番は野さかの豚みそ丼か、わらじかつ丼。春は羊山公園の芝桜、夏は長瀞のライン下り。12月3日は昼に屋台芝居、19時30分から羊山公園で花火が上がります。",
+ "local_take_en": "The classic lunches are Nosaka's pork-miso bowl and waraji katsu. Hitsujiyama's moss phlox peaks in spring and Nagatoro's boats run through summer. On 3 December the float theatre is at midday and fireworks rise over Hitsujiyama from 19:30.",
+ "good_to_know_ja": [
+  "秩父神社へは西武秩父駅から徒歩約10分、秩父鉄道の秩父駅から約3分",
+  "長瀞ライン下りは増水で運休することがある"
+ ],
+ "good_to_know_en": [
+  "Chichibu Shrine is about 10 min from Seibu-Chichibu or 3 min from Chichibu Station",
+  "Nagatoro boats stop when the river is high"
+ ],
+ "sources": [
+  "https://hugkum.sho.jp/?p=544100",
+  "https://bestcalendar.jp/press/166252",
+  "https://tabi-mag.jp/hitsujiyama-shibazakura/",
+  "https://kaibutsu-blog.com/?p=2694",
+  "https://allabout.co.jp/gm/gc/474364"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

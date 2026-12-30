@@ -1,0 +1,633 @@
+{
+ "town_ja": [
+  "野沢温泉は長野県北部の温泉の村。13の外湯と麻釜、背後の野沢温泉スキー場の村です。",
+  "東京から北陸新幹線「はくたか」で飯山駅まで約1時間40分（全列車が停まるわけではありません）。飯山駅から直通バス「野沢温泉ライナー」で約25分、大人600円。",
+  "食は野沢菜漬け、温泉まんじゅう、麻釜で茹でる温泉卵。"
+ ],
+ "town_en": [
+  "Nozawa Onsen is a spa village in northern Nagano, with 13 public baths, the Ogama spring and the ski resort above it.",
+  "From Tokyo, the Hokuriku Shinkansen 'Hakutaka' reaches Iiyama in about 1 h 40 min (not every train stops). The direct 'Nozawa Onsen Liner' bus takes about 25 min from Iiyama, ¥600.",
+  "Eat nozawana pickles, onsen manju, and eggs boiled in the hot spring."
+ ],
+ "sight_notes": {
+  "sotoyu": {
+   "tip_ja": "大湯は村の中心。あつ湯とぬる湯に分かれているので、熱ければぬる湯へ。タオルと小銭を持って歩きます。",
+   "tip_en": "Oyu is in the village centre, with a hot and a cooler pool — try the cooler one first. Carry a towel and coins.",
+   "miss_ja": "真湯・滝の湯・横落の湯・十王堂の湯は時間が違います。外湯にはシャンプーや石けんはありません。",
+   "miss_en": "Shinyu, Takinoyu, Yokochi and Juodo keep different hours; there's no soap or shampoo in the public baths.",
+   "src": [
+    "https://nozawakanko.jp/about/hot_spring/sotoyu/",
+    "https://kankoujp.com/nozawa-onsen-outdoor-baths/",
+    "https://tabi-route-memo.com/articles/nozawa-onsen-sotoyu-guide/"
+   ]
+  },
+  "ogama": {
+   "tip_ja": "大湯から坂を上がって数分。湯気の上がる釜で村の人が野菜を茹でる様子を外から。",
+   "tip_en": "A few minutes uphill from Oyu; watch villagers boil vegetables in the steaming pools from outside.",
+   "miss_ja": "約90度の高温で観光客は立ち入り禁止。撮影は人を写さないように。",
+   "miss_en": "At about 90°C it's off-limits to visitors; photograph without catching the villagers.",
+   "src": [
+    "https://www.tabicocolo.com/article/0200-nozawaonsen-ogama.html",
+    "https://writing-support-service.com/nozawa-onsen-ogama/"
+   ]
+  },
+  "ski": {
+   "tip_ja": "温泉街から歩いてゴンドラ乗り場へ。ナイターは大人2,850円（開催日のみ）。",
+   "tip_en": "Walk from the spa streets to the gondola; night skiing ¥2,850 on operating nights.",
+   "miss_ja": "2026-27の通常期の1日券は7,800円、4時間券6,700円。",
+   "miss_en": "2026–27 regular-season day pass ¥7,800, 4-hour ¥6,700.",
+   "src": [
+    "https://kankoujp.com/nozawa-onsen-ski-resort/",
+    "https://www.skiinsky.com/ja/nozawa/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "oyu",
+   "band": "walk",
+   "name_ja": "大湯",
+   "name_en": "Oyu bathhouse",
+   "kind_label_ja": "江戸からの湯屋建築",
+   "kind_label_en": "Edo-style bathhouse",
+   "lat": 36.9213,
+   "lon": 138.4466,
+   "min": 3,
+   "what_ja": "村のシンボルの外湯。江戸時代から変わらない湯屋建築で、あつ湯とぬる湯。",
+   "what_en": "The village's emblem bathhouse, unchanged in form since Edo, with hot and cooler pools.",
+   "do_ja": [
+    "ぬる湯から入る"
+   ],
+   "do_en": [
+    "Start in the cooler pool"
+   ],
+   "route_ja": "野沢温泉のバス停から温泉街を歩いて数分",
+   "route_en": "A few minutes' walk from the bus stop",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "Walkable",
+   "last_ja": "4〜11月 5:00〜23:00、12〜3月 6:00〜23:00",
+   "last_en": "5:00–23:00 Apr–Nov, 6:00–23:00 Dec–Mar",
+   "cost_ja": "寸志",
+   "cost_en": "A coin in the box",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://nozawakanko.jp/",
+    "https://nozawakanko.jp/about/hot_spring/sotoyu/"
+   ]
+  },
+  {
+   "id": "ogama-nb",
+   "band": "walk",
+   "name_ja": "麻釜",
+   "name_en": "Ogama",
+   "kind_label_ja": "村の台所",
+   "kind_label_en": "The village kitchen",
+   "lat": 36.9228,
+   "lon": 138.4459,
+   "min": 5,
+   "what_ja": "約90度の湯で村の人が野菜や卵を茹でる釜。",
+   "what_en": "Pools of about 90°C where villagers boil vegetables and eggs.",
+   "do_ja": [
+    "外から見学"
+   ],
+   "do_en": [
+    "Watch from outside"
+   ],
+   "route_ja": "野沢温泉ライナーの終点から大湯へ、坂を上がって徒歩数分",
+   "route_en": "From the Nozawa Onsen Liner terminus walk to Oyu, then a few minutes uphill",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "Walkable",
+   "last_ja": "いつでも見学可",
+   "last_en": "Viewable any time",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.tabicocolo.com/article/0200-nozawaonsen-ogama.html",
+    "https://writing-support-service.com/nozawa-onsen-ogama/"
+   ]
+  },
+  {
+   "id": "shosendo",
+   "band": "walk",
+   "name_ja": "松泉堂",
+   "name_en": "Shosendo",
+   "kind_label_ja": "温泉まんじゅう",
+   "kind_label_en": "Onsen manju",
+   "lat": 36.9226,
+   "lon": 138.4462,
+   "min": 5,
+   "what_ja": "麻釜の近くの温泉まんじゅうの店。",
+   "what_en": "Onsen manju maker near Ogama.",
+   "do_ja": [
+    "温泉まんじゅう"
+   ],
+   "do_en": [
+    "Onsen manju"
+   ],
+   "route_ja": "野沢温泉ライナーの終点から麻釜のそばまで徒歩数分",
+   "route_en": "Walk from the Nozawa Onsen Liner terminus to Ogama",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "Walkable",
+   "last_ja": "8:30〜16:00ごろ、水曜休み",
+   "last_en": "About 8:30–16:00; closed Wednesdays",
+   "cost_ja": "まんじゅう1個から",
+   "cost_en": "By the piece",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80020515",
+    "https://wondersnow.net/general/20250205shosendo-onsenmanju.html"
+   ]
+  },
+  {
+   "id": "fukiya",
+   "band": "walk",
+   "name_ja": "フキヤ商店",
+   "name_en": "Fukiya Shoten",
+   "kind_label_ja": "創業100年の温泉まんじゅうと野沢菜",
+   "kind_label_en": "Century-old manju & pickle shop",
+   "lat": 36.9218,
+   "lon": 138.447,
+   "min": 4,
+   "what_ja": "創業100年の温泉まんじゅうの製造直売と野沢菜漬け。",
+   "what_en": "A century-old maker of onsen manju, also selling nozawana pickles.",
+   "do_ja": [
+    "温泉まんじゅう",
+    "野沢菜漬け"
+   ],
+   "do_en": [
+    "Onsen manju",
+    "Nozawana pickles"
+   ],
+   "route_ja": "野沢温泉ライナーの終点から温泉街を徒歩数分",
+   "route_en": "A few minutes' walk from the Nozawa Onsen Liner terminus",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "Walkable",
+   "last_ja": "夏 8:00〜20:30、冬 9:00〜21:30（休みは掲載で差あり）",
+   "last_en": "Summer 8:00–20:30, winter 9:00–21:30 (closing days vary by source)",
+   "cost_ja": "店で確認",
+   "cost_en": "Check in store",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://nozawakanko.jp/spot/spot635/",
+    "https://fukiya-nozawaonsen.jp/"
+   ]
+  },
+  {
+   "id": "nagano",
+   "band": "90",
+   "area": "nagano",
+   "name_ja": "長野（善光寺）",
+   "name_en": "Nagano (Zenko-ji)",
+   "kind_label_ja": "善光寺の門前町",
+   "kind_label_en": "Temple town",
+   "lat": 36.6617,
+   "lon": 138.1876,
+   "min": 50,
+   "what_ja": "善光寺のお戒壇巡りと門前のそば。",
+   "what_en": "Zenko-ji's dark passage and soba by the gate.",
+   "do_ja": [
+    "善光寺"
+   ],
+   "do_en": [
+    "Zenko-ji"
+   ],
+   "route_ja": "野沢温泉ライナーで飯山駅、北陸新幹線で長野駅",
+   "route_en": "Nozawa Onsen Liner to Iiyama, then the Hokuriku Shinkansen",
+   "freq_ja": "ライナーは1日10本ほど（冬）",
+   "freq_en": "About 10 Liner buses a day in winter",
+   "last_ja": "冬の野沢温泉発の最終ライナーは19:35",
+   "last_en": "Last winter Liner from Nozawa 19:35",
+   "cost_ja": "ライナー600円＋新幹線",
+   "cost_en": "¥600 Liner + shinkansen",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://nozawaonsen.info/nozawa-onsen-liner/",
+    "https://jr-group.jp/hakutaka-stop/"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "manju",
+   "name_ja": "温泉まんじゅう",
+   "name_en": "Onsen manju",
+   "what_ja": "温泉街の名物の蒸しまんじゅう。松泉堂とフキヤ商店が二大店。",
+   "what_en": "The spa town's steamed buns; Shosendo and Fukiya are the two names.",
+   "order_ja": "温泉まんじゅう（ばら売り）",
+   "order_en": "Onsen manju by the piece",
+   "where_ja": "松泉堂（麻釜そば）、フキヤ商店",
+   "where_en": "Shosendo (by Ogama); Fukiya",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80020515",
+    "https://nozawakanko.jp/spot/spot635/"
+   ]
+  },
+  {
+   "id": "nozawana",
+   "name_ja": "野沢菜",
+   "name_en": "Nozawana",
+   "what_ja": "信州の漬け菜。村では野沢菜の丼や担々麺も。",
+   "what_en": "Shinshu's pickled greens, also served in rice bowls and tantanmen here.",
+   "order_ja": "野沢菜漬け、野沢菜坦々麺（三井食堂）",
+   "order_en": "Nozawana pickles; nozawana tantanmen at Mitsui Shokudo",
+   "where_ja": "フキヤ商店、三井食堂、ビリケン食堂",
+   "where_en": "Fukiya; Mitsui Shokudo; Biliken Shokudo",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://nozawakanko.jp/spot/spot635/",
+    "https://travel.ava-intel.com/feature/domestic/nagano-nozawaonsen-tabearuki/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "shosendo-shop",
+   "cat": "sweets",
+   "name_ja": "松泉堂",
+   "name_en": "Shosendo",
+   "why_ja": "麻釜そばの温泉まんじゅう。",
+   "why_en": "Onsen manju by Ogama.",
+   "order_ja": "温泉まんじゅう",
+   "order_en": "Onsen manju",
+   "hours_ja": "8:30〜16:00（17:00の掲載も）",
+   "hours_en": "8:30–16:00 (some list 17:00)",
+   "closed_ja": "水曜",
+   "station_ja": "麻釜のそば（大湯から徒歩数分）",
+   "station_en": "By Ogama, a few minutes from Oyu",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80020515",
+    "https://wondersnow.net/general/20250205shosendo-onsenmanju.html"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "fukiya-shop",
+   "cat": "souvenir",
+   "name_ja": "フキヤ商店",
+   "name_en": "Fukiya Shoten",
+   "why_ja": "創業100年、温泉まんじゅうの製造直売と野沢菜漬け。",
+   "why_en": "Century-old manju maker with nozawana pickles.",
+   "order_ja": "温泉まんじゅう、野沢菜漬け",
+   "order_en": "Manju; nozawana",
+   "hours_ja": "夏 8:00〜20:30、冬 9:00〜21:30",
+   "hours_en": "Summer 8:00–20:30; winter 9:00–21:30",
+   "closed_ja": "掲載で差あり（無休／火曜）",
+   "station_ja": "温泉街の中",
+   "station_en": "In the spa streets",
+   "src": [
+    "https://nozawakanko.jp/spot/spot635/",
+    "https://fukiya-nozawaonsen.jp/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "mitsui",
+   "cat": "food",
+   "name_ja": "三井食堂",
+   "name_en": "Mitsui Shokudo",
+   "why_ja": "野沢菜坦々麺の食堂。",
+   "why_en": "Known for nozawana tantanmen.",
+   "order_ja": "野沢菜坦々麺",
+   "order_en": "Nozawana tantanmen",
+   "hours_ja": "店で確認",
+   "hours_en": "Check hours",
+   "station_ja": "温泉街",
+   "station_en": "In the village",
+   "src": [
+    "https://travel.ava-intel.com/feature/domestic/nagano-nozawaonsen-tabearuki/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  }
+ ],
+ "calendar": [
+  {
+   "id": "dosojin",
+   "months": [
+    1
+   ],
+   "name_ja": "野沢温泉の道祖神祭り",
+   "name_en": "Nozawa Dosojin Fire Festival",
+   "when_ja": "1月13〜15日（火祭りは2027年1月15日（金）の夜）",
+   "when_en": "13–15 January (the fire battle on the night of Fri 15 Jan 2027)",
+   "what_ja": "日本三大火祭りのひとつ。社殿をめぐる火の攻防。入場券は村民と村の宿泊者だけに配られます。",
+   "what_en": "One of Japan's three great fire festivals: a battle of flames around a wooden shrine. Tickets go only to villagers and overnight guests.",
+   "src": [
+    "https://nozawakanko.jp/event/event-12132/",
+    "https://japan-festivals.com/nozawa-onsen-dosojin-matsuri-2027/",
+    "https://gourmetpress.net/1500541/"
+   ]
+  },
+  {
+   "id": "ski",
+   "months": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "name_ja": "スキーシーズン",
+   "name_en": "Ski season",
+   "when_ja": "12〜3月",
+   "when_en": "December–March",
+   "what_ja": "1日券7,800円、ナイター2,850円（2026-27）。",
+   "what_en": "Day pass ¥7,800, night ¥2,850 (2026–27).",
+   "src": [
+    "https://kankoujp.com/nozawa-onsen-ski-resort/",
+    "https://www.skiinsky.com/ja/nozawa/"
+   ]
+  },
+  {
+   "id": "summer-hours",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "name_ja": "外湯の夏時間",
+   "name_en": "Summer bath hours",
+   "when_ja": "4〜11月",
+   "when_en": "April–November",
+   "what_ja": "多くの外湯が朝5:00から開きます（12〜3月は6:00から）。",
+   "what_en": "Most public baths open from 5:00 (6:00 in Dec–Mar).",
+   "src": [
+    "https://kankoujp.com/nozawa-onsen-outdoor-baths/"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "hot",
+   "text_ja": "外湯の湯は熱めです。「大湯」はあつ湯とぬる湯に分かれています。湯を水でうめすぎないのが村のマナーです。",
+   "text_en": "The public baths run hot ; Oyu has a hot and a cooler pool. Over-cooling the water with cold tap water is considered poor manners.",
+   "src": [
+    "https://nozawakanko.jp/about/hot_spring/sotoyu/",
+    "https://kankoujp.com/nozawa-onsen-outdoor-baths/"
+   ]
+  },
+  {
+   "id": "liner",
+   "text_ja": "冬（2026年12月1日〜2027年3月31日）の野沢温泉発の最終ライナーは19:35。新幹線と接続しない便もあります。",
+   "text_en": "In winter (1 Dec 2026–31 Mar 2027) the last Liner leaves Nozawa at 19:35, and not every bus meets a shinkansen.",
+   "src": [
+    "https://nozawaonsen.info/nozawa-onsen-liner/"
+   ]
+  },
+  {
+   "id": "hakutaka",
+   "text_ja": "北陸新幹線「はくたか」は飯山を通過する列車があります。乗る前に停車駅を確認。",
+   "text_en": "Some 'Hakutaka' shinkansen skip Iiyama — check the stops before boarding.",
+   "src": [
+    "https://jr-group.jp/hakutaka-stop/",
+    "https://hokurikushinkansen.jp/trains/hakutaka/"
+   ]
+  },
+  {
+   "id": "dosojin-ticket",
+   "text_ja": "道祖神祭り（1月15日）の入場券は村の宿泊者だけ。日帰りでは入場できず、村の宿は早くに埋まります。",
+   "text_en": "Dosojin festival (15 January) tickets go only to overnight guests ; day visitors cannot enter, and village lodging books up early.",
+   "src": [
+    "https://japan-festivals.com/nozawa-onsen-dosojin-matsuri-2027/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "sotoyu",
+   "kind": "full",
+   "title_ja": "外湯めぐりの1日",
+   "title_en": "A day of bath-hopping",
+   "steps": [
+    {
+     "t": "9:30",
+     "x_ja": "飯山駅から野沢温泉ライナー（600円、約25分）",
+     "x_en": "Nozawa Onsen Liner from Iiyama (¥600, about 25 min)"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "大湯のぬる湯（寸志）",
+     "x_en": "Oyu's cooler pool (a coin in the box)"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "麻釜を外から見学、松泉堂で温泉まんじゅう（水曜休み）",
+     "x_en": "Ogama from outside, manju at Shosendo (closed Wed)"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "三井食堂で野沢菜坦々麺",
+     "x_en": "Nozawana tantanmen at Mitsui Shokudo"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "ほかの外湯を2〜3か所、フキヤで土産",
+     "x_en": "Two or three more baths, gifts at Fukiya"
+    }
+   ],
+   "src": [
+    "https://nozawaonsen.info/nozawa-onsen-liner/",
+    "https://nozawakanko.jp/about/hot_spring/sotoyu/",
+    "https://www.tabicocolo.com/article/0200-nozawaonsen-ogama.html",
+    "https://rurubu.jp/andmore/spot/80020515",
+    "https://travel.ava-intel.com/feature/domestic/nagano-nozawaonsen-tabearuki/",
+    "https://nozawakanko.jp/spot/spot635/"
+   ]
+  },
+  {
+   "id": "ski",
+   "kind": "kids",
+   "title_ja": "冬のスキーと外湯（子ども連れ）",
+   "title_en": "Ski and bath day (with kids)",
+   "steps": [
+    {
+     "t": "8:30",
+     "x_ja": "温泉街から歩いてゴンドラへ、1日券7,800円",
+     "x_en": "Walk to the gondola; day pass ¥7,800"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "大湯で温まる（12〜3月は6:00〜23:00）",
+     "x_en": "Warm up at Oyu (6:00–23:00 Dec–Mar)"
+    },
+    {
+     "t": "17:00",
+     "x_ja": "フキヤで温泉まんじゅう",
+     "x_en": "Onsen manju at Fukiya"
+    }
+   ],
+   "src": [
+    "https://kankoujp.com/nozawa-onsen-ski-resort/",
+    "https://nozawakanko.jp/about/hot_spring/sotoyu/",
+    "https://nozawakanko.jp/spot/spot635/"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "外湯の夜",
+   "title_en": "Bathhouse evening",
+   "steps": [
+    {
+     "t": "18:00",
+     "x_ja": "宿で夕食",
+     "x_en": "Dinner at the inn"
+    },
+    {
+     "t": "20:00",
+     "x_ja": "灯りのともる大湯へ（23:00まで）",
+     "x_en": "Lamp-lit Oyu (until 23:00)"
+    },
+    {
+     "t": "21:00",
+     "x_ja": "麻釜の湯気を見て宿へ",
+     "x_en": "Past Ogama's steam back to the inn"
+    }
+   ],
+   "src": [
+    "https://nozawakanko.jp/about/hot_spring/sotoyu/",
+    "https://www.tabicocolo.com/article/0200-nozawaonsen-ogama.html"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-oyu",
+   "name_ja": "大湯の湯屋",
+   "name_en": "Oyu bathhouse",
+   "text_ja": "江戸時代からの湯屋建築。",
+   "text_en": "The Edo-style bathhouse.",
+   "best_ja": "雪の夜",
+   "best_en": "Snowy nights",
+   "src": [
+    "https://nozawakanko.jp/"
+   ]
+  },
+  {
+   "id": "v-ogama",
+   "name_ja": "麻釜の湯気",
+   "name_en": "Ogama's steam",
+   "text_ja": "約90度の湯から上がる湯気。",
+   "text_en": "Steam rising from 90°C pools.",
+   "best_ja": "冬の朝",
+   "best_en": "Winter mornings",
+   "src": [
+    "https://www.tabicocolo.com/article/0200-nozawaonsen-ogama.html"
+   ]
+  },
+  {
+   "id": "v-dosojin",
+   "name_ja": "道祖神祭りの火",
+   "name_en": "Dosojin fire",
+   "text_ja": "社殿をめぐる火の攻防。",
+   "text_en": "Flames around the shrine.",
+   "best_ja": "1月15日の夜",
+   "best_en": "Night of 15 January",
+   "src": [
+    "https://nozawakanko.jp/event/event-12132/"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "st-oyu",
+   "name_ja": "大湯まわりの温泉街",
+   "name_en": "Around Oyu",
+   "text_ja": "大湯を中心にフキヤ商店などの土産店と宿が並びます。",
+   "text_en": "Shops such as Fukiya and inns cluster around Oyu.",
+   "src": [
+    "https://nozawakanko.jp/"
+   ]
+  }
+ ],
+ "baths": [
+  {
+   "id": "b-oyu",
+   "name_ja": "大湯",
+   "name_en": "Oyu",
+   "text_ja": "あつ湯とぬる湯。",
+   "text_en": "Hot and cooler pools.",
+   "cost_ja": "寸志",
+   "hours_ja": "4〜11月 5:00〜23:00、12〜3月 6:00〜23:00",
+   "closed_ja": "なし",
+   "src": [
+    "https://nozawakanko.jp/about/hot_spring/sotoyu/",
+    "https://nozawakanko.jp/"
+   ]
+  },
+  {
+   "id": "b-yokochi",
+   "name_ja": "横落の湯",
+   "name_en": "Yokochi-no-yu",
+   "text_ja": "時間が他と違う外湯のひとつ。",
+   "text_en": "One of the baths with different hours.",
+   "cost_ja": "寸志",
+   "hours_ja": "6:00〜23:00",
+   "closed_ja": "なし",
+   "src": [
+    "https://kankoujp.com/nozawa-onsen-outdoor-baths/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-oyu",
+   "text_ja": "バスの前に大湯に一湯（寸志）。",
+   "text_en": "One dip at Oyu before your bus.",
+   "src": [
+    "https://nozawakanko.jp/about/hot_spring/sotoyu/"
+   ]
+  },
+  {
+   "id": "mh-manju",
+   "text_ja": "松泉堂で温泉まんじゅう（水曜休み）。",
+   "text_en": "Manju at Shosendo (closed Wed).",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80020515"
+   ]
+  },
+  {
+   "id": "mh-ogama",
+   "text_ja": "麻釜の湯気を見に（約30分）。",
+   "text_en": "See the steam at Ogama (about 30 min).",
+   "src": [
+    "https://writing-support-service.com/nozawa-onsen-ogama/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-slope",
+   "text_ja": "麻釜は大湯から坂を上がった先。冬（12〜3月）は道が凍るので滑りにくい靴を。",
+   "text_en": "Ogama is uphill from Oyu; in winter (Dec–Mar) the lanes ice over, so wear grippy shoes.",
+   "src": [
+    "https://writing-support-service.com/nozawa-onsen-ogama/"
+   ]
+  },
+  {
+   "id": "acc-bath",
+   "text_ja": "外湯は脱衣所と湯船だけの造り。シャンプー・石けん・タオルは持参。",
+   "text_en": "The baths are just a changing room and a tub — bring soap, shampoo and a towel.",
+   "src": [
+    "https://kankoujp.com/nozawa-onsen-outdoor-baths/"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

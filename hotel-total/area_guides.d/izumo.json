@@ -1,0 +1,143 @@
+{
+ "tagline_ja": "神々が集まる出雲大社と、割子そば。夕日の稲佐の浜と日御碕へ",
+ "tagline_en": "Izumo Taisha, where the gods gather, and stacked warigo soba — with sunset at Inasa Beach and Hinomisaki",
+ "intro_ja": "出雲は、縁結びの神・大国主大神をまつる出雲大社の町です。旧暦10月には全国の神々が出雲に集まるとされ、西に約1kmの稲佐の浜で神を迎えます。JR出雲市駅からバスで30分前後、または一畑電車で出雲大社前へ。門前の神門通りに出雲そばの店が並びます。",
+ "intro_en": "Izumo is the town of Izumo Taisha, the shrine to Okuninushi, god of good relationships. In the tenth lunar month the gods of Japan are said to gather here, and they are welcomed at Inasa Beach, about 1 km west. From JR Izumo-shi Station it's about 30 minutes by bus, or take the Ichibata railway to Izumo-Taisha-mae; Izumo-soba shops line the Shinmon-dori approach.",
+ "known_for": [
+  "temples-shrines",
+  "history",
+  "dining",
+  "views"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "slow",
+  "night": "quiet",
+  "best_time_ja": "旧暦10月の神在月（新暦では11月ごろ）。夕日は一年中",
+  "best_time_en": "Kamiari-zuki, the tenth lunar month (around November); sunsets year-round"
+ },
+ "stay_if_ja": [
+  "朝の人の少ない出雲大社を歩きたい",
+  "稲佐の浜や日御碕で夕日を見たい"
+ ],
+ "stay_if_en": [
+  "Walking Izumo Taisha early before the crowds",
+  "Sunsets at Inasa Beach or Hinomisaki"
+ ],
+ "skip_if_ja": [
+  "夜に飲み歩きたい：松江のほうが店が多い"
+ ],
+ "skip_if_en": [
+  "Evenings out — Matsue has more"
+ ],
+ "highlights": [
+  {
+   "id": "taisha",
+   "name_ja": "出雲大社",
+   "name_en": "Izumo Taisha",
+   "type": "culture",
+   "desc_ja": "大国主大神をまつる神社。神楽殿の大しめ縄は長さ13.6m・重さ5.2トンで日本最大級。古代の本殿は48mあったと伝わります。",
+   "desc_en": "The shrine to Okuninushi; the great rope at the Kaguraden is 13.6 m long and 5.2 tonnes, among Japan's largest. The ancient main hall is said to have stood 48 m tall.",
+   "mins": 90,
+   "cost_ja": "参拝無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "朝が静か",
+   "when_en": "Quietest early",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Izumo Taisha",
+   "wikipedia_en": "Izumo-taisha",
+   "lat": 35.4019,
+   "lon": 132.6855
+  },
+  {
+   "id": "museum",
+   "name_ja": "島根県立古代出雲歴史博物館",
+   "name_en": "Shimane Museum of Ancient Izumo",
+   "type": "culture",
+   "desc_ja": "出雲大社の隣の県立博物館。古代出雲の歴史を展示します。",
+   "desc_en": "The prefectural museum next to the shrine, on the history of ancient Izumo.",
+   "mins": 75,
+   "cost_ja": "一般620円、大学生410円、小中高生200円",
+   "cost_en": "Adults ¥620; university ¥410; school ¥200",
+   "fee": 620,
+   "when_ja": "第3火曜休み（祝日なら翌日）",
+   "when_en": "Closed 3rd Tuesday (next day if a holiday)",
+   "book": "no",
+   "tags": [
+    "rainy_day",
+    "kids_ok"
+   ],
+   "commons_query": "Shimane Museum of Ancient Izumo",
+   "wikipedia_en": "Shimane Museum of Ancient Izumo",
+   "lat": 35.3986,
+   "lon": 132.6862
+  },
+  {
+   "id": "inasa",
+   "name_ja": "稲佐の浜",
+   "name_en": "Inasa Beach",
+   "type": "nature",
+   "desc_ja": "出雲大社の西約1kmの浜。旧暦10月10日の夜に神迎神事が行われます。",
+   "desc_en": "A beach about 1 km west of the shrine, where the gods are welcomed on the night of the 10th day of the 10th lunar month.",
+   "mins": 30,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "夕日の時間",
+   "when_en": "Sunset",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Inasa beach Izumo",
+   "wikipedia_en": "Izumo-taisha",
+   "lat": 35.3995,
+   "lon": 132.6721
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  2
+ ],
+ "budget": {
+  "lunch": [
+   900,
+   1800
+  ],
+  "dinner": [
+   2000,
+   5000
+  ],
+  "drink": [
+   500,
+   800
+  ],
+  "cafe": [
+   500,
+   900
+  ]
+ },
+ "local_take_ja": "地元の人は、朝に参拝して昼は割子そば、夕方に稲佐の浜まで歩いて夕日を見ます。",
+ "local_take_en": "Locals visit the shrine in the morning, eat warigo soba for lunch and walk to Inasa Beach for sunset.",
+ "good_to_know_ja": [
+  "出雲市駅からはバスターミナル1番のりばの出雲大社行きで30分前後",
+  "一畑電車は川跡で大社線に乗り換え"
+ ],
+ "good_to_know_en": [
+  "From Izumo-shi Station, the Izumo Taisha bus leaves from terminal stop 1 (about 30 min)",
+  "On the Ichibata railway, change at Kawato for the Taisha Line"
+ ],
+ "sources": [
+  "https://ekitan.com/odekake/lab/station/240425",
+  "https://matcha-jp.com/jp/23701",
+  "https://www.mlit.go.jp/tagengo-db/R3-00183.html",
+  "https://www.museum.or.jp/museum/13980"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

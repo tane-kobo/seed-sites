@@ -1,0 +1,158 @@
+{
+ "tagline_ja": "叡山電車の終点、鞍馬寺と木の根道、奥の院から貴船神社へ下る山道、夏の貴船の川床、10月22日の鞍馬の火祭",
+ "tagline_en": "End of the Eizan line: Kurama-dera and the root path, the mountain trail down to Kifune Shrine, summer riverside dining at Kibune, and the Kurama Fire Festival on 22 October",
+ "intro_ja": "鞍馬と貴船は、京都市街の北、叡山電車で出町柳から約30分の山あいの集落です。鞍馬寺は鞍馬山の中腹にあり、宗教法人が運営する国内唯一のケーブルカーで多宝塔まで上れます。本殿からさらに木の根道を越えて奥の院魔王殿へ進み、山を下ると貴船神社。貴船川沿いには5〜9月に料理旅館が川の上に床を張る川床が並びます。",
+ "intro_en": "Kurama and Kibune are mountain hamlets north of the city, about 30 minutes from Demachiyanagi on the Eizan Railway. Kurama-dera sits on Mt Kurama, reached partly by Japan's only temple-operated cable car. Beyond the main hall the trail crosses the exposed 'root path' to the Okunoin Maoden and descends to Kifune Shrine, where inns build dining platforms over the Kibune river from May to September.",
+ "known_for": [
+  "temples-shrines",
+  "nature",
+  "hiking",
+  "food"
+ ],
+ "feel": {
+  "price": 3,
+  "pace": "calm",
+  "night": "quiet",
+  "best_time_ja": "川床は5〜9月、紅葉は11月、火祭は10月22日",
+  "best_time_en": "Kawadoko May–September, autumn colour in November, fire festival 22 October"
+ },
+ "stay_if_ja": [
+  "山あいの宿で静かに過ごしたい",
+  "鞍馬から貴船への山歩きを朝から始めたい"
+ ],
+ "stay_if_en": [
+  "A quiet night at a mountain inn",
+  "An early start on the Kurama–Kibune trail"
+ ],
+ "skip_if_ja": [
+  "山道や石段が苦手：鞍馬寺から貴船へは山を越えます",
+  "夜の飲食店：夕方以降は開いている店がほとんどありません"
+ ],
+ "skip_if_en": [
+  "You avoid mountain paths and steps — the Kurama–Kibune route crosses a ridge",
+  "Evening dining — almost nothing is open after dusk"
+ ],
+ "highlights": [
+  {
+   "id": "kuramadera",
+   "name_ja": "鞍馬寺",
+   "name_en": "Kurama-dera",
+   "type": "sight",
+   "desc_ja": "鞍馬山の中腹の寺。山門から多宝塔まではケーブルカー（約2分）で上れ、本殿金堂の前から山並みを望みます。",
+   "desc_en": "The temple on Mt Kurama; a 2-minute cable car runs from the gate to the Tahoto pagoda, and the main hall looks over the hills.",
+   "mins": 90,
+   "cost_ja": "愛山費 高校生以上500円、中学生以下無料",
+   "cost_en": "¥500 (free under 16)",
+   "fee": 500,
+   "when_ja": "本殿開扉9:00〜16:15、ケーブル上り始発8:40・下り終発16:26",
+   "when_en": "Main hall 9:00–16:15; cable car from 8:40 up, last down 16:26",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Kurama-dera",
+   "wikipedia_en": "Kurama-dera",
+   "lat": 35.1179,
+   "lon": 135.7713
+  },
+  {
+   "id": "kinone",
+   "name_ja": "木の根道と奥の院魔王殿",
+   "name_en": "Root path & Okunoin Maoden",
+   "type": "nature",
+   "desc_ja": "本殿から奥の院へ向かう山道。地表に張り出した杉の根が網目のように広がり、その先に奥の院魔王殿。",
+   "desc_en": "The trail from the main hall to the inner sanctuary, where cedar roots spread across the ground in a lattice; the Maoden lies beyond.",
+   "mins": 60,
+   "cost_ja": "愛山費に含まれます",
+   "cost_en": "Included in the temple fee",
+   "fee": 0,
+   "book": "no",
+   "tags": [],
+   "commons_query": "Kurama-dera Kinone-michi",
+   "wikipedia_en": "",
+   "lat": 35.1205,
+   "lon": 135.7665
+  },
+  {
+   "id": "kifune",
+   "name_ja": "貴船神社",
+   "name_en": "Kifune Shrine",
+   "type": "culture",
+   "desc_ja": "水の神をまつる神社。本宮・結社・奥宮の三社を巡り、水に浮かべると文字が出る水占みくじを引けます。",
+   "desc_en": "A shrine to the water god; visitors walk between its three shrines and float the water omikuji, whose text appears when wet.",
+   "mins": 45,
+   "cost_ja": "参拝無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "5〜11月6:00〜20:00、12〜4月6:00〜18:00（授与所9:00〜17:00）",
+   "when_en": "May–Nov 6:00–20:00, Dec–Apr 6:00–18:00 (amulet office 9:00–17:00)",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Kifune Shrine",
+   "wikipedia_en": "Kifune Shrine",
+   "lat": 35.1218,
+   "lon": 135.7628
+  },
+  {
+   "id": "kawadoko",
+   "name_ja": "貴船の川床",
+   "name_en": "Kibune kawadoko",
+   "type": "dining",
+   "desc_ja": "5〜9月、貴船川の上に床を張って料理を出す料理旅館が並びます。川面に近く、市街より気温が低い。",
+   "desc_en": "From May to September inns serve meals on platforms over the Kibune river, close to the water and cooler than the city.",
+   "mins": 90,
+   "cost_ja": "店により異なります",
+   "cost_en": "Varies by inn",
+   "fee": 0,
+   "when_ja": "5月1日〜9月30日ごろ（店により異なります）",
+   "when_en": "About 1 May–30 Sep (varies by inn)",
+   "book": "recommended",
+   "tags": [],
+   "commons_query": "Kibune kawadoko",
+   "wikipedia_en": "",
+   "lat": 35.1195,
+   "lon": 135.763
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  2
+ ],
+ "budget": {
+  "lunch": [
+   1500,
+   10000
+  ],
+  "dinner": [
+   5000,
+   15000
+  ],
+  "drink": [
+   600,
+   1000
+  ],
+  "cafe": [
+   500,
+   1000
+  ]
+ },
+ "local_take_ja": "鞍馬から木の根道を越えて貴船へ下る順路が一般的で、逆回りは上りが長くなります。貴船口駅から貴船までは歩くと約30分かかり、京都バス33系統の利用が案内されています。ケーブルカーの終発は16時台と早めです。",
+ "local_take_en": "The usual direction is Kurama over the root path down to Kibune; the reverse involves a longer climb. Kibuneguchi station to Kibune is about 30 minutes on foot, so Kyoto Bus 33 is recommended. The last cable car down leaves in the 16:00 hour.",
+ "good_to_know_ja": [
+  "叡山電車鞍馬線で出町柳から鞍馬まで約30分。貴船へは貴船口駅で降り、京都バス33系統",
+  "10月22日の鞍馬の火祭の日は、15時から車両通行止めで叡山電車も混雑します"
+ ],
+ "good_to_know_en": [
+  "Eizan Railway Kurama Line, about 30 min from Demachiyanagi to Kurama; for Kibune, alight at Kibuneguchi and take Kyoto Bus 33",
+  "On 22 October (fire festival) roads close from 15:00 and trains are packed"
+ ],
+ "sources": [
+  "https://www.keihan.co.jp/recommend/kurama-kibune-ohara/kurama/",
+  "https://www.keihan.co.jp/recommend/kurama-kibune-ohara/kibune/",
+  "https://www.jalan.net/news/article/591406/",
+  "https://www.walkerplus.com/spot/ar0726s30751/",
+  "https://ja.kyoto.travel/event/single.php?event_id=4978",
+  "https://tabi-mag.jp/ky0245/"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

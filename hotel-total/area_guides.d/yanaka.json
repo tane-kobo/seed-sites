@@ -1,0 +1,170 @@
+{
+ "tagline_ja": "戦災を免れた寺町と路地。夕やけだんだん、谷中銀座、銭湯跡のギャラリー、根津のつつじ",
+ "tagline_en": "A temple town of lanes that escaped the war: the Yuyake Dandan steps, Yanaka Ginza, a bathhouse gallery and Nezu's azaleas",
+ "intro_ja": "谷中は、日暮里駅の西の台地に寺と墓地と木造の家が残る町です。夕やけだんだんの階段を下りると、約170mに60〜70軒が並ぶ谷中銀座。銭湯を改装したギャラリーSCAI THE BATHHOUSE、靴を脱いで上がる朝倉彫塑館、根津神社のつつじ苑まで歩いて回れます。上野から山手線で1駅、成田空港へはスカイライナーが日暮里に停まります。",
+ "intro_en": "Yanaka sits on the bluff west of Nippori Station, a district of temples, cemeteries and wooden houses. Down the Yuyake Dandan steps is Yanaka Ginza, 60–70 shops along about 170 m. You can walk on to SCAI The Bathhouse (a gallery in an old public bath), the Asakura Museum of Sculpture (shoes off) and Nezu Shrine's azalea garden. It's one Yamanote stop from Ueno, and the Skyliner to Narita stops at Nippori.",
+ "known_for": [
+  "local-life",
+  "temples-shrines",
+  "history",
+  "street-food"
+ ],
+ "feel": {
+  "price": 1,
+  "pace": "calm",
+  "night": "quiet",
+  "best_time_ja": "平日の朝〜夕方。4月は根津神社のつつじ",
+  "best_time_en": "Weekday daytime; April for Nezu Shrine's azaleas"
+ },
+ "stay_if_ja": [
+  "成田空港へスカイライナー1本で行ける静かな宿がいい",
+  "下町の路地と寺を朝から歩きたい"
+ ],
+ "stay_if_en": [
+  "You want a quiet base with a direct Skyliner to Narita",
+  "You want to walk old lanes and temples from early morning"
+ ],
+ "skip_if_ja": [
+  "夜遅くまで飲み歩きたい"
+ ],
+ "skip_if_en": [
+  "You want late-night bars"
+ ],
+ "highlights": [
+  {
+   "id": "yanakaginza",
+   "name_ja": "谷中銀座と夕やけだんだん",
+   "name_en": "Yanaka Ginza and the Yuyake Dandan steps",
+   "type": "shopping",
+   "desc_ja": "約170mに60〜70軒の商店街。日暮里側の階段「夕やけだんだん」から夕日。",
+   "desc_en": "A 170 m shopping street of 60–70 shops; sunsets from the 'Yuyake Dandan' steps on the Nippori side.",
+   "mins": 45,
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Yanaka Ginza",
+   "wikipedia_en": "Yanaka, Taitō",
+   "lat": 35.7276,
+   "lon": 139.7655
+  },
+  {
+   "id": "asakura",
+   "name_ja": "朝倉彫塑館",
+   "name_en": "Asakura Museum of Sculpture",
+   "type": "culture",
+   "desc_ja": "彫刻家朝倉文夫のアトリエと住まい。中庭の池と屋上。靴を脱いで入館（靴下が必要）。",
+   "desc_en": "Sculptor Fumio Asakura's studio-home with a water courtyard and roof terrace; shoes off (socks required).",
+   "mins": 60,
+   "cost_ja": "一般500円",
+   "cost_en": "¥500",
+   "fee": 500,
+   "when_ja": "9:30〜16:30、月・木曜休",
+   "when_en": "9:30–16:30; closed Mon & Thu",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Asakura Museum of Sculpture",
+   "wikipedia_en": "Asakura Museum of Sculpture",
+   "lat": 35.7275,
+   "lon": 139.7684
+  },
+  {
+   "id": "scai",
+   "name_ja": "SCAI THE BATHHOUSE",
+   "name_en": "SCAI The Bathhouse",
+   "type": "culture",
+   "desc_ja": "1787年創業とされる銭湯「柏湯」を改装した現代美術ギャラリー。入場無料。",
+   "desc_en": "A contemporary art gallery in the former Kashiwayu bathhouse (said to date from 1787); free.",
+   "mins": 30,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "12:00〜18:00、日・月・祝休",
+   "when_en": "12:00–18:00; closed Sun, Mon & holidays",
+   "book": "no",
+   "tags": [],
+   "commons_query": "SCAI The Bathhouse",
+   "wikipedia_en": "SCAI the Bathhouse",
+   "lat": 35.723,
+   "lon": 139.7703
+  },
+  {
+   "id": "nezu",
+   "name_ja": "根津神社",
+   "name_en": "Nezu Shrine",
+   "type": "culture",
+   "desc_ja": "権現造りの社殿と千本鳥居、4月の約100種3,000株のつつじ。",
+   "desc_en": "Gongen-style halls, a tunnel of torii, and about 3,000 azaleas of 100 varieties in April.",
+   "mins": 45,
+   "cost_ja": "境内無料、つつじ苑は寄進料500〜1,000円",
+   "cost_en": "Free; azalea garden ¥500–1,000 donation",
+   "fee": 0,
+   "book": "no",
+   "tags": [],
+   "commons_query": "Nezu Shrine",
+   "wikipedia_en": "Nezu Shrine",
+   "lat": 35.7202,
+   "lon": 139.7608
+  },
+  {
+   "id": "cemetery",
+   "name_ja": "谷中霊園",
+   "name_en": "Yanaka Cemetery",
+   "type": "culture",
+   "desc_ja": "桜並木の通る霊園。",
+   "desc_en": "A cemetery crossed by a cherry-lined avenue.",
+   "mins": 30,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [],
+   "commons_query": "Yanaka Cemetery",
+   "wikipedia_en": "Yanaka Cemetery",
+   "lat": 35.7246,
+   "lon": 139.7713
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  2
+ ],
+ "budget": {
+  "lunch": [
+   900,
+   1800
+  ],
+  "dinner": [
+   1800,
+   4000
+  ],
+  "drink": [
+   500,
+   800
+  ],
+  "cafe": [
+   500,
+   1000
+  ]
+ },
+ "local_take_ja": "定番の歩き方は、日暮里駅から谷中霊園を抜けて朝倉彫塑館、谷中銀座で食べ歩き、夕やけだんだんで夕日、根津まで下りるコースです。月・木曜は彫塑館が休み。",
+ "local_take_en": "The classic walk runs from Nippori through the cemetery to the Asakura museum, along Yanaka Ginza, to Yuyake Dandan for sunset and down to Nezu. The museum shuts Mondays and Thursdays.",
+ "good_to_know_ja": [
+  "日暮里駅にはスカイライナーが停まり、成田空港第2ビルまで約36分",
+  "朝倉彫塑館は靴下が必要（裸足・スリッパは不可）"
+ ],
+ "good_to_know_en": [
+  "The Skyliner stops at Nippori — about 36 min to Narita Terminal 2",
+  "Socks are required at the Asakura museum (no bare feet)"
+ ],
+ "sources": [
+  "https://www.gltjp.com/ja/directory/item/13072/",
+  "https://www.gotokyo.org/jp/spot/508/index.html",
+  "https://www.timeout.jp/tokyo/ja/%E3%82%A2%E3%83%BC%E3%83%88/scai-the-bathhouse",
+  "https://www.city.bunkyo.lg.jp/bunka/kanko/event/matsuri/tutuji.html",
+  "https://www.gotokyo.org/jp/destinations/northern-tokyo/yanaka-and-nezu/index.html"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

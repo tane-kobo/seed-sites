@@ -1,0 +1,107 @@
+{
+ "tagline_ja": "温泉に入る野生の猿と、石畳の渋温泉の九つの外湯",
+ "tagline_en": "Wild monkeys in hot springs, and the nine public baths along Shibu Onsen's stone lanes",
+ "intro_ja": "湯田中・渋温泉は長野電鉄の終点の温泉郷です。山の奥の地獄谷野猿公苑では、冬に野生のニホンザルが温泉に浸かります。渋温泉は石畳の路地に木造の旅館が並び、泊まった人は九つの外湯を鍵で巡れます。長野駅から特急で約40〜50分。",
+ "intro_en": "Yudanaka and Shibu are hot-spring towns at the end of the Nagaden line. Up the valley at Jigokudani, wild Japanese macaques soak in the hot springs in winter. Shibu's stone lanes are lined with wooden inns, and guests can unlock nine public bathhouses. Nagaden limited expresses run from Nagano.",
+ "known_for": [
+  "onsen",
+  "nature",
+  "family"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "calm",
+  "night": "quiet",
+  "best_time_ja": "12〜3月の雪の中の猿、通年の外湯めぐり",
+  "best_time_en": "Snow monkeys December–March; bath-hopping year-round"
+ },
+ "stay_if_ja": "渋温泉に泊まって九湯めぐりをしたい人",
+ "stay_if_en": "You want to stay in Shibu and do the nine-bath circuit",
+ "skip_if_ja": "猿の見学だけなら長野からの日帰りが可能",
+ "skip_if_en": "The monkey park alone is an easy day trip from Nagano",
+ "highlights": [
+  {
+   "id": "monkey",
+   "name_ja": "地獄谷野猿公苑（スノーモンキー）",
+   "name_en": "Jigokudani Monkey Park (snow monkeys)",
+   "type": "nature",
+   "desc_ja": "渓谷の露天の温泉に野生のニホンザルが浸かります。バス停から林道を歩いて約30〜35分。",
+   "desc_en": "Wild macaques soak in an open-air spring in the gorge; it's a 30–35 min walk on a forest track from the bus stop.",
+   "mins": 150,
+   "cost_ja": "大人1,000円（2026年12月から、Web事前購入は880円）",
+   "cost_en": "¥1,000 adults (from Dec 2026; ¥880 online)",
+   "fee": 1000,
+   "when_ja": "冬（11〜3月）9:00〜16:00、夏 8:30〜17:00",
+   "when_en": "Winter (Nov–Mar) 9:00–16:00; summer 8:30–17:00",
+   "book": "maybe",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Jigokudani Monkey Park",
+   "wikipedia_en": "Jigokudani Monkey Park",
+   "lat": 36.7326,
+   "lon": 138.4622
+  },
+  {
+   "id": "shibu",
+   "name_ja": "渋温泉の九湯めぐり",
+   "name_en": "Shibu Onsen nine-bath circuit",
+   "type": "experience",
+   "desc_ja": "石畳の温泉街の九つの外湯。宿泊者は旅館の鍵で無料、日帰りは九番湯「大湯」だけ。",
+   "desc_en": "Nine public bathhouses along the stone lanes; free for inn guests with a key, while day visitors can use only No. 9, Oyu.",
+   "mins": 120,
+   "cost_ja": "宿泊者無料、大湯の日帰り500円前後",
+   "cost_en": "Free for guests; Oyu about ¥500 for day visitors",
+   "fee": 500,
+   "when_ja": "宿泊者 6:00〜22:00、大湯の日帰り 10:00〜16:00ごろ",
+   "when_en": "Guests 6:00–22:00; Oyu day use about 10:00–16:00",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Shibu Onsen",
+   "wikipedia_en": "Shibu Onsen",
+   "lat": 36.7359,
+   "lon": 138.4305
+  }
+ ],
+ "half_day": [
+  0,
+  1
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   2000
+  ],
+  "dinner": [
+   2500,
+   6000
+  ],
+  "drink": [
+   500,
+   800
+  ],
+  "cafe": [
+   500,
+   900
+  ]
+ },
+ "local_take_ja": "渋温泉の宿泊者は旅館で祈願手ぬぐい（500円）を買い、九つの外湯でスタンプを集めます。猿の見学だけなら長野からの日帰りが可能です。",
+ "local_take_en": "Shibu guests buy a ¥500 prayer towel at their inn and collect stamps at all nine baths. The monkey park alone is an easy day trip from Nagano.",
+ "good_to_know_ja": [
+  "地獄谷の入苑料は2026年12月から大人1,000円。冬は当日券が売り切れることがあり、日付指定のWebチケット推奨",
+  "長野〜湯田中は長野電鉄の特急（特急料金100円）"
+ ],
+ "good_to_know_en": [
+  "Jigokudani rose to ¥1,000 in December 2026; winter same-day tickets can sell out, so buy dated online tickets",
+  "Nagano–Yudanaka by Nagaden limited express (express fee ¥100)"
+ ],
+ "sources": [
+  "https://shibuonsen.net/guide/yaenkoen/",
+  "https://rojico.com/ja-JP/blog/nagano-jigokudani-snow-monkey-park-guide/",
+  "https://www.travel.co.jp/guide/article/30866/",
+  "https://ameblo.jp/puumad/entry-12972520145.html",
+  "https://jigokudani-yaenkoen.co.jp/access/"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

@@ -1,0 +1,127 @@
+{
+ "tagline_ja": "13の外湯を寸志で巡る湯の村。冬はスキー、1月15日は道祖神の火祭り",
+ "tagline_en": "A village of 13 free public baths — skiing in winter and the Dosojin fire festival on 15 January",
+ "intro_ja": "野沢温泉は村の人が守ってきた13の外湯（共同浴場）を、旅行者も賽銭箱に寸志を入れて使える湯の村です。村の真ん中の大湯は江戸時代からの湯屋建築で、麻釜では村の人が野菜や卵を茹でます。冬は村の背後の野沢温泉スキー場、1月15日の夜は道祖神祭りの火祭り。北陸新幹線の飯山駅から直通バスで約25分。",
+ "intro_en": "Nozawa Onsen is a village whose 13 public bathhouses, kept by the villagers, are open to travellers for a coin in the offering box. Oyu, the village-centre bathhouse, keeps its Edo-period form, and at Ogama villagers boil vegetables and eggs in the scalding spring. Winter brings the ski resort behind the village, and on the night of 15 January the Dosojin fire festival. It's about 25 min by direct bus from Iiyama on the Hokuriku Shinkansen.",
+ "known_for": [
+  "onsen",
+  "nature",
+  "local-life"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "calm",
+  "night": "some",
+  "best_time_ja": "12〜3月のスキー、1月13〜15日の道祖神祭り、通年の外湯めぐり",
+  "best_time_en": "Skiing December–March; the Dosojin festival 13–15 January; bath-hopping year-round"
+ },
+ "stay_if_ja": "外湯めぐりとスキーを両方したい人、道祖神祭りを見たい人（入場券は村の宿泊者に配られます）",
+ "stay_if_en": "You want both bath-hopping and skiing, or to see the Dosojin festival (tickets go to village guests)",
+ "skip_if_ja": "熱い湯が苦手な人（外湯は熱め）",
+ "skip_if_en": "You dislike very hot baths",
+ "highlights": [
+  {
+   "id": "sotoyu",
+   "name_ja": "13の外湯と大湯",
+   "name_en": "The 13 public baths and Oyu",
+   "type": "experience",
+   "desc_ja": "村の人が管理する共同浴場。料金は決まっておらず賽銭箱に寸志を。大湯はあつ湯とぬる湯に分かれています。",
+   "desc_en": "Village-run bathhouses with no set fee — drop a coin in the box. Oyu has a hot and a cooler pool.",
+   "mins": 90,
+   "cost_ja": "寸志（賽銭箱へ）",
+   "cost_en": "A coin in the offering box",
+   "fee": 0,
+   "when_ja": "多くは4〜11月 5:00〜23:00、12〜3月 6:00〜23:00",
+   "when_en": "Most 5:00–23:00 Apr–Nov, 6:00–23:00 Dec–Mar",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Nozawa Onsen Oyu",
+   "wikipedia_en": "Nozawa Onsen, Nagano",
+   "lat": 36.9213,
+   "lon": 138.4466
+  },
+  {
+   "id": "ogama",
+   "name_ja": "麻釜",
+   "name_en": "Ogama",
+   "type": "culture",
+   "desc_ja": "約90度の湯が湧く村の台所。村の人が野沢菜や卵を茹でる場所で、観光客は外から見学します。",
+   "desc_en": "The village 'kitchen', where water at about 90°C wells up; villagers boil nozawana and eggs, and visitors watch from outside.",
+   "mins": 30,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "いつでも見学できます",
+   "when_en": "Viewable any time",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Ogama Nozawa Onsen",
+   "wikipedia_en": "Nozawa Onsen, Nagano",
+   "lat": 36.9228,
+   "lon": 138.4459
+  },
+  {
+   "id": "ski",
+   "name_ja": "野沢温泉スキー場",
+   "name_en": "Nozawa Onsen Ski Resort",
+   "type": "nature",
+   "desc_ja": "村の背後に広がるスキー場。温泉街から歩いてゴンドラへ。",
+   "desc_en": "The ski area rising behind the village, with gondolas a walk from the spa streets.",
+   "mins": 360,
+   "cost_ja": "1日券 大人7,800円（2026-27通常期）、ナイター2,850円",
+   "cost_en": "Day pass ¥7,800 (2026–27 regular); night ¥2,850",
+   "fee": 7800,
+   "when_ja": "12〜3月",
+   "when_en": "December–March",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Nozawa Onsen Ski Resort",
+   "wikipedia_en": "Nozawa Onsen Ski Resort",
+   "lat": 36.92,
+   "lon": 138.458
+  }
+ ],
+ "half_day": [
+  0,
+  1
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   2000
+  ],
+  "dinner": [
+   2500,
+   6000
+  ],
+  "drink": [
+   500,
+   900
+  ],
+  "cafe": [
+   400,
+   800
+  ]
+ },
+ "local_take_ja": "外湯は村民が管理する共同浴場で、利用者は賽銭箱に寸志を入れます。土産の温泉まんじゅうは松泉堂（水曜休み）とフキヤ商店が知られています。",
+ "local_take_en": "The public baths are maintained by villagers; users leave a contribution in the offering box. Shosendo (closed Wed) and Fukiya are the known names for onsen manju.",
+ "good_to_know_ja": [
+  "飯山駅〜野沢温泉の野沢温泉ライナーは大人600円、約25分",
+  "道祖神祭りの入場券は村の宿泊者と村民にだけ配られます"
+ ],
+ "good_to_know_en": [
+  "The Nozawa Onsen Liner from Iiyama costs ¥600 and takes about 25 min",
+  "Dosojin festival tickets go only to villagers and overnight guests"
+ ],
+ "sources": [
+  "https://nozawakanko.jp/",
+  "https://nozawakanko.jp/about/hot_spring/sotoyu/",
+  "https://nozawaonsen.info/nozawa-onsen-liner/",
+  "https://nozawakanko.jp/event/event-12132/",
+  "https://www.tabicocolo.com/article/0200-nozawaonsen-ogama.html"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

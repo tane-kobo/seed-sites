@@ -1,0 +1,146 @@
+{
+ "tagline_ja": "沖縄美ら海水族館と海洋博公園の半島の町。約2万本のフクギが囲む備瀬の集落、1905年創業とされるきしもと食堂の沖縄そば、高速船で15分の水納島",
+ "tagline_en": "Peninsula town of the Churaumi Aquarium and Ocean Expo Park: Bise hamlet enclosed by 20,000 fukugi trees, Okinawa soba at Kishimoto Shokudo (said to date from 1905) and Minna Island 15 minutes by fast boat",
+ "intro_ja": "本部町は沖縄本島北部、本部半島の西側の町です。海洋博公園の沖縄美ら海水族館が中心の観光地で、北の備瀬には防風林のフクギ並木に囲まれた集落が残ります。渡久地港からは高速船で約15分の水納島へ。那覇空港から車で約2時間、那覇港からは高速船で約1時間5分です。",
+ "intro_en": "Motobu is on the west side of the Motobu Peninsula in northern Okinawa Island. Its focus is the Okinawa Churaumi Aquarium in Ocean Expo Park; to the north, Bise is a hamlet enclosed by windbreak fukugi trees. From Toguchi Port a fast boat reaches Minna Island in about 15 min. Naha Airport is about 2 hours by car, and Naha Port about 1 hr 5 min by fast ferry.",
+ "known_for": [
+  "aquarium",
+  "beaches",
+  "food"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "slow",
+  "night": "quiet",
+  "best_time_ja": "通年。8月は水族館が21:00まで（2026年）",
+  "best_time_en": "Year-round; the aquarium stayed open to 21:00 in August 2026"
+ },
+ "stay_if_ja": [
+  "美ら海水族館を開館直後か夕方に見る場合",
+  "水納島へ朝の船で渡る場合"
+ ],
+ "stay_if_en": [
+  "Seeing the aquarium at opening or late in the day",
+  "Taking an early boat to Minna Island"
+ ],
+ "skip_if_ja": [
+  "那覇からの日帰りで多くを回る場合：車で片道約2時間かかります"
+ ],
+ "skip_if_en": [
+  "Packing much into a day trip from Naha — about 2 hours each way by car"
+ ],
+ "highlights": [
+  {
+   "id": "churaumi",
+   "name_ja": "沖縄美ら海水族館",
+   "name_en": "Okinawa Churaumi Aquarium",
+   "type": "aquarium",
+   "desc_ja": "海洋博公園の中の水族館。",
+   "desc_en": "The aquarium in Ocean Expo Park.",
+   "mins": 150,
+   "cost_ja": "大人2,180円、高校生1,440円、小・中学生710円、6歳未満無料",
+   "cost_en": "¥2,180 adults, ¥1,440 high school, ¥710 primary/junior high, under-6 free",
+   "fee": 2180,
+   "when_ja": "開館直後か夕方。2026年8月は8:30〜21:00（入館20:00まで）",
+   "when_en": "At opening or late; 8:30–21:00 in Aug 2026 (last entry 20:00)",
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "rain_ok"
+   ],
+   "commons_query": "Okinawa Churaumi Aquarium",
+   "wikipedia_en": "Okinawa Churaumi Aquarium",
+   "lat": 26.6903,
+   "lon": 127.8794
+  },
+  {
+   "id": "bise",
+   "name_ja": "備瀬のフクギ並木",
+   "name_en": "Bise fukugi tree lanes",
+   "type": "nature",
+   "desc_ja": "約2万本のフクギが防風林として約1.5kmの集落を囲む備瀬。歩いて30分〜1時間、自転車で約1時間。水牛車（約20分、4名まで2,000円）もあります。",
+   "desc_en": "Bise hamlet, about 1.5 km across, enclosed by some 20,000 windbreak fukugi trees; 30–60 min on foot or about an hour by bicycle, plus water-buffalo carts (about 20 min, ¥2,000 for up to four).",
+   "mins": 60,
+   "cost_ja": "散策無料",
+   "cost_en": "Free to walk",
+   "fee": 0,
+   "when_ja": "朝か夕方",
+   "when_en": "Morning or late afternoon",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Bise Fukugi",
+   "wikipedia_en": "Motobu, Okinawa",
+   "lat": 26.7003,
+   "lon": 127.8816
+  },
+  {
+   "id": "expo",
+   "name_ja": "海洋博公園",
+   "name_en": "Ocean Expo Park",
+   "type": "park",
+   "desc_ja": "美ら海水族館を含む公園。イルカのショーなどの情報は公園の公式サイトで案内されます。",
+   "desc_en": "The park that holds the aquarium; dolphin shows and other programmes are listed on the park's site.",
+   "mins": 90,
+   "cost_ja": "園内施設で異なる",
+   "cost_en": "Varies by facility",
+   "fee": 0,
+   "when_ja": "昼",
+   "when_en": "Daytime",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Ocean Expo Park",
+   "wikipedia_en": "Ocean Expo Park",
+   "lat": 26.6876,
+   "lon": 127.8807
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  2
+ ],
+ "budget": {
+  "lunch": [
+   800,
+   1500
+  ],
+  "dinner": [
+   2000,
+   5000
+  ],
+  "drink": [
+   500,
+   800
+  ],
+  "cafe": [
+   500,
+   1000
+  ]
+ },
+ "local_take_ja": "美ら海水族館は10時〜16時に混み合う傾向があり、開館直後か夕方が比較的空いています。備瀬のフクギ並木は水族館から徒歩約15分で、海洋博公園のP9（エメラルドゲート）駐車場から歩けます。",
+ "local_take_en": "The aquarium tends to be busiest 10:00–16:00, so opening time or late afternoon is quieter. Bise's tree lanes are about 15 min on foot from the aquarium, reachable from Ocean Expo Park's P9 (Emerald Gate) car park.",
+ "good_to_know_ja": [
+  "水族館の券売所で年齢確認の身分証を求められる場合があります",
+  "水納島へは渡久地港から水納海運の高速船で約15分"
+ ],
+ "good_to_know_en": [
+  "ID may be requested at the aquarium ticket office for age-based fares",
+  "Minna Island: Minna Kaiun fast boat from Toguchi Port, about 15 min"
+ ],
+ "sources": [
+  "https://www.nta.co.jp/kokunai/okinawa/churaumi/",
+  "https://www.walkerplus.com/spot/ar1047s07559/map.html",
+  "https://www.okinawatraveler.net/feature/0158_sp",
+  "https://www.veltra.com/jp/japan/okinawa/ctg/173791:備瀬のフクギ並木/",
+  "https://www.hotpepper.jp/strJ000114138/",
+  "https://rurubu.jp/andmore/spot/80043169",
+  "https://tabi-mag.jp/on0453/",
+  "https://skyticket.jp/guide/540722/"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

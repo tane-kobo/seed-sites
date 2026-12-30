@@ -1,0 +1,998 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "小樽は石狩湾に面した坂の町で、駅から海へ下る中央通りの先に運河、南の南小樽駅の近くに堺町通りがあります。",
+  "明治から昭和初めの港の繁栄が、運河の石造りの倉庫、銀行の建物、北海道で最初の鉄道の跡（旧手宮線）に残ります。",
+  "食は寿司と海鮮丼、若鶏の半身揚げ、かま栄の揚げかまぼこ、あまとうのクリームぜんざい。ガラスとオルゴールが土産の定番です。"
+ ],
+ "town_en": [
+  "Otaru is a hillside town on Ishikari Bay: Chuo-dori runs downhill from the station to the canal, and Sakaimachi-dori lies near Minami-Otaru Station to the south.",
+  "Its boom years as a port survive in canal-side stone warehouses, grand bank buildings and the old Temiya Line, part of Hokkaido's first railway.",
+  "Eat sushi and seafood bowls, deep-fried half chicken, Kamaei's fried fish cakes and Amato's cream zenzai; glass and music boxes are the classic souvenirs."
+ ],
+ "sight_notes": {
+  "canal": {
+   "tip_ja": "浅草橋からの眺めが定番の撮影場所。日没の前後にガス灯がともり、倉庫も照らされます。運河クルーズ（約40分）は中央橋のそばから出て、夜の便は2,000円です。",
+   "tip_en": "The classic shot is from Asakusabashi bridge. The gas lamps and warehouse lights come on around sunset; the 40-minute canal cruise leaves from beside Chuobashi (¥2,000 at night).",
+   "miss_ja": "散策路は運河の半分だけ。北運河まで歩くと、観光の人が少ない昔のままの水路と倉庫が残っています。",
+   "miss_en": "The promenade covers only half the canal; walk on to the North Canal for the original-width waterway and warehouses, with far fewer people.",
+   "src": [
+    "https://rurubu.jp/andmore/article/17970",
+    "https://www.visit-hokkaido.jp/spot/detail_10543.html",
+    "https://www.ana.co.jp/ja/jp/japan-travel-planner/hokkaido/0000033.html"
+   ]
+  },
+  "sakaimachi": {
+   "tip_ja": "南小樽駅で降りてメルヘン交差点から北へ歩くと下り坂で、運河を経て小樽駅へ戻れます。北一硝子三号館の北一ホールでは、9時台に167個の石油ランプに火をともします。",
+   "tip_en": "Get off at Minami-Otaru and walk north from the Märchen crossroads: it's downhill all the way to the canal and back to Otaru Station. At Kitaichi Hall the staff light all 167 oil lamps one by one just after 9:00.",
+   "miss_ja": "北一硝子三号館の建物は1891年築の旧木村倉庫で、小樽市の歴史的建造物です。",
+   "miss_en": "Kitaichi Glass Building No. 3 is the former Kimura warehouse of 1891, a designated Otaru historic building.",
+   "src": [
+    "https://rurubu.jp/andmore/article/24728",
+    "https://rurubu.jp/andmore/spot/80000579",
+    "https://www.visit-hokkaido.jp/spot/detail_10037.html"
+   ]
+  },
+  "orgel": {
+   "tip_ja": "蒸気時計は15分ごとに鳴るので、時刻に合わせて交差点で待ちます。",
+   "tip_en": "The steam clock plays every 15 minutes — wait at the crossroads on the quarter-hour.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80000629"
+   ]
+  },
+  "tenguyama": {
+   "tip_ja": "小樽駅前から北海道中央バス天狗山ロープウェイ線で約20分。冬（11月下旬〜3月）は20時まで営業し、夜景を見られます。",
+   "tip_en": "Chuo Bus Tenguyama Ropeway line from Otaru Station, about 20 min. In winter (late Nov–Mar) it runs until 20:00 for the night view.",
+   "miss_ja": "4月と11月は整備のため運休、悪天候でも止まります。",
+   "miss_en": "Closed for maintenance in April and November, and in bad weather.",
+   "src": [
+    "https://www.gutabi.jp/spot/detail/2224",
+    "https://www.visit-hokkaido.jp/spot/detail_10038.html"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "temiya",
+   "band": "walk",
+   "name_ja": "旧手宮線散策路",
+   "name_en": "Former Temiya Line walking path",
+   "kind_label_ja": "鉄道の跡",
+   "kind_label_en": "Railway heritage",
+   "lat": 43.1985,
+   "lon": 140.9985,
+   "min": 10,
+   "what_ja": "北海道で最初の鉄道の一部だった線路の跡を残した約1.6kmの散策路。寿司屋通りから小樽市総合博物館の方へ続きます。",
+   "what_en": "A 1.6 km path along the preserved track of part of Hokkaido's first railway, running from Sushi-ya-dori toward the Otaru Museum.",
+   "do_ja": [
+    "線路の上を歩いて写真",
+    "2月の雪あかりの路では会場の一つ",
+    "北の先の総合博物館で古い機関車"
+   ],
+   "do_en": [
+    "Walk the rails and take photos",
+    "A main venue of the February Snow Light Path",
+    "Old locomotives at the Otaru Museum at the north end"
+   ],
+   "route_ja": "JR小樽駅から中央通りを海の方へ徒歩約10分",
+   "route_en": "About 10 min walk downhill from JR Otaru Station along Chuo-dori",
+   "freq_ja": "徒歩",
+   "freq_en": "On foot",
+   "last_ja": "夜は暗い区間があります",
+   "last_en": "Some stretches are dark at night",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "2月（雪あかりの路）",
+   "season_en": "February (Snow Light Path)",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R5-00007.html",
+    "https://www.mlit.go.jp/tagengo-db/en/R5-00007.html"
+   ]
+  },
+  {
+   "id": "kitaichi-hall",
+   "band": "walk",
+   "name_ja": "北一硝子 三号館と北一ホール",
+   "name_en": "Kitaichi Glass No. 3 and Kitaichi Hall",
+   "kind_label_ja": "ガラスの店・喫茶",
+   "kind_label_en": "Glass shop & lamp-lit café",
+   "lat": 43.1918,
+   "lon": 141.0034,
+   "min": 20,
+   "what_ja": "1891年築の石造り倉庫のガラスの店。奥の北一ホールは窓のない空間に167個の石油ランプだけがともる喫茶です。",
+   "what_en": "A glass shop in an 1891 stone warehouse; Kitaichi Hall at the back is a windowless café lit only by 167 oil lamps.",
+   "do_ja": [
+    "9時台のランプの点灯式",
+    "石油ランプの下でコーヒー",
+    "ガラスの器を選ぶ"
+   ],
+   "do_en": [
+    "The lamp-lighting just after 9:00",
+    "Coffee under the oil lamps",
+    "Choose glassware"
+   ],
+   "route_ja": "JR函館本線「南小樽」駅から徒歩約8〜10分、または小樽駅から運河経由で徒歩約20分",
+   "route_en": "8–10 min walk from JR Minami-Otaru Station, or about 20 min from Otaru Station via the canal",
+   "freq_ja": "徒歩",
+   "freq_en": "On foot",
+   "last_ja": "店は18:00、北一ホールは17:30（L.O.17:00）まで",
+   "last_en": "Shop until 18:00; Kitaichi Hall until 17:30 (last order 17:00)",
+   "cost_ja": "入館無料。喫茶は1品500円台から",
+   "cost_en": "Free to enter; café items from about ¥500",
+   "season_ja": "通年。土日は行列",
+   "season_en": "Year-round; queues at weekends",
+   "src": [
+    "https://rurubu.jp/andmore/article/24728",
+    "https://www.timeout.jp/tokyo/ja/ショッピング/kitaichiglass-sangoukan",
+    "https://rurubu.jp/andmore/spot/80000579"
+   ]
+  },
+  {
+   "id": "tengu",
+   "band": "30",
+   "name_ja": "天狗山ロープウェイ",
+   "name_en": "Mt Tengu Ropeway",
+   "kind_label_ja": "夜景の山",
+   "kind_label_en": "Night-view mountain",
+   "lat": 43.1781,
+   "lon": 140.9781,
+   "min": 25,
+   "what_ja": "標高532mの山頂から小樽の街と港、石狩湾を見下ろす展望台。冬はスキー場です。",
+   "what_en": "A 532 m summit deck over the town, harbour and Ishikari Bay; a ski area in winter.",
+   "do_ja": [
+    "日没前に上がり夜景まで",
+    "天狗の鼻をなでる",
+    "冬はナイタースキー"
+   ],
+   "do_en": [
+    "Go up before sunset and stay for the lights",
+    "Rub the tengu's nose for luck",
+    "Night skiing in winter"
+   ],
+   "route_ja": "JR小樽駅前のバス乗り場から北海道中央バス「天狗山ロープウェイ線」で約20分、終点で降りてすぐ",
+   "route_en": "Hokkaido Chuo Bus Tenguyama Ropeway line from outside JR Otaru Station, about 20 min to the base station",
+   "freq_ja": "バスはおおむね1時間に1〜2本（時刻表で確かめます）",
+   "freq_en": "Buses roughly 1–2 an hour (check the timetable)",
+   "last_ja": "冬（11月下旬〜3月）は最終の上りが19:48。4月と11月は運休",
+   "last_en": "Winter (late Nov–Mar) last ascent 19:48; closed April and November",
+   "cost_ja": "ロープウェイ往復 大人1,600〜2,000円（季節で異なる）",
+   "cost_en": "Ropeway return ¥1,600–2,000 adults (varies by season)",
+   "season_ja": "通年（4・11月を除く）",
+   "season_en": "Year-round except April and November",
+   "yen": 1800,
+   "src": [
+    "https://www.gutabi.jp/spot/detail/2224",
+    "https://rurubu.jp/andmore/spot/80000611",
+    "https://www.visit-hokkaido.jp/spot/detail_10038.html"
+   ]
+  },
+  {
+   "id": "aquarium",
+   "band": "30",
+   "name_ja": "おたる水族館（祝津）",
+   "name_en": "Otaru Aquarium (Shukutsu)",
+   "kind_label_ja": "水族館",
+   "kind_label_en": "Aquarium",
+   "lat": 43.2322,
+   "lon": 141.0153,
+   "min": 25,
+   "what_ja": "祝津の海岸の水族館。海を仕切った「海獣公園」でアザラシやトドが泳ぎ、ペンギンのショーがあります。",
+   "what_en": "A seaside aquarium at Shukutsu, where seals and sea lions swim in the netted-off 'Marine Mammal Park' and penguins put on a show.",
+   "do_ja": [
+    "海獣公園のトドのショー",
+    "ペンギンの散歩",
+    "帰りに祝津の高台から日和山灯台"
+   ],
+   "do_en": [
+    "Sea-lion show in the Marine Mammal Park",
+    "Penguin walk",
+    "Hiyoriyama Lighthouse on the Shukutsu headland"
+   ],
+   "route_ja": "JR小樽駅前から北海道中央バス「祝津線」で終点「おたる水族館」まで約25分",
+   "route_en": "Hokkaido Chuo Bus Shukutsu line from Otaru Station to the 'Otaru Aquarium' terminus, about 25 min",
+   "freq_ja": "おおむね1時間に1〜2本（時刻表で確かめます）",
+   "freq_en": "Roughly 1–2 an hour (check the timetable)",
+   "last_ja": "通年営業期は9:00〜17:00、冬期営業期は10:00〜16:00で海獣公園は閉鎖。間に約3週間ずつ休館期間があります",
+   "last_en": "Main season 9:00–17:00; winter season 10:00–16:00 with the Marine Mammal Park closed. There are roughly three-week closures between seasons",
+   "cost_ja": "大人1,500円前後（時期で異なる）",
+   "cost_en": "Adults about ¥1,500 (varies by season)",
+   "season_ja": "春〜秋（海獣公園）",
+   "season_en": "Spring to autumn (Marine Mammal Park)",
+   "yen": 1500,
+   "src": [
+    "https://iko-yo.net/facilities/3132",
+    "https://skyticket.jp/guide/389646/"
+   ]
+  },
+  {
+   "id": "yoichi",
+   "band": "90",
+   "name_ja": "ニッカウヰスキー余市蒸溜所",
+   "name_en": "Nikka Whisky Yoichi Distillery",
+   "kind_label_ja": "蒸溜所",
+   "kind_label_en": "Whisky distillery",
+   "lat": 43.1903,
+   "lon": 140.7835,
+   "min": 30,
+   "what_ja": "竹鶴政孝が1934年に開いた蒸溜所。石炭直火の蒸溜器と石造りの建物を、ガイドつきで見学し、試飲できます。",
+   "what_en": "Masataka Taketsuru's distillery, founded in 1934; guided tours show the coal-fired pot stills and stone buildings, ending with a tasting.",
+   "do_ja": [
+    "ガイドツアー（約40分・無料・ウェブ予約）",
+    "試飲（シングルモルト余市）",
+    "ショップ限定のウイスキー"
+   ],
+   "do_en": [
+    "Guided tour (about 40 min, free, book online)",
+    "Tasting of Single Malt Yoichi",
+    "Distillery-only bottles in the shop"
+   ],
+   "route_ja": "JR函館本線（小樽〜余市の普通列車）で余市駅、蒸溜所の受付まで徒歩約3分",
+   "route_en": "JR Hakodate Line local train from Otaru to Yoichi, then about 3 min on foot to reception",
+   "freq_ja": "列車は1時間に1本ほど（時刻表で確かめます）",
+   "freq_en": "About one train an hour (check the timetable)",
+   "last_ja": "ツアーは9:30〜14:30（12:30を除く毎時0分・30分）。年末年始などに休業日があります",
+   "last_en": "Tours 9:30–14:30 on the hour and half hour (none at 12:30); closed over New Year and some other days",
+   "cost_ja": "見学無料。JR片道 数百円",
+   "cost_en": "Tour free; JR a few hundred yen each way",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.cotaru.co/post/tk-nk-01-nikka-yoichi-distillery-tour",
+    "https://www.walkerplus.com/spot/ar0101s373733/data.html",
+    "https://www.visit-hokkaido.jp/spot/detail_10170.html"
+   ]
+  },
+  {
+   "id": "sapporo",
+   "band": "90",
+   "area": "sapporo",
+   "name_ja": "札幌",
+   "name_en": "Sapporo",
+   "kind_label_ja": "北海道の中心の街",
+   "kind_label_en": "Hokkaido's capital",
+   "lat": 43.0687,
+   "lon": 141.3508,
+   "min": 36,
+   "what_ja": "味噌ラーメン、スープカレー、ジンギスカン、大通公園と時計台。小樽からJRで乗り換えなしです。",
+   "what_en": "Miso ramen, soup curry, jingisukan, Odori Park and the Clock Tower — a direct JR ride away.",
+   "do_ja": [
+    "時計台と北大の構内",
+    "二条市場",
+    "夜はすすきの"
+   ],
+   "do_en": [
+    "Clock Tower and Hokkaido University",
+    "Nijo Market",
+    "Susukino at night"
+   ],
+   "route_ja": "JR函館本線の快速エアポートなどで小樽駅から札幌駅まで約32〜36分（乗り換えなし）",
+   "route_en": "JR Hakodate Line (Rapid Airport and others) from Otaru to Sapporo, about 32–36 min with no change",
+   "freq_ja": "快速は1時間に3本ほど",
+   "freq_en": "About three rapids an hour",
+   "last_ja": "夜遅くまであります",
+   "last_en": "Trains run late",
+   "cost_ja": "JR 片道800円（高速おたる号のバスは730円）",
+   "cost_en": "JR ¥800 each way (Highway Otaru bus ¥730)",
+   "season_ja": "2月（さっぽろ雪まつり）",
+   "season_en": "February (Snow Festival)",
+   "yen": 1600,
+   "src": [
+    "https://www.cotaru.co/post/A1-sapporo-otaru-access"
+   ]
+  },
+  {
+   "id": "shakotan",
+   "band": "day",
+   "name_ja": "積丹半島・神威岬",
+   "name_en": "Shakotan Peninsula and Cape Kamui",
+   "kind_label_ja": "岬と青い海",
+   "kind_label_en": "Cape & blue sea",
+   "lat": 43.3322,
+   "lon": 140.347,
+   "min": 120,
+   "what_ja": "「積丹ブルー」と呼ばれる青い海に突き出た岬。女人禁制の門から先端まで約770mの尾根の遊歩道を歩きます。夏はうに丼の季節です。",
+   "what_en": "A cape jutting into the deep 'Shakotan blue' sea; from the old 'no women' gate a 770 m ridge path leads to the tip. Summer is sea-urchin bowl season.",
+   "do_ja": [
+    "神威岬の先端まで歩く（往復約1時間）",
+    "島武意海岸の展望",
+    "夏は積丹の生うに丼"
+   ],
+   "do_en": [
+    "Walk to the tip of Cape Kamui (about 1 h return)",
+    "Shimamui Coast viewpoint",
+    "Fresh sea-urchin bowl in summer"
+   ],
+   "route_ja": "小樽駅前から北海道中央バスの積丹方面行き。本数が少なく、乗り継ぎもあるため、時刻表で確かめます。夏は札幌・小樽発の日帰りバスツアーもあります",
+   "route_en": "Hokkaido Chuo Bus toward Shakotan from Otaru Station; buses are infrequent and may involve a change, so check the timetable. Day bus tours from Sapporo and Otaru run in summer",
+   "freq_ja": "1日数本（時刻表で確かめます）",
+   "freq_en": "A few buses a day (check the timetable)",
+   "last_ja": "帰りの最終バスが早いので、先に時刻を確かめます。岬の遊歩道は強風で閉鎖されることがあります",
+   "last_en": "The last bus back leaves early; the cape path closes in strong winds",
+   "cost_ja": "バス 片道1,000円台〜",
+   "cost_en": "Bus from about ¥1,000+ each way",
+   "season_ja": "6〜8月（うに）・4〜10月（ツアー）",
+   "season_en": "June–August (sea urchin); tours April–October",
+   "src": [
+    "https://www.veltra.com/jp/japan/hokkaido/sapporo/a/174211",
+    "https://www.visit-hokkaido.jp/access/in_hokkaido_1_7_1.html"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "sushi",
+   "name_ja": "小樽の寿司",
+   "name_en": "Otaru sushi",
+   "what_ja": "港町の寿司。駅から運河へ向かう途中の寿司屋通りに老舗が集まります。",
+   "what_en": "Port-town sushi, with old shops clustered on Sushi-ya-dori between the station and the canal.",
+   "order_ja": "地物のにぎり（しゃこ・うに・ほっき貝など季節のもの）",
+   "order_en": "Local nigiri — mantis shrimp, sea urchin, surf clam and other seasonal catch",
+   "where_ja": "寿司屋通りのおたる政寿司 本店（水曜定休）など",
+   "where_en": "Sushi-ya-dori shops such as Otaru Masazushi (closed Wednesdays)",
+   "season_ja": "通年。しゃこは春と秋",
+   "season_en": "Year-round; mantis shrimp in spring and autumn",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80000693",
+    "https://www.gltjp.com/ja/directory/item/15605/"
+   ]
+  },
+  {
+   "id": "hanmiage",
+   "name_ja": "若鶏の半身揚げ",
+   "name_en": "Deep-fried half chicken",
+   "what_ja": "若鶏の半身（約450g）を素揚げにした小樽の名物。若鶏時代なるとの名物として広まりました。",
+   "what_en": "A whole half chicken (about 450 g) deep-fried without batter — an Otaru staple popularised by Wakadori Jidai Naruto.",
+   "order_ja": "若鶏半身揚げ定食",
+   "order_en": "Half-chicken set meal",
+   "where_ja": "若鶏時代なると 本店（小樽駅から徒歩圏、稲穂3丁目）",
+   "where_en": "Wakadori Jidai Naruto main shop (Inaho 3-chome, walkable from the station)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/article/17167",
+    "https://www.hokkaido-np.co.jp/article/1188158/"
+   ]
+  },
+  {
+   "id": "kamaboko",
+   "name_ja": "揚げかまぼこ（パンロール）",
+   "name_en": "Fried fish cake (pan-roll)",
+   "what_ja": "明治38年創業のかま栄の揚げかまぼこ。すり身を薄いパンで巻いて揚げた「パンロール」と、甘口の「ひら天」が名物です。",
+   "what_en": "Fried fish cakes from Kamaei (founded 1905): the 'pan-roll' of fish paste wrapped in thin bread and fried, and the sweet flat 'hira-ten'.",
+   "order_ja": "パンロール、ひら天",
+   "order_en": "Pan-roll and hira-ten",
+   "where_ja": "かま栄 工場直売店（堺町）",
+   "where_en": "Kamaei factory shop (Sakaimachi)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.hokkaido-np.co.jp/article/1234512/"
+   ]
+  },
+  {
+   "id": "kaisendon",
+   "name_ja": "海鮮丼",
+   "name_en": "Seafood bowls",
+   "what_ja": "うに・いくら・かにの丼。駅横の三角市場の食堂は朝7時から開きます。",
+   "what_en": "Sea urchin, salmon roe and crab bowls; the diners in Sankaku Market by the station open at 7am.",
+   "order_ja": "好きな具を選ぶ「わがまま丼」",
+   "order_en": "A pick-your-own-toppings bowl",
+   "where_ja": "三角市場（小樽駅から徒歩1分）",
+   "where_en": "Sankaku Market, 1 min from Otaru Station",
+   "season_ja": "うには6〜8月",
+   "season_en": "Sea urchin June–August",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14658/",
+    "https://rurubu.jp/andmore/spot/80000648"
+   ]
+  },
+  {
+   "id": "sweets",
+   "name_ja": "小樽の菓子",
+   "name_en": "Otaru sweets",
+   "what_ja": "1929年創業のあまとうのクリームぜんざいとマロンコロン。堺町通りには洋菓子店が並びます。",
+   "what_en": "Amato (founded 1929) is known for cream zenzai and its Marron Coron biscuits; Sakaimachi is lined with patisseries.",
+   "order_ja": "クリームぜんざい（十勝小豆の餡・ソフトクリーム・求肥）",
+   "order_en": "Cream zenzai — Tokachi red-bean paste, soft-serve and gyuhi",
+   "where_ja": "あまとう（小樽駅から徒歩圏、2階が喫茶室）",
+   "where_en": "Amato, walkable from the station (café upstairs)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80000703",
+    "https://rurubu.jp/andmore/article/8926"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "masazushi",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "おたる政寿司 本店",
+   "name_en": "Otaru Masazushi (main shop)",
+   "why_ja": "寿司屋通り（花園1丁目）の老舗の寿司店。",
+   "why_en": "A long-established sushi house on Sushi-ya-dori (Hanazono 1-chome).",
+   "order_ja": "地物のにぎり",
+   "order_en": "Local-catch nigiri",
+   "hours_ja": "11:00〜15:00（L.O.14:30）・17:00〜21:00（L.O.20:30）",
+   "hours_en": "11:00–15:00 (L.O. 14:30), 17:00–21:00 (L.O. 20:30)",
+   "closed_ja": "水曜（臨時休業あり）",
+   "station_ja": "JR小樽駅から徒歩約10分",
+   "station_en": "About 10 min walk from JR Otaru Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80000693",
+    "https://www.gltjp.com/ja/directory/item/15605/"
+   ]
+  },
+  {
+   "id": "naruto",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "若鶏時代なると 本店",
+   "name_en": "Wakadori Jidai Naruto (main shop)",
+   "why_ja": "若鶏の半身揚げを小樽の名物にした店。席数は約250〜300の大きな店です。",
+   "why_en": "The restaurant that made deep-fried half chicken an Otaru staple; 250–300 seats.",
+   "order_ja": "若鶏半身揚げ（定食も）",
+   "order_en": "Half chicken (also as a set meal)",
+   "hours_ja": "11:00〜21:00（L.O.20:30）",
+   "hours_en": "11:00–21:00 (L.O. 20:30)",
+   "closed_ja": "元日（不定休の掲載もあり）",
+   "station_ja": "JR小樽駅から徒歩約5分（稲穂3丁目）",
+   "station_en": "About 5 min from JR Otaru Station (Inaho 3-chome)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14908/",
+    "https://rurubu.jp/andmore/article/17167"
+   ]
+  },
+  {
+   "id": "takeda",
+   "type": "shop",
+   "cat": "market",
+   "name_ja": "三角市場（味処たけだ ほか）",
+   "name_en": "Sankaku Market (Ajidokoro Takeda and others)",
+   "why_ja": "小樽駅の横の市場。朝7時から食堂が開き、海鮮丼と焼き魚の定食が出ます。",
+   "why_en": "The market beside Otaru Station; diners open at 7am with seafood bowls and grilled-fish sets.",
+   "order_ja": "うに・いくら・かにの丼",
+   "order_en": "Sea urchin, salmon roe and crab bowl",
+   "hours_ja": "市場 6:00〜17:00、食堂 7:00〜17:00（店により異なる）",
+   "hours_en": "Market 6:00–17:00; diners 7:00–17:00 (varies)",
+   "station_ja": "JR小樽駅から徒歩1分",
+   "station_en": "1 min from JR Otaru Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14658/",
+    "https://rurubu.jp/andmore/spot/80000648"
+   ]
+  },
+  {
+   "id": "kamaei",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "かま栄 工場直売店",
+   "name_en": "Kamaei factory shop",
+   "why_ja": "明治38年（1905年）創業の揚げかまぼこ店。工場の隣で揚げたてを買えます。",
+   "why_en": "Fried fish-cake maker founded in 1905; buy them fresh from the fryer next to the factory.",
+   "order_ja": "パンロール、ひら天",
+   "order_en": "Pan-roll, hira-ten",
+   "station_ja": "JR小樽駅から徒歩約15分（堺町、運河の近く）",
+   "station_en": "About 15 min walk from JR Otaru Station (Sakaimachi, near the canal)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.hokkaido-np.co.jp/article/1234512/"
+   ]
+  },
+  {
+   "id": "kitaichi",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "北一硝子 三号館",
+   "name_en": "Kitaichi Glass No. 3",
+   "why_ja": "1891年築の石造り倉庫のガラスの店。小樽のガラスの代表的な店です。",
+   "why_en": "Otaru's best-known glass shop, in an 1891 stone warehouse.",
+   "order_ja": "ガラスの器・ランプ",
+   "order_en": "Glassware and lamps",
+   "hours_ja": "9:00〜18:00",
+   "hours_en": "9:00–18:00",
+   "closed_ja": "無休",
+   "station_ja": "JR南小樽駅から徒歩約8分",
+   "station_en": "About 8 min from JR Minami-Otaru Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/ショッピング/kitaichiglass-sangoukan",
+    "https://rurubu.jp/andmore/spot/80000579"
+   ]
+  },
+  {
+   "id": "orgeldo",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "小樽オルゴール堂 本館",
+   "name_en": "Otaru Music Box Museum",
+   "why_ja": "メルヘン交差点のオルゴールの店。前に15分ごとに鳴る蒸気時計があります。",
+   "why_en": "The music-box hall on the Märchen crossroads, with the steam clock that sounds every 15 minutes.",
+   "order_ja": "オルゴール（曲を選べるものも）",
+   "order_en": "Music boxes, some with a choice of tunes",
+   "hours_ja": "9:00〜18:00（夏の金・土・祝前日は19:00まで）",
+   "hours_en": "9:00–18:00 (until 19:00 summer Fri/Sat/holiday eves)",
+   "closed_ja": "無休",
+   "station_ja": "JR南小樽駅から徒歩約7分",
+   "station_en": "About 7 min from JR Minami-Otaru Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80000629"
+   ]
+  },
+  {
+   "id": "amato",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "あまとう",
+   "name_en": "Amato",
+   "why_ja": "昭和4年（1929年）創業の菓子店。2階の喫茶室で自家製の甘味を出します。",
+   "why_en": "A confectioner founded in 1929 with a café upstairs serving its own sweets.",
+   "order_ja": "クリームぜんざい、マロンコロン",
+   "order_en": "Cream zenzai; Marron Coron biscuits",
+   "station_ja": "JR小樽駅から徒歩約5分（都通り商店街）",
+   "station_en": "About 5 min from JR Otaru Station (Miyako-dori arcade)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80000703",
+    "https://rurubu.jp/andmore/article/8926"
+   ]
+  },
+  {
+   "id": "kitaichi-hall-shop",
+   "type": "shop",
+   "cat": "cafe",
+   "name_ja": "北一ホール",
+   "name_en": "Kitaichi Hall",
+   "why_ja": "167個の石油ランプだけがともる、北一硝子三号館の奥の喫茶。",
+   "why_en": "The café at the back of Kitaichi Glass No. 3, lit only by 167 oil lamps.",
+   "order_ja": "コーヒーとケーキ",
+   "order_en": "Coffee and cake",
+   "hours_ja": "9:00〜17:30（L.O.17:00）",
+   "hours_en": "9:00–17:30 (L.O. 17:00)",
+   "station_ja": "JR南小樽駅から徒歩約8分",
+   "station_en": "About 8 min from JR Minami-Otaru Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/article/24728"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "yukiakari",
+   "months": [
+    2
+   ],
+   "name_ja": "小樽雪あかりの路",
+   "name_en": "Otaru Snow Light Path",
+   "when_ja": "2月上旬の8日間・17:00〜21:00（2026年は2月7〜14日。2027年は未発表）",
+   "when_en": "Eight evenings in early February, 17:00–21:00 (7–14 Feb in 2026; 2027 dates not yet announced)",
+   "what_ja": "運河と旧手宮線に雪のろうそくの灯りが並びます。入場無料。",
+   "what_en": "Snow lanterns and floating candles line the canal and the old Temiya Line; free.",
+   "src": [
+    "https://www.visit-hokkaido.jp/event/detail_11004.html",
+    "https://rurubu.jp/andmore/spot/20001098"
+   ]
+  },
+  {
+   "id": "uni",
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "name_ja": "積丹のうにの季節",
+   "name_en": "Shakotan sea-urchin season",
+   "when_ja": "6〜8月",
+   "when_en": "June to August",
+   "what_ja": "積丹半島で生うに丼が食べられる季節。神威岬への日帰りバスツアーも多く出ます。",
+   "what_en": "Fresh sea-urchin bowls on the Shakotan Peninsula; plenty of day tours to Cape Kamui.",
+   "src": [
+    "https://www.veltra.com/jp/japan/hokkaido/sapporo/a/174211"
+   ]
+  },
+  {
+   "id": "tengu-winter",
+   "months": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "name_ja": "天狗山の冬",
+   "name_en": "Mt Tengu in winter",
+   "when_ja": "11月下旬〜3月",
+   "when_en": "Late November to March",
+   "what_ja": "ロープウェイが20時まで動き、雪の街の夜景とナイタースキー。",
+   "what_en": "The ropeway runs until 20:00 for snowy night views and night skiing.",
+   "src": [
+    "https://www.gutabi.jp/spot/detail/2224"
+   ]
+  },
+  {
+   "id": "closed",
+   "months": [
+    4,
+    11
+   ],
+   "name_ja": "天狗山ロープウェイの運休",
+   "name_en": "Mt Tengu ropeway maintenance",
+   "when_ja": "4月と11月",
+   "when_en": "April and November",
+   "what_ja": "整備のため運休します。この時期は運河と堺町通りを中心に。",
+   "what_en": "Closed for maintenance — focus on the canal and Sakaimachi in these months.",
+   "src": [
+    "https://www.gutabi.jp/spot/detail/2224"
+   ]
+  },
+  {
+   "id": "aquarium-season",
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "name_ja": "おたる水族館の海獣公園",
+   "name_en": "Otaru Aquarium marine mammal park",
+   "when_ja": "通年営業期（春〜秋）",
+   "when_en": "Main season (spring to autumn)",
+   "what_ja": "海を仕切った海獣公園でトドやアザラシのショー。冬期営業期は閉鎖です。",
+   "what_en": "Sea-lion and seal shows in the netted-off sea pool; closed in the winter season.",
+   "src": [
+    "https://iko-yo.net/facilities/3132"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "minami-otaru",
+   "text_ja": "堺町通りへは小樽駅より一つ札幌寄りの「南小樽」駅が近く、そこから北へ歩くと運河まで下り坂です。小樽駅から行くと帰りが上り坂になります。",
+   "text_en": "For Sakaimachi, get off at Minami-Otaru (one stop before Otaru from Sapporo) and walk north — it's downhill to the canal. Starting from Otaru Station means climbing back up at the end.",
+   "src": [
+    "https://www.visit-hokkaido.jp/spot/detail_10037.html",
+    "https://rurubu.jp/andmore/spot/80000579"
+   ]
+  },
+  {
+   "id": "close-early",
+   "text_ja": "堺町通りの店の多くは18時ごろに閉まります。夕方の運河を見てから買い物、では間に合いません。",
+   "text_en": "Most Sakaimachi shops close around 18:00 — shop first, then watch the canal at dusk.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80000629",
+    "https://www.timeout.jp/tokyo/ja/ショッピング/kitaichiglass-sangoukan"
+   ]
+  },
+  {
+   "id": "masazushi-wed",
+   "text_ja": "寿司屋通りの政寿司 本店は水曜定休です。",
+   "text_en": "Masazushi on Sushi-ya-dori is closed on Wednesdays.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80000693"
+   ]
+  },
+  {
+   "id": "tengu-closed",
+   "text_ja": "天狗山ロープウェイは4月と11月に整備で運休し、強風の日も止まります。",
+   "text_en": "The Mt Tengu ropeway closes in April and November for maintenance, and in strong winds.",
+   "src": [
+    "https://www.gutabi.jp/spot/detail/2224"
+   ]
+  },
+  {
+   "id": "nikka-book",
+   "text_ja": "余市蒸溜所のガイドツアーは公式サイトからの予約制です。週末と夏は早く埋まります。飲むなら車で行かないこと。",
+   "text_en": "Yoichi Distillery tours must be booked on the official site and fill up at weekends and in summer. If you'll be tasting, don't drive.",
+   "src": [
+    "https://www.cotaru.co/post/tk-nk-01-nikka-yoichi-distillery-tour"
+   ]
+  },
+  {
+   "id": "aquarium-gap",
+   "text_ja": "おたる水族館は通年営業期と冬期営業期の間に約3週間ずつ休館し、冬は海獣公園が閉まります。",
+   "text_en": "Otaru Aquarium closes for about three weeks between its main and winter seasons, and the Marine Mammal Park is shut in winter.",
+   "src": [
+    "https://iko-yo.net/facilities/3132"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "札幌からの半日（下り坂で回る）",
+   "title_en": "Half day from Sapporo (all downhill)",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "JRで南小樽駅へ",
+     "x_en": "JR to Minami-Otaru Station"
+    },
+    {
+     "t": "9:15",
+     "x_ja": "メルヘン交差点、オルゴール堂と蒸気時計",
+     "x_en": "Märchen crossroads: Music Box Museum and the steam clock"
+    },
+    {
+     "t": "9:45",
+     "x_ja": "北一硝子三号館。北一ホールでランプの下のコーヒー",
+     "x_en": "Kitaichi Glass No. 3; coffee by lamplight in Kitaichi Hall"
+    },
+    {
+     "t": "10:45",
+     "x_ja": "堺町通りを北へ。かま栄でパンロール",
+     "x_en": "North along Sakaimachi; pan-roll at Kamaei"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "小樽運河を浅草橋まで",
+     "x_en": "Otaru Canal to Asakusabashi"
+    },
+    {
+     "t": "12:15",
+     "x_ja": "寿司屋通りで昼食、小樽駅へ",
+     "x_en": "Lunch on Sushi-ya-dori, then Otaru Station"
+    }
+   ],
+   "src": [
+    "https://rurubu.jp/andmore/spot/80000629",
+    "https://rurubu.jp/andmore/article/24728",
+    "https://www.hokkaido-np.co.jp/article/1234512/",
+    "https://rurubu.jp/andmore/article/17970"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "泊まる人の1日（朝の市場から夜景まで）",
+   "title_en": "A full day if you stay (market to night view)",
+   "steps": [
+    {
+     "t": "7:30",
+     "x_ja": "三角市場で海鮮丼の朝食",
+     "x_en": "Seafood-bowl breakfast at Sankaku Market"
+    },
+    {
+     "t": "8:30",
+     "x_ja": "人の少ない朝の運河と北運河",
+     "x_en": "The canal and North Canal before the crowds"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "旧手宮線を歩いて堺町通りへ",
+     "x_en": "Walk the old Temiya Line toward Sakaimachi"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "若鶏時代なるとで半身揚げ",
+     "x_en": "Half chicken at Wakadori Jidai Naruto"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "バスでおたる水族館（祝津）",
+     "x_en": "Bus to Otaru Aquarium at Shukutsu"
+    },
+    {
+     "t": "16:30",
+     "x_ja": "駅へ戻り、バスで天狗山。日没と夜景",
+     "x_en": "Back to the station, bus up Mt Tengu for sunset and the night view"
+    },
+    {
+     "t": "19:00",
+     "x_ja": "ガス灯の運河を歩いて寿司の夕食",
+     "x_en": "Walk the gas-lit canal to a sushi dinner"
+    }
+   ],
+   "src": [
+    "https://rurubu.jp/andmore/spot/80000648",
+    "https://www.mlit.go.jp/tagengo-db/R5-00007.html",
+    "https://iko-yo.net/facilities/3132",
+    "https://www.gutabi.jp/spot/detail/2224"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨・雪の日",
+   "title_en": "Rain or snow day",
+   "steps": [
+    {
+     "t": "9:15",
+     "x_ja": "北一ホールのランプの点灯式",
+     "x_en": "Lamp-lighting at Kitaichi Hall"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "オルゴール堂の館内",
+     "x_en": "Inside the Music Box Museum"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "あまとうの2階でクリームぜんざい",
+     "x_en": "Cream zenzai upstairs at Amato"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "JRで余市へ、ニッカの蒸溜所見学（予約）",
+     "x_en": "JR to Yoichi for the Nikka distillery tour (booked)"
+    }
+   ],
+   "src": [
+    "https://rurubu.jp/andmore/article/24728",
+    "https://rurubu.jp/andmore/spot/80000629",
+    "https://rurubu.jp/andmore/spot/80000703",
+    "https://www.cotaru.co/post/tk-nk-01-nikka-yoichi-distillery-tour"
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "子ども連れ",
+   "title_en": "With children",
+   "steps": [
+    {
+     "t": "9:30",
+     "x_ja": "バスでおたる水族館、トドとペンギンのショー",
+     "x_en": "Bus to Otaru Aquarium for the sea-lion and penguin shows"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "駅前に戻って若鶏の半身揚げ",
+     "x_en": "Half chicken near the station"
+    },
+    {
+     "t": "14:30",
+     "x_ja": "オルゴール堂でオルゴールを選ぶ",
+     "x_en": "Choose a music box at the Music Box Museum"
+    },
+    {
+     "t": "16:00",
+     "x_ja": "運河クルーズ（約40分）",
+     "x_en": "Canal cruise (about 40 min)"
+    }
+   ],
+   "src": [
+    "https://iko-yo.net/facilities/3132",
+    "https://rurubu.jp/andmore/article/17167",
+    "https://www.visit-hokkaido.jp/spot/detail_10543.html"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "夕暮れと夜",
+   "title_en": "Dusk and night",
+   "steps": [
+    {
+     "t": "16:00",
+     "x_ja": "天狗山へ（冬は日没が16時ごろ）",
+     "x_en": "Up Mt Tengu (winter sunset is about 16:00)"
+    },
+    {
+     "t": "17:30",
+     "x_ja": "運河のガス灯がともる時間に浅草橋",
+     "x_en": "Asakusabashi as the canal's gas lamps come on"
+    },
+    {
+     "t": "18:00",
+     "x_ja": "夜の運河クルーズ（2,000円）",
+     "x_en": "Night canal cruise (¥2,000)"
+    },
+    {
+     "t": "19:00",
+     "x_ja": "寿司屋通りで夕食",
+     "x_en": "Dinner on Sushi-ya-dori"
+    }
+   ],
+   "src": [
+    "https://www.gutabi.jp/spot/detail/2224",
+    "https://www.ana.co.jp/ja/jp/japan-travel-planner/hokkaido/0000033.html",
+    "https://www.visit-hokkaido.jp/spot/detail_10543.html"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-asakusabashi",
+   "name_ja": "浅草橋から見る運河",
+   "name_en": "The canal from Asakusabashi",
+   "text_ja": "石造りの倉庫とガス灯が並ぶ、小樽の定番の構図。",
+   "text_en": "Stone warehouses and gas lamps along the water — the classic Otaru frame.",
+   "best_ja": "日没前後（ガス灯の点灯）",
+   "best_en": "Around sunset, when the lamps light",
+   "src": [
+    "https://rurubu.jp/andmore/article/17970",
+    "https://www.ana.co.jp/ja/jp/japan-travel-planner/hokkaido/0000033.html"
+   ]
+  },
+  {
+   "id": "v-tengu",
+   "name_ja": "天狗山の山頂",
+   "name_en": "Mt Tengu summit",
+   "text_ja": "小樽の街と港、石狩湾を見下ろす夜景。",
+   "text_en": "Night view over the town, harbour and Ishikari Bay.",
+   "best_ja": "日没後",
+   "best_en": "After sunset",
+   "src": [
+    "https://www.visit-hokkaido.jp/spot/detail_10038.html"
+   ]
+  },
+  {
+   "id": "v-kamui",
+   "name_ja": "神威岬の先端",
+   "name_en": "Tip of Cape Kamui",
+   "text_ja": "尾根の遊歩道の先に、積丹ブルーの海と神威岩。",
+   "text_en": "Shakotan-blue sea and the Kamui rock at the end of the ridge path.",
+   "best_ja": "晴れた夏の昼",
+   "best_en": "Clear summer midday",
+   "src": [
+    "https://www.veltra.com/jp/japan/hokkaido/sapporo/a/174211"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "sakaimachi-st",
+   "name_ja": "堺町通り",
+   "name_en": "Sakaimachi-dori",
+   "text_ja": "メルヘン交差点から北のウォール街へ約900m。ガラス、オルゴール、菓子、かまぼこの店が倉庫の建物に並びます。",
+   "text_en": "About 900 m from the Märchen crossroads to the old bank district: glass, music boxes, sweets and fish cakes in warehouse buildings.",
+   "src": [
+    "https://www.visit-hokkaido.jp/spot/detail_10037.html"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-kitaunga",
+   "text_ja": "運河の散策路の先の北運河まで歩き、昔の幅のままの水路を見る。",
+   "text_en": "Walk past the end of the promenade to the North Canal, still at its original width.",
+   "src": [
+    "https://rurubu.jp/andmore/article/17970"
+   ]
+  },
+  {
+   "id": "mh-temiya",
+   "text_ja": "旧手宮線の線路の上を寿司屋通りから歩く（約1.6km）。",
+   "text_en": "Walk the rails of the old Temiya Line from Sushi-ya-dori (about 1.6 km).",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R5-00007.html"
+   ]
+  },
+  {
+   "id": "mh-cruise",
+   "text_ja": "中央橋から運河クルーズ（約40分）。",
+   "text_en": "A 40-minute canal cruise from Chuobashi.",
+   "src": [
+    "https://www.visit-hokkaido.jp/spot/detail_10543.html"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-hills",
+   "text_ja": "小樽は坂の町で、駅から運河は下り、帰りは上りです。ベビーカーや車いすなら、南小樽駅から堺町通り・運河を経て小樽駅へ向かう順が楽です。",
+   "text_en": "Otaru is hilly: downhill from the station to the canal and uphill back. With a stroller or wheelchair, go Minami-Otaru → Sakaimachi → canal → Otaru Station.",
+   "src": [
+    "https://www.visit-hokkaido.jp/spot/detail_10037.html"
+   ]
+  },
+  {
+   "id": "acc-canal",
+   "text_ja": "運河の散策路は石畳です。12〜3月は凍るので滑りにくい靴を。",
+   "text_en": "The canal promenade is stone-paved and icy from December to March — wear grippy shoes.",
+   "src": [
+    "https://rurubu.jp/andmore/article/17970"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1237 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "京都駅の南東、JR奈良線の稲荷駅と京阪の伏見稲荷駅の間に楼門が建つ、伏見稲荷大社の門前町。山の上まで鳥居が続き、四ツ辻から京都の南を見渡します。",
+  "1駅北の東福寺は通天橋の紅葉、その東の泉涌寺は皇室の菩提寺「御寺」。南へ京阪で約13分の中書島から伏見の酒蔵の町です。",
+  "食は、天文9年（1540年）創業と伝わる祢ざめ家のいなり寿司とうずらの焼き鳥、稲荷煎餅発祥の宝玉堂のきつね煎餅、線路沿いのこむすびのおにぎり。"
+ ],
+ "town_en": [
+  "Southeast of Kyoto Station, the shrine town of Fushimi Inari Taisha, whose great gate stands between JR Inari and Keihan Fushimi-Inari stations. The gates climb the mountain to Yotsutsuji, with a view over southern Kyoto.",
+  "One stop north, Tofukuji has its autumn Tsutenkyo bridge, and east of it Sennyuji is the imperial family's temple. About 13 minutes south on Keihan, Chushojima opens onto the Fushimi sake district.",
+  "Eat inari sushi and grilled quail at Nezameya (said to date from 1540), fox-shaped senbei at Hogyokudo, originator of Inari senbei, and onigiri at Komusubi beside the tracks."
+ ],
+ "sight_notes": {
+  "inari": {
+   "tip_ja": "7月の本宮祭の宵宮（2026年は7月19日18:00〜）には、稲荷山の石灯籠と数千の献納提灯に灯がともる「万灯神事」があります。無料。",
+   "tip_en": "On the eve of the Motomiya festival in July (19 July from 18:00 in 2026), the 'Mando' rite lights the mountain's stone lanterns and thousands of donated paper lanterns; free.",
+   "miss_ja": "2月の初午大祭（2026年は2月1日）は、ご鎮座の日にちなむ祭りで、商売繁盛の「しるしの杉」を授かります。",
+   "miss_en": "The Hatsuuma festival in February (1 Feb in 2026) marks the shrine's founding day; worshippers receive the 'shirushi no sugi' cedar sprig for business luck.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar0726e315376/",
+    "https://ja.kyoto.travel/event/single.php?event_id=3967"
+   ]
+  },
+  "oyama": {
+   "tip_ja": "山頂の一ノ峰には末広大神がまつられています。山頂まで片道約1時間、一周約2時間。",
+   "tip_en": "Ichinomine at the summit enshrines Suehiro Okami; about 1 hour up, 2 hours for the full loop.",
+   "miss_ja": "四ツ辻（山の中腹）で京都の南を見渡したら引き返しても、千本鳥居の混雑は抜けられます。",
+   "miss_en": "Even turning back at Yotsutsuji, midway up with a view over southern Kyoto, gets you clear of the Senbon Torii crowds.",
+   "src": [
+    "https://www.gltjp.com/ja/article/item/20446/",
+    "https://matcha-jp.com/jp/284"
+   ]
+  },
+  "tofukuji": {
+   "tip_ja": "2026年の看楓特別公開は11月14日〜12月6日で、通常より30分早く開門しました。受付は16:00まで。",
+   "tip_en": "In 2026 the special autumn opening ran 14 November–6 December, opening 30 minutes early; last entry 16:00.",
+   "miss_ja": "10月下旬〜12月上旬は境内の駐車場がすべて閉まります。",
+   "miss_en": "From late October to early December all temple car parks close.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=3780",
+    "https://www.mapple.net/original/558922/"
+   ]
+  },
+  "sennyuji": {
+   "tip_ja": "毎月第4月曜は宝物を見せる心照殿が休館です。",
+   "tip_en": "The Shinshoden treasure hall closes on the fourth Monday of each month.",
+   "miss_ja": "秋には僧侶の案内つきの早朝特別拝観（3,000円）が開かれることがあります。",
+   "miss_en": "In autumn there are sometimes monk-guided early-morning visits (¥3,000).",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026802/",
+    "https://ja.kyoto.travel/event/single.php?event_id=13148"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "fushimi-f",
+   "band": "30",
+   "name_ja": "伏見の酒蔵と十石舟",
+   "name_en": "Fushimi sake district & boats",
+   "short_ja": "月桂冠大倉記念館",
+   "short_en": "The Gekkeikan Okura museum",
+   "kind_label_ja": "酒蔵",
+   "kind_label_en": "Sake",
+   "lat": 34.931,
+   "lon": 135.7602,
+   "min": 13,
+   "what_ja": "灘と並ぶ酒どころ。月桂冠大倉記念館できき酒をして、濠川の十石舟で三栖閘門まで往復約50分。",
+   "what_en": "Fushimi rivals Nada for sake: taste at the Gekkeikan Okura museum, then a 50-minute Jikkokubune boat round trip to the Misu lock.",
+   "do_ja": [
+    "月桂冠大倉記念館（600円、9:30〜16:30）",
+    "十石舟（3月下旬〜12月上旬）"
+   ],
+   "do_en": [
+    "Gekkeikan Okura museum (¥600, 9:30–16:30)",
+    "Jikkokubune boats (late Mar–early Dec)"
+   ],
+   "route_ja": "京阪本線で龍谷大前深草または伏見稲荷から中書島（約13分）、徒歩5分",
+   "route_en": "Keihan Main Line from Fushimi-Inari to Chushojima (about 13 min), then 5 min on foot",
+   "freq_ja": "京阪の普通・準急は数分〜10分おき",
+   "freq_en": "Keihan locals every few to 10 minutes",
+   "last_ja": "記念館は16:30まで",
+   "last_en": "Museum closes 16:30",
+   "cost_ja": "記念館600円",
+   "cost_en": "Museum ¥600",
+   "yen": 600,
+   "season_ja": "桜の濠川（4月上旬）",
+   "season_en": "Canal cherry blossom (early April)",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80027337",
+    "https://ja.kyoto.travel/event/single.php?event_id=4100"
+   ],
+   "area": "fushimi"
+  },
+  {
+   "id": "kyotost-f",
+   "band": "30",
+   "name_ja": "京都駅（東寺・京都タワー）",
+   "name_en": "Kyoto Station (To-ji, Kyoto Tower)",
+   "short_ja": "JRで5分",
+   "short_en": "5 min by JR",
+   "kind_label_ja": "駅・寺",
+   "kind_label_en": "Station & temple",
+   "lat": 34.9858,
+   "lon": 135.7588,
+   "min": 5,
+   "what_ja": "JR奈良線で京都駅へ。八条口から東寺（毎月21日は弘法市）、烏丸口の正面に京都タワー（展望室900円）。",
+   "what_en": "JR Nara Line to Kyoto Station: To-ji from the Hachijo exit (Kobo-ichi market on the 21st) and Kyoto Tower opposite the Karasuma exit (deck ¥900).",
+   "do_ja": [
+    "毎月21日の弘法市",
+    "たかばしの京都ラーメン"
+   ],
+   "do_en": [
+    "The 21st-of-month Kobo-ichi",
+    "Kyoto ramen at Takabashi"
+   ],
+   "route_ja": "JR奈良線で稲荷から京都（約5分）",
+   "route_en": "JR Nara Line from Inari to Kyoto (about 5 min)",
+   "freq_ja": "奈良線は数分〜15分おき",
+   "freq_en": "Nara Line every few to 15 minutes",
+   "last_ja": "終電は深夜",
+   "last_en": "Last trains around midnight",
+   "cost_ja": "150円",
+   "cost_en": "¥150",
+   "yen": 150,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=9231",
+    "https://www.walkerplus.com/spot/ar0726s308742/price.html"
+   ],
+   "area": "kyoto-station"
+  },
+  {
+   "id": "sanjusangendo-f",
+   "band": "30",
+   "name_ja": "三十三間堂",
+   "name_en": "Sanjusangendo",
+   "short_ja": "1001体の千手観音",
+   "short_en": "1,001 Kannon statues",
+   "kind_label_ja": "寺",
+   "kind_label_en": "Temple",
+   "lat": 34.9879,
+   "lon": 135.7718,
+   "min": 10,
+   "what_ja": "約120mのお堂に1001体の千手観音像が並ぶ寺。",
+   "what_en": "A 120 m hall lined with 1,001 thousand-armed Kannon statues.",
+   "do_ja": [
+    "お堂の端から端まで"
+   ],
+   "do_en": [
+    "Walk the length of the hall"
+   ],
+   "route_ja": "京阪本線で伏見稲荷から七条、東へ徒歩約7〜10分",
+   "route_en": "Keihan Main Line from Fushimi-Inari to Shichijo, then 7–10 min east on foot",
+   "freq_ja": "京阪は数分おき",
+   "freq_en": "Keihan every few minutes",
+   "last_ja": "4月1日〜11月15日は8:30〜17:00、ほかは9:00〜16:00",
+   "last_en": "8:30–17:00 from 1 Apr to 15 Nov, 9:00–16:00 otherwise",
+   "cost_ja": "大人600円",
+   "cost_en": "¥600",
+   "yen": 600,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.veltra.com/jp/yokka/article/sanjusangen-do/",
+    "https://www.walkerplus.com/spot/ar0726s580252/price.html"
+   ]
+  },
+  {
+   "id": "gion-f",
+   "band": "30",
+   "name_ja": "祇園・河原町",
+   "name_en": "Gion & Kawaramachi",
+   "short_ja": "京阪で18分",
+   "short_en": "18 min on Keihan",
+   "kind_label_ja": "街",
+   "kind_label_en": "District",
+   "lat": 35.0037,
+   "lon": 135.772,
+   "min": 18,
+   "what_ja": "花見小路・錦市場・先斗町。参道の店が閉まる夕方からはこちらへ。",
+   "what_en": "Hanamikoji, Nishiki Market and Pontocho — head here once the Inari shops close.",
+   "do_ja": [
+    "錦市場",
+    "先斗町の夜"
+   ],
+   "do_en": [
+    "Nishiki Market",
+    "Evening in Pontocho"
+   ],
+   "route_ja": "京阪本線で伏見稲荷から祇園四条（約18分）",
+   "route_en": "Keihan Main Line from Fushimi-Inari to Gion-Shijo (about 18 min)",
+   "freq_ja": "京阪は数分おき",
+   "freq_en": "Keihan every few minutes",
+   "last_ja": "夜遅くまで電車があります",
+   "last_en": "Trains run late",
+   "cost_ja": "片道200円台",
+   "cost_en": "About ¥200–300",
+   "yen": 270,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/article/18632"
+   ],
+   "area": "gion"
+  },
+  {
+   "id": "higashiyama-f",
+   "band": "30",
+   "name_ja": "東山（南禅寺・哲学の道）",
+   "name_en": "Higashiyama (Nanzenji, Philosopher's Path)",
+   "short_ja": "疏水と寺",
+   "short_en": "Canal-side temples",
+   "kind_label_ja": "寺社",
+   "kind_label_en": "Temples",
+   "lat": 35.0112,
+   "lon": 135.7944,
+   "min": 24,
+   "what_ja": "南禅寺の水路閣・永観堂・哲学の道・銀閣寺。",
+   "what_en": "Nanzenji's aqueduct, Eikando, the Philosopher's Path and Ginkakuji.",
+   "do_ja": [
+    "南禅寺の水路閣",
+    "哲学の道"
+   ],
+   "do_en": [
+    "Nanzenji's aqueduct",
+    "The Philosopher's Path"
+   ],
+   "route_ja": "京阪本線で三条、地下鉄東西線に乗り換えて蹴上・東山",
+   "route_en": "Keihan Main Line to Sanjo, then the Tozai subway to Keage or Higashiyama",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "寺は夕方まで",
+   "last_en": "Temples close late afternoon",
+   "cost_ja": "片道400円前後",
+   "cost_en": "About ¥400",
+   "yen": 400,
+   "season_ja": "紅葉（11月）",
+   "season_en": "Autumn colour (November)",
+   "src": [
+    "https://tabi-mag.jp/ky0431/",
+    "https://www.keihan.co.jp/momiji/kyoto/spot/eikandou.html"
+   ],
+   "area": "higashiyama"
+  },
+  {
+   "id": "daigoji-f",
+   "band": "30",
+   "name_ja": "醍醐寺",
+   "name_en": "Daigoji",
+   "short_ja": "秀吉の花見の寺",
+   "short_en": "Hideyoshi's blossom temple",
+   "kind_label_ja": "世界遺産の寺",
+   "kind_label_en": "World Heritage temple",
+   "lat": 34.951,
+   "lon": 135.8195,
+   "min": 35,
+   "what_ja": "豊臣秀吉が花見をした寺。4月の第2日曜日に「豊太閤花見行列」があります。",
+   "what_en": "Where Hideyoshi held his great cherry-blossom party; the Hotaiko Hanami procession is on the second Sunday of April.",
+   "do_ja": [
+    "三宝院の庭",
+    "伽藍の五重塔"
+   ],
+   "do_en": [
+    "Sanboin's garden",
+    "The pagoda"
+   ],
+   "route_ja": "JR奈良線で京都、JR琵琶湖線で山科、地下鉄東西線で醍醐、徒歩約11分",
+   "route_en": "JR to Kyoto, JR Biwako Line to Yamashina, Tozai subway to Daigo, then about 11 min on foot",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "夕方まで",
+   "last_en": "Until late afternoon",
+   "cost_ja": "3ヶ所共通券1,500〜1,800円",
+   "cost_en": "Three-area ticket ¥1,500–1,800",
+   "yen": 1500,
+   "season_ja": "桜（3月下旬〜4月上旬）",
+   "season_en": "Cherry blossom (late Mar–early Apr)",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4590",
+    "https://rurubu.jp/andmore/spot/80027326/sakura"
+   ]
+  },
+  {
+   "id": "uji-f",
+   "band": "30",
+   "name_ja": "宇治（平等院）",
+   "name_en": "Uji (Byodoin)",
+   "short_ja": "JR奈良線で乗り換えなし",
+   "short_en": "Direct on the JR Nara Line",
+   "kind_label_ja": "世界遺産・茶の町",
+   "kind_label_en": "World Heritage & tea town",
+   "lat": 34.8892,
+   "lon": 135.8077,
+   "min": 25,
+   "what_ja": "鳳凰堂の平等院と宇治茶の町。稲荷駅から同じJR奈良線で南へ。",
+   "what_en": "Byodoin's Phoenix Hall and Uji tea, straight down the same JR Nara Line from Inari.",
+   "do_ja": [
+    "鳳凰堂の内部拝観（20分ごと50人）",
+    "宇治茶の甘味"
+   ],
+   "do_en": [
+    "Phoenix Hall interior tour",
+    "Uji tea sweets"
+   ],
+   "route_ja": "JR奈良線で稲荷から宇治（乗り換えなし）、徒歩約10分",
+   "route_en": "JR Nara Line direct from Inari to Uji, then about 10 min on foot",
+   "freq_ja": "普通は1時間に数本",
+   "freq_en": "Several locals an hour",
+   "last_ja": "内部拝観は混む日に早く締め切られます",
+   "last_en": "Interior tours can close early",
+   "cost_ja": "内部拝観は拝観料のほかに300円",
+   "cost_en": "Interior tour ¥300 extra",
+   "yen": 1000,
+   "season_ja": "藤（4月下旬〜5月上旬）",
+   "season_en": "Wisteria (late Apr–early May)",
+   "src": [
+    "https://www.mapple.net/article/37952/",
+    "https://rurubu.jp/andmore/article/20006"
+   ],
+   "area": "uji"
+  },
+  {
+   "id": "nara-f",
+   "band": "90",
+   "name_ja": "奈良（東大寺・奈良公園）",
+   "name_en": "Nara (Todaiji & Nara Park)",
+   "short_ja": "JR奈良線で南へ",
+   "short_en": "South on the JR Nara Line",
+   "kind_label_ja": "古都",
+   "kind_label_en": "Ancient capital",
+   "lat": 34.6851,
+   "lon": 135.8048,
+   "min": 50,
+   "what_ja": "東大寺の大仏と奈良公園の鹿。",
+   "what_en": "Todaiji's Great Buddha and the deer of Nara Park.",
+   "do_ja": [
+    "東大寺の大仏殿",
+    "奈良公園の鹿"
+   ],
+   "do_en": [
+    "Todaiji's Great Buddha Hall",
+    "The deer"
+   ],
+   "route_ja": "JR奈良線で奈良へ。快速は稲荷に止まらないので、京都駅か宇治で快速に乗り換えます",
+   "route_en": "JR Nara Line to Nara; rapids skip Inari, so change to a rapid at Kyoto or Uji",
+   "freq_ja": "1時間に数本",
+   "freq_en": "Several trains an hour",
+   "last_ja": "夜まで電車があります",
+   "last_en": "Trains run into the evening",
+   "cost_ja": "JR 700円前後",
+   "cost_en": "About ¥700 by JR",
+   "yen": 700,
+   "season_ja": "鹿の角切り（10月）",
+   "season_en": "Deer antler cutting (October)",
+   "src": [
+    "https://www.gltjp.com/ja/article/item/20942/",
+    "https://www.westjr.co.jp/press/article/items/251017_00_press_sagano_nara.pdf"
+   ],
+   "area": "nara"
+  },
+  {
+   "id": "arashiyama-f",
+   "band": "90",
+   "name_ja": "嵐山・嵯峨野",
+   "name_en": "Arashiyama & Sagano",
+   "short_ja": "竹林と渡月橋",
+   "short_en": "Bamboo and Togetsukyo",
+   "kind_label_ja": "景勝地",
+   "kind_label_en": "Scenic area",
+   "lat": 35.0129,
+   "lon": 135.6776,
+   "min": 38,
+   "what_ja": "竹林の小径・天龍寺・渡月橋、冬は保津川下り。",
+   "what_en": "The bamboo path, Tenryuji, Togetsukyo and, in winter, the Hozugawa boats.",
+   "do_ja": [
+    "竹林の小径",
+    "保津川下り"
+   ],
+   "do_en": [
+    "The bamboo path",
+    "Hozugawa river boats"
+   ],
+   "route_ja": "JR奈良線で京都、嵯峨野線（31〜33番のりば）に乗り換えて嵯峨嵐山",
+   "route_en": "JR Nara Line to Kyoto, then the Sagano Line (tracks 31–33) to Saga-Arashiyama",
+   "freq_ja": "嵯峨野線は数分〜15分おき",
+   "freq_en": "Sagano Line every few to 15 minutes",
+   "last_ja": "店は夕方に閉まります",
+   "last_en": "Shops close in the late afternoon",
+   "cost_ja": "JR 400円前後",
+   "cost_en": "About ¥400",
+   "yen": 400,
+   "season_ja": "紅葉（11月）",
+   "season_en": "Autumn colour (November)",
+   "src": [
+    "https://www.jr-odekake.net/eki/premises?id=0610116",
+    "https://rurubu.jp/andmore/spot/80027551"
+   ],
+   "area": "arashiyama"
+  },
+  {
+   "id": "nijo-f",
+   "band": "30",
+   "name_ja": "二条城",
+   "name_en": "Nijo Castle",
+   "short_ja": "国宝の二の丸御殿",
+   "short_en": "The Ninomaru Palace",
+   "kind_label_ja": "城",
+   "kind_label_en": "Castle",
+   "lat": 35.0142,
+   "lon": 135.7481,
+   "min": 24,
+   "what_ja": "徳川家康が築いた城。国宝の二の丸御殿で大政奉還が表明されました。",
+   "what_en": "Tokugawa Ieyasu's castle, where the return of power was announced in its National Treasure palace.",
+   "do_ja": [
+    "二の丸御殿"
+   ],
+   "do_en": [
+    "The Ninomaru Palace"
+   ],
+   "route_ja": "JR奈良線で京都、地下鉄烏丸線と東西線で二条城前（約24分）",
+   "route_en": "JR to Kyoto, then the Karasuma and Tozai subway lines to Nijojo-mae (about 24 min)",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "8:45〜17:00（最終入城16:00）",
+   "last_en": "8:45–17:00 (last entry 16:00)",
+   "cost_ja": "入城＋二の丸御殿1,300円",
+   "cost_en": "Grounds + palace ¥1,300",
+   "yen": 1300,
+   "season_ja": "桜",
+   "season_en": "Cherry blossom",
+   "src": [
+    "https://www.city.kyoto.lg.jp/bunshi/cmsfiles/contents/0000347/347684/houdou_soushun2026.pdf"
+   ],
+   "area": "nijo"
+  },
+  {
+   "id": "shimogamo-f",
+   "band": "30",
+   "name_ja": "下鴨神社と糺の森",
+   "name_en": "Shimogamo Shrine & Tadasu Forest",
+   "short_ja": "京阪の終点・出町柳から",
+   "short_en": "From Keihan's Demachiyanagi terminus",
+   "kind_label_ja": "神社",
+   "kind_label_en": "Shrine",
+   "lat": 35.0389,
+   "lon": 135.7726,
+   "min": 19,
+   "what_ja": "樹齢200〜600年の木が約600本茂る糺の森を歩く世界遺産の神社。",
+   "what_en": "A World Heritage shrine reached through a forest of about 600 trees aged 200–600 years.",
+   "do_ja": [
+    "糺の森",
+    "河合神社の鏡絵馬"
+   ],
+   "do_en": [
+    "Tadasu Forest",
+    "Mirror plaques at Kawai Shrine"
+   ],
+   "route_ja": "京阪本線・鴨東線で伏見稲荷から出町柳（約19分）、徒歩約10分",
+   "route_en": "Keihan from Fushimi-Inari to Demachiyanagi (about 19 min), then about 10 min on foot",
+   "freq_ja": "京阪は数分おき",
+   "freq_en": "Keihan every few minutes",
+   "last_ja": "森はいつでも歩けます",
+   "last_en": "Always open",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "yen": 0,
+   "season_ja": "葵祭（5月15日）",
+   "season_en": "Aoi Festival (15 May)",
+   "src": [
+    "https://www.nippon.com/ja/guide-to-japan/gu900253/"
+   ],
+   "area": "demachiyanagi"
+  },
+  {
+   "id": "kurama-f",
+   "band": "90",
+   "name_ja": "鞍馬・貴船",
+   "name_en": "Kurama & Kibune",
+   "short_ja": "京阪と叡山電車で北へ",
+   "short_en": "North by Keihan and Eizan",
+   "kind_label_ja": "山の寺社",
+   "kind_label_en": "Mountain shrines",
+   "lat": 35.118,
+   "lon": 135.771,
+   "min": 54,
+   "what_ja": "鞍馬寺から約4.5kmの山道を越えて貴船神社へ。",
+   "what_en": "Hike 4.5 km over the mountain from Kurama-dera to Kifune Shrine.",
+   "do_ja": [
+    "鞍馬から貴船へ山越え"
+   ],
+   "do_en": [
+    "Kurama to Kibune"
+   ],
+   "route_ja": "京阪で出町柳、叡山電車で鞍馬（約54分）",
+   "route_en": "Keihan to Demachiyanagi, then the Eizan Railway to Kurama (about 54 min)",
+   "freq_ja": "叡山電車は1時間に数本",
+   "freq_en": "Several Eizan trains an hour",
+   "last_ja": "山道は日没前に下りきります",
+   "last_en": "Finish before sunset",
+   "cost_ja": "鞍馬・貴船日帰りきっぷ2,100円",
+   "cost_en": "Kurama-Kibune day ticket ¥2,100",
+   "yen": 2100,
+   "season_ja": "川床（5〜9月）",
+   "season_en": "River dining (May–Sep)",
+   "src": [
+    "https://www.keihan.co.jp/traffic/valueticket/ticket/kuramakifune/"
+   ],
+   "area": "kurama"
+  },
+  {
+   "id": "umeda-f",
+   "band": "90",
+   "name_ja": "大阪・梅田",
+   "name_en": "Osaka (Umeda)",
+   "short_ja": "京都駅で新快速に",
+   "short_en": "Change to the Special Rapid at Kyoto",
+   "kind_label_ja": "都市",
+   "kind_label_en": "City",
+   "lat": 34.7025,
+   "lon": 135.4959,
+   "min": 37,
+   "what_ja": "京都駅でJR京都線の新快速に乗り換えて大阪へ。",
+   "what_en": "Change at Kyoto to a JR Kyoto Line Special Rapid for Osaka.",
+   "do_ja": [
+    "梅田スカイビル",
+    "お初天神の裏参道"
+   ],
+   "do_en": [
+    "Umeda Sky Building",
+    "Ohatsu Tenjin back alleys"
+   ],
+   "route_ja": "JR奈良線で京都、新快速に乗り換えて大阪（約37分）",
+   "route_en": "JR Nara Line to Kyoto, then a Special Rapid to Osaka (about 37 min)",
+   "freq_ja": "新快速は15分おき程度",
+   "freq_en": "Special Rapids about every 15 minutes",
+   "last_ja": "終電は深夜",
+   "last_en": "Last trains around midnight",
+   "cost_ja": "JR 700円前後（9号車Aシートは別料金）",
+   "cost_en": "About ¥700 (car 9 A-Seat extra)",
+   "yen": 700,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://faq.jr-odekake.net/faq_detail.html?id=10201"
+   ],
+   "area": "umeda"
+  },
+  {
+   "id": "hieizan-f",
+   "band": "90",
+   "name_ja": "比叡山延暦寺",
+   "name_en": "Mt Hiei (Enryakuji)",
+   "short_ja": "788年からの法灯",
+   "short_en": "A flame burning since 788",
+   "kind_label_ja": "山の寺",
+   "kind_label_en": "Mountain temple",
+   "lat": 35.0706,
+   "lon": 135.841,
+   "min": 90,
+   "what_ja": "天台宗の総本山。根本中堂は2016〜2030年の大改修中ですが、中に入れます。",
+   "what_en": "Head temple of Tendai; the Konponchudo is under restoration (2016–2030) but open.",
+   "do_ja": [
+    "東塔の根本中堂"
+   ],
+   "do_en": [
+    "The Konponchudo"
+   ],
+   "route_ja": "JRで京都駅、京都バス・京阪バスの比叡山頂行き（約1時間15分）",
+   "route_en": "JR to Kyoto Station, then Kyoto Bus or Keihan Bus to the summit (about 1 hr 15 min)",
+   "freq_ja": "本数が少なく、冬は運休があります",
+   "freq_en": "Few buses; winter suspensions",
+   "last_ja": "東塔は9:00〜16:00",
+   "last_en": "Todo area 9:00–16:00",
+   "cost_ja": "共通券1,000円",
+   "cost_en": "Combined ticket ¥1,000",
+   "yen": 1000,
+   "season_ja": "紅葉（10月下旬〜11月中旬）",
+   "season_en": "Autumn colour",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80025439"
+   ]
+  },
+  {
+   "id": "komusubi",
+   "band": "walk",
+   "name_ja": "古民家カフェ こむすび",
+   "name_en": "Komusubi (old-house café)",
+   "short_ja": "線路沿いのおにぎりカフェ",
+   "short_en": "An onigiri café beside the tracks",
+   "kind_label_ja": "カフェ",
+   "kind_label_en": "Café",
+   "lat": 34.9628,
+   "lon": 135.7697,
+   "min": 15,
+   "what_ja": "京阪の線路の真横の古民家でおにぎりを食べるカフェ。お米がなくなり次第閉店です。",
+   "what_en": "An old house right beside the Keihan tracks serving onigiri, closing when the rice runs out.",
+   "do_ja": [
+    "真横を走る電車を見ながらおにぎり"
+   ],
+   "do_en": [
+    "Onigiri as trains pass a few metres away"
+   ],
+   "route_ja": "京阪本線の龍谷大前深草駅から南へすぐ",
+   "route_en": "Just south of Keihan Ryukokudaimae-Fukakusa",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "9:30〜15:00（売り切れ次第終了）、不定休",
+   "last_en": "9:30–15:00 (until sold out); irregular closures",
+   "cost_ja": "おにぎりの定食1,000円前後",
+   "cost_en": "About ¥1,000 for an onigiri set",
+   "yen": 1000,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/article/23049"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "inarizushi",
+   "name_ja": "いなり寿司",
+   "name_en": "Inari sushi",
+   "what_ja": "甘辛く煮た油揚げに酢飯を詰めた寿司。油揚げは稲荷神の使いのきつねの好物とされ、参道の名物です。",
+   "what_en": "Sushi rice in sweet-simmered fried tofu — said to be the favourite of the fox, Inari's messenger — the approach's signature food.",
+   "order_ja": "祢ざめ家の「いなり寿し」（7個1,050円前後）",
+   "order_en": "Nezameya's inari sushi (about ¥1,050 for seven)",
+   "where_ja": "参道の祢ざめ家",
+   "where_en": "Nezameya on the approach",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80027321",
+    "https://aumo.jp/articles/24169"
+   ]
+  },
+  {
+   "id": "uzura",
+   "name_ja": "うずら・すずめの焼き鳥",
+   "name_en": "Grilled quail and sparrow",
+   "what_ja": "参道の名物の、うずらやすずめを丸ごとたれ焼きにした串。600〜1,000円ほど。",
+   "what_en": "Whole quail or sparrow grilled with sauce on a skewer, an approach speciality at about ¥600–1,000.",
+   "order_ja": "うずらの焼き鳥（1串900円）",
+   "order_en": "Grilled quail (¥900 a skewer)",
+   "where_ja": "祢ざめ家など参道の店",
+   "where_en": "Nezameya and other stalls on the approach",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80027321",
+    "https://www.jal.co.jp/ja-jp/ontrip/kansai-nanki/17578755_p6.html"
+   ]
+  },
+  {
+   "id": "kitsunesenbei",
+   "name_ja": "きつね煎餅",
+   "name_en": "Fox senbei",
+   "what_ja": "京都の白味噌と胡麻を生地に混ぜて、きつねの顔の型で焼いた煎餅。",
+   "what_en": "Crackers of Kyoto white miso and sesame, baked in fox-face moulds.",
+   "order_ja": "きつね面のいなり煎餅",
+   "order_en": "Fox-mask Inari senbei",
+   "where_ja": "参道の総本家 宝玉堂",
+   "where_en": "Sohonke Hogyokudo on the approach",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://livejapan.com/ja/in-kansai/in-pref-kyoto/in-fushimi_uji/article-a2000427/",
+    "https://www.gltjp.com/ja/directory/item/14674/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "nezameya",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "祢ざめ家",
+   "name_en": "Nezameya",
+   "why_ja": "天文9年（1540年）創業と伝わり、店の名付け親は豊臣秀吉という言い伝えのある参道の店。うずらの焼き鳥といなり寿司が名物です。",
+   "why_en": "Said to date from 1540, with a legend that Toyotomi Hideyoshi named it; famous for grilled quail and inari sushi.",
+   "order_ja": "うずらの焼き鳥（900円）、いなり寿し",
+   "order_en": "Grilled quail (¥900), inari sushi",
+   "hours_ja": "10:00〜16:00（売り切れ次第閉店）",
+   "hours_en": "10:00–16:00 (until sold out)",
+   "closed_ja": "不定休",
+   "closed_en": "Irregular",
+   "station_ja": "JR稲荷駅から楼門へ向かう参道沿い",
+   "station_en": "On the approach from JR Inari Station to the shrine gate",
+   "lat": 34.9676,
+   "lon": 135.7706,
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80027321",
+    "https://www.gltjp.com/ja/directory/item/14674/"
+   ]
+  },
+  {
+   "id": "hogyokudo",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "総本家 宝玉堂",
+   "name_en": "Sohonke Hogyokudo",
+   "why_ja": "参道で約90年続く、稲荷煎餅の発祥とされる店。白味噌と胡麻のきつね顔の煎餅を焼きます。",
+   "why_en": "On the approach for about 90 years and credited with inventing Inari senbei; it bakes fox-face crackers of white miso and sesame.",
+   "order_ja": "きつね面のいなり煎餅",
+   "order_en": "Fox-mask Inari senbei",
+   "hours_ja": "7:30〜18:00",
+   "hours_en": "7:30–18:00",
+   "closed_ja": "無休",
+   "closed_en": "Open daily",
+   "station_ja": "京阪伏見稲荷駅から参道を東へ",
+   "station_en": "East along the approach from Keihan Fushimi-Inari",
+   "lat": 34.9672,
+   "lon": 135.7698,
+   "checked": "2026-12-30",
+   "src": [
+    "https://livejapan.com/ja/in-kansai/in-pref-kyoto/in-fushimi_uji/article-a2000427/",
+    "https://www.mapple.net/region/a0502010901_g02000000/spot/"
+   ]
+  },
+  {
+   "id": "vermillion",
+   "type": "shop",
+   "cat": "cafe",
+   "name_ja": "Vermillion - cafe.",
+   "name_en": "Vermillion - cafe.",
+   "why_ja": "伏見稲荷大社のすぐ近くの、木々に囲まれたテラス席のカフェ。",
+   "why_en": "A café with a tree-shaded terrace right by Fushimi Inari Taisha.",
+   "order_ja": "ブランチ、コーヒー",
+   "order_en": "Brunch, coffee",
+   "station_ja": "JR稲荷駅から南へ（神社の南側）",
+   "station_en": "South of JR Inari Station, beside the shrine",
+   "lat": 34.9661,
+   "lon": 135.7735,
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/article/21624"
+   ]
+  },
+  {
+   "id": "komusubi-s",
+   "type": "shop",
+   "cat": "cafe",
+   "name_ja": "古民家カフェ こむすび",
+   "name_en": "Komusubi",
+   "why_ja": "京阪の線路の真横の古民家で、おにぎりを食べるカフェ。",
+   "why_en": "An old-house café right beside the Keihan tracks, serving onigiri.",
+   "order_ja": "おにぎりの定食",
+   "order_en": "Onigiri set",
+   "hours_ja": "9:30〜15:00（お米がなくなり次第終了）",
+   "hours_en": "9:30–15:00 (until the rice runs out)",
+   "closed_ja": "不定休",
+   "closed_en": "Irregular",
+   "station_ja": "京阪龍谷大前深草駅から南へすぐ",
+   "station_en": "Just south of Keihan Ryukokudaimae-Fukakusa",
+   "lat": 34.9628,
+   "lon": 135.7697,
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/article/23049"
+   ]
+  },
+  {
+   "id": "nanakorobi",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "囲炉裏茶屋 ななころびやおき 伏見稲荷店",
+   "name_en": "Irori Chaya Nanakorobi Yaoki",
+   "why_ja": "囲炉裏のある茶屋で昼食がとれる、参拝の前後の休み処。",
+   "why_en": "A teahouse with an irori hearth for lunch before or after the climb.",
+   "order_ja": "囲炉裏の定食",
+   "order_en": "Hearth-side set meal",
+   "hours_ja": "11:00〜17:00（ラストオーダー16:00）",
+   "hours_en": "11:00–17:00 (last order 16:00)",
+   "closed_ja": "木曜、第3水曜",
+   "closed_en": "Thursdays and 3rd Wednesdays",
+   "station_ja": "京阪伏見稲荷駅・JR稲荷駅の近く",
+   "station_en": "Near Keihan Fushimi-Inari and JR Inari",
+   "lat": 34.9678,
+   "lon": 135.7712,
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80133289"
+   ]
+  },
+  {
+   "id": "inarisaryo",
+   "type": "shop",
+   "cat": "cafe",
+   "name_ja": "稲荷茶寮",
+   "name_en": "Inari Saryo",
+   "why_ja": "伏見稲荷大社の境内の休憩所にある日本茶のカフェ。庭を眺めて休めます。",
+   "why_en": "A Japanese-tea café in the shrine's rest area, overlooking a garden.",
+   "order_ja": "日本茶と甘味",
+   "order_en": "Japanese tea and a sweet",
+   "station_ja": "境内の休憩所の中",
+   "station_en": "In the shrine's rest area",
+   "lat": 34.9668,
+   "lon": 135.7735,
+   "checked": "2026-12-30",
+   "src": [
+    "https://tabelog.com/matome/15539/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "hatsuuma",
+   "months": [
+    2
+   ],
+   "name_ja": "初午大祭",
+   "name_en": "Hatsuuma festival",
+   "when_ja": "2月の初午の日（2026年は2月1日）",
+   "when_en": "The first Horse day of February (1 Feb in 2026)",
+   "what_ja": "ご鎮座の日にちなむ祭り。8:00から、商売繁盛の「しるしの杉」が授与されます。",
+   "what_en": "Marks the shrine's founding day; from 8:00 the 'shirushi no sugi' cedar sprigs are given for business luck.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=3967"
+   ]
+  },
+  {
+   "id": "inarimatsuri",
+   "months": [
+    4,
+    5
+   ],
+   "name_ja": "稲荷祭",
+   "name_en": "Inari festival",
+   "when_ja": "4月の神幸祭から5月の還幸祭まで",
+   "when_en": "From the Shinkosai in April to the Kankosai in May",
+   "what_ja": "5基の神輿が御旅所へ出て、また戻ります。",
+   "what_en": "Five portable shrines travel to the otabisho and back.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4658",
+    "https://ja.kyoto.travel/event/single.php?event_id=4369"
+   ]
+  },
+  {
+   "id": "motomiya",
+   "months": [
+    7
+   ],
+   "name_ja": "本宮祭と万灯神事",
+   "name_en": "Motomiya festival & Mando rite",
+   "when_ja": "7月中旬の2日間（2026年は7月19・20日）",
+   "when_en": "Mid-July (19–20 July in 2026)",
+   "what_ja": "宵宮祭の夜、山の石灯籠と数千の献納提灯に灯がともります。無料。",
+   "what_en": "On the eve, stone lanterns and thousands of donated paper lanterns are lit across the mountain; free.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar0726e315376/data.html"
+   ]
+  },
+  {
+   "id": "taue",
+   "months": [
+    6
+   ],
+   "name_ja": "田植祭",
+   "name_en": "Rice-planting festival",
+   "when_ja": "6月",
+   "when_en": "June",
+   "what_ja": "神社の神田に稲の苗を植える祭り。",
+   "what_en": "Rice seedlings are planted in the shrine's sacred paddy.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4877"
+   ]
+  },
+  {
+   "id": "tofuku-f",
+   "months": [
+    11,
+    12
+   ],
+   "name_ja": "東福寺 看楓特別公開",
+   "name_en": "Tofukuji autumn opening",
+   "when_ja": "11月中旬〜12月上旬（2026年は11月14日〜12月6日）",
+   "when_en": "Mid Nov–early Dec (14 Nov–6 Dec in 2026)",
+   "what_ja": "通天橋1,000円、本坊庭園600円。",
+   "what_en": "Tsutenkyo ¥1,000, gardens ¥600.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=3780"
+   ]
+  },
+  {
+   "id": "hatsumode-f",
+   "months": [
+    1
+   ],
+   "name_ja": "初詣",
+   "name_en": "New Year visits",
+   "when_ja": "1月（とくに三が日）",
+   "when_en": "January, especially 1–3 Jan",
+   "what_ja": "関西有数の初詣の神社。1月は10〜18時が混雑のピークです。",
+   "what_en": "One of Kansai's busiest New Year shrines; in January crowds peak 10:00–18:00.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80027318/hatsumode"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "rapid-inari",
+   "text_ja": "JR奈良線のみやこ路快速などの快速は稲荷駅にふだん止まりません。京都駅からは「普通」に乗ります。",
+   "text_en": "JR Nara Line rapids such as the Miyakoji Rapid normally skip Inari; take a local from Kyoto.",
+   "src": [
+    "https://www.westjr.co.jp/press/article/items/251017_00_press_sagano_nara.pdf"
+   ]
+  },
+  {
+   "id": "rakuraku-f",
+   "text_ja": "京阪の快速特急「洛楽」は伏見稲荷駅を通過します。",
+   "text_en": "Keihan's Rakuraku rapid limited express passes straight through Fushimi-Inari.",
+   "src": [
+    "https://www.keihan.co.jp/corporate/info/release/assets/261207_keihan_railway.pdf"
+   ]
+  },
+  {
+   "id": "dark",
+   "text_ja": "稲荷山は24時間入れますが、日没後の山道は暗くなります。一周（約2時間）は午後早めに始めます。",
+   "text_en": "Mt Inari is open 24 hours, but the trail is dark after sunset; start the 2-hour loop by early afternoon.",
+   "src": [
+    "https://matcha-jp.com/jp/284",
+    "https://www.gltjp.com/ja/article/item/20446/"
+   ]
+  },
+  {
+   "id": "soldout",
+   "text_ja": "祢ざめ家は16時まで、こむすびは15時までで、どちらも売り切れ次第閉店。昼過ぎには行きます。",
+   "text_en": "Nezameya shuts at 16:00 and Komusubi at 15:00, both earlier if sold out — go by early afternoon.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80027321",
+    "https://rurubu.jp/andmore/article/23049"
+   ]
+  },
+  {
+   "id": "newyear-f",
+   "text_ja": "1月、とくに三が日は非常に混み、10〜18時がピークです。",
+   "text_en": "January, especially 1–3 Jan, is extremely crowded, peaking 10:00–18:00.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80027318/hatsumode"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half-f",
+   "kind": "half",
+   "title_ja": "朝の稲荷山を一周する半日",
+   "title_en": "Half day: the Mt Inari loop at dawn",
+   "steps": [
+    {
+     "t": "7:00",
+     "x_ja": "JR奈良線の普通で稲荷駅、楼門から千本鳥居へ",
+     "x_en": "JR Nara Line local to Inari; through the gate to the Senbon Torii"
+    },
+    {
+     "t": "7:30",
+     "x_ja": "奥社奉拝所から四ツ辻へ",
+     "x_en": "From the Okusha Hohaisho up to Yotsutsuji"
+    },
+    {
+     "t": "8:15",
+     "x_ja": "お山めぐりで一ノ峰（約233m）を回る",
+     "x_en": "Loop over Ichinomine (about 233 m)"
+    },
+    {
+     "t": "9:30",
+     "x_ja": "下りて宝玉堂のきつね煎餅（7:30から開店）",
+     "x_en": "Down for fox senbei at Hogyokudo (opens 7:30)"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "祢ざめ家でいなり寿司とうずら（10:00開店）",
+     "x_en": "Inari sushi and quail at Nezameya (opens 10:00)"
+    }
+   ],
+   "src": [
+    "https://www.westjr.co.jp/press/article/items/251017_00_press_sagano_nara.pdf",
+    "https://matcha-jp.com/jp/284",
+    "https://livejapan.com/ja/in-kansai/in-pref-kyoto/in-fushimi_uji/article-a2000427/",
+    "https://rurubu.jp/andmore/spot/80027321"
+   ]
+  },
+  {
+   "id": "full-f",
+   "kind": "full",
+   "title_ja": "稲荷・東福寺・泉涌寺と伏見の酒蔵の1日",
+   "title_en": "Full day: Inari, Tofukuji, Sennyuji and Fushimi sake",
+   "steps": [
+    {
+     "t": "7:00",
+     "x_ja": "千本鳥居から四ツ辻まで往復",
+     "x_en": "Senbon Torii up to Yotsutsuji and back"
+    },
+    {
+     "t": "9:30",
+     "x_ja": "JRで1駅の東福寺、通天橋",
+     "x_en": "One JR stop to Tofukuji for Tsutenkyo"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "歩いて泉涌寺の楊貴妃観音（500円）",
+     "x_en": "Walk to Sennyuji's Yokihi Kannon (¥500)"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "稲荷に戻り祢ざめ家で昼食",
+     "x_en": "Back to Inari for lunch at Nezameya"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "京阪で中書島、月桂冠大倉記念館（16:00受付まで）",
+     "x_en": "Keihan to Chushojima for the Gekkeikan Okura museum (last entry 16:00)"
+    },
+    {
+     "t": "15:30",
+     "x_ja": "十石舟（3月下旬〜12月上旬）",
+     "x_en": "A Jikkokubune boat (late March–early December)"
+    }
+   ],
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=3780",
+    "https://rurubu.jp/andmore/spot/80026802/",
+    "https://rurubu.jp/andmore/spot/80027321",
+    "https://rurubu.jp/andmore/spot/80027337",
+    "https://ja.kyoto.travel/event/single.php?event_id=4100"
+   ]
+  },
+  {
+   "id": "rain-f",
+   "kind": "rain",
+   "title_ja": "雨の日は寺の中と京都駅",
+   "title_en": "Rainy day: temple halls and Kyoto Station",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "泉涌寺の仏殿と心照殿（第4月曜は休館）",
+     "x_en": "Sennyuji's Buddha hall and Shinshoden (closed 4th Mondays)"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "京阪で七条、三十三間堂",
+     "x_en": "Keihan to Shichijo for Sanjusangendo"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "京都駅ビル10階の京都拉麺小路",
+     "x_en": "Kyoto Ramen Koji on the station building's 10th floor"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "京都鉄道博物館（水曜休館）",
+     "x_en": "Kyoto Railway Museum (closed Wednesdays)"
+    }
+   ],
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026802/",
+    "https://www.veltra.com/jp/yokka/article/sanjusangen-do/",
+    "https://www.walkerplus.com/spot/ar0726s14656/data.html",
+    "https://www.museum.or.jp/museum/17634"
+   ]
+  },
+  {
+   "id": "kids-f",
+   "kind": "kids",
+   "title_ja": "子ども連れの稲荷",
+   "title_en": "Inari with kids",
+   "steps": [
+    {
+     "t": "8:30",
+     "x_ja": "千本鳥居をくぐって奥社奉拝所まで（ベビーカーは入口付近まで）",
+     "x_en": "Through the Senbon Torii to the Okusha Hohaisho (strollers only near the entrance)"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "宝玉堂のきつね煎餅",
+     "x_en": "Fox senbei at Hogyokudo"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "こむすびで電車を見ながらおにぎり",
+     "x_en": "Onigiri at Komusubi, watching the trains"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "JRで京都、梅小路の京都鉄道博物館",
+     "x_en": "JR to Kyoto, then the Kyoto Railway Museum at Umekoji"
+    }
+   ],
+   "src": [
+    "https://livejapan.com/ja/in-kansai/in-pref-kyoto/in-fushimi_uji/article-a2000427/",
+    "https://rurubu.jp/andmore/article/23049",
+    "https://www.museum.or.jp/museum/17634"
+   ]
+  },
+  {
+   "id": "night-f",
+   "kind": "night",
+   "title_ja": "夕方の鳥居と祇園の夜",
+   "title_en": "Late-afternoon gates, evening in Gion",
+   "steps": [
+    {
+     "t": "16:30",
+     "x_ja": "人の減った千本鳥居を四ツ辻まで",
+     "x_en": "The quieter Senbon Torii up to Yotsutsuji"
+    },
+    {
+     "t": "17:30",
+     "x_ja": "四ツ辻から夕暮れの京都の南を見る",
+     "x_en": "Dusk over southern Kyoto from Yotsutsuji"
+    },
+    {
+     "t": "18:30",
+     "x_ja": "下りて京阪で祇園四条（約18分）",
+     "x_en": "Down and Keihan to Gion-Shijo (about 18 min)"
+    },
+    {
+     "t": "19:15",
+     "x_ja": "先斗町で夕食（5〜10月は鴨川の床）",
+     "x_en": "Dinner in Pontocho (river platforms May–October)"
+    }
+   ],
+   "src": [
+    "https://matcha-jp.com/jp/284",
+    "https://ja.kyoto.travel/event/single.php?event_id=4902"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "yotsutsuji",
+   "name_ja": "四ツ辻",
+   "name_en": "Yotsutsuji",
+   "text_ja": "稲荷山の中腹の分かれ道から、京都の南の街並みを見渡します。",
+   "text_en": "From the junction midway up Mt Inari, look out over southern Kyoto.",
+   "best_ja": "夕暮れ、早朝",
+   "best_en": "Dusk or early morning",
+   "src": [
+    "https://matcha-jp.com/jp/284"
+   ]
+  },
+  {
+   "id": "senbon",
+   "name_ja": "千本鳥居",
+   "name_en": "Senbon Torii",
+   "text_ja": "朱の鳥居がすき間なく並ぶトンネル。",
+   "text_en": "A tunnel of tightly packed vermilion gates.",
+   "best_ja": "朝7時台（人が少ない）",
+   "best_en": "Around 7:00, before the crowds",
+   "src": [
+    "https://skyticket.jp/guide/352971/"
+   ]
+  },
+  {
+   "id": "tsutenkyo-f",
+   "name_ja": "東福寺の通天橋",
+   "name_en": "Tofukuji's Tsutenkyo",
+   "text_ja": "橋の上から谷を埋める紅葉を見下ろします。",
+   "text_en": "Look down from the bridge into a ravine of maples.",
+   "best_ja": "11月中旬〜12月上旬の朝",
+   "best_en": "Mornings, mid Nov–early Dec",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=3780"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "omotesando",
+   "name_ja": "稲荷の表参道と裏参道",
+   "name_en": "Inari's front and back approaches",
+   "text_ja": "JR稲荷駅前の表参道と、京阪伏見稲荷駅からの参道に、いなり寿司・焼き鳥・煎餅の店が並びます。",
+   "text_en": "The front approach from JR Inari and the street from Keihan Fushimi-Inari are lined with inari sushi, grilled-bird and senbei shops.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80027321",
+    "https://livejapan.com/ja/in-kansai/in-pref-kyoto/in-fushimi_uji/article-a2000427/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-yotsu",
+   "text_ja": "四ツ辻まで上って引き返す（往復約1時間半）。",
+   "text_en": "Climb to Yotsutsuji and back (about 90 minutes).",
+   "src": [
+    "https://matcha-jp.com/jp/284"
+   ]
+  },
+  {
+   "id": "mh-sennyu",
+   "text_ja": "泉涌寺の楊貴妃観音（500円）。",
+   "text_en": "Sennyuji's Yokihi Kannon (¥500).",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026802/"
+   ]
+  },
+  {
+   "id": "mh-senbei",
+   "text_ja": "宝玉堂のきつね煎餅を買う（7:30〜18:00）。",
+   "text_en": "Buy fox senbei at Hogyokudo (7:30–18:00).",
+   "src": [
+    "https://livejapan.com/ja/in-kansai/in-pref-kyoto/in-fushimi_uji/article-a2000427/"
+   ]
+  },
+  {
+   "id": "mh-sanjusan",
+   "text_ja": "京阪で七条、三十三間堂（600円）。",
+   "text_en": "Keihan to Shichijo for Sanjusangendo (¥600).",
+   "src": [
+    "https://www.veltra.com/jp/yokka/article/sanjusangen-do/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-steps-f",
+   "text_ja": "稲荷山の山道は石段が続き、ベビーカー・車いすで行けるのは楼門・本殿と千本鳥居の入口あたりまでです。",
+   "text_en": "Mt Inari's trail is stone steps throughout; with a stroller or wheelchair you can reach only the gate, main hall and the start of the Senbon Torii.",
+   "src": [
+    "https://matcha-jp.com/jp/284",
+    "https://skyticket.jp/guide/407455/"
+   ]
+  },
+  {
+   "id": "acc-tofuku-f",
+   "text_ja": "東福寺は10月下旬〜12月上旬、境内の駐車場が閉まります。電車で行きます。",
+   "text_en": "Tofukuji's car parks close from late October to early December — go by train.",
+   "src": [
+    "https://www.mapple.net/original/558922/"
+   ]
+  }
+ ]
+}

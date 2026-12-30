@@ -1,0 +1,1329 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "東山は京都の東の山すそ。北の銀閣寺から哲学の道を南へ、法然院・永観堂・南禅寺と寺が続き、蹴上で琵琶湖疏水のインクラインに出ます。",
+  "その西の岡崎は平安神宮の大鳥居を中心に、京都市京セラ美術館・京都市動物園・疏水の十石舟が集まる文化の一角。南へ下ると知恩院の三門から円山公園・祇園です。",
+  "食は、南禅寺の参道の湯豆腐（奥丹は江戸時代からの老舗）、日の出うどんのカレーうどん、1961年創業のグリル小宝のオムライス、六盛の手をけ弁当とスフレ、銀閣寺そばの「おめん」。"
+ ],
+ "town_en": [
+  "Higashiyama is Kyoto's eastern foothills: from Ginkakuji in the north, the Philosopher's Path runs south past Honen-in, Eikando and Nanzenji to the Keage incline on the Lake Biwa Canal.",
+  "West of it, Okazaki gathers around Heian Shrine's giant torii, with the Kyocera Museum of Art, the city zoo and canal boats; further south, Chion-in's gate leads to Maruyama Park and Gion.",
+  "Eat yudofu on the Nanzenji approach (Okutan dates back to the Edo period), curry udon at Hinode Udon, omurice at Grill Kodakara (since 1961), Rokusei's teoke bento and soufflé, and 'omen' udon near Ginkakuji."
+ ],
+ "sight_notes": {
+  "heian": {
+   "tip_ja": "神苑の開苑は季節で違い、3月15日〜9月30日は8:30〜18:00、11月〜2月14日は8:30〜17:00。神苑は大人600円で、回るのに約40分。",
+   "tip_en": "Garden hours vary by season: 8:30–18:00 from 15 March to 30 September, 8:30–17:00 from November to 14 February; ¥600, about 40 minutes to walk round.",
+   "miss_ja": "10月22日の時代祭の日、神苑は9:30〜11:30だけ開きます。",
+   "miss_en": "On 22 October, the day of the Jidai Matsuri, the garden opens only 9:30–11:30.",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/common/001771849.pdf",
+    "https://ja.kyoto.travel/event/single.php?event_id=4826"
+   ]
+  },
+  "nanzenji": {
+   "tip_ja": "境内の赤れんがの水路閣は、琵琶湖疏水の水を運ぶ水道橋。今も水が流れています。",
+   "tip_en": "The red-brick Suirokaku inside the grounds is an aqueduct still carrying Lake Biwa Canal water.",
+   "miss_ja": "門前の湯豆腐の老舗・奥丹は木曜休み（年末年始12月30日〜1月3日も休み）。紅葉の時季は予約できないので開店前に並びます。",
+   "miss_en": "Okutan, the old yudofu house at the gate, closes Thursdays (and 30 Dec–3 Jan); in autumn it takes no bookings, so queue before opening.",
+   "src": [
+    "https://tabi-mag.jp/ky0431/",
+    "https://rurubu.jp/andmore/spot/80026218",
+    "https://s.tabelog.com/en/kyoto/A2601/A260301/26001834/"
+   ]
+  },
+  "ginkakuji": {
+   "tip_ja": "2026年4月1日から拝観料が32年ぶりに改定され、高校生以上1,000円、小中学生500円になりました。",
+   "tip_en": "Admission rose on 1 April 2026 for the first time in 32 years: ¥1,000 for high-school age and up, ¥500 for children.",
+   "miss_ja": "秋の特別公開（2026年は11月1日〜12月5日）では、国宝の東求堂の中をガイド付きで見られます。",
+   "miss_en": "During the autumn special opening (1 Nov–5 Dec in 2026) you can see inside the National Treasure Togudo on a guided tour.",
+   "src": [
+    "https://matcha-jp.com/jp/26616",
+    "https://ja.kyoto.travel/event/single.php?event_id=3689"
+   ]
+  },
+  "chionin": {
+   "tip_ja": "三門は1621年に徳川秀忠が建てた、日本最大級の木造二重門です。",
+   "tip_en": "The Sanmon, built by Tokugawa Hidetada in 1621, is among Japan's largest wooden two-storey gates.",
+   "miss_ja": "方丈庭園400円・友禅苑300円、共通券500円。境内は無料です。",
+   "miss_en": "Abbot's garden ¥400, Yuzen-en ¥300, or ¥500 for both; the grounds are free.",
+   "src": [
+    "https://tabi-mag.jp/ky0321/",
+    "https://www.gltjp.com/ja/directory/item/12162/"
+   ]
+  },
+  "tetsugaku": {
+   "tip_ja": "道の中ほどから東へ坂を上ると法然院。茅葺きの山門と白砂壇があり、境内は無料です。",
+   "tip_en": "Halfway along, climb east to Honen-in, with its thatched gate and sand mounds; the grounds are free.",
+   "miss_ja": "南の端から少し歩くと、約3000本のカエデの永観堂です。",
+   "miss_en": "A short walk from the southern end is Eikando with its 3,000 maples.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4240",
+    "https://www.keihan.co.jp/momiji/kyoto/spot/eikandou.html"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "eikando",
+   "band": "walk",
+   "name_ja": "永観堂（禅林寺）",
+   "name_en": "Eikando (Zenrinji)",
+   "short_ja": "約3000本の紅葉と「みかえり阿弥陀」",
+   "short_en": "3,000 maples and the backward-glancing Buddha",
+   "kind_label_ja": "寺",
+   "kind_label_en": "Temple",
+   "lat": 35.0145,
+   "lon": 135.7943,
+   "min": 15,
+   "what_ja": "本尊は左後ろを振り向いた姿の「みかえり阿弥陀」。約3000本のカエデがあり、1994年に紅葉の夜間ライトアップを始めた先駆けの寺です。",
+   "what_en": "Its principal image, the Mikaeri Amida, looks back over its left shoulder. With some 3,000 maples, it pioneered autumn night illuminations in 1994.",
+   "do_ja": [
+    "みかえり阿弥陀",
+    "境内の紅葉"
+   ],
+   "do_en": [
+    "The Mikaeri Amida",
+    "The autumn maples"
+   ],
+   "route_ja": "地下鉄東西線の蹴上駅から北へ徒歩約15分。京都駅からは市バス5系統で「永観堂道」のバス停（南禅寺の北）",
+   "route_en": "About 15 min north on foot from Keage Station (Tozai Line); from Kyoto Station, city bus 5 to the Eikando-michi stop",
+   "freq_ja": "市バス5系統は数分〜10分おき",
+   "freq_en": "City bus 5 every few to 10 minutes",
+   "last_ja": "9:00〜16:00（17:00閉門）。秋のライトアップは17:30〜20:30",
+   "last_en": "9:00–16:00 (gates close 17:00); autumn light-up 17:30–20:30",
+   "cost_ja": "通常 大人600円、秋の寺宝展1,000〜1,500円、ライトアップ1,000円",
+   "cost_en": "¥600 normally; ¥1,000–1,500 during the autumn treasure exhibition; light-up ¥1,000",
+   "yen": 600,
+   "season_ja": "紅葉（11月中旬〜12月上旬）",
+   "season_en": "Autumn colour (mid Nov–early Dec)",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=5019",
+    "https://www.keihan.co.jp/momiji/kyoto/spot/eikandou.html",
+    "https://rurubu.jp/andmore/article/22382"
+   ]
+  },
+  {
+   "id": "honenin",
+   "band": "walk",
+   "name_ja": "法然院",
+   "name_en": "Honen-in",
+   "short_ja": "苔の茅葺き山門",
+   "short_en": "A thatched gate over moss",
+   "kind_label_ja": "寺",
+   "kind_label_en": "Temple",
+   "lat": 35.0222,
+   "lon": 135.7983,
+   "min": 10,
+   "what_ja": "哲学の道から一本東に入った寺で、茅葺きの山門と、白砂を盛った「白砂壇」の間を通ります。ふだんは境内だけ無料で、本堂などの中は春と秋の特別公開のときだけ入れます。",
+   "what_en": "A temple just east of the Philosopher's Path: walk through the thatched gate between two raised beds of patterned white sand. The grounds are free; the halls open only for spring and autumn special viewings.",
+   "do_ja": [
+    "茅葺きの山門と白砂壇",
+    "春は中庭の椿"
+   ],
+   "do_en": [
+    "The thatched gate and sand mounds",
+    "Camellias in the courtyard in spring"
+   ],
+   "route_ja": "市バス「浄土寺」から東へ坂を上る（散歩道の中ほど）",
+   "route_en": "Walk uphill east from the Jodoji city bus stop (midway along the canal path)",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "境内は朝から夕方まで",
+   "last_en": "Grounds open daytime",
+   "cost_ja": "境内は無料。春の伽藍内特別公開は800円（2026年）",
+   "cost_en": "Grounds free; spring hall opening ¥800 (2026)",
+   "yen": 0,
+   "season_ja": "椿（4月上旬）、紅葉（11月）",
+   "season_en": "Camellias (early April), autumn colour (November)",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4240",
+    "https://www.discoverkyoto.com/places-go/honen/"
+   ]
+  },
+  {
+   "id": "incline",
+   "band": "walk",
+   "name_ja": "蹴上インクラインと琵琶湖疏水記念館",
+   "name_en": "Keage Incline & Lake Biwa Canal Museum",
+   "short_ja": "線路跡の桜並木",
+   "short_en": "Cherry trees along an old boat railway",
+   "kind_label_ja": "産業遺産",
+   "kind_label_en": "Industrial heritage",
+   "lat": 35.0094,
+   "lon": 135.7919,
+   "min": 7,
+   "what_ja": "琵琶湖疏水で舟を台車に載せて坂を上下させた線路の跡。春は線路沿いが桜並木になります。南禅寺の水路閣も同じ疏水の一部です。",
+   "what_en": "The old inclined railway where boats on the Lake Biwa Canal were hauled up and down on carts; in spring the tracks are lined with cherry blossom. Nanzenji's brick aqueduct is part of the same canal.",
+   "do_ja": [
+    "線路の上を歩く",
+    "記念館で疏水の歴史（無料）"
+   ],
+   "do_en": [
+    "Walk along the rails",
+    "The free canal museum"
+   ],
+   "route_ja": "地下鉄東西線の蹴上駅から徒歩すぐ。記念館は徒歩約7分",
+   "route_en": "Right by Keage Station (Tozai Line); the museum is about 7 min on foot",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "記念館は月曜休館（祝日は翌平日）、12月29日〜1月3日休館",
+   "last_en": "Museum closed Mondays (next weekday after a holiday) and 29 Dec–3 Jan",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "yen": 0,
+   "season_ja": "桜（3月下旬〜4月中旬）",
+   "season_en": "Cherry blossom (late Mar–mid Apr)",
+   "src": [
+    "https://ja.kyoto.travel/flower/sakura/single.php?flower_id=1109",
+    "https://www.city.kyoto.lg.jp/suido/cmsfiles/contents/0000328/328758/tirasi.pdf",
+    "https://tabi-mag.jp/ky0431/"
+   ]
+  },
+  {
+   "id": "zoo",
+   "band": "walk",
+   "name_ja": "京都市動物園",
+   "name_en": "Kyoto City Zoo",
+   "short_ja": "中学生以下は無料",
+   "short_en": "Free for children up to junior high",
+   "kind_label_ja": "動物園",
+   "kind_label_en": "Zoo",
+   "lat": 35.0128,
+   "lon": 135.7871,
+   "min": 10,
+   "what_ja": "平安神宮の南東、岡崎公園の中の市立動物園。大人750円、中学生以下は無料です。",
+   "what_en": "The city zoo in Okazaki Park, southeast of Heian Shrine; adults ¥750, free for children up to junior-high age.",
+   "do_ja": [
+    "ゾウやキリンの放飼場"
+   ],
+   "do_en": [
+    "Elephant and giraffe enclosures"
+   ],
+   "route_ja": "地下鉄東西線の蹴上駅または東山駅から徒歩約10分",
+   "route_en": "About 10 min on foot from Keage or Higashiyama Station (Tozai Line)",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "3〜11月は9:00〜17:00（入園16:30まで）、12〜2月は9:00〜16:30。月曜休園（祝日は翌平日）、12月28日〜1月1日休園",
+   "last_en": "9:00–17:00 Mar–Nov (last entry 16:30), 9:00–16:30 Dec–Feb; closed Mondays (next weekday after holidays) and 28 Dec–1 Jan",
+   "cost_ja": "大人750円、中学生以下無料",
+   "cost_en": "Adults ¥750, children free",
+   "yen": 750,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://zoo.city.kyoto.lg.jp/zoo/uploads/image/shiryo4.pdf",
+    "https://www.city.kyoto.lg.jp/bunshi/cmsfiles/contents/0000349/349044/(shiryou4)kyoutoshidoubutsuen.pdf"
+   ]
+  },
+  {
+   "id": "okazaki-jikkoku",
+   "band": "walk",
+   "name_ja": "岡崎疏水の十石舟めぐり",
+   "name_en": "Okazaki Canal Jikkokubune boats",
+   "short_ja": "桜の時季だけの舟",
+   "short_en": "A boat ride only in cherry season",
+   "kind_label_ja": "舟",
+   "kind_label_en": "Boat ride",
+   "lat": 35.0109,
+   "lon": 135.7867,
+   "min": 5,
+   "what_ja": "平安神宮の南の岡崎疏水を、桜の時季に小さな舟で回ります。2026年は3月20日〜4月15日の運航でした。",
+   "what_en": "Small boats ply the Okazaki canal south of Heian Shrine during cherry season; in 2026 they ran 20 March–15 April.",
+   "do_ja": [
+    "疏水の桜を舟の上から"
+   ],
+   "do_en": [
+    "Cherry blossom from the water"
+   ],
+   "route_ja": "地下鉄東西線の蹴上駅から徒歩約10分",
+   "route_en": "About 10 min on foot from Keage Station (Tozai Line)",
+   "freq_ja": "桜の時季だけ運航",
+   "freq_en": "Runs only in cherry season",
+   "last_ja": "運航は昼間",
+   "last_en": "Daytime only",
+   "cost_ja": "乗船料あり",
+   "cost_en": "Fare charged",
+   "yen": 1500,
+   "season_ja": "桜（3月下旬〜4月中旬）",
+   "season_en": "Cherry blossom (late Mar–mid Apr)",
+   "src": [
+    "https://ja.kyoto.travel/flower/sakura/single.php?flower_id=1109",
+    "https://www.city.kyoto.lg.jp/suido/cmsfiles/contents/0000351/351379/houdou_shiryo_20260325_v5.pdf"
+   ]
+  },
+  {
+   "id": "shugakuin",
+   "band": "30",
+   "name_ja": "修学院離宮",
+   "name_en": "Shugakuin Imperial Villa",
+   "short_ja": "後水尾上皇の山荘（事前申込・無料）",
+   "short_en": "Emperor Go-Mizunoo's villa (free, by application)",
+   "kind_label_ja": "離宮",
+   "kind_label_en": "Imperial villa",
+   "lat": 35.0544,
+   "lon": 135.7985,
+   "min": 25,
+   "what_ja": "後水尾上皇が造った山の斜面の離宮。下・中・上の3つの離宮を、職員の案内で約3km・約80分かけて歩きます。参観は無料で、宮内庁に事前に申し込みます（当日分の整理券もあり）。",
+   "what_en": "A hillside villa built by retired Emperor Go-Mizunoo; staff guide you about 3 km through the lower, middle and upper villas in roughly 80 minutes. Free, by advance application to the Imperial Household Agency (some same-day tickets).",
+   "do_ja": [
+    "上離宮から京都の北を見渡す"
+   ],
+   "do_en": [
+    "The view north over Kyoto from the upper villa"
+   ],
+   "route_ja": "京阪で出町柳、叡山電車で修学院駅、徒歩約20分",
+   "route_en": "Keihan to Demachiyanagi, Eizan Railway to Shugakuin, then about 20 min on foot",
+   "freq_ja": "叡山電車は数分〜10分おき",
+   "freq_en": "Eizan trains every few to 10 minutes",
+   "last_ja": "月曜休み（祝日は翌平日）、12月28日〜1月4日休み",
+   "last_en": "Closed Mondays (next weekday after holidays) and 28 Dec–4 Jan",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "yen": 0,
+   "season_ja": "紅葉（11月）",
+   "season_en": "Autumn colour (November)",
+   "src": [
+    "https://www.keihan.co.jp/kanei/spot/life.php",
+    "https://www.jalan.net/kankou/spt_guide000000185738/",
+    "https://watabi.org/articles/kyoto-reservation-required-spots-2027"
+   ]
+  },
+  {
+   "id": "gion-h",
+   "band": "30",
+   "name_ja": "祇園・清水寺",
+   "name_en": "Gion & Kiyomizu",
+   "short_ja": "花街と清水の舞台",
+   "short_en": "The geisha quarter and Kiyomizu",
+   "kind_label_ja": "街・寺",
+   "kind_label_en": "District & temple",
+   "lat": 35.0037,
+   "lon": 135.772,
+   "min": 16,
+   "what_ja": "知恩院の南は円山公園・八坂神社・祇園。さらに南へ八坂の塔・二年坂を上がると清水寺です。",
+   "what_en": "South of Chion-in are Maruyama Park, Yasaka Shrine and Gion; further south, the Yasaka pagoda and Ninenzaka climb to Kiyomizu.",
+   "do_ja": [
+    "ねねの道から八坂の塔へ",
+    "清水寺は朝6時から"
+   ],
+   "do_en": [
+    "Nene-no-michi to the Yasaka pagoda",
+    "Kiyomizu opens at 6:00"
+   ],
+   "route_ja": "地下鉄東西線で三条京阪、京阪に乗り換えて祇園四条",
+   "route_en": "Tozai Line to Sanjo-Keihan, then Keihan to Gion-Shijo",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "夜遅くまで電車があります",
+   "last_en": "Trains run late",
+   "cost_ja": "片道300円前後",
+   "cost_en": "About ¥300",
+   "yen": 300,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4608"
+   ],
+   "area": "gion"
+  },
+  {
+   "id": "daigoji",
+   "band": "30",
+   "name_ja": "醍醐寺",
+   "name_en": "Daigoji",
+   "short_ja": "秀吉の花見の寺",
+   "short_en": "Hideyoshi's cherry-blossom temple",
+   "kind_label_ja": "世界遺産の寺",
+   "kind_label_en": "World Heritage temple",
+   "lat": 34.951,
+   "lon": 135.8195,
+   "min": 25,
+   "what_ja": "豊臣秀吉が「醍醐の花見」を開いた寺。毎年4月の第2日曜日に「豊太閤花見行列」が三宝院の唐門を出て境内を歩きます。",
+   "what_en": "Where Toyotomi Hideyoshi held his famous cherry-blossom party; every second Sunday of April the Hotaiko Hanami procession leaves Sanboin's Karamon gate.",
+   "do_ja": [
+    "三宝院の庭",
+    "伽藍の五重塔"
+   ],
+   "do_en": [
+    "Sanboin's garden",
+    "The Garan area's pagoda"
+   ],
+   "route_ja": "地下鉄東西線で醍醐駅（乗り換えなし）、徒歩約11分",
+   "route_en": "Tozai Line direct to Daigo, then about 11 min on foot",
+   "freq_ja": "東西線は数分おき",
+   "freq_en": "Tozai Line every few minutes",
+   "last_ja": "夕方まで",
+   "last_en": "Until late afternoon",
+   "cost_ja": "3ヶ所共通券 大人1,500〜1,800円（時期で違います）。1ヶ所800円",
+   "cost_en": "Three-area ticket ¥1,500–1,800 depending on season; single area ¥800",
+   "yen": 1500,
+   "season_ja": "桜（3月下旬〜4月上旬）",
+   "season_en": "Cherry blossom (late Mar–early Apr)",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4590",
+    "https://rurubu.jp/andmore/spot/80027326/sakura",
+    "https://www.nippon.com/ja/guide-to-japan/sakura00126037/"
+   ]
+  },
+  {
+   "id": "nijo-h",
+   "band": "30",
+   "name_ja": "二条城",
+   "name_en": "Nijo Castle",
+   "short_ja": "東西線で7分",
+   "short_en": "7 min on the Tozai Line",
+   "kind_label_ja": "城",
+   "kind_label_en": "Castle",
+   "lat": 35.0142,
+   "lon": 135.7481,
+   "min": 7,
+   "what_ja": "徳川家康が築いた城。国宝の二の丸御殿で大政奉還が表明されました。",
+   "what_en": "Tokugawa Ieyasu's castle, whose National Treasure palace saw the return of power to the emperor in 1867.",
+   "do_ja": [
+    "二の丸御殿の廊下と障壁画"
+   ],
+   "do_en": [
+    "The palace corridors and paintings"
+   ],
+   "route_ja": "地下鉄東西線で東山から二条城前（乗り換えなし）",
+   "route_en": "Tozai Line direct from Higashiyama to Nijojo-mae",
+   "freq_ja": "東西線は数分おき",
+   "freq_en": "Tozai Line every few minutes",
+   "last_ja": "8:45〜17:00（最終入城16:00）",
+   "last_en": "8:45–17:00 (last entry 16:00)",
+   "cost_ja": "入城＋二の丸御殿1,300円",
+   "cost_en": "Grounds + palace ¥1,300",
+   "yen": 1300,
+   "season_ja": "桜（3月下旬〜4月中旬）",
+   "season_en": "Cherry blossom",
+   "src": [
+    "https://www.city.kyoto.lg.jp/bunshi/cmsfiles/contents/0000347/347684/houdou_soushun2026.pdf"
+   ],
+   "area": "nijo"
+  },
+  {
+   "id": "shimogamo-h",
+   "band": "30",
+   "name_ja": "下鴨神社と糺の森",
+   "name_en": "Shimogamo Shrine & Tadasu Forest",
+   "short_ja": "原生林の参道",
+   "short_en": "An ancient forest approach",
+   "kind_label_ja": "神社",
+   "kind_label_en": "Shrine",
+   "lat": 35.0389,
+   "lon": 135.7726,
+   "min": 14,
+   "what_ja": "樹齢200〜600年の木が約600本茂る糺の森を歩く世界遺産の神社。5月15日の葵祭の行列が着きます。",
+   "what_en": "A World Heritage shrine reached through a forest of about 600 trees aged 200–600 years; the Aoi Festival procession arrives here on 15 May.",
+   "do_ja": [
+    "糺の森の参道",
+    "河合神社の鏡絵馬"
+   ],
+   "do_en": [
+    "The forest approach",
+    "Mirror-shaped plaques at Kawai Shrine"
+   ],
+   "route_ja": "地下鉄東西線で三条京阪、京阪鴨東線で出町柳、徒歩約10分",
+   "route_en": "Tozai Line to Sanjo-Keihan, Keihan Oto Line to Demachiyanagi, then about 10 min on foot",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "森はいつでも歩けます",
+   "last_en": "The forest is always open",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "yen": 0,
+   "season_ja": "葵祭（5月15日）",
+   "season_en": "Aoi Festival (15 May)",
+   "src": [
+    "https://www.nippon.com/ja/guide-to-japan/gu900253/",
+    "https://rurubu.jp/andmore/article/17340"
+   ],
+   "area": "demachiyanagi"
+  },
+  {
+   "id": "fushimiinari-h",
+   "band": "30",
+   "name_ja": "伏見稲荷大社",
+   "name_en": "Fushimi Inari Taisha",
+   "short_ja": "千本鳥居",
+   "short_en": "The Senbon Torii",
+   "kind_label_ja": "神社",
+   "kind_label_en": "Shrine",
+   "lat": 34.9671,
+   "lon": 135.7727,
+   "min": 24,
+   "what_ja": "朱の鳥居が稲荷山の上まで続く、全国の稲荷神社の総本宮。",
+   "what_en": "Head shrine of all Inari shrines, its vermilion gates climbing the mountain.",
+   "do_ja": [
+    "千本鳥居から四ツ辻へ"
+   ],
+   "do_en": [
+    "Through the Senbon Torii to Yotsutsuji"
+   ],
+   "route_ja": "地下鉄東西線で三条京阪、京阪本線で伏見稲荷（快速特急「洛楽」は通過）",
+   "route_en": "Tozai Line to Sanjo-Keihan, then the Keihan Main Line to Fushimi-Inari (the Rakuraku express skips it)",
+   "freq_ja": "京阪の普通・準急は数分〜10分おき",
+   "freq_en": "Keihan locals every few to 10 minutes",
+   "last_ja": "24時間参拝できます",
+   "last_en": "Open 24 hours",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "yen": 0,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.keihan.co.jp/corporate/info/release/assets/261207_keihan_railway.pdf"
+   ],
+   "area": "fushimi-inari"
+  },
+  {
+   "id": "kurama-h",
+   "band": "90",
+   "name_ja": "鞍馬・貴船",
+   "name_en": "Kurama & Kibune",
+   "short_ja": "山の寺と川床",
+   "short_en": "Mountain temple and river dining",
+   "kind_label_ja": "山の寺社",
+   "kind_label_en": "Mountain shrines",
+   "lat": 35.118,
+   "lon": 135.771,
+   "min": 49,
+   "what_ja": "叡山電車の終点・鞍馬寺から約4.5kmの山道を越えて貴船神社へ。夏は川床。",
+   "what_en": "Walk 4.5 km over the mountain from Kurama-dera to Kifune Shrine; riverside dining in summer.",
+   "do_ja": [
+    "鞍馬から貴船へ山越え"
+   ],
+   "do_en": [
+    "Hike from Kurama to Kibune"
+   ],
+   "route_ja": "東西線で三条京阪、京阪で出町柳、叡山電車で鞍馬（約49分）",
+   "route_en": "Tozai Line to Sanjo-Keihan, Keihan to Demachiyanagi, Eizan Railway to Kurama (about 49 min)",
+   "freq_ja": "叡山電車は1時間に数本",
+   "freq_en": "Eizan trains several times an hour",
+   "last_ja": "山道は日没前に下りきります",
+   "last_en": "Finish before sunset",
+   "cost_ja": "「地下鉄&えいでん 鞍馬・貴船日帰りきっぷ」2,100円",
+   "cost_en": "Subway & Eiden Kurama-Kibune day ticket ¥2,100",
+   "yen": 2100,
+   "season_ja": "川床（5〜9月）",
+   "season_en": "River dining (May–Sep)",
+   "src": [
+    "https://www.keihan.co.jp/traffic/valueticket/ticket/kuramakifune/",
+    "https://kyoto.travel/tw/info/transportation/kurama_kibune.html"
+   ],
+   "area": "kurama"
+  },
+  {
+   "id": "hieizan-h",
+   "band": "90",
+   "name_ja": "比叡山延暦寺",
+   "name_en": "Mt Hiei (Enryakuji)",
+   "short_ja": "788年からの法灯",
+   "short_en": "A flame burning since 788",
+   "kind_label_ja": "山の寺",
+   "kind_label_en": "Mountain temple",
+   "lat": 35.0706,
+   "lon": 135.841,
+   "min": 75,
+   "what_ja": "天台宗の総本山。根本中堂は2016〜2030年の大改修中ですが、中に入れます。",
+   "what_en": "Head temple of Tendai Buddhism; the Konponchudo is under restoration (2016–2030) but open inside.",
+   "do_ja": [
+    "東塔の根本中堂"
+   ],
+   "do_en": [
+    "The Konponchudo"
+   ],
+   "route_ja": "京都駅または三条京阪から京都バス・京阪バスの比叡山頂行き（京都駅から約1時間15分）",
+   "route_en": "Kyoto Bus or Keihan Bus to the summit from Kyoto Station or Sanjo-Keihan (about 1 hr 15 min from Kyoto Station)",
+   "freq_ja": "本数が少なく、冬は運休があります",
+   "freq_en": "Few buses; suspended in parts of winter",
+   "last_ja": "東塔は9:00〜16:00",
+   "last_en": "Todo area 9:00–16:00",
+   "cost_ja": "共通券 大人1,000円",
+   "cost_en": "Combined ticket ¥1,000",
+   "yen": 1000,
+   "season_ja": "紅葉（10月下旬〜11月中旬）",
+   "season_en": "Autumn colour",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80025439",
+    "https://www.mlit.go.jp/tagengo-db/en/R2-01377.html"
+   ]
+  },
+  {
+   "id": "arashiyama-h",
+   "band": "90",
+   "name_ja": "嵐山・嵯峨野",
+   "name_en": "Arashiyama & Sagano",
+   "short_ja": "東西線と嵐電で西へ",
+   "short_en": "West by Tozai Line and Randen",
+   "kind_label_ja": "景勝地",
+   "kind_label_en": "Scenic area",
+   "lat": 35.0129,
+   "lon": 135.6776,
+   "min": 37,
+   "what_ja": "竹林の小径・天龍寺・渡月橋。朝8時前の竹林がいちばん静かです。",
+   "what_en": "The bamboo path, Tenryuji and Togetsukyo; the grove is quietest before 8:00.",
+   "do_ja": [
+    "竹林の小径",
+    "奥嵯峨の祇王寺"
+   ],
+   "do_en": [
+    "The bamboo path",
+    "Gioji in Oku-Saga"
+   ],
+   "route_ja": "地下鉄東西線で太秦天神川、嵐電に乗り換えて嵐山（約37分）",
+   "route_en": "Tozai Line to Uzumasa-Tenjingawa, then Randen to Arashiyama (about 37 min)",
+   "freq_ja": "嵐電は10分おき程度",
+   "freq_en": "Randen roughly every 10 minutes",
+   "last_ja": "店は夕方に閉まります",
+   "last_en": "Shops close in the late afternoon",
+   "cost_ja": "地下鉄＋嵐電250円",
+   "cost_en": "Subway plus Randen ¥250",
+   "yen": 500,
+   "season_ja": "紅葉（11月）",
+   "season_en": "Autumn colour (November)",
+   "src": [
+    "https://www.veltra.com/jp/japan/kyoto/a/171764"
+   ],
+   "area": "arashiyama"
+  },
+  {
+   "id": "kyotost-h",
+   "band": "30",
+   "name_ja": "京都駅",
+   "name_en": "Kyoto Station",
+   "short_ja": "新幹線・空港特急へ",
+   "short_en": "For the shinkansen and airport express",
+   "kind_label_ja": "駅",
+   "kind_label_en": "Station",
+   "lat": 34.9858,
+   "lon": 135.7588,
+   "min": 16,
+   "what_ja": "地下鉄東西線と烏丸線を乗り継いで京都駅へ。たかばしの京都ラーメンや駅ビルの土産売場に寄れます。",
+   "what_en": "Tozai and Karasuma subway lines to Kyoto Station, for Takabashi's Kyoto ramen and the station souvenir halls.",
+   "do_ja": [
+    "新福菜館のラーメン（水曜休み）"
+   ],
+   "do_en": [
+    "Ramen at Shinpuku Saikan (closed Wednesdays)"
+   ],
+   "route_ja": "地下鉄東西線で烏丸御池、烏丸線に乗り換えて京都（約16分）",
+   "route_en": "Tozai Line to Karasuma-Oike, then the Karasuma Line to Kyoto (about 16 min)",
+   "freq_ja": "地下鉄は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "終電は深夜",
+   "last_en": "Last trains around midnight",
+   "cost_ja": "260円",
+   "cost_en": "¥260",
+   "yen": 260,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80027047"
+   ],
+   "area": "kyoto-station"
+  }
+ ],
+ "food": [
+  {
+   "id": "yudofu-h",
+   "name_ja": "南禅寺の湯豆腐",
+   "name_en": "Nanzenji yudofu",
+   "what_ja": "南禅寺の参道で江戸時代から続く湯豆腐。昆布だしの鍋で温めた豆腐に、田楽や精進の小鉢がつきます。",
+   "what_en": "Yudofu served on the Nanzenji approach since the Edo period — tofu warmed in kelp broth with dengaku and vegetarian side dishes.",
+   "order_ja": "奥丹の「ゆどうふ一通り」",
+   "order_en": "Okutan's full yudofu course",
+   "where_ja": "奥丹 南禅寺、南禅寺 順正",
+   "where_en": "Okutan Nanzenji, Junsei",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026218",
+    "https://www.mapple.net/article/36621/"
+   ]
+  },
+  {
+   "id": "curryudon",
+   "name_ja": "カレーうどん",
+   "name_en": "Curry udon",
+   "what_ja": "だしの効いたとろみのあるカレーをうどんにかけた京都の定番。南禅寺の北の日の出うどんは映画のロケ地にもなりました。",
+   "what_en": "A Kyoto staple of udon in thick, dashi-rich curry; Hinode Udon north of Nanzenji has even featured in a film.",
+   "order_ja": "カレーうどん（辛さを選べます）",
+   "order_en": "Curry udon, with a choice of heat",
+   "where_ja": "日の出うどん（日曜休み）",
+   "where_en": "Hinode Udon (closed Sundays)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://co-trip.jp/article/601590/",
+    "https://www.hotpepper.jp/strJ000108536/"
+   ]
+  },
+  {
+   "id": "omurice",
+   "name_ja": "洋食のオムライス",
+   "name_en": "Yoshoku omurice",
+   "what_ja": "薄焼き卵でケチャップライスを包み、茶色いデミグラスソース（店では「ドビソース」）をかけた昔ながらのオムライス。",
+   "what_en": "Old-style omurice: ketchup rice wrapped in thin omelette under brown demi-glace (the 'dobi sauce').",
+   "order_ja": "オムライス",
+   "order_en": "Omurice",
+   "where_ja": "岡崎のグリル小宝（火・水曜休み）",
+   "where_en": "Grill Kodakara in Okazaki (closed Tue–Wed)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/13276/"
+   ]
+  },
+  {
+   "id": "omen",
+   "name_ja": "おめん",
+   "name_en": "Omen udon",
+   "what_ja": "太めのうどんを、胡麻と季節の野菜の薬味と一緒に、熱いか冷たいつけだしで食べる銀閣寺そばの名物。",
+   "what_en": "Thick udon dipped in hot or cold broth with sesame and seasonal vegetable toppings — a speciality near Ginkakuji.",
+   "order_ja": "おめん",
+   "order_en": "Omen",
+   "where_ja": "名代おめん 銀閣寺本店（木曜休み）",
+   "where_en": "Nadai Omen Ginkakuji main shop (closed Thursdays)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026176"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "okutan",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "総本家ゆどうふ 奥丹 南禅寺",
+   "name_en": "Okutan Nanzenji",
+   "why_ja": "江戸時代から続く湯豆腐の老舗。南禅寺の境内の横の庭のある座敷で食べます。",
+   "why_en": "A yudofu house dating from the Edo period, served in tatami rooms with a garden beside Nanzenji.",
+   "order_ja": "ゆどうふ一通り",
+   "order_en": "The full yudofu course",
+   "hours_ja": "11:00〜16:30ごろ（季節・曜日で変わります）",
+   "hours_en": "About 11:00–16:30 (varies by season and day)",
+   "closed_ja": "木曜（祝日は営業）、12月30日〜1月3日",
+   "closed_en": "Thursdays (open on holidays); 30 Dec–3 Jan",
+   "station_ja": "地下鉄東西線の蹴上駅から徒歩約10分（寺の参道沿い）",
+   "station_en": "About 10 min on foot from Keage Station, on the temple approach",
+   "lat": 35.0106,
+   "lon": 135.7925,
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026218",
+    "https://retty.me/restaurant/100000006953/"
+   ]
+  },
+  {
+   "id": "junsei",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "南禅寺 順正",
+   "name_en": "Nanzenji Junsei",
+   "why_ja": "南禅寺の参道の、庭園と古い建物のある湯豆腐の店。夜も営業しています。",
+   "why_en": "A yudofu restaurant with a garden and historic buildings on the Nanzenji approach, open in the evening too.",
+   "order_ja": "湯豆腐の膳",
+   "order_en": "The yudofu set",
+   "hours_ja": "11:00〜21:30（ラストオーダー20:00）",
+   "hours_en": "11:00–21:30 (last order 20:00)",
+   "closed_ja": "不定休（12月下旬に休み）",
+   "closed_en": "Irregular (closed in late December)",
+   "station_ja": "地下鉄東西線の蹴上駅から徒歩約5分",
+   "station_en": "About 5 min on foot from Keage Station",
+   "lat": 35.0096,
+   "lon": 135.7899,
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.mapple.net/article/36621/",
+    "https://global.kyoto.travel/resource/global/download/69-pdf.pdf"
+   ]
+  },
+  {
+   "id": "hinode",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "日の出うどん",
+   "name_en": "Hinode Udon",
+   "why_ja": "永観堂の近くのカレーうどんの店。昼だけの営業で、混む店です。",
+   "why_en": "A curry-udon shop near Eikando, open for lunch only and usually busy.",
+   "order_ja": "カレーうどん",
+   "order_en": "Curry udon",
+   "hours_ja": "11:00〜15:30ごろ（掲載により違います）",
+   "hours_en": "About 11:00–15:30 (listings differ)",
+   "closed_ja": "日曜、第1・第3月曜",
+   "closed_en": "Sundays and 1st/3rd Mondays",
+   "station_ja": "地下鉄東西線の蹴上駅から北へ徒歩約20分",
+   "station_en": "About 20 min north on foot from Keage Station",
+   "lat": 35.0158,
+   "lon": 135.7932,
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.hotpepper.jp/strJ000108536/",
+    "https://co-trip.jp/article/601590/"
+   ]
+  },
+  {
+   "id": "kodakara",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "グリル小宝",
+   "name_en": "Grill Kodakara",
+   "why_ja": "1961年創業の岡崎の洋食店。ドビソースのオムライスが看板です。",
+   "why_en": "An Okazaki yoshoku restaurant since 1961, famous for omurice in its 'dobi' demi-glace.",
+   "order_ja": "オムライス",
+   "order_en": "Omurice",
+   "price_ja": "2,000円前後",
+   "price_en": "About ¥2,000",
+   "hours_ja": "11:30〜20:30（ラストオーダー20:00）",
+   "hours_en": "11:30–20:30 (last order 20:00)",
+   "closed_ja": "火曜・水曜",
+   "closed_en": "Tuesdays and Wednesdays",
+   "station_ja": "地下鉄東西線の東山駅から北へ徒歩約15分（岡崎北御所町）",
+   "station_en": "About 15 min north on foot from Higashiyama Station (Okazaki Kitagoshocho)",
+   "lat": 35.0183,
+   "lon": 135.7832,
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/13276/",
+    "https://retty.me/restaurant/100000046639/"
+   ]
+  },
+  {
+   "id": "rokusei",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "六盛",
+   "name_en": "Rokusei",
+   "why_ja": "平安神宮の西隣、疏水沿いの京料理店。人間国宝・中川清司の白木の手桶に盛る「手をけ弁当」と、2代目が始めたスフレが名物です。",
+   "why_en": "A Kyoto-cuisine restaurant by the canal west of Heian Shrine, known for its 'teoke bento' in white-wood pails by Living National Treasure Nakagawa Kiyotsugu, and for soufflé.",
+   "order_ja": "手をけ弁当、スフレ",
+   "order_en": "Teoke bento; soufflé",
+   "hours_ja": "昼11:30〜14:00、夜17:00〜21:00",
+   "hours_en": "Lunch 11:30–14:00; dinner 17:00–21:00",
+   "closed_ja": "月曜（祝日は営業）",
+   "closed_en": "Mondays (open on holidays)",
+   "station_ja": "地下鉄東西線の東山駅から徒歩約10分",
+   "station_en": "About 10 min on foot from Higashiyama Station",
+   "lat": 35.0137,
+   "lon": 135.7814,
+   "checked": "2026-12-30",
+   "src": [
+    "https://r.gnavi.co.jp/rokusei/",
+    "https://www.gltjp.com/ja/directory/item/13880/"
+   ]
+  },
+  {
+   "id": "omen-shop",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "名代おめん 銀閣寺本店",
+   "name_en": "Nadai Omen (Ginkakuji)",
+   "why_ja": "銀閣寺の近く、鹿ヶ谷通りに面したうどん「おめん」の本店。",
+   "why_en": "The original shop for 'omen' udon, on Shishigatani-dori near Ginkakuji.",
+   "order_ja": "おめん（温か冷）",
+   "order_en": "Omen, hot or cold",
+   "hours_ja": "10:30〜18:00（土日祝は夜も）",
+   "hours_en": "10:30–18:00 (also evenings on weekends and holidays)",
+   "closed_ja": "木曜",
+   "closed_en": "Thursdays",
+   "station_ja": "鹿ヶ谷通り沿い（市バスの銀閣寺道バス停の近く）",
+   "station_en": "On Shishigatani-dori, near the Ginkakuji-michi city bus stop",
+   "lat": 35.0262,
+   "lon": 135.7942,
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026176",
+    "https://www.hotpepper.jp/strJ000108450/"
+   ]
+  },
+  {
+   "id": "shogoin-h",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "聖護院八ッ橋総本店 本店",
+   "name_en": "Shogoin Yatsuhashi Sohonten (main shop)",
+   "why_ja": "1689年創業の八ッ橋の店。生八ッ橋の菓子「かきつばた」「花つくし」は本店と熊野店だけで買えます。",
+   "why_en": "A yatsuhashi maker since 1689; its 'Kakitsubata' and 'Hanatsukushi' are sold only here and at the Kumano branch.",
+   "order_ja": "かきつばた、聖",
+   "order_en": "Kakitsubata, Hijiri",
+   "hours_ja": "9:00〜18:00",
+   "hours_en": "9:00–18:00",
+   "closed_ja": "無休",
+   "closed_en": "Open daily",
+   "station_ja": "京阪神宮丸太町駅から徒歩約10分（聖護院山王町）",
+   "station_en": "About 10 min on foot from Keihan Jingu-Marutamachi (Shogoin Sannocho)",
+   "lat": 35.0172,
+   "lon": 135.7763,
+   "checked": "2026-12-30",
+   "src": [
+    "https://discoverjapan-web.com/article/119101",
+    "https://pedia.3rd-in.co.jp/wiki/聖護院八ッ橋総本店"
+   ]
+  },
+  {
+   "id": "rokusei-cafe",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "六盛 スフレ・カフェコーナー茶庭",
+   "name_en": "Rokusei Soufflé Café Saniwa",
+   "why_ja": "2代目当主がフランスで食べたスフレに感激して生まれた、京料理店のスフレ。午後のカフェで食べられます。",
+   "why_en": "Soufflés born when Rokusei's second master fell for them in France, served in the afternoon café.",
+   "order_ja": "スフレ（焼き上がりに時間がかかります）",
+   "order_en": "A soufflé (allow time for baking)",
+   "hours_ja": "14:00〜18:00ごろ",
+   "hours_en": "About 14:00–18:00",
+   "closed_ja": "月曜",
+   "closed_en": "Mondays",
+   "station_ja": "地下鉄東西線の東山駅から徒歩約10分",
+   "station_en": "About 10 min on foot from Higashiyama Station",
+   "lat": 35.0137,
+   "lon": 135.7814,
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/13880/",
+    "https://4travel.jp/dm_shisetsu/10202355"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "sakura-h",
+   "months": [
+    3,
+    4
+   ],
+   "name_ja": "疏水と哲学の道の桜",
+   "name_en": "Canal and Philosopher's Path cherry blossom",
+   "when_ja": "3月下旬〜4月中旬",
+   "when_en": "Late March–mid April",
+   "what_ja": "蹴上インクラインの線路沿い、岡崎疏水（十石舟は2026年3月20日〜4月15日）、哲学の道が花のトンネルになります。",
+   "what_en": "The Keage incline, the Okazaki canal (boats ran 20 Mar–15 Apr in 2026) and the Philosopher's Path turn into tunnels of blossom.",
+   "src": [
+    "https://ja.kyoto.travel/flower/sakura/single.php?flower_id=1109"
+   ]
+  },
+  {
+   "id": "honen-spring",
+   "months": [
+    4
+   ],
+   "name_ja": "法然院 春の伽藍内特別公開",
+   "name_en": "Honen-in spring opening",
+   "when_ja": "4月上旬（2026年は4月1〜7日）",
+   "when_en": "Early April (1–7 April in 2026)",
+   "what_ja": "本堂などの中に入れる年2回の公開。9:30〜16:00、800円。椿が見頃です。",
+   "what_en": "One of two annual openings of the halls; 9:30–16:00, ¥800, with camellias in bloom.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4240"
+   ]
+  },
+  {
+   "id": "daigo-hanami",
+   "months": [
+    4
+   ],
+   "name_ja": "豊太閤花見行列（醍醐寺）",
+   "name_en": "Hotaiko Hanami procession (Daigoji)",
+   "when_ja": "毎年4月の第2日曜日",
+   "when_en": "Second Sunday of April",
+   "what_ja": "秀吉の醍醐の花見にちなむ行列が三宝院の唐門から境内を歩きます。",
+   "what_en": "A procession recalling Hideyoshi's blossom party leaves Sanboin's gate and circles the grounds.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4590"
+   ]
+  },
+  {
+   "id": "jidai",
+   "months": [
+    10
+   ],
+   "name_ja": "時代祭",
+   "name_en": "Jidai Matsuri",
+   "when_ja": "10月22日",
+   "when_en": "22 October",
+   "what_ja": "平安神宮の祭りで、時代装束の行列が京都御所から平安神宮まで歩きます。この日、神苑は9:30〜11:30だけ開きます。",
+   "what_en": "Heian Shrine's festival, with a costume procession through the ages from the Imperial Palace to the shrine; the garden opens only 9:30–11:30 that day.",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/common/001771849.pdf"
+   ]
+  },
+  {
+   "id": "eikando-autumn",
+   "months": [
+    11,
+    12
+   ],
+   "name_ja": "永観堂 秋の寺宝展と夜間ライトアップ",
+   "name_en": "Eikando autumn exhibition and light-up",
+   "when_ja": "11月上旬〜12月上旬（2026年は寺宝展11月11日〜12月6日、ライトアップ11月20日〜12月6日）",
+   "when_en": "Early Nov–early Dec (2026: exhibition 11 Nov–6 Dec, light-up 20 Nov–6 Dec)",
+   "what_ja": "寺宝展は昼1,500円、ライトアップは17:30〜20:30で1,000円。昼と夜は入れ替え制です。",
+   "what_en": "Daytime exhibition ¥1,500; light-up 17:30–20:30, ¥1,000 — day and night are separate admissions.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=5019"
+   ]
+  },
+  {
+   "id": "ginkaku-autumn",
+   "months": [
+    11,
+    12
+   ],
+   "name_ja": "銀閣寺 秋の特別公開",
+   "name_en": "Ginkakuji autumn special opening",
+   "when_ja": "11月〜12月上旬（2026年は11月1日〜12月5日）",
+   "when_en": "November–early December (1 Nov–5 Dec in 2026)",
+   "what_ja": "国宝の東求堂の中をガイド付きで見学。",
+   "what_en": "Guided visits inside the National Treasure Togudo.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=3689"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "ginkaku-fee",
+   "text_ja": "銀閣寺は2026年4月から1,000円（古い案内の500円ではありません）。",
+   "text_en": "Ginkakuji has cost ¥1,000 since April 2026 — not the ¥500 in older guides.",
+   "src": [
+    "https://matcha-jp.com/jp/26616"
+   ]
+  },
+  {
+   "id": "monday-h",
+   "text_ja": "京都市動物園・琵琶湖疏水記念館・修学院離宮は月曜休み。六盛も月曜休みです。",
+   "text_en": "The city zoo, the canal museum and Shugakuin Imperial Villa close on Mondays, as does Rokusei.",
+   "src": [
+    "https://zoo.city.kyoto.lg.jp/zoo/uploads/image/shiryo4.pdf",
+    "https://www.city.kyoto.lg.jp/suido/cmsfiles/contents/0000328/328758/tirasi.pdf",
+    "https://www.keihan.co.jp/kanei/spot/life.php",
+    "https://r.gnavi.co.jp/rokusei/"
+   ]
+  },
+  {
+   "id": "closed-days-h",
+   "text_ja": "奥丹は木曜、グリル小宝は火・水曜、日の出うどんは日曜、おめんは木曜が休み。",
+   "text_en": "Okutan closes Thursdays, Grill Kodakara Tuesdays and Wednesdays, Hinode Udon Sundays, Omen Thursdays.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026218",
+    "https://www.gltjp.com/ja/directory/item/13276/",
+    "https://co-trip.jp/article/601590/",
+    "https://rurubu.jp/andmore/spot/80026176"
+   ]
+  },
+  {
+   "id": "eikando-split",
+   "text_ja": "永観堂の秋は昼の寺宝展と夜のライトアップが入れ替え制で、続けて見るには2回分の料金がかかります。駐車場はありません。",
+   "text_en": "In autumn, Eikando's day exhibition and night light-up are separate sessions — staying for both means two tickets. There is no car park.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=5019"
+   ]
+  },
+  {
+   "id": "shugaku-book",
+   "text_ja": "修学院離宮は事前申込制（無料）。当日の整理券は8:40から現地で配られ、数が限られます。",
+   "text_en": "Shugakuin Imperial Villa is by advance application (free); a limited number of same-day tickets are handed out on site from 8:40.",
+   "src": [
+    "https://watabi.org/articles/kyoto-reservation-required-spots-2027",
+    "https://www.keihan.co.jp/kanei/spot/life.php"
+   ]
+  },
+  {
+   "id": "rakuraku-h",
+   "text_ja": "京阪の快速特急「洛楽」は伏見稲荷・中書島に止まりません。",
+   "text_en": "Keihan's Rakuraku rapid limited express does not stop at Fushimi-Inari or Chushojima.",
+   "src": [
+    "https://www.keihan.co.jp/corporate/info/release/assets/261207_keihan_railway.pdf"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half-h",
+   "kind": "half",
+   "title_ja": "哲学の道を北から南へ歩く半日",
+   "title_en": "Half day: the Philosopher's Path north to south",
+   "steps": [
+    {
+     "t": "8:30",
+     "x_ja": "市バスで「銀閣寺道」、銀閣寺（1,000円）",
+     "x_en": "City bus to Ginkakuji-michi; Ginkakuji (¥1,000)"
+    },
+    {
+     "t": "9:45",
+     "x_ja": "哲学の道を南へ、途中で法然院の山門",
+     "x_en": "South along the Philosopher's Path, detouring to Honen-in's gate"
+    },
+    {
+     "t": "10:45",
+     "x_ja": "永観堂のみかえり阿弥陀",
+     "x_en": "Eikando's backward-glancing Buddha"
+    },
+    {
+     "t": "11:45",
+     "x_ja": "南禅寺の水路閣、奥丹で湯豆腐（木曜休み）",
+     "x_en": "Nanzenji's aqueduct, then yudofu at Okutan (closed Thursdays)"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "蹴上インクラインを歩いて地下鉄東西線の蹴上駅へ",
+     "x_en": "Walk the Keage incline to Keage Station on the Tozai Line"
+    }
+   ],
+   "src": [
+    "https://matcha-jp.com/jp/26616",
+    "https://ja.kyoto.travel/event/single.php?event_id=4240",
+    "https://www.keihan.co.jp/momiji/kyoto/spot/eikandou.html",
+    "https://rurubu.jp/andmore/spot/80026218",
+    "https://tabi-mag.jp/ky0431/"
+   ]
+  },
+  {
+   "id": "full-h",
+   "kind": "full",
+   "title_ja": "岡崎と知恩院、醍醐寺の1日",
+   "title_en": "Full day: Okazaki, Chion-in and Daigoji",
+   "steps": [
+    {
+     "t": "8:30",
+     "x_ja": "平安神宮の神苑（8:30開苑）",
+     "x_en": "Heian Shrine's garden (opens 8:30)"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "京都市京セラ美術館の展覧会",
+     "x_en": "An exhibition at the Kyocera Museum of Art"
+    },
+    {
+     "t": "11:45",
+     "x_ja": "グリル小宝でオムライス（火・水曜休み）",
+     "x_en": "Omurice at Grill Kodakara (closed Tue–Wed)"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "知恩院の三門と方丈庭園",
+     "x_en": "Chion-in's Sanmon and abbot's garden"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "地下鉄東西線で醍醐駅、醍醐寺の三宝院",
+     "x_en": "Tozai Line to Daigo for Daigoji's Sanboin"
+    },
+    {
+     "t": "18:00",
+     "x_ja": "東西線で戻り、順正で湯豆腐の夕食（21:30まで）",
+     "x_en": "Back on the Tozai Line for a yudofu dinner at Junsei (to 21:30)"
+    }
+   ],
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/common/001771849.pdf",
+    "https://www.gltjp.com/ja/directory/item/13276/",
+    "https://tabi-mag.jp/ky0321/",
+    "https://rurubu.jp/andmore/spot/80027326/sakura",
+    "https://global.kyoto.travel/resource/global/download/69-pdf.pdf"
+   ]
+  },
+  {
+   "id": "rain-h",
+   "kind": "rain",
+   "title_ja": "雨の日の岡崎",
+   "title_en": "Rainy day in Okazaki",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "京都市京セラ美術館",
+     "x_en": "Kyoto City Kyocera Museum of Art"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "六盛で手をけ弁当（月曜休み）",
+     "x_en": "Teoke bento at Rokusei (closed Mondays)"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "琵琶湖疏水記念館（無料、月曜休館）",
+     "x_en": "Lake Biwa Canal Museum (free; closed Mondays)"
+    },
+    {
+     "t": "15:30",
+     "x_ja": "六盛のカフェでスフレ",
+     "x_en": "Soufflé at Rokusei's café"
+    }
+   ],
+   "src": [
+    "https://r.gnavi.co.jp/rokusei/",
+    "https://www.city.kyoto.lg.jp/suido/cmsfiles/contents/0000328/328758/tirasi.pdf",
+    "https://www.gltjp.com/ja/directory/item/13880/"
+   ]
+  },
+  {
+   "id": "kids-h",
+   "kind": "kids",
+   "title_ja": "子ども連れの岡崎",
+   "title_en": "Okazaki with kids",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "京都市動物園（中学生以下無料、月曜休園）",
+     "x_en": "Kyoto City Zoo (free for children; closed Mondays)"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "平安神宮の大鳥居と広い境内",
+     "x_en": "Heian Shrine's giant torii and wide grounds"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "日の出うどんか、グリル小宝で昼食",
+     "x_en": "Lunch at Hinode Udon or Grill Kodakara"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "蹴上インクラインの線路を歩く（春は十石舟も）",
+     "x_en": "Walk the incline rails (canal boats in spring)"
+    }
+   ],
+   "src": [
+    "https://zoo.city.kyoto.lg.jp/zoo/uploads/image/shiryo4.pdf",
+    "https://co-trip.jp/article/601590/",
+    "https://tabi-mag.jp/ky0431/"
+   ]
+  },
+  {
+   "id": "night-h",
+   "kind": "night",
+   "title_ja": "秋の夜の永観堂と順正",
+   "title_en": "Autumn evening: Eikando and Junsei",
+   "steps": [
+    {
+     "t": "17:00",
+     "x_ja": "南禅寺の参道の順正で早めの夕食",
+     "x_en": "Early dinner at Junsei on the Nanzenji approach"
+    },
+    {
+     "t": "17:30",
+     "x_ja": "永観堂の紅葉ライトアップ（11月下旬〜12月上旬、1,000円）",
+     "x_en": "Eikando's autumn light-up (late Nov–early Dec, ¥1,000)"
+    },
+    {
+     "t": "20:30",
+     "x_ja": "地下鉄東西線の蹴上駅から帰る",
+     "x_en": "Home from Keage Station on the Tozai Line"
+    }
+   ],
+   "src": [
+    "https://www.mapple.net/article/36621/",
+    "https://ja.kyoto.travel/event/single.php?event_id=5019"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "incline-view",
+   "name_ja": "蹴上インクラインの桜",
+   "name_en": "Cherry blossom on the Keage incline",
+   "text_ja": "線路の上から、両側の桜並木の先に京都の街が見えます。",
+   "text_en": "From the rails, look down the avenue of cherry trees toward the city.",
+   "best_ja": "3月下旬〜4月上旬の朝",
+   "best_en": "Mornings, late March–early April",
+   "src": [
+    "https://ja.kyoto.travel/flower/sakura/single.php?flower_id=1109"
+   ]
+  },
+  {
+   "id": "eikando-view",
+   "name_ja": "永観堂の紅葉",
+   "name_en": "Eikando's maples",
+   "text_ja": "約3000本のカエデが境内を埋め、夜はライトアップされます。",
+   "text_en": "Some 3,000 maples fill the grounds, lit up at night in autumn.",
+   "best_ja": "11月下旬の夜間ライトアップ",
+   "best_en": "Late November light-ups",
+   "src": [
+    "https://www.keihan.co.jp/momiji/kyoto/spot/eikandou.html"
+   ]
+  },
+  {
+   "id": "shugaku-view",
+   "name_ja": "修学院離宮の上離宮",
+   "name_en": "Shugakuin's upper villa",
+   "text_ja": "山の斜面の上の離宮から、京都の北の街並みを見渡します。",
+   "text_en": "From the villa high on the hillside, northern Kyoto spreads out below.",
+   "best_ja": "11月の紅葉",
+   "best_en": "Autumn colour in November",
+   "src": [
+    "https://www.keihan.co.jp/kanei/spot/life.php"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "tetsugaku-st",
+   "name_ja": "哲学の道",
+   "name_en": "Philosopher's Path",
+   "text_ja": "銀閣寺から南禅寺の近くまで、琵琶湖疏水の分線沿いに約2km。途中で法然院・永観堂へ寄り道できます。",
+   "text_en": "About 2 km along a branch of the Lake Biwa Canal from Ginkakuji toward Nanzenji, with detours to Honen-in and Eikando.",
+   "src": [
+    "https://ja.kyoto.travel/news/format.php?id=585",
+    "https://ja.kyoto.travel/event/single.php?event_id=4240"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-incline",
+   "text_ja": "蹴上インクラインの線路を歩き、疏水記念館（無料）へ。",
+   "text_en": "Walk the Keage incline and drop into the free canal museum.",
+   "src": [
+    "https://www.city.kyoto.lg.jp/suido/cmsfiles/contents/0000328/328758/tirasi.pdf"
+   ]
+  },
+  {
+   "id": "mh-honen",
+   "text_ja": "法然院の茅葺きの山門と「白砂壇」（境内は無料）。",
+   "text_en": "Honen-in's thatched gate and sand mounds (free).",
+   "src": [
+    "https://www.discoverkyoto.com/places-go/honen/"
+   ]
+  },
+  {
+   "id": "mh-chionin",
+   "text_ja": "知恩院の方丈庭園と友禅苑（共通券500円）。",
+   "text_en": "Chion-in's abbot's garden and Yuzen-en (¥500 for both).",
+   "src": [
+    "https://tabi-mag.jp/ky0321/"
+   ]
+  },
+  {
+   "id": "mh-curry",
+   "text_ja": "日の出うどんでカレーうどん（日曜休み）。",
+   "text_en": "Curry udon at Hinode Udon (closed Sundays).",
+   "src": [
+    "https://co-trip.jp/article/601590/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-chionin",
+   "text_ja": "知恩院の三門の先の石段は急で長く、ベビーカーでは上れません。",
+   "text_en": "The stone steps beyond Chion-in's gate are long and steep — not possible with a stroller.",
+   "src": [
+    "https://tabi-mag.jp/ky0321/"
+   ]
+  },
+  {
+   "id": "acc-shugaku",
+   "text_ja": "修学院離宮は坂道を約3km歩くコースで、参観は18歳以上です。",
+   "text_en": "Shugakuin's tour covers about 3 km including slopes, and visitors must be 18 or over.",
+   "src": [
+    "https://www.keihan.co.jp/kanei/spot/life.php",
+    "https://watabi.org/articles/katsura-rikyu-reservation-guide"
+   ]
+  }
+ ]
+}

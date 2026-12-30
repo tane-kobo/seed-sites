@@ -1,0 +1,150 @@
+{
+ "tagline_ja": "2018年に築地から移った豊洲市場、千客万来の足湯と温泉、チームラボプラネッツ、運河の夜景",
+ "tagline_en": "Toyosu Market (moved from Tsukiji in 2018), Senkyaku Banrai's footbath and spa, teamLab Planets and canal-side night views",
+ "intro_ja": "豊洲は東京湾の埋立地で、2018年に築地から移った豊洲市場があります。2階の見学者通路は予約なしで朝5時から歩け、場内には寿司や定食の店が38店ほど。隣の豊洲 千客万来は江戸の町並みの食の通りと24時間の温泉で、8階の足湯は無料。新豊洲のチームラボプラネッツ、運河沿いの豊洲ぐるり公園の夜景も近くにあります。",
+ "intro_en": "Toyosu is reclaimed land on Tokyo Bay, home since 2018 to the market that moved from Tsukiji. Its 2nd-floor visitor walkway opens at 5:00 with no booking, and about 38 restaurants serve sushi and set meals inside. Next door, Toyosu Senkyaku Banrai has an Edo-style food street, a 24-hour spa and a free 8th-floor footbath. teamLab Planets in Shin-Toyosu and the night views from Toyosu Gururi Park are close by.",
+ "known_for": [
+  "dining",
+  "markets",
+  "museums",
+  "views"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "calm",
+  "night": "quiet",
+  "best_time_ja": "市場は平日の早朝（日曜・祝日・休市日は休み）",
+  "best_time_en": "Weekday early mornings for the market (closed Sun, holidays, market holidays)"
+ },
+ "stay_if_ja": [
+  "市場に朝早く行きたい、ゆりかもめ・有楽町線の湾岸に泊まりたい"
+ ],
+ "stay_if_en": [
+  "You want to be at the market early, with a bayside Yurikamome/Yurakucho base"
+ ],
+ "skip_if_ja": [
+  "古い町並みや夜の繁華街を求めている"
+ ],
+ "skip_if_en": [
+  "You want old streets or nightlife"
+ ],
+ "highlights": [
+  {
+   "id": "market",
+   "name_ja": "豊洲市場",
+   "name_en": "Toyosu Market",
+   "type": "dining",
+   "desc_ja": "2階の見学者通路は予約なし、5:00〜17:00。",
+   "desc_en": "The 2nd-floor walkway needs no booking, 5:00–17:00.",
+   "mins": 90,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [],
+   "commons_query": "Toyosu Market",
+   "wikipedia_en": "Toyosu Market",
+   "lat": 35.645,
+   "lon": 139.784
+  },
+  {
+   "id": "senkyaku",
+   "name_ja": "豊洲 千客万来",
+   "name_en": "Toyosu Senkyaku Banrai",
+   "type": "dining",
+   "desc_ja": "江戸の町並みの食の通りと温泉。8階の足湯は無料。",
+   "desc_en": "Edo-style food street and spa; free 8th-floor footbath.",
+   "mins": 60,
+   "cost_ja": "入場無料",
+   "cost_en": "Free entry",
+   "fee": 0,
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Toyosu Senkyaku Banrai",
+   "wikipedia_en": "Toyosu Market",
+   "lat": 35.6462,
+   "lon": 139.7857
+  },
+  {
+   "id": "planets",
+   "name_ja": "チームラボプラネッツ",
+   "name_en": "teamLab Planets",
+   "type": "culture",
+   "desc_ja": "裸足で水の中を歩く体験型の展示。日時指定制。",
+   "desc_en": "Barefoot, water-filled immersive art; timed tickets.",
+   "mins": 90,
+   "book": "yes",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "teamLab Planets",
+   "wikipedia_en": "TeamLab",
+   "lat": 35.6491,
+   "lon": 139.7898
+  },
+  {
+   "id": "gururi",
+   "name_ja": "豊洲ぐるり公園",
+   "name_en": "Toyosu Gururi Park",
+   "type": "nature",
+   "desc_ja": "運河越しにレインボーブリッジの夜景。24時間。",
+   "desc_en": "Rainbow Bridge views across the canal; open 24 hours.",
+   "mins": 45,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Toyosu Gururi Park",
+   "wikipedia_en": "Toyosu",
+   "lat": 35.643,
+   "lon": 139.779
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  2
+ ],
+ "budget": {
+  "lunch": [
+   1500,
+   4000
+  ],
+  "dinner": [
+   2000,
+   5000
+  ],
+  "drink": [
+   500,
+   900
+  ],
+  "cafe": [
+   500,
+   900
+  ]
+ },
+ "local_take_ja": "市場は朝早く行き、場内で朝食をとって昼前に引き上げるのが効率的です。日曜・祝日・休市日（多くは水曜）は見学も飲食店も休みです。",
+ "local_take_en": "Go to the market early, have breakfast inside and leave before noon. It is closed (walkway and restaurants) on Sundays, holidays and market holidays (often Wednesdays).",
+ "good_to_know_ja": [
+  "市場へはゆりかもめ市場前駅、豊洲駅は有楽町線・ゆりかもめ",
+  "マグロせりの見学デッキは事前抽選"
+ ],
+ "good_to_know_en": [
+  "Shijo-mae (Yurikamome) for the market; Toyosu Station for the Yurakucho Line",
+  "The tuna-auction deck is by advance lottery"
+ ],
+ "sources": [
+  "https://www.shijou.metro.tokyo.lg.jp/documents/d/shijou/faq-japanese-pdf",
+  "https://www.shijou.metro.tokyo.lg.jp/documents/d/shijou/maguro",
+  "https://www.gotokyo.org/jp/spot/1858/index.html",
+  "https://www.travel.co.jp/guide/article/44457/",
+  "https://www.mlit.go.jp/tagengo-db/common/001558796.pdf"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

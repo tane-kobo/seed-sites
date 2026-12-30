@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "note": "各エリアが地元でどんな街かを示す公的統計（令和2年国勢調査、2020年10月1日現在）。area_muni は エリアの基準駅の座標（data/experiments/hotel-total/geo.json）を国土数値情報 行政区域 N03（2020年1月1日、国勢調査と同じ市区町村の区切り）の境界に当てて求めた市区町村コード。基準駅が温泉地の外にある草津・銀山・野沢と、駅のない地域は地名から当てた（area_muni_detail.method=area_name）。複数市町村にまたがる島などは null とし codes に候補を並べた。単位：pop・day_pop・foreign_pop は人、day_night_ratio は昼夜間人口比率（夜間人口100あたりの昼間人口、e-Statの値そのまま）、density は人/km2（e-Statの値そのまま）、age65_share は65歳以上の割合％（年齢不詳を除く、e-Statの値そのまま）、foreign_share は 外国人数÷総人口×100（総人口には日本人・外国人の別「不詳」を含むため、不詳の多い区では低めに出る）。見つからない値は null。",
  "sources": [
   {
@@ -113,6 +113,54 @@
    "foreign_pop": 815,
    "nationality_unknown_pop": 1236
   },
+  "01207": {
+   "name": "北海道帯広市",
+   "pop": 166536,
+   "day_pop": 173640,
+   "day_night_ratio": 104.27,
+   "density": 268.9,
+   "age65_share": 29.72,
+   "foreign_share": 0.43,
+   "area_km2": 619.34,
+   "foreign_pop": 717,
+   "nationality_unknown_pop": 60
+  },
+  "01211": {
+   "name": "北海道網走市",
+   "pop": 35759,
+   "day_pop": 36370,
+   "day_night_ratio": 101.71,
+   "density": 75.9,
+   "age65_share": 31.81,
+   "foreign_share": 0.9,
+   "area_km2": 471.0,
+   "foreign_pop": 321,
+   "nationality_unknown_pop": 9
+  },
+  "01214": {
+   "name": "北海道稚内市",
+   "pop": 33563,
+   "day_pop": 33638,
+   "day_night_ratio": 100.22,
+   "density": 44.1,
+   "age65_share": 32.98,
+   "foreign_share": 1.3,
+   "area_km2": 761.47,
+   "foreign_pop": 435,
+   "nationality_unknown_pop": 45
+  },
+  "01224": {
+   "name": "北海道千歳市",
+   "pop": 97950,
+   "day_pop": 101842,
+   "day_night_ratio": 103.97,
+   "density": 164.8,
+   "age65_share": 23.21,
+   "foreign_share": 0.72,
+   "area_km2": 594.5,
+   "foreign_pop": 704,
+   "nationality_unknown_pop": 23
+  },
   "01229": {
    "name": "北海道富良野市",
    "pop": 21131,
@@ -137,6 +185,30 @@
    "foreign_pop": 167,
    "nationality_unknown_pop": 106
   },
+  "01337": {
+   "name": "北海道七飯町",
+   "pop": 27686,
+   "day_pop": 24489,
+   "day_night_ratio": 88.45,
+   "density": 127.7,
+   "age65_share": 35.12,
+   "foreign_share": 0.4,
+   "area_km2": 216.75,
+   "foreign_pop": 112,
+   "nationality_unknown_pop": null
+  },
+  "01397": {
+   "name": "北海道留寿都村",
+   "pop": 1911,
+   "day_pop": 2262,
+   "day_night_ratio": 118.37,
+   "density": 15.9,
+   "age65_share": 25.8,
+   "foreign_share": 5.91,
+   "area_km2": 119.84,
+   "foreign_pop": 113,
+   "nationality_unknown_pop": null
+  },
   "01400": {
    "name": "北海道倶知安町",
    "pop": 15129,
@@ -149,6 +221,42 @@
    "foreign_pop": 589,
    "nationality_unknown_pop": 283
   },
+  "01409": {
+   "name": "北海道赤井川村",
+   "pop": 1165,
+   "day_pop": 1336,
+   "day_night_ratio": 114.68,
+   "density": 4.2,
+   "age65_share": 30.99,
+   "foreign_share": 5.15,
+   "area_km2": 280.09,
+   "foreign_pop": 60,
+   "nationality_unknown_pop": null
+  },
+  "01457": {
+   "name": "北海道上川町",
+   "pop": 3500,
+   "day_pop": 3717,
+   "day_night_ratio": 106.2,
+   "density": 3.3,
+   "age65_share": 44.29,
+   "foreign_share": 1.37,
+   "area_km2": 1049.47,
+   "foreign_pop": 48,
+   "nationality_unknown_pop": null
+  },
+  "01458": {
+   "name": "北海道東川町",
+   "pop": 8314,
+   "day_pop": 8277,
+   "day_night_ratio": 99.55,
+   "density": 33.6,
+   "age65_share": 33.19,
+   "foreign_share": 3.2,
+   "area_km2": 247.3,
+   "foreign_pop": 266,
+   "nationality_unknown_pop": null
+  },
   "01459": {
    "name": "北海道美瑛町",
    "pop": 9668,
@@ -159,6 +267,54 @@
    "foreign_share": 0.89,
    "area_km2": 676.78,
    "foreign_pop": 86,
+   "nationality_unknown_pop": null
+  },
+  "01463": {
+   "name": "北海道占冠村",
+   "pop": 1306,
+   "day_pop": 1501,
+   "day_night_ratio": 114.93,
+   "density": 2.3,
+   "age65_share": 24.36,
+   "foreign_share": 11.1,
+   "area_km2": 571.41,
+   "foreign_pop": 145,
+   "nationality_unknown_pop": null
+  },
+  "01517": {
+   "name": "北海道礼文町",
+   "pop": 2509,
+   "day_pop": 2564,
+   "day_night_ratio": 102.19,
+   "density": 30.7,
+   "age65_share": 36.27,
+   "foreign_share": 1.12,
+   "area_km2": 81.64,
+   "foreign_pop": 28,
+   "nationality_unknown_pop": null
+  },
+  "01518": {
+   "name": "北海道利尻町",
+   "pop": 2004,
+   "day_pop": 2050,
+   "day_night_ratio": 102.3,
+   "density": 26.2,
+   "age65_share": 40.37,
+   "foreign_share": 0.05,
+   "area_km2": 76.5,
+   "foreign_pop": 1,
+   "nationality_unknown_pop": null
+  },
+  "01519": {
+   "name": "北海道利尻富士町",
+   "pop": 2458,
+   "day_pop": 2438,
+   "day_night_ratio": 99.19,
+   "density": 23.3,
+   "age65_share": 38.28,
+   "foreign_share": 0.45,
+   "area_km2": 105.62,
+   "foreign_pop": 11,
    "nationality_unknown_pop": null
   },
   "01545": {
@@ -173,6 +329,18 @@
    "foreign_pop": 187,
    "nationality_unknown_pop": null
   },
+  "01578": {
+   "name": "北海道白老町",
+   "pop": 16212,
+   "day_pop": 16914,
+   "day_night_ratio": 104.33,
+   "density": 38.1,
+   "age65_share": 45.93,
+   "foreign_share": 1.17,
+   "area_km2": 425.64,
+   "foreign_pop": 189,
+   "nationality_unknown_pop": 9
+  },
   "01584": {
    "name": "北海道洞爺湖町",
    "pop": 8442,
@@ -184,6 +352,18 @@
    "area_km2": 180.87,
    "foreign_pop": 88,
    "nationality_unknown_pop": 2
+  },
+  "01665": {
+   "name": "北海道弟子屈町",
+   "pop": 6955,
+   "day_pop": 7007,
+   "day_night_ratio": 100.75,
+   "density": 9.0,
+   "age65_share": 41.58,
+   "foreign_share": 0.69,
+   "area_km2": 774.33,
+   "foreign_pop": 48,
+   "nationality_unknown_pop": 23
   },
   "02201": {
    "name": "青森県青森市",
@@ -209,6 +389,18 @@
    "foreign_pop": 641,
    "nationality_unknown_pop": 1527
   },
+  "02203": {
+   "name": "青森県八戸市",
+   "pop": 223415,
+   "day_pop": 233149,
+   "day_night_ratio": 104.36,
+   "density": 731.2,
+   "age65_share": 31.29,
+   "foreign_share": 0.49,
+   "area_km2": 305.56,
+   "foreign_pop": 1096,
+   "nationality_unknown_pop": 1487
+  },
   "02206": {
    "name": "青森県十和田市",
    "pop": 60378,
@@ -232,6 +424,30 @@
    "area_km2": 886.47,
    "foreign_pop": 1321,
    "nationality_unknown_pop": 6023
+  },
+  "03205": {
+   "name": "岩手県花巻市",
+   "pop": 93193,
+   "day_pop": 89651,
+   "day_night_ratio": 96.2,
+   "density": 102.6,
+   "age65_share": 34.84,
+   "foreign_share": 0.4,
+   "area_km2": 908.39,
+   "foreign_pop": 373,
+   "nationality_unknown_pop": 396
+  },
+  "03214": {
+   "name": "岩手県八幡平市",
+   "pop": 24023,
+   "day_pop": 23614,
+   "day_night_ratio": 98.3,
+   "density": 27.9,
+   "age65_share": 41.46,
+   "foreign_share": 0.4,
+   "area_km2": 862.3,
+   "foreign_pop": 95,
+   "nationality_unknown_pop": 12
   },
   "03402": {
    "name": "岩手県平泉町",
@@ -268,6 +484,18 @@
    "area_km2": 228.39,
    "foreign_pop": 1677,
    "nationality_unknown_pop": 4111
+  },
+  "04215": {
+   "name": "宮城県大崎市",
+   "pop": 127330,
+   "day_pop": 123969,
+   "day_night_ratio": 97.36,
+   "density": 159.8,
+   "age65_share": 30.64,
+   "foreign_share": 0.57,
+   "area_km2": 796.81,
+   "foreign_pop": 726,
+   "nationality_unknown_pop": 568
   },
   "04401": {
    "name": "宮城県松島町",
@@ -328,6 +556,30 @@
    "area_km2": 381.3,
    "foreign_pop": 1156,
    "nationality_unknown_pop": 2319
+  },
+  "06202": {
+   "name": "山形県米沢市",
+   "pop": 81252,
+   "day_pop": 86575,
+   "day_night_ratio": 106.55,
+   "density": 148.1,
+   "age65_share": 31.43,
+   "foreign_share": 0.91,
+   "area_km2": 548.51,
+   "foreign_pop": 737,
+   "nationality_unknown_pop": 13
+  },
+  "06203": {
+   "name": "山形県鶴岡市",
+   "pop": 122347,
+   "day_pop": 123233,
+   "day_night_ratio": 100.72,
+   "density": 93.3,
+   "age65_share": 35.38,
+   "foreign_share": 0.52,
+   "area_km2": 1311.53,
+   "foreign_pop": 635,
+   "nationality_unknown_pop": 734
   },
   "06212": {
    "name": "山形県尾花沢市",
@@ -401,6 +653,18 @@
    "foreign_pop": 2439,
    "nationality_unknown_pop": 6179
   },
+  "07362": {
+   "name": "福島県下郷町",
+   "pop": 5264,
+   "day_pop": 4875,
+   "day_night_ratio": 92.61,
+   "density": 16.6,
+   "age65_share": 44.83,
+   "foreign_share": 0.28,
+   "area_km2": 317.04,
+   "foreign_pop": 15,
+   "nationality_unknown_pop": 1
+  },
   "08201": {
    "name": "茨城県水戸市",
    "pop": 270685,
@@ -460,6 +724,18 @@
    "area_km2": 1449.83,
    "foreign_pop": 836,
    "nationality_unknown_pop": 465
+  },
+  "09213": {
+   "name": "栃木県那須塩原市",
+   "pop": 115210,
+   "day_pop": 108819,
+   "day_night_ratio": 94.45,
+   "density": 194.4,
+   "age65_share": 28.36,
+   "foreign_share": 1.61,
+   "area_km2": 592.74,
+   "foreign_pop": 1855,
+   "nationality_unknown_pop": 1948
   },
   "10202": {
    "name": "群馬県高崎市",
@@ -557,6 +833,18 @@
    "foreign_pop": 5909,
    "nationality_unknown_pop": 25430
   },
+  "11207": {
+   "name": "埼玉県秩父市",
+   "pop": 59674,
+   "day_pop": 57673,
+   "day_night_ratio": 96.65,
+   "density": 103.3,
+   "age65_share": 34.25,
+   "foreign_share": 0.86,
+   "area_km2": 577.83,
+   "foreign_pop": 511,
+   "nationality_unknown_pop": 196
+  },
   "12101": {
    "name": "千葉県千葉市中央区",
    "pop": 211736,
@@ -581,6 +869,42 @@
    "foreign_pop": 6919,
    "nationality_unknown_pop": 1243
   },
+  "12202": {
+   "name": "千葉県銚子市",
+   "pop": 58431,
+   "day_pop": 57920,
+   "day_night_ratio": 99.13,
+   "density": 694.0,
+   "age65_share": 38.18,
+   "foreign_share": 3.66,
+   "area_km2": 84.2,
+   "foreign_pop": 2137,
+   "nationality_unknown_pop": 237
+  },
+  "12205": {
+   "name": "千葉県館山市",
+   "pop": 45153,
+   "day_pop": 46470,
+   "day_night_ratio": 102.92,
+   "density": 410.3,
+   "age65_share": 41.31,
+   "foreign_share": 0.63,
+   "area_km2": 110.05,
+   "foreign_pop": 284,
+   "nationality_unknown_pop": 956
+  },
+  "12206": {
+   "name": "千葉県木更津市",
+   "pop": 136166,
+   "day_pop": 133208,
+   "day_night_ratio": 97.83,
+   "density": 980.0,
+   "age65_share": 27.96,
+   "foreign_share": 1.66,
+   "area_km2": 138.95,
+   "foreign_pop": 2266,
+   "nationality_unknown_pop": 1941
+  },
   "12211": {
    "name": "千葉県成田市",
    "pop": 132906,
@@ -593,6 +917,18 @@
    "foreign_pop": 5165,
    "nationality_unknown_pop": 2556
   },
+  "12223": {
+   "name": "千葉県鴨川市",
+   "pop": 32116,
+   "day_pop": 33281,
+   "day_night_ratio": 103.63,
+   "density": 168.0,
+   "age65_share": 39.2,
+   "foreign_share": 1.58,
+   "area_km2": 191.14,
+   "foreign_pop": 507,
+   "nationality_unknown_pop": 61
+  },
   "12227": {
    "name": "千葉県浦安市",
    "pop": 171362,
@@ -604,6 +940,18 @@
    "area_km2": 17.3,
    "foreign_pop": 3691,
    "nationality_unknown_pop": 2904
+  },
+  "12236": {
+   "name": "千葉県香取市",
+   "pop": 72356,
+   "day_pop": 66671,
+   "day_night_ratio": 92.14,
+   "density": 275.8,
+   "age65_share": 37.22,
+   "foreign_share": 1.16,
+   "area_km2": 262.35,
+   "foreign_pop": 841,
+   "nationality_unknown_pop": 504
   },
   "13101": {
    "name": "東京都千代田区",
@@ -701,6 +1049,30 @@
    "foreign_pop": 28682,
    "nationality_unknown_pop": 3172
   },
+  "13109": {
+   "name": "東京都品川区",
+   "pop": 422488,
+   "day_pop": 582156,
+   "day_night_ratio": 137.79,
+   "density": 18497.7,
+   "age65_share": 19.92,
+   "foreign_share": 2.82,
+   "area_km2": 22.84,
+   "foreign_pop": 11897,
+   "nationality_unknown_pop": 19792
+  },
+  "13110": {
+   "name": "東京都目黒区",
+   "pop": 288088,
+   "day_pop": 301801,
+   "day_night_ratio": 104.76,
+   "density": 19637.9,
+   "age65_share": 19.63,
+   "foreign_share": 3.0,
+   "area_km2": 14.67,
+   "foreign_pop": 8642,
+   "nationality_unknown_pop": 3715
+  },
   "13111": {
    "name": "東京都大田区",
    "pop": 748081,
@@ -712,6 +1084,18 @@
    "area_km2": 61.86,
    "foreign_pop": 20358,
    "nationality_unknown_pop": 26972
+  },
+  "13112": {
+   "name": "東京都世田谷区",
+   "pop": 943664,
+   "day_pop": 854838,
+   "day_night_ratio": 90.59,
+   "density": 16256.1,
+   "age65_share": 20.27,
+   "foreign_share": 2.37,
+   "area_km2": 58.05,
+   "foreign_pop": 22364,
+   "nationality_unknown_pop": 4328
   },
   "13113": {
    "name": "東京都渋谷区",
@@ -725,6 +1109,30 @@
    "foreign_pop": 8704,
    "nationality_unknown_pop": 20668
   },
+  "13114": {
+   "name": "東京都中野区",
+   "pop": 344880,
+   "day_pop": 325767,
+   "day_night_ratio": 94.46,
+   "density": 22121.9,
+   "age65_share": 20.18,
+   "foreign_share": 4.46,
+   "area_km2": 15.59,
+   "foreign_pop": 15391,
+   "nationality_unknown_pop": 13771
+  },
+  "13115": {
+   "name": "東京都杉並区",
+   "pop": 591108,
+   "day_pop": 498067,
+   "day_night_ratio": 84.26,
+   "density": 17354.9,
+   "age65_share": 21.03,
+   "foreign_share": 2.39,
+   "area_km2": 34.06,
+   "foreign_pop": 14107,
+   "nationality_unknown_pop": 25185
+  },
   "13116": {
    "name": "東京都豊島区",
    "pop": 301599,
@@ -736,6 +1144,54 @@
    "area_km2": 13.01,
    "foreign_pop": 25573,
    "nationality_unknown_pop": 3973
+  },
+  "13117": {
+   "name": "東京都北区",
+   "pop": 355213,
+   "day_pop": 332018,
+   "day_night_ratio": 93.47,
+   "density": 17235.0,
+   "age65_share": 24.69,
+   "foreign_share": 5.73,
+   "area_km2": 20.61,
+   "foreign_pop": 20368,
+   "nationality_unknown_pop": 71
+  },
+  "13118": {
+   "name": "東京都荒川区",
+   "pop": 217475,
+   "day_pop": 193640,
+   "day_night_ratio": 89.04,
+   "density": 21405.0,
+   "age65_share": 23.33,
+   "foreign_share": 7.73,
+   "area_km2": 10.16,
+   "foreign_pop": 16814,
+   "nationality_unknown_pop": 1372
+  },
+  "13121": {
+   "name": "東京都足立区",
+   "pop": 695043,
+   "day_pop": 619375,
+   "day_night_ratio": 89.11,
+   "density": 13052.5,
+   "age65_share": 25.41,
+   "foreign_share": 4.29,
+   "area_km2": 53.25,
+   "foreign_pop": 29791,
+   "nationality_unknown_pop": 20967
+  },
+  "13201": {
+   "name": "東京都八王子市",
+   "pop": 579355,
+   "day_pop": 574070,
+   "day_night_ratio": 99.09,
+   "density": 3108.5,
+   "age65_share": 27.35,
+   "foreign_share": 2.04,
+   "area_km2": 186.38,
+   "foreign_pop": 11790,
+   "nationality_unknown_pop": 13150
   },
   "13202": {
    "name": "東京都立川市",
@@ -760,6 +1216,30 @@
    "area_km2": 10.98,
    "foreign_pop": 2911,
    "nationality_unknown_pop": 4052
+  },
+  "13361": {
+   "name": "東京都大島町",
+   "pop": 7102,
+   "day_pop": 7276,
+   "day_night_ratio": 102.45,
+   "density": 78.3,
+   "age65_share": 38.2,
+   "foreign_share": 1.21,
+   "area_km2": 90.76,
+   "foreign_pop": 86,
+   "nationality_unknown_pop": null
+  },
+  "13401": {
+   "name": "東京都八丈町",
+   "pop": 7042,
+   "day_pop": 7133,
+   "day_night_ratio": 101.29,
+   "density": 97.5,
+   "age65_share": 39.93,
+   "foreign_share": 1.16,
+   "area_km2": 72.23,
+   "foreign_pop": 82,
+   "nationality_unknown_pop": 5
   },
   "14103": {
    "name": "神奈川県横浜市西区",
@@ -857,6 +1337,18 @@
    "foreign_pop": 354,
    "nationality_unknown_pop": 171
   },
+  "14384": {
+   "name": "神奈川県湯河原町",
+   "pop": 23426,
+   "day_pop": 20636,
+   "day_night_ratio": 88.09,
+   "density": 571.8,
+   "age65_share": 42.96,
+   "foreign_share": 1.17,
+   "area_km2": 40.97,
+   "foreign_pop": 273,
+   "nationality_unknown_pop": 108
+  },
   "15103": {
    "name": "新潟県新潟市中央区",
    "pop": 180345,
@@ -868,6 +1360,18 @@
    "area_km2": 37.75,
    "foreign_pop": 1540,
    "nationality_unknown_pop": 5261
+  },
+  "15217": {
+   "name": "新潟県妙高市",
+   "pop": 30383,
+   "day_pop": 29391,
+   "day_night_ratio": 96.74,
+   "density": 68.2,
+   "age65_share": 37.38,
+   "foreign_share": 0.87,
+   "area_km2": 445.63,
+   "foreign_pop": 264,
+   "nationality_unknown_pop": 44
   },
   "15224": {
    "name": "新潟県佐渡市",
@@ -905,6 +1409,30 @@
    "foreign_pop": 6380,
    "nationality_unknown_pop": 3778
   },
+  "16202": {
+   "name": "富山県高岡市",
+   "pop": 166393,
+   "day_pop": 165976,
+   "day_night_ratio": 99.75,
+   "density": 794.0,
+   "age65_share": 34.6,
+   "foreign_share": 1.79,
+   "area_km2": 209.57,
+   "foreign_pop": 2986,
+   "nationality_unknown_pop": 3887
+  },
+  "16207": {
+   "name": "富山県黒部市",
+   "pop": 39638,
+   "day_pop": 41960,
+   "day_night_ratio": 105.86,
+   "density": 93.0,
+   "age65_share": 32.16,
+   "foreign_share": 0.79,
+   "area_km2": 426.31,
+   "foreign_pop": 315,
+   "nationality_unknown_pop": 152
+  },
   "16323": {
    "name": "富山県立山町",
    "pop": 24792,
@@ -928,6 +1456,18 @@
    "area_km2": 468.79,
    "foreign_pop": 4798,
    "nationality_unknown_pop": 12044
+  },
+  "17202": {
+   "name": "石川県七尾市",
+   "pop": 50300,
+   "day_pop": 52447,
+   "day_night_ratio": 104.27,
+   "density": 158.0,
+   "age65_share": 38.93,
+   "foreign_share": 1.28,
+   "area_km2": 318.29,
+   "foreign_pop": 643,
+   "nationality_unknown_pop": 400
   },
   "17206": {
    "name": "石川県加賀市",
@@ -953,6 +1493,54 @@
    "foreign_pop": 3879,
    "nationality_unknown_pop": 3273
   },
+  "18202": {
+   "name": "福井県敦賀市",
+   "pop": 64264,
+   "day_pop": 64809,
+   "day_night_ratio": 100.85,
+   "density": 255.6,
+   "age65_share": 29.41,
+   "foreign_share": 1.14,
+   "area_km2": 251.41,
+   "foreign_pop": 734,
+   "nationality_unknown_pop": 875
+  },
+  "18208": {
+   "name": "福井県あわら市",
+   "pop": 27524,
+   "day_pop": 26754,
+   "day_night_ratio": 97.2,
+   "density": 235.3,
+   "age65_share": 34.36,
+   "foreign_share": 1.69,
+   "area_km2": 116.98,
+   "foreign_pop": 466,
+   "nationality_unknown_pop": 81
+  },
+  "18210": {
+   "name": "福井県坂井市",
+   "pop": 88481,
+   "day_pop": 79056,
+   "day_night_ratio": 89.35,
+   "density": 422.0,
+   "age65_share": 29.01,
+   "foreign_share": 1.59,
+   "area_km2": 209.67,
+   "foreign_pop": 1409,
+   "nationality_unknown_pop": 724
+  },
+  "18322": {
+   "name": "福井県永平寺町",
+   "pop": 18965,
+   "day_pop": 16781,
+   "day_night_ratio": 88.48,
+   "density": 200.8,
+   "age65_share": 30.3,
+   "foreign_share": 1.24,
+   "area_km2": 94.43,
+   "foreign_pop": 236,
+   "nationality_unknown_pop": 183
+  },
   "19201": {
    "name": "山梨県甲府市",
    "pop": 189591,
@@ -964,6 +1552,30 @@
    "area_km2": 212.47,
    "foreign_pop": 4743,
    "nationality_unknown_pop": 3886
+  },
+  "19202": {
+   "name": "山梨県富士吉田市",
+   "pop": 46530,
+   "day_pop": 45962,
+   "day_night_ratio": 98.78,
+   "density": 382.2,
+   "age65_share": 30.93,
+   "foreign_share": 0.94,
+   "area_km2": 121.74,
+   "foreign_pop": 437,
+   "nationality_unknown_pop": 1190
+  },
+  "19211": {
+   "name": "山梨県笛吹市",
+   "pop": 66947,
+   "day_pop": 61627,
+   "day_night_ratio": 92.05,
+   "density": 331.6,
+   "age65_share": 30.38,
+   "foreign_share": 1.31,
+   "area_km2": 201.92,
+   "foreign_pop": 874,
+   "nationality_unknown_pop": 807
   },
   "19430": {
    "name": "山梨県富士河口湖町",
@@ -1001,6 +1613,18 @@
    "foreign_pop": 3425,
    "nationality_unknown_pop": 3700
   },
+  "20206": {
+   "name": "長野県諏訪市",
+   "pop": 48729,
+   "day_pop": 51928,
+   "day_night_ratio": 106.56,
+   "density": 446.4,
+   "age65_share": 31.2,
+   "foreign_share": 2.21,
+   "area_km2": 109.17,
+   "foreign_pop": 1075,
+   "nationality_unknown_pop": 455
+  },
   "20213": {
    "name": "長野県飯山市",
    "pop": 19539,
@@ -1012,6 +1636,18 @@
    "area_km2": 202.43,
    "foreign_pop": 191,
    "nationality_unknown_pop": 22
+  },
+  "20215": {
+   "name": "長野県塩尻市",
+   "pop": 67241,
+   "day_pop": 66280,
+   "day_night_ratio": 98.57,
+   "density": 231.9,
+   "age65_share": 28.73,
+   "foreign_share": 1.83,
+   "area_km2": 289.98,
+   "foreign_pop": 1233,
+   "nationality_unknown_pop": 565
   },
   "20321": {
    "name": "長野県軽井沢町",
@@ -1048,6 +1684,18 @@
    "area_km2": 189.36,
    "foreign_pop": 292,
    "nationality_unknown_pop": 61
+  },
+  "20541": {
+   "name": "長野県小布施町",
+   "pop": 10660,
+   "day_pop": 9042,
+   "day_night_ratio": 84.82,
+   "density": 557.5,
+   "age65_share": 35.2,
+   "foreign_share": 0.44,
+   "area_km2": 19.12,
+   "foreign_pop": 47,
+   "nationality_unknown_pop": 2
   },
   "20561": {
    "name": "長野県山ノ内町",
@@ -1096,6 +1744,18 @@
    "area_km2": 2177.61,
    "foreign_pop": 706,
    "nationality_unknown_pop": 63
+  },
+  "21219": {
+   "name": "岐阜県郡上市",
+   "pop": 38997,
+   "day_pop": 38276,
+   "day_night_ratio": 98.15,
+   "density": 37.8,
+   "age65_share": 37.53,
+   "foreign_share": 1.26,
+   "area_km2": 1030.75,
+   "foreign_pop": 493,
+   "nationality_unknown_pop": 30
   },
   "21220": {
    "name": "岐阜県下呂市",
@@ -1169,6 +1829,42 @@
    "foreign_pop": 494,
    "nationality_unknown_pop": 555
   },
+  "22215": {
+   "name": "静岡県御殿場市",
+   "pop": 86614,
+   "day_pop": 86611,
+   "day_night_ratio": 100.0,
+   "density": 444.4,
+   "age65_share": 25.76,
+   "foreign_share": 2.42,
+   "area_km2": 194.9,
+   "foreign_pop": 2100,
+   "nationality_unknown_pop": 426
+  },
+  "22219": {
+   "name": "静岡県下田市",
+   "pop": 20183,
+   "day_pop": 20917,
+   "day_night_ratio": 103.64,
+   "density": 193.4,
+   "age65_share": 42.45,
+   "foreign_share": 0.86,
+   "area_km2": 104.38,
+   "foreign_pop": 173,
+   "nationality_unknown_pop": 39
+  },
+  "22222": {
+   "name": "静岡県伊豆市",
+   "pop": 28190,
+   "day_pop": 26940,
+   "day_night_ratio": 95.57,
+   "density": 77.5,
+   "age65_share": 42.57,
+   "foreign_share": 0.7,
+   "area_km2": 363.97,
+   "foreign_pop": 197,
+   "nationality_unknown_pop": 1
+  },
   "23105": {
    "name": "愛知県名古屋市中村区",
    "pop": 138599,
@@ -1205,6 +1901,18 @@
    "foreign_pop": 2218,
    "nationality_unknown_pop": 496
   },
+  "23216": {
+   "name": "愛知県常滑市",
+   "pop": 58710,
+   "day_pop": 61339,
+   "day_night_ratio": 104.48,
+   "density": 1050.3,
+   "age65_share": 25.54,
+   "foreign_share": 2.17,
+   "area_km2": 55.9,
+   "foreign_pop": 1273,
+   "nationality_unknown_pop": 937
+  },
   "23238": {
    "name": "愛知県長久手市",
    "pop": 60162,
@@ -1229,6 +1937,18 @@
    "foreign_pop": 991,
    "nationality_unknown_pop": 992
   },
+  "24205": {
+   "name": "三重県桑名市",
+   "pop": 138613,
+   "day_pop": 128564,
+   "day_night_ratio": 92.75,
+   "density": 1014.1,
+   "age65_share": 27.19,
+   "foreign_share": 2.67,
+   "area_km2": 136.68,
+   "foreign_pop": 3707,
+   "nationality_unknown_pop": 1666
+  },
   "24211": {
    "name": "三重県鳥羽市",
    "pop": 17525,
@@ -1240,6 +1960,18 @@
    "area_km2": 107.34,
    "foreign_pop": 165,
    "nationality_unknown_pop": 78
+  },
+  "24215": {
+   "name": "三重県志摩市",
+   "pop": 46057,
+   "day_pop": 43015,
+   "day_night_ratio": 93.4,
+   "density": 257.4,
+   "age65_share": 41.33,
+   "foreign_share": 0.72,
+   "area_km2": 178.95,
+   "foreign_pop": 330,
+   "nationality_unknown_pop": 230
   },
   "25201": {
    "name": "滋賀県大津市",
@@ -1265,6 +1997,18 @@
    "foreign_pop": 2274,
    "nationality_unknown_pop": 1514
   },
+  "25203": {
+   "name": "滋賀県長浜市",
+   "pop": 113636,
+   "day_pop": 110884,
+   "day_night_ratio": 97.58,
+   "density": 166.9,
+   "age65_share": 29.26,
+   "foreign_share": 2.86,
+   "area_km2": 681.02,
+   "foreign_pop": 3253,
+   "nationality_unknown_pop": 2284
+  },
   "25204": {
    "name": "滋賀県近江八幡市",
    "pop": 81122,
@@ -1276,6 +2020,30 @@
    "area_km2": 177.45,
    "foreign_pop": 1376,
    "nationality_unknown_pop": 559
+  },
+  "26101": {
+   "name": "京都府京都市北区",
+   "pop": 117165,
+   "day_pop": 120786,
+   "day_night_ratio": 103.09,
+   "density": 1234.9,
+   "age65_share": 29.68,
+   "foreign_share": 2.03,
+   "area_km2": 94.88,
+   "foreign_pop": 2380,
+   "nationality_unknown_pop": 6935
+  },
+  "26103": {
+   "name": "京都府京都市左京区",
+   "pop": 166039,
+   "day_pop": 174471,
+   "day_night_ratio": 105.08,
+   "density": 672.8,
+   "age65_share": 28.57,
+   "foreign_share": 3.79,
+   "area_km2": 246.77,
+   "foreign_pop": 6288,
+   "nationality_unknown_pop": 5986
   },
   "26104": {
    "name": "京都府京都市中京区",
@@ -1325,6 +2093,30 @@
    "foreign_pop": 4618,
    "nationality_unknown_pop": 10603
   },
+  "26109": {
+   "name": "京都府京都市伏見区",
+   "pop": 277858,
+   "day_pop": 274488,
+   "day_night_ratio": 98.79,
+   "density": 4506.3,
+   "age65_share": 29.2,
+   "foreign_share": 2.85,
+   "area_km2": 61.66,
+   "foreign_pop": 7916,
+   "nationality_unknown_pop": 7501
+  },
+  "26110": {
+   "name": "京都府京都市山科区",
+   "pop": 135101,
+   "day_pop": 124517,
+   "day_night_ratio": 92.17,
+   "density": 4707.4,
+   "age65_share": 31.13,
+   "foreign_share": 1.54,
+   "area_km2": 28.7,
+   "foreign_pop": 2085,
+   "nationality_unknown_pop": 4623
+  },
   "26204": {
    "name": "京都府宇治市",
    "pop": 179630,
@@ -1361,6 +2153,18 @@
    "foreign_pop": 2924,
    "nationality_unknown_pop": 4384
   },
+  "27103": {
+   "name": "大阪府大阪市福島区",
+   "pop": 79328,
+   "day_pop": 91295,
+   "day_night_ratio": 115.09,
+   "density": 16986.7,
+   "age65_share": 19.04,
+   "foreign_share": 1.81,
+   "area_km2": 4.67,
+   "foreign_pop": 1438,
+   "nationality_unknown_pop": 2229
+  },
   "27104": {
    "name": "大阪府大阪市此花区",
    "pop": 65251,
@@ -1372,6 +2176,30 @@
    "area_km2": 19.28,
    "foreign_pop": 1759,
    "nationality_unknown_pop": 1543
+  },
+  "27106": {
+   "name": "大阪府大阪市西区",
+   "pop": 105862,
+   "day_pop": 179332,
+   "day_night_ratio": 169.4,
+   "density": 20319.0,
+   "age65_share": 15.42,
+   "foreign_share": 3.76,
+   "area_km2": 5.21,
+   "foreign_pop": 3979,
+   "nationality_unknown_pop": 5443
+  },
+  "27107": {
+   "name": "大阪府大阪市港区",
+   "pop": 80948,
+   "day_pop": 84560,
+   "day_night_ratio": 104.46,
+   "density": 10298.7,
+   "age65_share": 27.74,
+   "foreign_share": 3.12,
+   "area_km2": 7.86,
+   "foreign_pop": 2524,
+   "nationality_unknown_pop": 3305
   },
   "27109": {
    "name": "大阪府大阪市天王寺区",
@@ -1432,6 +2260,42 @@
    "area_km2": 8.87,
    "foreign_pop": 7294,
    "nationality_unknown_pop": 3188
+  },
+  "27141": {
+   "name": "大阪府堺市堺区",
+   "pop": 148682,
+   "day_pop": 171528,
+   "day_night_ratio": 115.37,
+   "density": 6284.1,
+   "age65_share": 28.02,
+   "foreign_share": 2.81,
+   "area_km2": 23.66,
+   "foreign_pop": 4177,
+   "nationality_unknown_pop": 4611
+  },
+  "27205": {
+   "name": "大阪府吹田市",
+   "pop": 385567,
+   "day_pop": 371024,
+   "day_night_ratio": 96.23,
+   "density": 10683.5,
+   "age65_share": 23.81,
+   "foreign_share": 1.22,
+   "area_km2": 36.09,
+   "foreign_pop": 4718,
+   "nationality_unknown_pop": 10642
+  },
+  "27220": {
+   "name": "大阪府箕面市",
+   "pop": 136868,
+   "day_pop": 120336,
+   "day_night_ratio": 87.92,
+   "density": 2857.4,
+   "age65_share": 25.99,
+   "foreign_share": 1.73,
+   "area_km2": 47.9,
+   "foreign_pop": 2373,
+   "nationality_unknown_pop": 2319
   },
   "27362": {
    "name": "大阪府田尻町",
@@ -1517,6 +2381,18 @@
    "foreign_pop": 633,
    "nationality_unknown_pop": 340
   },
+  "28212": {
+   "name": "兵庫県赤穂市",
+   "pop": 45892,
+   "day_pop": 44586,
+   "day_night_ratio": 97.15,
+   "density": 361.8,
+   "age65_share": 33.28,
+   "foreign_share": 0.77,
+   "area_km2": 126.85,
+   "foreign_pop": 352,
+   "nationality_unknown_pop": 330
+  },
   "28214": {
    "name": "兵庫県宝塚市",
    "pop": 226432,
@@ -1529,6 +2405,18 @@
    "foreign_pop": 2535,
    "nationality_unknown_pop": 865
   },
+  "28221": {
+   "name": "兵庫県丹波篠山市",
+   "pop": 39611,
+   "day_pop": 37781,
+   "day_night_ratio": 95.38,
+   "density": 104.9,
+   "age65_share": 35.76,
+   "foreign_share": 1.92,
+   "area_km2": 377.59,
+   "foreign_pop": 762,
+   "nationality_unknown_pop": 279
+  },
   "28224": {
    "name": "兵庫県南あわじ市",
    "pop": 44137,
@@ -1540,6 +2428,18 @@
    "area_km2": 229.01,
    "foreign_pop": 355,
    "nationality_unknown_pop": 358
+  },
+  "28225": {
+   "name": "兵庫県朝来市",
+   "pop": 28989,
+   "day_pop": 28547,
+   "day_night_ratio": 98.48,
+   "density": 71.9,
+   "age65_share": 36.24,
+   "foreign_share": 1.11,
+   "area_km2": 403.06,
+   "foreign_pop": 323,
+   "nationality_unknown_pop": 52
   },
   "28226": {
    "name": "兵庫県淡路市",
@@ -1576,6 +2476,18 @@
    "area_km2": 14.27,
    "foreign_pop": 181,
    "nationality_unknown_pop": 84
+  },
+  "29402": {
+   "name": "奈良県明日香村",
+   "pop": 5179,
+   "day_pop": 4665,
+   "day_night_ratio": 90.08,
+   "density": 214.9,
+   "age65_share": 41.19,
+   "foreign_share": 0.29,
+   "area_km2": 24.1,
+   "foreign_pop": 15,
+   "nationality_unknown_pop": 10
   },
   "29441": {
    "name": "奈良県吉野町",
@@ -1661,6 +2573,42 @@
    "foreign_pop": 1306,
    "nationality_unknown_pop": 1918
   },
+  "31202": {
+   "name": "鳥取県米子市",
+   "pop": 147317,
+   "day_pop": 152603,
+   "day_night_ratio": 103.59,
+   "density": 1112.5,
+   "age65_share": 29.48,
+   "foreign_share": 0.79,
+   "area_km2": 132.42,
+   "foreign_pop": 1170,
+   "nationality_unknown_pop": 2809
+  },
+  "31203": {
+   "name": "鳥取県倉吉市",
+   "pop": 46485,
+   "day_pop": 52159,
+   "day_night_ratio": 112.21,
+   "density": 170.9,
+   "age65_share": 34.82,
+   "foreign_share": 0.65,
+   "area_km2": 272.06,
+   "foreign_pop": 303,
+   "nationality_unknown_pop": 226
+  },
+  "31204": {
+   "name": "鳥取県境港市",
+   "pop": 32740,
+   "day_pop": 32745,
+   "day_night_ratio": 100.02,
+   "density": 1124.7,
+   "age65_share": 32.94,
+   "foreign_share": 1.47,
+   "area_km2": 29.11,
+   "foreign_pop": 482,
+   "nationality_unknown_pop": 107
+  },
   "32201": {
    "name": "島根県松江市",
    "pop": 203616,
@@ -1697,6 +2645,66 @@
    "foreign_pop": 338,
    "nationality_unknown_pop": 161
   },
+  "32501": {
+   "name": "島根県津和野町",
+   "pop": 6875,
+   "day_pop": 6499,
+   "day_night_ratio": 94.53,
+   "density": 22.4,
+   "age65_share": 48.55,
+   "foreign_share": 0.76,
+   "area_km2": 307.03,
+   "foreign_pop": 52,
+   "nationality_unknown_pop": null
+  },
+  "32525": {
+   "name": "島根県海士町",
+   "pop": 2267,
+   "day_pop": 2304,
+   "day_night_ratio": 101.63,
+   "density": 67.8,
+   "age65_share": 39.92,
+   "foreign_share": 0.53,
+   "area_km2": 33.44,
+   "foreign_pop": 12,
+   "nationality_unknown_pop": null
+  },
+  "32526": {
+   "name": "島根県西ノ島町",
+   "pop": 2788,
+   "day_pop": 2739,
+   "day_night_ratio": 98.24,
+   "density": 49.8,
+   "age65_share": 46.23,
+   "foreign_share": 1.11,
+   "area_km2": 55.96,
+   "foreign_pop": 31,
+   "nationality_unknown_pop": null
+  },
+  "32527": {
+   "name": "島根県知夫村",
+   "pop": 634,
+   "day_pop": 623,
+   "day_night_ratio": 98.26,
+   "density": 46.3,
+   "age65_share": 44.79,
+   "foreign_share": 0.47,
+   "area_km2": 13.7,
+   "foreign_pop": 3,
+   "nationality_unknown_pop": null
+  },
+  "32528": {
+   "name": "島根県隠岐の島町",
+   "pop": 13433,
+   "day_pop": 13409,
+   "day_night_ratio": 99.82,
+   "density": 55.4,
+   "age65_share": 41.49,
+   "foreign_share": 0.54,
+   "area_km2": 242.82,
+   "foreign_pop": 73,
+   "nationality_unknown_pop": 4
+  },
   "33101": {
    "name": "岡山県岡山市北区",
    "pop": 314523,
@@ -1721,6 +2729,54 @@
    "foreign_pop": 4361,
    "nationality_unknown_pop": 30147
   },
+  "33204": {
+   "name": "岡山県玉野市",
+   "pop": 56531,
+   "day_pop": 55797,
+   "day_night_ratio": 98.7,
+   "density": 545.8,
+   "age65_share": 38.8,
+   "foreign_share": 1.09,
+   "area_km2": 103.58,
+   "foreign_pop": 615,
+   "nationality_unknown_pop": 360
+  },
+  "33209": {
+   "name": "岡山県高梁市",
+   "pop": 29072,
+   "day_pop": 31269,
+   "day_night_ratio": 107.56,
+   "density": 53.1,
+   "age65_share": 41.46,
+   "foreign_share": 3.1,
+   "area_km2": 546.99,
+   "foreign_pop": 900,
+   "nationality_unknown_pop": 116
+  },
+  "33211": {
+   "name": "岡山県備前市",
+   "pop": 32320,
+   "day_pop": 34132,
+   "day_night_ratio": 105.61,
+   "density": 125.2,
+   "age65_share": 39.66,
+   "foreign_share": 1.7,
+   "area_km2": 258.14,
+   "foreign_pop": 548,
+   "nationality_unknown_pop": 149
+  },
+  "33215": {
+   "name": "岡山県美作市",
+   "pop": 25939,
+   "day_pop": 25468,
+   "day_night_ratio": 98.18,
+   "density": 60.4,
+   "age65_share": 41.91,
+   "foreign_share": 1.46,
+   "area_km2": 429.29,
+   "foreign_pop": 380,
+   "nationality_unknown_pop": 103
+  },
   "34101": {
    "name": "広島県広島市中区",
    "pop": 142699,
@@ -1744,6 +2800,18 @@
    "area_km2": 26.46,
    "foreign_pop": 1934,
    "nationality_unknown_pop": 3188
+  },
+  "34202": {
+   "name": "広島県呉市",
+   "pop": 214592,
+   "day_pop": 212083,
+   "day_night_ratio": 98.83,
+   "density": 608.2,
+   "age65_share": 35.54,
+   "foreign_share": 1.41,
+   "area_km2": 352.83,
+   "foreign_pop": 3022,
+   "nationality_unknown_pop": 878
   },
   "34205": {
    "name": "広島県尾道市",
@@ -1793,6 +2861,18 @@
    "foreign_pop": 3872,
    "nationality_unknown_pop": 1983
   },
+  "35203": {
+   "name": "山口県山口市",
+   "pop": 193966,
+   "day_pop": 196594,
+   "day_night_ratio": 101.35,
+   "density": 189.6,
+   "age65_share": 29.53,
+   "foreign_share": 0.8,
+   "area_km2": 1023.23,
+   "foreign_pop": 1547,
+   "nationality_unknown_pop": 3274
+  },
   "35204": {
    "name": "山口県萩市",
    "pop": 44626,
@@ -1805,6 +2885,18 @@
    "foreign_pop": 380,
    "nationality_unknown_pop": 43
   },
+  "35208": {
+   "name": "山口県岩国市",
+   "pop": 129125,
+   "day_pop": 127557,
+   "day_night_ratio": 98.79,
+   "density": 147.8,
+   "age65_share": 36.05,
+   "foreign_share": 1.37,
+   "area_km2": 873.72,
+   "foreign_pop": 1769,
+   "nationality_unknown_pop": 1052
+  },
   "36201": {
    "name": "徳島県徳島市",
    "pop": 252391,
@@ -1816,6 +2908,18 @@
    "area_km2": 191.39,
    "foreign_pop": 1506,
    "nationality_unknown_pop": 18680
+  },
+  "36202": {
+   "name": "徳島県鳴門市",
+   "pop": 54622,
+   "day_pop": 53012,
+   "day_night_ratio": 97.05,
+   "density": 402.6,
+   "age65_share": 35.41,
+   "foreign_share": 0.57,
+   "area_km2": 135.66,
+   "foreign_pop": 309,
+   "nationality_unknown_pop": 495
   },
   "36208": {
    "name": "徳島県三好市",
@@ -1901,6 +3005,30 @@
    "foreign_pop": 2672,
    "nationality_unknown_pop": 18703
   },
+  "38202": {
+   "name": "愛媛県今治市",
+   "pop": 151672,
+   "day_pop": 153100,
+   "day_night_ratio": 100.94,
+   "density": 361.8,
+   "age65_share": 35.86,
+   "foreign_share": 2.01,
+   "area_km2": 419.21,
+   "foreign_pop": 3043,
+   "nationality_unknown_pop": 851
+  },
+  "38422": {
+   "name": "愛媛県内子町",
+   "pop": 15322,
+   "day_pop": 14185,
+   "day_night_ratio": 92.58,
+   "density": 51.2,
+   "age65_share": 40.92,
+   "foreign_share": 0.35,
+   "area_km2": 299.43,
+   "foreign_pop": 53,
+   "nationality_unknown_pop": 1
+  },
   "39201": {
    "name": "高知県高知市",
    "pop": 326545,
@@ -1912,6 +3040,54 @@
    "area_km2": 309.0,
    "foreign_pop": 1493,
    "nationality_unknown_pop": 7848
+  },
+  "39202": {
+   "name": "高知県室戸市",
+   "pop": 11742,
+   "day_pop": 11705,
+   "day_night_ratio": 99.68,
+   "density": 47.3,
+   "age65_share": 51.66,
+   "foreign_share": 0.77,
+   "area_km2": 248.22,
+   "foreign_pop": 91,
+   "nationality_unknown_pop": 2
+  },
+  "39209": {
+   "name": "高知県土佐清水市",
+   "pop": 12388,
+   "day_pop": 12013,
+   "day_night_ratio": 96.97,
+   "density": 46.5,
+   "age65_share": 50.58,
+   "foreign_share": 0.64,
+   "area_km2": 266.34,
+   "foreign_pop": 79,
+   "nationality_unknown_pop": 8
+  },
+  "39210": {
+   "name": "高知県四万十市",
+   "pop": 32694,
+   "day_pop": 33543,
+   "day_night_ratio": 102.6,
+   "density": 51.7,
+   "age65_share": 37.29,
+   "foreign_share": 0.28,
+   "area_km2": 632.29,
+   "foreign_pop": 93,
+   "nationality_unknown_pop": 152
+  },
+  "40101": {
+   "name": "福岡県北九州市門司区",
+   "pop": 93842,
+   "day_pop": 92349,
+   "day_night_ratio": 98.41,
+   "density": 1273.8,
+   "age65_share": 39.03,
+   "foreign_share": 0.74,
+   "area_km2": 73.67,
+   "foreign_pop": 698,
+   "nationality_unknown_pop": 3452
   },
   "40106": {
    "name": "福岡県北九州市小倉北区",
@@ -1949,6 +3125,18 @@
    "foreign_pop": 3842,
    "nationality_unknown_pop": 17387
   },
+  "40207": {
+   "name": "福岡県柳川市",
+   "pop": 64475,
+   "day_pop": 60329,
+   "day_night_ratio": 93.57,
+   "density": 835.7,
+   "age65_share": 33.7,
+   "foreign_share": 0.83,
+   "area_km2": 77.15,
+   "foreign_pop": 534,
+   "nationality_unknown_pop": 400
+  },
   "40221": {
    "name": "福岡県太宰府市",
    "pop": 73164,
@@ -1973,6 +3161,54 @@
    "foreign_pop": 1425,
    "nationality_unknown_pop": 6312
   },
+  "41202": {
+   "name": "佐賀県唐津市",
+   "pop": 117373,
+   "day_pop": 113603,
+   "day_night_ratio": 96.79,
+   "density": 240.7,
+   "age65_share": 32.8,
+   "foreign_share": 0.62,
+   "area_km2": 487.6,
+   "foreign_pop": 722,
+   "nationality_unknown_pop": 260
+  },
+  "41206": {
+   "name": "佐賀県武雄市",
+   "pop": 47914,
+   "day_pop": 47149,
+   "day_night_ratio": 98.4,
+   "density": 245.2,
+   "age65_share": 31.68,
+   "foreign_share": 0.44,
+   "area_km2": 195.4,
+   "foreign_pop": 209,
+   "nationality_unknown_pop": 267
+  },
+  "41209": {
+   "name": "佐賀県嬉野市",
+   "pop": 25848,
+   "day_pop": 24658,
+   "day_night_ratio": 95.4,
+   "density": 204.5,
+   "age65_share": 35.76,
+   "foreign_share": 0.61,
+   "area_km2": 126.41,
+   "foreign_pop": 157,
+   "nationality_unknown_pop": 48
+  },
+  "41401": {
+   "name": "佐賀県有田町",
+   "pop": 19010,
+   "day_pop": 17999,
+   "day_night_ratio": 94.68,
+   "density": 288.7,
+   "age65_share": 35.37,
+   "foreign_share": 0.76,
+   "area_km2": 65.85,
+   "foreign_pop": 144,
+   "nationality_unknown_pop": 4
+  },
   "42201": {
    "name": "長崎県長崎市",
    "pop": 409118,
@@ -1996,6 +3232,42 @@
    "area_km2": 426.01,
    "foreign_pop": 1611,
    "nationality_unknown_pop": 1852
+  },
+  "42203": {
+   "name": "長崎県島原市",
+   "pop": 43338,
+   "day_pop": 45200,
+   "day_night_ratio": 104.3,
+   "density": 522.4,
+   "age65_share": 35.95,
+   "foreign_share": 0.83,
+   "area_km2": 82.96,
+   "foreign_pop": 361,
+   "nationality_unknown_pop": 107
+  },
+  "42209": {
+   "name": "長崎県対馬市",
+   "pop": 28502,
+   "day_pop": 28527,
+   "day_night_ratio": 100.09,
+   "density": 40.3,
+   "age65_share": 38.6,
+   "foreign_share": 0.53,
+   "area_km2": 707.42,
+   "foreign_pop": 150,
+   "nationality_unknown_pop": 30
+  },
+  "42210": {
+   "name": "長崎県壱岐市",
+   "pop": 24948,
+   "day_pop": 24831,
+   "day_night_ratio": 99.53,
+   "density": 178.9,
+   "age65_share": 38.69,
+   "foreign_share": 0.32,
+   "area_km2": 139.42,
+   "foreign_pop": 79,
+   "nationality_unknown_pop": 23
   },
   "42211": {
    "name": "長崎県五島市",
@@ -2056,6 +3328,18 @@
    "area_km2": 89.33,
    "foreign_pop": 645,
    "nationality_unknown_pop": 1600
+  },
+  "43203": {
+   "name": "熊本県人吉市",
+   "pop": 31108,
+   "day_pop": 33838,
+   "day_night_ratio": 108.78,
+   "density": 147.7,
+   "age65_share": 38.05,
+   "foreign_share": 0.56,
+   "area_km2": 210.55,
+   "foreign_pop": 175,
+   "nationality_unknown_pop": 172
   },
   "43212": {
    "name": "熊本県上天草市",
@@ -2141,6 +3425,42 @@
    "foreign_pop": 2431,
    "nationality_unknown_pop": 3612
   },
+  "44204": {
+   "name": "大分県日田市",
+   "pop": 62657,
+   "day_pop": 62873,
+   "day_night_ratio": 100.34,
+   "density": 94.1,
+   "age65_share": 35.82,
+   "foreign_share": 0.66,
+   "area_km2": 666.03,
+   "foreign_pop": 412,
+   "nationality_unknown_pop": 139
+  },
+  "44208": {
+   "name": "大分県竹田市",
+   "pop": 20332,
+   "day_pop": 21460,
+   "day_night_ratio": 105.55,
+   "density": 42.6,
+   "age65_share": 48.33,
+   "foreign_share": 1.18,
+   "area_km2": 477.53,
+   "foreign_pop": 239,
+   "nationality_unknown_pop": 12
+  },
+  "44211": {
+   "name": "大分県宇佐市",
+   "pop": 52771,
+   "day_pop": 51349,
+   "day_night_ratio": 97.31,
+   "density": 120.2,
+   "age65_share": 36.86,
+   "foreign_share": 1.11,
+   "area_km2": 439.05,
+   "foreign_pop": 586,
+   "nationality_unknown_pop": 304
+  },
   "44213": {
    "name": "大分県由布市",
    "pop": 32772,
@@ -2153,6 +3473,18 @@
    "foreign_pop": 324,
    "nationality_unknown_pop": 194
   },
+  "44214": {
+   "name": "大分県国東市",
+   "pop": 26232,
+   "day_pop": 27360,
+   "day_night_ratio": 104.3,
+   "density": 82.5,
+   "age65_share": 43.47,
+   "foreign_share": 0.91,
+   "area_km2": 318.1,
+   "foreign_pop": 238,
+   "nationality_unknown_pop": 192
+  },
   "45201": {
    "name": "宮崎県宮崎市",
    "pop": 401339,
@@ -2164,6 +3496,18 @@
    "area_km2": 643.67,
    "foreign_pop": 2109,
    "nationality_unknown_pop": 11736
+  },
+  "45204": {
+   "name": "宮崎県日南市",
+   "pop": 50848,
+   "day_pop": 50347,
+   "day_night_ratio": 99.01,
+   "density": 94.8,
+   "age65_share": 38.62,
+   "foreign_share": 0.79,
+   "area_km2": 536.11,
+   "foreign_pop": 401,
+   "nationality_unknown_pop": 34
   },
   "45441": {
    "name": "宮崎県高千穂町",
@@ -2201,6 +3545,18 @@
    "foreign_pop": 337,
    "nationality_unknown_pop": 85
   },
+  "46213": {
+   "name": "鹿児島県西之表市",
+   "pop": 14708,
+   "day_pop": 14597,
+   "day_night_ratio": 99.25,
+   "density": 71.5,
+   "age65_share": 38.08,
+   "foreign_share": 0.52,
+   "area_km2": 205.66,
+   "foreign_pop": 77,
+   "nationality_unknown_pop": 1
+  },
   "46218": {
    "name": "鹿児島県霧島市",
    "pop": 123135,
@@ -2224,6 +3580,30 @@
    "area_km2": 308.33,
    "foreign_pop": 102,
    "nationality_unknown_pop": 54
+  },
+  "46501": {
+   "name": "鹿児島県中種子町",
+   "pop": 7539,
+   "day_pop": 7549,
+   "day_night_ratio": 100.13,
+   "density": 55.0,
+   "age65_share": 39.37,
+   "foreign_share": 0.25,
+   "area_km2": 137.18,
+   "foreign_pop": 19,
+   "nationality_unknown_pop": 1
+  },
+  "46502": {
+   "name": "鹿児島県南種子町",
+   "pop": 5445,
+   "day_pop": 5570,
+   "day_night_ratio": 102.3,
+   "density": 49.3,
+   "age65_share": 36.09,
+   "foreign_share": 0.24,
+   "area_km2": 110.36,
+   "foreign_pop": 13,
+   "nationality_unknown_pop": null
   },
   "46505": {
    "name": "鹿児島県屋久島町",
@@ -2285,6 +3665,18 @@
    "foreign_pop": 17,
    "nationality_unknown_pop": 2
   },
+  "46535": {
+   "name": "鹿児島県与論町",
+   "pop": 5115,
+   "day_pop": 5113,
+   "day_night_ratio": 99.96,
+   "density": 248.5,
+   "age65_share": 35.03,
+   "foreign_share": 0.23,
+   "area_km2": 20.58,
+   "foreign_pop": 12,
+   "nationality_unknown_pop": null
+  },
   "47201": {
    "name": "沖縄県那覇市",
    "pop": 317625,
@@ -2309,6 +3701,30 @@
    "foreign_pop": 473,
    "nationality_unknown_pop": 560
   },
+  "47209": {
+   "name": "沖縄県名護市",
+   "pop": 63554,
+   "day_pop": 66316,
+   "day_night_ratio": 104.35,
+   "density": 301.3,
+   "age65_share": 22.53,
+   "foreign_share": 0.83,
+   "area_km2": 210.94,
+   "foreign_pop": 529,
+   "nationality_unknown_pop": 1521
+  },
+  "47211": {
+   "name": "沖縄県沖縄市",
+   "pop": 142752,
+   "day_pop": 138249,
+   "day_night_ratio": 96.85,
+   "density": 2871.1,
+   "age65_share": 20.85,
+   "foreign_share": 1.4,
+   "area_km2": 49.72,
+   "foreign_pop": 1993,
+   "nationality_unknown_pop": 4284
+  },
   "47214": {
    "name": "沖縄県宮古島市",
    "pop": 52931,
@@ -2320,6 +3736,30 @@
    "area_km2": 204.27,
    "foreign_pop": 464,
    "nationality_unknown_pop": 717
+  },
+  "47215": {
+   "name": "沖縄県南城市",
+   "pop": 44043,
+   "day_pop": 37333,
+   "day_night_ratio": 84.76,
+   "density": 881.9,
+   "age65_share": 25.99,
+   "foreign_share": 0.58,
+   "area_km2": 49.94,
+   "foreign_pop": 257,
+   "nationality_unknown_pop": 140
+  },
+  "47306": {
+   "name": "沖縄県今帰仁村",
+   "pop": 8894,
+   "day_pop": 8287,
+   "day_night_ratio": 93.18,
+   "density": 222.7,
+   "age65_share": 33.95,
+   "foreign_share": 0.49,
+   "area_km2": 39.93,
+   "foreign_pop": 44,
+   "nationality_unknown_pop": 2
   },
   "47308": {
    "name": "沖縄県本部町",
@@ -2345,6 +3785,18 @@
    "foreign_pop": 743,
    "nationality_unknown_pop": 5
   },
+  "47324": {
+   "name": "沖縄県読谷村",
+   "pop": 41206,
+   "day_pop": 35866,
+   "day_night_ratio": 87.04,
+   "density": 1168.0,
+   "age65_share": 22.03,
+   "foreign_share": 1.79,
+   "area_km2": 35.28,
+   "foreign_pop": 736,
+   "nationality_unknown_pop": 132
+  },
   "47326": {
    "name": "沖縄県北谷町",
    "pop": 28201,
@@ -2356,6 +3808,54 @@
    "area_km2": 13.93,
    "foreign_pop": 787,
    "nationality_unknown_pop": 683
+  },
+  "47353": {
+   "name": "沖縄県渡嘉敷村",
+   "pop": 718,
+   "day_pop": 721,
+   "day_night_ratio": 100.42,
+   "density": 37.3,
+   "age65_share": 20.33,
+   "foreign_share": 0.84,
+   "area_km2": 19.23,
+   "foreign_pop": 6,
+   "nationality_unknown_pop": null
+  },
+  "47354": {
+   "name": "沖縄県座間味村",
+   "pop": 892,
+   "day_pop": 913,
+   "day_night_ratio": 102.35,
+   "density": 53.3,
+   "age65_share": 20.96,
+   "foreign_share": 1.68,
+   "area_km2": 16.74,
+   "foreign_pop": 15,
+   "nationality_unknown_pop": null
+  },
+  "47361": {
+   "name": "沖縄県久米島町",
+   "pop": 7192,
+   "day_pop": 7204,
+   "day_night_ratio": 100.17,
+   "density": 113.0,
+   "age65_share": 29.85,
+   "foreign_share": 0.49,
+   "area_km2": 63.65,
+   "foreign_pop": 35,
+   "nationality_unknown_pop": 5
+  },
+  "47381": {
+   "name": "沖縄県竹富町",
+   "pop": 3942,
+   "day_pop": 4048,
+   "day_night_ratio": 102.69,
+   "density": 11.8,
+   "age65_share": 23.09,
+   "foreign_share": 0.66,
+   "area_km2": 334.4,
+   "foreign_pop": 26,
+   "nationality_unknown_pop": 18
   }
  },
  "area_muni": {
@@ -2455,20 +3955,37 @@
   "sado": "15224",
   "toyama": "16201",
   "tateyama": "16323",
+  "unazuki": "16207",
+  "takaoka": "16202",
   "kaga": "17206",
+  "korinbo": "17201",
+  "wakura": "17202",
+  "higashichaya": "17201",
   "fukui": "18201",
+  "mikuni": "18210",
+  "awara": "18208",
+  "eiheiji": "18322",
+  "tsuruga": "18202",
   "hakuba": "20485",
   "nozawa": "20563",
   "yudanaka": "20561",
   "tsumago": "20423",
   "kamikochi": "20202",
+  "narai": "20215",
+  "suwa": "20206",
+  "obuse": "20541",
   "gifu": "21201",
   "gero": "21220",
   "shirakawago": "21604",
+  "gujo": "21219",
   "shizuoka": "22101",
   "hamamatsu": "22131",
   "atami": "22205",
   "ito": "22208",
+  "shuzenji": "22222",
+  "shimoda": "22219",
+  "gotemba": "22215",
+  "izu-kogen": "22208",
   "kanayama": "23106",
   "inuyama": "23215",
   "ghibli": "23238",
@@ -2485,26 +4002,57 @@
   "himeji": "28201",
   "ise": "24203",
   "toba": "24211",
+  "kashikojima": "24215",
+  "nagashima": "24205",
   "shinsaibashi": "27128",
   "yodoyabashi": "27128",
   "kyobashi": "27102",
   "shin-imamiya": "27111",
   "kix": "27362",
+  "tenma": "27127",
+  "fukushima-osaka": "27103",
+  "nakanoshima": "27106",
+  "nippombashi": "27128",
+  "tanimachi": "27128",
+  "bentencho": "27107",
+  "tsuruhashi": "27109",
+  "kitashinchi": "27127",
+  "hommachi": "27128",
+  "sakai": "27141",
+  "banpaku": "27205",
+  "minoh": "27220",
   "karasuma": "26106",
   "nijo": "26104",
   "higashiyama": "26105",
   "uji": "26204",
   "amanohashidate": "26205",
+  "fushimi-inari": "26109",
+  "fushimi": "26109",
+  "kinkakuji": "26101",
+  "demachiyanagi": "26103",
+  "ohara": "26103",
+  "kurama": "26103",
+  "gojo": "26105",
+  "yamashina": "26110",
+  "ginkakuji": "26103",
   "yoshino": "29441",
   "horyuji": "29344",
+  "asuka": "29402",
   "arima": "28109",
   "kinosaki": "28209",
   "awaji": null,
   "takarazuka": "28214",
   "akashi": "28203",
+  "motomachi-kobe": "28110",
+  "harborland": "28110",
+  "shin-kobe": "28110",
+  "takeda": "28225",
+  "ako": "28212",
+  "sasayama": "28221",
   "otsu": "25201",
   "hikone": "25202",
   "omihachiman": "25204",
+  "nagahama": "25203",
   "wakayama": "30201",
   "shirahama": "30401",
   "koyasan": "30344",
@@ -2514,24 +4062,44 @@
   "miyajima": "34213",
   "okayama": "33101",
   "kurashiki": "33202",
+  "uno": "33204",
+  "yunogo": "33215",
+  "bizen": "33211",
+  "takahashi": "33209",
   "tottori": "31201",
+  "sakaiminato": "31204",
+  "yonago": "31202",
+  "kurayoshi": "31203",
   "matsue": "32201",
   "izumo": "32203",
   "iwamiginzan": "32205",
+  "tamatsukuri": "32201",
+  "tsuwano": "32501",
+  "oki": null,
   "onomichi": "34205",
   "fukuyama": "34207",
   "hatchobori": "34101",
+  "kure": "34202",
   "shimonoseki": "35201",
   "hagi": "35204",
+  "iwakuni": "35208",
+  "yuda": "35203",
   "takamatsu": "37201",
   "matsuyama": "38201",
   "tokushima": "36201",
   "iya": "36208",
+  "naruto": "36202",
   "kotohira": "37403",
   "naoshima": "37364",
   "shodoshima": null,
+  "teshima": "37322",
   "dogo": "38201",
+  "imabari": "38202",
+  "uchiko": "38422",
   "kochi": "39201",
+  "shimanto": "39210",
+  "muroto": "39202",
+  "ashizuri": "39209",
   "hakata": "40132",
   "tenjin": "40133",
   "beppu": "44202",
@@ -2541,26 +4109,130 @@
   "kagoshima": "46201",
   "dazaifu": "40221",
   "kokura": "40106",
+  "nakasu": "40132",
+  "ohori": "40133",
+  "momochi": "40133",
+  "mojiko": "40101",
+  "yanagawa": "40207",
   "saga": "41201",
+  "arita": "41401",
+  "takeo": "41206",
+  "ureshino": "41209",
+  "karatsu": "41202",
   "huistenbosch": "42202",
   "unzen": "42213",
   "goto": null,
+  "sasebo": "42202",
+  "shimabara": "42203",
+  "iki": "42210",
+  "tsushima": "42209",
   "aso": "43214",
   "kurokawa": "43423",
   "amakusa": null,
+  "hitoyoshi": "43203",
   "oita": "44201",
+  "hita": "44204",
+  "usa": "44211",
+  "taketa": "44208",
+  "kunisaki": "44214",
   "miyazaki": "45201",
   "takachiho": "45441",
+  "aoshima": "45201",
+  "obi": "45204",
   "ibusuki": "46210",
   "kirishima": "46218",
   "yakushima": "46505",
   "amami": null,
+  "tanegashima": null,
+  "yoron": "46535",
   "naha": "47201",
   "chatan": "47326",
   "onna": "47311",
   "motobu": "47308",
   "miyako": "47214",
-  "ishigaki": "47207"
+  "ishigaki": "47207",
+  "shuri": "47201",
+  "kerama": null,
+  "taketomi": "47381",
+  "iriomote": "47381",
+  "yomitan": "47324",
+  "omoromachi": "47201",
+  "nanjo": "47215",
+  "nago": "47209",
+  "kouri": "47306",
+  "koza": "47211",
+  "irabu": "47214",
+  "kohama": "47381",
+  "kumejima": "47361",
+  "abashiri": "01211",
+  "obihiro": "01207",
+  "tomamu": "01463",
+  "yunokawa": "01202",
+  "wakkanai": "01214",
+  "odori": "01101",
+  "nakajima-koen": "01101",
+  "maruyama": "01101",
+  "new-chitose": "01224",
+  "akan": "01206",
+  "kawayu": "01665",
+  "onuma": "01337",
+  "shiraoi": "01578",
+  "rusutsu": "01397",
+  "kiroro": "01409",
+  "shikotsu": "01224",
+  "sounkyo": "01457",
+  "asahidake": "01458",
+  "rishiri": null,
+  "hachinohe": "02203",
+  "hanamaki-onsen": "03205",
+  "appi": "03214",
+  "tazawako": "05215",
+  "yamadera": "06201",
+  "centrair": "23216",
+  "meieki-fushimi": "23106",
+  "meijo": "23106",
+  "yonezawa": "06202",
+  "tsuruoka": "06203",
+  "kamogawa": "12223",
+  "choshi": "12202",
+  "kisarazu": "12206",
+  "tateyama-chiba": "12205",
+  "sawara": "12236",
+  "takao": "13201",
+  "nakameguro": "13110",
+  "shimokitazawa": "13112",
+  "kagurazaka": "13104",
+  "yanaka": "13118",
+  "jimbocho": "13101",
+  "ochanomizu": "13101",
+  "ningyocho": "13102",
+  "shin-okubo": "13104",
+  "omotesando": "13103",
+  "nakano": "13114",
+  "meguro": "13109",
+  "monzen-nakacho": "13108",
+  "sugamo": "13116",
+  "kuramae": "13106",
+  "kitasenju": "13121",
+  "gotanda": "13109",
+  "daikanyama": "13113",
+  "sangenjaya": "13112",
+  "koenji": "13115",
+  "tsukiji": "13102",
+  "toyosu": "13108",
+  "hachijojima": "13401",
+  "izu-oshima": "13361",
+  "yugawara": "14384",
+  "ouchijuku": "07362",
+  "naruko": "04215",
+  "kotodai": "04101",
+  "chichibu": "11207",
+  "nasu": "09213",
+  "isawa": "19211",
+  "fujiyoshida": "19202",
+  "myoko": "15217",
+  "juso": "27123",
+  "akabane": "13117"
  },
  "area_muni_detail": {
   "sapporo": {
@@ -2864,10 +4536,39 @@
   "tateyama": {
    "method": "station_point"
   },
+  "unazuki": {
+   "method": "station_point"
+  },
+  "takaoka": {
+   "method": "station_point"
+  },
   "kaga": {
    "method": "station_point"
   },
+  "korinbo": {
+   "method": "area_name",
+   "why": "鉄道駅がない地域のため、地名から市町村を当てた"
+  },
+  "wakura": {
+   "method": "station_point"
+  },
+  "higashichaya": {
+   "method": "area_name",
+   "why": "鉄道駅がない地域のため、地名から市町村を当てた"
+  },
   "fukui": {
+   "method": "station_point"
+  },
+  "mikuni": {
+   "method": "station_point"
+  },
+  "awara": {
+   "method": "station_point"
+  },
+  "eiheiji": {
+   "method": "station_point"
+  },
+  "tsuruga": {
    "method": "station_point"
   },
   "hakuba": {
@@ -2888,6 +4589,15 @@
    "method": "area_name",
    "why": "鉄道駅がない地域のため、地名から市町村を当てた"
   },
+  "narai": {
+   "method": "station_point"
+  },
+  "suwa": {
+   "method": "station_point"
+  },
+  "obuse": {
+   "method": "station_point"
+  },
   "gifu": {
    "method": "station_point"
   },
@@ -2897,6 +4607,9 @@
   "shirakawago": {
    "method": "area_name",
    "why": "鉄道駅がない地域のため、地名から市町村を当てた"
+  },
+  "gujo": {
+   "method": "station_point"
   },
   "shizuoka": {
    "method": "station_point"
@@ -2908,6 +4621,18 @@
    "method": "station_point"
   },
   "ito": {
+   "method": "station_point"
+  },
+  "shuzenji": {
+   "method": "station_point"
+  },
+  "shimoda": {
+   "method": "station_point"
+  },
+  "gotemba": {
+   "method": "station_point"
+  },
+  "izu-kogen": {
    "method": "station_point"
   },
   "kanayama": {
@@ -2958,6 +4683,12 @@
   "toba": {
    "method": "station_point"
   },
+  "kashikojima": {
+   "method": "station_point"
+  },
+  "nagashima": {
+   "method": "station_point"
+  },
   "shinsaibashi": {
    "method": "station_point"
   },
@@ -2971,6 +4702,42 @@
    "method": "station_point"
   },
   "kix": {
+   "method": "station_point"
+  },
+  "tenma": {
+   "method": "station_point"
+  },
+  "fukushima-osaka": {
+   "method": "station_point"
+  },
+  "nakanoshima": {
+   "method": "station_point"
+  },
+  "nippombashi": {
+   "method": "station_point"
+  },
+  "tanimachi": {
+   "method": "station_point"
+  },
+  "bentencho": {
+   "method": "station_point"
+  },
+  "tsuruhashi": {
+   "method": "station_point"
+  },
+  "kitashinchi": {
+   "method": "station_point"
+  },
+  "hommachi": {
+   "method": "station_point"
+  },
+  "sakai": {
+   "method": "station_point"
+  },
+  "banpaku": {
+   "method": "station_point"
+  },
+  "minoh": {
    "method": "station_point"
   },
   "karasuma": {
@@ -2988,10 +4755,42 @@
   "amanohashidate": {
    "method": "station_point"
   },
+  "fushimi-inari": {
+   "method": "station_point"
+  },
+  "fushimi": {
+   "method": "station_point"
+  },
+  "kinkakuji": {
+   "method": "station_point"
+  },
+  "demachiyanagi": {
+   "method": "station_point"
+  },
+  "ohara": {
+   "method": "area_name",
+   "why": "鉄道駅がない地域のため、地名から市町村を当てた"
+  },
+  "kurama": {
+   "method": "station_point"
+  },
+  "gojo": {
+   "method": "station_point"
+  },
+  "yamashina": {
+   "method": "station_point"
+  },
+  "ginkakuji": {
+   "method": "area_name",
+   "why": "鉄道駅がない地域のため、地名から市町村を当てた"
+  },
   "yoshino": {
    "method": "station_point"
   },
   "horyuji": {
+   "method": "station_point"
+  },
+  "asuka": {
    "method": "station_point"
   },
   "arima": {
@@ -3015,6 +4814,24 @@
   "akashi": {
    "method": "station_point"
   },
+  "motomachi-kobe": {
+   "method": "station_point"
+  },
+  "harborland": {
+   "method": "station_point"
+  },
+  "shin-kobe": {
+   "method": "station_point"
+  },
+  "takeda": {
+   "method": "station_point"
+  },
+  "ako": {
+   "method": "station_point"
+  },
+  "sasayama": {
+   "method": "station_point"
+  },
   "otsu": {
    "method": "station_point"
   },
@@ -3022,6 +4839,9 @@
    "method": "station_point"
   },
   "omihachiman": {
+   "method": "station_point"
+  },
+  "nagahama": {
    "method": "station_point"
   },
   "wakayama": {
@@ -3052,7 +4872,28 @@
   "kurashiki": {
    "method": "station_point"
   },
+  "uno": {
+   "method": "station_point"
+  },
+  "yunogo": {
+   "method": "station_point"
+  },
+  "bizen": {
+   "method": "station_point"
+  },
+  "takahashi": {
+   "method": "station_point"
+  },
   "tottori": {
+   "method": "station_point"
+  },
+  "sakaiminato": {
+   "method": "station_point"
+  },
+  "yonago": {
+   "method": "station_point"
+  },
+  "kurayoshi": {
    "method": "station_point"
   },
   "matsue": {
@@ -3064,6 +4905,22 @@
   "iwamiginzan": {
    "method": "station_point"
   },
+  "tamatsukuri": {
+   "method": "station_point"
+  },
+  "tsuwano": {
+   "method": "station_point"
+  },
+  "oki": {
+   "method": "multiple",
+   "codes": [
+    "32528",
+    "32525",
+    "32526",
+    "32527"
+   ],
+   "why": "複数の市町村にまたがる地域"
+  },
   "onomichi": {
    "method": "station_point"
   },
@@ -3073,10 +4930,19 @@
   "hatchobori": {
    "method": "station_point"
   },
+  "kure": {
+   "method": "station_point"
+  },
   "shimonoseki": {
    "method": "station_point"
   },
   "hagi": {
+   "method": "station_point"
+  },
+  "iwakuni": {
+   "method": "station_point"
+  },
+  "yuda": {
    "method": "station_point"
   },
   "takamatsu": {
@@ -3089,6 +4955,9 @@
    "method": "station_point"
   },
   "iya": {
+   "method": "station_point"
+  },
+  "naruto": {
    "method": "station_point"
   },
   "kotohira": {
@@ -3106,11 +4975,32 @@
    ],
    "why": "複数の市町村にまたがる地域"
   },
+  "teshima": {
+   "method": "area_name",
+   "why": "鉄道駅がない地域のため、地名から市町村を当てた"
+  },
   "dogo": {
+   "method": "station_point"
+  },
+  "imabari": {
+   "method": "station_point"
+  },
+  "uchiko": {
    "method": "station_point"
   },
   "kochi": {
    "method": "station_point"
+  },
+  "shimanto": {
+   "method": "station_point"
+  },
+  "muroto": {
+   "method": "area_name",
+   "why": "鉄道駅がない地域のため、地名から市町村を当てた"
+  },
+  "ashizuri": {
+   "method": "area_name",
+   "why": "鉄道駅がない地域のため、地名から市町村を当てた"
   },
   "hakata": {
    "method": "station_point"
@@ -3139,7 +5029,34 @@
   "kokura": {
    "method": "station_point"
   },
+  "nakasu": {
+   "method": "station_point"
+  },
+  "ohori": {
+   "method": "station_point"
+  },
+  "momochi": {
+   "method": "station_point"
+  },
+  "mojiko": {
+   "method": "station_point"
+  },
+  "yanagawa": {
+   "method": "station_point"
+  },
   "saga": {
+   "method": "station_point"
+  },
+  "arita": {
+   "method": "station_point"
+  },
+  "takeo": {
+   "method": "station_point"
+  },
+  "ureshino": {
+   "method": "station_point"
+  },
+  "karatsu": {
    "method": "station_point"
   },
   "huistenbosch": {
@@ -3158,6 +5075,20 @@
    ],
    "why": "複数の市町村にまたがる地域"
   },
+  "sasebo": {
+   "method": "station_point"
+  },
+  "shimabara": {
+   "method": "station_point"
+  },
+  "iki": {
+   "method": "area_name",
+   "why": "鉄道駅がない地域のため、地名から市町村を当てた"
+  },
+  "tsushima": {
+   "method": "area_name",
+   "why": "鉄道駅がない地域のため、地名から市町村を当てた"
+  },
   "aso": {
    "method": "station_point"
   },
@@ -3174,8 +5105,24 @@
    ],
    "why": "複数の市町村にまたがる地域"
   },
+  "hitoyoshi": {
+   "method": "station_point"
+  },
   "oita": {
    "method": "station_point"
+  },
+  "hita": {
+   "method": "station_point"
+  },
+  "usa": {
+   "method": "station_point"
+  },
+  "taketa": {
+   "method": "station_point"
+  },
+  "kunisaki": {
+   "method": "area_name",
+   "why": "鉄道駅がない地域のため、地名から市町村を当てた"
   },
   "miyazaki": {
    "method": "station_point"
@@ -3183,6 +5130,12 @@
   "takachiho": {
    "method": "area_name",
    "why": "鉄道駅がない地域のため、地名から市町村を当てた"
+  },
+  "aoshima": {
+   "method": "station_point"
+  },
+  "obi": {
+   "method": "station_point"
   },
   "ibusuki": {
    "method": "station_point"
@@ -3204,6 +5157,19 @@
     "46525"
    ],
    "why": "複数の市町村にまたがる地域"
+  },
+  "tanegashima": {
+   "method": "multiple",
+   "codes": [
+    "46213",
+    "46501",
+    "46502"
+   ],
+   "why": "複数の市町村にまたがる地域"
+  },
+  "yoron": {
+   "method": "area_name",
+   "why": "鉄道駅がない地域のため、地名から市町村を当てた"
   },
   "naha": {
    "method": "station_point"
@@ -3227,6 +5193,281 @@
   "ishigaki": {
    "method": "area_name",
    "why": "鉄道駅がない地域のため、地名から市町村を当てた"
+  },
+  "shuri": {
+   "method": "station_point"
+  },
+  "kerama": {
+   "method": "multiple",
+   "codes": [
+    "47353",
+    "47354"
+   ],
+   "why": "複数の市町村にまたがる地域"
+  },
+  "taketomi": {
+   "method": "area_name",
+   "why": "鉄道駅がない地域のため、地名から市町村を当てた"
+  },
+  "iriomote": {
+   "method": "area_name",
+   "why": "鉄道駅がない地域のため、地名から市町村を当てた"
+  },
+  "yomitan": {
+   "method": "area_name",
+   "why": "鉄道駅がない地域のため、地名から市町村を当てた"
+  },
+  "omoromachi": {
+   "method": "station_point"
+  },
+  "nanjo": {
+   "method": "area_name",
+   "why": "鉄道駅がない地域のため、地名から市町村を当てた"
+  },
+  "nago": {
+   "method": "area_name",
+   "why": "鉄道駅がない地域のため、地名から市町村を当てた"
+  },
+  "kouri": {
+   "method": "area_name",
+   "why": "鉄道駅がない地域のため、地名から市町村を当てた"
+  },
+  "koza": {
+   "method": "area_name",
+   "why": "鉄道駅がない地域のため、地名から市町村を当てた"
+  },
+  "irabu": {
+   "method": "area_name",
+   "why": "鉄道駅がない地域のため、地名から市町村を当てた"
+  },
+  "kohama": {
+   "method": "area_name",
+   "why": "鉄道駅がない地域のため、地名から市町村を当てた"
+  },
+  "kumejima": {
+   "method": "area_name",
+   "why": "鉄道駅がない地域のため、地名から市町村を当てた"
+  },
+  "abashiri": {
+   "method": "station_point"
+  },
+  "obihiro": {
+   "method": "station_point"
+  },
+  "tomamu": {
+   "method": "station_point"
+  },
+  "yunokawa": {
+   "method": "station_point"
+  },
+  "wakkanai": {
+   "method": "station_point"
+  },
+  "odori": {
+   "method": "station_point"
+  },
+  "nakajima-koen": {
+   "method": "station_point"
+  },
+  "maruyama": {
+   "method": "station_point"
+  },
+  "new-chitose": {
+   "method": "station_point"
+  },
+  "akan": {
+   "method": "area_name",
+   "why": "鉄道駅がない地域のため、地名から市町村を当てた"
+  },
+  "kawayu": {
+   "method": "station_point"
+  },
+  "onuma": {
+   "method": "station_point"
+  },
+  "shiraoi": {
+   "method": "station_point"
+  },
+  "rusutsu": {
+   "method": "area_name",
+   "why": "鉄道駅がない地域のため、地名から市町村を当てた"
+  },
+  "kiroro": {
+   "method": "area_name",
+   "why": "鉄道駅がない地域のため、地名から市町村を当てた"
+  },
+  "shikotsu": {
+   "method": "area_name",
+   "why": "鉄道駅がない地域のため、地名から市町村を当てた"
+  },
+  "sounkyo": {
+   "method": "area_name",
+   "why": "鉄道駅がない地域のため、地名から市町村を当てた"
+  },
+  "asahidake": {
+   "method": "area_name",
+   "why": "鉄道駅がない地域のため、地名から市町村を当てた"
+  },
+  "rishiri": {
+   "method": "multiple",
+   "codes": [
+    "01518",
+    "01519",
+    "01517"
+   ],
+   "why": "複数の市町村にまたがる地域"
+  },
+  "hachinohe": {
+   "method": "station_point"
+  },
+  "hanamaki-onsen": {
+   "method": "station_point"
+  },
+  "appi": {
+   "method": "station_point"
+  },
+  "tazawako": {
+   "method": "station_point"
+  },
+  "yamadera": {
+   "method": "station_point"
+  },
+  "centrair": {
+   "method": "station_point"
+  },
+  "meieki-fushimi": {
+   "method": "station_point"
+  },
+  "meijo": {
+   "method": "station_point"
+  },
+  "yonezawa": {
+   "method": "station_point"
+  },
+  "tsuruoka": {
+   "method": "station_point"
+  },
+  "kamogawa": {
+   "method": "station_point"
+  },
+  "choshi": {
+   "method": "station_point"
+  },
+  "kisarazu": {
+   "method": "station_point"
+  },
+  "tateyama-chiba": {
+   "method": "station_point"
+  },
+  "sawara": {
+   "method": "station_point"
+  },
+  "takao": {
+   "method": "station_point"
+  },
+  "nakameguro": {
+   "method": "station_point"
+  },
+  "shimokitazawa": {
+   "method": "station_point"
+  },
+  "kagurazaka": {
+   "method": "station_point"
+  },
+  "yanaka": {
+   "method": "station_point"
+  },
+  "jimbocho": {
+   "method": "station_point"
+  },
+  "ochanomizu": {
+   "method": "station_point"
+  },
+  "ningyocho": {
+   "method": "station_point"
+  },
+  "shin-okubo": {
+   "method": "station_point"
+  },
+  "omotesando": {
+   "method": "station_point"
+  },
+  "nakano": {
+   "method": "station_point"
+  },
+  "meguro": {
+   "method": "station_point"
+  },
+  "monzen-nakacho": {
+   "method": "station_point"
+  },
+  "sugamo": {
+   "method": "station_point"
+  },
+  "kuramae": {
+   "method": "station_point"
+  },
+  "kitasenju": {
+   "method": "station_point"
+  },
+  "gotanda": {
+   "method": "station_point"
+  },
+  "daikanyama": {
+   "method": "station_point"
+  },
+  "sangenjaya": {
+   "method": "station_point"
+  },
+  "koenji": {
+   "method": "station_point"
+  },
+  "tsukiji": {
+   "method": "station_point"
+  },
+  "toyosu": {
+   "method": "station_point"
+  },
+  "hachijojima": {
+   "method": "area_name",
+   "why": "鉄道駅がない地域のため、地名から市町村を当てた"
+  },
+  "izu-oshima": {
+   "method": "area_name",
+   "why": "鉄道駅がない地域のため、地名から市町村を当てた"
+  },
+  "yugawara": {
+   "method": "station_point"
+  },
+  "ouchijuku": {
+   "method": "station_point"
+  },
+  "naruko": {
+   "method": "station_point"
+  },
+  "kotodai": {
+   "method": "station_point"
+  },
+  "chichibu": {
+   "method": "station_point"
+  },
+  "nasu": {
+   "method": "station_point"
+  },
+  "isawa": {
+   "method": "station_point"
+  },
+  "fujiyoshida": {
+   "method": "station_point"
+  },
+  "myoko": {
+   "method": "station_point"
+  },
+  "juso": {
+   "method": "station_point"
+  },
+  "akabane": {
+   "method": "station_point"
   }
  }
 }

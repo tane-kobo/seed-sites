@@ -1,0 +1,163 @@
+{
+ "tagline_ja": "南紀の温泉地。海際の露天風呂「崎の湯」（500円）、白砂の白良浜、エレベーターで36m下る三段壁洞窟、千畳敷、穴の開いた円月島、とれとれ市場",
+ "tagline_en": "A Nanki hot-spring resort: the seaside open-air Saki-no-yu (¥500), the white sands of Shirarahama, Sandanbeki cave 36 m down by lift, Senjojiki's rock shelves, Engetsu island with its arch, and the Toretore fish market",
+ "intro_ja": "南紀白浜は和歌山県南部、太平洋に面した温泉地です。全長約650mの白良浜を中心に旅館とホテルが並び、岬の先には太平洋の波際に湯船がある外湯「崎の湯」があります。南の海岸には岩棚が続く千畳敷と、断崖の下の海蝕洞へエレベーターで降りる三段壁、北には中央に穴の開いた円月島。JR白浜駅から明光バスで各地を結びます。",
+ "intro_en": "Nanki-Shirahama is a hot-spring resort on the Pacific in southern Wakayama. Hotels and inns surround the 650 m Shirarahama beach, and at the tip of the cape the public bath Saki-no-yu sits right at the water's edge. South along the coast are the rock shelves of Senjojiki and Sandanbeki, where a lift descends to a sea cave; to the north is Engetsu island with a hole through its middle. Meiko buses link the sights to JR Shirahama station.",
+ "known_for": [
+  "onsen",
+  "beach",
+  "nature",
+  "seafood"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "lively",
+  "night": "moderate",
+  "best_time_ja": "海水浴は夏、温泉は通年。円月島は夕方",
+  "best_time_en": "Beach in summer, onsen year-round, Engetsu at sunset"
+ },
+ "stay_if_ja": [
+  "温泉と海を一度に楽しみたい",
+  "アドベンチャーワールドに行く"
+ ],
+ "stay_if_en": [
+  "Onsen and beach together",
+  "Visiting Adventure World"
+ ],
+ "skip_if_ja": [
+  "パンダが目的：アドベンチャーワールドのジャイアントパンダは2025年6月に全頭が中国へ返還されました"
+ ],
+ "skip_if_en": [
+  "Coming for pandas — all of Adventure World's giant pandas returned to China in June 2025"
+ ],
+ "highlights": [
+  {
+   "id": "sakinoyu",
+   "name_ja": "崎の湯",
+   "name_en": "Saki-no-yu",
+   "type": "onsen",
+   "desc_ja": "太平洋の波打ち際の岩場にある露天風呂の外湯。歴史ある湯として知られます。",
+   "desc_en": "A public open-air bath on the rocks at the Pacific's edge, known for its long history.",
+   "mins": 45,
+   "cost_ja": "3歳以上500円",
+   "cost_en": "¥500 (age 3+)",
+   "fee": 500,
+   "when_ja": "8:00〜17:00（4〜6月・9月は18:00まで、7〜8月は7:00〜19:00）、無休（臨時休業あり）",
+   "when_en": "8:00–17:00 (to 18:00 Apr–Jun & Sep; 7:00–19:00 Jul–Aug); open daily except maintenance",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Sakinoyu Shirahama",
+   "wikipedia_en": "",
+   "lat": 33.68,
+   "lon": 135.336
+  },
+  {
+   "id": "shirarahama",
+   "name_ja": "白良浜",
+   "name_en": "Shirarahama beach",
+   "type": "nature",
+   "desc_ja": "全長約650mの白い砂浜。年間約60万人が訪れる関西有数の海水浴場。",
+   "desc_en": "A 650 m white-sand beach with about 600,000 visitors a year, one of Kansai's leading beaches.",
+   "mins": 60,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Shirarahama",
+   "wikipedia_en": "Shirarahama Beach",
+   "lat": 33.687,
+   "lon": 135.339
+  },
+  {
+   "id": "sandanbeki",
+   "name_ja": "三段壁洞窟",
+   "name_en": "Sandanbeki Cave",
+   "type": "nature",
+   "desc_ja": "断崖の下の海蝕洞。エントランスからエレベーターで36m（24秒）下ります。",
+   "desc_en": "A sea cave beneath the cliffs, reached by a lift that descends 36 m in 24 seconds.",
+   "mins": 45,
+   "cost_ja": "大人（中学生以上）1,500円、小学生750円",
+   "cost_en": "¥1,500; elementary pupils ¥750",
+   "fee": 1500,
+   "when_ja": "8:00〜17:00（入場16:50まで）の掲載、12月に数日の点検休館",
+   "when_en": "Listed 8:00–17:00 (last entry 16:50); closed a few days in December for inspection",
+   "book": "no",
+   "tags": [
+    "rainy_day"
+   ],
+   "commons_query": "Sandanbeki",
+   "wikipedia_en": "Sandanbeki",
+   "lat": 33.6635,
+   "lon": 135.383
+  },
+  {
+   "id": "engetsuto",
+   "name_ja": "円月島",
+   "name_en": "Engetsu island",
+   "type": "view",
+   "desc_ja": "中央に円形の海蝕洞が開いた小島。国の名勝。上陸はできず、海岸から眺めます。",
+   "desc_en": "An islet with a round sea arch through its centre, a national Place of Scenic Beauty; no landing — viewed from shore.",
+   "mins": 20,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "夕方",
+   "when_en": "Sunset",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Engetsu Island",
+   "wikipedia_en": "Engetsu Island",
+   "lat": 33.695,
+   "lon": 135.336
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  3
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   3000
+  ],
+  "dinner": [
+   3000,
+   8000
+  ],
+  "drink": [
+   500,
+   900
+  ],
+  "cafe": [
+   500,
+   1000
+  ]
+ },
+ "local_take_ja": "崎の湯は夕方早めに閉まり、冬は17:00まで。台風接近時などは臨時休業します。三段壁と千畳敷は同じ海岸沿いにあり、明光バスの三段壁行きで続けて回れます。アドベンチャーワールドには2025年6月以降ジャイアントパンダはいません。",
+ "local_take_en": "Saki-no-yu closes early — 17:00 in winter — and shuts when typhoons approach. Sandanbeki and Senjojiki are on the same coast and can be combined on the Meiko bus to Sandanbeki. Adventure World has had no giant pandas since June 2025.",
+ "good_to_know_ja": [
+  "JR紀勢本線（きのくに線）の白浜駅から温泉街へは明光バス",
+  "白浜温泉で日帰り入浴できる施設は12軒の掲載"
+ ],
+ "good_to_know_en": [
+  "Meiko buses link JR Shirahama station (Kinokuni Line) with the resort",
+  "Twelve facilities are listed as offering day-visit bathing"
+ ],
+ "sources": [
+  "https://rurubu.jp/andmore/spot/80032418",
+  "https://sp.jorudan.co.jp/onsen/details/466/",
+  "https://rurubu.jp/andmore/spot/80032416",
+  "https://www.nta.co.jp/media/tripa/articles/RWEZn",
+  "https://rurubu.jp/andmore/spot/80032440",
+  "https://rurubu.jp/andmore/spot/80032405",
+  "https://skywardplus.jal.co.jp/hanto/plus_one/engetsuto/",
+  "https://www.mapple.net/article/86830/",
+  "https://www.cnn.co.jp/travel/35235447.html"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

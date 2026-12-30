@@ -1,0 +1,650 @@
+{
+ "town_ja": [
+  "福井は福井県の県庁所在地。北陸新幹線の福井駅の西口と東口からバスとえちぜん鉄道が出ます。",
+  "恐竜博物館へはえちぜん鉄道で勝山駅（約53〜60分、820円）、直通バスで約10分（300円）。一乗谷へは福井駅東口①番乗り場の朝倉・永平寺ダイレクトバスで約16分、またはJR越美北線で一乗谷駅まで約15分。",
+  "食はソースカツ丼と越前おろしそば。"
+ ],
+ "town_en": [
+  "Fukui is the prefectural capital; buses and the Echizen Railway leave from the east and west exits of the Hokuriku Shinkansen station.",
+  "For the Dinosaur Museum, take the Echizen Railway to Katsuyama (about 53–60 min, ¥820), then the direct bus (about 10 min, ¥300). For Ichijodani, the Asakura direct bus from east-exit stop 1 takes about 16 min, or the JR Etsumi-Hoku Line reaches Ichijodani Station in about 15.",
+  "Eat sauce katsudon and Echizen oroshi soba."
+ ],
+ "sight_notes": {
+  "dino": {
+   "tip_ja": "日中のえちぜん鉄道は福井駅を毎時25分・55分に発車。勝山駅からの直通バスは電車に合わせて運行。",
+   "tip_en": "Daytime Echizen Railway trains leave Fukui at :25 and :55; the direct bus from Katsuyama meets the trains.",
+   "miss_ja": "入館は日時指定の事前購入が原則で、当日券は余裕がある日だけ。化石研究体験・野外恐竜博物館は別の事前申込。2026年の夏季（7月18日〜8月16日）は8:30〜18:00。",
+   "miss_en": "Entry is by dated advance ticket; same-day tickets only when there is space. The fossil lab and outdoor museum need separate booking. Summer 2026 hours (18 July–16 Aug) were 8:30–18:00.",
+   "src": [
+    "https://www.g-hakusan.gr.jp/blog/2340/",
+    "https://sato-umi.com/fukui-dinosaur-museum/",
+    "https://eleschool-compass.com/taiken/daisuki/dinosaur/fukui-dinosaur-museum.html",
+    "https://www.fuku-e.com/fukutabi/detail_178.html"
+   ]
+  },
+  "ichijodani": {
+   "tip_ja": "朝倉・永平寺ダイレクトバスで「復原町並」下車、徒歩2分。京福バス62系統なら西口⑤番乗り場から約25分。",
+   "tip_en": "Take the Asakura direct bus to Fukugen-machinami, 2 min on foot; Keifuku Bus 62 from west-exit stop 5 takes about 25 min.",
+   "miss_ja": "一乗谷駅から復原町並までは徒歩約15分。遺跡内の周遊バス「唐門号」は土日祝のみ（2026年は4月4日〜11月29日）。",
+   "miss_en": "From Ichijodani Station it is about 15 min on foot; the on-site 'Karamon-go' loop bus runs weekends and holidays only (4 April–29 Nov in 2026).",
+   "src": [
+    "https://fuku-iro.jp/spot/detail_10002.html",
+    "https://asakura-museum.pref.fukui.lg.jp/about/access",
+    "https://www.the-kansai-guide.com/ja/directory/item/20504/",
+    "https://fuku-iro.jp/course/detail_35.html"
+   ]
+  },
+  "katsudon": {
+   "tip_ja": "ヨーロッパ軒総本店は11:00〜19:50（L.O.）、現金のみ・予約不可。見吉屋本店は月〜土11:00〜20:00。",
+   "tip_en": "Europe-ken: 11:00–19:50 (last order), cash only, no bookings. Miyoshiya: Mon–Sat 11:00–20:00.",
+   "miss_ja": "ヨーロッパ軒は火曜と月曜（祝日は営業）休み、駐車場なし。見吉屋は日曜と第2・第4月曜休み。",
+   "miss_en": "Europe-ken closes Tuesday and Monday (open on holidays) and has no parking; Miyoshiya closes Sundays and the 2nd and 4th Mondays.",
+   "src": [
+    "https://yo-roppaken.gourmet.coocan.jp/",
+    "https://fuku-iro.jp/gourmet/detail_10645.html",
+    "https://www.miyoshiya-fukui.com/access",
+    "https://www.miyoshiya-fukui.com/news"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "europeken",
+   "band": "walk",
+   "name_ja": "ヨーロッパ軒 総本店",
+   "name_en": "Europe-ken main shop",
+   "kind_label_ja": "ソースカツ丼の元祖",
+   "kind_label_en": "Originator of sauce katsudon",
+   "lat": 36.0645,
+   "lon": 136.219,
+   "min": 10,
+   "what_ja": "ソースカツ丼の元祖。ミックスカツ丼、パリ丼も。",
+   "what_en": "The originator of sauce katsudon; also mixed katsudon and 'Paris-don'.",
+   "do_ja": [
+    "ソースカツ丼"
+   ],
+   "do_en": [
+    "Sauce katsudon"
+   ],
+   "route_ja": "JR福井駅から徒歩約10分",
+   "route_en": "About 10 min on foot from JR Fukui Station",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "Walkable",
+   "last_ja": "11:00〜19:50（L.O.）、火曜・月曜休み（祝日は営業）",
+   "last_en": "11:00–19:50 (last order); closed Tue and Mon (open on holidays)",
+   "cost_ja": "現金のみ",
+   "cost_en": "Cash only",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://yo-roppaken.gourmet.coocan.jp/",
+    "https://fuku-iro.jp/gourmet/detail_10645.html",
+    "https://rurubu.jp/andmore/spot/80017229"
+   ]
+  },
+  {
+   "id": "miyoshiya",
+   "band": "walk",
+   "name_ja": "越前そば 見吉屋本店",
+   "name_en": "Echizen Soba Miyoshiya",
+   "kind_label_ja": "越前おろしそば",
+   "kind_label_en": "Grated-radish soba",
+   "lat": 36.065,
+   "lon": 136.2185,
+   "min": 7,
+   "what_ja": "福井市順化の越前そばの店。おろしそば。",
+   "what_en": "An Echizen soba shop in Junka, Fukui; oroshi soba.",
+   "do_ja": [
+    "越前おろしそば"
+   ],
+   "do_en": [
+    "Echizen oroshi soba"
+   ],
+   "route_ja": "JR福井駅西口から徒歩約7分（順化1丁目11-3）",
+   "route_en": "About 7 min on foot from JR Fukui west exit",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "Walkable",
+   "last_ja": "月〜土 11:00〜20:00、祝日 11:00〜16:00、日曜・第2第4月曜休み",
+   "last_en": "Mon–Sat 11:00–20:00, holidays 11:00–16:00; closed Sun and 2nd/4th Mon",
+   "cost_ja": "予約不可",
+   "cost_en": "No reservations",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.miyoshiya-fukui.com/access",
+    "https://www.miyoshiya-fukui.com/news",
+    "https://fuku-iro.jp/gourmet/detail_10808.html"
+   ]
+  },
+  {
+   "id": "ichijodani-nb",
+   "band": "30",
+   "name_ja": "一乗谷朝倉氏遺跡",
+   "name_en": "Ichijodani Asakura ruins",
+   "kind_label_ja": "戦国の城下町跡",
+   "kind_label_en": "Warring States town ruins",
+   "lat": 35.999,
+   "lon": 136.297,
+   "min": 16,
+   "what_ja": "復原町並と遺跡博物館。",
+   "what_en": "The reconstructed street and site museum.",
+   "do_ja": [
+    "復原町並",
+    "遺跡博物館"
+   ],
+   "do_en": [
+    "Reconstructed street",
+    "Site museum"
+   ],
+   "route_ja": "福井駅東口①番乗り場から朝倉・永平寺ダイレクトバスで約16分",
+   "route_en": "Asakura direct bus from Fukui east-exit stop 1, about 16 min",
+   "freq_ja": "時刻表で確認",
+   "freq_en": "Check the timetable",
+   "last_ja": "日中",
+   "last_en": "Daytime",
+   "cost_ja": "復原町並330円、博物館700円、バス640円前後",
+   "cost_en": "Street ¥330, museum ¥700, bus about ¥640",
+   "season_ja": "唐門号は4〜11月の土日祝",
+   "season_en": "Loop bus weekends Apr–Nov",
+   "yen": 330,
+   "src": [
+    "https://fuku-iro.jp/spot/detail_10002.html",
+    "https://asakura-museum.pref.fukui.lg.jp/about/access",
+    "https://www.the-kansai-guide.com/ja/directory/item/20504/"
+   ]
+  },
+  {
+   "id": "dino-nb",
+   "band": "90",
+   "name_ja": "福井県立恐竜博物館",
+   "name_en": "Dinosaur Museum",
+   "kind_label_ja": "恐竜の博物館",
+   "kind_label_en": "Dinosaur museum",
+   "lat": 36.083,
+   "lon": 136.506,
+   "min": 70,
+   "what_ja": "勝山の恐竜博物館。",
+   "what_en": "The dinosaur museum in Katsuyama.",
+   "do_ja": [
+    "常設展",
+    "化石発掘体験（別申込）"
+   ],
+   "do_en": [
+    "Permanent exhibition",
+    "Fossil dig (separate booking)"
+   ],
+   "route_ja": "えちぜん鉄道で勝山駅、直通バスで約10分",
+   "route_en": "Echizen Railway to Katsuyama, then about 10 min by direct bus",
+   "freq_ja": "電車は日中毎時2本（25分・55分発）",
+   "freq_en": "Two trains an hour by day (:25, :55)",
+   "last_ja": "最終入館16:30、第2・第4水曜休み",
+   "last_en": "Last entry 16:30; closed 2nd and 4th Wed",
+   "cost_ja": "電車820円＋バス300円、交通セット券1,700円",
+   "cost_en": "¥820 train + ¥300 bus; set ticket ¥1,700",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 1000,
+   "src": [
+    "https://www.fuku-e.com/fukutabi/detail_178.html",
+    "https://travel.ava-intel.com/feature/domestic/fukui/nocar-kyoryu-museum/",
+    "https://www.g-hakusan.gr.jp/blog/2340/"
+   ]
+  },
+  {
+   "id": "mikuni",
+   "band": "90",
+   "area": "mikuni",
+   "name_ja": "三国・東尋坊",
+   "name_en": "Mikuni & Tojinbo",
+   "kind_label_ja": "断崖と港町",
+   "kind_label_en": "Cliffs & port town",
+   "lat": 36.238,
+   "lon": 136.125,
+   "min": 60,
+   "what_ja": "東尋坊の断崖と三国湊の町並み。",
+   "what_en": "The Tojinbo cliffs and Mikuni's old port streets.",
+   "do_ja": [
+    "東尋坊"
+   ],
+   "do_en": [
+    "Tojinbo"
+   ],
+   "route_ja": "えちぜん鉄道三国芦原線で三国港駅",
+   "route_en": "Echizen Railway Mikuni-Awara Line to Mikuni-minato",
+   "freq_ja": "時刻表で確認",
+   "freq_en": "Check the timetable",
+   "last_ja": "最終電車の時刻は要確認",
+   "last_en": "Check the last train",
+   "cost_ja": "運賃は要確認",
+   "cost_en": "Check fares",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://lifeap.co.jp/column/2026/03/11/complete-guide-to-echizen-railway-timetable-route-and-fares/"
+   ]
+  },
+  {
+   "id": "kaga",
+   "band": "90",
+   "area": "kaga",
+   "name_ja": "加賀温泉郷",
+   "name_en": "Kaga Onsen",
+   "kind_label_ja": "総湯の温泉街",
+   "kind_label_en": "Bathhouse spa towns",
+   "lat": 36.2862,
+   "lon": 136.3645,
+   "min": 40,
+   "what_ja": "山代・山中の温泉。",
+   "what_en": "Yamashiro and Yamanaka spas.",
+   "do_ja": [
+    "総湯"
+   ],
+   "do_en": [
+    "Public baths"
+   ],
+   "route_ja": "北陸新幹線で加賀温泉駅、北鉄加賀バス",
+   "route_en": "Hokuriku Shinkansen to Kaga Onsen, then Hokutetsu Kaga Bus",
+   "freq_ja": "時刻表で確認",
+   "freq_en": "Check the timetable",
+   "last_ja": "最終列車の時刻は要確認",
+   "last_en": "Check the last train",
+   "cost_ja": "新幹線運賃＋バス290円（山代）",
+   "cost_en": "Shinkansen fare + ¥290 bus (Yamashiro)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://travel.ava-intel.com/feature/domestic/ishikawa/nocar-yamashiro/"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "sauce-katsu",
+   "name_ja": "ソースカツ丼",
+   "name_en": "Sauce katsudon",
+   "what_ja": "ソースにくぐらせたカツをご飯にのせた丼。ヨーロッパ軒が元祖とされます。",
+   "what_en": "Cutlets dipped in sauce over rice; Europe-ken is credited as the originator.",
+   "order_ja": "カツ丼（ソースカツ丼）、パリ丼",
+   "order_en": "Katsudon; Paris-don",
+   "where_ja": "ヨーロッパ軒 総本店（火・月曜休み）",
+   "where_en": "Europe-ken main shop (closed Tue, Mon)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://yo-roppaken.gourmet.coocan.jp/",
+    "https://fuku-iro.jp/gourmet/detail_10645.html"
+   ]
+  },
+  {
+   "id": "oroshi",
+   "name_ja": "越前おろしそば",
+   "name_en": "Echizen oroshi soba",
+   "what_ja": "大根おろしとだしで食べる越前そば。",
+   "what_en": "Echizen soba eaten with grated daikon and broth.",
+   "order_ja": "おろしそば",
+   "order_en": "Oroshi soba",
+   "where_ja": "越前そば 見吉屋本店",
+   "where_en": "Miyoshiya",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://fuku-iro.jp/gourmet/detail_10808.html",
+    "https://www.fukuishimbun.co.jp/feature/fu/gourmet?id=58e4906b7765615003e80500"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "europeken-shop",
+   "cat": "food",
+   "name_ja": "ヨーロッパ軒 総本店",
+   "name_en": "Europe-ken",
+   "why_ja": "ソースカツ丼の元祖。",
+   "why_en": "Originator of sauce katsudon.",
+   "order_ja": "カツ丼",
+   "order_en": "Katsudon",
+   "hours_ja": "11:00〜19:50（L.O.）",
+   "hours_en": "11:00–19:50 (last order)",
+   "closed_ja": "火曜・月曜（祝日は営業）",
+   "station_ja": "JR福井駅から徒歩約10分",
+   "station_en": "About 10 min from JR Fukui",
+   "src": [
+    "https://yo-roppaken.gourmet.coocan.jp/",
+    "https://fuku-iro.jp/gourmet/detail_10645.html"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "miyoshiya-shop",
+   "cat": "food",
+   "name_ja": "越前そば 見吉屋本店",
+   "name_en": "Miyoshiya",
+   "why_ja": "福井駅西口近くの越前そば。",
+   "why_en": "Echizen soba near Fukui west exit.",
+   "order_ja": "おろしそば",
+   "order_en": "Oroshi soba",
+   "hours_ja": "月〜土 11:00〜20:00、祝日 11:00〜16:00",
+   "hours_en": "Mon–Sat 11:00–20:00; holidays 11:00–16:00",
+   "closed_ja": "日曜、第2・第4月曜",
+   "station_ja": "JR福井駅西口から徒歩約7分",
+   "station_en": "About 7 min from JR Fukui west exit",
+   "src": [
+    "https://www.miyoshiya-fukui.com/access",
+    "https://www.miyoshiya-fukui.com/news"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "matsuokaken",
+   "cat": "sweets",
+   "name_ja": "羽二重餅總本舗 松岡軒 本店",
+   "name_en": "Matsuokaken main shop",
+   "why_ja": "明治30年創業、羽二重餅の店。和カフェ併設。",
+   "why_en": "Habutae-mochi maker since 1897, with a café.",
+   "order_ja": "羽二重餅",
+   "order_en": "Habutae-mochi",
+   "hours_ja": "店舗 9:00〜18:00、カフェ 11:00〜17:00（L.O.16:30）",
+   "hours_en": "Shop 9:00–18:00; café 11:00–17:00 (L.O. 16:30)",
+   "closed_ja": "カフェは木曜",
+   "station_ja": "JR福井駅から徒歩約13〜15分（中央3-5-19）",
+   "station_en": "About 13–15 min from JR Fukui",
+   "src": [
+    "https://fuku-iro.jp/gourmet/detail_10577.html",
+    "https://rurubu.jp/andmore/spot/80017222"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "kinbaido",
+   "cat": "souvenir",
+   "name_ja": "錦梅堂",
+   "name_en": "Kinbaido",
+   "why_ja": "1847年創業、羽二重餅の元祖を名乗る店。",
+   "why_en": "Founded 1847; claims to have originated habutae-mochi.",
+   "order_ja": "羽二重餅",
+   "order_en": "Habutae-mochi",
+   "hours_ja": "8:00〜18:00",
+   "hours_en": "8:00–18:00",
+   "closed_ja": "不定休",
+   "station_ja": "福井市順化1-7-7",
+   "station_en": "Junka 1-7-7, Fukui",
+   "src": [
+    "https://bimeguri.jp/uncategorized/13420/",
+    "https://rurubu.jp/andmore/spot/80017222"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  }
+ ],
+ "calendar": [
+  {
+   "id": "dino-summer",
+   "months": [
+    7,
+    8
+   ],
+   "name_ja": "恐竜博物館の夏季延長",
+   "name_en": "Dinosaur Museum summer hours",
+   "when_ja": "2026年は7月18日〜8月16日",
+   "when_en": "18 July–16 Aug in 2026",
+   "what_ja": "8:30〜18:00に延長。夏休みは混雑し、日時指定券が売り切れる日があります。",
+   "what_en": "Open 8:30–18:00; summer holidays are busy and dated tickets can sell out.",
+   "src": [
+    "https://www.g-hakusan.gr.jp/blog/2340/",
+    "https://sato-umi.com/fukui-dinosaur-museum/"
+   ]
+  },
+  {
+   "id": "karamon",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "name_ja": "一乗谷の周遊バス「唐門号」",
+   "name_en": "Ichijodani 'Karamon-go' loop bus",
+   "when_ja": "2026年4月4日〜11月29日の土日祝",
+   "when_en": "Weekends and holidays, 4 April–29 Nov 2026",
+   "what_ja": "遺跡内を回る無料の周遊バス。",
+   "what_en": "A free loop bus around the site.",
+   "src": [
+    "https://asakura-museum.pref.fukui.lg.jp/about/access"
+   ]
+  },
+  {
+   "id": "ichifes",
+   "months": [
+    10
+   ],
+   "name_ja": "一乗谷文化祭",
+   "name_en": "Ichijodani Culture Festival",
+   "when_ja": "2026年10月10・11日",
+   "when_en": "10–11 Oct 2026",
+   "what_ja": "遺跡で行われる祭り（無料）。",
+   "what_en": "A festival at the ruins (free).",
+   "src": [
+    "https://www.fuku-e.com/event/detail_6379.html"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "dino-ticket",
+   "text_ja": "恐竜博物館は日時指定の事前購入が原則。繁忙日は事前販売で売り切れ、当日券は出ません。",
+   "text_en": "The Dinosaur Museum sells dated tickets in advance; on busy days they sell out and no same-day tickets are offered.",
+   "src": [
+    "https://www.g-hakusan.gr.jp/blog/2340/",
+    "https://eleschool-compass.com/taiken/daisuki/dinosaur/fukui-dinosaur-museum.html"
+   ]
+  },
+  {
+   "id": "euro-closed",
+   "text_ja": "ヨーロッパ軒総本店は火曜と月曜（祝日は営業）が休み。現金のみ、予約不可、駐車場なし。",
+   "text_en": "Europe-ken's main shop closes Tuesday and Monday (open on holidays); cash only, no bookings, no parking.",
+   "src": [
+    "https://yo-roppaken.gourmet.coocan.jp/",
+    "https://fuku-iro.jp/gourmet/detail_10645.html"
+   ]
+  },
+  {
+   "id": "ichijo-walk",
+   "text_ja": "JR越美北線の一乗谷駅から復原町並までは徒歩約15分。本数の多いバスが便利です。",
+   "text_en": "From JR Ichijodani Station it is about 15 min on foot to the reconstructed street; the buses are more frequent.",
+   "src": [
+    "https://fuku-iro.jp/course/detail_35.html",
+    "https://asakura-museum.pref.fukui.lg.jp/about/access"
+   ]
+  },
+  {
+   "id": "dino-wed",
+   "text_ja": "恐竜博物館は第2・第4水曜が休館。",
+   "text_en": "The Dinosaur Museum closes on the 2nd and 4th Wednesdays.",
+   "src": [
+    "https://www.g-hakusan.gr.jp/blog/2340/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "dino",
+   "kind": "kids",
+   "title_ja": "恐竜博物館の1日（子ども連れ）",
+   "title_en": "Dinosaur Museum day (with kids)",
+   "steps": [
+    {
+     "t": "8:55",
+     "x_ja": "福井駅からえちぜん鉄道で勝山駅（820円、交通セット券1,700円）",
+     "x_en": "Echizen Railway from Fukui to Katsuyama (¥820; set ticket ¥1,700)"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "直通バスで恐竜博物館（日時指定券）",
+     "x_en": "Direct bus to the museum (dated ticket)"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "常設展を2〜3時間",
+     "x_en": "2–3 hours in the permanent exhibition"
+    },
+    {
+     "t": "15:30",
+     "x_ja": "勝山駅から福井へ（毎時19分・49分発）",
+     "x_en": "Back from Katsuyama (:19 and :49)"
+    }
+   ],
+   "src": [
+    "https://www.fuku-e.com/fukutabi/detail_178.html",
+    "https://travel.ava-intel.com/feature/domestic/fukui/nocar-kyoryu-museum/",
+    "https://www.g-hakusan.gr.jp/blog/2340/"
+   ]
+  },
+  {
+   "id": "history",
+   "kind": "half",
+   "title_ja": "一乗谷と駅前の名物の半日",
+   "title_en": "Ichijodani and station-area food",
+   "steps": [
+    {
+     "t": "9:30",
+     "x_ja": "福井駅東口①番から朝倉・永平寺ダイレクトバス（約16分）",
+     "x_en": "Asakura direct bus from east-exit stop 1 (about 16 min)"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "復原町並（330円）と遺跡博物館（700円）",
+     "x_en": "Reconstructed street (¥330) and site museum (¥700)"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "福井駅へ戻り、ヨーロッパ軒総本店でソースカツ丼",
+     "x_en": "Back to Fukui for sauce katsudon at Europe-ken"
+    }
+   ],
+   "src": [
+    "https://asakura-museum.pref.fukui.lg.jp/about/access",
+    "https://fuku-iro.jp/spot/detail_10002.html",
+    "https://yo-roppaken.gourmet.coocan.jp/"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日の福井",
+   "title_en": "Fukui on a rainy day",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "えちぜん鉄道とバスで恐竜博物館（屋内展示）",
+     "x_en": "Echizen Railway and bus to the Dinosaur Museum (indoor)"
+    },
+    {
+     "t": "14:30",
+     "x_ja": "福井駅に戻り見吉屋本店でおろしそば",
+     "x_en": "Back to Fukui for oroshi soba at Miyoshiya"
+    },
+    {
+     "t": "16:00",
+     "x_ja": "松岡軒本店で羽二重餅（店舗9:00〜18:00）",
+     "x_en": "Habutae-mochi at Matsuokaken (shop 9:00–18:00)"
+    }
+   ],
+   "src": [
+    "https://www.fuku-e.com/fukutabi/detail_178.html",
+    "https://www.miyoshiya-fukui.com/access",
+    "https://fuku-iro.jp/gourmet/detail_10577.html"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-machinami",
+   "name_ja": "一乗谷の復原町並",
+   "name_en": "Ichijodani reconstructed street",
+   "text_ja": "復元された戦国の武家屋敷と町屋の通り。",
+   "text_en": "A reconstructed Warring States street of samurai and merchant houses.",
+   "best_ja": "4〜11月の土日（唐門号運行日）",
+   "best_en": "Weekends April–November",
+   "src": [
+    "https://fuku-iro.jp/spot/detail_10002.html"
+   ]
+  },
+  {
+   "id": "v-dino",
+   "name_ja": "恐竜博物館の展示室",
+   "name_en": "Dinosaur Museum hall",
+   "text_ja": "恐竜の全身骨格が並ぶ展示室。",
+   "text_en": "A hall of full dinosaur skeletons.",
+   "best_ja": "開館直後の9時台",
+   "best_en": "Right after 9:00 opening",
+   "src": [
+    "https://sato-umi.com/fukui-dinosaur-museum/"
+   ]
+  },
+  {
+   "id": "v-ichimuseum",
+   "name_ja": "一乗谷朝倉氏遺跡博物館",
+   "name_en": "Ichijodani site museum",
+   "text_ja": "城下町の全体像を伝える博物館（一般700円）。",
+   "text_en": "A museum presenting the whole castle town (¥700).",
+   "best_ja": "雨の日",
+   "best_en": "Rainy days",
+   "src": [
+    "https://www.the-kansai-guide.com/ja/directory/item/20504/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-euro",
+   "text_ja": "列車の前にヨーロッパ軒総本店（駅から徒歩約10分、火・月曜休み）。",
+   "text_en": "Europe-ken before your train (10 min from the station; closed Tue, Mon).",
+   "src": [
+    "https://yo-roppaken.gourmet.coocan.jp/"
+   ]
+  },
+  {
+   "id": "mh-miyo",
+   "text_ja": "西口から徒歩約7分の見吉屋本店でおろしそば。",
+   "text_en": "Oroshi soba at Miyoshiya, 7 min from the west exit.",
+   "src": [
+    "https://www.miyoshiya-fukui.com/access"
+   ]
+  },
+  {
+   "id": "mh-station",
+   "text_ja": "北陸新幹線の乗り継ぎ時間に福井駅周辺を散策。",
+   "text_en": "Explore around Fukui Station between Hokuriku Shinkansen connections.",
+   "src": [
+    "https://travel.ava-intel.com/feature/domestic/fukui/fukui-station-guide/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-dino",
+   "text_ja": "恐竜博物館の常設展は2〜3時間。化石研究体験と野外恐竜博物館は別の事前申込制です。",
+   "text_en": "The permanent exhibition takes 2–3 hours; the fossil lab and outdoor museum need separate advance booking.",
+   "src": [
+    "https://www.g-hakusan.gr.jp/blog/2340/"
+   ]
+  },
+  {
+   "id": "acc-ichi",
+   "text_ja": "復原町並（一般330円）は障害者手帳の提示で無料。支払いは現金のみ。",
+   "text_en": "The reconstructed street (¥330) is free with a disability card; cash only.",
+   "src": [
+    "https://fuku-iro.jp/spot/detail_10002.html"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

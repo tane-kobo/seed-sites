@@ -1,0 +1,184 @@
+{
+ "tagline_ja": "清水寺へ上る五条坂、空也上人像の六波羅蜜寺、あの世の入口「六道の辻」と幽霊子育飴、元禄創業の半兵衛麩、宮川町",
+ "tagline_en": "Gojo-zaka up to Kiyomizu-dera, Rokuharamitsu-ji's statue of Kuya, the 'crossroads to the underworld' and its ghost candy, Hanbei-fu (since 1689) and the Miyagawacho geisha quarter",
+ "intro_ja": "五条・清水五条は、鴨川の東、京阪清水五条駅から清水寺へ上る五条坂までの一帯です。駅の北の松原通は平安時代に鳥辺野の葬送地への道で、六道珍皇寺の辺りは「六道の辻」と呼ばれ、幽霊が飴を買いに来たという話の飴屋が今も店を開けます。六波羅蜜寺には口から6体の仏が出る空也上人立像、鴨川沿いには1689年創業の麩の半兵衛麩、北には花街の宮川町があります。",
+ "intro_en": "Gojo / Kiyomizu-Gojo runs from Keihan's Kiyomizu-Gojo station east of the Kamo river up Gojo-zaka to Kiyomizu-dera. Matsubara-dori north of the station was the Heian-era road to the Toribeno burial grounds; the area by Rokudo Chinno-ji is the 'Rokudo crossroads', where a candy shop from a ghost legend still trades. Rokuharamitsu-ji holds the statue of Kuya with six tiny Buddhas issuing from his mouth, Hanbei-fu has made wheat gluten by the river since 1689, and Miyagawacho's teahouses lie to the north.",
+ "known_for": [
+  "temples-shrines",
+  "history",
+  "culture",
+  "shopping"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "lively",
+  "night": "quiet",
+  "best_time_ja": "清水寺は朝6時の開門直後。8月7〜10日は六道まいりと五条坂の陶器祭",
+  "best_time_en": "Kiyomizu-dera right at its 6:00 opening; Rokudo Mairi and the Gojo-zaka pottery fair on 7–10 August"
+ },
+ "stay_if_ja": [
+  "清水寺と祇園に歩いて行けて、少し静かな場所がいい",
+  "京阪で伏見稲荷・大阪にも出やすい"
+ ],
+ "stay_if_en": [
+  "Walkable to Kiyomizu-dera and Gion, a little quieter",
+  "Keihan to Fushimi Inari and Osaka"
+ ],
+ "skip_if_ja": [
+  "坂が苦手：清水寺までは上り坂が続きます"
+ ],
+ "skip_if_en": [
+  "You dislike hills — it's uphill all the way to Kiyomizu-dera"
+ ],
+ "highlights": [
+  {
+   "id": "kiyomizu",
+   "name_ja": "清水寺",
+   "name_en": "Kiyomizu-dera",
+   "type": "sight",
+   "desc_ja": "音羽山の中腹の寺で、本堂の舞台から京都の街を見下ろします。開門は朝6時。春・夏・秋に夜の特別拝観。",
+   "desc_en": "The temple on Mt Otowa whose main-hall stage overlooks the city; gates open at 6:00, with night openings in spring, summer and autumn.",
+   "mins": 60,
+   "cost_ja": "大人500円、小中学生200円",
+   "cost_en": "¥500; children ¥200",
+   "fee": 500,
+   "when_ja": "6:00〜18:00（季節で閉門が変わります）",
+   "when_en": "6:00–18:00 (closing varies by season)",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Kiyomizu-dera",
+   "wikipedia_en": "Kiyomizu-dera",
+   "lat": 34.9949,
+   "lon": 135.785
+  },
+  {
+   "id": "rokuhara",
+   "name_ja": "六波羅蜜寺",
+   "name_en": "Rokuharamitsu-ji",
+   "type": "culture",
+   "desc_ja": "宝物館に、念仏を唱える口から6体の阿弥陀仏が出る空也上人立像と、平清盛の像。12月には空也踊躍念仏。",
+   "desc_en": "Its treasure hall holds the statue of Kuya chanting, six small Amida Buddhas issuing from his mouth, and a statue of Taira no Kiyomori; Kuya's dancing nenbutsu is held in December.",
+   "mins": 40,
+   "cost_ja": "大人600円の掲載",
+   "cost_en": "Adults ¥600 per listing",
+   "fee": 600,
+   "when_ja": "8:30〜16:45（受付16:30まで）の掲載",
+   "when_en": "Listed 8:30–16:45 (last entry 16:30)",
+   "book": "no",
+   "tags": [
+    "rainy_day"
+   ],
+   "commons_query": "Rokuharamitsu-ji",
+   "wikipedia_en": "Rokuharamitsu-ji",
+   "lat": 34.9967,
+   "lon": 135.773
+  },
+  {
+   "id": "rokudo",
+   "name_ja": "六道珍皇寺と六道の辻",
+   "name_en": "Rokudo Chinno-ji & the Rokudo crossroads",
+   "type": "culture",
+   "desc_ja": "平安時代の役人・小野篁があの世へ通ったという「冥土通いの井戸」の寺。8月7〜10日の六道まいりで先祖の霊を迎える鐘をつきます。",
+   "desc_en": "The temple of the well through which the Heian official Ono no Takamura is said to have commuted to the underworld; on 7–10 August people ring its bell to summon ancestors home.",
+   "mins": 20,
+   "cost_ja": "境内無料（井戸の拝観は5名以上の予約制）",
+   "cost_en": "Grounds free (the well by booking for 5+)",
+   "fee": 0,
+   "when_ja": "9:00〜16:00（六道まいりの8月7〜10日は6:00〜22:00）",
+   "when_en": "9:00–16:00 (6:00–22:00 on 7–10 Aug)",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Rokudo Chinno-ji",
+   "wikipedia_en": "Rokudōchinnō-ji",
+   "lat": 34.9985,
+   "lon": 135.7742
+  },
+  {
+   "id": "shoseien",
+   "name_ja": "渉成園（枳殻邸）",
+   "name_en": "Shosei-en Garden",
+   "type": "nature",
+   "desc_ja": "東本願寺の飛び地の庭園で国の名勝。池を巡る回遊式の庭。",
+   "desc_en": "Higashi Hongan-ji's detached garden, a National Place of Scenic Beauty, strolled round its pond.",
+   "mins": 45,
+   "cost_ja": "庭園維持寄付金（大人700円とする案内と500円以上とする案内があります）",
+   "cost_en": "Garden donation (listed as ¥700, or ¥500 and up)",
+   "fee": 700,
+   "when_ja": "3〜10月9:00〜17:00（受付16:30まで）、11〜2月9:00〜16:00（受付15:30まで）",
+   "when_en": "Mar–Oct 9:00–17:00 (last entry 16:30), Nov–Feb 9:00–16:00 (15:30)",
+   "book": "no",
+   "tags": [
+    "stroller_ok"
+   ],
+   "commons_query": "Shosei-en",
+   "wikipedia_en": "Shōsei-en",
+   "lat": 34.9915,
+   "lon": 135.762
+  },
+  {
+   "id": "kanjiro",
+   "name_ja": "河井寛次郎記念館",
+   "name_en": "Kawai Kanjiro's House",
+   "type": "culture",
+   "desc_ja": "陶芸家・河井寛次郎が自ら設計した住まいと窯。作品と家具をそのままの家の中で見ます。",
+   "desc_en": "The potter Kawai Kanjiro's self-designed home and kiln, his works and furniture shown in place.",
+   "mins": 45,
+   "cost_ja": "900円、高校・大学生500円、小中学生300円",
+   "cost_en": "¥900; students ¥500; children ¥300",
+   "fee": 900,
+   "when_ja": "10:00〜17:00（受付16:30まで）、月曜休み（祝日なら翌日）、8月中旬に夏期休館",
+   "when_en": "10:00–17:00 (last entry 16:30); closed Mondays (next day after a holiday) and mid-August",
+   "book": "no",
+   "tags": [
+    "rainy_day"
+   ],
+   "commons_query": "Kawai Kanjiro Memorial House",
+   "wikipedia_en": "Kawai Kanjirō",
+   "lat": 34.9925,
+   "lon": 135.7718
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  2
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   4500
+  ],
+  "dinner": [
+   3000,
+   8000
+  ],
+  "drink": [
+   600,
+   1200
+  ],
+  "cafe": [
+   700,
+   1200
+  ]
+ },
+ "local_take_ja": "清水寺は昼前後に五条坂・境内とも混雑し、開門直後の6時台は比較的空いています。下りは清水坂より人の少ない五条坂から松原通へ抜けると、六道の辻の飴屋や六波羅蜜寺を通ります。お盆の8月7〜10日は六道まいりと陶器祭が重なり、夜まで人が出ます。",
+ "local_take_en": "Gojo-zaka and the temple are crowded around midday; the 6:00 hour after opening is comparatively quiet. Descending via Gojo-zaka and Matsubara-dori rather than busier Kiyomizu-zaka passes the Rokudo candy shop and Rokuharamitsu-ji. On 7–10 August Rokudo Mairi and the pottery fair coincide and crowds stay out late.",
+ "good_to_know_ja": [
+  "京阪清水五条駅から清水寺へは五条坂を上って徒歩20〜25分。市バスなら「五条坂」「清水道」から10分ほど",
+  "地下鉄烏丸線の五条駅は鴨川の西で、渉成園の最寄り（徒歩7分）"
+ ],
+ "good_to_know_en": [
+  "From Keihan Kiyomizu-Gojo it's a 20–25 minute climb up Gojo-zaka; by bus, about 10 min from Gojozaka or Kiyomizu-michi stops",
+  "Subway Gojo station is west of the river, 7 min from Shosei-en"
+ ],
+ "sources": [
+  "https://kiyomizudera.or.jp/",
+  "https://ja.kyoto.travel/event/single.php?event_id=4608",
+  "https://serai.jp/tour/1131924",
+  "https://www.walkerplus.com/spot/ar0726s577759/data.html",
+  "https://www.jalan.net/kankou/spt_guide000000150439/",
+  "https://rurubu.jp/andmore/spot/80026927"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

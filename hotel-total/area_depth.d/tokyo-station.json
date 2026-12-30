@@ -1,0 +1,1155 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "西の丸の内側は赤レンガの駅舎・丸の内仲通り・皇居、東の八重洲側は地下のラーメンストリートと日本橋への道。",
+  "改札内の駅弁屋 祭（5:30〜、150種類以上）、7:30から並ぶ六厘舎の朝つけめん、日本橋のたいめいけんのオムライスが地元の定番。",
+  "皇居東御苑は月曜・金曜休み。冬は丸の内イルミネーション（11月〜2月）、春は千鳥ヶ淵の桜とボート。"
+ ],
+ "town_en": [
+  "The Marunouchi side to the west has the red-brick station, Naka-dori and the Imperial Palace; the Yaesu side to the east has Ramen Street underground and the road to Nihonbashi.",
+  "Local standbys: the Ekibenya Matsuri bento shop inside the gates (from 5:30, 150+ kinds), Rokurinsha's morning tsukemen with a queue from 7:30, and Taimeiken's omurice in Nihonbashi.",
+  "The East Gardens close Mondays and Fridays. Winter brings the Marunouchi illuminations (November–February); spring brings cherry blossom and rowing boats at Chidorigafuchi."
+ ],
+ "sight_notes": {
+  "ekisha": {
+   "tip_ja": "駅舎の全体を見下ろすなら、丸の内南口から1分のKITTEの屋上庭園「KITTEガーデン」（平日11:00〜23:00、土日祝は22:00まで、天候で閉鎖）。",
+   "tip_en": "For the whole station front from above, use KITTE Garden on the roof of KITTE, 1 min from the Marunouchi South exit (weekdays 11:00–23:00, weekends 22:00; closes in bad weather).",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s308822/data.html",
+    "https://www.gotokyo.org/jp/spot/28/index.html",
+    "https://www.enjoytokyo.jp/spot/l_00048557/"
+   ]
+  },
+  "higashigyoen": {
+   "tip_ja": "開園は9:00、閉園は3/1〜4/14と9月は17:00、4/15〜8月は18:00、10月は16:30、11〜2月は16:00（入園は30分前まで）。無料・予約不要。",
+   "tip_en": "Opens 9:00; closes 17:00 (1 Mar–14 Apr and September), 18:00 (15 Apr–August), 16:30 (October), 16:00 (Nov–Feb), last entry 30 min before. Free, no booking.",
+   "miss_ja": "月曜・金曜と12月28日〜1月3日は休園（祝日は開園、天皇誕生日は休園）。大手門は大手町駅C13a出口から約5分、東京駅丸の内北口から約15分。",
+   "miss_en": "Closed Mondays, Fridays and 28 Dec–3 Jan (open on holidays except the Emperor's Birthday). Otemon Gate is 5 min from Otemachi exit C13a, 15 min from Tokyo Station Marunouchi North.",
+   "src": [
+    "https://visit-chiyoda.tokyo/app/spot/detail/416",
+    "https://www.triptojapan.com/ja/places/tokyo-imperial-palace-east-gardens/QBhrmBDCQIiSMRaih00gFg"
+   ]
+  },
+  "ramenst": {
+   "tip_ja": "六厘舎は朝7:30から「朝つけめん」の部があり、開店30分前から列。昼夜は10:00〜23:00。食券制・カウンター中心の26席。",
+   "tip_en": "Rokurinsha opens at 7:30 for its morning tsukemen, with a queue from 7:00; day service 10:00–23:00. Ticket machine, 26 mostly counter seats.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/18696/",
+    "https://yomuno.jp/posts/131681"
+   ]
+  },
+  "nakadori": {
+   "tip_ja": "丸の内イルミネーションは2026年11月12日〜2027年2月14日、仲通りの約200本の街路樹が16:00〜23:00（12月は24:00まで）点灯。行幸通りは11月27日〜12月25日。",
+   "tip_en": "The Marunouchi illuminations run 12 Nov 2026–14 Feb 2027: about 200 street trees lit 16:00–23:00 (to midnight in December); Gyoko-dori is lit 27 Nov–25 Dec.",
+   "src": [
+    "https://visit-chiyoda.tokyo/app/event/detail/964",
+    "https://sp.jorudan.co.jp/illumi/news/jrd_261110_2.html"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "kitte",
+   "band": "walk",
+   "name_ja": "KITTEガーデン",
+   "name_en": "KITTE Garden",
+   "kind_label_ja": "屋上庭園",
+   "kind_label_en": "Rooftop garden",
+   "lat": 35.6795,
+   "lon": 139.7645,
+   "min": 1,
+   "what_ja": "郵便局の旧庁舎を生かした商業施設の屋上庭園。丸の内駅舎を見下ろせます。",
+   "what_en": "The rooftop garden of KITTE, built into the old central post office, looking down on the station.",
+   "do_ja": [
+    "駅舎を見下ろす",
+    "夜景"
+   ],
+   "do_en": [
+    "Look down on the station",
+    "Night views"
+   ],
+   "route_ja": "東京駅丸の内南口から徒歩約1分（丸ノ内線から地下道で直結）",
+   "route_en": "About 1 min from the Marunouchi South exit (underground link from the Marunouchi Line)",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "平日11:00〜23:00、土日祝11:00〜22:00。天候で閉鎖",
+   "last_en": "Weekdays 11:00–23:00, weekends 11:00–22:00; closes in bad weather",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "冬のイルミネーションの時期",
+   "season_en": "Illumination season",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s308822/data.html",
+    "https://www.enjoytokyo.jp/spot/l_00048557/"
+   ],
+   "yen": 0
+  },
+  {
+   "id": "taimeiken",
+   "band": "walk",
+   "name_ja": "日本橋 たいめいけん",
+   "name_en": "Taimeiken, Nihonbashi",
+   "kind_label_ja": "昭和の洋食",
+   "kind_label_en": "Classic yoshoku",
+   "lat": 35.6858,
+   "lon": 139.774,
+   "min": 15,
+   "what_ja": "昭和6年（1931年）創業の日本橋の洋食店。",
+   "what_en": "A Nihonbashi yoshoku restaurant founded in 1931.",
+   "do_ja": [
+    "オムライス",
+    "1階の気軽な洋食"
+   ],
+   "do_en": [
+    "Omurice",
+    "Casual yoshoku on the ground floor"
+   ],
+   "route_ja": "東京駅八重洲口から日本橋方面へ徒歩",
+   "route_en": "On foot from Yaesu toward Nihonbashi",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "1階11:00〜21:00（日祝は20:00まで）",
+   "last_en": "Ground floor 11:00–21:00 (Sun/holidays to 20:00)",
+   "cost_ja": "洋食の一皿",
+   "cost_en": "A plate of yoshoku",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://co-trip.jp/spot/910434",
+    "https://mitsui-shopping-park.com/lalaport/fukuoka/shopguide/2098763.html"
+   ]
+  },
+  {
+   "id": "chidorigafuchi",
+   "band": "30",
+   "name_ja": "千鳥ヶ淵",
+   "name_en": "Chidorigafuchi",
+   "kind_label_ja": "桜とボート",
+   "kind_label_en": "Cherry blossom and boats",
+   "lat": 35.6904,
+   "lon": 139.746,
+   "min": 20,
+   "what_ja": "皇居のお堀沿いの桜の名所。区営のボート場で水面から桜を見られます。",
+   "what_en": "A cherry-blossom moat beside the palace, with rowing boats from the ward boathouse.",
+   "do_ja": [
+    "ボートでお堀を回る",
+    "夜桜のライトアップ"
+   ],
+   "do_en": [
+    "Row the moat",
+    "Night-lit blossom"
+   ],
+   "route_ja": "東京メトロ・都営 九段下駅2番出口から徒歩約10分",
+   "route_en": "About 10 min on foot from Kudanshita Station exit 2",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "ボート場は月曜休み（祝日なら翌平日）",
+   "last_en": "Boathouse closed Mondays (next weekday after a holiday)",
+   "cost_ja": "ボート30分500円（観桜期は800円）",
+   "cost_en": "Boats ¥500 per 30 min (¥800 in blossom season)",
+   "season_ja": "3月下旬〜4月上旬",
+   "season_en": "Late March–early April",
+   "src": [
+    "https://visit-chiyoda.tokyo/app/spot/detail/450",
+    "https://rurubu.jp/andmore/spot/80010376",
+    "https://rurubu.jp/andmore/spot/80103049/sakura"
+   ],
+   "yen": 500
+  },
+  {
+   "id": "ginza",
+   "band": "30",
+   "name_ja": "銀座",
+   "name_en": "Ginza",
+   "kind_label_ja": "老舗と百貨店の街",
+   "kind_label_en": "Old shops and department stores",
+   "lat": 35.6717,
+   "lon": 139.765,
+   "min": 3,
+   "what_ja": "丸ノ内線で1駅。詳しくは銀座のページへ。",
+   "what_en": "One stop on the Marunouchi Line — see the Ginza page.",
+   "do_ja": [
+    "老舗",
+    "歩行者天国"
+   ],
+   "do_en": [
+    "Old shops",
+    "Weekend pedestrian street"
+   ],
+   "route_ja": "東京メトロ丸ノ内線で東京から銀座まで1駅",
+   "route_en": "Marunouchi Line one stop from Tokyo to Ginza",
+   "freq_ja": "数分ごと",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "メトロの運賃のみ",
+   "cost_en": "Metro fare only",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gotokyo.org/en/spot/28/",
+    "https://visit-chiyoda.tokyo/app/event/detail/964"
+   ],
+   "area": "ginza"
+  },
+  {
+   "id": "ichigokan",
+   "band": "walk",
+   "name_ja": "三菱一号館美術館",
+   "name_en": "Mitsubishi Ichigokan Museum",
+   "kind_label_ja": "明治のれんがの美術館",
+   "kind_label_en": "Museum in a Meiji brick building",
+   "lat": 35.6786,
+   "lon": 139.7631,
+   "min": 6,
+   "what_ja": "1894年にジョサイア・コンドルが設計した三菱の最初のオフィスビルを復元した美術館。中庭の一号館広場と、銀行の営業室を再現したCafé 1894。",
+   "what_en": "A museum in a reconstruction of Mitsubishi's first office building (1894), with a garden courtyard and Café 1894 set in the old banking hall.",
+   "do_ja": [
+    "企画展",
+    "Café 1894",
+    "一号館広場の庭"
+   ],
+   "do_en": [
+    "Special exhibitions",
+    "Café 1894",
+    "The courtyard garden"
+   ],
+   "route_ja": "JR東京駅丸の内南口から徒歩6分、千代田線 二重橋前駅1番出口から徒歩3分",
+   "route_en": "6 min on foot from JR Tokyo Marunouchi South exit, 3 min from Nijubashimae exit 1 (Chiyoda Line)",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "10:00〜18:00（祝日を除く金曜・第2水曜は20:00まで）、月曜休館",
+   "last_en": "10:00–18:00 (to 20:00 on non-holiday Fridays and 2nd Wednesdays); closed Mondays",
+   "cost_ja": "展覧会で違う（2026年春の展覧会は一般2,300円）",
+   "cost_en": "Varies by exhibition (spring 2026 show ¥2,300)",
+   "season_ja": "展示替えの休館に注意",
+   "season_en": "Watch for closures between exhibitions",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail/ar0313s60186/data.html",
+    "https://www.gotokyo.org/jp/spot/126/index.html"
+   ],
+   "yen": 2300
+  },
+  {
+   "id": "imt",
+   "band": "walk",
+   "name_ja": "インターメディアテク",
+   "name_en": "Intermediatheque",
+   "kind_label_ja": "東京大学の標本の博物館（無料）",
+   "kind_label_en": "Free University of Tokyo museum",
+   "lat": 35.6797,
+   "lon": 139.7646,
+   "min": 1,
+   "what_ja": "KITTE丸の内の2・3階。東京大学総合研究博物館の骨格標本や剥製・古い学術資料を、昭和の木の展示棚で見せる無料の博物館。",
+   "what_en": "On the 2nd and 3rd floors of KITTE: skeletons, taxidermy and old scientific collections of the University of Tokyo museum, in vintage wooden cases — and free.",
+   "do_ja": [
+    "動物の骨格標本",
+    "旧東京中央郵便局の建物"
+   ],
+   "do_en": [
+    "Animal skeletons",
+    "The old Tokyo Central Post Office building"
+   ],
+   "route_ja": "JR東京駅丸の内南口から徒歩1分（KITTE 2・3階）",
+   "route_en": "1 min from JR Tokyo Marunouchi South exit (KITTE 2F–3F)",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "11:00〜18:00（金・土は20:00まで）、月曜休館（祝日なら翌日）",
+   "last_en": "11:00–18:00 (to 20:00 Fri–Sat); closed Mondays (next day after a holiday)",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "雨の日に",
+   "season_en": "Good on rainy days",
+   "src": [
+    "https://www.museum.or.jp/museum/17475",
+    "https://visit-chiyoda.tokyo/app/spot/detail/965"
+   ],
+   "yen": 0
+  },
+  {
+   "id": "tsg",
+   "band": "walk",
+   "name_ja": "東京ステーションギャラリー",
+   "name_en": "Tokyo Station Gallery",
+   "kind_label_ja": "駅舎の中の美術館",
+   "kind_label_en": "Gallery inside the station",
+   "lat": 35.682,
+   "lon": 139.766,
+   "min": 1,
+   "what_ja": "丸の内駅舎の中の美術館。1914年の創建時の構造レンガをむき出しにした展示室を通ります。",
+   "what_en": "A gallery inside the Marunouchi station building, whose rooms expose the original 1914 structural brick.",
+   "do_ja": [
+    "企画展",
+    "創建時のレンガ壁",
+    "駅舎ドームの回廊"
+   ],
+   "do_en": [
+    "The exhibition",
+    "The original brick walls",
+    "The gallery around the dome"
+   ],
+   "route_ja": "JR東京駅丸の内北口の改札前",
+   "route_en": "Right outside the JR Marunouchi North exit gates",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "10:00〜18:00（金曜20:00まで、入館は30分前まで）、月曜休館",
+   "last_en": "10:00–18:00 (Fri to 20:00; last entry 30 min before); closed Mondays",
+   "cost_ja": "展覧会で違う",
+   "cost_en": "Varies by exhibition",
+   "season_ja": "展示替え・年末年始は休館",
+   "season_en": "Closed between exhibitions and at New Year",
+   "src": [
+    "https://www.museum.or.jp/museum/2486",
+    "https://visit-chiyoda.tokyo/app/spot/detail/535"
+   ]
+  },
+  {
+   "id": "nihonbashi-b",
+   "band": "walk",
+   "name_ja": "日本橋（橋）",
+   "name_en": "Nihonbashi Bridge",
+   "kind_label_ja": "五街道の起点",
+   "kind_label_en": "Starting point of the Edo highways",
+   "lat": 35.6841,
+   "lon": 139.7744,
+   "min": 10,
+   "what_ja": "1911年完成の石造アーチ橋で重要文化財。羽のある麒麟の像、橋の銘は徳川慶喜の筆。北西のたもとに道路元標の複製。",
+   "what_en": "A stone arch bridge of 1911, an Important Cultural Property, with winged kirin statues and a nameplate written by Tokugawa Yoshinobu; a replica of the road-distance marker stands at the northwest end.",
+   "do_ja": [
+    "麒麟の像",
+    "道路元標の広場",
+    "日本橋川のクルーズ"
+   ],
+   "do_en": [
+    "The kirin statues",
+    "The road-marker square",
+    "A cruise on the Nihonbashi River"
+   ],
+   "route_ja": "JR東京駅八重洲北口から徒歩約10分、または銀座線・東西線 日本橋駅B12出口すぐ",
+   "route_en": "About 10 min on foot from JR Yaesu North exit, or right by Nihonbashi Station exit B12",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "クルーズの受付は10:00〜17:00（日本橋船着場）",
+   "last_en": "Cruise desk 10:00–17:00 at the Nihonbashi pier",
+   "cost_ja": "橋は無料、クルーズは有料",
+   "cost_en": "Bridge free; cruises paid",
+   "season_ja": "通年。夕方のサンセットクルーズも",
+   "season_en": "Year-round; sunset cruises too",
+   "src": [
+    "https://www.city.chuo.lg.jp/smph/kusei/syokai/kunibunkazai/030621.html",
+    "https://mitsui-shopping-park.com/urban/coredobiyori/pickup/pickup190527_01.html"
+   ],
+   "area": "nihonbashi",
+   "yen": 0
+  },
+  {
+   "id": "tsukiji-n",
+   "band": "30",
+   "name_ja": "築地場外市場",
+   "name_en": "Tsukiji Outer Market",
+   "kind_label_ja": "朝の市場の食べ歩き",
+   "kind_label_en": "Morning market food",
+   "lat": 35.6654,
+   "lon": 139.7707,
+   "min": 10,
+   "what_ja": "朝のうちに玉子焼き・海鮮を食べ歩き。詳しくは築地のページへ。",
+   "what_en": "Tamagoyaki and seafood in the morning — see the Tsukiji page.",
+   "do_ja": [
+    "玉子焼き",
+    "海鮮丼"
+   ],
+   "do_en": [
+    "Tamagoyaki",
+    "Seafood bowls"
+   ],
+   "route_ja": "JR京葉線で八丁堀、日比谷線に乗り換えて築地まで約10分",
+   "route_en": "JR Keiyo Line to Hatchobori, then Hibiya Line to Tsukiji, about 10 min",
+   "freq_ja": "数分ごと",
+   "freq_en": "Every few minutes",
+   "last_ja": "店の多くは昼過ぎに閉まる",
+   "last_en": "Most stalls close by early afternoon",
+   "cost_ja": "運賃のみ",
+   "cost_en": "Fare only",
+   "season_ja": "通年。日曜・祝日と水曜は休む店が多い",
+   "season_en": "Year-round; many stalls close Sundays, holidays and some Wednesdays",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/126/index.html"
+   ],
+   "area": "tsukiji"
+  },
+  {
+   "id": "ningyocho-n",
+   "band": "30",
+   "name_ja": "人形町",
+   "name_en": "Ningyocho",
+   "kind_label_ja": "甘酒横丁と老舗",
+   "kind_label_en": "Amazake-yokocho and old shops",
+   "lat": 35.6862,
+   "lon": 139.7826,
+   "min": 12,
+   "what_ja": "甘酒横丁の人形焼・たい焼き。詳しくは人形町のページへ。",
+   "what_en": "Ningyo-yaki and taiyaki on Amazake-yokocho — see the Ningyocho page.",
+   "do_ja": [
+    "甘酒横丁",
+    "水天宮"
+   ],
+   "do_en": [
+    "Amazake-yokocho",
+    "Suitengu"
+   ],
+   "route_ja": "JR京葉線で八丁堀、日比谷線に乗り換えて人形町まで約12分",
+   "route_en": "JR Keiyo Line to Hatchobori, then Hibiya Line to Ningyocho, about 12 min",
+   "freq_ja": "数分ごと",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "運賃のみ",
+   "cost_en": "Fare only",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.city.chuo.lg.jp/smph/kusei/syokai/kunibunkazai/030621.html"
+   ],
+   "area": "ningyocho"
+  },
+  {
+   "id": "akiba-n",
+   "band": "30",
+   "name_ja": "秋葉原・神田",
+   "name_en": "Akihabara & Kanda",
+   "kind_label_ja": "電気街と神田の老舗",
+   "kind_label_en": "Electric Town and old Kanda",
+   "lat": 35.6984,
+   "lon": 139.7731,
+   "min": 4,
+   "what_ja": "JRで2駅。神田須田町のそば・甘味の老舗も。詳しくは秋葉原のページへ。",
+   "what_en": "Two JR stops; the old soba and sweet houses of Kanda Sudacho too — see the Akihabara page.",
+   "do_ja": [
+    "電気街",
+    "神田須田町の老舗"
+   ],
+   "do_en": [
+    "Electric Town",
+    "Kanda Sudacho's old houses"
+   ],
+   "route_ja": "JR山手線・京浜東北線で東京駅から秋葉原まで約4分",
+   "route_en": "JR Yamanote or Keihin-Tohoku Line from Tokyo to Akihabara, about 4 min",
+   "freq_ja": "数分ごと",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "JRの運賃のみ",
+   "cost_en": "JR fare only",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://visit-chiyoda.tokyo/app/spot/detail/359"
+   ],
+   "area": "akihabara"
+  },
+  {
+   "id": "jimbo-n2",
+   "band": "30",
+   "name_ja": "神保町",
+   "name_en": "Jimbocho",
+   "kind_label_ja": "古書店街とカレー",
+   "kind_label_en": "Secondhand books and curry",
+   "lat": 35.6959,
+   "lon": 139.7577,
+   "min": 10,
+   "what_ja": "古書店とカレー・喫茶の街。詳しくは神保町のページへ。",
+   "what_en": "Secondhand books, curry and kissaten — see the Jimbocho page.",
+   "do_ja": [
+    "古書店",
+    "喫茶店"
+   ],
+   "do_en": [
+    "Bookshops",
+    "Kissaten"
+   ],
+   "route_ja": "東京メトロ丸ノ内線で大手町、半蔵門線に乗り換えて神保町まで約10分",
+   "route_en": "Marunouchi Line to Otemachi, then Hanzomon Line to Jimbocho, about 10 min",
+   "freq_ja": "数分ごと",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "メトロの運賃のみ",
+   "cost_en": "Metro fare only",
+   "season_ja": "10月下旬〜11月上旬の古本まつり",
+   "season_en": "Book fair late Oct–early Nov",
+   "src": [
+    "https://visit-chiyoda.tokyo/app/spot/detail/535"
+   ],
+   "area": "jimbocho"
+  },
+  {
+   "id": "kamakura-n",
+   "band": "day",
+   "name_ja": "鎌倉",
+   "name_en": "Kamakura",
+   "kind_label_ja": "大仏と寺の町",
+   "kind_label_en": "Great Buddha and temples",
+   "lat": 35.3192,
+   "lon": 139.5467,
+   "min": 53,
+   "what_ja": "東京駅の地下ホームから横須賀線で乗り換えなし。詳しくは鎌倉のページへ。",
+   "what_en": "No change needed on the Yokosuka Line from Tokyo Station's underground platforms — see the Kamakura page.",
+   "do_ja": [
+    "鶴岡八幡宮",
+    "長谷の大仏"
+   ],
+   "do_en": [
+    "Tsurugaoka Hachimangu",
+    "The Great Buddha at Hase"
+   ],
+   "route_ja": "JR横須賀線（東京駅の総武・横須賀線地下ホーム）で鎌倉まで直通で約53分",
+   "route_en": "JR Yokosuka Line from Tokyo's underground Sobu/Yokosuka platforms direct to Kamakura, about 53 min",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "1,040円（ICは1,034円）",
+   "cost_en": "¥1,040 (IC ¥1,034)",
+   "season_ja": "6月のあじさい、11〜12月の紅葉",
+   "season_en": "Hydrangeas in June, autumn colour Nov–Dec",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-1865/st-2590",
+    "https://timetables.jreast.co.jp/2610/timetable/tt0476/0476021.html"
+   ],
+   "area": "kamakura",
+   "yen": 1040
+  }
+ ],
+ "food": [
+  {
+   "id": "ekiben",
+   "name_ja": "駅弁",
+   "name_en": "Ekiben",
+   "what_ja": "全国の駅弁を東京駅の改札内で。売上1位として新杵屋の「牛肉どまん中」が紹介されています。",
+   "what_en": "Station bento from all over Japan, inside the Tokyo Station gates; Shinkineya's 'Gyuniku Domannaka' is billed as the top seller.",
+   "order_ja": "「牛肉どまん中」（1,480円の掲載）",
+   "order_en": "Gyuniku Domannaka (listed ¥1,480)",
+   "where_ja": "駅弁屋 祭（グランスタ東京1F、改札内）",
+   "where_en": "Ekibenya Matsuri, Gransta Tokyo 1F (inside the gates)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14714/",
+    "https://getnavi.jp/gourmet/1020373/"
+   ]
+  },
+  {
+   "id": "tsukemen",
+   "name_ja": "朝つけめん",
+   "name_en": "Morning tsukemen",
+   "what_ja": "六厘舎の東京駅店だけの朝の部。",
+   "what_en": "Rokurinsha's morning-only service, exclusive to the Tokyo Station branch.",
+   "order_ja": "「特製朝つけめん」",
+   "order_en": "Tokusei asa-tsukemen",
+   "where_ja": "六厘舎（東京ラーメンストリート）",
+   "where_en": "Rokurinsha, Tokyo Ramen Street",
+   "season_ja": "通年（7:30から）",
+   "season_en": "Year-round (from 7:30)",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/18696/",
+    "https://yomuno.jp/posts/131681"
+   ]
+  },
+  {
+   "id": "dashi",
+   "name_ja": "日本橋の鰹節とだし",
+   "name_en": "Nihonbashi katsuobushi and dashi",
+   "what_ja": "1699年創業の鰹節のにんべんは、日本橋本店（コレド室町）でだしを1杯から飲めます。",
+   "what_en": "Ninben, a katsuobushi house since 1699, serves cups of dashi at its Nihonbashi main shop in Coredo Muromachi.",
+   "order_ja": "だし（1杯）、削り節の土産",
+   "order_en": "A cup of dashi; shaved bonito to take home",
+   "where_ja": "にんべん 日本橋本店（三越前駅A6出口直結）",
+   "where_en": "Ninben Nihonbashi (direct from Mitsukoshimae exit A6)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.enjoytokyo.jp/article/201514/",
+    "https://serai.jp/gourmet/87339"
+   ]
+  },
+  {
+   "id": "yakitori-gado",
+   "name_ja": "有楽町のガード下",
+   "name_en": "Under the Yurakucho tracks",
+   "what_ja": "JR有楽町駅の高架下に昭和からの焼き鳥・もつ焼きの店が並びます。東京駅から山手線で1駅、歩いても行けます。",
+   "what_en": "Showa-era yakitori and offal grills under the JR viaduct at Yurakucho — one Yamanote stop or a walk from Tokyo Station.",
+   "order_ja": "焼き鳥、ハムカツ",
+   "order_en": "Yakitori; ham katsu",
+   "where_ja": "まんぷく食堂（1952年創業、日比谷口から1分）など",
+   "where_en": "Manpuku Shokudo (since 1952, 1 min from Hibiya exit) and others",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tabelog.com/matome/22155/",
+    "https://san-tatsu.jp/articles/348561/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "matsuri",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "駅弁屋 祭 グランスタ東京",
+   "name_en": "Ekibenya Matsuri",
+   "why_ja": "改札内で全国の駅弁150種類以上。",
+   "why_en": "Over 150 kinds of ekiben from across Japan, inside the gates.",
+   "order_ja": "牛肉どまん中",
+   "order_en": "Gyuniku Domannaka",
+   "hours_ja": "5:30〜22:00",
+   "hours_en": "5:30–22:00",
+   "station_ja": "グランスタ東京1F 中央通路（改札内）",
+   "station_en": "Gransta Tokyo 1F central passage (inside the gates)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14714/",
+    "https://getnavi.jp/gourmet/1020373/"
+   ]
+  },
+  {
+   "id": "rokurinsha",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "六厘舎 東京ラーメンストリート店",
+   "name_en": "Rokurinsha",
+   "why_ja": "つけ麺の店。朝7:30からの朝つけめんに開店前から列。",
+   "why_en": "A tsukemen shop with a pre-opening queue for its 7:30 morning service.",
+   "order_ja": "特製朝つけめん",
+   "order_en": "Tokusei asa-tsukemen",
+   "hours_ja": "朝7:30〜、昼夜10:00〜23:00",
+   "hours_en": "Morning from 7:30; day 10:00–23:00",
+   "station_ja": "八重洲口から徒歩1分の地下（東京ラーメンストリート）",
+   "station_en": "1 min from the Yaesu exit, underground",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/18696/",
+    "https://yomuno.jp/posts/131681"
+   ]
+  },
+  {
+   "id": "hanagataya",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "HANAGATAYA（グランスタ東京）",
+   "name_en": "Hanagataya, Gransta Tokyo",
+   "why_ja": "改札内に8店舗ある土産店。東京ばな奈など東京の定番菓子をまとめて買えます。",
+   "why_en": "A souvenir chain with eight shops inside the gates, stocking Tokyo Banana and other standards.",
+   "order_ja": "東京ばな奈",
+   "order_en": "Tokyo Banana",
+   "hours_ja": "北通路7:00〜21:00、中央通路7:00〜21:30、京葉ストリート8:00〜22:00",
+   "hours_en": "North 7:00–21:00, Central 7:00–21:30, Keiyo Street 8:00–22:00",
+   "station_ja": "改札内（北通路・中央通路・京葉ストリート）",
+   "station_en": "Inside the gates: North passage, Central passage, Keiyo Street",
+   "checked": "2026-12-30",
+   "src": [
+    "https://media.jreast.co.jp/articles/1641"
+   ]
+  },
+  {
+   "id": "giftpalette",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "東京ギフトパレット",
+   "name_en": "Tokyo Gift Palette",
+   "why_ja": "八重洲北口の改札を出てすぐ、30以上の菓子の専門店が並ぶ一角。",
+   "why_en": "Over 30 confectionery shops right outside the Yaesu North gates.",
+   "order_ja": "東京限定の菓子",
+   "order_en": "Tokyo-only sweets",
+   "station_ja": "八重洲北口改札を出てすぐ（改札外）",
+   "station_en": "Just outside the Yaesu North gates",
+   "checked": "2026-12-30",
+   "src": [
+    "https://travel.watch.impress.co.jp/docs/series/tgp/1364998.html",
+    "https://media.jreast.co.jp/articles/1641"
+   ]
+  },
+  {
+   "id": "taimeiken-s",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "たいめいけん 日本橋本店",
+   "name_en": "Taimeiken",
+   "why_ja": "1931年創業の日本橋の洋食店。",
+   "why_en": "A Nihonbashi yoshoku house founded in 1931.",
+   "order_ja": "オムライス",
+   "order_en": "Omurice",
+   "hours_ja": "1階11:00〜21:00（日祝20:00まで）",
+   "hours_en": "Ground floor 11:00–21:00 (Sun/holidays to 20:00)",
+   "closed_ja": "1階は月曜、2階は日・月曜・祝日",
+   "closed_en": "Ground floor Mondays; 1st floor Sun, Mon and holidays",
+   "station_ja": "日本橋（東京駅八重洲口から徒歩）",
+   "station_en": "Nihonbashi, on foot from Yaesu",
+   "checked": "2026-12-30",
+   "src": [
+    "https://co-trip.jp/spot/910434",
+    "https://mitsui-shopping-park.com/lalaport/fukuoka/shopguide/2098763.html"
+   ]
+  },
+  {
+   "id": "ninben",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "にんべん 日本橋本店",
+   "name_en": "Ninben Nihonbashi",
+   "why_ja": "1699年（元禄12年）創業の鰹節の店。店内でだしを飲めます。",
+   "why_en": "Katsuobushi since 1699, with a dashi bar in the shop.",
+   "order_ja": "削り節、だし",
+   "order_en": "Shaved bonito; a cup of dashi",
+   "station_ja": "東京メトロ三越前駅A6出口直結（コレド室町1）",
+   "station_en": "Direct from Mitsukoshimae exit A6 (Coredo Muromachi 1)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.enjoytokyo.jp/article/201514/",
+    "https://www.timeout.jp/tokyo/ja/レストラン/nihonbashi-dashi-honten"
+   ]
+  },
+  {
+   "id": "eitaro",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "榮太樓總本鋪 日本橋本店",
+   "name_en": "Eitaro Sohonpo",
+   "why_ja": "1818年（文政元年）創業の日本橋の菓子店。",
+   "why_en": "A Nihonbashi confectioner founded in 1818.",
+   "order_ja": "名代金鍔、梅ぼ志飴",
+   "order_en": "Kintsuba; umeboshi candy",
+   "hours_ja": "10:00〜18:00の掲載",
+   "hours_en": "Listed 10:00–18:00",
+   "station_ja": "日本橋駅から徒歩すぐ（日本橋1-2-5）",
+   "station_en": "Steps from Nihonbashi Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://serai.jp/gourmet/87339",
+    "https://www.mapple.net/region/a0303010312_g02060000/spot/"
+   ]
+  },
+  {
+   "id": "benmatsu",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "日本橋弁松総本店",
+   "name_en": "Nihonbashi Benmatsu",
+   "why_ja": "1850年に弁当の専門店になった、甘辛い味の折詰の店。",
+   "why_en": "A boxed-lunch maker since 1850, known for its sweet-savoury flavours.",
+   "order_ja": "並六（折詰弁当）",
+   "order_en": "Namiroku boxed lunch",
+   "hours_ja": "平日9:30〜15:00、土日祝9:30〜12:30の掲載",
+   "hours_en": "Listed weekdays 9:30–15:00, weekends/holidays 9:30–12:30",
+   "station_ja": "三越前駅から徒歩すぐ",
+   "station_en": "Steps from Mitsukoshimae Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.enjoytokyo.jp/article/109025/"
+   ]
+  },
+  {
+   "id": "cafe1894",
+   "type": "shop",
+   "cat": "cafe",
+   "name_ja": "Café 1894（三菱一号館美術館）",
+   "name_en": "Café 1894, Mitsubishi Ichigokan",
+   "why_ja": "明治の銀行の営業室を復元したカフェ・バー。",
+   "why_en": "A café-bar in the reconstructed Meiji banking hall of Mitsubishi Ichigokan.",
+   "order_ja": "展覧会にちなんだメニュー、昼のランチ",
+   "order_en": "Exhibition-themed dishes; lunch",
+   "station_ja": "丸の内南口から徒歩6分",
+   "station_en": "6 min from Marunouchi South exit",
+   "checked": "2026-12-30",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail/ar0313s60186/data.html",
+    "https://www.gotokyo.org/jp/spot/126/index.html"
+   ]
+  },
+  {
+   "id": "manpuku",
+   "type": "shop",
+   "cat": "izakaya",
+   "name_ja": "まんぷく食堂（有楽町ガード下）",
+   "name_en": "Manpuku Shokudo, Yurakucho",
+   "why_ja": "1952年（昭和27年）創業の、ガード下の昭和の内装の大衆酒場。",
+   "why_en": "A Showa-style tavern under the tracks, founded 1952.",
+   "order_ja": "厚切りのハムカツ、焼き鳥",
+   "order_en": "Thick ham katsu, yakitori",
+   "station_ja": "JR有楽町駅日比谷口から徒歩1分",
+   "station_en": "1 min from JR Yurakucho Hibiya exit",
+   "checked": "2026-12-30",
+   "src": [
+    "https://tabelog.com/matome/22155/",
+    "https://aumo.jp/articles/25929"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "sakura",
+   "months": [
+    3,
+    4
+   ],
+   "name_ja": "千鳥ヶ淵の桜",
+   "name_en": "Chidorigafuchi cherry blossom",
+   "when_ja": "3月下旬〜4月上旬（夜桜ライトアップは2026年3月26日〜4月6日）",
+   "when_en": "Late March–early April (night lighting 26 Mar–6 Apr 2026)",
+   "what_ja": "観桜期はボートが30分800円に。",
+   "what_en": "Boats rise to ¥800 per 30 min in blossom season.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80103049/sakura",
+    "https://visit-chiyoda.tokyo/app/spot/detail/450"
+   ]
+  },
+  {
+   "id": "illumi",
+   "months": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "name_ja": "丸の内イルミネーション",
+   "name_en": "Marunouchi Illumination",
+   "when_ja": "2026年11月12日〜2027年2月14日",
+   "when_en": "12 Nov 2026–14 Feb 2027",
+   "what_ja": "仲通りの約200本の街路樹がシャンパンゴールドに。12月25日まではクリスマスマーケットも。",
+   "what_en": "About 200 street trees in champagne gold; a Christmas market until 25 December.",
+   "src": [
+    "https://visit-chiyoda.tokyo/app/event/detail/964",
+    "https://sp.jorudan.co.jp/illumi/news/jrd_261110_2.html"
+   ]
+  },
+  {
+   "id": "gyoen-close",
+   "months": [
+    12,
+    1
+   ],
+   "name_ja": "皇居東御苑の年末年始の休園",
+   "name_en": "East Gardens New Year closure",
+   "when_ja": "12月28日〜1月3日",
+   "when_en": "28 December–3 January",
+   "what_ja": "この間は入れません。",
+   "what_en": "Closed for the holidays.",
+   "src": [
+    "https://www.triptojapan.com/ja/places/tokyo-imperial-palace-east-gardens/QBhrmBDCQIiSMRaih00gFg"
+   ]
+  },
+  {
+   "id": "nihonbashi-cruise",
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "name_ja": "日本橋川のサンセットクルーズ",
+   "name_en": "Nihonbashi River sunset cruises",
+   "when_ja": "日の長い時季の夕方（運航日は公式で）",
+   "when_en": "Summer evenings (check sailing days)",
+   "what_ja": "日本橋船着場から首都高の下と隅田川へ。",
+   "what_en": "From the Nihonbashi pier under the expressway and out to the Sumida.",
+   "src": [
+    "https://mitsui-shopping-park.com/urban/coredobiyori/pickup/pickup190527_01.html"
+   ]
+  },
+  {
+   "id": "kamakura-ajisai",
+   "months": [
+    6
+   ],
+   "name_ja": "鎌倉のあじさい（日帰り）",
+   "name_en": "Kamakura hydrangeas (day trip)",
+   "when_ja": "6月",
+   "when_en": "June",
+   "what_ja": "横須賀線で直通約53分。",
+   "what_en": "About 53 min direct on the Yokosuka Line.",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-1865/st-2590"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "gyoen",
+   "text_ja": "皇居東御苑は月曜と金曜が休園。10月は16:30、11〜2月は16:00に閉まり、入園は30分前まで。",
+   "text_en": "The East Gardens close on Mondays and Fridays, and at 16:30 in October and 16:00 Nov–Feb, with last entry 30 min earlier.",
+   "src": [
+    "https://visit-chiyoda.tokyo/app/spot/detail/416",
+    "https://www.triptojapan.com/ja/places/tokyo-imperial-palace-east-gardens/QBhrmBDCQIiSMRaih00gFg"
+   ]
+  },
+  {
+   "id": "matsuri-gate",
+   "text_ja": "駅弁屋 祭は改札の中（グランスタ東京1F 中央通路）。入るには乗車券か入場券がいります。",
+   "text_en": "Ekibenya Matsuri is inside the ticket gates (Gransta Tokyo 1F central passage), so you need a ticket to get in.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14714/"
+   ]
+  },
+  {
+   "id": "otemon",
+   "text_ja": "東京駅から大手門まで丸の内北口から歩いて約15分。大手町駅C13a出口からなら約5分。",
+   "text_en": "Otemon is 15 min on foot from the Marunouchi North exit but 5 from Otemachi exit C13a.",
+   "src": [
+    "https://visit-chiyoda.tokyo/app/spot/detail/416"
+   ]
+  },
+  {
+   "id": "monday-museums",
+   "text_ja": "東京ステーションギャラリー・三菱一号館美術館・インターメディアテクはどれも月曜休館。月曜は皇居東御苑も休みの日があるので、月曜の丸の内は美術館の日にしにくい。",
+   "text_en": "Tokyo Station Gallery, Mitsubishi Ichigokan and Intermediatheque all close Mondays — Monday is a poor museum day in Marunouchi.",
+   "src": [
+    "https://www.museum.or.jp/museum/2486",
+    "https://summer.walkerplus.com/odekake/detail/ar0313s60186/data.html",
+    "https://www.museum.or.jp/museum/17475"
+   ]
+  },
+  {
+   "id": "yokosuka-platform",
+   "text_ja": "鎌倉・横須賀方面の横須賀線と総武快速線は、地下5階の別のホーム。丸の内側の改札から歩いて数分かかります。",
+   "text_en": "The Yokosuka and Sobu Rapid lines use separate deep underground platforms; allow several minutes' walk from the Marunouchi gates.",
+   "src": [
+    "https://timetables.jreast.co.jp/2610/timetable/tt0476/0476021.html"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "morning",
+   "kind": "half",
+   "title_ja": "朝の東京駅と皇居",
+   "title_en": "Tokyo Station and the palace in the morning",
+   "steps": [
+    {
+     "t": "7:30",
+     "x_ja": "六厘舎で朝つけめん（7時から列）",
+     "x_en": "Morning tsukemen at Rokurinsha (queue from 7:00)"
+    },
+    {
+     "t": "9:00",
+     "x_ja": "大手門から皇居東御苑へ（月・金は休み）",
+     "x_en": "Through Otemon into the East Gardens (closed Mon and Fri)"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "KITTEガーデンから駅舎を見下ろす",
+     "x_en": "Look down on the station from KITTE Garden"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "駅弁屋 祭で駅弁を買って新幹線へ",
+     "x_en": "Pick up an ekiben at Matsuri for the train"
+    }
+   ],
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/18696/",
+    "https://visit-chiyoda.tokyo/app/spot/detail/416",
+    "https://www.walkerplus.com/spot/ar0313s308822/data.html",
+    "https://www.gltjp.com/ja/directory/item/14714/"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "冬の丸の内の夜",
+   "title_en": "A winter evening in Marunouchi",
+   "steps": [
+    {
+     "t": "16:30",
+     "x_ja": "丸の内仲通りのイルミネーション（16:00点灯）",
+     "x_en": "Naka-dori illuminations (lit from 16:00)"
+    },
+    {
+     "t": "18:00",
+     "x_ja": "KITTEガーデンから夜の駅舎",
+     "x_en": "The station at night from KITTE Garden"
+    },
+    {
+     "t": "19:00",
+     "x_ja": "日本橋のたいめいけんでオムライス",
+     "x_en": "Omurice at Taimeiken in Nihonbashi"
+    }
+   ],
+   "src": [
+    "https://visit-chiyoda.tokyo/app/event/detail/964",
+    "https://www.walkerplus.com/spot/ar0313s308822/data.html",
+    "https://co-trip.jp/spot/910434"
+   ]
+  },
+  {
+   "id": "spring",
+   "kind": "full",
+   "title_ja": "春の皇居ひとまわり",
+   "title_en": "Around the palace in spring",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "皇居東御苑",
+     "x_en": "The East Gardens"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "九段下から千鳥ヶ淵、ボートで桜",
+     "x_en": "Kudanshita to Chidorigafuchi, rowing under the blossom"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "丸ノ内線で銀座へ",
+     "x_en": "Marunouchi Line to Ginza"
+    }
+   ],
+   "src": [
+    "https://visit-chiyoda.tokyo/app/spot/detail/416",
+    "https://visit-chiyoda.tokyo/app/spot/detail/450"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日の東京駅（濡れずに）",
+   "title_en": "Tokyo Station on a rainy day",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "東京ステーションギャラリー（月曜休館）",
+     "x_en": "Tokyo Station Gallery (closed Mon)"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "地下道でKITTEへ。インターメディアテク（11時から、無料）",
+     "x_en": "Underground to KITTE: Intermediatheque (from 11:00, free)"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "東京ラーメンストリートで昼",
+     "x_en": "Lunch on Tokyo Ramen Street"
+    },
+    {
+     "t": "14:30",
+     "x_ja": "三越前駅まで地下でつながるにんべんでだしを1杯",
+     "x_en": "A cup of dashi at Ninben, linked underground to Mitsukoshimae"
+    },
+    {
+     "t": "16:00",
+     "x_ja": "グランスタ東京で駅弁と土産",
+     "x_en": "Ekiben and gifts at Gransta Tokyo"
+    }
+   ],
+   "src": [
+    "https://www.museum.or.jp/museum/2486",
+    "https://www.museum.or.jp/museum/17475",
+    "https://www.enjoytokyo.jp/article/201514/"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "kitte-v",
+   "name_ja": "KITTEガーデンから見る丸の内駅舎",
+   "name_en": "Marunouchi station building from KITTE Garden",
+   "text_ja": "赤レンガの駅舎と線路を真上から。",
+   "text_en": "The red-brick station and tracks from above.",
+   "best_ja": "日没後",
+   "best_en": "After dark",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/28/index.html",
+    "https://tabi-mag.jp/tokyo-nightview02/"
+   ]
+  },
+  {
+   "id": "chidori-v",
+   "name_ja": "千鳥ヶ淵の桜",
+   "name_en": "Chidorigafuchi blossom",
+   "text_ja": "お堀の両側から張り出す桜。",
+   "text_en": "Cherry branches leaning over the moat.",
+   "best_ja": "3月下旬の夜桜",
+   "best_en": "Night-lit, late March",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80103049/sakura"
+   ]
+  },
+  {
+   "id": "nihonbashi-v",
+   "name_ja": "日本橋の麒麟と首都高",
+   "name_en": "Nihonbashi's kirin under the expressway",
+   "text_ja": "羽のある麒麟の像と、橋の上を走る首都高。地下化の工事が進んでいます。",
+   "text_en": "Winged kirin statues, with the expressway overhead — now being moved underground.",
+   "best_ja": "朝の人の少ない時間",
+   "best_en": "Early morning when it is quiet",
+   "src": [
+    "https://www.city.chuo.lg.jp/smph/kusei/syokai/kunibunkazai/030621.html",
+    "https://www.toshiseibi.metro.tokyo.lg.jp/documents/d/toshiseibi/2025-04-22-125503-789-1"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-otemon",
+   "text_ja": "皇居東御苑の大手門は東京駅から歩くと約15分。歩く距離を減らすなら大手町駅C13a出口（約5分）から。",
+   "text_en": "Otemon Gate is about 15 min on foot from Tokyo Station; to walk less, use Otemachi exit C13a (about 5 min).",
+   "src": [
+    "https://visit-chiyoda.tokyo/app/spot/detail/416"
+   ]
+  },
+  {
+   "id": "acc-kitte",
+   "text_ja": "KITTEは丸ノ内線の東京駅から地下道で直結しています。",
+   "text_en": "KITTE connects underground to the Marunouchi Line platforms.",
+   "src": [
+    "https://www.enjoytokyo.jp/spot/l_00048557/"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "nakadori-st",
+   "name_ja": "丸の内仲通り",
+   "name_en": "Marunouchi Naka-dori",
+   "text_ja": "駅の西を南北に走る並木道。冬は約200本の街路樹がイルミネーションに。",
+   "text_en": "The tree-lined avenue west of the station, with some 200 trees lit in winter.",
+   "src": [
+    "https://visit-chiyoda.tokyo/app/event/detail/964"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-kitte",
+   "text_ja": "丸の内南口から1分のKITTEガーデンで駅舎を見下ろす。",
+   "text_en": "Look down on the station from KITTE Garden, 1 min from Marunouchi South.",
+   "src": [
+    "https://www.enjoytokyo.jp/spot/l_00048557/"
+   ]
+  },
+  {
+   "id": "mh-ekiben",
+   "text_ja": "改札内の駅弁屋 祭で駅弁を選ぶ（5:30〜22:00）。",
+   "text_en": "Choose an ekiben at Matsuri inside the gates (5:30–22:00).",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14714/"
+   ]
+  },
+  {
+   "id": "mh-illumi",
+   "text_ja": "11〜2月なら丸の内仲通りのイルミネーション（16:00〜23:00）。",
+   "text_en": "November–February: the Naka-dori illuminations (16:00–23:00).",
+   "src": [
+    "https://visit-chiyoda.tokyo/app/event/detail/964"
+   ]
+  },
+  {
+   "id": "mh-imt",
+   "text_ja": "KITTEのインターメディアテクで東京大学の標本を見る（無料、月曜休館）。",
+   "text_en": "See the University of Tokyo specimens at Intermediatheque in KITTE (free; closed Mon).",
+   "src": [
+    "https://www.museum.or.jp/museum/17475"
+   ]
+  }
+ ]
+}

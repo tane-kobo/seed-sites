@@ -1,0 +1,580 @@
+{
+ "town_ja": [
+  "三国は福井県坂井市の九頭竜川河口の港町。北に東尋坊の断崖が続きます。",
+  "福井駅からえちぜん鉄道三国芦原線で終点の三国港駅（820円）。三国港駅前から京福バス東尋坊線で約8分（200円）、徒歩なら約30分。",
+  "冬は三国港の越前がに。日曜の朝は三国港市場の食堂。"
+ ],
+ "town_en": [
+  "Mikuni is a port town at the mouth of the Kuzuryu River in Sakai, Fukui, with the Tojinbo cliffs to the north.",
+  "From Fukui, take the Echizen Railway Mikuni-Awara Line to the terminus, Mikuni-minato (¥820). From the station, the Keifuku Bus Tojinbo Line takes about 8 min (¥200), or walk about 30 min.",
+  "In winter, Echizen crab from Mikuni port; on Sunday mornings, the market canteen."
+ ],
+ "sight_notes": {
+  "tojinbo": {
+   "tip_ja": "三国港駅前から京福バスで約8分、終点「東尋坊」下車すぐ。",
+   "tip_en": "About 8 min by Keifuku Bus from Mikuni-minato to the Tojinbo terminus, right by the cliffs.",
+   "miss_ja": "最終バスの時刻を確認のうえで。徒歩なら三国港駅から約30分。",
+   "miss_en": "Check the last bus; on foot it is about 30 min from Mikuni-minato.",
+   "src": [
+    "https://kanko-sakai.com/spot/k001/",
+    "https://www.navitime.co.jp/bustransit/search?orvStationCode=00268559&dnvStationCode=00268556",
+    "https://banzokubiology.com/tojinbo-access-train-bus/"
+   ]
+  },
+  "boat": {
+   "tip_ja": "乗り場は東尋坊。大人1,800円、小学生900円。",
+   "tip_en": "Boats leave from Tojinbo; ¥1,800 adults, ¥900 children.",
+   "miss_ja": "冬（11〜3月）は15:30で終了。波が高い日は欠航します。",
+   "miss_en": "Ends at 15:30 in winter (Nov–Mar); cancelled in high seas.",
+   "src": [
+    "https://jtrip-portal.com/spots/h2N5bSXH2JVhUbL19Jqh"
+   ]
+  },
+  "ichiba": {
+   "tip_ja": "三国港駅のすぐそば（三国町宿1丁目17-33）。1食300円。",
+   "tip_en": "Next to Mikuni-minato Station (Shuku 1-17-33); ¥300 a dish.",
+   "miss_ja": "営業は3月中旬〜12月中旬の日曜朝だけで、水揚げが少ない時期は休業することがあります。",
+   "miss_en": "Open only on Sunday mornings, mid-March to mid-December, and may close when catches are low.",
+   "src": [
+    "https://kanko-sakai.com/spot/k024/",
+    "https://4travel.jp/dm_shisetsu/11931878",
+    "https://fuku-iro.jp/spot/detail_11851.html"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "tojinbo-nb",
+   "band": "30",
+   "name_ja": "東尋坊",
+   "name_en": "Tojinbo",
+   "kind_label_ja": "柱状節理の断崖",
+   "kind_label_en": "Basalt cliffs",
+   "lat": 36.238,
+   "lon": 136.125,
+   "min": 8,
+   "what_ja": "日本海の断崖。",
+   "what_en": "Sea of Japan cliffs.",
+   "do_ja": [
+    "崖の上の散策",
+    "夕日"
+   ],
+   "do_en": [
+    "Clifftop walk",
+    "Sunset"
+   ],
+   "route_ja": "三国港駅前から京福バス東尋坊線で約8分（徒歩約30分）",
+   "route_en": "Keifuku Bus Tojinbo Line from Mikuni-minato, about 8 min (30 min on foot)",
+   "freq_ja": "時刻表で確認",
+   "freq_en": "Check the timetable",
+   "last_ja": "最終バスの時刻は要確認",
+   "last_en": "Check the last bus",
+   "cost_ja": "バス200円",
+   "cost_en": "Bus ¥200",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.navitime.co.jp/bustransit/search?orvStationCode=00268559&dnvStationCode=00268556",
+    "https://kanko-sakai.com/spot/k001/"
+   ]
+  },
+  {
+   "id": "boat-nb",
+   "band": "30",
+   "name_ja": "東尋坊観光遊覧船",
+   "name_en": "Tojinbo boat",
+   "kind_label_ja": "海からの断崖",
+   "kind_label_en": "Cliffs from the sea",
+   "lat": 36.2375,
+   "lon": 136.1262,
+   "min": 10,
+   "what_ja": "海から見る東尋坊。",
+   "what_en": "Tojinbo from the water.",
+   "do_ja": [
+    "遊覧船"
+   ],
+   "do_en": [
+    "Boat tour"
+   ],
+   "route_ja": "京福バス「東尋坊」から徒歩数分",
+   "route_en": "A few minutes on foot from the Tojinbo bus stop",
+   "freq_ja": "運航時間内に出航",
+   "freq_en": "Within operating hours",
+   "last_ja": "4〜10月 16:00、11〜3月 15:30まで",
+   "last_en": "Until 16:00 Apr–Oct, 15:30 Nov–Mar",
+   "cost_ja": "大人1,800円",
+   "cost_en": "¥1,800",
+   "season_ja": "通年（荒天欠航）",
+   "season_en": "Year-round (weather permitting)",
+   "yen": 1800,
+   "src": [
+    "https://jtrip-portal.com/spots/h2N5bSXH2JVhUbL19Jqh"
+   ]
+  },
+  {
+   "id": "ichiba-nb",
+   "band": "walk",
+   "name_ja": "三国港市場 市場食堂",
+   "name_en": "Mikuni Port Market canteen",
+   "kind_label_ja": "日曜朝だけの食堂",
+   "kind_label_en": "Sunday-morning canteen",
+   "lat": 36.2215,
+   "lon": 136.147,
+   "min": 2,
+   "what_ja": "三国港の市場の食堂。",
+   "what_en": "The port market canteen.",
+   "do_ja": [
+    "市場食堂"
+   ],
+   "do_en": [
+    "Market breakfast"
+   ],
+   "route_ja": "えちぜん鉄道三国港駅から徒歩すぐ",
+   "route_en": "Right by Echizen Railway Mikuni-minato Station",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "Walkable",
+   "last_ja": "3月中旬〜12月中旬の日曜 7:30〜11:30",
+   "last_en": "Sundays mid-Mar to mid-Dec, 7:30–11:30",
+   "cost_ja": "1食300円",
+   "cost_en": "¥300 a dish",
+   "season_ja": "3月中旬〜12月中旬",
+   "season_en": "Mid-March to mid-December",
+   "yen": 300,
+   "src": [
+    "https://kanko-sakai.com/spot/k024/",
+    "https://4travel.jp/dm_shisetsu/11931878"
+   ]
+  },
+  {
+   "id": "inkyojo",
+   "band": "walk",
+   "name_ja": "みくに隠居処",
+   "name_en": "Mikuni Inkyojo",
+   "kind_label_ja": "三国港の越前がに料理",
+   "kind_label_en": "Echizen crab restaurant",
+   "lat": 36.2195,
+   "lon": 136.1515,
+   "min": 10,
+   "what_ja": "三国港の越前がに料理の店。",
+   "what_en": "A restaurant serving Mikuni-port Echizen crab.",
+   "do_ja": [
+    "越前がに料理（冬）"
+   ],
+   "do_en": [
+    "Echizen crab (winter)"
+   ],
+   "route_ja": "えちぜん鉄道三国港駅・三国駅から徒歩圏",
+   "route_en": "Walkable from Echizen Railway Mikuni-minato or Mikuni Station",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "Walkable",
+   "last_ja": "11:00〜15:00（L.O.14:30）、17:30〜21:00（L.O.20:30）",
+   "last_en": "11:00–15:00 (L.O. 14:30), 17:30–21:00 (L.O. 20:30)",
+   "cost_ja": "越前がには時価",
+   "cost_en": "Crab at market price",
+   "season_ja": "11〜3月",
+   "season_en": "November–March",
+   "src": [
+    "https://inkyojo.jp/echizen-gani/",
+    "https://www.fuku-e.com/topics/detail_2973.html"
+   ]
+  },
+  {
+   "id": "fukui",
+   "band": "90",
+   "area": "fukui",
+   "name_ja": "福井",
+   "name_en": "Fukui",
+   "kind_label_ja": "恐竜博物館と一乗谷への起点",
+   "kind_label_en": "Gateway city",
+   "lat": 36.062,
+   "lon": 136.2236,
+   "min": 50,
+   "what_ja": "ソースカツ丼と越前おろしそば。",
+   "what_en": "Sauce katsudon and oroshi soba.",
+   "do_ja": [
+    "ソースカツ丼"
+   ],
+   "do_en": [
+    "Sauce katsudon"
+   ],
+   "route_ja": "えちぜん鉄道三国芦原線で福井駅",
+   "route_en": "Echizen Railway Mikuni-Awara Line to Fukui",
+   "freq_ja": "時刻表で確認",
+   "freq_en": "Check the timetable",
+   "last_ja": "最終電車の時刻は要確認",
+   "last_en": "Check the last train",
+   "cost_ja": "820円",
+   "cost_en": "¥820",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 820,
+   "src": [
+    "https://azimano.info/archives/16437"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "kani",
+   "name_ja": "越前がに",
+   "name_en": "Echizen crab",
+   "what_ja": "三国港で水揚げされる冬のズワイガニ。",
+   "what_en": "Snow crab landed at Mikuni port in winter.",
+   "order_ja": "越前がに料理",
+   "order_en": "Echizen crab course",
+   "where_ja": "みくに隠居処、三国の宿",
+   "where_en": "Mikuni Inkyojo; Mikuni inns",
+   "season_ja": "11〜3月",
+   "season_en": "November–March",
+   "src": [
+    "https://inkyojo.jp/echizen-gani/",
+    "https://www.fuku-e.com/topics/detail_2973.html"
+   ]
+  },
+  {
+   "id": "ichiba-food",
+   "name_ja": "市場食堂",
+   "name_en": "Market canteen",
+   "what_ja": "日曜朝の三国港市場の食堂。1食300円。",
+   "what_en": "Sunday-morning canteen at Mikuni market; ¥300 a dish.",
+   "order_ja": "市場の朝ごはん",
+   "order_en": "Market breakfast",
+   "where_ja": "三国港市場",
+   "where_en": "Mikuni Port Market",
+   "season_ja": "3月中旬〜12月中旬の日曜",
+   "season_en": "Sundays mid-Mar to mid-Dec",
+   "src": [
+    "https://kanko-sakai.com/spot/k024/",
+    "https://4travel.jp/dm_shisetsu/11931878"
+   ]
+  },
+  {
+   "id": "tabearuki",
+   "name_ja": "東尋坊の食べ歩き",
+   "name_en": "Tojinbo street food",
+   "what_ja": "東尋坊の商店街の海鮮丼、三國バーガー、ジェラート。",
+   "what_en": "Seafood bowls, Mikuni burgers and gelato on the Tojinbo shopping street.",
+   "order_ja": "海鮮丼、三國バーガー",
+   "order_en": "Seafood bowl; Mikuni burger",
+   "where_ja": "東尋坊商店街",
+   "where_en": "Tojinbo shopping street",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://travel.ava-intel.com/feature/domestic/fukui/fukui-mikuni-tabearuki8/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "inkyojo-shop",
+   "cat": "food",
+   "name_ja": "みくに隠居処",
+   "name_en": "Mikuni Inkyojo",
+   "why_ja": "三国港の越前がに料理。",
+   "why_en": "Mikuni-port Echizen crab.",
+   "order_ja": "越前がに料理（冬）",
+   "order_en": "Echizen crab (winter)",
+   "hours_ja": "11:00〜15:00（L.O.14:30）、17:30〜21:00（L.O.20:30）",
+   "hours_en": "11:00–15:00, 17:30–21:00",
+   "closed_ja": "臨時休業は公式サイトで告知",
+   "station_ja": "えちぜん鉄道三国駅・三国港駅から徒歩圏",
+   "station_en": "Walkable from Mikuni or Mikuni-minato Station",
+   "src": [
+    "https://inkyojo.jp/echizen-gani/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ichiba-shop",
+   "cat": "market",
+   "name_ja": "三国港市場",
+   "name_en": "Mikuni Port Market",
+   "why_ja": "日曜朝だけの市場と食堂。",
+   "why_en": "Sunday-morning market and canteen.",
+   "order_ja": "市場食堂（1食300円）",
+   "order_en": "Canteen (¥300 a dish)",
+   "hours_ja": "日曜 7:30〜11:30（3月中旬〜12月中旬）",
+   "hours_en": "Sun 7:30–11:30 (mid-Mar to mid-Dec)",
+   "closed_ja": "月〜土、冬季",
+   "station_ja": "三国港駅すぐ（三国町宿1丁目17-33）",
+   "station_en": "By Mikuni-minato Station",
+   "src": [
+    "https://kanko-sakai.com/spot/k024/",
+    "https://4travel.jp/dm_shisetsu/11931878"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  }
+ ],
+ "calendar": [
+  {
+   "id": "kani",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "name_ja": "越前がにの季節",
+   "name_en": "Echizen crab season",
+   "when_ja": "11月〜3月",
+   "when_en": "November–March",
+   "what_ja": "三国港の越前がにを宿や料理店で。",
+   "what_en": "Mikuni-port crab at inns and restaurants.",
+   "src": [
+    "https://www.fuku-e.com/topics/detail_2973.html",
+    "https://inkyojo.jp/echizen-gani/"
+   ]
+  },
+  {
+   "id": "ichiba",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "name_ja": "三国港市場の日曜営業",
+   "name_en": "Mikuni market Sundays",
+   "when_ja": "3月中旬〜12月中旬の日曜",
+   "when_en": "Sundays mid-March to mid-December",
+   "what_ja": "7:30〜11:30の市場食堂。",
+   "what_en": "Canteen 7:30–11:30.",
+   "src": [
+    "https://kanko-sakai.com/spot/k024/"
+   ]
+  },
+  {
+   "id": "toshi",
+   "months": [
+    12
+   ],
+   "name_ja": "三国港市場 歳の市",
+   "name_en": "Mikuni market year-end fair",
+   "when_ja": "12月",
+   "when_en": "December",
+   "what_ja": "年末の市。",
+   "what_en": "The year-end market.",
+   "src": [
+    "https://kanko-sakai.com/event/4601/"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "ichiba-sunday",
+   "text_ja": "三国港市場の食堂は日曜の7:30〜11:30だけ、しかも3月中旬〜12月中旬のみ。平日や冬は開いていません。",
+   "text_en": "The market canteen opens only 7:30–11:30 on Sundays from mid-March to mid-December — not on weekdays or in winter.",
+   "src": [
+    "https://kanko-sakai.com/spot/k024/",
+    "https://4travel.jp/dm_shisetsu/11931878"
+   ]
+  },
+  {
+   "id": "walk",
+   "text_ja": "三国港駅から東尋坊まで徒歩約30分。京福バスなら約8分（200円）。",
+   "text_en": "It is about 30 min on foot from Mikuni-minato to Tojinbo; the Keifuku Bus takes about 8 min (¥200).",
+   "src": [
+    "https://www.navitime.co.jp/bustransit/search?orvStationCode=00268559&dnvStationCode=00268556"
+   ]
+  },
+  {
+   "id": "boat-winter",
+   "text_ja": "遊覧船は11〜3月は15:30で終了、波が高いと欠航します。",
+   "text_en": "Boats stop at 15:30 Nov–Mar and are cancelled in high seas.",
+   "src": [
+    "https://jtrip-portal.com/spots/h2N5bSXH2JVhUbL19Jqh"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "福井から東尋坊の半日",
+   "title_en": "Tojinbo half day from Fukui",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "福井駅からえちぜん鉄道三国芦原線で三国港駅（820円）",
+     "x_en": "Echizen Railway from Fukui to Mikuni-minato (¥820)"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "京福バスで東尋坊（200円）",
+     "x_en": "Keifuku Bus to Tojinbo (¥200)"
+    },
+    {
+     "t": "10:15",
+     "x_ja": "岩場の散策と遊覧船（1,800円）",
+     "x_en": "Clifftop walk and boat (¥1,800)"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "東尋坊商店街で海鮮丼",
+     "x_en": "Seafood bowl on the Tojinbo shopping street"
+    }
+   ],
+   "src": [
+    "https://azimano.info/archives/16437",
+    "https://www.navitime.co.jp/bustransit/search?orvStationCode=00268559&dnvStationCode=00268556",
+    "https://jtrip-portal.com/spots/h2N5bSXH2JVhUbL19Jqh",
+    "https://travel.ava-intel.com/feature/domestic/fukui/fukui-mikuni-tabearuki8/"
+   ]
+  },
+  {
+   "id": "sunday",
+   "kind": "full",
+   "title_ja": "日曜の三国",
+   "title_en": "A Sunday in Mikuni",
+   "steps": [
+    {
+     "t": "7:30",
+     "x_ja": "三国港市場の市場食堂（1食300円）",
+     "x_en": "Mikuni market canteen (¥300 a dish)"
+    },
+    {
+     "t": "9:00",
+     "x_ja": "京福バスで東尋坊",
+     "x_en": "Keifuku Bus to Tojinbo"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "みくに隠居処で昼",
+     "x_en": "Lunch at Mikuni Inkyojo"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "えちぜん鉄道で福井へ",
+     "x_en": "Echizen Railway back to Fukui"
+    }
+   ],
+   "src": [
+    "https://kanko-sakai.com/spot/k024/",
+    "https://www.navitime.co.jp/bustransit/search?orvStationCode=00268559&dnvStationCode=00268556",
+    "https://inkyojo.jp/echizen-gani/"
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "遊覧船（子ども連れ）",
+   "title_en": "Boat trip (with kids)",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "三国港駅から京福バスで東尋坊",
+     "x_en": "Keifuku Bus from Mikuni-minato to Tojinbo"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "遊覧船（小学生900円）",
+     "x_en": "Boat (children ¥900)"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "商店街でジェラート",
+     "x_en": "Gelato on the shopping street"
+    }
+   ],
+   "src": [
+    "https://www.navitime.co.jp/bustransit/search?orvStationCode=00268559&dnvStationCode=00268556",
+    "https://jtrip-portal.com/spots/h2N5bSXH2JVhUbL19Jqh",
+    "https://travel.ava-intel.com/feature/domestic/fukui/fukui-mikuni-tabearuki8/"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-tojinbo",
+   "name_ja": "東尋坊の断崖",
+   "name_en": "Tojinbo cliffs",
+   "text_ja": "柱状節理の岩壁と日本海。",
+   "text_en": "Basalt columns and the Sea of Japan.",
+   "best_ja": "夕日の時間帯",
+   "best_en": "Sunset",
+   "src": [
+    "https://kanko-sakai.com/spot/k001/"
+   ]
+  },
+  {
+   "id": "v-boat",
+   "name_ja": "遊覧船からの東尋坊",
+   "name_en": "Tojinbo from the boat",
+   "text_ja": "海から見上げる断崖。",
+   "text_en": "The cliffs from below.",
+   "best_ja": "4〜10月の晴れた日",
+   "best_en": "Clear days April–October",
+   "src": [
+    "https://jtrip-portal.com/spots/h2N5bSXH2JVhUbL19Jqh"
+   ]
+  },
+  {
+   "id": "v-port",
+   "name_ja": "三国港",
+   "name_en": "Mikuni port",
+   "text_ja": "九頭竜川河口の漁港。",
+   "text_en": "The fishing port at the Kuzuryu River mouth.",
+   "best_ja": "日曜の朝（市場の日）",
+   "best_en": "Sunday mornings (market day)",
+   "src": [
+    "https://fuku-iro.jp/spot/detail_11851.html"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-bus",
+   "text_ja": "京福バスで東尋坊へ往復（片道約8分・200円）。",
+   "text_en": "A round trip to Tojinbo by Keifuku Bus (8 min, ¥200 each way).",
+   "src": [
+    "https://www.navitime.co.jp/bustransit/search?orvStationCode=00268559&dnvStationCode=00268556"
+   ]
+  },
+  {
+   "id": "mh-boat",
+   "text_ja": "東尋坊の遊覧船（1,800円、冬は15:30まで）。",
+   "text_en": "The Tojinbo boat (¥1,800; until 15:30 in winter).",
+   "src": [
+    "https://jtrip-portal.com/spots/h2N5bSXH2JVhUbL19Jqh"
+   ]
+  },
+  {
+   "id": "mh-ichiba",
+   "text_ja": "日曜なら三国港市場の食堂（11:30まで）。",
+   "text_en": "On Sundays, the market canteen (until 11:30).",
+   "src": [
+    "https://kanko-sakai.com/spot/k024/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-cliff",
+   "text_ja": "京福バス「東尋坊」は終点で、下車すぐに商店街と岩場があります。",
+   "text_en": "The Tojinbo bus stop is the terminus, right by the shopping street and the rocks.",
+   "src": [
+    "https://banzokubiology.com/tojinbo-access-train-bus/"
+   ]
+  },
+  {
+   "id": "acc-train",
+   "text_ja": "えちぜん鉄道三国芦原線の終点・三国港駅から市場は徒歩すぐ。",
+   "text_en": "The market is right by Mikuni-minato, the terminus of the Echizen Railway Mikuni-Awara Line.",
+   "src": [
+    "https://kanko-sakai.com/spot/k024/"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

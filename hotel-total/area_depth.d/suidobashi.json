@@ -1,0 +1,655 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "JR中央・総武線（各駅）と都営三田線の水道橋駅、丸ノ内線・南北線の後楽園駅。東京駅へ約6分、新宿へ約10分、神保町へ三田線で約2分。",
+  "駅の北に東京ドームと東京ドームシティ（遊園地・天然温泉スパ ラクーア・野球殿堂博物館）、西に水戸徳川家の大名庭園・小石川後楽園。",
+  "南は神田川を挟んで神保町の古書店街、東は御茶ノ水。試合とライブの日は人の流れが大きく変わる。"
+ ],
+ "town_en": [
+  "Suidobashi (JR Chuo-Sobu local, Toei Mita) and Korakuen (Marunouchi, Namboku). Tokyo Station about 6 min, Shinjuku about 10, Jimbocho about 2 on the Mita Line.",
+  "North of the station: Tokyo Dome and Tokyo Dome City (amusement rides, Spa LaQua hot spring, Baseball Hall of Fame). West: Koishikawa Korakuen, the Mito Tokugawa daimyo garden.",
+  "Across the Kanda River to the south are Jimbocho's bookshops; Ochanomizu lies east. Game and concert days reshape the crowds."
+ ],
+ "sight_notes": {
+  "dome": {
+   "tip_ja": "試合・ライブの終演直後は水道橋駅のホームが混み、後楽園駅や春日駅に分散すると早い。",
+   "tip_en": "After games and concerts, Suidobashi platforms jam; Korakuen and Kasuga stations spread the load.",
+   "miss_ja": "21ゲート右の野球殿堂博物館は一般800円、月曜休み（野球開催日・祝日は開館）。",
+   "miss_en": "The Baseball Hall of Fame by Gate 21 is ¥800, closed Mondays (open on game days and holidays).",
+   "src": [
+    "https://www.city.bunkyo.lg.jp/bunka/kanko/spot/museum/baseball.html",
+    "https://www.tokyo-dome.co.jp/enjoy/post-09/"
+   ]
+  },
+  "korakuen": {
+   "tip_ja": "一般300円、9:00〜17:00（入園16:30まで）、12月29日〜1月1日休園。",
+   "tip_en": "¥300, 9:00–17:00 (last entry 16:30); closed 29 Dec–1 Jan.",
+   "miss_ja": "通常の入口は西門（飯田橋駅C3出口から徒歩3分、JR水道橋駅西口から徒歩8分）。東門は早朝観蓮会などで使われる。明の遺臣・朱舜水が関わった円月橋など中国の景勝を写した景色がある。",
+   "miss_en": "The usual entrance is the West Gate (3 min from Iidabashi Exit C3). Features such as the Full Moon Bridge reflect the Ming exile Zhu Shunshui's input.",
+   "src": [
+    "https://www.metro.tokyo.lg.jp/documents/d/tosei/20261014_10_13",
+    "https://www.metro.tokyo.lg.jp/documents/d/tosei/20251210_03_02"
+   ]
+  },
+  "domecity": {
+   "tip_ja": "スパ ラクーアは地下1,700mの天然温泉。大人3,500円前後（日によって料金区分が変わる）、11:00〜翌9:00。",
+   "tip_en": "Spa LaQua uses hot-spring water from 1,700 m down; about ¥3,500 for adults (price band varies by day), 11:00–9:00 next morning.",
+   "miss_ja": "0〜5歳は入館できず、6〜17歳は保護者同伴などの条件がある。",
+   "miss_en": "Children 0–5 are not admitted; ages 6–17 need a guardian.",
+   "src": [
+    "https://www.tokyo-dome.co.jp/spa/schedule-price",
+    "https://www.gotokyo.org/jp/spot/51/index.html"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "hof",
+   "band": "walk",
+   "name_ja": "野球殿堂博物館",
+   "name_en": "Baseball Hall of Fame and Museum",
+   "kind_label_ja": "日本の野球の歴史",
+   "kind_label_en": "Japan's baseball history",
+   "lat": 35.705,
+   "lon": 139.7518,
+   "min": 5,
+   "what_ja": "東京ドーム21ゲートの右。殿堂入りした人の額と、日本の野球の資料。",
+   "what_en": "Right of Tokyo Dome Gate 21: plaques of inductees and Japanese baseball history.",
+   "do_ja": [
+    "殿堂入りの額"
+   ],
+   "do_en": [
+    "Inductee plaques"
+   ],
+   "route_ja": "後楽園駅から徒歩約5分、JR水道橋駅から徒歩",
+   "route_en": "About 5 min on foot from Korakuen; also walkable from JR Suidobashi",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "10:00〜17:00（野球開催日は18時まで）、月曜休み",
+   "last_en": "10:00–17:00 (18:00 on game days); closed Mon",
+   "cost_ja": "一般800円",
+   "cost_en": "¥800",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.city.bunkyo.lg.jp/bunka/kanko/spot/museum/baseball.html",
+    "https://www.tokyo-dome.co.jp/enjoy/post-09/"
+   ],
+   "yen": 800
+  },
+  {
+   "id": "laqua",
+   "band": "walk",
+   "name_ja": "スパ ラクーア",
+   "name_en": "Spa LaQua",
+   "kind_label_ja": "天然温泉",
+   "kind_label_en": "Natural hot spring",
+   "lat": 35.7068,
+   "lon": 139.753,
+   "min": 5,
+   "what_ja": "東京ドームシティの天然温泉（ナトリウム塩化物強塩温泉）。露天風呂と岩盤浴。",
+   "what_en": "Tokyo Dome City's natural hot spring (strong sodium-chloride water), with an outdoor bath and stone saunas.",
+   "do_ja": [
+    "露天風呂",
+    "ヒーリング バーデ（岩盤浴）"
+   ],
+   "do_en": [
+    "Outdoor bath",
+    "Healing Baden stone saunas"
+   ],
+   "route_ja": "後楽園駅から徒歩、JR水道橋駅から徒歩約5分",
+   "route_en": "On foot from Korakuen; about 5 min from JR Suidobashi",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "11:00〜翌9:00",
+   "last_en": "11:00–9:00 next day",
+   "cost_ja": "大人3,500円前後（日による）",
+   "cost_en": "About ¥3,500 (varies by day)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.tokyo-dome.co.jp/spa/schedule-price",
+    "https://www.gotokyo.org/jp/spot/51/index.html",
+    "https://castel.jp/p/3567"
+   ],
+   "yen": 3500,
+   "official_url": "https://www.tokyo-dome.co.jp/spa/"
+  },
+  {
+   "id": "korakuen-n",
+   "band": "walk",
+   "name_ja": "小石川後楽園",
+   "name_en": "Koishikawa Korakuen",
+   "kind_label_ja": "水戸徳川家の庭園",
+   "kind_label_en": "Mito Tokugawa garden",
+   "lat": 35.7056,
+   "lon": 139.7495,
+   "min": 8,
+   "what_ja": "江戸初期の大名庭園。円月橋など中国の景勝を写した景色。",
+   "what_en": "An early-Edo daimyo garden with Chinese-inspired scenes like the Full Moon Bridge.",
+   "do_ja": [
+    "円月橋",
+    "2月の梅、11月下旬の紅葉"
+   ],
+   "do_en": [
+    "Full Moon Bridge",
+    "Plum in Feb, foliage late Nov"
+   ],
+   "route_ja": "JR水道橋駅西口から徒歩約8分（西門）",
+   "route_en": "About 8 min on foot from JR Suidobashi West Exit (West Gate)",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "9:00〜17:00（入園16:30まで）",
+   "last_en": "9:00–17:00 (last entry 16:30)",
+   "cost_ja": "一般300円",
+   "cost_en": "¥300",
+   "season_ja": "2月の梅、秋の紅葉",
+   "season_en": "Plum Feb, autumn colour",
+   "src": [
+    "https://www.metro.tokyo.lg.jp/documents/d/tosei/20261014_10_13",
+    "https://www.metro.tokyo.lg.jp/documents/d/tosei/20251210_03_02"
+   ],
+   "yen": 300
+  },
+  {
+   "id": "jimbocho-sui",
+   "band": "30",
+   "name_ja": "神保町",
+   "name_en": "Jimbocho",
+   "kind_label_ja": "古書店街とカレー",
+   "kind_label_en": "Bookshops and curry",
+   "lat": 35.6957,
+   "lon": 139.7577,
+   "min": 2,
+   "what_ja": "詳しくは神保町のページへ。",
+   "what_en": "See the Jimbocho page.",
+   "do_ja": [
+    "古書店街とカレー"
+   ],
+   "do_en": [
+    "Bookshops and curry"
+   ],
+   "route_ja": "都営三田線で水道橋駅から神保町駅（歩いても行ける）",
+   "route_en": "Toei Mita Line from Suidobashi to Jimbocho (also walkable)",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.metro.tokyo.lg.jp/documents/d/tosei/20261014_10_13"
+   ],
+   "area": "jimbocho"
+  },
+  {
+   "id": "ochanomizu-sui",
+   "band": "30",
+   "name_ja": "御茶ノ水",
+   "name_en": "Ochanomizu",
+   "kind_label_ja": "楽器店と湯島聖堂",
+   "kind_label_en": "Guitar shops, Yushima Seido",
+   "lat": 35.6996,
+   "lon": 139.765,
+   "min": 2,
+   "what_ja": "詳しくは御茶ノ水のページへ。",
+   "what_en": "See the Ochanomizu page.",
+   "do_ja": [
+    "楽器店と湯島聖堂"
+   ],
+   "do_en": [
+    "Guitar shops, Yushima Seido"
+   ],
+   "route_ja": "JR中央・総武線で水道橋駅から御茶ノ水駅",
+   "route_en": "JR Chuo-Sobu from Suidobashi to Ochanomizu",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.metro.tokyo.lg.jp/documents/d/tosei/20261014_10_13"
+   ],
+   "area": "ochanomizu"
+  },
+  {
+   "id": "kagurazaka-sui",
+   "band": "30",
+   "name_ja": "神楽坂",
+   "name_en": "Kagurazaka",
+   "kind_label_ja": "石畳の路地",
+   "kind_label_en": "Cobbled lanes",
+   "lat": 35.7037,
+   "lon": 139.7342,
+   "min": 13,
+   "what_ja": "詳しくは神楽坂のページへ。",
+   "what_en": "See the Kagurazaka page.",
+   "do_ja": [
+    "石畳の路地"
+   ],
+   "do_en": [
+    "Cobbled lanes"
+   ],
+   "route_ja": "JR中央・総武線で飯田橋駅、東西線に乗り換えて神楽坂駅",
+   "route_en": "JR Chuo-Sobu to Iidabashi, then Tozai Line to Kagurazaka",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.metro.tokyo.lg.jp/documents/d/tosei/20261014_10_13"
+   ],
+   "area": "kagurazaka"
+  },
+  {
+   "id": "akihabara-sui",
+   "band": "30",
+   "name_ja": "秋葉原",
+   "name_en": "Akihabara",
+   "kind_label_ja": "電気街",
+   "kind_label_en": "Electric Town",
+   "lat": 35.6984,
+   "lon": 139.7731,
+   "min": 4,
+   "what_ja": "詳しくは秋葉原のページへ。",
+   "what_en": "See the Akihabara page.",
+   "do_ja": [
+    "電気街"
+   ],
+   "do_en": [
+    "Electric Town"
+   ],
+   "route_ja": "JR中央・総武線で水道橋駅から秋葉原駅",
+   "route_en": "JR Chuo-Sobu from Suidobashi to Akihabara",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.metro.tokyo.lg.jp/documents/d/tosei/20261014_10_13"
+   ],
+   "area": "akihabara"
+  },
+  {
+   "id": "ueno-sui",
+   "band": "30",
+   "name_ja": "上野",
+   "name_en": "Ueno",
+   "kind_label_ja": "博物館と公園",
+   "kind_label_en": "Museums and park",
+   "lat": 35.7138,
+   "lon": 139.7773,
+   "min": 7,
+   "what_ja": "詳しくは上野のページへ。",
+   "what_en": "See the Ueno page.",
+   "do_ja": [
+    "博物館と公園"
+   ],
+   "do_en": [
+    "Museums and park"
+   ],
+   "route_ja": "JR線で水道橋駅から上野駅",
+   "route_en": "JR from Suidobashi to Ueno",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.metro.tokyo.lg.jp/documents/d/tosei/20261014_10_13"
+   ],
+   "area": "ueno"
+  }
+ ],
+ "food": [
+  {
+   "id": "tonkatsu",
+   "name_ja": "とんかつ",
+   "name_en": "Tonkatsu",
+   "what_ja": "水道橋駅東口のかつ吉は創業50年余り、文士にも通われた店とされる。",
+   "what_en": "Katsukichi by the East Exit has served tonkatsu for over half a century and was reportedly frequented by writers.",
+   "order_ja": "ひれかつ定食、カキフライ（冬）",
+   "order_en": "Hire-katsu set; fried oysters in winter",
+   "where_ja": "かつ吉 水道橋店",
+   "where_en": "Katsukichi Suidobashi",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://gurunavi.com/ja/g763001/rev/rst",
+    "https://www.timeout.jp/tokyo/ja/レストラン/bodaijyu"
+   ]
+  },
+  {
+   "id": "dome-food",
+   "name_ja": "球場の食べ歩き",
+   "name_en": "Ballpark food",
+   "what_ja": "東京ドームシティの飲食店と球場内の売店。",
+   "what_en": "Eateries across Tokyo Dome City and in the stadium.",
+   "order_ja": "球場の弁当",
+   "order_en": "Ballpark bento",
+   "where_ja": "東京ドームシティ",
+   "where_en": "Tokyo Dome City",
+   "season_ja": "野球シーズン（3〜10月）",
+   "season_en": "Baseball season (Mar–Oct)",
+   "src": [
+    "https://www.tokyo-dome.co.jp/enjoy/post-09/"
+   ]
+  },
+  {
+   "id": "onsen-food",
+   "name_ja": "スパ ラクーアの館内食",
+   "name_en": "Food inside Spa LaQua",
+   "what_ja": "深夜まで館内で食事ができる。",
+   "what_en": "Meals available inside until late.",
+   "order_ja": "館内のレストラン",
+   "order_en": "In-house restaurants",
+   "where_ja": "スパ ラクーア",
+   "where_en": "Spa LaQua",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/51/index.html"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "katsukichi",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "とんかつと旬のお料理 かつ吉 水道橋店",
+   "name_en": "Katsukichi Suidobashi",
+   "why_ja": "創業50年余り。三島由紀夫・川端康成らに通われたと紹介される。",
+   "why_en": "Over 50 years old; said to have been visited by Mishima and Kawabata.",
+   "order_ja": "銘柄豚ひれかつ定食",
+   "order_en": "Branded-pork hire-katsu set",
+   "hours_ja": "平日11:30〜15:30・17:00〜22:30、土日祝11:30〜22:00",
+   "hours_en": "Weekdays 11:30–15:30, 17:00–22:30; weekends 11:30–22:00",
+   "station_ja": "JR水道橋駅東口から徒歩1分（文京区本郷）",
+   "station_en": "1 min from JR Suidobashi East Exit (Hongo, Bunkyo)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://gurunavi.com/ja/g763001/rev/rst",
+    "https://www.timeout.jp/tokyo/ja/レストラン/bodaijyu"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "ume",
+   "months": [
+    2
+   ],
+   "name_ja": "小石川後楽園の梅",
+   "name_en": "Plum at Koishikawa Korakuen",
+   "when_ja": "2月",
+   "when_en": "February",
+   "what_ja": "園内の梅林。",
+   "what_en": "The garden's plum grove.",
+   "src": [
+    "https://www.metro.tokyo.lg.jp/documents/d/tosei/20251210_03_02"
+   ]
+  },
+  {
+   "id": "baseball",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "name_ja": "プロ野球（読売ジャイアンツの本拠地）",
+   "name_en": "Pro baseball (Yomiuri Giants home)",
+   "when_ja": "3月下旬〜10月",
+   "when_en": "Late March–October",
+   "what_ja": "試合日は博物館が開館延長、駅が混む。",
+   "what_en": "Museum hours extend on game days; stations get crowded.",
+   "src": [
+    "https://www.city.bunkyo.lg.jp/bunka/kanko/spot/museum/baseball.html"
+   ]
+  },
+  {
+   "id": "momiji",
+   "months": [
+    11,
+    12
+   ],
+   "name_ja": "小石川後楽園の紅葉",
+   "name_en": "Autumn colour at Koishikawa Korakuen",
+   "when_ja": "11月下旬〜12月上旬",
+   "when_en": "Late Nov–early Dec",
+   "what_ja": "円月橋付近の紅葉。",
+   "what_en": "Maples around the Full Moon Bridge.",
+   "src": [
+    "https://www.metro.tokyo.lg.jp/documents/d/tosei/20251210_03_02"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "korakuen-closed",
+   "text_ja": "小石川後楽園は12月29日〜1月1日休園。入口は西門が基本。",
+   "text_en": "Koishikawa Korakuen closes 29 Dec–1 Jan; the West Gate is the usual entrance.",
+   "src": [
+    "https://www.metro.tokyo.lg.jp/documents/d/tosei/20261014_10_13"
+   ]
+  },
+  {
+   "id": "laqua-kids",
+   "text_ja": "スパ ラクーアは0〜5歳は入館不可。料金は日ごとの区分で変わる。",
+   "text_en": "Spa LaQua admits no children under 6, and prices change by day category.",
+   "src": [
+    "https://www.tokyo-dome.co.jp/spa/schedule-price",
+    "https://www.gotokyo.org/jp/spot/51/index.html"
+   ]
+  },
+  {
+   "id": "hof-mon",
+   "text_ja": "野球殿堂博物館は月曜休館（祝日・野球開催日・春夏休みは開館）、12月29日〜1月1日休館。",
+   "text_en": "The Baseball Hall of Fame closes on Mondays (open on holidays, game days and school holidays) and 29 Dec–1 Jan.",
+   "src": [
+    "https://www.city.bunkyo.lg.jp/bunka/kanko/spot/museum/baseball.html"
+   ]
+  },
+  {
+   "id": "dome-crowd",
+   "text_ja": "東京ドームの試合・ライブの終演後は水道橋駅が入場規制になることがある。",
+   "text_en": "Suidobashi Station can restrict entry after Dome games and concerts.",
+   "src": [
+    "https://www.tokyo-dome.co.jp/enjoy/post-09/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "庭園と野球の午前",
+   "title_en": "Garden and baseball morning",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "小石川後楽園（西門、300円）",
+     "x_en": "Koishikawa Korakuen (West Gate, ¥300)"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "東京ドーム21ゲートの野球殿堂博物館（800円、月曜休み）",
+     "x_en": "Baseball Hall of Fame at Dome Gate 21 (¥800; closed Mon)"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "水道橋駅東口のかつ吉で昼食",
+     "x_en": "Lunch at Katsukichi by the East Exit"
+    }
+   ],
+   "src": [
+    "https://www.metro.tokyo.lg.jp/documents/d/tosei/20261014_10_13",
+    "https://www.city.bunkyo.lg.jp/bunka/kanko/spot/museum/baseball.html",
+    "https://gurunavi.com/ja/g763001/rev/rst"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日はドームシティの屋内で",
+   "title_en": "Rainy day indoors at Dome City",
+   "steps": [
+    {
+     "t": "11:00",
+     "x_ja": "野球殿堂博物館",
+     "x_en": "Baseball Hall of Fame"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "三田線で神保町へ約2分、古書店とカレー",
+     "x_en": "Mita Line to Jimbocho (about 2 min) for books and curry"
+    },
+    {
+     "t": "16:00",
+     "x_ja": "スパ ラクーアで温泉",
+     "x_en": "Hot spring at Spa LaQua"
+    }
+   ],
+   "src": [
+    "https://www.city.bunkyo.lg.jp/bunka/kanko/spot/museum/baseball.html",
+    "https://www.tokyo-dome.co.jp/spa/schedule-price"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "試合のあとの温泉",
+   "title_en": "Hot spring after the game",
+   "steps": [
+    {
+     "t": "18:00",
+     "x_ja": "東京ドームでナイター",
+     "x_en": "Night game at Tokyo Dome"
+    },
+    {
+     "t": "21:30",
+     "x_ja": "混雑する水道橋駅を避けて隣のスパ ラクーアへ",
+     "x_en": "Skip the crowded station and head to Spa LaQua next door"
+    },
+    {
+     "t": "23:00",
+     "x_ja": "後楽園駅から帰る",
+     "x_en": "Leave from Korakuen Station"
+    }
+   ],
+   "src": [
+    "https://www.tokyo-dome.co.jp/spa/schedule-price",
+    "https://www.city.bunkyo.lg.jp/bunka/kanko/spot/museum/baseball.html"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "engetsu",
+   "name_ja": "小石川後楽園の円月橋",
+   "name_en": "Full Moon Bridge, Koishikawa Korakuen",
+   "text_ja": "水面に映ると円になる石橋。",
+   "text_en": "A stone arch that forms a circle with its reflection.",
+   "best_ja": "11月下旬の紅葉の頃",
+   "best_en": "Late November foliage",
+   "src": [
+    "https://www.metro.tokyo.lg.jp/documents/d/tosei/20251210_03_02"
+   ]
+  },
+  {
+   "id": "dome-v",
+   "name_ja": "東京ドームシティの夜",
+   "name_en": "Tokyo Dome City at night",
+   "text_ja": "白い屋根の東京ドームと観覧車。",
+   "text_en": "The white Dome roof and the Ferris wheel.",
+   "best_ja": "日没後",
+   "best_en": "After dark",
+   "src": [
+    "https://www.tokyo-dome.co.jp/enjoy/post-09/"
+   ]
+  }
+ ],
+ "baths": [
+  {
+   "id": "laqua-b",
+   "name_ja": "東京ドーム天然温泉 スパ ラクーア",
+   "name_en": "Spa LaQua",
+   "text_ja": "地下1,700mのナトリウム塩化物強塩温泉。露天風呂・岩盤浴。",
+   "text_en": "Strong sodium-chloride hot spring from 1,700 m; outdoor bath and stone saunas.",
+   "cost_ja": "大人3,500円前後（日によって区分）",
+   "cost_en": "About ¥3,500 (by day category)",
+   "hours_ja": "11:00〜翌9:00",
+   "hours_en": "11:00–9:00 next day",
+   "src": [
+    "https://www.tokyo-dome.co.jp/spa/schedule-price",
+    "https://www.gotokyo.org/jp/spot/51/index.html"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-jimbo",
+   "text_ja": "三田線で1駅の神保町へ（約2分）。",
+   "text_en": "One stop on the Mita Line to Jimbocho (about 2 min).",
+   "src": [
+    "https://www.metro.tokyo.lg.jp/documents/d/tosei/20261014_10_13"
+   ]
+  },
+  {
+   "id": "mh-hof",
+   "text_ja": "「野球殿堂博物館」で殿堂入りの額を見る。",
+   "text_en": "See the inductee plaques at the Baseball Hall of Fame.",
+   "src": [
+    "https://www.city.bunkyo.lg.jp/bunka/kanko/spot/museum/baseball.html"
+   ]
+  },
+  {
+   "id": "mh-laqua",
+   "text_ja": "「スパ ラクーア」で夜遅くまで温泉。",
+   "text_en": "Late-night soak at Spa LaQua.",
+   "src": [
+    "https://www.tokyo-dome.co.jp/spa/schedule-price"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-dome",
+   "text_ja": "東京ドームシティは段差の少ない歩行者デッキでつながる。",
+   "text_en": "Tokyo Dome City is linked by largely step-free pedestrian decks.",
+   "src": [
+    "https://www.tokyo-dome.co.jp/enjoy/post-09/"
+   ]
+  },
+  {
+   "id": "acc-garden",
+   "text_ja": "小石川後楽園は起伏と石段があり、一部の園路は車いすで通れない。",
+   "text_en": "Koishikawa Korakuen has slopes and stone steps; some paths are not wheelchair-accessible.",
+   "src": [
+    "https://www.metro.tokyo.lg.jp/documents/d/tosei/20251210_03_02"
+   ]
+  }
+ ]
+}

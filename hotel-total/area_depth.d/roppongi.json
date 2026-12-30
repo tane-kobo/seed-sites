@@ -1,0 +1,864 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "六本木交差点を中心に、西に六本木ヒルズ、北に東京ミッドタウンと国立新美術館、東の坂を下ると麻布台ヒルズと東京タワー、南の坂の下が麻布十番。",
+  "美術館が3つ（森美術館・サントリー美術館・国立新美術館）の「アートの三角形」。森美術館は火曜以外22時まで。サントリーと国立新は火曜休み。",
+  "坂を下りた麻布十番は、1909年創業の浪花家総本店のたい焼き、1865年創業の豆源の豆菓子、8月の納涼まつりの商店街です。"
+ ],
+ "town_en": [
+  "Around Roppongi Crossing: Roppongi Hills to the west, Tokyo Midtown and the National Art Center to the north, Azabudai Hills and Tokyo Tower down the slope to the east, and Azabu-Juban at the bottom of the hill to the south.",
+  "Three museums form the 'Art Triangle' — Mori, Suntory and the National Art Center. Mori stays open to 22:00 except Tuesdays; Suntory and the National Art Center close on Tuesdays.",
+  "Downhill, Azabu-Juban is the shopping street of Naniwaya's taiyaki (since 1909), Mamegen's bean snacks (since 1865) and an August summer festival."
+ ],
+ "sight_notes": {
+  "tcv": {
+   "tip_ja": "森美術館は月・水〜日10:00〜22:00、火曜は17:00まで（入館は30分前）。2026年10月31日〜2027年3月28日は森万里子展。",
+   "tip_en": "Mori Art Museum: 10:00–22:00 Mon and Wed–Sun, to 17:00 on Tuesdays (last entry 30 min before). Mariko Mori exhibition 31 Oct 2026–28 Mar 2027.",
+   "miss_ja": "東京シティビュー（52階）と森美術館（53階）は料金が別。展示替えの休館あり。",
+   "miss_en": "Tokyo City View (52F) and the museum (53F) are ticketed separately; closed between exhibitions.",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/37/index.html",
+    "https://summer.walkerplus.com/odekake/detail/ar0313s58862/data.html"
+   ]
+  },
+  "borderless": {
+   "tip_ja": "大人3,600〜3,800円からの変動料金で日時指定。当日窓口は200円高い。8:30〜21:00。",
+   "tip_en": "Timed tickets at variable prices from about ¥3,600–3,800 for adults; ¥200 more at the door. Open 8:30–21:00.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s491843/price.html",
+    "https://www.gotokyo.org/jp/spot/1742/index.html"
+   ]
+  },
+  "midtown": {
+   "tip_ja": "サントリー美術館（3階）は10:00〜18:00（金・土は20:00まで）、21_21 DESIGN SIGHT（庭）は10:00〜19:00。どちらも火曜休館。",
+   "tip_en": "Suntory Museum of Art (3F) 10:00–18:00 (to 20:00 Fri–Sat); 21_21 Design Sight in the garden 10:00–19:00. Both close Tuesdays.",
+   "src": [
+    "https://www.museum.or.jp/museum/13940",
+    "https://www.museum.or.jp/museum/14040"
+   ]
+  },
+  "tokyotower": {
+   "tip_ja": "増上寺の大殿の後ろに東京タワーがそびえる構図は、境内から。境内は9:00〜17:00。",
+   "tip_en": "The classic shot of Tokyo Tower rising behind Zojoji's main hall is taken from the temple grounds (open 9:00–17:00).",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s386193/data.html",
+    "https://www.gotokyo.org/jp/kanko/minato/spot/40716.html"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "azabujuban",
+   "band": "walk",
+   "name_ja": "麻布十番商店街",
+   "name_en": "Azabu-Juban shopping street",
+   "kind_label_ja": "坂の下の老舗の商店街",
+   "kind_label_en": "Old shopping street below the hill",
+   "lat": 35.656,
+   "lon": 139.736,
+   "min": 12,
+   "what_ja": "六本木ヒルズの南の坂を下った商店街。たい焼きの浪花家総本店、豆菓子の豆源、そばの更科の店が並びます。",
+   "what_en": "The shopping street down the slope south of Roppongi Hills: Naniwaya's taiyaki, Mamegen's bean snacks and Sarashina soba houses.",
+   "do_ja": [
+    "浪花家総本店のたい焼き",
+    "豆源の揚げたてのおかき"
+   ],
+   "do_en": [
+    "Taiyaki at Naniwaya",
+    "Fresh-fried okaki at Mamegen"
+   ],
+   "route_ja": "六本木ヒルズからけやき坂を下って徒歩約12分、または都営大江戸線で六本木から1駅の麻布十番駅",
+   "route_en": "About 12 min on foot down Keyakizaka from Roppongi Hills, or one stop on the Toei Oedo Line to Azabu-Juban",
+   "freq_ja": "大江戸線は数分ごと",
+   "freq_en": "Oedo Line every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "たい焼き1匹200円前後から",
+   "cost_en": "Taiyaki from about ¥200",
+   "season_ja": "8月下旬の納涼まつり",
+   "season_en": "Summer festival in late August",
+   "src": [
+    "https://serai.jp/gourmet/230132",
+    "https://livejapan.com/zh-tw/in-tokyo/in-pref-tokyo/in-roppongi/article-a0000049/"
+   ]
+  },
+  {
+   "id": "nogi",
+   "band": "walk",
+   "name_ja": "乃木神社・旧乃木邸",
+   "name_en": "Nogi Shrine and Nogi Residence",
+   "kind_label_ja": "明治の将軍の邸宅",
+   "kind_label_en": "A Meiji general's house",
+   "lat": 35.6692,
+   "lon": 139.7283,
+   "min": 8,
+   "what_ja": "日露戦争の将軍・乃木希典の邸宅と、隣の乃木神社。旧乃木邸は年に数回だけ公開（無料）。",
+   "what_en": "The home of Russo-Japanese War general Nogi Maresuke and the shrine beside it; the house opens free a few times a year.",
+   "do_ja": [
+    "乃木神社",
+    "旧乃木邸の公開日（5月・9月・11月など）"
+   ],
+   "do_en": [
+    "Nogi Shrine",
+    "The house on open days (May, Sep, Nov etc.)"
+   ],
+   "route_ja": "東京メトロ千代田線 乃木坂駅1番出口から徒歩1分。ミッドタウンから歩いて約8分",
+   "route_en": "1 min from Nogizaka exit 1 (Chiyoda Line); about 8 min on foot from Midtown",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "旧乃木邸の公開は時間ごと20名ずつ",
+   "last_en": "House visits in groups of 20 per slot",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "公開日は港区の案内で",
+   "season_en": "Open days announced by Minato City",
+   "src": [
+    "https://www.city.minato.tokyo.jp/akasakadobokutan/reiwa8/0516nogi.html",
+    "https://www.city.minato.tokyo.jp/akasakadobokutan/reiwa8/1101nogi.html"
+   ],
+   "yen": 0
+  },
+  {
+   "id": "nact-n",
+   "band": "walk",
+   "name_ja": "国立新美術館",
+   "name_en": "National Art Center, Tokyo",
+   "kind_label_ja": "黒川紀章の波打つガラスの建物",
+   "kind_label_en": "Kisho Kurokawa's rippling glass hall",
+   "lat": 35.6653,
+   "lon": 139.7263,
+   "min": 5,
+   "what_ja": "収蔵品を持たず企画展だけの美術館。波打つガラスの建物とカフェ（逆さ円錐の上のレストラン）だけでも入れます。",
+   "what_en": "A museum with no permanent collection, only exhibitions; the wavy glass atrium and the restaurant on an inverted cone are free to enter.",
+   "do_ja": [
+    "ガラスのアトリウム",
+    "企画展"
+   ],
+   "do_en": [
+    "The glass atrium",
+    "Exhibitions"
+   ],
+   "route_ja": "千代田線 乃木坂駅6出口直結、六本木駅から徒歩約5分",
+   "route_en": "Direct from Nogizaka exit 6; about 5 min from Roppongi Station",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "火曜休館",
+   "last_en": "Closed Tuesdays",
+   "cost_ja": "建物は無料、展覧会は有料",
+   "cost_en": "Building free; exhibitions paid",
+   "season_ja": "雨の日に",
+   "season_en": "Good on rainy days",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/129/index.html",
+    "https://www.artagenda.jp/museum/detail/5"
+   ],
+   "yen": 0
+  },
+  {
+   "id": "zojoji",
+   "band": "30",
+   "name_ja": "増上寺",
+   "name_en": "Zojoji",
+   "kind_label_ja": "徳川将軍家の菩提寺",
+   "kind_label_en": "Tokugawa family temple",
+   "lat": 35.6575,
+   "lon": 139.7483,
+   "min": 10,
+   "what_ja": "東京タワーを背にした大殿。宝物展示室に江戸の台徳院霊廟の模型、徳川将軍家の墓所。",
+   "what_en": "The main hall with Tokyo Tower behind it; the treasure gallery holds a model of the Taitokuin mausoleum, and there is a Tokugawa shogun cemetery.",
+   "do_ja": [
+    "大殿と東京タワー",
+    "宝物展示室",
+    "徳川将軍家墓所"
+   ],
+   "do_en": [
+    "Main hall with Tokyo Tower",
+    "Treasure gallery",
+    "Tokugawa cemetery"
+   ],
+   "route_ja": "都営大江戸線で六本木から大門駅まで約10分、駅から徒歩5分（御成門駅からは3分）",
+   "route_en": "Toei Oedo Line from Roppongi to Daimon, about 10 min, then 5 min on foot (3 min from Onarimon)",
+   "freq_ja": "数分ごと",
+   "freq_en": "Every few minutes",
+   "last_ja": "境内9:00〜17:00。宝物展示室は平日11:00〜15:00・土日祝10:00〜16:00、火曜休館",
+   "last_en": "Grounds 9:00–17:00; treasure gallery weekdays 11:00–15:00, weekends/holidays 10:00–16:00, closed Tuesdays",
+   "cost_ja": "境内無料。宝物展示室700円、墓所との共通券1,000円",
+   "cost_en": "Grounds free; treasure gallery ¥700, combined with the cemetery ¥1,000",
+   "season_ja": "正面の三解脱門は2032年まで修理中",
+   "season_en": "The front Sangedatsumon gate is under repair until 2032",
+   "src": [
+    "https://www.zojoji.or.jp/takara/files/tokugawa_chirashi.pdf",
+    "https://www.walkerplus.com/spot/ar0313s119407/data.html"
+   ],
+   "area": "hamamatsucho",
+   "yen": 700
+  },
+  {
+   "id": "akasaka-n",
+   "band": "30",
+   "name_ja": "赤坂",
+   "name_en": "Akasaka",
+   "kind_label_ja": "日枝神社と赤坂の料亭街",
+   "kind_label_en": "Hie Shrine and old Akasaka",
+   "lat": 35.6745,
+   "lon": 139.7368,
+   "min": 16,
+   "what_ja": "日枝神社の千本鳥居。詳しくは赤坂のページへ。",
+   "what_en": "Hie Shrine's tunnel of torii — see the Akasaka page.",
+   "do_ja": [
+    "日枝神社",
+    "赤坂の路地"
+   ],
+   "do_en": [
+    "Hie Shrine",
+    "Akasaka's lanes"
+   ],
+   "route_ja": "日比谷線で霞ケ関、千代田線に乗り換えて赤坂まで約16分（歩いても20分ほど）",
+   "route_en": "Hibiya Line to Kasumigaseki, then Chiyoda Line to Akasaka, about 16 min",
+   "freq_ja": "数分ごと",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "メトロの運賃のみ",
+   "cost_en": "Metro fare only",
+   "season_ja": "6月の山王祭",
+   "season_en": "Sanno Festival in June",
+   "src": [
+    "https://www.city.minato.tokyo.jp/akasakadobokutan/reiwa8/0516nogi.html"
+   ],
+   "area": "akasaka"
+  },
+  {
+   "id": "ebisu-n",
+   "band": "30",
+   "name_ja": "恵比寿",
+   "name_en": "Ebisu",
+   "kind_label_ja": "ビール記念館と横丁",
+   "kind_label_en": "Beer museum and alleys",
+   "lat": 35.6467,
+   "lon": 139.7101,
+   "min": 6,
+   "what_ja": "日比谷線で1本。詳しくは恵比寿のページへ。",
+   "what_en": "One ride on the Hibiya Line — see the Ebisu page.",
+   "do_ja": [
+    "恵比寿ガーデンプレイス",
+    "恵比寿横丁"
+   ],
+   "do_en": [
+    "Yebisu Garden Place",
+    "Ebisu Yokocho"
+   ],
+   "route_ja": "東京メトロ日比谷線で六本木から恵比寿まで約6分",
+   "route_en": "Hibiya Line from Roppongi to Ebisu, about 6 min",
+   "freq_ja": "数分ごと",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "メトロの運賃のみ",
+   "cost_en": "Metro fare only",
+   "season_ja": "冬のガーデンプレイスのイルミネーション",
+   "season_en": "Winter lights at Garden Place",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/37/index.html"
+   ],
+   "area": "ebisu"
+  },
+  {
+   "id": "omotesando-n",
+   "band": "30",
+   "name_ja": "表参道・青山",
+   "name_en": "Omotesando & Aoyama",
+   "kind_label_ja": "建築と根津美術館",
+   "kind_label_en": "Architecture and the Nezu Museum",
+   "lat": 35.6654,
+   "lon": 139.7121,
+   "min": 11,
+   "what_ja": "ブランドの建築と根津美術館の庭。詳しくは表参道のページへ。",
+   "what_en": "Designer architecture and the Nezu Museum garden — see the Omotesando page.",
+   "do_ja": [
+    "根津美術館",
+    "表参道の建築"
+   ],
+   "do_en": [
+    "Nezu Museum",
+    "Omotesando architecture"
+   ],
+   "route_ja": "都営大江戸線で青山一丁目、半蔵門線に乗り換えて表参道まで約11分",
+   "route_en": "Oedo Line to Aoyama-itchome, then Hanzomon Line to Omotesando, about 11 min",
+   "freq_ja": "数分ごと",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "運賃のみ",
+   "cost_en": "Fare only",
+   "season_ja": "4〜5月の根津美術館のかきつばた",
+   "season_en": "Irises at the Nezu Museum in Apr–May",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/129/index.html"
+   ],
+   "area": "omotesando"
+  },
+  {
+   "id": "odaiba-n",
+   "band": "30",
+   "name_ja": "お台場",
+   "name_en": "Odaiba",
+   "kind_label_ja": "湾岸の夜景",
+   "kind_label_en": "Waterfront night views",
+   "lat": 35.627,
+   "lon": 139.7753,
+   "min": 30,
+   "what_ja": "レインボーブリッジと湾岸。詳しくはお台場のページへ。",
+   "what_en": "Rainbow Bridge and the bay — see the Odaiba page.",
+   "do_ja": [
+    "お台場海浜公園",
+    "日本科学未来館"
+   ],
+   "do_en": [
+    "Odaiba Seaside Park",
+    "Miraikan"
+   ],
+   "route_ja": "都営大江戸線で汐留、ゆりかもめに乗り換えて台場まで約30分",
+   "route_en": "Oedo Line to Shiodome, then Yurikamome to Daiba, about 30 min",
+   "freq_ja": "ゆりかもめは数分ごと",
+   "freq_en": "Yurikamome every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "運賃のみ",
+   "cost_en": "Fare only",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/37/index.html"
+   ],
+   "area": "odaiba"
+  }
+ ],
+ "food": [
+  {
+   "id": "taiyaki",
+   "name_ja": "麻布十番のたい焼き",
+   "name_en": "Azabu-Juban taiyaki",
+   "what_ja": "1909年に九段で創業し、戦後に麻布十番へ移った浪花家総本店。「東京のたい焼き御三家」の一つとされ、1匹ずつ型で焼きます。2階は喫茶。",
+   "what_en": "Naniwaya Sohonten, founded in Kudan in 1909 and moved to Azabu-Juban after the war, is counted among Tokyo's three great taiyaki makers; each fish is baked in its own mould, with a tea room upstairs.",
+   "order_ja": "たいやき、2階で焼きそばとかき氷",
+   "order_en": "Taiyaki; yakisoba and shaved ice upstairs",
+   "where_ja": "浪花家総本店（麻布十番1-8-14）",
+   "where_en": "Naniwaya Sohonten",
+   "season_ja": "通年（かき氷は夏）",
+   "season_en": "Year-round (shaved ice in summer)",
+   "src": [
+    "https://serai.jp/gourmet/230132",
+    "https://kinarino.jp/cat4/6144"
+   ]
+  },
+  {
+   "id": "mamegashi",
+   "name_ja": "豆菓子とおかき",
+   "name_en": "Bean snacks and okaki",
+   "what_ja": "1865年創業の豆源は、新潟のこがねもちを揚げた塩おかきを本店で毎日実演販売。本店だけの豆かん・生くずきりも。",
+   "what_en": "Mamegen, founded 1865, fries salted okaki from Niigata glutinous rice in front of you at its main shop, which also sells shop-only mamekan and kuzukiri.",
+   "order_ja": "塩おかき（揚げたて）",
+   "order_en": "Fresh-fried salted okaki",
+   "where_ja": "豆源 麻布十番本店（麻布十番1-8-12）",
+   "where_en": "Mamegen main shop",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://livejapan.com/zh-tw/in-tokyo/in-pref-tokyo/in-roppongi/article-a0000049/",
+    "https://tabi-mag.jp/tk0146/"
+   ]
+  },
+  {
+   "id": "ringshoe",
+   "name_ja": "アマンドのリングシュー",
+   "name_en": "Almond's ring choux",
+   "what_ja": "六本木交差点の角のピンクの看板のアマンド（1964年からこの場所）。1952年に生まれたリングシューが看板。",
+   "what_en": "Almond, with its pink sign on the corner of Roppongi Crossing since 1964; its ring-shaped choux, created in 1952, is the signature.",
+   "order_ja": "リングシュー",
+   "order_en": "Ring choux",
+   "where_ja": "アマンド 六本木店（六本木駅から1分）",
+   "where_en": "Almond Roppongi, 1 min from the station",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://getnavi.jp/gourmet/444722/",
+    "https://www.mapple.net/original/245793/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "naniwaya",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "浪花家総本店",
+   "name_en": "Naniwaya Sohonten",
+   "why_ja": "1909年創業、4代目。1匹ずつ型で焼くたい焼き。",
+   "why_en": "Founded 1909, now in its 4th generation; taiyaki baked one by one.",
+   "order_ja": "たいやき",
+   "order_en": "Taiyaki",
+   "hours_ja": "11:00〜19:00",
+   "hours_en": "11:00–19:00",
+   "closed_ja": "火曜・第3水曜（掲載で違う）",
+   "closed_en": "Tuesdays and 3rd Wednesdays (listings vary)",
+   "station_ja": "麻布十番駅から徒歩すぐ（麻布十番1-8-14）",
+   "station_en": "Steps from Azabu-Juban Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://serai.jp/gourmet/230132",
+    "https://retty.me/restaurant/100000004032/"
+   ]
+  },
+  {
+   "id": "mamegen",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "豆源 麻布十番本店",
+   "name_en": "Mamegen",
+   "why_ja": "1865年（慶応元年）創業の豆菓子の店。揚げたてのおかきを実演販売。",
+   "why_en": "Bean snacks since 1865, frying okaki in the shop.",
+   "order_ja": "塩おかき、本店限定の豆かん",
+   "order_en": "Salted okaki; shop-only mamekan",
+   "station_ja": "麻布十番駅から徒歩すぐ（麻布十番1-8-12）",
+   "station_en": "Steps from Azabu-Juban Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://livejapan.com/zh-tw/in-tokyo/in-pref-tokyo/in-roppongi/article-a0000049/",
+    "https://tabi-mag.jp/tk0146/"
+   ]
+  },
+  {
+   "id": "almond",
+   "type": "shop",
+   "cat": "cafe",
+   "name_ja": "アマンド 六本木店",
+   "name_en": "Almond Roppongi",
+   "why_ja": "1964年からの六本木交差点の角の洋菓子・喫茶。待ち合わせの目印。",
+   "why_en": "A pastry café on Roppongi Crossing since 1964, the area's classic meeting point.",
+   "order_ja": "リングシュー",
+   "order_en": "Ring choux",
+   "hours_ja": "10:00〜23:00（曜日により翌3時）の掲載",
+   "hours_en": "Listed 10:00–23:00 (to 3:00 some days)",
+   "closed_ja": "無休の掲載",
+   "closed_en": "Listed open daily",
+   "station_ja": "六本木駅から徒歩1分",
+   "station_en": "1 min from Roppongi Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://getnavi.jp/gourmet/444722/",
+    "https://www.ekiten.jp/shop_51524/"
+   ]
+  },
+  {
+   "id": "gonpachi",
+   "type": "shop",
+   "cat": "izakaya",
+   "name_ja": "権八 西麻布",
+   "name_en": "Gonpachi Nishi-Azabu",
+   "why_ja": "映画『キル・ビル』のシーンのモデルになった店として知られる和食・居酒屋。",
+   "why_en": "The Japanese restaurant-izakaya known as the model for a scene in 'Kill Bill'.",
+   "order_ja": "焼き鳥、そば",
+   "order_en": "Yakitori, soba",
+   "hours_ja": "深夜3:30まで",
+   "hours_en": "Until 3:30 am",
+   "station_ja": "西麻布交差点すぐ。六本木駅・乃木坂駅・広尾駅から徒歩10分",
+   "station_en": "By Nishi-Azabu crossing, 10 min from Roppongi, Nogizaka or Hiroo",
+   "checked": "2026-12-30",
+   "src": [
+    "https://gonpachi.jp/nishi-azabu",
+    "https://www.fun-japan.jp/jp/articles/8619"
+   ]
+  },
+  {
+   "id": "cafe1894-r",
+   "type": "shop",
+   "cat": "cafe",
+   "name_ja": "サロン・ド・テ ロンド（国立新美術館）",
+   "name_en": "Salon de Thé Rond, National Art Center",
+   "why_ja": "逆さ円錐の上に浮かぶ国立新美術館のカフェ。",
+   "why_en": "The café perched on an inverted concrete cone in the National Art Center.",
+   "order_ja": "ケーキとお茶",
+   "order_en": "Cake and tea",
+   "closed_ja": "火曜（美術館の休館日）",
+   "closed_en": "Tuesdays (museum closed)",
+   "station_ja": "国立新美術館2階（乃木坂駅6出口直結）",
+   "station_en": "National Art Center 2F, direct from Nogizaka exit 6",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/129/index.html"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "nogi-open",
+   "months": [
+    5,
+    9,
+    11
+   ],
+   "name_ja": "旧乃木邸の公開",
+   "name_en": "Nogi Residence open days",
+   "when_ja": "年に数回（2026年は5月16・17日、11月1〜3日など）",
+   "when_en": "A few times a year (16–17 May and 1–3 Nov in 2026, among others)",
+   "what_ja": "無料、時間ごとに20名。",
+   "what_en": "Free; 20 people per slot.",
+   "src": [
+    "https://www.city.minato.tokyo.jp/akasakadobokutan/reiwa8/0516nogi.html",
+    "https://www.city.minato.tokyo.jp/akasakadobokutan/reiwa8/1101nogi.html"
+   ]
+  },
+  {
+   "id": "noryo",
+   "months": [
+    8
+   ],
+   "name_ja": "麻布十番納涼まつり",
+   "name_en": "Azabu-Juban Summer Festival",
+   "when_ja": "8月下旬の土日（2026年は8月22・23日、15:00〜21:00）",
+   "when_en": "A late-August weekend (22–23 Aug 2026, 15:00–21:00)",
+   "what_ja": "商店街に各地の屋台が並ぶ。大変な人出です。",
+   "what_en": "Stalls from across Japan fill the shopping street; extremely crowded.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar0313e76132/",
+    "https://www.gotokyo.org/es/spot/ev095/index.html"
+   ]
+  },
+  {
+   "id": "artnight",
+   "months": [
+    10,
+    11
+   ],
+   "name_ja": "六本木アートナイト",
+   "name_en": "Roppongi Art Night",
+   "when_ja": "2026年は10月31日17時〜11月1日6時（オールナイト）",
+   "when_en": "31 Oct 17:00 to 1 Nov 6:00 in 2026 (all-night)",
+   "what_ja": "街なかに作品が並ぶ夜のアートの祭り。",
+   "what_en": "An all-night art festival with works across the district.",
+   "src": [
+    "https://prtimes.jp/main/html/rd/p/000000009.000166976.html",
+    "https://www.enjoytokyo.jp/event/935976/"
+   ]
+  },
+  {
+   "id": "mori-show",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "name_ja": "森美術館「森万里子展」",
+   "name_en": "Mariko Mori at the Mori Art Museum",
+   "when_ja": "2026年10月31日〜2027年3月28日",
+   "when_en": "31 Oct 2026–28 Mar 2027",
+   "what_ja": "火曜以外は22時まで。",
+   "what_en": "Open to 22:00 except Tuesdays.",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/37/index.html"
+   ]
+  },
+  {
+   "id": "keyaki",
+   "months": [
+    11,
+    12
+   ],
+   "name_ja": "けやき坂・ミッドタウンのイルミネーション",
+   "name_en": "Keyakizaka and Midtown illuminations",
+   "when_ja": "11月中旬〜12月25日ごろ",
+   "when_en": "Mid-November to around 25 December",
+   "what_ja": "けやき坂の並木の奥に東京タワー。",
+   "what_en": "Tokyo Tower at the end of the lit zelkova avenue.",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/37/index.html"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "tuesday",
+   "text_ja": "火曜はサントリー美術館・21_21 DESIGN SIGHT・国立新美術館・増上寺の宝物展示室が休み。森美術館も火曜は17時まで。火曜は六本木の美術館の日にしにくい。",
+   "text_en": "On Tuesdays the Suntory Museum, 21_21 Design Sight, the National Art Center and Zojoji's treasure gallery close, and Mori shuts at 17:00 — avoid Tuesday for an art day.",
+   "src": [
+    "https://www.museum.or.jp/museum/13940",
+    "https://www.museum.or.jp/museum/14040",
+    "https://www.walkerplus.com/spot/ar0313s119407/data.html",
+    "https://www.gotokyo.org/jp/spot/37/index.html"
+   ]
+  },
+  {
+   "id": "slopes",
+   "text_ja": "六本木は台地の上で、麻布十番・麻布台・東京タワーへは坂を下ります。帰りは上り坂なので、帰りだけ大江戸線（麻布十番→六本木1駅）を使うと楽。",
+   "text_en": "Roppongi sits on a plateau: Azabu-Juban, Azabudai and Tokyo Tower are downhill, so ride the Oedo Line one stop back up from Azabu-Juban.",
+   "src": [
+    "https://serai.jp/gourmet/230132"
+   ]
+  },
+  {
+   "id": "borderless-ticket",
+   "text_ja": "チームラボボーダレスは日時指定・変動料金。当日窓口は200円高い。",
+   "text_en": "teamLab Borderless uses timed, variable-price tickets; ¥200 more at the door.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s491843/price.html"
+   ]
+  },
+  {
+   "id": "naniwaya-closed",
+   "text_ja": "浪花家総本店は火曜休み（第3水曜も休みの掲載）。",
+   "text_en": "Naniwaya closes Tuesdays (also listed 3rd Wednesdays).",
+   "src": [
+    "https://serai.jp/gourmet/230132",
+    "https://retty.me/restaurant/100000004032/"
+   ]
+  },
+  {
+   "id": "sanmon",
+   "text_ja": "増上寺の正面の三解脱門は保存修理中で、完了は2032年11月の予定。",
+   "text_en": "Zojoji's front Sangedatsumon gate is under restoration until November 2032.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s386193/data.html"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "art",
+   "kind": "full",
+   "title_ja": "アートの三角形と麻布十番（火曜以外）",
+   "title_en": "The Art Triangle and Azabu-Juban (not Tuesday)",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "国立新美術館の企画展",
+     "x_en": "An exhibition at the National Art Center"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "乃木坂から乃木神社へ歩く",
+     "x_en": "Walk via Nogizaka to Nogi Shrine"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "東京ミッドタウンのサントリー美術館",
+     "x_en": "Suntory Museum of Art at Midtown"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "けやき坂を下って麻布十番、浪花家でたい焼き・豆源でおかき",
+     "x_en": "Down Keyakizaka to Azabu-Juban: taiyaki at Naniwaya, okaki at Mamegen"
+    },
+    {
+     "t": "17:30",
+     "x_ja": "大江戸線で六本木へ戻り、森美術館と東京シティビュー（22時まで）",
+     "x_en": "Oedo Line back up to Roppongi for the Mori Art Museum and Tokyo City View (to 22:00)"
+    }
+   ],
+   "src": [
+    "https://www.artagenda.jp/museum/detail/5",
+    "https://www.museum.or.jp/museum/13940",
+    "https://serai.jp/gourmet/230132",
+    "https://www.gotokyo.org/jp/spot/37/index.html"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "六本木の夜",
+   "title_en": "Roppongi by night",
+   "steps": [
+    {
+     "t": "18:00",
+     "x_ja": "アマンドでリングシュー",
+     "x_en": "Ring choux at Almond"
+    },
+    {
+     "t": "19:00",
+     "x_ja": "森美術館（火曜以外22時まで）",
+     "x_en": "Mori Art Museum (to 22:00 except Tue)"
+    },
+    {
+     "t": "20:30",
+     "x_ja": "東京シティビューで夜景",
+     "x_en": "Night view from Tokyo City View"
+    },
+    {
+     "t": "21:30",
+     "x_ja": "西麻布の権八で夕食",
+     "x_en": "Dinner at Gonpachi in Nishi-Azabu"
+    }
+   ],
+   "src": [
+    "https://getnavi.jp/gourmet/444722/",
+    "https://www.gotokyo.org/jp/spot/37/index.html",
+    "https://gonpachi.jp/nishi-azabu"
+   ]
+  },
+  {
+   "id": "tower",
+   "kind": "half",
+   "title_ja": "麻布台から東京タワー・増上寺へ",
+   "title_en": "Azabudai to Tokyo Tower and Zojoji",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "チームラボボーダレス（8:30から、日時指定）",
+     "x_en": "teamLab Borderless (from 8:30, timed ticket)"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "東京タワーへ歩く",
+     "x_en": "Walk to Tokyo Tower"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "増上寺の大殿と宝物展示室（火曜休館）",
+     "x_en": "Zojoji's main hall and treasure gallery (closed Tue)"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "大門から大江戸線で六本木へ",
+     "x_en": "Oedo Line from Daimon back to Roppongi"
+    }
+   ],
+   "src": [
+    "https://www.gotokyo.org/jp/spot/1742/index.html",
+    "https://www.zojoji.or.jp/takara/files/tokugawa_chirashi.pdf"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日の六本木",
+   "title_en": "Roppongi in the rain",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "国立新美術館のアトリウムとカフェ",
+     "x_en": "The National Art Center atrium and café"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "地下で東京ミッドタウンへ、サントリー美術館",
+     "x_en": "Underground to Midtown and the Suntory Museum"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "チームラボボーダレス",
+     "x_en": "teamLab Borderless"
+    },
+    {
+     "t": "18:00",
+     "x_ja": "森美術館",
+     "x_en": "Mori Art Museum"
+    }
+   ],
+   "src": [
+    "https://www.artagenda.jp/museum/detail/5",
+    "https://www.museum.or.jp/museum/13940",
+    "https://www.walkerplus.com/spot/ar0313s491843/price.html",
+    "https://www.gotokyo.org/jp/spot/37/index.html"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "keyakizaka-v",
+   "name_ja": "けやき坂から見る東京タワー",
+   "name_en": "Tokyo Tower from Keyakizaka",
+   "text_ja": "六本木ヒルズのけやき坂の並木の先に東京タワー。",
+   "text_en": "Tokyo Tower framed at the end of Roppongi Hills' Keyakizaka avenue.",
+   "best_ja": "11〜12月のイルミネーションの夜",
+   "best_en": "Illumination evenings in Nov–Dec",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/37/index.html"
+   ]
+  },
+  {
+   "id": "zojoji-v",
+   "name_ja": "増上寺の大殿と東京タワー",
+   "name_en": "Zojoji's hall with Tokyo Tower",
+   "text_ja": "観光パンフレットでおなじみの構図。",
+   "text_en": "The postcard composition.",
+   "best_ja": "夕方、タワーの灯りがつく頃",
+   "best_en": "Dusk as the tower lights up",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s386193/data.html"
+   ]
+  },
+  {
+   "id": "tcv-v",
+   "name_ja": "東京シティビュー（森タワー52階）",
+   "name_en": "Tokyo City View, Mori Tower 52F",
+   "text_ja": "東京タワーと湾岸、晴れれば富士山。",
+   "text_en": "Tokyo Tower, the bay and, when clear, Mount Fuji.",
+   "best_ja": "日没前後",
+   "best_en": "Around sunset",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/37/index.html"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-nact",
+   "text_ja": "国立新美術館は乃木坂駅6出口から地下で直結しており、坂を歩かずに入れます。",
+   "text_en": "The National Art Center connects directly underground to Nogizaka exit 6 — no slope to climb.",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/129/index.html"
+   ]
+  },
+  {
+   "id": "acc-naniwaya",
+   "text_ja": "浪花家総本店の喫茶は2階で、狭い階段を上がります。たい焼きの持ち帰りは1階。",
+   "text_en": "Naniwaya's tea room is upstairs via a narrow staircase; takeaway taiyaki are sold on the ground floor.",
+   "src": [
+    "https://serai.jp/gourmet/230132",
+    "https://kinarino.jp/cat4/6144"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "juban-st",
+   "name_ja": "麻布十番商店街",
+   "name_en": "Azabu-Juban shopping street",
+   "text_ja": "浪花家総本店・豆源など老舗の並ぶ坂の下の商店街。8月下旬の納涼まつり。",
+   "text_en": "The street of old shops like Naniwaya and Mamegen below the hill, with a late-August summer festival.",
+   "src": [
+    "https://serai.jp/gourmet/230132",
+    "https://summer.walkerplus.com/odekake/detail_e/ar0313e76132/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-juban",
+   "text_ja": "大江戸線で1駅の麻布十番で、豆源の揚げたておかき。",
+   "text_en": "One Oedo stop to Azabu-Juban for fresh okaki at Mamegen.",
+   "src": [
+    "https://livejapan.com/zh-tw/in-tokyo/in-pref-tokyo/in-roppongi/article-a0000049/"
+   ]
+  },
+  {
+   "id": "mh-nogi",
+   "text_ja": "ミッドタウンから8分の乃木神社に参る。",
+   "text_en": "Walk 8 min from Midtown to Nogi Shrine.",
+   "src": [
+    "https://www.city.minato.tokyo.jp/akasakadobokutan/reiwa8/0516nogi.html"
+   ]
+  },
+  {
+   "id": "mh-almond",
+   "text_ja": "交差点のアマンドでリングシューとコーヒー。",
+   "text_en": "Ring choux and coffee at Almond on the crossing.",
+   "src": [
+    "https://getnavi.jp/gourmet/444722/"
+   ]
+  }
+ ]
+}

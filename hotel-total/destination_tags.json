@@ -48,6 +48,30 @@
   "kokura": ["osaka", 130, "shin"]
  },
  "hubs": {
+  "kochi": {
+   "en": "Kochi",
+   "ja": "高知"
+  },
+  "asahikawa": {
+   "en": "Asahikawa",
+   "ja": "旭川"
+  },
+  "miyako": {
+   "en": "Miyakojima",
+   "ja": "宮古島"
+  },
+  "wakkanai": {
+   "en": "Wakkanai",
+   "ja": "稚内"
+  },
+  "kushiro": {
+   "en": "Kushiro",
+   "ja": "釧路"
+  },
+  "ishigaki": {
+   "en": "Ishigaki",
+   "ja": "石垣"
+  },
   "tokyo": {
    "en": "Tokyo",
    "ja": "東京"
@@ -399,7 +423,7 @@
    "pop": 4,
    "from": [
     "sapporo",
-    90,
+    65,
     "train"
    ],
    "en": "Hokkaido's best-known hot-spring town, with the steaming Hell Valley",
@@ -413,7 +437,7 @@
    "pop": 3,
    "from": [
     "sapporo",
-    120,
+    104,
     "train"
    ],
    "en": "Lakeside hot springs facing a caldera lake and the active Mt Usu",
@@ -896,7 +920,8 @@
    "t": [
     "big-city"
    ],
-   "pop": 3
+   "pop": 3,
+   "town_type": "local"
   },
   "asakusabashi": {
    "t": [
@@ -1564,7 +1589,7 @@
    "pop": 3,
    "from": [
     "nagoya",
-    100,
+    98,
     "train"
    ],
    "en": "One of Japan's three famous hot springs, along the Hida River",
@@ -1707,7 +1732,8 @@
    "t": [
     "big-city"
    ],
-   "pop": 2
+   "pop": 2,
+   "town_type": "local"
   },
   "shin-imamiya": {
    "t": [
@@ -2459,7 +2485,7 @@
    "pop": 1,
    "from": [
     "fukuoka",
-    40,
+    36,
     "train"
    ],
    "en": "Quiet prefectural capital, near the Yoshinogari ancient site",
@@ -2769,6 +2795,1770 @@
    ],
    "en": "Base for the Yaeyama islands: coral, manta rays and Kabira Bay",
    "ja": "八重山の島々への拠点。サンゴ・マンタ・川平湾"
+  },
+  "nakameguro": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 3
+  },
+  "shimokitazawa": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 3
+  },
+  "kagurazaka": {
+   "t": [
+    "big-city",
+    "history"
+   ],
+   "pop": 3
+  },
+  "yanaka": {
+   "t": [
+    "big-city",
+    "history"
+   ],
+   "pop": 3
+  },
+  "jimbocho": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 2
+  },
+  "ochanomizu": {
+   "t": [
+    "big-city",
+    "history"
+   ],
+   "pop": 2
+  },
+  "ningyocho": {
+   "t": [
+    "big-city",
+    "history"
+   ],
+   "pop": 2
+  },
+  "shin-okubo": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 2,
+   "town_type": "local"
+  },
+  "omotesando": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 3
+  },
+  "nakano": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 2
+  },
+  "meguro": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 2
+  },
+  "monzen-nakacho": {
+   "t": [
+    "big-city",
+    "history"
+   ],
+   "pop": 2
+  },
+  "sugamo": {
+   "t": [
+    "big-city",
+    "history"
+   ],
+   "pop": 2
+  },
+  "tenma": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 3
+  },
+  "fukushima-osaka": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 2
+  },
+  "nakanoshima": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 2
+  },
+  "nippombashi": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 3
+  },
+  "tanimachi": {
+   "t": [
+    "big-city",
+    "history"
+   ],
+   "pop": 2
+  },
+  "bentencho": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 2
+  },
+  "tsuruhashi": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 2
+  },
+  "fushimi-inari": {
+   "t": [
+    "big-city",
+    "history"
+   ],
+   "pop": 4
+  },
+  "fushimi": {
+   "t": [
+    "big-city",
+    "history"
+   ],
+   "pop": 2
+  },
+  "kinkakuji": {
+   "t": [
+    "big-city",
+    "history"
+   ],
+   "pop": 3
+  },
+  "demachiyanagi": {
+   "t": [
+    "big-city",
+    "history"
+   ],
+   "pop": 2
+  },
+  "ohara": {
+   "t": [
+    "history",
+    "nature"
+   ],
+   "pop": 2,
+   "from": [
+    "kyoto",
+    60,
+    "bus"
+   ],
+   "ll": [
+    35.12,
+    135.834
+   ]
+  },
+  "kurama": {
+   "t": [
+    "history",
+    "nature"
+   ],
+   "pop": 2
+  },
+  "odori": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 4
+  },
+  "nakajima-koen": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 2
+  },
+  "maruyama": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 2
+  },
+  "meieki-fushimi": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 2
+  },
+  "meijo": {
+   "t": [
+    "big-city",
+    "history"
+   ],
+   "pop": 2
+  },
+  "motomachi-kobe": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 3
+  },
+  "harborland": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 2
+  },
+  "shin-kobe": {
+   "t": [
+    "big-city",
+    "history"
+   ],
+   "pop": 2
+  },
+  "nakasu": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 3
+  },
+  "ohori": {
+   "t": [
+    "big-city",
+    "history"
+   ],
+   "pop": 2
+  },
+  "momochi": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 2
+  },
+  "korinbo": {
+   "t": [
+    "big-city",
+    "history"
+   ],
+   "pop": 3,
+   "from": [
+    "kanazawa",
+    10,
+    "bus"
+   ],
+   "ll": [
+    36.562,
+    136.653
+   ]
+  },
+  "kotodai": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 2,
+   "en": "Zelkova-lined Jozenji-dori and the Kokubuncho nightlife area in central Sendai",
+   "ja": "けやき並木の定禅寺通と国分町の繁華街。仙台の中心"
+  },
+  "shuri": {
+   "t": [
+    "history"
+   ],
+   "pop": 3
+  },
+  "omoromachi": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 2
+  },
+  "new-chitose": {
+   "t": [],
+   "pop": 2,
+   "from": [
+    "sapporo",
+    36,
+    "train"
+   ],
+   "en": "Hotels at Hokkaido's main airport, for early or late flights",
+   "ja": "北海道の空の玄関口。早朝・深夜の便に"
+  },
+  "arita": {
+   "t": [
+    "history",
+    "day-trip-fukuoka"
+   ],
+   "pop": 2,
+   "en": "Porcelain town where Japanese porcelain began, with kilns and ceramic museums",
+   "ja": "日本の磁器の発祥の町。窯元と陶磁の美術館",
+   "from": [
+    "fukuoka",
+    78,
+    "train"
+   ]
+  },
+  "sakaiminato": {
+   "t": [
+    "history"
+   ],
+   "pop": 1,
+   "en": "Port town of Mizuki Shigeru's yokai statues, and ferries to the Oki Islands",
+   "ja": "水木しげるの妖怪の像が並ぶ港町。隠岐への船"
+  },
+  "mikuni": {
+   "t": [
+    "nature"
+   ],
+   "pop": 2,
+   "en": "Dramatic basalt sea cliffs of Tojinbo and an old harbour town",
+   "ja": "東尋坊の柱状節理の断崖と古い港町"
+  },
+  "tsuruoka": {
+   "t": [
+    "history",
+    "nature"
+   ],
+   "pop": 2,
+   "en": "Gateway to the Dewa Sanzan pilgrimage mountains; known for its local food culture",
+   "ja": "出羽三山の玄関口。食文化の町"
+  },
+  "fujiyoshida": {
+   "t": [
+    "nature",
+    "theme",
+    "day-trip-tokyo"
+   ],
+   "pop": 4,
+   "en": "The five-storey Chureito Pagoda view of Mt Fuji, Fuji-Q Highland and the Yoshida climbing trail",
+   "ja": "忠霊塔と富士山の眺め、富士急ハイランド、富士山の吉田口登山道"
+  },
+  "unazuki": {
+   "t": [
+    "onsen",
+    "nature"
+   ],
+   "pop": 2,
+   "from": [
+    "toyama",
+    70,
+    "train"
+   ],
+   "en": "Riverside hot springs at the start of the Kurobe Gorge Railway",
+   "ja": "黒部峡谷トロッコ電車の起点の温泉街"
+  },
+  "takaoka": {
+   "t": [
+    "history"
+   ],
+   "pop": 1,
+   "from": [
+    "toyama",
+    20,
+    "train"
+   ],
+   "en": "Bronze-casting city with a great Buddha and Zuiryu-ji temple; buses to Gokayama",
+   "ja": "銅器の町。高岡大仏と瑞龍寺、五箇山へのバス"
+  },
+  "wakura": {
+   "t": [
+    "onsen"
+   ],
+   "pop": 2,
+   "en": "Seaside hot-spring town on Nanao Bay in the Noto Peninsula",
+   "ja": "七尾湾に面した能登半島の温泉地"
+  },
+  "awara": {
+   "t": [
+    "onsen"
+   ],
+   "pop": 2,
+   "en": "Hot-spring town on the Hokuriku Shinkansen, near the Tojinbo cliffs",
+   "ja": "北陸新幹線の駅がある温泉地。東尋坊に近い"
+  },
+  "eiheiji": {
+   "t": [
+    "history"
+   ],
+   "pop": 2,
+   "en": "Head temple of Soto Zen in a cedar forest, with temple-stay options",
+   "ja": "杉木立の中の曹洞宗大本山。宿坊もある"
+  },
+  "tsuruga": {
+   "t": [
+    "history"
+   ],
+   "pop": 1,
+   "from": [
+    "kyoto",
+    53,
+    "train"
+   ],
+   "en": "Port city where the Hokuriku Shinkansen meets the line to Kyoto and Osaka",
+   "ja": "北陸新幹線と京都・大阪方面の特急の乗換駅のある港町"
+  },
+  "narai": {
+   "t": [
+    "history"
+   ],
+   "pop": 2,
+   "from": [
+    "matsumoto",
+    46,
+    "train"
+   ],
+   "en": "Long, well-preserved post town of the old Nakasendo road",
+   "ja": "中山道の宿場町。古い町並みが長く続く"
+  },
+  "suwa": {
+   "t": [
+    "onsen",
+    "history"
+   ],
+   "pop": 1,
+   "from": [
+    "matsumoto",
+    25,
+    "train"
+   ],
+   "en": "Lakeside hot springs near the Suwa Taisha shrines",
+   "ja": "諏訪湖畔の温泉。諏訪大社に近い"
+  },
+  "gujo": {
+   "t": [
+    "history"
+   ],
+   "pop": 2,
+   "from": [
+    "nagoya",
+    137,
+    "train"
+   ],
+   "en": "Castle town of canals and the summer-long Gujo Odori dance",
+   "ja": "水路の城下町。夏の郡上おどり"
+  },
+  "shuzenji": {
+   "t": [
+    "onsen",
+    "history"
+   ],
+   "pop": 2,
+   "en": "Riverside hot-spring town on the Izu Peninsula, centred on Shuzen-ji temple",
+   "ja": "伊豆半島の川沿いの温泉街。修禅寺が中心"
+  },
+  "shimoda": {
+   "t": [
+    "beach-island",
+    "history"
+   ],
+   "pop": 2,
+   "en": "White-sand beaches and the port where Commodore Perry landed",
+   "ja": "白い砂浜と、ペリーが来航した港"
+  },
+  "gotemba": {
+   "t": [
+    "nature",
+    "day-trip-tokyo"
+   ],
+   "pop": 2,
+   "en": "Premium outlet mall with Mt Fuji views at the foot of the mountain",
+   "ja": "富士山の眺めのアウトレットのある富士山麓の町"
+  },
+  "kashikojima": {
+   "t": [
+    "beach-island"
+   ],
+   "pop": 2,
+   "en": "Pearl-farming bays of Ise-Shima National Park",
+   "ja": "伊勢志摩国立公園の真珠の入り江"
+  },
+  "nagashima": {
+   "t": [
+    "theme",
+    "onsen",
+    "day-trip-nagoya"
+   ],
+   "pop": 2,
+   "from": [
+    "nagoya",
+    23,
+    "train"
+   ],
+   "en": "Nagashima Spa Land amusement park, an outlet mall and hot springs",
+   "ja": "遊園地ナガシマスパーランド・アウトレット・温泉"
+  },
+  "asuka": {
+   "t": [
+    "history",
+    "day-trip-osaka",
+    "day-trip-kyoto"
+   ],
+   "pop": 2,
+   "from": [
+    "kyoto",
+    86,
+    "train"
+   ],
+   "en": "Countryside of Japan's 7th-century capital: burial mounds and early temples, best by bicycle",
+   "ja": "7世紀の都の跡。古墳と古い寺を自転車で巡る里"
+  },
+  "takeda": {
+   "t": [
+    "history"
+   ],
+   "pop": 2,
+   "from": [
+    "kobe",
+    115,
+    "train"
+   ],
+   "en": "Hilltop castle ruins often seen above a sea of clouds in autumn",
+   "ja": "秋に雲海に浮かぶことで知られる山城の跡"
+  },
+  "nagahama": {
+   "t": [
+    "history",
+    "day-trip-kyoto"
+   ],
+   "pop": 2,
+   "from": [
+    "kyoto",
+    39,
+    "shin"
+   ],
+   "en": "Lakeside town of glass shops in old merchant houses, and boats to Chikubu Island",
+   "ja": "古い商家のガラス店が並ぶ湖畔の町。竹生島への船"
+  },
+  "yonago": {
+   "t": [
+    "onsen"
+   ],
+   "pop": 1,
+   "en": "Gateway to Kaike Onsen on the beach and Mt Daisen",
+   "ja": "海辺の皆生温泉と大山への玄関口"
+  },
+  "kurayoshi": {
+   "t": [
+    "onsen",
+    "history"
+   ],
+   "pop": 1,
+   "en": "White-walled storehouses and the radon hot springs of Misasa nearby",
+   "ja": "白壁土蔵群と、近くのラドン泉・三朝温泉"
+  },
+  "tamatsukuri": {
+   "t": [
+    "onsen"
+   ],
+   "pop": 2,
+   "from": [
+    "matsue",
+    8,
+    "train"
+   ],
+   "en": "One of Japan's oldest hot springs, famed for skin-smoothing water, near Matsue",
+   "ja": "日本最古級の美肌の湯。松江に近い"
+  },
+  "tsuwano": {
+   "t": [
+    "history"
+   ],
+   "pop": 2,
+   "from": [
+    "hiroshima",
+    113,
+    "shin"
+   ],
+   "en": "Small castle town of carp-filled canals and a red-torii shrine",
+   "ja": "鯉の泳ぐ掘割と赤い鳥居の神社の小さな城下町"
+  },
+  "kure": {
+   "t": [
+    "history"
+   ],
+   "pop": 2,
+   "from": [
+    "hiroshima",
+    40,
+    "train"
+   ],
+   "en": "Naval port city with the Yamato Museum",
+   "ja": "大和ミュージアムのある海軍の港町"
+  },
+  "iwakuni": {
+   "t": [
+    "history"
+   ],
+   "pop": 2,
+   "from": [
+    "hiroshima",
+    51,
+    "train"
+   ],
+   "en": "Five-arched Kintai Bridge below a hilltop castle",
+   "ja": "5連のアーチの錦帯橋と山上の城"
+  },
+  "yuda": {
+   "t": [
+    "onsen",
+    "history"
+   ],
+   "pop": 1,
+   "en": "Hot springs in Yamaguchi city, near the Ruriko-ji five-storey pagoda",
+   "ja": "山口市の温泉。瑠璃光寺五重塔に近い"
+  },
+  "naruto": {
+   "t": [
+    "nature"
+   ],
+   "pop": 2,
+   "en": "Whirlpools of the Naruto Strait and the Otsuka Museum of Art",
+   "ja": "鳴門の渦潮と大塚国際美術館"
+  },
+  "imabari": {
+   "t": [],
+   "pop": 2,
+   "from": [
+    "matsuyama",
+    77,
+    "train"
+   ],
+   "en": "Towel-making city at the Shikoku end of the Shimanami Kaido cycling route",
+   "ja": "しまなみ海道の四国側の起点。タオルの町"
+  },
+  "uchiko": {
+   "t": [
+    "history"
+   ],
+   "pop": 1,
+   "from": [
+    "matsuyama",
+    55,
+    "train"
+   ],
+   "en": "Merchant town of wax-makers' houses and the Uchiko-za kabuki theatre",
+   "ja": "木蝋の商家の町並みと芝居小屋・内子座"
+  },
+  "shimanto": {
+   "t": [
+    "nature"
+   ],
+   "pop": 2,
+   "en": "The Shimanto River, known for its low 'sinking' bridges, and river canoeing",
+   "ja": "沈下橋で知られる四万十川とカヌー"
+  },
+  "mojiko": {
+   "t": [
+    "history",
+    "day-trip-fukuoka"
+   ],
+   "pop": 2,
+   "from": [
+    "fukuoka",
+    36,
+    "shin"
+   ],
+   "en": "Retro port of early-20th-century buildings facing the Kanmon Strait",
+   "ja": "関門海峡に面した、大正時代の建物の残る港"
+  },
+  "yanagawa": {
+   "t": [
+    "history",
+    "day-trip-fukuoka"
+   ],
+   "pop": 2,
+   "en": "Canal town of punt boat rides and steamed eel",
+   "ja": "どんこ舟の川下りと、うなぎのせいろ蒸しの水郷",
+   "from": [
+    "fukuoka",
+    61,
+    "train"
+   ]
+  },
+  "takeo": {
+   "t": [
+    "onsen",
+    "history"
+   ],
+   "pop": 2,
+   "en": "Hot springs with a red vermilion gate, and a striking city library",
+   "ja": "朱色の楼門の温泉と、名の知られた図書館",
+   "from": [
+    "fukuoka",
+    54,
+    "train"
+   ]
+  },
+  "ureshino": {
+   "t": [
+    "onsen"
+   ],
+   "pop": 2,
+   "en": "Hot springs and green tea, with a stop on the Nishi-Kyushu Shinkansen",
+   "ja": "温泉と嬉野茶。西九州新幹線の駅がある",
+   "from": [
+    "fukuoka",
+    68,
+    "shin"
+   ]
+  },
+  "karatsu": {
+   "t": [
+    "history",
+    "day-trip-fukuoka"
+   ],
+   "pop": 2,
+   "from": [
+    "fukuoka",
+    83,
+    "train"
+   ],
+   "en": "Seaside castle town and gateway to the Yobuko morning market",
+   "ja": "海辺の城下町。呼子の朝市への玄関口"
+  },
+  "sasebo": {
+   "t": [],
+   "pop": 2,
+   "from": [
+    "nagasaki",
+    73,
+    "shin"
+   ],
+   "en": "Harbour city near the Kujukushima islands and Huis Ten Bosch",
+   "ja": "九十九島とハウステンボスに近い港町"
+  },
+  "shimabara": {
+   "t": [
+    "history"
+   ],
+   "pop": 1,
+   "from": [
+    "nagasaki",
+    88,
+    "train"
+   ],
+   "en": "Castle town with spring-fed canals at the foot of Mt Unzen",
+   "ja": "雲仙岳のふもとの、湧き水の流れる城下町"
+  },
+  "hitoyoshi": {
+   "t": [
+    "onsen",
+    "history"
+   ],
+   "pop": 1,
+   "en": "Hot-spring castle town on the Kuma River",
+   "ja": "球磨川沿いの温泉と城下町"
+  },
+  "aoshima": {
+   "t": [
+    "beach-island"
+   ],
+   "pop": 2,
+   "en": "Tiny shrine island ringed by wave-like rock formations, south of Miyazaki",
+   "ja": "鬼の洗濯板に囲まれた神社の小島。宮崎の南"
+  },
+  "obi": {
+   "t": [
+    "history"
+   ],
+   "pop": 1,
+   "en": "Small castle town of stone walls and samurai houses",
+   "ja": "石垣と武家屋敷の小さな城下町"
+  },
+  "kerama": {
+   "t": [
+    "beach-island",
+    "nature"
+   ],
+   "pop": 3,
+   "from": [
+    "naha",
+    50,
+    "ferry"
+   ],
+   "ll": [
+    26.2,
+    127.32
+   ],
+   "en": "Clear-water islands of a national park, reached by ferry from Naha",
+   "ja": "那覇から船で渡る、国立公園の透明な海の島々"
+  },
+  "taketomi": {
+   "t": [
+    "beach-island",
+    "history"
+   ],
+   "pop": 3,
+   "from": [
+    "ishigaki",
+    15,
+    "ferry"
+   ],
+   "ll": [
+    24.327,
+    124.088
+   ],
+   "en": "Tiny island of red-tiled houses and sandy lanes, 15 minutes by boat from Ishigaki",
+   "ja": "赤瓦の家と白い砂の道の小さな島。石垣から船で約15分"
+  },
+  "iriomote": {
+   "t": [
+    "nature",
+    "beach-island"
+   ],
+   "pop": 2,
+   "from": [
+    "ishigaki",
+    45,
+    "ferry"
+   ],
+   "ll": [
+    24.33,
+    123.81
+   ],
+   "en": "Jungle and mangrove island, a World Natural Heritage site, by boat from Ishigaki",
+   "ja": "ジャングルとマングローブの世界自然遺産の島。石垣から船"
+  },
+  "yomitan": {
+   "t": [
+    "beach-island"
+   ],
+   "pop": 2,
+   "ll": [
+    26.43,
+    127.72
+   ],
+   "en": "West-coast resort hotels around Cape Zanpa",
+   "ja": "残波岬の周りの西海岸のリゾートホテル"
+  },
+  "akan": {
+   "t": [
+    "onsen",
+    "nature"
+   ],
+   "pop": 2,
+   "from": [
+    "kushiro",
+    120,
+    "bus"
+   ],
+   "ll": [
+    43.434,
+    144.096
+   ],
+   "en": "Lakeside hot springs with an Ainu village, in Akan-Mashu National Park",
+   "ja": "アイヌコタンのある湖畔の温泉。阿寒摩周国立公園"
+  },
+  "hita": {
+   "t": [
+    "history",
+    "onsen"
+   ],
+   "pop": 1,
+   "from": [
+    "fukuoka",
+    82,
+    "train"
+   ],
+   "en": "Former shogunate town with the old Mameda-machi streets and riverside hot springs",
+   "ja": "天領の古い町並み・豆田町と川沿いの温泉"
+  },
+  "usa": {
+   "t": [
+    "history"
+   ],
+   "pop": 1,
+   "en": "Usa Jingu, head shrine of Japan's Hachiman shrines",
+   "ja": "全国の八幡宮の総本宮・宇佐神宮"
+  },
+  "choshi": {
+   "t": [
+    "nature"
+   ],
+   "pop": 1,
+   "en": "Fishing port and lighthouse cape at the eastern tip of the Kanto region",
+   "ja": "関東の東の端の漁港と灯台の岬"
+  },
+  "centrair": {
+   "t": [],
+   "pop": 1,
+   "from": [
+    "nagoya",
+    33,
+    "train"
+   ],
+   "en": "Hotels at Chubu Centrair Airport and the pottery town of Tokoname",
+   "ja": "中部国際空港のホテルと、焼き物の町・常滑"
+  },
+  "yonezawa": {
+   "t": [
+    "history"
+   ],
+   "pop": 1,
+   "from": [
+    "yamagata",
+    32,
+    "shin"
+   ],
+   "en": "Former castle town of the Uesugi clan, known for Yonezawa beef",
+   "ja": "上杉家の城下町。米沢牛"
+  },
+  "kamogawa": {
+   "t": [
+    "beach-island",
+    "theme"
+   ],
+   "pop": 1,
+   "from": [
+    "tokyo",
+    149,
+    "train"
+   ],
+   "en": "Pacific beach town of Kamogawa Sea World",
+   "ja": "鴨川シーワールドのある太平洋岸の町"
+  },
+  "takao": {
+   "t": [
+    "nature",
+    "day-trip-tokyo"
+   ],
+   "pop": 3,
+   "from": [
+    "tokyo",
+    66,
+    "train"
+   ],
+   "en": "Forested hiking mountain with a temple and cable car, about an hour from Shinjuku",
+   "ja": "寺とケーブルカーのある森の山。新宿から約1時間"
+  },
+  "yugawara": {
+   "t": [
+    "onsen"
+   ],
+   "pop": 2,
+   "en": "Quiet hot-spring town in a valley near Atami and Hakone",
+   "ja": "熱海と箱根に近い、谷あいの静かな温泉地"
+  },
+  "ouchijuku": {
+   "t": [
+    "history"
+   ],
+   "pop": 2,
+   "en": "Edo-period post town of thatched-roof houses in the Aizu mountains",
+   "ja": "茅葺き屋根の家が並ぶ会津の山あいの宿場町"
+  },
+  "naruko": {
+   "t": [
+    "onsen",
+    "nature"
+   ],
+   "pop": 2,
+   "from": [
+    "sendai",
+    106,
+    "train"
+   ],
+   "en": "Hot-spring town known for kokeshi dolls and the Naruko Gorge",
+   "ja": "こけしと鳴子峡で知られる温泉街"
+  },
+  "chichibu": {
+   "t": [
+    "nature",
+    "history",
+    "day-trip-tokyo"
+   ],
+   "pop": 2,
+   "from": [
+    "tokyo",
+    129,
+    "train"
+   ],
+   "en": "Mountain town of shrines and river scenery, reached by Seibu trains from Ikebukuro",
+   "ja": "神社と渓谷の山の町。池袋から西武線"
+  },
+  "nasu": {
+   "t": [
+    "nature",
+    "onsen"
+   ],
+   "pop": 2,
+   "en": "Highland resort of hot springs, farms and family attractions",
+   "ja": "温泉・牧場・家族向けの施設のある高原リゾート"
+  },
+  "isawa": {
+   "t": [
+    "onsen"
+   ],
+   "pop": 1,
+   "en": "Hot-spring town among vineyards and orchards east of Kofu",
+   "ja": "甲府の東、ぶどう畑と果樹園の中の温泉地"
+  },
+  "myoko": {
+   "t": [
+    "ski",
+    "onsen",
+    "nature"
+   ],
+   "pop": 2,
+   "en": "Snowy ski resorts and hot springs below Mt Myoko",
+   "ja": "妙高山のふもとのスキー場と温泉"
+  },
+  "kuramae": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 2
+  },
+  "kitasenju": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 2,
+   "town_type": "local"
+  },
+  "gotanda": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 2
+  },
+  "daikanyama": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 2
+  },
+  "sangenjaya": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 2
+  },
+  "koenji": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 2
+  },
+  "tsukiji": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 3
+  },
+  "toyosu": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 2
+  },
+  "kitashinchi": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 2
+  },
+  "hommachi": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 2
+  },
+  "gojo": {
+   "t": [
+    "big-city",
+    "history"
+   ],
+   "pop": 3
+  },
+  "yamashina": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 1
+  },
+  "ginkakuji": {
+   "t": [
+    "big-city",
+    "history"
+   ],
+   "pop": 3,
+   "from": [
+    "kyoto",
+    35,
+    "bus"
+   ],
+   "ll": [
+    35.027,
+    135.798
+   ]
+  },
+  "higashichaya": {
+   "t": [
+    "big-city",
+    "history"
+   ],
+   "pop": 3,
+   "from": [
+    "kanazawa",
+    10,
+    "bus"
+   ],
+   "ll": [
+    36.5725,
+    136.6666
+   ]
+  },
+  "sakai": {
+   "t": [
+    "history",
+    "day-trip-osaka"
+   ],
+   "pop": 2,
+   "from": [
+    "osaka",
+    37,
+    "train"
+   ],
+   "en": "UNESCO-listed keyhole-shaped burial mounds, knife workshops and the hometown of tea master Sen no Rikyu",
+   "ja": "世界遺産の前方後円墳、刃物の工房、千利休のふるさと"
+  },
+  "banpaku": {
+   "t": [
+    "theme",
+    "day-trip-osaka"
+   ],
+   "pop": 2,
+   "from": [
+    "osaka",
+    44,
+    "train"
+   ],
+   "en": "Expo '70 park with the Tower of the Sun and the EXPOCITY mall; monorail to Itami Airport",
+   "ja": "太陽の塔の万博記念公園と EXPOCITY。モノレールで伊丹空港へ"
+  },
+  "minoh": {
+   "t": [
+    "nature",
+    "day-trip-osaka"
+   ],
+   "pop": 2,
+   "from": [
+    "osaka",
+    46,
+    "train"
+   ],
+   "en": "Forest walk to Minoh Falls, famous for autumn leaves and maple-leaf tempura",
+   "ja": "紅葉ともみじの天ぷらで知られる箕面大滝への森の道"
+  },
+  "kisarazu": {
+   "t": [],
+   "pop": 1,
+   "from": [
+    "tokyo",
+    89,
+    "train"
+   ],
+   "en": "Bayside town at the Chiba end of the Aqua-Line, with an outlet mall",
+   "ja": "アクアラインの千葉側の湾岸の町。アウトレットがある"
+  },
+  "tateyama-chiba": {
+   "t": [
+    "beach-island"
+   ],
+   "pop": 1,
+   "from": [
+    "tokyo",
+    149,
+    "train"
+   ],
+   "en": "Beach town at the southern tip of the Boso Peninsula",
+   "ja": "房総半島の南端の海辺の町"
+  },
+  "sawara": {
+   "t": [
+    "history",
+    "day-trip-tokyo"
+   ],
+   "pop": 2,
+   "from": [
+    "tokyo",
+    98,
+    "train"
+   ],
+   "en": "Canal-side Edo-period merchant town near Narita Airport",
+   "ja": "成田空港に近い、川沿いの江戸の商家の町並み"
+  },
+  "izu-kogen": {
+   "t": [
+    "nature",
+    "onsen"
+   ],
+   "pop": 2,
+   "en": "Wooded highland of small museums, guesthouses and the grassy cone of Mt Omuro",
+   "ja": "小さな美術館とペンション、草におおわれた大室山の高原"
+  },
+  "obuse": {
+   "t": [
+    "history"
+   ],
+   "pop": 1,
+   "from": [
+    "nagano",
+    29,
+    "train"
+   ],
+   "en": "Small town of the Hokusai Museum and chestnut sweets, near Nagano",
+   "ja": "北斎館と栗菓子の小さな町。長野の近く"
+  },
+  "uno": {
+   "t": [],
+   "pop": 2,
+   "from": [
+    "okayama",
+    43,
+    "train"
+   ],
+   "en": "Ferry port for the art islands of Naoshima and Teshima",
+   "ja": "直島・豊島のアートの島々へのフェリーの港"
+  },
+  "yunogo": {
+   "t": [
+    "onsen"
+   ],
+   "pop": 1,
+   "from": [
+    "okayama",
+    90,
+    "train"
+   ],
+   "en": "Hot-spring town in the hills of northern Okayama",
+   "ja": "岡山県北部の山あいの温泉街"
+  },
+  "bizen": {
+   "t": [
+    "history"
+   ],
+   "pop": 1,
+   "from": [
+    "okayama",
+    41,
+    "train"
+   ],
+   "en": "Pottery village of Bizen ware kilns, near the historic Shizutani School",
+   "ja": "備前焼の窯元の町。旧閑谷学校の近く"
+  },
+  "takahashi": {
+   "t": [
+    "history"
+   ],
+   "pop": 1,
+   "from": [
+    "okayama",
+    56,
+    "train"
+   ],
+   "en": "Castle town below Japan's highest original mountain-top castle",
+   "ja": "日本で最も高い所に建つ現存天守の山城の城下町"
+  },
+  "ako": {
+   "t": [
+    "history"
+   ],
+   "pop": 1,
+   "from": [
+    "kobe",
+    82,
+    "train"
+   ],
+   "en": "Castle town of the 47 Ronin story and old salt fields",
+   "ja": "忠臣蔵の城下町と塩田"
+  },
+  "sasayama": {
+   "t": [
+    "history",
+    "day-trip-osaka"
+   ],
+   "pop": 1,
+   "from": [
+    "osaka",
+    64,
+    "train"
+   ],
+   "en": "Castle town of merchant houses, black soybeans and wild-boar hotpot",
+   "ja": "商家の町並みと黒豆・ぼたん鍋の城下町"
+  },
+  "taketa": {
+   "t": [
+    "history"
+   ],
+   "pop": 1,
+   "en": "Mountain castle ruins of Oka Castle above an old castle town",
+   "ja": "岡城の山城の跡と城下町"
+  },
+  "kunisaki": {
+   "t": [
+    "history",
+    "nature"
+   ],
+   "pop": 1,
+   "ll": [
+    33.56,
+    131.73
+   ],
+   "en": "Rural peninsula of mountain temples and stone Buddhas, home to Oita Airport",
+   "ja": "山の寺と石仏の半島。大分空港がある"
+  },
+  "muroto": {
+   "t": [
+    "nature"
+   ],
+   "pop": 1,
+   "from": [
+    "kochi",
+    150,
+    "bus"
+   ],
+   "ll": [
+    33.245,
+    134.177
+   ],
+   "en": "Rugged UNESCO Global Geopark cape linked to the monk Kukai",
+   "ja": "空海ゆかりの、荒々しい世界ジオパークの岬"
+  },
+  "ashizuri": {
+   "t": [
+    "nature"
+   ],
+   "pop": 1,
+   "ll": [
+    32.725,
+    133.02
+   ],
+   "en": "Cape of sea cliffs and a lighthouse at Shikoku's southern tip",
+   "ja": "四国の南の端の断崖と灯台の岬"
+  },
+  "kawayu": {
+   "t": [
+    "onsen",
+    "nature"
+   ],
+   "pop": 1,
+   "en": "Strongly acidic hot springs near Lake Mashu and Lake Kussharo",
+   "ja": "摩周湖・屈斜路湖に近い強い酸性の温泉"
+  },
+  "onuma": {
+   "t": [
+    "nature"
+   ],
+   "pop": 1,
+   "from": [
+    "hakodate",
+    30,
+    "train"
+   ],
+   "en": "Lakes dotted with small islands below Mt Komagatake, near Hakodate",
+   "ja": "駒ヶ岳のふもとの小島の浮かぶ湖。函館の近く"
+  },
+  "shiraoi": {
+   "t": [
+    "history"
+   ],
+   "pop": 1,
+   "from": [
+    "sapporo",
+    75,
+    "train"
+   ],
+   "en": "Upopoy, the national museum and park of Ainu culture, by Lake Poroto",
+   "ja": "アイヌ文化の国立博物館と公園、ウポポイ。ポロト湖のほとり"
+  },
+  "rusutsu": {
+   "t": [
+    "ski",
+    "theme"
+   ],
+   "pop": 2,
+   "from": [
+    "sapporo",
+    120,
+    "bus"
+   ],
+   "ll": [
+    42.748,
+    140.9
+   ],
+   "en": "Ski resort and amusement park east of Niseko",
+   "ja": "ニセコの東のスキー場と遊園地のリゾート"
+  },
+  "kiroro": {
+   "t": [
+    "ski"
+   ],
+   "pop": 1,
+   "from": [
+    "sapporo",
+    90,
+    "bus"
+   ],
+   "ll": [
+    43.075,
+    140.985
+   ],
+   "en": "Deep-snow mountain ski resort near Otaru",
+   "ja": "小樽に近い雪の多い山のスキーリゾート"
+  },
+  "shikotsu": {
+   "t": [
+    "nature",
+    "onsen"
+   ],
+   "pop": 1,
+   "from": [
+    "sapporo",
+    90,
+    "bus"
+   ],
+   "ll": [
+    42.773,
+    141.405
+   ],
+   "en": "Clear caldera lake with hot springs, close to New Chitose Airport",
+   "ja": "新千歳空港に近い、温泉のある透明なカルデラ湖"
+  },
+  "sounkyo": {
+   "t": [
+    "onsen",
+    "nature"
+   ],
+   "pop": 1,
+   "from": [
+    "asahikawa",
+    110,
+    "bus"
+   ],
+   "ll": [
+    43.722,
+    142.95
+   ],
+   "en": "Hot-spring village in a gorge of sheer cliffs in Daisetsuzan National Park",
+   "ja": "大雪山国立公園の断崖の峡谷の温泉街"
+  },
+  "asahidake": {
+   "t": [
+    "onsen",
+    "nature"
+   ],
+   "pop": 1,
+   "from": [
+    "asahikawa",
+    90,
+    "bus"
+   ],
+   "ll": [
+    43.653,
+    142.8
+   ],
+   "en": "Hot springs at the ropeway to Hokkaido's highest peak",
+   "ja": "北海道最高峰へのロープウェイのふもとの温泉"
+  },
+  "rishiri": {
+   "t": [
+    "nature",
+    "beach-island"
+   ],
+   "pop": 1,
+   "from": [
+    "wakkanai",
+    100,
+    "ferry"
+   ],
+   "ll": [
+    45.18,
+    141.24
+   ],
+   "en": "Japan's northernmost islands: the cone of Mt Rishiri and the wildflowers of Rebun",
+   "ja": "日本最北の島々。利尻山と花の礼文島"
+  },
+  "nanjo": {
+   "t": [
+    "history",
+    "beach-island"
+   ],
+   "pop": 2,
+   "from": [
+    "naha",
+    60,
+    "bus"
+   ],
+   "ll": [
+    26.173,
+    127.827
+   ],
+   "en": "Southern coast of the sacred Sefa-utaki site and seaside cafés",
+   "ja": "聖地・斎場御嶽と海辺のカフェの南部の海岸"
+  },
+  "nago": {
+   "t": [
+    "beach-island"
+   ],
+   "pop": 2,
+   "from": [
+    "naha",
+    100,
+    "bus"
+   ],
+   "ll": [
+    26.592,
+    127.977
+   ],
+   "en": "Northern Okinawa's main town, a base for the Churaumi Aquarium and Yanbaru forest",
+   "ja": "沖縄北部の中心の町。美ら海水族館とやんばるの森への拠点"
+  },
+  "kouri": {
+   "t": [
+    "beach-island",
+    "history"
+   ],
+   "pop": 2,
+   "from": [
+    "naha",
+    140,
+    "bus"
+   ],
+   "ll": [
+    26.703,
+    128.023
+   ],
+   "en": "Bridge-linked island of turquoise water and the Nakijin Castle ruins",
+   "ja": "橋で渡る青い海の島と今帰仁城跡"
+  },
+  "koza": {
+   "t": [],
+   "pop": 1,
+   "from": [
+    "naha",
+    60,
+    "bus"
+   ],
+   "ll": [
+    26.334,
+    127.805
+   ],
+   "en": "Okinawa City's Koza, a base town of live-music bars and Eisa drumming",
+   "ja": "ライブハウスとエイサーのコザ（沖縄市）",
+   "town_type": "local"
+  },
+  "irabu": {
+   "t": [
+    "beach-island"
+   ],
+   "pop": 2,
+   "from": [
+    "miyako",
+    20,
+    "bus"
+   ],
+   "ll": [
+    24.83,
+    125.2
+   ],
+   "en": "Island reached by a 3.5 km bridge from Miyakojima, with Shimojishima Airport",
+   "ja": "宮古島から長い橋で渡る島。下地島空港がある"
+  },
+  "kohama": {
+   "t": [
+    "beach-island"
+   ],
+   "pop": 1,
+   "from": [
+    "ishigaki",
+    25,
+    "ferry"
+   ],
+   "ll": [
+    24.343,
+    123.98
+   ],
+   "en": "Small resort island between Ishigaki and Iriomote",
+   "ja": "石垣と西表の間の小さなリゾートの島"
+  },
+  "kumejima": {
+   "t": [
+    "beach-island"
+   ],
+   "pop": 1,
+   "from": [
+    "naha",
+    35,
+    "flight"
+   ],
+   "ll": [
+    26.34,
+    126.8
+   ],
+   "en": "Island known for the white sandbar of Hate-no-Hama",
+   "ja": "白い砂州・はての浜で知られる島"
+  },
+  "iki": {
+   "t": [
+    "beach-island",
+    "history"
+   ],
+   "pop": 1,
+   "from": [
+    "fukuoka",
+    65,
+    "ferry"
+   ],
+   "ll": [
+    33.78,
+    129.72
+   ],
+   "en": "Island of beaches, old shrines and barley shochu, an hour from Hakata by jetfoil",
+   "ja": "海と古い神社と麦焼酎の島。博多から高速船で約1時間"
+  },
+  "tsushima": {
+   "t": [
+    "nature",
+    "history"
+   ],
+   "pop": 1,
+   "from": [
+    "fukuoka",
+    35,
+    "flight"
+   ],
+   "ll": [
+    34.2,
+    129.29
+   ],
+   "en": "Forested border island closest to Korea",
+   "ja": "韓国に最も近い、森の多い国境の島"
+  },
+  "teshima": {
+   "t": [
+    "beach-island",
+    "history"
+   ],
+   "pop": 1,
+   "from": [
+    "takamatsu",
+    35,
+    "ferry"
+   ],
+   "ll": [
+    34.48,
+    134.08
+   ],
+   "en": "Quiet art island of the Teshima Art Museum and terraced rice fields",
+   "ja": "豊島美術館と棚田の静かなアートの島"
+  },
+  "oki": {
+   "t": [
+    "nature",
+    "beach-island"
+   ],
+   "pop": 1,
+   "ll": [
+    36.2,
+    133.32
+   ],
+   "en": "Remote islands of sea cliffs, a UNESCO Global Geopark",
+   "ja": "海の断崖の島々。ユネスコ世界ジオパーク"
+  },
+  "tanegashima": {
+   "t": [
+    "nature",
+    "beach-island"
+   ],
+   "pop": 1,
+   "from": [
+    "kagoshima",
+    95,
+    "ferry"
+   ],
+   "ll": [
+    30.73,
+    131.0
+   ],
+   "en": "Island of Japan's rocket launch site and surf beaches",
+   "ja": "ロケットの発射場とサーフィンの浜の島"
+  },
+  "yoron": {
+   "t": [
+    "beach-island"
+   ],
+   "pop": 1,
+   "from": [
+    "naha",
+    40,
+    "flight"
+   ],
+   "ll": [
+    27.04,
+    128.42
+   ],
+   "en": "Small coral island known for the Yurigahama sandbar",
+   "ja": "百合ヶ浜の砂州で知られる小さなサンゴの島"
+  },
+  "hachijojima": {
+   "t": [
+    "nature",
+    "onsen",
+    "beach-island"
+   ],
+   "pop": 1,
+   "from": [
+    "tokyo",
+    55,
+    "flight"
+   ],
+   "ll": [
+    33.11,
+    139.79
+   ],
+   "en": "Volcanic Tokyo island with hot springs, 55 minutes by air from Haneda",
+   "ja": "羽田から空路約55分の、温泉のある火山の東京の島"
+  },
+  "izu-oshima": {
+   "t": [
+    "nature",
+    "beach-island"
+   ],
+   "pop": 1,
+   "from": [
+    "tokyo",
+    105,
+    "ferry"
+   ],
+   "ll": [
+    34.75,
+    139.36
+   ],
+   "en": "Volcanic island of Mt Mihara and camellias, about two hours by fast boat from Tokyo",
+   "ja": "三原山と椿の火山の島。東京から高速船で約2時間"
+  },
+  "juso": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 2,
+   "town_type": "local"
+  },
+  "akabane": {
+   "t": [
+    "big-city"
+   ],
+   "pop": 2,
+   "town_type": "local"
   }
  }
 }

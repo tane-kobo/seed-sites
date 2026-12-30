@@ -1,0 +1,161 @@
+{
+ "tagline_ja": "世界有数のカルデラの中の町。草千里の草原、阿蘇神社の門前町の湧き水、外輪山からの眺め",
+ "tagline_en": "A town inside one of the world's great calderas: the Kusasenri grassland, spring water in the Aso Shrine town, and views from the caldera rim",
+ "intro_ja": "阿蘇は、東西約18km・南北約25kmのカルデラの中に町と田畑が広がる土地です。中央に中岳など阿蘇五岳がそびえ、北の外輪山の大観峰から全体を見下ろせます。JR阿蘇駅から産交バスで草千里へ、宮地駅の近くには阿蘇神社と湧き水の門前町があります。",
+ "intro_en": "Aso is a caldera roughly 18 km by 25 km with towns and rice fields on its floor. The Five Peaks of Aso, including Nakadake, rise in the middle, and Daikanbo on the northern rim looks over it all. From JR Aso Station Sanko buses climb to Kusasenri; near Miyaji Station are Aso Shrine and its spring-fed shrine town.",
+ "known_for": [
+  "nature",
+  "volcano",
+  "views",
+  "shrines"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "slow",
+  "night": "quiet",
+  "best_time_ja": "草原が緑の5〜8月、すすきの10〜11月。3月は野焼き",
+  "best_time_en": "Green grasslands May–August, pampas grass October–November; controlled grass burning in March"
+ },
+ "stay_if_ja": [
+  "朝の外輪山から雲海を見たい",
+  "内牧温泉に泊まってカルデラを回りたい"
+ ],
+ "stay_if_en": [
+  "Seeing the cloud sea from the caldera rim at dawn",
+  "Basing yourself at Uchinomaki Onsen to explore the caldera"
+ ],
+ "skip_if_ja": [
+  "火口を必ず見たい：噴火警戒レベル2の間は中岳の火口に近づけません（2026年12月）"
+ ],
+ "skip_if_en": [
+  "If seeing the crater is essential — at alert level 2 you can't approach Nakadake's crater (December 2026)"
+ ],
+ "highlights": [
+  {
+   "id": "kusasenri",
+   "name_ja": "草千里ヶ浜",
+   "name_en": "Kusasenri-ga-hama",
+   "type": "nature",
+   "desc_ja": "烏帽子岳の麓に広がる草原と池。馬に乗れ、背後で中岳が噴煙を上げます。阿蘇火山博物館が向かいにあります。",
+   "desc_en": "A grassy meadow and pond at the foot of Mt Eboshi, with horse rides and Nakadake smoking behind; the Aso Volcano Museum is opposite.",
+   "mins": 60,
+   "cost_ja": "散策は無料（乗馬は有料）",
+   "cost_en": "Free to walk (horse rides extra)",
+   "fee": 0,
+   "when_ja": "晴れた午前。冬は路面凍結",
+   "when_en": "Clear mornings; icy roads in winter",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Kusasenri Aso",
+   "wikipedia_en": "Mount Aso",
+   "lat": 32.8838,
+   "lon": 131.0603
+  },
+  {
+   "id": "nakadake",
+   "name_ja": "中岳火口",
+   "name_en": "Nakadake crater",
+   "type": "nature",
+   "desc_ja": "今も活動する中岳第一火口。噴火警戒レベル1の時は阿蘇山上ターミナルから火口シャトル（約5分）で縁まで行けます。2026年12月はレベル2で、火口から概ね1kmは立入禁止です。",
+   "desc_en": "Nakadake's active first crater. At alert level 1 a shuttle runs from the Asosanjo terminal to the rim (about 5 min); in December 2026 the level is 2 and the area within about 1 km is closed.",
+   "mins": 60,
+   "cost_ja": "火口シャトル800円（運行時）",
+   "cost_en": "Crater shuttle ¥800 (when running)",
+   "fee": 800,
+   "when_ja": "規制と火山ガスの情報を当日確かめます",
+   "when_en": "Check restrictions and gas warnings on the day",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Nakadake crater Aso",
+   "wikipedia_en": "Mount Aso",
+   "lat": 32.8846,
+   "lon": 131.0847
+  },
+  {
+   "id": "asojinja",
+   "name_ja": "阿蘇神社と門前町",
+   "name_en": "Aso Shrine and its shrine town",
+   "type": "culture",
+   "desc_ja": "2016年の熊本地震で倒れた楼門（1850年建立、重要文化財）が7年半かけて元の姿に戻りました。横参道の門前町商店街には「水基」と呼ばれる湧き水が36か所あります。",
+   "desc_en": "Its gate of 1850 (Important Cultural Property), felled by the 2016 earthquake, was rebuilt over seven and a half years. The shrine-town street along the side approach has 36 spring-water spouts called 'mizuki'.",
+   "mins": 60,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "門前町の店は日中",
+   "when_en": "Shrine-town shops open by day",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Aso Shrine",
+   "wikipedia_en": "Aso Shrine",
+   "lat": 32.9464,
+   "lon": 131.1162
+  },
+  {
+   "id": "daikanbo",
+   "name_ja": "大観峰",
+   "name_en": "Daikanbo",
+   "type": "viewpoint",
+   "desc_ja": "北外輪山の標高936mの展望所。阿蘇五岳とカルデラの町を見下ろし、晩秋の早朝は雲海が出ることがあります。",
+   "desc_en": "A 936 m lookout on the northern rim over the Five Peaks and caldera towns; late-autumn dawns can bring a sea of clouds.",
+   "mins": 40,
+   "cost_ja": "無料（駐車場無料）",
+   "cost_en": "Free (free parking)",
+   "fee": 0,
+   "when_ja": "雲海は秋〜冬の早朝",
+   "when_en": "Cloud seas on autumn–winter dawns",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Daikanbo Aso",
+   "wikipedia_en": "Mount Aso",
+   "lat": 33.007,
+   "lon": 131.0654
+  }
+ ],
+ "half_day": [
+  2,
+  0
+ ],
+ "budget": {
+  "lunch": [
+   1200,
+   2500
+  ],
+  "dinner": [
+   2500,
+   6000
+  ],
+  "drink": [
+   500,
+   800
+  ],
+  "cafe": [
+   500,
+   900
+  ]
+ },
+ "local_take_ja": "火口への立ち入りが規制されている間は、草千里が阿蘇山上の見学の中心になります。午後は門前町商店街の水基（湧き水の水場）をたどる散策が定番で、馬ロッケやあか牛串の店が並びます。いまきん食堂のあか牛丼は記名して順番を待つ方式で、待ち時間に阿蘇神社を参拝できます。",
+ "local_take_en": "While the crater is restricted, Kusasenri is the focus on the mountain. The afternoon walk follows the spring-water spouts of the Monzenmachi shopping street, lined with horse-meat croquette and akaushi skewer stands. Imakin's akaushi-don works on a name-and-wait list, leaving time to visit Aso Shrine.",
+ "good_to_know_ja": [
+  "阿蘇駅から草千里へは産交バス「阿蘇登山線」（約25分・1,000円）",
+  "2026年12月は噴火警戒レベル2。中岳火口から概ね1kmは立入禁止"
+ ],
+ "good_to_know_en": [
+  "Sanko Bus 'Aso Tozan Line' from Aso Station to Kusasenri (about 25 min, ¥1,000)",
+  "Alert level 2 in December 2026: no entry within about 1 km of Nakadake crater"
+ ],
+ "sources": [
+  "https://www.bushikaku.net/article/173318/",
+  "https://www.jma.go.jp/jma/press/2609/01b/asosan_20260901.html",
+  "https://www.data.jma.go.jp/vois/data/report/volinfo/VK20261225160000_503.html",
+  "https://sp.m.jiji.com/english/show/29996",
+  "https://www.city.aso.kumamoto.jp/files/uploads/2024/11/5-6.pdf",
+  "https://rurubu.jp/andmore/spot/80040111"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

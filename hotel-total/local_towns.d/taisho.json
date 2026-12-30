@@ -1,0 +1,112 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "order": 14,
+ "area": "bentencho",
+ "name_ja": "大正（リトル沖縄）",
+ "name_en": "Taisho (Little Okinawa)",
+ "kind_ja": "沖縄から移り住んだ人の街",
+ "kind_en": "Osaka's Okinawan community",
+ "hook_ja": "運河に囲まれた大阪市大正区は、沖縄出身の人とその家族が約4分の1を占めるといわれる街。平尾の商店街と大正駅の周りに沖縄料理と民謡酒場が並びます。",
+ "hook_en": "Ringed by canals, Osaka's Taisho ward is said to be about one-quarter people of Okinawan origin and their families; Okinawan restaurants and folk-music taverns line the Hirao arcade and the streets around Taisho Station.",
+ "lat": 34.6657,
+ "lon": 135.4794,
+ "history": [
+  {
+   "text_ja": "1883年に設立された大阪紡績（現・東洋紡）の工場に多くの沖縄出身者が働き、沖縄と大阪を結ぶ定期航路で、女性は紡績の女工に、男性は製材所の職工として移り住みました。三軒家公園には紡績工業発祥の地の碑があります。",
+   "text_en": "Many Okinawans worked at the Osaka Spinning Company mill (founded 1883, now Toyobo); with a regular ship service between Okinawa and Osaka, women came to work in the mills and men in the sawmills. A monument in Sangenya Park marks the birthplace of Japan's spinning industry.",
+   "src": [
+    "https://osaka-info.jp/local_journey/stopby-osaka/little-okinawa/",
+    "https://ryukyushimpo.jp/hae/entry-333146.html"
+   ]
+  },
+  {
+   "text_ja": "1935年に大正区沖縄県人会ができました。区長のコラムは、言葉や習慣の違いによる偏見があったこと、「リトル沖縄」という呼び方に反発もあったことを記しています。",
+   "text_en": "The Taisho Okinawa Prefectural Association was formed in 1935. A ward mayor's column records prejudice over language and customs, and some objection to the label 'Little Okinawa'.",
+   "src": [
+    "https://ryukyushimpo.jp/hae/entry-315782.html"
+   ]
+  }
+ ],
+ "enjoy": [
+  {
+   "text_ja": "平尾本通商店街（サンクス平尾）は全長約250m。守礼門の垂れ幕やシーサーを描いたシャッター、沖縄の食材の店があります。",
+   "text_en": "The Hirao Hondori arcade (Thanks Hirao) runs about 250 m, with Shureimon banners, shutters painted with shisa lions and Okinawan grocers.",
+   "src": [
+    "https://osaka-info.jp/local_journey/stopby-osaka/little-okinawa/"
+   ]
+  },
+  {
+   "text_ja": "大正駅の周りには沖縄料理店が多く、三線の生演奏が入る民謡酒場もあります。高架下の「いちゃりば」は1階に沖縄の食材の売り場があり、沖縄そば・てびちそばを出します。",
+   "text_en": "Around Taisho Station are many Okinawan restaurants, some with live sanshin folk music. Icharriba, under the tracks, has an Okinawan grocery on the ground floor and serves Okinawa soba and tebichi (pig's trotter) soba.",
+   "src": [
+    "https://www.walkerplus.com/article/107265/",
+    "https://tabelog.com/matome/16969/"
+   ]
+  }
+ ],
+ "hours": [
+  {
+   "text_ja": "商店街は昼間、民謡酒場は夜。店ごとに営業日が違うため、ライブのある日は店の案内で確かめます。",
+   "text_en": "The arcade is a daytime walk and the folk-music taverns come alive at night; live nights vary by venue, so check each one.",
+   "src": [
+    "https://www.walkerplus.com/article/107265/"
+   ]
+  }
+ ],
+ "access": {
+  "text_ja": "JR大阪環状線・地下鉄長堀鶴見緑地線の大正駅。平尾本通商店街は大正駅から南へ離れた所にあります。",
+  "text_en": "Taisho Station on the JR Loop Line and the Nagahori Tsurumi-ryokuchi subway. The Hirao arcade lies some distance south of the station.",
+  "src": [
+   "https://osaka-info.jp/local_journey/stopby-osaka/little-okinawa/",
+   "https://tetsudo-ch.com/12388316.html"
+  ]
+ },
+ "streets": [
+  {
+   "name_ja": "平尾本通商店街（サンクス平尾）",
+   "name_en": "Hirao Hondori arcade (Thanks Hirao)",
+   "text_ja": "全長約250m。大正区で沖縄の雰囲気が最も濃い通りとされます。",
+   "text_en": "About 250 m; considered the most Okinawan street in the ward.",
+   "src": [
+    "https://osaka-info.jp/local_journey/stopby-osaka/little-okinawa/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "icharriba",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "いちゃりば",
+   "name_en": "Icharriba",
+   "why_ja": "大正駅前の高架下の沖縄料理店。1階に沖縄の食材の売り場があります。",
+   "why_en": "Okinawan restaurant under the tracks by Taisho Station with an Okinawan grocery downstairs.",
+   "order_ja": "沖縄そば、てびちそば",
+   "order_en": "Okinawa soba, tebichi soba",
+   "station_ja": "JR 大正駅からすぐ（高架下）",
+   "station_en": "Right by JR Taisho Station, under the tracks",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.walkerplus.com/article/107265/",
+    "https://tabelog.com/matome/16969/"
+   ]
+  }
+ ],
+ "etiquette": [
+  {
+   "text_ja": "「リトル沖縄」という呼び名に地元の反発があったことが記録されています。暮らしの場として、住宅街の撮影は控えめにします。",
+   "text_en": "Local objection to the 'Little Okinawa' label is on record; this is a residential community, so keep photography of homes and people to a minimum.",
+   "src": [
+    "https://ryukyushimpo.jp/hae/entry-315782.html"
+   ]
+  },
+  {
+   "text_ja": "小さな民謡酒場や居酒屋では、「大人数で押しかけない」「カウンターの店の物に勝手に触れない」が基本のマナーとされます。",
+   "text_en": "At small taverns, basic manners are not to arrive as a large group and not to touch things on the counter.",
+   "src": [
+    "https://news.mynavi.jp/premium/article/liquor-4/"
+   ]
+  }
+ ]
+}

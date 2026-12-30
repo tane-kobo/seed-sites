@@ -1,0 +1,757 @@
+{
+ "town_ja": [
+  "阿蘇の北外輪山の外側、南小国町の田の原川の谷に約30軒の宿が集まる温泉地。宿は看板を控え、黒い板壁と雑木の植栽で町並みをそろえています。",
+  "名物は1枚で3つの宿の露天風呂に入れる木の「入湯手形」。冬は2026年12月19日〜2027年3月31日の夜（17:00〜21:30）、約300個の鞠灯篭が川沿いを照らす「湯あかり」。",
+  "食べ歩きはパティスリー麓のジャージーシュークリームと、黒川のどら焼き。昼は豆腐料理やそば、周辺の高原であか牛。"
+ ],
+ "town_en": [
+  "About 30 inns gathered in the Tanoharu River valley in Minamioguni, just outside Aso's northern caldera rim. Signs are kept low and the inns share dark timber walls and natural planting.",
+  "The famous thing is the wooden 'nyuto tegata' pass for three inns' open-air baths. In winter (19 Dec 2026–31 Mar 2027, 17:00–21:30) about 300 ball-shaped lanterns light the riverside for 'Yuakari'.",
+  "Snack on Patisserie Roku's Jersey-milk cream puffs and Kurokawa dorayaki; lunch is tofu dishes or soba, and Aso akaushi beef on the plateau nearby."
+ ],
+ "sight_notes": {
+  "tegata": {
+   "tip_ja": "手形は旅館組合の案内所や加盟の宿で買えます。3湯めぐるなら半日。2022年から3つのうち1つを飲食・土産に使えます。",
+   "tip_en": "Buy the pass at the inn association's information centre or participating inns; three baths take half a day. Since 2022 one of the three can be spent on food or souvenirs.",
+   "miss_ja": "手形が使えない宿もあります（例：深山山荘）。日帰りの受付時間も宿ごとに違うので、入る前に入口の表示を見ます。",
+   "miss_en": "Not every inn takes it (Miyama Sanso doesn't, for one), and day-bathing hours vary — check the sign at each door.",
+   "src": [
+    "https://www.walkerplus.com/article/1265332/",
+    "https://sp.jorudan.co.jp/onsen/news/jrd_220627_1/",
+    "https://www.asoview.com/note/5693/"
+   ]
+  },
+  "shinmeikan": {
+   "tip_ja": "洞窟風呂は女性専用と混浴があります。日帰りは500円、8:30〜21:00。",
+   "tip_en": "There's a women-only cave bath and a mixed one; day entry ¥500, 8:30–21:00.",
+   "miss_ja": "兄弟宿の「山みず木」は川沿いの開放的な露天風呂で、手形も使えます。",
+   "miss_en": "Sister inn Yamamizuki has a broad riverside outdoor bath and also takes the pass.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040257",
+    "https://www.asoview.com/note/5693/"
+   ]
+  },
+  "jizodo": {
+   "tip_ja": "湯あかりは17:00〜21:30。設置場所は丸鈴橋〜川端通り、やまびこ旅館付近、べっちん館、黒川温泉バス停、明神様。",
+   "tip_en": "Lanterns are lit 17:00–21:30 at Marusuzu Bridge–Kawabata-dori, near Yamabiko Ryokan, at Betchinkan, the Kurokawa Onsen bus stop and the Myojin shrine.",
+   "src": [
+    "https://sp.jorudan.co.jp/onsen/news/jrd_261224_8/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "manganji",
+   "band": "30",
+   "name_ja": "満願寺温泉の川湯",
+   "name_en": "Manganji Onsen river bath",
+   "short_ja": "満願寺温泉",
+   "short_en": "Manganji",
+   "kind_label_ja": "川べりの共同露天風呂",
+   "kind_label_en": "Riverside communal bath",
+   "lat": 33.0797,
+   "lon": 131.0936,
+   "min": 15,
+   "what_ja": "満願寺川の一角にある小さな露天風呂。川に面した浴槽にかけ流しの湯が満ち、脱衣棚は屋外にあります。",
+   "what_en": "A tiny open-air bath set into the Manganji River, filled with free-flowing spring water; the clothes shelf is outdoors.",
+   "do_ja": [
+    "湯銭箱に200円を入れて入る（24時間・無休）",
+    "近くの満願寺温泉共同浴場"
+   ],
+   "do_en": [
+    "Drop ¥200 in the box and get in (24 hours, every day)",
+    "The nearby Manganji communal bathhouse"
+   ],
+   "route_ja": "黒川温泉から車で約15分。産交バスの「満願寺入口」停留所もあります",
+   "route_en": "About 15 min by car from Kurokawa; there's also a Sanko Bus stop 'Manganji Iriguchi'",
+   "freq_ja": "バスは少ないので車かタクシー",
+   "freq_en": "Few buses — car or taxi",
+   "last_ja": "道路から見える場所なので、入るには勇気がいります",
+   "last_en": "It's visible from the road — bathing takes nerve",
+   "cost_ja": "協力金200円",
+   "cost_en": "¥200 contribution",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 200,
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040234",
+    "https://onsen.nifty.com/manganji-onsen/"
+   ]
+  },
+  {
+   "id": "yufuin",
+   "band": "day",
+   "area": "yufuin",
+   "name_ja": "由布院",
+   "name_en": "Yufuin",
+   "short_ja": "由布院",
+   "short_en": "Yufuin",
+   "kind_label_ja": "由布岳の麓の温泉町",
+   "kind_label_en": "Spa town below Mt Yufu",
+   "lat": 33.2633,
+   "lon": 131.3551,
+   "min": 100,
+   "what_ja": "金鱗湖と湯の坪街道の温泉町。九州横断バスで黒川温泉とつながります。",
+   "what_en": "The spa town of Lake Kinrin and Yunotsubo-kaido, linked to Kurokawa by the Kyushu Odan Bus.",
+   "do_ja": [
+    "金鱗湖の朝霧",
+    "湯の坪街道の食べ歩き"
+   ],
+   "do_en": [
+    "Morning mist on Lake Kinrin",
+    "Snacks on Yunotsubo-kaido"
+   ],
+   "route_ja": "九州横断バスで瀬の本・牧の戸峠を経て由布院駅前バスセンターへ",
+   "route_en": "Kyushu Odan Bus via Senomoto and Makinoto Pass to Yufuin Station bus centre",
+   "freq_ja": "1日3便程度",
+   "freq_en": "About 3 a day",
+   "last_ja": "便が少ないので予約・時刻を先に",
+   "last_en": "Few runs — book and check times first",
+   "cost_ja": "区間で違います",
+   "cost_en": "By section",
+   "season_ja": "通年（冬は凍結で運休もあり得ます）",
+   "season_en": "Year-round (winter ice may cancel runs)",
+   "yen": 3000,
+   "src": [
+    "https://skyticket.jp/guide/502502/",
+    "https://mb.jorudan.co.jp/os/blim/kmj/0961/"
+   ]
+  },
+  {
+   "id": "makinoto",
+   "band": "90",
+   "name_ja": "牧ノ戸峠（くじゅう連山）",
+   "name_en": "Makinoto Pass (Kuju range)",
+   "short_ja": "牧ノ戸峠",
+   "short_en": "Makinoto",
+   "kind_label_ja": "九州本土の最高峰への登山口",
+   "kind_label_en": "Trailhead for Kyushu's highest peaks",
+   "lat": 33.0963,
+   "lon": 131.2083,
+   "min": 30,
+   "what_ja": "くじゅう連山の主な登山口。長者原へは車で約10分（5.7km）、ふもとにタデ原湿原。",
+   "what_en": "The main trailhead for the Kuju range; Chojabaru and the Tadewara wetland are about 10 min (5.7 km) further by car.",
+   "do_ja": [
+    "沓掛山まで歩いて連山を眺める",
+    "長者原のタデ原湿原の木道"
+   ],
+   "do_en": [
+    "Walk up to Kutsukakeyama for the view",
+    "Boardwalks of the Tadewara wetland at Chojabaru"
+   ],
+   "route_ja": "車で瀬の本経由。九州横断バスの「牧の戸峠」停留所もあります",
+   "route_en": "By car via Senomoto; the Kyushu Odan Bus has a 'Makinoto-toge' stop",
+   "freq_ja": "バスは1日3便程度",
+   "freq_en": "About 3 buses a day",
+   "last_ja": "山の天気は変わりやすい。冬は凍結",
+   "last_en": "Mountain weather changes fast; icy in winter",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "5〜6月のミヤマキリシマ、10月の紅葉",
+   "season_en": "Azaleas May–June, autumn colour October",
+   "yen": 0,
+   "src": [
+    "https://www.env.go.jp/nature/nationalparks/list/aso-kuju/course/10/",
+    "https://skyticket.jp/guide/502502/"
+   ]
+  },
+  {
+   "id": "daikanbo",
+   "band": "90",
+   "name_ja": "大観峰",
+   "name_en": "Daikanbo",
+   "short_ja": "大観峰",
+   "short_en": "Daikanbo",
+   "kind_label_ja": "阿蘇の外輪山の展望所",
+   "kind_label_en": "Aso caldera-rim lookout",
+   "lat": 33.007,
+   "lon": 131.0654,
+   "min": 40,
+   "what_ja": "阿蘇の北外輪山の標高936mの展望所。カルデラの町と阿蘇五岳を見下ろし、晩秋の早朝は雲海が出ることがあります。",
+   "what_en": "A 936 m lookout on Aso's northern rim over the caldera towns and the Five Peaks; sea-of-cloud mornings in late autumn.",
+   "do_ja": [
+    "雲海（秋〜冬の早朝、阿蘇市観光協会のライブカメラで確認）",
+    "茶店（8:30〜17:00）"
+   ],
+   "do_en": [
+    "Sea of clouds on autumn–winter dawns (check the Aso tourism live camera)",
+    "Tea house (8:30–17:00)"
+   ],
+   "route_ja": "車で小国経由。JR阿蘇駅からは車で約30分",
+   "route_en": "By car via Oguni; about 30 min by car from JR Aso Station",
+   "freq_ja": "車かタクシー",
+   "freq_en": "Car or taxi",
+   "last_ja": "冬は凍結。早朝の雲海狙いは前日に天気を確かめます",
+   "last_en": "Icy in winter; check the forecast the night before for cloud-sea mornings",
+   "cost_ja": "無料（駐車場300台無料）",
+   "cost_en": "Free (300 free parking spaces)",
+   "season_ja": "雲海は秋〜冬",
+   "season_en": "Cloud seas autumn–winter",
+   "yen": 0,
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040111",
+    "https://www.gltjp.com/ja/directory/item/12805/"
+   ]
+  },
+  {
+   "id": "tsuetate",
+   "band": "90",
+   "name_ja": "杖立温泉",
+   "name_en": "Tsuetate Onsen",
+   "short_ja": "杖立温泉",
+   "short_en": "Tsuetate",
+   "kind_label_ja": "鯉のぼりの谷の温泉",
+   "kind_label_en": "Spa valley of carp streamers",
+   "lat": 33.1836,
+   "lon": 131.0342,
+   "min": 40,
+   "what_ja": "杖立川の谷にある温泉街。春は川の上に鯉のぼりが泳ぎます（近年はGWを避けて3〜4月）。",
+   "what_en": "A spa town in the Tsuetate River gorge; in spring carp streamers fly over the river (recently held March–April to avoid Golden Week).",
+   "do_ja": [
+    "鯉のぼり祭り（2026年は3月28日〜4月23日）",
+    "細い路地の「背戸屋」を歩く"
+   ],
+   "do_en": [
+    "Carp streamer festival (28 March–23 April in 2026)",
+    "Wander the narrow back alleys ('sedoya')"
+   ],
+   "route_ja": "福岡〜黒川温泉の九州産交バスが杖立を経由します",
+   "route_en": "The Kyushu Sanko Fukuoka–Kurokawa bus stops at Tsuetate",
+   "freq_ja": "高速バスは1日数本（予約制）",
+   "freq_en": "A few highway buses a day (reserved)",
+   "last_ja": "帰りの便を先に予約します",
+   "last_en": "Reserve the return bus first",
+   "cost_ja": "祭りは入場無料",
+   "cost_en": "Festival free",
+   "season_ja": "3〜4月の鯉のぼり",
+   "season_en": "Carp streamers March–April",
+   "yen": 0,
+   "src": [
+    "https://iko-yo.net/events/420269",
+    "https://www.bushikaku.net/bus/2711275/"
+   ]
+  },
+  {
+   "id": "aso",
+   "band": "90",
+   "area": "aso",
+   "name_ja": "阿蘇",
+   "name_en": "Aso",
+   "short_ja": "阿蘇",
+   "short_en": "Aso",
+   "kind_label_ja": "火口と草千里",
+   "kind_label_en": "Crater and grasslands",
+   "lat": 32.95,
+   "lon": 131.121,
+   "min": 60,
+   "what_ja": "世界有数のカルデラ。中岳の火口と草千里ヶ浜。",
+   "what_en": "One of the world's great calderas: Nakadake crater and the Kusasenri grassland.",
+   "do_ja": [
+    "中岳火口（規制は当日確かめます）",
+    "草千里ヶ浜"
+   ],
+   "do_en": [
+    "Nakadake crater (check the day's restrictions)",
+    "Kusasenri"
+   ],
+   "route_ja": "九州横断バスで阿蘇駅方面へ",
+   "route_en": "Kyushu Odan Bus toward Aso Station",
+   "freq_ja": "1日3便程度",
+   "freq_en": "About 3 a day",
+   "last_ja": "バスの本数が少ないので、行きと帰りの時刻を先に決めます",
+   "last_en": "Few buses — fix both legs before you go",
+   "cost_ja": "バス代は区間で違います",
+   "cost_en": "Bus fare depends on the section",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 2000,
+   "src": [
+    "https://skyticket.jp/guide/502502/"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "akaushi",
+   "name_ja": "あか牛",
+   "name_en": "Akaushi beef",
+   "what_ja": "阿蘇の草原で放牧される褐毛和種。赤身が多くさっぱりしています。",
+   "what_en": "Brown Wagyu grazed on the Aso grasslands — lean and clean-tasting.",
+   "order_ja": "あか牛丼、ステーキ",
+   "order_en": "Akaushi rice bowl or steak",
+   "where_ja": "瀬の本高原の「八菜家」（車で約15分）や温泉街の食事処",
+   "where_en": "Yasaiya on Senomoto Plateau (about 15 min by car) and eateries in town",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tabelog.com/matome/33062/",
+    "https://rurubu.jp/andmore/article/23656"
+   ]
+  },
+  {
+   "id": "tofu",
+   "name_ja": "豆腐料理",
+   "name_en": "Tofu cuisine",
+   "what_ja": "県産大豆と天然にがり、筑後川の源流の水で作る豆腐。",
+   "what_en": "Tofu made with Kumamoto soybeans, natural nigari and headwater from the Chikugo River.",
+   "order_ja": "豆腐の御膳",
+   "order_en": "A tofu set meal",
+   "where_ja": "とうふ吉祥",
+   "where_en": "Tofu Kissho",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tabelog.com/matome/33062/",
+    "https://kinarino.jp/cat8/28747"
+   ]
+  },
+  {
+   "id": "soba",
+   "name_ja": "そば",
+   "name_en": "Soba",
+   "what_ja": "黒川温泉へ向かう道は「蕎麦街道」と呼ばれ、そば屋が点在します。",
+   "what_en": "The roads around Kurokawa are known as the 'Soba Kaido', dotted with soba houses.",
+   "order_ja": "ざるそば",
+   "order_en": "Zaru soba",
+   "where_ja": "温泉街の周りの道沿い",
+   "where_en": "Along the roads around town",
+   "season_ja": "新そばは秋",
+   "season_en": "New-crop soba in autumn",
+   "src": [
+    "https://tabelog.com/matome/33062/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "roku",
+   "cat": "sweets",
+   "name_ja": "パティスリー麓",
+   "name_en": "Patisserie Roku",
+   "why_ja": "温泉街の古民家風の洋菓子店。阿蘇小国のジャージー牛乳と南阿蘇の卵「蘇陽の月」のシュークリームで知られます。",
+   "why_en": "A farmhouse-style patisserie in town, known for cream puffs made with Aso-Oguni Jersey milk and Minami-Aso eggs.",
+   "order_ja": "ジャージーシュークリーム",
+   "order_en": "Jersey cream puff",
+   "hours_ja": "9:00〜18:00",
+   "hours_en": "9:00–18:00",
+   "closed_ja": "不定休（火曜とする掲載も）",
+   "closed_en": "Irregular (some listings say Tuesdays)",
+   "station_ja": "黒川温泉バス停から徒歩圏",
+   "station_en": "Walkable from the Kurokawa Onsen bus stop",
+   "src": [
+    "https://tabiiro.jp/gourmet/s/312073-aso-kurokawa-roku/",
+    "https://kinarino.jp/cat8/28747"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "dora",
+   "cat": "sweets",
+   "name_ja": "黒川温泉のどら焼き店",
+   "name_en": "Kurokawa dorayaki shop",
+   "why_ja": "和菓子店から始まったテイクアウト専門のどら焼き店。手焼きの皮に餡と大福を挟んだ「どらどらバーガー」が主力で、夕方に売り切れることも。",
+   "why_en": "A takeaway dorayaki shop that grew out of a wagashi maker; its 'Dora-dora burger' sandwiches bean paste and a daifuku in hand-griddled pancakes, often sold out by late afternoon.",
+   "order_ja": "どらどらバーガー",
+   "order_en": "Dora-dora burger",
+   "station_ja": "温泉街の中（南小国町黒川温泉6612-2）",
+   "station_en": "In the town (6612-2 Kurokawa Onsen)",
+   "src": [
+    "https://tabelog.com/matome/22953/",
+    "https://kinarino.jp/cat8/28747"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "kissho",
+   "cat": "food",
+   "name_ja": "とうふ吉祥",
+   "name_en": "Tofu Kissho",
+   "why_ja": "昔ながらの製法の豆腐店が営む料理店。",
+   "why_en": "A restaurant run by a traditional tofu maker.",
+   "order_ja": "豆腐の御膳",
+   "order_en": "Tofu set meal",
+   "hours_ja": "10:30〜21:00（L.O.、掲載による）",
+   "hours_en": "10:30–21:00 last order (per listings)",
+   "closed_ja": "不定休",
+   "closed_en": "Irregular",
+   "station_ja": "温泉街の入口（満願寺6600-2）",
+   "station_en": "At the town entrance",
+   "src": [
+    "https://kinarino.jp/cat8/28747",
+    "https://tabelog.com/matome/33062/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "yasaiya",
+   "cat": "food",
+   "name_ja": "八菜家",
+   "name_en": "Yasaiya",
+   "why_ja": "瀬の本高原の農場レストラン。自家農園の野菜と放牧あか牛。",
+   "why_en": "A farm restaurant on Senomoto Plateau serving its own vegetables and grass-fed akaushi beef.",
+   "order_ja": "あか牛の料理",
+   "order_en": "Akaushi dishes",
+   "station_ja": "黒川温泉から車で約15分",
+   "station_en": "About 15 min by car from Kurokawa",
+   "src": [
+    "https://tabelog.com/matome/33062/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  }
+ ],
+ "calendar": [
+  {
+   "id": "yuakari",
+   "months": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "name_ja": "湯あかり",
+   "name_en": "Yuakari lanterns",
+   "when_ja": "2026年12月19日〜2027年3月31日、17:00〜21:30",
+   "when_en": "19 Dec 2026–31 Mar 2027, 17:00–21:30",
+   "what_ja": "放置竹林の竹で作った鞠灯篭約300個と筒灯篭が川沿いを照らします。",
+   "what_en": "About 300 ball lanterns and tube lanterns, made from bamboo cleared from neglected groves, light the riverside.",
+   "src": [
+    "https://sp.jorudan.co.jp/onsen/news/jrd_261224_8/",
+    "https://resemom.jp/release/prtimes/20251227/167454.html"
+   ]
+  },
+  {
+   "id": "koinobori",
+   "months": [
+    3,
+    4
+   ],
+   "name_ja": "杖立温泉の鯉のぼり",
+   "name_en": "Tsuetate carp streamers",
+   "when_ja": "3月下旬〜4月下旬（2026年は3月28日〜4月23日）",
+   "when_en": "Late March–late April (28 Mar–23 Apr in 2026)",
+   "what_ja": "近年はGWの混雑を避けて日程を早めています。",
+   "what_en": "Recently moved earlier to avoid Golden Week crowds.",
+   "src": [
+    "https://iko-yo.net/events/420269"
+   ]
+  },
+  {
+   "id": "shinryoku",
+   "months": [
+    5,
+    6
+   ],
+   "name_ja": "新緑とミヤマキリシマ",
+   "name_en": "Fresh green and Kuju azaleas",
+   "when_ja": "5〜6月",
+   "when_en": "May–June",
+   "what_ja": "くじゅう連山のミヤマキリシマが咲きます。",
+   "what_en": "Miyama-kirishima azaleas bloom on the Kuju range.",
+   "src": [
+    "https://www.env.go.jp/nature/nationalparks/list/aso-kuju/course/10/"
+   ]
+  },
+  {
+   "id": "unkai",
+   "months": [
+    10,
+    11,
+    12
+   ],
+   "name_ja": "大観峰の雲海",
+   "name_en": "Daikanbo cloud sea",
+   "when_ja": "秋〜冬の早朝",
+   "when_en": "Autumn–winter dawns",
+   "what_ja": "阿蘇のカルデラを雲が埋めます。",
+   "what_en": "Clouds fill the Aso caldera.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040111"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "bus",
+   "text_ja": "鉄道はありません。福岡からの九州産交バスと九州横断バスは本数が少なく予約制の便もあるので、行きと帰りを先に押さえます。",
+   "text_en": "No railway. Kyushu Sanko buses from Fukuoka and the Kyushu Odan Bus are few and partly reserved-only — book both legs first.",
+   "src": [
+    "https://www.bushikaku.net/bus/2520880/",
+    "https://skyticket.jp/guide/502502/"
+   ]
+  },
+  {
+   "id": "tegata",
+   "text_ja": "入湯手形は使えない宿もあり、日帰りの受付時間も宿ごとに違います（例：黒川荘は最終受付20:30）。",
+   "text_en": "Some inns don't take the tegata, and day-bathing hours differ (Kurokawaso's last entry is 20:30, for example).",
+   "src": [
+    "https://www.asoview.com/note/5693/",
+    "https://www.yukoyuko.net/onsen/spot/s0001159"
+   ]
+  },
+  {
+   "id": "winter",
+   "text_ja": "冬は阿蘇・くじゅうの高原の道が凍ります。車ならスタッドレスかチェーン。",
+   "text_en": "Plateau roads around Aso and Kuju freeze in winter — winter tyres or chains if driving.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040111"
+   ]
+  },
+  {
+   "id": "towel",
+   "text_ja": "宿の露天風呂には混浴もあります（新明館の洞窟風呂など）。女性専用の時間・風呂を確かめます。",
+   "text_en": "Some inn baths are mixed (such as Shinmeikan's cave bath) — check for women-only baths or hours.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040257"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "手形で3湯めぐり",
+   "title_en": "Three baths on one pass",
+   "steps": [
+    {
+     "t": "11:00",
+     "x_ja": "バスで着き、旅館組合の案内所で入湯手形",
+     "x_en": "Arrive by bus; buy a tegata at the information centre"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "1湯目：新明館の洞窟風呂",
+     "x_en": "Bath 1: Shinmeikan's cave bath"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "とうふ吉祥で昼",
+     "x_en": "Lunch at Tofu Kissho"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "2湯目：山みず木の川沿いの露天",
+     "x_en": "Bath 2: Yamamizuki's riverside bath"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "パティスリー麓のシュークリーム",
+     "x_en": "Cream puff at Patisserie Roku"
+    },
+    {
+     "t": "16:00",
+     "x_ja": "3湯目：黒川荘のびょうぶ岩の露天",
+     "x_en": "Bath 3: Kurokawaso's outdoor bath below the 'folding-screen rock'"
+    }
+   ],
+   "src": [
+    "https://www.walkerplus.com/article/1265332/",
+    "https://rurubu.jp/andmore/spot/80040257",
+    "https://www.asoview.com/note/5693/"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "車で小国郷と高原を回る",
+   "title_en": "By car: Oguni and the plateau",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "鍋ヶ滝（9時から、300円）",
+     "x_en": "Nabegataki Falls (from 9:00, ¥300)"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "大観峰で阿蘇のカルデラ",
+     "x_en": "Daikanbo over the caldera"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "瀬の本高原の八菜家であか牛",
+     "x_en": "Akaushi at Yasaiya, Senomoto"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "牧ノ戸峠から沓掛山まで歩く",
+     "x_en": "Walk from Makinoto Pass up Kutsukakeyama"
+    },
+    {
+     "t": "17:00",
+     "x_ja": "黒川温泉の宿へ。夜は湯あかり（冬）",
+     "x_en": "Back to the inn; lanterns in winter"
+    }
+   ],
+   "src": [
+    "https://www.nta.co.jp/media/tripa/articles/gF6wH",
+    "https://rurubu.jp/andmore/spot/80040111",
+    "https://tabelog.com/matome/33062/",
+    "https://sp.jorudan.co.jp/onsen/news/jrd_261224_8/"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "冬の夜：湯あかりを歩く",
+   "title_en": "Winter night: the lanterns",
+   "steps": [
+    {
+     "t": "17:00",
+     "x_ja": "点灯。丸鈴橋から川端通りへ",
+     "x_en": "Lights on; from Marusuzu Bridge along Kawabata-dori"
+    },
+    {
+     "t": "17:30",
+     "x_ja": "地蔵堂の前",
+     "x_en": "Past the Jizo hall"
+    },
+    {
+     "t": "18:00",
+     "x_ja": "べっちん館・明神様の灯篭",
+     "x_en": "Lanterns at Betchinkan and the Myojin shrine"
+    },
+    {
+     "t": "19:00",
+     "x_ja": "宿で夕食、もう一度湯へ",
+     "x_en": "Dinner at the inn and another soak"
+    }
+   ],
+   "src": [
+    "https://sp.jorudan.co.jp/onsen/news/jrd_261224_8/"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-marusuzu",
+   "name_ja": "丸鈴橋と川端通り",
+   "name_en": "Marusuzu Bridge and Kawabata-dori",
+   "text_ja": "湯あかりの鞠灯篭が川面に映ります。",
+   "text_en": "Ball lanterns reflected in the river.",
+   "best_ja": "冬の17時過ぎ",
+   "best_en": "Winter, just after 17:00",
+   "src": [
+    "https://sp.jorudan.co.jp/onsen/news/jrd_261224_8/"
+   ]
+  },
+  {
+   "id": "v-daikanbo",
+   "name_ja": "大観峰",
+   "name_en": "Daikanbo",
+   "text_ja": "阿蘇五岳とカルデラの町、雲海。",
+   "text_en": "Aso's Five Peaks, the caldera towns and the cloud sea.",
+   "best_ja": "秋〜冬の早朝",
+   "best_en": "Autumn–winter dawns",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040111"
+   ]
+  },
+  {
+   "id": "v-nabegataki",
+   "name_ja": "鍋ヶ滝の裏",
+   "name_en": "Behind Nabegataki",
+   "text_ja": "水のカーテン越しに緑を見ます。",
+   "text_en": "Green through a curtain of water.",
+   "best_ja": "新緑の5月の午前",
+   "best_en": "May mornings",
+   "src": [
+    "https://www.nta.co.jp/media/tripa/articles/gF6wH"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "s-kawabata",
+   "name_ja": "川端通り・いご坂",
+   "name_en": "Kawabata-dori and Igo-zaka",
+   "text_ja": "田の原川沿いの通りと坂に、宿・土産・甘味の店が並びます。",
+   "text_en": "The riverside street and slope with inns, souvenir and sweet shops.",
+   "src": [
+    "https://sp.jorudan.co.jp/onsen/news/jrd_261224_8/",
+    "https://tabelog.com/matome/22953/"
+   ]
+  }
+ ],
+ "baths": [
+  {
+   "id": "b-shinmeikan",
+   "name_ja": "山の宿 新明館",
+   "name_en": "Shinmeikan",
+   "text_ja": "手掘りの洞窟風呂（女性専用と混浴）。",
+   "text_en": "Hand-dug cave baths (women-only and mixed).",
+   "cost_ja": "500円（手形可）",
+   "cost_en": "¥500 (tegata OK)",
+   "hours_ja": "8:30〜21:00",
+   "hours_en": "8:30–21:00",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040257"
+   ]
+  },
+  {
+   "id": "b-kurokawaso",
+   "name_ja": "黒川荘",
+   "name_en": "Kurokawaso",
+   "text_ja": "巨岩「びょうぶ岩」を望む露天風呂と、乳緑色の湯。",
+   "text_en": "Outdoor bath facing the huge 'folding-screen rock', with milky-green water.",
+   "hours_ja": "8:30〜21:00（受付20:30）",
+   "hours_en": "8:30–21:00 (last entry 20:30)",
+   "src": [
+    "https://www.asoview.com/note/5693/",
+    "https://www.yukoyuko.net/onsen/spot/s0001159"
+   ]
+  },
+  {
+   "id": "b-yamamizuki",
+   "name_ja": "山みず木",
+   "name_en": "Yamamizuki",
+   "text_ja": "新明館の兄弟宿。川沿いの広い露天風呂。",
+   "text_en": "Shinmeikan's sister inn, with a broad riverside outdoor bath.",
+   "cost_ja": "手形可",
+   "cost_en": "Tegata OK",
+   "src": [
+    "https://www.asoview.com/note/5693/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-roku",
+   "text_ja": "パティスリー麓でジャージーシュークリーム。",
+   "text_en": "A Jersey cream puff at Patisserie Roku.",
+   "src": [
+    "https://tabiiro.jp/gourmet/s/312073-aso-kurokawa-roku/"
+   ]
+  },
+  {
+   "id": "mh-jizo",
+   "text_ja": "地蔵堂から丸鈴橋まで川沿いを歩く（冬は17時から湯あかり）。",
+   "text_en": "Walk the river from the Jizo hall to Marusuzu Bridge (lanterns from 17:00 in winter).",
+   "src": [
+    "https://sp.jorudan.co.jp/onsen/news/jrd_261224_8/"
+   ]
+  },
+  {
+   "id": "mh-tegata",
+   "text_ja": "手形の3つめを飲食・土産に使う（2022年から）。",
+   "text_en": "Spend your tegata's third slot on food or souvenirs (allowed since 2022).",
+   "src": [
+    "https://sp.jorudan.co.jp/onsen/news/jrd_220627_1/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-nabe",
+   "text_ja": "鍋ヶ滝は駐車場から滝の裏まで遊歩道の坂を下ります。",
+   "text_en": "At Nabegataki a sloping footpath leads down from the car park to the falls.",
+   "src": [
+    "https://www.nta.co.jp/media/tripa/articles/gF6wH"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

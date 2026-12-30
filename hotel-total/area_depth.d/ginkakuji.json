@@ -1,0 +1,640 @@
+{
+ "town_ja": [
+  "東山の北端、大文字山のふもと。北に銀閣寺、そこから南へ哲学の道が約2km続き、山側に法然院・大豊神社、西に白沙村荘と、吉田山の東の真如堂。",
+  "銀閣寺は15世紀に足利義政が営んだ山荘が始まりで、東山文化の中心でした。哲学の道は、哲学者の西田幾多郎らが歩いたことからその名で呼ばれます。8月16日の五山送り火では、背後の山に「大」の字が灯ります。",
+  "銀閣寺道の交差点周辺に、うどんの名代おめん本店などの飲食店があります。夜は早く静かになります。"
+ ],
+ "town_en": [
+  "The northern end of the Higashiyama hills below Daimonji-yama: Ginkaku-ji to the north, the Philosopher's Path running 2 km south, Honen-in and Otoyo Shrine on the hillside, and Hakusasonso and Shinnyo-do to the west.",
+  "Ginkaku-ji began as Ashikaga Yoshimasa's 15th-century villa, heart of Higashiyama culture. The path is named for philosophers such as Nishida Kitaro who walked it. On 16 August the character 'dai' is lit on the hill behind during the Gozan Okuribi.",
+  "Restaurants, including the Omen udon main shop, cluster near the Ginkakuji-michi crossing. Evenings are quiet."
+ ],
+ "sight_notes": {
+  "ginkaku": {
+   "tip_ja": "市バス「銀閣寺道」から徒歩約10分。参道の先、山門から入ります。",
+   "tip_en": "About 10 min from the Ginkakuji-michi bus stop, up the approach.",
+   "miss_ja": "秋には国宝・東求堂の特別公開（2026年は11月1日〜12月5日、ガイド付き約30分）。",
+   "miss_en": "In autumn the National Treasure Togudo opens with guided 30-minute tours (1 Nov–5 Dec 2026).",
+   "src": [
+    "https://matcha-jp.com/jp/26616",
+    "https://www.veltra.com/jp/yokka/article/ginkakuji/",
+    "https://ja.kyoto.travel/event/single.php?event_id=3689"
+   ]
+  },
+  "tetsugaku": {
+   "tip_ja": "桜の見頃は例年4月上旬。南端の熊野若王子神社の境内には陽光桜。",
+   "tip_en": "Cherries usually peak in early April; Kumano Nyakuoji Shrine at the south end has Yoko cherries.",
+   "miss_ja": "市バス「南禅寺・永観堂道」から南端に入り、北へ歩く逆順も可能です。",
+   "miss_en": "You can also start at the south end from the Nanzenji/Eikando-michi bus stop and walk north.",
+   "src": [
+    "https://ja.kyoto.travel/flower/sakura/single.php?flower_id=1104",
+    "https://www.jeepe.jp/ja/articles/kyoto-philosophers-path-walking-guide-1026"
+   ]
+  },
+  "honenin": {
+   "tip_ja": "山門を入って両側の白砂壇は、季節ごとに描かれる模様が変わります。",
+   "tip_en": "The sand mounds inside the gate are redrawn with seasonal motifs.",
+   "miss_ja": "本堂の公開は春（2026年は4月1〜7日、9:30〜16:00、800円）と秋だけ。",
+   "miss_en": "Halls open only in spring (1–7 Apr 2026, 9:30–16:00, ¥800) and autumn.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4240",
+    "https://tabi-mag.jp/ky0039/"
+   ]
+  },
+  "hakusa": {
+   "tip_ja": "「美術館のみ」「庭園のみ」の入館は受け付けておらず、共通の入館料です。特別展は別料金。",
+   "tip_en": "Garden-only or museum-only entry is not offered; special exhibitions cost extra.",
+   "src": [
+    "https://www.museum.or.jp/museum/5282",
+    "https://rurubu.jp/andmore/spot/80026199"
+   ]
+  },
+  "shinnyodo": {
+   "tip_ja": "市バス「真如堂前」または「錦林車庫前」から徒歩8分。紅葉期は駐車場が使えません。",
+   "tip_en": "8 min from the Shinnyodo-mae or Kinrin-shako-mae bus stops; no parking in the maple season.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026228/koyo",
+    "https://koyo.walkerplus.com/detail/ar0726e13138/data.html"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "omen",
+   "band": "walk",
+   "name_ja": "名代おめん 銀閣寺本店",
+   "name_en": "Omen (Ginkaku-ji main shop)",
+   "short_ja": "つけ麺風のうどん",
+   "short_en": "Udon with dipping broth",
+   "kind_label_ja": "うどん",
+   "kind_label_en": "Udon",
+   "lat": 35.0268,
+   "lon": 135.793,
+   "min": 5,
+   "what_ja": "銀閣寺道の交差点近くのうどん店。",
+   "what_en": "An udon restaurant near the Ginkakuji-michi crossing.",
+   "do_ja": [
+    "名代おめん"
+   ],
+   "do_en": [
+    "The signature 'omen' udon"
+   ],
+   "route_ja": "市バス「銀閣寺道」から徒歩約5分",
+   "route_en": "About 5 min from the Ginkakuji-michi bus stop",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "昼〜夕方（営業時間・定休日は掲載で異なります）",
+   "last_en": "Lunch to evening (hours and closing days vary by listing)",
+   "cost_ja": "1,000円台",
+   "cost_en": "Around ¥1,000–2,000",
+   "yen": 1300,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026176",
+    "https://ssl.tabelog.com/en/kyoto/A2601/A260302/26001803/"
+   ]
+  },
+  {
+   "id": "nyakuoji",
+   "band": "walk",
+   "name_ja": "熊野若王子神社",
+   "name_en": "Kumano Nyakuoji Shrine",
+   "short_ja": "哲学の道の南端",
+   "short_en": "South end of the path",
+   "kind_label_ja": "神社",
+   "kind_label_en": "Shrine",
+   "lat": 35.013,
+   "lon": 135.795,
+   "min": 30,
+   "what_ja": "哲学の道の南の起点。境内の桜花苑の陽光桜が知られます。",
+   "what_en": "The southern start of the Philosopher's Path, known for the Yoko cherries in its garden.",
+   "do_ja": [
+    "陽光桜"
+   ],
+   "do_en": [
+    "Yoko cherries"
+   ],
+   "route_ja": "銀閣寺から哲学の道を南へ徒歩約30分",
+   "route_en": "About 30 min south from Ginkaku-ji along the path",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "参拝自由",
+   "last_en": "Open access",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "yen": 0,
+   "season_ja": "桜は4月上旬",
+   "season_en": "Cherries early April",
+   "src": [
+    "https://ja.kyoto.travel/flower/sakura/single.php?flower_id=1104"
+   ]
+  },
+  {
+   "id": "nanzenji-gk",
+   "band": "30",
+   "name_ja": "南禅寺と岡崎",
+   "name_en": "Nanzen-ji & Okazaki",
+   "short_ja": "哲学の道の先",
+   "short_en": "Beyond the path",
+   "kind_label_ja": "寺",
+   "kind_label_en": "Temples",
+   "lat": 35.0113,
+   "lon": 135.7943,
+   "min": 40,
+   "what_ja": "南禅寺の三門と水路閣、平安神宮、京都市京セラ美術館。",
+   "what_en": "Nanzen-ji's gate and aqueduct, Heian Shrine and the Kyoto City KYOCERA Museum.",
+   "do_ja": [
+    "水路閣",
+    "三門"
+   ],
+   "do_en": [
+    "Suirokaku aqueduct",
+    "Sanmon gate"
+   ],
+   "route_ja": "哲学の道を南へ歩き、熊野若王子神社から南禅寺へ（合わせて約40分）。帰りは地下鉄東西線の蹴上駅から",
+   "route_en": "Walk the path south and on from Kumano Nyakuoji to Nanzen-ji (about 40 min in all); return from Keage station on the Tozai subway line",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "南禅寺の三門は17:00まで",
+   "last_en": "Sanmon closes 17:00",
+   "cost_ja": "水路閣は無料",
+   "cost_en": "Aqueduct free",
+   "yen": 0,
+   "season_ja": "紅葉は11月",
+   "season_en": "Autumn colour in November",
+   "src": [
+    "https://www.jeepe.jp/ja/articles/kyoto-philosophers-path-walking-guide-1026"
+   ],
+   "area": "higashiyama"
+  },
+  {
+   "id": "demachi-gk",
+   "band": "30",
+   "name_ja": "出町柳と下鴨神社",
+   "name_en": "Demachiyanagi & Shimogamo",
+   "short_ja": "今出川通を西へ",
+   "short_en": "West along Imadegawa-dori",
+   "kind_label_ja": "川と神社",
+   "kind_label_en": "River & shrine",
+   "lat": 35.03,
+   "lon": 135.7726,
+   "min": 25,
+   "what_ja": "鴨川デルタ、下鴨神社、出町ふたばの豆餅。",
+   "what_en": "The Kamo delta, Shimogamo Shrine, Demachi Futaba's mame-mochi.",
+   "do_ja": [
+    "鴨川デルタ",
+    "出町ふたば"
+   ],
+   "do_en": [
+    "Kamo delta",
+    "Demachi Futaba"
+   ],
+   "route_ja": "今出川通を西へ徒歩約25分、または市バスで「出町柳駅前」",
+   "route_en": "About 25 min west on foot along Imadegawa-dori, or city bus to Demachiyanagi-ekimae",
+   "freq_ja": "市バスは1時間に数本",
+   "freq_en": "Several buses an hour",
+   "last_ja": "店は夕方まで",
+   "last_en": "Shops close by evening",
+   "cost_ja": "市バス230円",
+   "cost_en": "City bus ¥230",
+   "yen": 230,
+   "season_ja": "葵祭は5月15日",
+   "season_en": "Aoi Matsuri 15 May",
+   "src": [
+    "https://ja.kyoto.travel/times/morning/article/single.php?id=589"
+   ],
+   "area": "demachiyanagi"
+  },
+  {
+   "id": "kurama-gk",
+   "band": "90",
+   "name_ja": "鞍馬と貴船",
+   "name_en": "Kurama & Kibune",
+   "short_ja": "出町柳から叡山電車",
+   "short_en": "Eizan Railway from Demachiyanagi",
+   "kind_label_ja": "山の寺社",
+   "kind_label_en": "Mountain temples",
+   "lat": 35.1131,
+   "lon": 135.7726,
+   "min": 60,
+   "what_ja": "鞍馬寺から木の根道を越えて貴船神社へ。夏は川床。",
+   "what_en": "Kurama-dera over the root path to Kifune Shrine; river platforms in summer.",
+   "do_ja": [
+    "鞍馬寺（500円）",
+    "貴船神社"
+   ],
+   "do_en": [
+    "Kurama-dera (¥500)",
+    "Kifune Shrine"
+   ],
+   "route_ja": "市バスで「出町柳駅前」、叡山電車鞍馬線で鞍馬（合わせて約1時間）",
+   "route_en": "City bus to Demachiyanagi-ekimae, then Eizan Kurama Line (about 1 h in all)",
+   "freq_ja": "叡山電車は1時間に数本",
+   "freq_en": "Eizan trains several an hour",
+   "last_ja": "ケーブルの下り終発は16:26",
+   "last_en": "Last cable car down 16:26",
+   "cost_ja": "合わせて700円前後",
+   "cost_en": "About ¥700",
+   "yen": 700,
+   "season_ja": "川床は5〜9月",
+   "season_en": "Kawadoko May–Sep",
+   "src": [
+    "https://www.keihan.co.jp/traffic/valueticket/ticket/kuramakifune/",
+    "https://tabi-mag.jp/ky0245/"
+   ],
+   "area": "kurama"
+  },
+  {
+   "id": "gion-gk",
+   "band": "30",
+   "name_ja": "祇園",
+   "name_en": "Gion",
+   "short_ja": "市バスで南へ",
+   "short_en": "South by bus",
+   "kind_label_ja": "花街",
+   "kind_label_en": "Geisha district",
+   "lat": 35.0037,
+   "lon": 135.7752,
+   "min": 25,
+   "what_ja": "花見小路、八坂神社。夕食は祇園や四条へ出ます。",
+   "what_en": "Hanamikoji and Yasaka Shrine — the usual place for dinner.",
+   "do_ja": [
+    "花見小路",
+    "八坂神社"
+   ],
+   "do_en": [
+    "Hanamikoji",
+    "Yasaka Shrine"
+   ],
+   "route_ja": "市バスで「銀閣寺道」から「祇園」（約25分）",
+   "route_en": "City bus from Ginkakuji-michi to Gion (about 25 min)",
+   "freq_ja": "市バスは1時間に数本",
+   "freq_en": "Several buses an hour",
+   "last_ja": "夜まで本数があります",
+   "last_en": "Buses run into the evening",
+   "cost_ja": "市バス230円",
+   "cost_en": "City bus ¥230",
+   "yen": 230,
+   "season_ja": "祇園祭は7月",
+   "season_en": "Gion Matsuri in July",
+   "src": [
+    "https://ja.kyoto.travel/event/major/gion/"
+   ],
+   "area": "gion"
+  }
+ ],
+ "food": [
+  {
+   "id": "omen-f",
+   "name_ja": "おめん",
+   "name_en": "Omen udon",
+   "what_ja": "うどんを季節の野菜や胡麻とともに、つけ汁で食べる銀閣寺道の名物。",
+   "what_en": "Udon eaten with seasonal vegetables and sesame in a dipping broth — the Ginkakuji-michi speciality.",
+   "order_ja": "名代おめん",
+   "order_en": "Nadai omen",
+   "where_ja": "名代おめん 銀閣寺本店",
+   "where_en": "Omen main shop",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026176",
+    "https://gurunavi.com/en/kdd5000/mn/menu1/rst"
+   ]
+  },
+  {
+   "id": "anmitsu",
+   "name_ja": "あんみつ",
+   "name_en": "Anmitsu",
+   "what_ja": "寒天に餡や果物をのせた甘味。哲学の道沿いの一軒家の甘味処「甘党カンヌ」は寒天にこだわったあんみつで紹介されています。",
+   "what_en": "Agar jelly with bean paste and fruit; Amato Cannes, a house-style sweets parlour on the Philosopher's Path, is featured for its agar-focused anmitsu.",
+   "order_ja": "あんみつ",
+   "order_en": "Anmitsu",
+   "where_ja": "甘党カンヌ（哲学の道）",
+   "where_en": "Amato Cannes (Philosopher's Path)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/article/19784"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "omen",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "名代おめん 銀閣寺本店",
+   "name_en": "Omen Ginkakuji main shop",
+   "why_ja": "銀閣寺道のうどん店。",
+   "why_en": "The udon restaurant at Ginkakuji-michi.",
+   "order_ja": "名代おめん",
+   "order_en": "Nadai omen",
+   "station_ja": "市バス「銀閣寺道」から徒歩約5分",
+   "station_en": "About 5 min from the Ginkakuji-michi bus stop",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026176",
+    "https://ssl.tabelog.com/en/kyoto/A2601/A260302/26001803/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "honenin-spring",
+   "months": [
+    4
+   ],
+   "name_ja": "法然院 春の伽藍内特別公開",
+   "name_en": "Honen-in spring opening",
+   "when_ja": "4月1〜7日",
+   "when_en": "1–7 April",
+   "what_ja": "本堂などを公開。中庭の三銘椿。",
+   "what_en": "Halls open; the three famous camellias in the inner garden.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4240",
+    "https://aumo.jp/articles/37413"
+   ]
+  },
+  {
+   "id": "sakura-tg",
+   "months": [
+    4
+   ],
+   "name_ja": "哲学の道の桜",
+   "name_en": "Philosopher's Path cherries",
+   "when_ja": "例年4月上旬",
+   "when_en": "Usually early April",
+   "what_ja": "疏水沿いの約400本。",
+   "what_en": "About 400 trees along the canal.",
+   "src": [
+    "https://ja.kyoto.travel/flower/sakura/single.php?flower_id=1104"
+   ]
+  },
+  {
+   "id": "togudo",
+   "months": [
+    11
+   ],
+   "name_ja": "銀閣寺 東求堂の秋の特別公開",
+   "name_en": "Ginkaku-ji Togudo autumn opening",
+   "when_ja": "11月〜12月上旬（2026年は11月1日〜12月5日）",
+   "when_en": "Nov–early Dec (1 Nov–5 Dec 2026)",
+   "what_ja": "国宝・東求堂をガイド付きで約30分。",
+   "what_en": "Guided 30-minute tours of the National Treasure Togudo.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=3689"
+   ]
+  },
+  {
+   "id": "shinnyo-koyo",
+   "months": [
+    11,
+    12
+   ],
+   "name_ja": "真如堂の紅葉",
+   "name_en": "Shinnyo-do maples",
+   "when_ja": "11月下旬〜12月上旬",
+   "when_en": "Late Nov–early Dec",
+   "what_ja": "本堂前の石畳が紅葉のトンネルに。",
+   "what_en": "The stone path becomes a maple tunnel.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026228/koyo"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "fee",
+   "text_ja": "銀閣寺は2026年4月1日から高校生以上1,000円。500円と書いた古い案内に注意。",
+   "text_en": "Ginkaku-ji has charged ¥1,000 since 1 April 2026 — older guides say ¥500.",
+   "src": [
+    "https://matcha-jp.com/jp/26616"
+   ]
+  },
+  {
+   "id": "honenin-closed",
+   "text_ja": "「法然院」の本堂は春と秋の特別公開以外は非公開。普段は境内と白砂壇まで。",
+   "text_en": "Honen-in's halls are closed except during the spring and autumn openings; normally only the grounds and sand mounds.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4240"
+   ]
+  },
+  {
+   "id": "crowd",
+   "text_ja": "桜の4月上旬と紅葉の11月は哲学の道が混み、市バスも遅れます。朝の時間帯が比較的空いています。",
+   "text_en": "Early April and November crowd the path and slow the buses; mornings are comparatively quiet.",
+   "src": [
+    "https://ja.kyoto.travel/flower/sakura/single.php?flower_id=1104",
+    "https://koyo.walkerplus.com/detail/ar0726e13138/data.html"
+   ]
+  },
+  {
+   "id": "winter-hours",
+   "text_ja": "銀閣寺は12月1日〜3月14日は9:00〜16:30と、閉門が早くなります。",
+   "text_en": "From 1 Dec to 14 Mar Ginkaku-ji closes earlier, at 16:30.",
+   "src": [
+    "https://www.veltra.com/jp/yokka/article/ginkakuji/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "銀閣寺から哲学の道を南へ",
+   "title_en": "Ginkaku-ji and south along the path",
+   "steps": [
+    {
+     "t": "8:30",
+     "x_ja": "開門直後の銀閣寺",
+     "x_en": "Ginkaku-ji at opening"
+    },
+    {
+     "t": "9:45",
+     "x_ja": "哲学の道を南へ",
+     "x_en": "South along the Philosopher's Path"
+    },
+    {
+     "t": "10:15",
+     "x_ja": "法然院の白砂壇",
+     "x_en": "Honen-in's sand mounds"
+    },
+    {
+     "t": "11:15",
+     "x_ja": "熊野若王子神社から南禅寺へ",
+     "x_en": "Kumano Nyakuoji and on to Nanzen-ji"
+    }
+   ],
+   "src": [
+    "https://www.veltra.com/jp/yokka/article/ginkakuji/",
+    "https://ja.kyoto.travel/flower/sakura/single.php?flower_id=1104",
+    "https://tabi-mag.jp/ky0039/"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "真如堂から銀閣寺、白沙村荘",
+   "title_en": "Shinnyo-do, Ginkaku-ji and Hakusasonso",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "真如堂の境内と庭園",
+     "x_en": "Shinnyo-do and its garden"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "白沙村荘の庭と美術館",
+     "x_en": "Hakusasonso's garden and museum"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "名代おめんで昼食",
+     "x_en": "Lunch at Omen"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "銀閣寺",
+     "x_en": "Ginkaku-ji"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "哲学の道と法然院",
+     "x_en": "Philosopher's Path and Honen-in"
+    }
+   ],
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026228/koyo",
+    "https://www.museum.or.jp/museum/5282",
+    "https://rurubu.jp/andmore/spot/80026176",
+    "https://matcha-jp.com/jp/26616"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日：美術館と庭",
+   "title_en": "Rainy day: museum and garden",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "白沙村荘の美術館",
+     "x_en": "Hakusasonso's museum"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "名代おめんで昼食",
+     "x_en": "Lunch at Omen"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "銀閣寺の参道から銀沙灘",
+     "x_en": "Ginkaku-ji's Ginshadan"
+    }
+   ],
+   "src": [
+    "https://www.museum.or.jp/museum/5282",
+    "https://rurubu.jp/andmore/spot/80026176",
+    "https://matcha-jp.com/jp/26616"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "ginkaku-view",
+   "name_ja": "銀閣寺の展望所",
+   "name_en": "Ginkaku-ji lookout",
+   "text_ja": "順路の山側から観音殿と京都の街並み。",
+   "text_en": "The Kannon hall and the city from the hillside on the route.",
+   "best_ja": "開門直後の朝",
+   "best_en": "Right after opening",
+   "src": [
+    "https://www.veltra.com/jp/yokka/article/ginkakuji/"
+   ]
+  },
+  {
+   "id": "sosui",
+   "name_ja": "哲学の道の疏水と桜",
+   "name_en": "Canal and cherries",
+   "text_ja": "疏水の両側に約400本の桜。",
+   "text_en": "About 400 cherry trees along the canal.",
+   "best_ja": "4月上旬",
+   "best_en": "Early April",
+   "src": [
+    "https://ja.kyoto.travel/flower/sakura/single.php?flower_id=1104"
+   ]
+  },
+  {
+   "id": "shinnyo-v",
+   "name_ja": "真如堂の三重塔と紅葉",
+   "name_en": "Shinnyo-do pagoda and maples",
+   "text_ja": "本堂前の石畳と三重塔を囲む紅葉。",
+   "text_en": "Maples around the stone path and three-storey pagoda.",
+   "best_ja": "11月下旬〜12月上旬の夕方",
+   "best_en": "Late-Nov to early-Dec afternoons",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026228/koyo"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "tetsugaku-st",
+   "name_ja": "哲学の道",
+   "name_en": "Philosopher's Path",
+   "text_ja": "銀閣寺参道から熊野若王子神社まで約2km。",
+   "text_en": "About 2 km from the Ginkaku-ji approach to Kumano Nyakuoji.",
+   "src": [
+    "https://ja.kyoto.travel/flower/sakura/single.php?flower_id=1104"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-honenin",
+   "text_ja": "法然院の白砂壇の今の模様を見る（境内無料）。",
+   "text_en": "See the current pattern on Honen-in's sand mounds (free).",
+   "src": [
+    "https://tabi-mag.jp/ky0039/"
+   ]
+  },
+  {
+   "id": "mh-kansetsu",
+   "text_ja": "哲学の道の「関雪桜」の由来の白沙村荘へ。",
+   "text_en": "Visit Hakusasonso, home of the painter behind the 'Kansetsu cherries'.",
+   "src": [
+    "https://ja.kyoto.travel/flower/sakura/single.php?flower_id=1104",
+    "https://www.museum.or.jp/museum/5282"
+   ]
+  },
+  {
+   "id": "mh-shinnyo",
+   "text_ja": "真如堂の境内を歩く（境内無料）。",
+   "text_en": "Walk Shinnyo-do's grounds (free).",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026228/koyo"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-path",
+   "text_ja": "「哲学の道」は平らな小道で、ベビーカーでも歩けます。",
+   "text_en": "The Philosopher's Path is a flat lane, fine with a stroller.",
+   "src": [
+    "https://www.jeepe.jp/ja/articles/kyoto-philosophers-path-walking-guide-1026"
+   ]
+  },
+  {
+   "id": "acc-ginkaku",
+   "text_ja": "「銀閣寺」の順路は後半に山側の石段があります。",
+   "text_en": "Ginkaku-ji's route has hillside steps in its second half.",
+   "src": [
+    "https://www.veltra.com/jp/yokka/article/ginkakuji/"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

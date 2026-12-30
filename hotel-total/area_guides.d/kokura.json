@@ -1,0 +1,144 @@
+{
+ "tagline_ja": "小倉城と旦過市場の城下町。焼うどん発祥の店、ぬか炊き、練乳パンのシロヤ、7月の小倉祇園太鼓",
+ "tagline_en": "Castle-and-market Kitakyushu: Kokura Castle, Tanga Market, the birthplace of yaki-udon, sardines simmered in rice-bran paste, Shiroya's condensed-milk buns and the July Gion drums",
+ "intro_ja": "小倉は北九州市の中心、山陽新幹線で博多から約16分の城下町です。小倉城の周りに商店街が広がり、紫川沿いの旦過市場は「北九州の台所」。1945年に鳥町食道街の「だるま堂」で生まれたとされる焼うどん、イワシやサバをぬか床で炊く郷土料理「ぬか炊き」が名物です。",
+ "intro_en": "Kokura, the centre of Kitakyushu, is a castle town about 16 min from Hakata by Sanyo Shinkansen. Shopping arcades spread around Kokura Castle, and Tanga Market on the Murasaki River is 'Kitakyushu's kitchen'. Local dishes include yaki-udon, said to have been born at Darumado in the Torimachi food alley in 1945, and nukadaki, sardines or mackerel simmered with rice-bran paste.",
+ "known_for": [
+  "food",
+  "heritage",
+  "markets"
+ ],
+ "feel": {
+  "price": 1,
+  "pace": "busy",
+  "night": "lively",
+  "best_time_ja": "7月の小倉祇園太鼓、10〜11月の小倉城竹あかり",
+  "best_time_en": "Kokura Gion Daiko in July; bamboo lanterns at the castle in October–November"
+ },
+ "stay_if_ja": [
+  "門司港・下関と組み合わせて北九州を回る場合",
+  "夜の魚町・鳥町の飲食店を使う場合"
+ ],
+ "stay_if_en": [
+  "Basing yourself for Mojiko and Shimonoseki",
+  "Eating out in the Uomachi and Torimachi alleys at night"
+ ],
+ "skip_if_ja": [
+  "古い町並みを歩く目的の場合：中心部は商業地です"
+ ],
+ "skip_if_en": [
+  "Seeking an old townscape — the centre is commercial"
+ ],
+ "highlights": [
+  {
+   "id": "castle",
+   "name_ja": "小倉城",
+   "name_en": "Kokura Castle",
+   "type": "culture",
+   "desc_ja": "小倉の中心に建つ天守。小倉城庭園と松本清張記念館が隣接します。",
+   "desc_en": "The castle keep in central Kokura, beside the Kokura Castle Garden and the Matsumoto Seicho Memorial Museum.",
+   "mins": 60,
+   "cost_ja": "天守は大人350円、庭園との共通券560円の掲載（公式で確認）",
+   "cost_en": "Keep listed at ¥350 adults, ¥560 with the garden (check officially)",
+   "fee": 350,
+   "when_ja": "昼。10〜11月の竹あかりの夜",
+   "when_en": "Daytime; bamboo-lantern evenings in Oct–Nov",
+   "book": "no",
+   "tags": [
+    "rain_ok",
+    "kids_ok"
+   ],
+   "commons_query": "Kokura Castle",
+   "wikipedia_en": "Kokura Castle",
+   "lat": 33.8845,
+   "lon": 130.874
+  },
+  {
+   "id": "tanga",
+   "name_ja": "旦過市場",
+   "name_en": "Tanga Market",
+   "type": "market",
+   "desc_ja": "紫川の支流沿いに続く「北九州の台所」。火災を経た再整備で、2026年11月24日に新施設「旦過市場いちばん館」が開業しました。",
+   "desc_en": "'Kitakyushu's kitchen' along a branch of the Murasaki River; after fires and redevelopment, the new 'Tanga Market Ichibankan' opened on 24 November 2026.",
+   "mins": 60,
+   "cost_ja": "無料（買い物は別）",
+   "cost_en": "Free to browse",
+   "fee": 0,
+   "when_ja": "午前〜夕方",
+   "when_en": "Morning to late afternoon",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Tanga Market",
+   "wikipedia_en": "Tanga Market",
+   "lat": 33.8806,
+   "lon": 130.8802
+  },
+  {
+   "id": "torimachi",
+   "name_ja": "鳥町食道街",
+   "name_en": "Torimachi Shokudogai",
+   "type": "food",
+   "desc_ja": "魚町の路地の飲食店街。焼うどん発祥とされる「だるま堂」があります。",
+   "desc_en": "A food alley in Uomachi, home to Darumado, credited with inventing yaki-udon.",
+   "mins": 45,
+   "cost_ja": "店ごと",
+   "cost_en": "Per shop",
+   "fee": 800,
+   "when_ja": "昼〜夜",
+   "when_en": "Lunch to evening",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Uomachi Kokura",
+   "wikipedia_en": "Kokura",
+   "lat": 33.8842,
+   "lon": 130.8806
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  2
+ ],
+ "budget": {
+  "lunch": [
+   800,
+   1500
+  ],
+  "dinner": [
+   2000,
+   4500
+  ],
+  "drink": [
+   400,
+   700
+  ],
+  "cafe": [
+   300,
+   700
+  ]
+ },
+ "local_take_ja": "小倉駅から南へ魚町銀天街を歩くと、鳥町食道街、旦過市場、小倉城がおおむね徒歩15分圏に収まります。シロヤのサニーパンは売り切れ次第終了のため、駅前で先に買う順序が確実です。",
+ "local_take_en": "Walking south from Kokura Station along the Uomachi Gintengai arcade, Torimachi, Tanga Market and the castle all fall within about 15 min; Shiroya's Sunny Pan sells out, so buy it at the station first.",
+ "good_to_know_ja": [
+  "旦過市場には北九州モノレール「旦過」駅が隣接",
+  "小倉城の開館時間は季節で異なり、掲載にも差があります（公式で確認）"
+ ],
+ "good_to_know_en": [
+  "Tanga monorail station is next to the market",
+  "Castle hours vary by season and between listings — check officially"
+ ],
+ "sources": [
+  "https://www.crossroadfukuoka.jp/feature/kokura-castle",
+  "https://www.trvlogue.com/ja/kokura-castle-kitakyushu-guide",
+  "https://www.city.kitakyushu.lg.jp/contents/p272_00001.html",
+  "https://www.cna.com.tw/business/chinese/452481",
+  "https://www.walkerplus.com/article/133640",
+  "https://www.walkerplus.com/article/118480/",
+  "https://www.gltjp.com/ja/directory/item/16673/",
+  "https://www.pref.fukuoka.lg.jp/press-release/kokuragion-2026.html"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

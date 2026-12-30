@@ -1,0 +1,142 @@
+{
+ "tagline_ja": "ケヤキ並木の表参道、根津美術館の庭と燕子花図屏風、岡本太郎のアトリエ、浮世絵の太田記念美術館、週末の青山ファーマーズマーケット",
+ "tagline_en": "Zelkova-lined Omotesando, the Nezu Museum garden and its iris screens, Okamoto Taro's studio, the Ota ukiyo-e museum and the weekend Aoyama Farmers Market",
+ "intro_ja": "表参道は、明治神宮の参道として造られたケヤキ並木の通りと、その南東の青山の街です。通り沿いにブランドの建築が並び、一歩入ると美術館が点在します。南青山の根津美術館は庭園があり、毎年4〜5月に国宝「燕子花図屏風」を公開。岡本太郎記念館は太郎のアトリエとサロンがそのまま残り、原宿側の太田記念美術館は浮世絵専門。週末は国連大学前でファーマーズマーケット。とんかつのまい泉の本店もここにあります。",
+ "intro_en": "Omotesando is the zelkova-lined avenue built as the approach to Meiji Jingu, together with Aoyama to its south-east. Designer buildings line the avenue, with museums a block away: the Nezu Museum and its garden, which shows the National Treasure Irises screens each April–May; the Okamoto Taro Memorial Museum, his studio and salon left as they were; and the Ota Memorial Museum, devoted to ukiyo-e, on the Harajuku side. On weekends a farmers market fills the plaza in front of the UN University, and the main branch of Maisen tonkatsu is here too.",
+ "known_for": [
+  "museums",
+  "shopping",
+  "culture",
+  "dining"
+ ],
+ "feel": {
+  "price": 3,
+  "pace": "lively",
+  "night": "moderate",
+  "best_time_ja": "平日の午前（美術館）と週末の昼（ファーマーズマーケット）",
+  "best_time_en": "Weekday mornings for museums; weekend midday for the farmers market"
+ },
+ "stay_if_ja": [
+  "渋谷・原宿・六本木へ近く、落ち着いた街に泊まりたい"
+ ],
+ "stay_if_en": [
+  "You want a polished base near Shibuya, Harajuku and Roppongi"
+ ],
+ "skip_if_ja": [
+  "安い宿や下町の雰囲気を求めている"
+ ],
+ "skip_if_en": [
+  "You want budget rooms or old-town atmosphere"
+ ],
+ "highlights": [
+  {
+   "id": "nezu",
+   "name_ja": "根津美術館",
+   "name_en": "Nezu Museum",
+   "type": "culture",
+   "desc_ja": "日本・東洋の古美術と庭園。オンライン日時指定。",
+   "desc_en": "Japanese and East Asian art plus a garden; timed online tickets.",
+   "mins": 90,
+   "book": "yes",
+   "tags": [],
+   "commons_query": "Nezu Museum",
+   "wikipedia_en": "Nezu Museum",
+   "lat": 35.6623,
+   "lon": 139.7175
+  },
+  {
+   "id": "taro",
+   "name_ja": "岡本太郎記念館",
+   "name_en": "Taro Okamoto Memorial Museum",
+   "type": "culture",
+   "desc_ja": "岡本太郎のアトリエとサロン。火曜休み。",
+   "desc_en": "Okamoto Taro's studio and salon; closed Tuesdays.",
+   "mins": 45,
+   "book": "no",
+   "tags": [],
+   "commons_query": "Taro Okamoto Memorial Museum",
+   "wikipedia_en": "Taro Okamoto Memorial Museum",
+   "lat": 35.6608,
+   "lon": 139.715
+  },
+  {
+   "id": "ota",
+   "name_ja": "太田記念美術館",
+   "name_en": "Ota Memorial Museum of Art",
+   "type": "culture",
+   "desc_ja": "浮世絵専門の美術館。月曜休み。",
+   "desc_en": "An ukiyo-e museum; closed Mondays.",
+   "mins": 60,
+   "book": "no",
+   "tags": [],
+   "commons_query": "Ota Memorial Museum of Art",
+   "wikipedia_en": "Ota Memorial Museum of Art",
+   "lat": 35.6697,
+   "lon": 139.705
+  },
+  {
+   "id": "farmers",
+   "name_ja": "青山ファーマーズマーケット",
+   "name_en": "Aoyama Farmers Market",
+   "type": "dining",
+   "desc_ja": "毎週土日、国連大学前。",
+   "desc_en": "Every weekend outside the UN University.",
+   "mins": 45,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "毎週土日",
+   "when_en": "Saturdays and Sundays",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Farmers Market UNU",
+   "wikipedia_en": "United Nations University",
+   "lat": 35.6625,
+   "lon": 139.7085
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  3
+ ],
+ "budget": {
+  "lunch": [
+   1500,
+   3000
+  ],
+  "dinner": [
+   3000,
+   7000
+  ],
+  "drink": [
+   800,
+   1500
+  ],
+  "cafe": [
+   700,
+   1300
+  ]
+ },
+ "local_take_ja": "根津美術館はオンラインの日時指定で、4〜5月の燕子花図屏風の時期は早めの予約が必要です。表参道の大通りから一本裏に入ると、静かな路地と美術館が続きます。",
+ "local_take_en": "The Nezu Museum takes timed online bookings; book early for the April–May iris-screen showing. A block off the main avenue the lanes turn quiet and museums appear.",
+ "good_to_know_ja": [
+  "東京メトロ銀座線・半蔵門線・千代田線の表参道駅",
+  "原宿側は明治神宮前駅・JR原宿駅"
+ ],
+ "good_to_know_en": [
+  "Omotesando Station: Ginza, Hanzomon, Chiyoda lines",
+  "Harajuku side: Meiji-jingumae Station, JR Harajuku"
+ ],
+ "sources": [
+  "https://www.museum.or.jp/museum/2542",
+  "https://www.gotokyo.org/jp/spot/160/index.html",
+  "https://www.walkerplus.com/spot/ar0313s47709/data.html",
+  "https://www.muji.com/jp/ja/shop/045941/articles/events-and-areainfo/areainfo/345096",
+  "https://r.gnavi.co.jp/g11rs4xf0000/"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

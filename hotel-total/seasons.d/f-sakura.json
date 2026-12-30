@@ -1,0 +1,87 @@
+{
+ "checked": "2026-12-30",
+ "title_ja": "桜の日本 2027：開花の平年日と地方別の名所｜Jimoto Japan",
+ "title_en": "Cherry Blossom in Japan 2027: Dates & Spots |",
+ "desc_ja": "沖縄の1月から札幌の5月まで、気象庁の平年の開花日と地方別の桜の名所、夜桜の公開、連休の混雑の注意。",
+ "desc_en": "From Okinawa in January to Sapporo in May: average bloom dates, cherry-blossom spots by region, night viewings and holiday crowds.",
+ "h1_ja": "桜の日本（2027年）",
+ "h1_en": "Cherry blossom in Japan (2027)",
+ "card_ja": "開花の平年日、地方別の名所、夜桜、連休の混雑",
+ "card_en": "Average bloom dates, spots by region, night viewing, holiday crowds",
+ "lead_ja": "日本の桜は1月の沖縄（カンヒザクラ）に始まり、2月の河津桜を経て、3月下旬に九州・四国・東京・名古屋・大阪、4月上旬に京都・金沢、4月下旬に東北北部、5月に北海道へ進みます。平年の開花日は気象庁の1991〜2020年の平均で、実際は年により1週間以上前後します。2027年の開花予想は1月中旬ごろから民間の気象会社が発表します。",
+ "lead_en": "Japan's cherry blossom starts in Okinawa in January (Taiwan cherry), passes through Kawazu cherries in February, reaches Kyushu, Shikoku, Tokyo, Nagoya and Osaka in late March, Kyoto and Kanazawa in early April, northern Tohoku in late April and Hokkaido in May. Average dates are Japan Meteorological Agency figures for 1991–2020; actual dates shift by a week or more. Private forecasters publish 2027 forecasts from around mid-January.",
+ "sections": [
+  {
+   "id": "front",
+   "h_ja": "桜前線と平年の開花日",
+   "h_en": "The blossom front and average dates",
+   "items": [
+    {
+     "mref": "01/okinawa-sakura"
+    },
+    {
+     "mref": "02/kawazu"
+    },
+    {
+     "mref": "03/sakura-front"
+    },
+    {
+     "mref": "04/sakura-north"
+    }
+   ]
+  },
+  {
+   "id": "spots",
+   "h_ja": "地方別の桜の名所",
+   "h_en": "Blossom spots by region",
+   "items": [],
+   "auto": {
+    "rx": "桜|さくら|sakura",
+    "not": "芝桜|しばざくら|shiba|桜えび|桜餅|桜もち|紅葉",
+    "cat": "nature",
+    "kind": "typical",
+    "skip": [
+     "ebisu/sakura-e",
+     "shibuya/sakura",
+     "ginkakuji/sakura-tg"
+    ]
+   }
+  },
+  {
+   "id": "after",
+   "h_ja": "桜のあとの花",
+   "h_en": "After the cherries",
+   "items": [
+    {
+     "mref": "04/nemophila"
+    },
+    {
+     "mref": "04/shibazakura"
+    }
+   ],
+   "auto": {
+    "rx": "芝桜|藤|つつじ|ネモフィラ",
+    "not": "藤原",
+    "cat": "nature",
+    "kind": "typical",
+    "skip": [
+     "asakusa/fuji",
+     "ikebukuro/shibazakura"
+    ]
+   }
+  },
+  {
+   "id": "crowd",
+   "h_ja": "混む日と予約",
+   "h_en": "Crowds and booking",
+   "items": [
+    {
+     "mref": "03/shunbun"
+    },
+    {
+     "mref": "04/gw-start"
+    }
+   ]
+  }
+ ]
+}

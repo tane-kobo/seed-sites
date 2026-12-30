@@ -1,0 +1,155 @@
+{
+ "tagline_ja": "湯けむりの地獄谷と9種類の泉質。北海道を代表する温泉地",
+ "tagline_en": "Steaming Jigokudani 'Hell Valley' and nine kinds of spring water — Hokkaido's best-known onsen town",
+ "intro_ja": "登別温泉は、火山の爆裂火口跡の地獄谷から湧く湯を引いた北海道を代表する温泉地です。極楽通りの温泉街の奥に地獄谷と大湯沼の遊歩道があり、川そのものが温泉の天然の足湯まで歩けます。JR登別駅から道南バスで約15分、新千歳空港からは予約制の直行バスがあります。",
+ "intro_en": "Noboribetsu is Hokkaido's best-known hot-spring town, fed by the volcanic crater of Jigokudani ('Hell Valley'). Beyond the Gokuraku-dori main street, boardwalks lead to Jigokudani, the Oyunuma crater lake and a river that is itself a natural foot bath. It is about 15 min by Donan Bus from JR Noboribetsu Station, and a reserved direct bus runs from New Chitose Airport.",
+ "known_for": [
+  "onsen",
+  "nature",
+  "views",
+  "family"
+ ],
+ "feel": {
+  "price": 3,
+  "pace": "calm",
+  "night": "quiet",
+  "best_time_ja": "紅葉の10月、雪の地獄谷の冬、8月最終週末の地獄まつり",
+  "best_time_en": "October colours, snowy Jigokudani in winter, and the Hell Festival on the last weekend of August"
+ },
+ "stay_if_ja": "大きな温泉宿で湯めぐりをしたい人。新千歳空港から1時間ほどで温泉に入りたい人",
+ "stay_if_en": "You want a big onsen hotel with several spring types, about an hour from New Chitose Airport",
+ "skip_if_ja": "夜に外で食べ歩きたい人（夕食は宿が中心で、店は早く閉まります）",
+ "skip_if_en": "You want to eat out at night — dinner is mostly at the hotels and shops close early",
+ "highlights": [
+  {
+   "id": "jigokudani",
+   "name_ja": "地獄谷",
+   "name_en": "Jigokudani (Hell Valley)",
+   "type": "nature",
+   "desc_ja": "直径約450mの爆裂火口跡。噴気と湯けむりの谷を木道で歩き、鉄泉池の間欠泉を見ます。",
+   "desc_en": "An explosion crater about 450 m across; boardwalks run through steaming vents to the Tessen-ike geyser pool.",
+   "mins": 40,
+   "cost_ja": "無料（駐車場は有料）",
+   "cost_en": "Free (paid parking)",
+   "fee": 0,
+   "when_ja": "朝か夕方。夜はライトアップの催しも",
+   "when_en": "Morning or late afternoon",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Jigokudani Noboribetsu",
+   "wikipedia_en": "Noboribetsu Onsen",
+   "lat": 42.4964,
+   "lon": 141.1486
+  },
+  {
+   "id": "oyunuma",
+   "name_ja": "大湯沼と大湯沼川天然足湯",
+   "name_en": "Oyunuma lake and the natural foot-bath river",
+   "type": "nature",
+   "desc_ja": "灰色の湯が湧く火口湖の大湯沼と、その湯が流れ込む川に腰かけて足をつける天然の足湯。",
+   "desc_en": "Oyunuma, a crater lake of grey hot water, and the stream below it where you sit on the bank and soak your feet.",
+   "mins": 60,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "5〜10月（冬は遊歩道が通行止めのことがあります）",
+   "when_en": "May–October (paths may close in winter)",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Oyunuma Noboribetsu",
+   "wikipedia_en": "Noboribetsu Onsen",
+   "lat": 42.5005,
+   "lon": 141.15
+  },
+  {
+   "id": "kuma",
+   "name_ja": "のぼりべつクマ牧場",
+   "name_en": "Noboribetsu Bear Park",
+   "type": "experience",
+   "desc_ja": "温泉街からロープウェイで約7分、標高約550mの山の上でヒグマを見る施設。山頂から倶多楽湖も見えます。",
+   "desc_en": "Ride the ropeway about 7 min up to 550 m to see Hokkaido brown bears; Lake Kuttara is visible from the top.",
+   "mins": 90,
+   "cost_ja": "入園料（ロープウェイ往復込み）大人2,650〜3,200円（掲載で違うので公式で確認）",
+   "cost_en": "Entry incl. ropeway ¥2,650–3,200 adults (sources differ — check)",
+   "fee": 3200,
+   "when_ja": "9:30〜16:30ごろ（季節で変わる）",
+   "when_en": "About 9:30–16:30 (varies by season)",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Noboribetsu Bear Park",
+   "wikipedia_en": "Noboribetsu Bear Park",
+   "lat": 42.495,
+   "lon": 141.1422
+  },
+  {
+   "id": "enmado",
+   "name_ja": "閻魔堂",
+   "name_en": "Enmado (King Enma's hall)",
+   "type": "culture",
+   "desc_ja": "極楽通りの閻魔大王の像。決まった時刻に顔が変わる「地獄の審判」のからくりが動きます。",
+   "desc_en": "A statue of King Enma, judge of hell, on Gokuraku-dori; at set times his face changes in the 'Judgement of Hell' show.",
+   "mins": 10,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "からくりは1日6〜7回",
+   "when_en": "Mechanical show six or seven times a day",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Enmado Noboribetsu",
+   "wikipedia_en": "Noboribetsu Onsen",
+   "lat": 42.4596,
+   "lon": 141.1631
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  3
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   2000
+  ],
+  "dinner": [
+   3000,
+   8000
+  ],
+  "drink": [
+   500,
+   900
+  ],
+  "cafe": [
+   400,
+   900
+  ]
+ },
+ "local_take_ja": "地獄谷は朝の時間帯が比較的空いています。遊歩道は大湯沼と、天然の足湯がある大湯沼川まで続きます。",
+ "local_take_en": "Jigokudani is quieter in the early morning; the trail continues to Oyunuma and the natural foot bath on the Oyunuma river.",
+ "good_to_know_ja": [
+  "新千歳空港からの直行バスは完全予約制",
+  "冬は大湯沼の駐車場と一部の遊歩道が閉鎖"
+ ],
+ "good_to_know_en": [
+  "The direct airport bus is reservation-only",
+  "In winter the Oyunuma car park and some paths close"
+ ],
+ "sources": [
+  "https://www.gltjp.com/ja/directory/item/16738/",
+  "https://www.visit-hokkaido.jp/spot/detail_11428.html",
+  "https://summer.walkerplus.com/odekake/detail/ar0101s03779/data.html",
+  "https://rurubu.jp/andmore/spot/80001215",
+  "https://www.visit-hokkaido.jp/access/in_hokkaido_1_1_1.html"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

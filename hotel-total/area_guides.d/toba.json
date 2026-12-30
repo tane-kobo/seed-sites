@@ -1,0 +1,166 @@
+{
+ "tagline_ja": "日本で唯一ジュゴンを飼育する鳥羽水族館、海女の実演があるミキモト真珠島、相差の海女小屋で海女が焼く魚介、浦村の焼き牡蠣食べ放題（10月末〜3・4月ごろ）",
+ "tagline_en": "Toba Aquarium, the only one in Japan keeping a dugong; ama divers' demonstrations at Mikimoto Pearl Island; seafood grilled by ama in Osatsu's huts; and all-you-can-eat grilled oysters at Uramura (late October to spring)",
+ "intro_ja": "鳥羽は三重県志摩半島の北東、鳥羽湾に面した港町です。JR・近鉄鳥羽駅から徒歩圏に、御木本幸吉が真珠養殖に成功した地であるミキモト真珠島と鳥羽水族館が並びます。南の相差（おうさつ）は海女の多い漁村で、海女小屋で海女が炭火で焼く魚介を食べられます。冬は北の浦村で焼き牡蠣の食べ放題。伊勢市駅からJR参宮線で約16分です。",
+ "intro_en": "Toba is a port on Toba Bay at the northeastern tip of the Shima peninsula, Mie. Within walking distance of JR/Kintetsu Toba station are Mikimoto Pearl Island, where Kokichi Mikimoto first cultured pearls, and Toba Aquarium. Osatsu to the south is a fishing village with many ama divers, whose huts serve seafood they grill over charcoal. In winter, Uramura to the north offers all-you-can-eat grilled oysters. Iseshi is about 16 minutes away on the JR Sangu Line.",
+ "known_for": [
+  "seafood",
+  "aquarium",
+  "culture",
+  "nature"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "calm",
+  "night": "quiet",
+  "best_time_ja": "牡蠣は10月末〜3・4月ごろ。水族館は通年",
+  "best_time_en": "Oysters from late October to spring; the aquarium year-round"
+ },
+ "stay_if_ja": [
+  "伊勢参りと海辺の宿を組み合わせたい",
+  "牡蠣や伊勢エビの宿に泊まりたい"
+ ],
+ "stay_if_en": [
+  "Pairing Ise with a seaside inn",
+  "Oyster or spiny-lobster dinners"
+ ],
+ "skip_if_ja": [
+  "予約なしで牡蠣小屋や海女小屋へ：どちらも予約制です"
+ ],
+ "skip_if_en": [
+  "Turning up at oyster or ama huts without booking — both require reservations"
+ ],
+ "highlights": [
+  {
+   "id": "aquarium",
+   "name_ja": "鳥羽水族館",
+   "name_en": "Toba Aquarium",
+   "type": "aquarium",
+   "desc_ja": "日本で唯一ジュゴンを飼育する水族館。JR・近鉄鳥羽駅から徒歩約10分。",
+   "desc_en": "The only aquarium in Japan keeping a dugong; about 10 min on foot from Toba station.",
+   "mins": 150,
+   "cost_ja": "大人2,800円、小中学生1,600円、幼児（3歳以上）800円",
+   "cost_en": "¥2,800; school-age ¥1,600; age 3+ ¥800",
+   "fee": 2800,
+   "when_ja": "9:30〜17:00（入館16:00まで）、GW・夏期は9:00〜17:30、年中無休",
+   "when_en": "9:30–17:00 (last entry 16:00); 9:00–17:30 at Golden Week and in summer; open daily",
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "rainy_day"
+   ],
+   "commons_query": "Toba Aquarium",
+   "wikipedia_en": "Toba Aquarium",
+   "lat": 34.4815,
+   "lon": 136.8455,
+   "official_url": "https://aquarium.co.jp/"
+  },
+  {
+   "id": "mikimoto",
+   "name_ja": "ミキモト真珠島",
+   "name_en": "Mikimoto Pearl Island",
+   "type": "culture",
+   "desc_ja": "御木本幸吉が真珠養殖に成功した島。真珠博物館と、毎日行われる海女の実演。",
+   "desc_en": "The island where Kokichi Mikimoto succeeded in pearl culture, with a pearl museum and daily ama diving demonstrations.",
+   "mins": 90,
+   "cost_ja": "大人1,650円、小・中学生820円の掲載",
+   "cost_en": "Listed ¥1,650; school-age ¥820",
+   "fee": 1650,
+   "when_ja": "9:00〜17:00（季節により変動）",
+   "when_en": "9:00–17:00 (varies by season)",
+   "book": "no",
+   "tags": [
+    "rainy_day"
+   ],
+   "commons_query": "Mikimoto Pearl Island",
+   "wikipedia_en": "Mikimoto Pearl Island",
+   "lat": 34.485,
+   "lon": 136.847
+  },
+  {
+   "id": "amagoya",
+   "name_ja": "相差の海女小屋",
+   "name_en": "Ama huts in Osatsu",
+   "type": "dining",
+   "desc_ja": "現役の海女が炭火で魚介を焼き、海女の話を聞きながら食べる体験。完全予約制。",
+   "desc_en": "Working ama grill seafood over charcoal and talk about their work as you eat; reservation only.",
+   "mins": 90,
+   "cost_ja": "相差かまど：ティータイム2,500円、ランチ4,500円〜",
+   "cost_en": "Osatsu Kamado: tea ¥2,500, lunch from ¥4,500",
+   "fee": 2500,
+   "when_ja": "ランチ11:30〜13:30、ティータイム14:00・15:00",
+   "when_en": "Lunch 11:30–13:30; tea at 14:00 and 15:00",
+   "book": "required",
+   "tags": [],
+   "commons_query": "Ama divers Toba",
+   "wikipedia_en": "Ama (diving)",
+   "lat": 34.41,
+   "lon": 136.895
+  },
+  {
+   "id": "kaki",
+   "name_ja": "浦村の焼き牡蠣",
+   "name_en": "Uramura grilled oysters",
+   "type": "dining",
+   "desc_ja": "鳥羽市浦村の牡蠣小屋で焼き牡蠣の食べ放題。シーズンは店により10月末〜翌3〜4月ごろ。予約制。",
+   "desc_en": "All-you-can-eat grilled oysters at oyster huts in Uramura, from late October to March–April depending on the hut; reservation required.",
+   "mins": 90,
+   "cost_ja": "",
+   "cost_en": "",
+   "fee": 0,
+   "when_ja": "10月末〜3・4月ごろ（店により異なります）",
+   "when_en": "Late Oct–Mar/Apr (varies)",
+   "book": "required",
+   "tags": [],
+   "commons_query": "Uramura oysters",
+   "wikipedia_en": "",
+   "lat": 34.47,
+   "lon": 136.88
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  3
+ ],
+ "budget": {
+  "lunch": [
+   1500,
+   4500
+  ],
+  "dinner": [
+   3000,
+   15000
+  ],
+  "drink": [
+   500,
+   900
+  ],
+  "cafe": [
+   500,
+   1000
+  ]
+ },
+ "local_take_ja": "浦村の牡蠣小屋も相差の海女小屋も予約制で、冬の週末の牡蠣食べ放題は埋まりやすくなります。相差の海女小屋は前日17時までの予約。ミキモト真珠島の海女の実演は掲示板に開始時刻が示され、天候で変わることがあります。",
+ "local_take_en": "Both Uramura's oyster huts and Osatsu's ama huts need bookings, and winter weekends fill fast; Osatsu Kamado takes reservations until 17:00 the day before. Mikimoto's ama demonstration times are posted on a board and can change with the weather.",
+ "good_to_know_ja": [
+  "相差へは鳥羽駅から鳥羽市かもめバスで約45分",
+  "浦村へも鳥羽市かもめバス（牡蠣シーズンは時刻案内あり）"
+ ],
+ "good_to_know_en": [
+  "Osatsu: about 45 min on the Toba city Kamome bus from Toba station",
+  "Uramura: also by Kamome bus (timetables published in oyster season)"
+ ],
+ "sources": [
+  "https://aquarium.co.jp/eigyo/",
+  "https://aquarium.co.jp/ryoukin/",
+  "https://www.kankomie.or.jp/spot/3180",
+  "https://www.kankomie.or.jp/report/227",
+  "https://www.kankomie.or.jp/topic/1357",
+  "https://www.toba.gr.jp/news/5893/",
+  "https://www.kankomie.or.jp/spot/16891",
+  "https://www.kankomie.or.jp/report/228"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

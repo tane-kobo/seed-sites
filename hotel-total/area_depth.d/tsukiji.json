@@ -1,0 +1,704 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "日比谷線の築地駅と大江戸線の築地市場駅の間に場外市場。銀座へは日比谷線で1駅、歩いても行けます。",
+  "場外市場は食関連の約460店。玉子焼の丸武（大正末期創業）とつきぢ松露、ホルモン丼のきつねや。水・日・祝は休む店が多い。",
+  "築地本願寺はアジアの古代仏教建築風。南に潮入の池の浜離宮恩賜庭園、市場の角に波除神社（6月のつきじ獅子祭）。"
+ ],
+ "town_en": [
+  "The outer market lies between Tsukiji station (Hibiya Line) and Tsukijishijo station (Oedo Line). Ginza is one stop or a walk away.",
+  "The outer market has about 460 food shops: tamagoyaki at Marutake (founded in the late Taisho era) and Shoro, offal bowls at Kitsuneya. Many close on Wednesdays, Sundays and holidays.",
+  "Tsukiji Hongwanji imitates ancient Asian Buddhist architecture; to the south is Hama-rikyu with its tidal pond; on the market's corner, Namiyoke Shrine (June's Lion Festival)."
+ ],
+ "sight_notes": {
+  "outer": {
+   "tip_ja": "散策は自由ですが店ごとに時間が違い、水・日・祝は休む店が多い。平日の朝9時〜13時ごろが歩きやすい。",
+   "tip_en": "Free to wander, but hours vary by shop and many close Wednesdays, Sundays and holidays. Weekday 9:00–13:00 is the sweet spot.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80010585",
+    "https://www.gotokyo.org/jp/spot/65/index.html",
+    "https://www.gotokyo.org/jp/kanko/chuo/spot/s_966.html"
+   ]
+  },
+  "hongwanji": {
+   "tip_ja": "日比谷線築地駅から近い。外観はインドなどアジアの古代仏教建築を模したもの。",
+   "tip_en": "Close to Tsukiji station on the Hibiya Line; its façade imitates ancient Indian and Asian Buddhist architecture.",
+   "src": [
+    "https://media.jreast.co.jp/articles/1953"
+   ]
+  },
+  "hamarikyu": {
+   "tip_ja": "一般300円、65歳以上150円、小学生以下無料。5月4日と10月1日は無料。浅草からの水上バスは「浜離宮発着場」で降りられます。",
+   "tip_en": "¥300, ¥150 over-65s, under-12s free; free for everyone on 4 May and 1 October. Water buses from Asakusa stop at the garden's own pier.",
+   "src": [
+    "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260819_08_02",
+    "https://www.gotokyo.org/jp/spot/20"
+   ]
+  },
+  "namiyoke": {
+   "tip_ja": "2026年のつきじ獅子祭は6月10日〜14日、最終日に千貫宮神輿と天井大獅子の渡御（9時〜15時ごろ）。大江戸線築地市場駅から徒歩5分。",
+   "tip_en": "The 2026 Lion Festival ran 10–14 June, ending with the procession of the great shrine palanquin and lion heads (about 9:00–15:00). 5 min from Tsukijishijo station.",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/ev051/index.html",
+    "https://tokyocheapo.com/events/tsukiji-lion-dance-festival"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "marutake",
+   "band": "walk",
+   "name_ja": "丸武",
+   "name_en": "Marutake",
+   "kind_label_ja": "大正末期創業の玉子焼",
+   "kind_label_en": "Tamagoyaki since the late Taisho era",
+   "lat": 35.6652,
+   "lon": 139.77,
+   "min": 3,
+   "what_ja": "焼きたての玉子焼。",
+   "what_en": "Tamagoyaki hot off the pan.",
+   "do_ja": [
+    "焼きたての玉子焼"
+   ],
+   "do_en": [
+    "Fresh tamagoyaki"
+   ],
+   "route_ja": "日比谷線築地駅から歩いて場外市場の中へ",
+   "route_en": "On foot from Tsukiji station (Hibiya Line) into the outer market",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "平日・土6:00〜14:00、日8:00〜14:00の掲載",
+   "last_en": "Listed Mon–Sat 6:00–14:00, Sun 8:00–14:00",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://matcha-jp.com/jp/7556",
+    "https://tabelog.com/matome/573/"
+   ]
+  },
+  {
+   "id": "kitsuneya",
+   "band": "walk",
+   "name_ja": "きつねや",
+   "name_en": "Kitsuneya",
+   "kind_label_ja": "ホルモン丼",
+   "kind_label_en": "Offal bowls",
+   "lat": 35.665,
+   "lon": 139.7706,
+   "min": 3,
+   "what_ja": "70年以上つぎ足した味噌ダレで煮込むホルモン丼。早朝から。築地4-9-12。",
+   "what_en": "Offal stewed in a miso sauce topped up for over 70 years; opens early. Tsukiji 4-9-12.",
+   "do_ja": [
+    "ホルモン丼"
+   ],
+   "do_en": [
+    "Horumon-don"
+   ],
+   "route_ja": "日比谷線築地駅から歩いて場外市場の中へ",
+   "route_en": "On foot from Tsukiji station (Hibiya Line) into the outer market",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "日曜・祝日は休む",
+   "last_en": "Closed Sundays and holidays",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.jal.co.jp/ja-jp/ontrip/tokyo/17602717.html",
+    "https://aumo.jp/articles/63151"
+   ]
+  },
+  {
+   "id": "hama-n",
+   "band": "walk",
+   "name_ja": "浜離宮恩賜庭園",
+   "name_en": "Hama-rikyu Gardens",
+   "kind_label_ja": "潮入の池",
+   "kind_label_en": "Tidal pond garden",
+   "lat": 35.66,
+   "lon": 139.7631,
+   "min": 12,
+   "what_ja": "海水が満ち引きする池と、水上バスの発着場。",
+   "what_en": "A pond that rises and falls with the tide, and a water-bus pier.",
+   "do_ja": [
+    "潮入の池",
+    "水上バス"
+   ],
+   "do_en": [
+    "The tidal pond",
+    "The water bus"
+   ],
+   "route_ja": "築地市場駅から歩いて（大手門口へ）",
+   "route_en": "On foot from Tsukijishijo station",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "16:30最終入園",
+   "last_en": "Last entry 16:30",
+   "cost_ja": "300円",
+   "cost_en": "¥300",
+   "season_ja": "通年（12/29〜1/1休）",
+   "season_en": "Year-round (closed 29 Dec–1 Jan)",
+   "src": [
+    "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260819_08_02",
+    "https://www.gotokyo.org/jp/spot/20"
+   ],
+   "yen": 300
+  },
+  {
+   "id": "ginza-t",
+   "band": "walk",
+   "name_ja": "銀座",
+   "name_en": "Ginza",
+   "kind_label_ja": "百貨店と老舗",
+   "kind_label_en": "Department stores and old shops",
+   "lat": 35.6717,
+   "lon": 139.765,
+   "min": 10,
+   "what_ja": "日比谷線で1駅、歩いても行けます。詳しくは銀座のページへ。",
+   "what_en": "One stop on the Hibiya Line or a walk — see the Ginza page.",
+   "do_ja": [
+    "銀座通り"
+   ],
+   "do_en": [
+    "Ginza-dori"
+   ],
+   "route_ja": "日比谷線で築地駅から銀座駅、または徒歩",
+   "route_en": "Hibiya Line from Tsukiji to Ginza, or on foot",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/65/index.html"
+   ],
+   "area": "ginza"
+  },
+  {
+   "id": "asakusa-t",
+   "band": "30",
+   "name_ja": "浅草",
+   "name_en": "Asakusa",
+   "kind_label_ja": "浅草寺",
+   "kind_label_en": "Sensoji",
+   "lat": 35.7148,
+   "lon": 139.7967,
+   "min": 35,
+   "what_ja": "浜離宮から水上バスで隅田川を上って浅草へ。詳しくは浅草のページへ。",
+   "what_en": "Take the water bus up the Sumida from Hama-rikyu — see the Asakusa page.",
+   "do_ja": [
+    "隅田川の橋"
+   ],
+   "do_en": [
+    "The Sumida bridges"
+   ],
+   "route_ja": "浜離宮発着場から水上バスで浅草へ（時刻表で確かめます）",
+   "route_en": "Water bus from the Hama-rikyu pier to Asakusa (check the timetable)",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "庭園の入園料が必要",
+   "last_en": "Garden entry required",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260819_08_02"
+   ],
+   "area": "asakusa"
+  },
+  {
+   "id": "ueno-t",
+   "band": "30",
+   "name_ja": "上野",
+   "name_en": "Ueno",
+   "kind_label_ja": "美術館と動物園",
+   "kind_label_en": "Museums and the zoo",
+   "lat": 35.7138,
+   "lon": 139.7773,
+   "min": 13,
+   "what_ja": "日比谷線で乗り換えなし。詳しくは上野のページへ。",
+   "what_en": "Direct on the Hibiya Line — see the Ueno page.",
+   "do_ja": [
+    "上野公園"
+   ],
+   "do_en": [
+    "Ueno Park"
+   ],
+   "route_ja": "日比谷線で築地駅から上野駅",
+   "route_en": "Hibiya Line from Tsukiji to Ueno",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/65/index.html"
+   ],
+   "area": "ueno"
+  },
+  {
+   "id": "roppongi-t",
+   "band": "30",
+   "name_ja": "六本木",
+   "name_en": "Roppongi",
+   "kind_label_ja": "美術館と展望台",
+   "kind_label_en": "Museums and observation decks",
+   "lat": 35.6628,
+   "lon": 139.7314,
+   "min": 13,
+   "what_ja": "日比谷線で乗り換えなし。詳しくは六本木のページへ。",
+   "what_en": "Direct on the Hibiya Line — see the Roppongi page.",
+   "do_ja": [
+    "六本木ヒルズ"
+   ],
+   "do_en": [
+    "Roppongi Hills"
+   ],
+   "route_ja": "日比谷線で築地駅から六本木駅",
+   "route_en": "Hibiya Line from Tsukiji to Roppongi",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/65/index.html"
+   ],
+   "area": "roppongi"
+  },
+  {
+   "id": "haneda-t",
+   "band": "90",
+   "name_ja": "羽田空港",
+   "name_en": "Haneda Airport",
+   "kind_label_ja": "空港へ",
+   "kind_label_en": "To the airport",
+   "lat": 35.5494,
+   "lon": 139.7798,
+   "min": 35,
+   "what_ja": "日比谷線・浅草線・東京モノレールで。",
+   "what_en": "By Hibiya, Asakusa and monorail lines.",
+   "do_ja": [
+    "空港"
+   ],
+   "do_en": [
+    "The airport"
+   ],
+   "route_ja": "日比谷線・都営浅草線・東京モノレールで築地駅から羽田空港へ",
+   "route_en": "Hibiya Line, Toei Asakusa Line and Tokyo Monorail from Tsukiji to Haneda",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/65/index.html"
+   ],
+   "area": "haneda"
+  }
+ ],
+ "food": [
+  {
+   "id": "tamago",
+   "name_ja": "玉子焼",
+   "name_en": "Tamagoyaki",
+   "what_ja": "場外の名物。丸武（大正末期創業）とつきぢ松露が有名。山長は串の玉子焼を食べ歩きで。",
+   "what_en": "The outer market's signature: Marutake (late Taisho era) and Shoro are the big names; Yamacho sells it on a stick to eat as you walk.",
+   "order_ja": "焼きたて、串の玉子焼",
+   "order_en": "Fresh slabs or on a stick",
+   "where_ja": "丸武、つきぢ松露、山長",
+   "where_en": "Marutake, Shoro, Yamacho",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://matcha-jp.com/jp/7556",
+    "https://tabelog.com/matome/573/",
+    "https://s.tabelog.com/en/tokyo/A1313/A131301/13104089/"
+   ]
+  },
+  {
+   "id": "horumon",
+   "name_ja": "ホルモン丼",
+   "name_en": "Horumon-don",
+   "what_ja": "きつねやの70年以上つぎ足した味噌ダレの煮込み。",
+   "what_en": "Kitsuneya's offal in a miso sauce topped up for over 70 years.",
+   "order_ja": "ホルモン丼",
+   "order_en": "Horumon-don",
+   "where_ja": "きつねや",
+   "where_en": "Kitsuneya",
+   "season_ja": "通年（日・祝休）",
+   "season_en": "Year-round (closed Sun & holidays)",
+   "src": [
+    "https://www.jal.co.jp/ja-jp/ontrip/tokyo/17602717.html"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "marutake-s",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "丸武",
+   "name_en": "Marutake",
+   "why_ja": "大正末期創業の玉子焼の店。",
+   "why_en": "A tamagoyaki maker since the late Taisho era.",
+   "order_ja": "焼きたての玉子焼",
+   "order_en": "Fresh tamagoyaki",
+   "hours_ja": "平日・土6:00〜14:00、日8:00〜14:00の掲載",
+   "hours_en": "Listed Mon–Sat 6:00–14:00, Sun 8:00–14:00",
+   "station_ja": "場外市場の中",
+   "station_en": "Inside the outer market",
+   "checked": "2026-12-30",
+   "src": [
+    "https://matcha-jp.com/jp/7556",
+    "https://tabelog.com/matome/573/"
+   ]
+  },
+  {
+   "id": "shoro",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "つきぢ松露",
+   "name_en": "Tsukiji Shoro",
+   "why_ja": "デパ地下や駅ナカにも出す玉子焼の有名店。",
+   "why_en": "A famous tamagoyaki maker also sold in department-store food halls and stations.",
+   "order_ja": "玉子焼",
+   "order_en": "Tamagoyaki",
+   "station_ja": "場外市場の中",
+   "station_en": "Inside the outer market",
+   "checked": "2026-12-30",
+   "src": [
+    "https://s.tabelog.com/en/tokyo/A1313/A131301/13104089/",
+    "https://tabelog.com/matome/573/"
+   ]
+  },
+  {
+   "id": "kitsune-s",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "きつねや",
+   "name_en": "Kitsuneya",
+   "why_ja": "70年以上の味噌ダレのホルモン丼。",
+   "why_en": "Offal bowls in a 70-year miso sauce.",
+   "order_ja": "ホルモン丼",
+   "order_en": "Horumon-don",
+   "closed_ja": "日曜・祝日",
+   "closed_en": "Sundays and holidays",
+   "station_ja": "築地4-9-12",
+   "station_en": "Tsukiji 4-9-12",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.jal.co.jp/ja-jp/ontrip/tokyo/17602717.html",
+    "https://aumo.jp/articles/63151"
+   ]
+  },
+  {
+   "id": "yamacho",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "築地 山長",
+   "name_en": "Tsukiji Yamacho",
+   "why_ja": "串に刺した焼きたての玉子焼を出す店。",
+   "why_en": "Fresh tamagoyaki served on a stick.",
+   "order_ja": "串の玉子焼",
+   "order_en": "Tamagoyaki on a stick",
+   "station_ja": "場外市場の中",
+   "station_en": "Inside the outer market",
+   "checked": "2026-12-30",
+   "src": [
+    "https://matcha-jp.com/jp/7556"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "shishi",
+   "months": [
+    6
+   ],
+   "name_ja": "つきじ獅子祭（波除神社）",
+   "name_en": "Tsukiji Lion Festival (Namiyoke Shrine)",
+   "when_ja": "6月中旬（2026年は6月10日〜14日）",
+   "when_en": "Mid-June (10–14 June 2026)",
+   "what_ja": "最終日に千貫宮神輿と天井大獅子の渡御。",
+   "what_en": "The great palanquin and lion heads process on the final day.",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/ev051/index.html",
+    "https://tokyocheapo.com/events/tsukiji-lion-dance-festival"
+   ]
+  },
+  {
+   "id": "hama-free",
+   "months": [
+    5,
+    10
+   ],
+   "name_ja": "浜離宮の無料公開日",
+   "name_en": "Hama-rikyu free days",
+   "when_ja": "5月4日（みどりの日）と10月1日（都民の日）",
+   "when_en": "4 May and 1 October",
+   "what_ja": "入園料が無料。",
+   "what_en": "Free entry.",
+   "src": [
+    "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260819_08_02"
+   ]
+  },
+  {
+   "id": "nenmatsu",
+   "months": [
+    12
+   ],
+   "name_ja": "年末の買い出し",
+   "name_en": "New Year shopping rush",
+   "when_ja": "12月下旬",
+   "when_en": "Late December",
+   "what_ja": "玉子焼などの年末の買い出しで場外が混む。",
+   "what_en": "The market fills with shoppers buying tamagoyaki and more for New Year.",
+   "src": [
+    "https://tabelog.com/matome/573/"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "wed-sun",
+   "text_ja": "水・日・祝は休む店が多い。開いている日でも多くの店は昼過ぎに閉まります。",
+   "text_en": "Many shops close on Wednesdays, Sundays and holidays; even on open days, most shut by early afternoon.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80010585",
+    "https://matcha-jp.com/jp/7556"
+   ]
+  },
+  {
+   "id": "auction",
+   "text_ja": "マグロのせりは築地ではなく豊洲市場（2018年に移転）。",
+   "text_en": "The tuna auction is at Toyosu, not Tsukiji (moved in 2018).",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/65/index.html"
+   ]
+  },
+  {
+   "id": "hama-close",
+   "text_ja": "浜離宮は12月29日〜1月1日休園、最終入園16:30。",
+   "text_en": "Hama-rikyu closes 29 Dec–1 Jan; last entry 16:30.",
+   "src": [
+    "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260819_08_02"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "築地の朝の半日",
+   "title_en": "A Tsukiji morning",
+   "steps": [
+    {
+     "t": "8:00",
+     "x_ja": "日比谷線築地駅で降りて築地本願寺へ",
+     "x_en": "Tsukiji station (Hibiya Line) and Tsukiji Hongwanji"
+    },
+    {
+     "t": "8:15",
+     "x_ja": "場外市場で丸武の玉子焼",
+     "x_en": "Marutake's tamagoyaki in the outer market"
+    },
+    {
+     "t": "9:00",
+     "x_ja": "きつねやのホルモン丼",
+     "x_en": "Horumon-don at Kitsuneya"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "波除神社",
+     "x_en": "Namiyoke Shrine"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "浜離宮恩賜庭園（300円）",
+     "x_en": "Hama-rikyu Gardens (¥300)"
+    }
+   ],
+   "src": [
+    "https://media.jreast.co.jp/articles/1953",
+    "https://matcha-jp.com/jp/7556",
+    "https://www.jal.co.jp/ja-jp/ontrip/tokyo/17602717.html",
+    "https://www.gotokyo.org/jp/spot/ev051/index.html",
+    "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260819_08_02"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "築地から水上バスで浅草へ",
+   "title_en": "Tsukiji, then the water bus to Asakusa",
+   "steps": [
+    {
+     "t": "8:00",
+     "x_ja": "場外市場で朝ごはん",
+     "x_en": "Breakfast in the outer market"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "築地本願寺",
+     "x_en": "Tsukiji Hongwanji"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "浜離宮恩賜庭園",
+     "x_en": "Hama-rikyu Gardens"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "浜離宮発着場から水上バスで浅草へ",
+     "x_en": "Water bus from the garden pier to Asakusa"
+    }
+   ],
+   "src": [
+    "https://rurubu.jp/andmore/spot/80010585",
+    "https://media.jreast.co.jp/articles/1953",
+    "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260819_08_02"
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "子ども連れの築地",
+   "title_en": "Tsukiji with kids",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "山長で串の玉子焼を食べ歩き",
+     "x_en": "Tamagoyaki on a stick at Yamacho"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "浜離宮で潮入の池（小学生以下無料）",
+     "x_en": "Hama-rikyu's tidal pond (under-12s free)"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "日比谷線で銀座へ1駅",
+     "x_en": "One stop to Ginza on the Hibiya Line"
+    }
+   ],
+   "src": [
+    "https://matcha-jp.com/jp/7556",
+    "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260819_08_02",
+    "https://www.gotokyo.org/jp/spot/65/index.html"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "hongwanji-v",
+   "name_ja": "築地本願寺の外観",
+   "name_en": "Tsukiji Hongwanji's façade",
+   "text_ja": "アジアの古代仏教建築風の石の本堂。",
+   "text_en": "A stone hall in ancient Asian Buddhist style.",
+   "best_ja": "朝8時ごろ、人の少ない時間",
+   "best_en": "Around 8:00, before the crowds",
+   "src": [
+    "https://media.jreast.co.jp/articles/1953"
+   ]
+  },
+  {
+   "id": "hama-v",
+   "name_ja": "浜離宮の潮入の池越しの高層ビル",
+   "name_en": "Towers over Hama-rikyu's tidal pond",
+   "text_ja": "大名庭園の池の向こうに都心の高層ビル。",
+   "text_en": "City towers beyond the daimyo garden's pond.",
+   "best_ja": "9時の開園直後",
+   "best_en": "Right at 9:00 opening",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/20"
+   ]
+  },
+  {
+   "id": "shishi-v",
+   "name_ja": "天井大獅子の渡御",
+   "name_en": "The giant lion procession",
+   "text_ja": "大きな獅子頭が築地の町を練り歩く。",
+   "text_en": "Huge lion heads parade through Tsukiji.",
+   "best_ja": "6月の祭りの最終日",
+   "best_en": "The festival's final day in June",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/ev051/index.html"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-mkt",
+   "text_ja": "「築地場外市場」の路地は狭い。ベビーカーなら人の少ない平日の朝8時ごろに。",
+   "text_en": "The outer market's alleys are narrow — with a stroller go on a weekday around 8:00, before the crowds.",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/65/index.html",
+    "https://media.jreast.co.jp/articles/1953"
+   ]
+  },
+  {
+   "id": "acc-hama",
+   "text_ja": "「浜離宮恩賜庭園」は園路が平らで、小学生以下は無料。",
+   "text_en": "Hama-rikyu's paths are flat; under-12s free.",
+   "src": [
+    "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260819_08_02"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "outer-st",
+   "name_ja": "築地場外市場",
+   "name_en": "Tsukiji Outer Market",
+   "text_ja": "食関連の約460店の専門店街。",
+   "text_en": "About 460 food specialists.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80010585"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-hama",
+   "text_ja": "浜離宮恩賜庭園（300円、16:30最終入園）。",
+   "text_en": "Hama-rikyu Gardens (¥300, last entry 16:30).",
+   "src": [
+    "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260819_08_02"
+   ]
+  },
+  {
+   "id": "mh-ginza",
+   "text_ja": "日比谷線で1駅、銀座へ。",
+   "text_en": "One Hibiya Line stop to Ginza.",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/65/index.html"
+   ]
+  },
+  {
+   "id": "mh-namiyoke",
+   "text_ja": "波除神社に寄る（築地市場駅から徒歩5分）。",
+   "text_en": "Stop at Namiyoke Shrine (5 min from Tsukijishijo).",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/ev051/index.html"
+   ]
+  }
+ ]
+}

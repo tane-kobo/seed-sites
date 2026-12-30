@@ -1,0 +1,133 @@
+{
+ "tagline_ja": "目黒川の桜並木と冬の青い光、高架下の店、川沿いの小さなカフェ",
+ "tagline_en": "The Meguro River's cherry tunnel and winter lights, shops under the tracks, small riverside cafés",
+ "intro_ja": "中目黒は、東急東横線と日比谷線が交わる駅の西を目黒川が流れる町です。川沿いの約800本のソメイヨシノは東京有数の夜桜で、冬は約41万球のイルミネーション。駅の高架下には約700mにわたって蔦屋書店や飲食店が並び、川を下るとスターバックス リザーブ ロースタリー 東京。代官山・恵比寿へは歩いても行けます。",
+ "intro_en": "Nakameguro is the station where the Tokyu Toyoko and Hibiya lines meet, with the Meguro River flowing just west. Its roughly 800 Somei-Yoshino cherry trees make one of Tokyo's great night-blossom walks, and in winter some 410,000 LEDs light the banks. Under the tracks, about 700 m of shops include a Tsutaya bookstore; downstream is the Starbucks Reserve Roastery Tokyo. Daikanyama and Ebisu are within walking distance.",
+ "known_for": [
+  "local-life",
+  "dining",
+  "nature",
+  "shopping"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "lively",
+  "night": "moderate",
+  "best_time_ja": "3月下旬〜4月上旬の夜桜（平日に）、12〜1月のイルミネーション",
+  "best_time_en": "Late March–early April night blossom (on a weekday), December–January lights"
+ },
+ "stay_if_ja": [
+  "渋谷に近いが落ち着いた川沿いに泊まりたい"
+ ],
+ "stay_if_en": [
+  "You want quiet riverside near Shibuya"
+ ],
+ "skip_if_ja": [
+  "桜の週末の人混みが苦手（満開の土日は大混雑）"
+ ],
+ "skip_if_en": [
+  "You hate crowds — peak-blossom weekends are packed"
+ ],
+ "highlights": [
+  {
+   "id": "river",
+   "name_ja": "目黒川の桜並木",
+   "name_en": "Meguro River cherry trees",
+   "type": "nature",
+   "desc_ja": "約800本のソメイヨシノが川面に張り出す。開花から約2週間の夜桜ライトアップ。",
+   "desc_en": "About 800 Somei-Yoshino arching over the water, lit at night for about two weeks from first bloom.",
+   "mins": 60,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "3月下旬〜4月上旬",
+   "when_en": "Late March–early April",
+   "book": "no",
+   "tags": [
+    "stroller_ok"
+   ],
+   "commons_query": "Meguro River cherry blossom",
+   "wikipedia_en": "Meguro River",
+   "lat": 35.644,
+   "lon": 139.699
+  },
+  {
+   "id": "roastery",
+   "name_ja": "スターバックス リザーブ ロースタリー 東京",
+   "name_en": "Starbucks Reserve Roastery Tokyo",
+   "type": "shopping",
+   "desc_ja": "焙煎所併設の店。1階カフェとベーカリー、2階ティー、3階バー。",
+   "desc_en": "A store with its own roastery: café and bakery on the ground floor, tea on the second, bar on the third.",
+   "mins": 60,
+   "when_ja": "7:00〜22:00の掲載",
+   "when_en": "Listed 7:00–22:00",
+   "book": "no",
+   "tags": [
+    "rainy_day"
+   ],
+   "commons_query": "Starbucks Reserve Roastery Tokyo",
+   "wikipedia_en": "Starbucks Reserve",
+   "lat": 35.6467,
+   "lon": 139.6957
+  },
+  {
+   "id": "koukashita",
+   "name_ja": "中目黒高架下",
+   "name_en": "Nakameguro Koukashita",
+   "type": "shopping",
+   "desc_ja": "2016年開業、線路の下約700mに店が並ぶ。蔦屋書店。",
+   "desc_en": "Opened 2016: about 700 m of shops beneath the tracks, including Tsutaya.",
+   "mins": 45,
+   "book": "no",
+   "tags": [
+    "rainy_day"
+   ],
+   "commons_query": "Nakameguro Koukashita",
+   "wikipedia_en": "Naka-meguro Station",
+   "lat": 35.6441,
+   "lon": 139.6988
+  }
+ ],
+ "half_day": [
+  0,
+  2,
+  1
+ ],
+ "budget": {
+  "lunch": [
+   1200,
+   2500
+  ],
+  "dinner": [
+   2500,
+   6000
+  ],
+  "drink": [
+   700,
+   1200
+  ],
+  "cafe": [
+   600,
+   1500
+  ]
+ },
+ "local_take_ja": "満開の週末は大混雑のため、平日の夜か朝が歩きやすい時間です。高架下に飲食店が並びます。冬はイルミネーションの期間が見どころです。",
+ "local_take_en": "Peak-bloom weekends are extremely crowded; weekday evenings and early mornings are easier. Restaurants line the space under the tracks, and in winter the illuminations are the draw.",
+ "good_to_know_ja": [
+  "東急東横線で渋谷まで約3分、代官山は隣の駅",
+  "冬は12月上旬〜1月末に川沿いのイルミネーション"
+ ],
+ "good_to_know_en": [
+  "Shibuya is about 3 min on the Toyoko Line; Daikanyama is the next stop",
+  "Winter riverside illuminations run early December to end of January"
+ ],
+ "sources": [
+  "https://www.walkerplus.com/event/ar0313e25849/",
+  "https://rurubu.jp/andmore/spot/20004621",
+  "https://www.timeout.jp/tokyo/ja/news/meguro-river-minna-no-illumination-110626",
+  "https://www.timeout.jp/tokyo/ja/%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3/starbucks-reserve-roastery-tokyo",
+  "https://www.gltjp.com/ja/directory/item/16052/"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

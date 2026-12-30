@@ -1,0 +1,645 @@
+{
+ "town_ja": [
+  "鹿児島の南約60kmの海に浮かぶ、ほぼ円い島。九州最高峰の宮之浦岳（1,936m）などの山が海からすぐ立ち上がり、雨が多い。1993年に白神山地とともに日本で初めて世界自然遺産に登録されました。",
+  "港は北の宮之浦と東の安房。島を一周する道沿いに集落があり、森へは宮之浦から白谷雲水峡、安房からヤクスギランド・紀元杉、縄文杉へは屋久杉自然館からシャトルバスで荒川登山口へ。南の海岸には干潮だけ入れる平内海中温泉、北西の永田いなか浜はウミガメの産卵地です。",
+  "食べるのは首折れサバ（朝獲れのサバの首を折って血抜きし、その日のうちに刺身に）、飛魚、つけあげ。2026年9月の台風24号と記録的な大雨で縄文杉方面の県道が一時通行止めになりました。"
+ ],
+ "town_en": [
+  "A nearly round island about 60 km south of Kagoshima. Peaks such as Miyanouradake (1,936 m), the highest in Kyushu, rise straight from the sea, and it rains a lot. In 1993 it became, with Shirakami-Sanchi, Japan's first World Natural Heritage site.",
+  "The ports are Miyanoura in the north and Anbo in the east; villages line the round-island road. Forests: Shiratani Unsuikyo from Miyanoura, Yakusugi Land and Kigen Sugi from Anbo, and Jomon Sugi via the shuttle bus from the Yakusugi Museum to the Arakawa trailhead. On the south coast Hirauchi's hot spring is usable only at low tide; Inakahama beach at Nagata in the north-west is a turtle nesting site.",
+  "Eat kubiore saba (mackerel bled by breaking the neck the morning it's caught and served as sashimi that day), flying fish and tsukeage. In September 2026 Typhoon No. 24 and record rain closed the road towards Jomon Sugi for a time."
+ ],
+ "sight_notes": {
+  "shiratani": {
+   "tip_ja": "苔むす森まで往復3〜4時間、太鼓岩まで行くと6時間前後（ツアーの行程による）。協力金は管理棟で8:30〜16:30、それ以外は回収筒へ。",
+   "tip_en": "3–4 hours return to the Mossy Forest, about 6 with Taikoiwa (per tour itineraries). Pay the contribution at the hut 8:30–16:30, otherwise into the collection tube.",
+   "miss_ja": "ヤクスギランドを先に回るともらえる割引券で200円引き。",
+   "miss_en": "A discount ticket from Yakusugi Land takes ¥200 off.",
+   "src": [
+    "https://www.rinya.maff.go.jp/j/kokuyu_rinya/kokumin_mori/katuyo/reku/rekumori/yakushima_shiratani.html",
+    "https://activityjapan.com/publish/plan/6421"
+   ]
+  },
+  "yakusugiland": {
+   "tip_ja": "安房・屋久杉自然館からバスで約40分。バスは非常に少ないので、時刻を先に見ます。",
+   "tip_en": "About 40 min by bus from Anbo and the Yakusugi Museum; buses are very few, so check first.",
+   "miss_ja": "さらにバスで20分上ると紀元杉。道路脇から見られる屋久杉です。",
+   "miss_en": "20 min further up by bus is Kigen Sugi, a cedar you can see from the road.",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/en/H30-01427.html",
+    "https://www.rinya.maff.go.jp/kyusyu/kanri/rekumori/attach/pdf/yakusima-sizen-3.pdf"
+   ]
+  },
+  "hirauchi": {
+   "tip_ja": "干潮は1日2回で毎日時刻が変わります。水着は不可、バスタオルや湯浴み着はよい。",
+   "tip_en": "Low tide comes twice a day at different times. No swimsuits; towels or bathing wraps are fine.",
+   "miss_ja": "近くの湯泊温泉は24時間入れる波打ち際の露天（38〜39℃とぬるめ）。",
+   "miss_en": "Nearby Yudomari is a 24-hour shoreline bath (lukewarm 38–39°C).",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/H30-01436.html",
+    "https://www.veltra.com/jp/yokka/article/hirauchi-kaichu-natural-onsen/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "shizenkan",
+   "band": "30",
+   "name_ja": "屋久杉自然館（縄文杉シャトルの乗り場）",
+   "name_en": "Yakusugi Museum (Jomon Sugi shuttle)",
+   "short_ja": "屋久杉自然館",
+   "short_en": "Yakusugi Museum",
+   "kind_label_ja": "縄文杉への起点",
+   "kind_label_en": "Gateway to Jomon Sugi",
+   "lat": 30.31,
+   "lon": 130.6314,
+   "min": 10,
+   "what_ja": "縄文杉に向かう荒川登山口へのシャトルバスが出る場所。マイカーはここに停めます。登山口までは約5.1km。",
+   "what_en": "Where the shuttle to the Arakawa trailhead for Jomon Sugi leaves; cars park here. The trailhead is about 5.1 km on.",
+   "do_ja": [
+    "シャトルバスで荒川登山口へ",
+    "縄文杉は往復約22km・9時間以上"
+   ],
+   "do_en": [
+    "Shuttle to Arakawa trailhead",
+    "Jomon Sugi: about 22 km, 9+ hours return"
+   ],
+   "route_ja": "安房から種子島・屋久島交通バスで「屋久杉自然館」",
+   "route_en": "Tanegashima-Yakushima Kotsu bus from Anbo to 'Yakusugi Shizenkan'",
+   "freq_ja": "シャトルは早朝発（時刻は当日確かめます）",
+   "freq_en": "Shuttles leave before dawn (check times)",
+   "last_ja": "最終シャトルに間に合うよう、縄文杉からの下りは早めに",
+   "last_en": "Leave Jomon Sugi in time for the last shuttle",
+   "cost_ja": "シャトル往復2,000円（大人、ツアー会社の案内）＋山岳部保全協力金1,000円",
+   "cost_en": "Shuttle ¥2,000 return (adult, per tour operators) plus ¥1,000 mountain conservation fee",
+   "season_ja": "規制は環境省の発表で",
+   "season_en": "Check Ministry of the Environment notices",
+   "yen": 3000,
+   "src": [
+    "https://activityjapan.com/publish/plan/6010",
+    "https://www.env.go.jp/park/yakushima/ywhcc/route/3-1.html",
+    "https://www.mlit.go.jp/tagengo-db/R5-00526.html"
+   ]
+  },
+  {
+   "id": "kigensugi",
+   "band": "30",
+   "name_ja": "紀元杉",
+   "name_en": "Kigen Sugi",
+   "short_ja": "紀元杉",
+   "short_en": "Kigen Sugi",
+   "kind_label_ja": "道路脇の屋久杉",
+   "kind_label_en": "Roadside Yakusugi",
+   "lat": 30.3026,
+   "lon": 130.5442,
+   "min": 60,
+   "what_ja": "ヤクスギランドからさらに上った道路脇に立つ屋久杉。山歩きなしで巨木を見られます。",
+   "what_en": "A giant Yakusugi beside the road above Yakusugi Land — big trees without a hike.",
+   "do_ja": [
+    "巨木の根元まで",
+    "ヤクスギランドと組み合わせる"
+   ],
+   "do_en": [
+    "Stand at the base",
+    "Pair with Yakusugi Land"
+   ],
+   "route_ja": "安房から種子島・屋久島交通バスでヤクスギランド経由「紀元杉」（ランドから約20分）",
+   "route_en": "Tanegashima-Yakushima Kotsu bus from Anbo via Yakusugi Land to 'Kigen Sugi' (about 20 min beyond)",
+   "freq_ja": "バスは非常に少ない",
+   "freq_en": "Very few buses",
+   "last_ja": "帰りのバスを先に確かめます",
+   "last_en": "Check the return bus first",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 0,
+   "src": [
+    "https://www.rinya.maff.go.jp/kyusyu/kanri/rekumori/attach/pdf/yakusima-sizen-3.pdf",
+    "https://www.mlit.go.jp/tagengo-db/en/H30-01427.html"
+   ]
+  },
+  {
+   "id": "yudomari",
+   "band": "30",
+   "name_ja": "湯泊温泉",
+   "name_en": "Yudomari Onsen",
+   "short_ja": "湯泊温泉",
+   "short_en": "Yudomari",
+   "kind_label_ja": "24時間の波打ち際の露天",
+   "kind_label_en": "24-hour shoreline bath",
+   "lat": 30.2349,
+   "lon": 130.4801,
+   "min": 45,
+   "what_ja": "平内海中温泉の西、湯泊集落から海岸へ下った露天風呂。男女の仕切りは低い衝立程度、湯温は38〜39℃。",
+   "what_en": "West of Hirauchi, down from Yudomari village to the shore: a bath divided only by a low screen, water 38–39°C.",
+   "do_ja": [
+    "平内とはしご",
+    "30m先の離れ湯は水着可"
+   ],
+   "do_en": [
+    "Combine with Hirauchi",
+    "The separate pool 30 m away allows swimsuits"
+   ],
+   "route_ja": "種子島・屋久島交通バスで「湯泊」から海へ歩く",
+   "route_en": "Walk down to the sea from the 'Yudomari' bus stop",
+   "freq_ja": "バスは1〜2時間に1本程度",
+   "freq_en": "About one bus every 1–2 hours",
+   "last_ja": "24時間入れる",
+   "last_en": "Open 24 hours",
+   "cost_ja": "協力金",
+   "cost_en": "Contribution",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 200,
+   "src": [
+    "https://www.veltra.com/jp/yokka/article/hirauchi-kaichu-natural-onsen/",
+    "https://onsen.nifty.com/yakushima-onsen/onsen004762/"
+   ]
+  },
+  {
+   "id": "ookonotaki",
+   "band": "90",
+   "name_ja": "大川の滝",
+   "name_en": "Okonotaki Falls",
+   "short_ja": "大川の滝",
+   "short_en": "Okonotaki",
+   "kind_label_ja": "島の南西の大滝",
+   "kind_label_en": "Big falls in the south-west",
+   "lat": 30.2961,
+   "lon": 130.4152,
+   "min": 70,
+   "what_ja": "落差88m、九州一の高さとされる日本の滝百選の滝。栗生から西部林道へ向かって約10分、遊歩道を約5分歩くと滝つぼの近く。",
+   "what_en": "An 88 m fall, said to be the tallest in Kyushu and one of Japan's 100 waterfalls; about 10 min from Kurio towards the Seibu Rindo, then a 5-min path to the pool.",
+   "do_ja": [
+    "滝つぼの近くまで",
+    "西部林道の手前"
+   ],
+   "do_en": [
+    "Walk to the pool",
+    "Just before the Seibu Rindo forest road"
+   ],
+   "route_ja": "種子島・屋久島交通バスで「大川の滝」下車、徒歩約5分",
+   "route_en": "Tanegashima-Yakushima Kotsu bus to 'Okonotaki'",
+   "freq_ja": "バスはごく少ない（車が便利）",
+   "freq_en": "Very few buses (easier by car)",
+   "last_ja": "帰りのバスを先に",
+   "last_en": "Check the return bus first",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "雨のあとが水量が多い",
+   "season_en": "Fullest after rain",
+   "yen": 0,
+   "src": [
+    "https://www.bepal.net/archives/452010",
+    "https://www.veltra.com/jp/yokka/article/okawa-falls/"
+   ]
+  },
+  {
+   "id": "inakahama",
+   "band": "90",
+   "name_ja": "永田いなか浜",
+   "name_en": "Nagata Inakahama",
+   "short_ja": "いなか浜",
+   "short_en": "Inakahama",
+   "kind_label_ja": "ウミガメの産卵地",
+   "kind_label_en": "Turtle nesting beach",
+   "lat": 30.3959,
+   "lon": 130.4262,
+   "min": 60,
+   "what_ja": "島の北西、永田のウミガメの産卵地（ラムサール条約湿地）。5月1日〜9月30日の20時〜翌5時は浜に入らないよう求められています。",
+   "what_en": "The north-west turtle nesting beach at Nagata (a Ramsar site). From 1 May to 30 September visitors are asked to stay off the beach 20:00–5:00.",
+   "do_ja": [
+    "夕日",
+    "5〜7月の観察会（予約制、大人2,000円）"
+   ],
+   "do_en": [
+    "Sunset",
+    "May–July guided watch (booking, ¥2,000 adults)"
+   ],
+   "route_ja": "宮之浦から種子島・屋久島交通バスで「永田」",
+   "route_en": "Tanegashima-Yakushima Kotsu bus from Miyanoura to 'Nagata'",
+   "freq_ja": "バスは1〜2時間に1本程度",
+   "freq_en": "About one bus every 1–2 hours",
+   "last_ja": "観察会は20:30〜23:00、帰りは車で",
+   "last_en": "The watch runs 20:30–23:00 — come by car",
+   "cost_ja": "浜は無料、観察会2,000円",
+   "cost_en": "Beach free; watch ¥2,000",
+   "season_ja": "産卵は5〜7月",
+   "season_en": "Nesting May–July",
+   "yen": 2000,
+   "src": [
+    "https://www.env.go.jp/park/yakushima/ywhcc/np/kansatu.html",
+    "https://www.env.go.jp/park/yakushima/ywhcc/common/data/np/umigame_ruleguide.pdf"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "kubiore",
+   "name_ja": "首折れサバ",
+   "name_en": "Kubiore saba",
+   "what_ja": "朝獲れたゴマサバの首を折って血抜きし、その日のうちに刺身に。",
+   "what_en": "Mackerel bled by breaking its neck the morning it's caught, eaten as sashimi that day.",
+   "order_ja": "首折れサバの刺身",
+   "order_en": "Kubiore saba sashimi",
+   "where_ja": "潮騒・漁火など",
+   "where_en": "Shiosai, Isaribi and others",
+   "season_ja": "通年（入荷による）",
+   "season_en": "Year-round (catch permitting)",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/common/001541119.docx",
+    "https://aumo.jp/articles/17618"
+   ]
+  },
+  {
+   "id": "tobiuo",
+   "name_ja": "飛魚",
+   "name_en": "Flying fish",
+   "what_ja": "屋久島で多く獲れる飛魚を姿揚げや刺身で。",
+   "what_en": "Flying fish, a big local catch, fried whole or as sashimi.",
+   "order_ja": "飛魚の姿揚げ",
+   "order_en": "Whole fried flying fish",
+   "where_ja": "寿し いその香り（安房）など",
+   "where_en": "Sushi Isonokaori (Anbo) and others",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.mapple.net/article/98348/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "shiosai",
+   "cat": "food",
+   "name_ja": "潮騒",
+   "name_en": "Shiosai",
+   "why_ja": "地元の人がよく勧める店。首折れサバなど島の魚。混みやすい。",
+   "why_en": "A place locals often recommend, with island fish such as kubiore saba; it gets busy.",
+   "order_ja": "首折れサバの刺身",
+   "order_en": "Kubiore saba sashimi",
+   "station_ja": "宮之浦",
+   "station_en": "Miyanoura",
+   "src": [
+    "https://aumo.jp/articles/17618"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "isonokaori",
+   "cat": "food",
+   "name_ja": "寿し いその香り",
+   "name_en": "Sushi Isonokaori",
+   "why_ja": "安房の漁師がさばく店。飛魚の姿揚げ。",
+   "why_en": "An Anbo restaurant where fishermen prepare the catch; whole fried flying fish.",
+   "order_ja": "飛魚の姿揚げ",
+   "order_en": "Fried flying fish",
+   "closed_ja": "火曜（入荷で臨時休業あり）",
+   "closed_en": "Tuesdays (and when there's no catch)",
+   "station_ja": "安房",
+   "station_en": "Anbo",
+   "src": [
+    "https://www.mapple.net/article/98348/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  }
+ ],
+ "calendar": [
+  {
+   "id": "spring",
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "name_ja": "春の山歩き",
+   "name_en": "Spring hiking",
+   "when_ja": "3〜5月",
+   "when_en": "March–May",
+   "what_ja": "縄文杉や白谷雲水峡を歩く人が増える季節。",
+   "what_en": "The season when hikers fill the Jomon Sugi and Shiratani trails.",
+   "src": [
+    "https://www.env.go.jp/park/yakushima/ywhcc/route/3-1.html"
+   ]
+  },
+  {
+   "id": "turtle",
+   "months": [
+    5,
+    6,
+    7
+   ],
+   "name_ja": "ウミガメの産卵",
+   "name_en": "Turtle nesting",
+   "when_ja": "5月10日〜7月10日が産卵期",
+   "when_en": "Nesting 10 May–10 July",
+   "what_ja": "永田いなか浜で観察会（20:30〜23:00、予約制）。",
+   "what_en": "Guided watches at Inakahama (20:30–23:00, booking).",
+   "src": [
+    "https://www.env.go.jp/park/yakushima/ywhcc/np/kansatu.html",
+    "https://www.env.go.jp/park/yakushima/ywhcc/common/data/np/umigame_ruleguide.pdf"
+   ]
+  },
+  {
+   "id": "turtlenight",
+   "months": [
+    8,
+    9
+   ],
+   "name_ja": "夜の浜の立入自粛",
+   "name_en": "Night beach restriction",
+   "when_ja": "5月1日〜9月30日の20時〜翌5時",
+   "when_en": "20:00–5:00, 1 May–30 September",
+   "what_ja": "子ガメが海へ出る時期も続きます。",
+   "what_en": "It continues while hatchlings head out to sea.",
+   "src": [
+    "https://www.env.go.jp/park/yakushima/ywhcc/np/kansatu.html"
+   ]
+  },
+  {
+   "id": "typhoon",
+   "months": [
+    9,
+    10
+   ],
+   "name_ja": "台風と大雨",
+   "name_en": "Typhoons and heavy rain",
+   "when_ja": "9〜10月",
+   "when_en": "September–October",
+   "what_ja": "2026年9月は台風24号と記録的な大雨で縄文杉方面の県道が一時通行止めに。船の欠航と山の規制を確かめます。",
+   "what_en": "In September 2026 Typhoon No. 24 and record rain closed the road towards Jomon Sugi for a time; check ferry cancellations and mountain restrictions.",
+   "src": [
+    "https://news.web.nhk/newsweb/na/nd-20260912de49884",
+    "https://news.web.nhk/newsweb/na/nd-20261005de54892",
+    "https://www.env.go.jp/park/yakushima/ywhcc/index.html"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "daytrip",
+   "text_ja": "縄文杉は往復約22km・9時間以上。早朝のシャトルで出て最終シャトルに間に合うよう戻るので、島に着いた日や帰る日には行けません。",
+   "text_en": "Jomon Sugi is about 22 km and 9+ hours return, leaving on a pre-dawn shuttle and racing the last one back — impossible on arrival or departure day.",
+   "src": [
+    "https://www.env.go.jp/park/yakushima/ywhcc/route/3-1.html",
+    "https://travel.rakuten.co.jp/mytrip/howto/yakushima-jyomonsugi-guide"
+   ]
+  },
+  {
+   "id": "disaster",
+   "text_ja": "2026年9月の大雨（レベル5の土砂災害特別警報）で、縄文杉方面の県道が一時通行止めになりました。山の道路・登山道の規制は環境省の屋久島のページで最新を確かめます。",
+   "text_en": "The September 2026 downpour (a level-5 landslide emergency warning) closed the road towards Jomon Sugi for a time. Check the Ministry of the Environment's Yakushima page for current road and trail restrictions.",
+   "src": [
+    "https://news.web.nhk/newsweb/na/nd-20260912de49884",
+    "https://news.web.nhk/newsweb/na/nd-20261005de54892",
+    "https://www.env.go.jp/park/yakushima/ywhcc/index.html"
+   ]
+  },
+  {
+   "id": "toilet",
+   "text_ja": "山のトイレは使えないことがあり、環境省は携帯トイレの持参を求めています（2026年8月）。",
+   "text_en": "Mountain toilets may be out of use; the Ministry of the Environment asks hikers to carry portable toilets (August 2026).",
+   "src": [
+    "https://www.env.go.jp/park/yakushima/ywhcc/index.html",
+    "https://activityjapan.com/publish/plan/6010"
+   ]
+  },
+  {
+   "id": "tide",
+   "text_ja": "平内海中温泉は干潮の前後2時間しか入れません。混浴で脱衣所なし、水着は不可。",
+   "text_en": "Hirauchi is usable only two hours either side of low tide; mixed, no changing room, no swimsuits.",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/H30-01436.html",
+    "https://www.veltra.com/jp/yokka/article/hirauchi-kaichu-natural-onsen/"
+   ]
+  },
+  {
+   "id": "boat",
+   "text_ja": "高速船は予約が2か月前10:00から4日前まで。荒天で欠航することがあります。",
+   "text_en": "Jetfoil bookings open two months ahead at 10:00 and close four days before; sailings are cancelled in rough weather.",
+   "src": [
+    "https://travel.willer.co.jp/ferry/carrier/67.html",
+    "https://www.veltra.com/jp/yokka/article/yakushima-ferry/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "半日：白谷雲水峡の苔むす森",
+   "title_en": "Half day: Shiratani's Mossy Forest",
+   "steps": [
+    {
+     "t": "8:00",
+     "x_ja": "宮之浦から種子島・屋久島交通バスで白谷雲水峡へ",
+     "x_en": "Bus from Miyanoura to Shiratani Unsuikyo"
+    },
+    {
+     "t": "8:45",
+     "x_ja": "管理棟で協力金を払い、楠川歩道の石畳へ",
+     "x_en": "Pay at the hut; onto the Kusukawa stone path"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "苔むす森",
+     "x_en": "The Mossy Forest"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "下山して宮之浦で首折れサバ",
+     "x_en": "Back down; kubiore saba in Miyanoura"
+    }
+   ],
+   "src": [
+    "https://www.rinya.maff.go.jp/j/kokuyu_rinya/kokumin_mori/katuyo/reku/rekumori/yakushima_shiratani.html",
+    "https://activityjapan.com/publish/plan/6421",
+    "https://aumo.jp/articles/17618"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "一日：島の南を回る（車）",
+   "title_en": "Full day: the south by car",
+   "steps": [
+    {
+     "t": "8:30",
+     "x_ja": "安房からヤクスギランド（80分コース）",
+     "x_en": "From Anbo to Yakusugi Land (80-min course)"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "紀元杉",
+     "x_en": "Kigen Sugi"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "安房のいその香りで飛魚の姿揚げ",
+     "x_en": "Fried flying fish at Isonokaori, Anbo"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "干潮に合わせて（潮見表で時刻を調整）平内海中温泉、湯泊温泉",
+     "x_en": "Hirauchi and Yudomari timed to low tide"
+    },
+    {
+     "t": "17:00",
+     "x_ja": "大川の滝",
+     "x_en": "Okonotaki Falls"
+    }
+   ],
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/en/H30-01427.html",
+    "https://www.rinya.maff.go.jp/kyusyu/kanri/rekumori/attach/pdf/yakusima-sizen-3.pdf",
+    "https://www.mapple.net/article/98348/",
+    "https://www.mlit.go.jp/tagengo-db/H30-01436.html",
+    "https://www.bepal.net/archives/452010"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日",
+   "title_en": "Rainy day",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "白谷雲水峡は雨で苔が濃く見える（大雨警報なら入れない）",
+     "x_en": "Shiratani's moss deepens in rain (closed under heavy-rain warnings)"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "屋久杉自然館の周りで一休み",
+     "x_en": "Rest around the Yakusugi Museum"
+    },
+    {
+     "t": "16:00",
+     "x_ja": "湯泊温泉（24時間）",
+     "x_en": "Yudomari Onsen (24 hours)"
+    }
+   ],
+   "src": [
+    "https://www.rinya.maff.go.jp/j/kokuyu_rinya/kokumin_mori/katuyo/reku/rekumori/yakushima_shiratani.html",
+    "https://www.veltra.com/jp/yokka/article/hirauchi-kaichu-natural-onsen/"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-moss",
+   "name_ja": "苔むす森",
+   "name_en": "The Mossy Forest",
+   "text_ja": "岩も倒木も緑の苔に覆われた森。",
+   "text_en": "Rocks and fallen trees under green moss.",
+   "best_ja": "雨上がり",
+   "best_en": "After rain",
+   "src": [
+    "https://activityjapan.com/publish/plan/6421"
+   ]
+  },
+  {
+   "id": "v-taiko",
+   "name_ja": "太鼓岩",
+   "name_en": "Taikoiwa",
+   "text_ja": "白谷雲水峡の上、宮之浦岳まで見渡す岩。",
+   "text_en": "A rock above Shiratani looking to Miyanouradake.",
+   "best_ja": "晴れた昼",
+   "best_en": "Clear midday",
+   "src": [
+    "https://activityjapan.com/publish/plan/6421"
+   ]
+  },
+  {
+   "id": "v-inaka",
+   "name_ja": "永田いなか浜の夕日",
+   "name_en": "Inakahama sunset",
+   "text_ja": "島の北西の浜に沈む夕日。",
+   "text_en": "Sun setting over the north-west beach.",
+   "best_ja": "夕方（夜は浜に入らない）",
+   "best_en": "Evening (stay off the beach at night)",
+   "src": [
+    "https://www.env.go.jp/park/yakushima/ywhcc/np/kansatu.html"
+   ]
+  }
+ ],
+ "streets": [],
+ "baths": [
+  {
+   "id": "b-hirauchi",
+   "name_ja": "平内海中温泉",
+   "name_en": "Hirauchi Kaichu Onsen",
+   "text_ja": "干潮だけ現れる岩の湯。",
+   "text_en": "A rock pool that appears only at low tide.",
+   "cost_ja": "協力金200〜300円",
+   "cost_en": "¥200–300 contribution",
+   "hours_ja": "干潮の前後2時間",
+   "hours_en": "Two hours either side of low tide",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/H30-01436.html",
+    "https://www.veltra.com/jp/yokka/article/hirauchi-kaichu-natural-onsen/"
+   ]
+  },
+  {
+   "id": "b-yudomari",
+   "name_ja": "湯泊温泉",
+   "name_en": "Yudomari Onsen",
+   "text_ja": "波打ち際のぬるめの露天。",
+   "text_en": "Lukewarm bath at the water's edge.",
+   "hours_ja": "24時間",
+   "hours_en": "24 hours",
+   "src": [
+    "https://www.veltra.com/jp/yokka/article/hirauchi-kaichu-natural-onsen/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-land",
+   "text_ja": "ヤクスギランドの30分コース（木道と石張り）。",
+   "text_en": "Yakusugi Land's 30-min boardwalk loop.",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/en/H30-01427.html"
+   ]
+  },
+  {
+   "id": "mh-kigen",
+   "text_ja": "ランドからバスで20分の紀元杉。",
+   "text_en": "Kigen Sugi, 20 min by bus beyond the Land.",
+   "src": [
+    "https://www.rinya.maff.go.jp/kyusyu/kanri/rekumori/attach/pdf/yakusima-sizen-3.pdf"
+   ]
+  },
+  {
+   "id": "mh-yudomari",
+   "text_ja": "湯泊温泉で波の音を聞きながら一浴。",
+   "text_en": "A dip at Yudomari to the sound of the waves.",
+   "src": [
+    "https://www.veltra.com/jp/yokka/article/hirauchi-kaichu-natural-onsen/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-land",
+   "text_ja": "足に不安があるならヤクスギランドの30分コース。木道と石張りで「比較的軽装で」歩けます。150分以上は登山道に近い。",
+   "text_en": "With limited mobility, take Yakusugi Land's 30-min course on boardwalk and paving; 150 min and longer is close to a mountain trail.",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/en/H30-01427.html"
+   ]
+  },
+  {
+   "id": "acc-jomon",
+   "text_ja": "縄文杉は標高差約700m・往復22km前後。「十分な体力」が前提です。",
+   "text_en": "Jomon Sugi involves about 700 m of ascent over roughly 22 km return — 'ample stamina' is assumed.",
+   "src": [
+    "https://www.env.go.jp/park/yakushima/ywhcc/route/3-1.html"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

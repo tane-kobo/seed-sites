@@ -1,0 +1,157 @@
+{
+ "tagline_ja": "明治の宣教師が開いた避暑地。森の別荘地と旧軽井沢銀座、浅間山の高原",
+ "tagline_en": "The summer retreat founded by Meiji missionaries — forest villas, Old Karuizawa Ginza and the Asama highlands",
+ "intro_ja": "軽井沢は標高約1,000mの高原の町で、明治に外国人宣教師が避暑地として開きました。北陸新幹線で東京から約1時間。駅の北の旧軽井沢銀座で喫茶と土産を楽しみ、雲場池の森を歩き、中軽井沢の星野エリアで温泉に入ります。浅間山の溶岩の鬼押出し園や白糸の滝へはバスで出ます。",
+ "intro_en": "Karuizawa is a highland town at about 1,000 m, opened as a summer retreat by Meiji-era missionaries and about an hour from Tokyo on the Hokuriku Shinkansen. Browse cafés and shops on Old Karuizawa Ginza, walk the woods round Kumoba Pond, soak in the Hoshino area at Naka-Karuizawa, and take buses to Mt Asama's lava fields and Shiraito Falls.",
+ "known_for": [
+  "nature",
+  "shopping",
+  "history",
+  "onsen"
+ ],
+ "feel": {
+  "price": 3,
+  "pace": "slow",
+  "night": "quiet",
+  "best_time_ja": "新緑の5〜6月、紅葉の10月下旬〜11月上旬。真夏も涼しい",
+  "best_time_en": "Fresh green in May–June, autumn colour from late October; cool even in midsummer"
+ },
+ "stay_if_ja": "森の中のホテルで静かに過ごしたい人、東京から近い高原に行きたい人",
+ "stay_if_en": "You want a quiet forest hotel in highlands close to Tokyo",
+ "skip_if_ja": "冬の夜の楽しみを求める人（冬は閉める店が多い）",
+ "skip_if_en": "You want lively winter evenings — many shops close for the season",
+ "highlights": [
+  {
+   "id": "kyukaru",
+   "name_ja": "旧軽井沢銀座",
+   "name_en": "Old Karuizawa Ginza",
+   "type": "shopping",
+   "desc_ja": "駅の北に延びる商店街。ジャム、喫茶、パンの老舗が並びます。",
+   "desc_en": "The shopping street running north from the station: jam makers, old cafés and bakeries.",
+   "mins": 60,
+   "cost_ja": "散策は無料",
+   "cost_en": "Free to stroll",
+   "fee": 0,
+   "when_ja": "夏は朝10時前が空いています",
+   "when_en": "Before 10am in summer",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Kyu-Karuizawa Ginza",
+   "wikipedia_en": "Karuizawa, Nagano",
+   "lat": 36.3572,
+   "lon": 138.6365
+  },
+  {
+   "id": "kumoba",
+   "name_ja": "雲場池",
+   "name_en": "Kumoba Pond",
+   "type": "nature",
+   "desc_ja": "森に囲まれた周り約1kmの池。紅葉の季節は水面に赤いモミジが映ります。",
+   "desc_en": "A forest pond with a loop path of about 1 km; in autumn red maples reflect on the water.",
+   "mins": 40,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "紅葉の10月下旬〜11月上旬の朝",
+   "when_en": "Autumn mornings, late Oct–early Nov",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Kumoba Pond Karuizawa",
+   "wikipedia_en": "Karuizawa, Nagano",
+   "lat": 36.3459,
+   "lon": 138.6219
+  },
+  {
+   "id": "mikasa",
+   "name_ja": "旧三笠ホテル（重要文化財）",
+   "name_en": "Former Mikasa Hotel (Important Cultural Property)",
+   "type": "culture",
+   "desc_ja": "明治の木造洋風ホテル。5年半の修理を終えて2025年10月に再開し、カフェもできました。",
+   "desc_en": "A Meiji-era wooden Western hotel, reopened in October 2025 after five and a half years of restoration, now with a café.",
+   "mins": 45,
+   "cost_ja": "高校生以上1,000円、小中学生500円",
+   "cost_en": "¥1,000 (high-school age and up), ¥500 children",
+   "fee": 1000,
+   "when_ja": "9:00〜17:00、水曜休み",
+   "when_en": "9:00–17:00; closed Wednesdays",
+   "book": "no",
+   "tags": [
+    "rainy_day"
+   ],
+   "commons_query": "Former Mikasa Hotel Karuizawa",
+   "wikipedia_en": "Mikasa Hotel",
+   "lat": 36.3738,
+   "lon": 138.6341
+  },
+  {
+   "id": "harunire",
+   "name_ja": "星野エリア ハルニレテラス",
+   "name_en": "Harunire Terrace (Hoshino area)",
+   "type": "shopping",
+   "desc_ja": "森の中にウッドデッキでつながる店とレストラン。近くに星野温泉 トンボの湯。",
+   "desc_en": "Shops and restaurants linked by boardwalks in the woods, near the Tombo-no-yu bath.",
+   "mins": 60,
+   "cost_ja": "散策は無料",
+   "cost_en": "Free to wander",
+   "fee": 0,
+   "when_ja": "夕方の灯り",
+   "when_en": "Evening lights",
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
+   "commons_query": "Harunire Terrace Karuizawa",
+   "wikipedia_en": "Karuizawa, Nagano",
+   "lat": 36.3649,
+   "lon": 138.5866
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  2
+ ],
+ "budget": {
+  "lunch": [
+   1500,
+   3000
+  ],
+  "dinner": [
+   3000,
+   7000
+  ],
+  "drink": [
+   600,
+   1000
+  ],
+  "cafe": [
+   600,
+   1200
+  ]
+ },
+ "local_take_ja": "地元の人は、旧軽井沢銀座は人の少ない朝に歩き、ミカド珈琲のモカソフトを片手に、と勧めます。",
+ "local_take_en": "Locals walk Old Karuizawa Ginza early, mocha soft-serve from Mikado Coffee in hand.",
+ "good_to_know_ja": [
+  "夏と紅葉の週末は駅から旧軽への道が渋滞します",
+  "冬は休む店が多くなります"
+ ],
+ "good_to_know_en": [
+  "Summer and autumn weekends bring traffic jams between the station and Old Karuizawa",
+  "Many shops close in winter"
+ ],
+ "sources": [
+  "https://skima-shinshu.com/karuizawa-kanko/",
+  "https://rurubu.jp/andmore/article/24027",
+  "https://www.jalan.net/kankou/spt_guide000000179950/",
+  "https://aumo.jp/articles/18479",
+  "https://tsla.hatenablog.com/entry/2025/11/27/100000",
+  "https://rurubu.jp/andmore/spot/80008106"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

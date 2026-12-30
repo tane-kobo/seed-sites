@@ -1,0 +1,1065 @@
+{
+ "town_ja": [
+  "すすきのは札幌の南3〜7条・西2〜6丁目に広がる北海道最大の飲食街で、地下鉄南北線「すすきの」駅の交差点に1969年からニッカウヰスキーの看板が立ちます。",
+  "大通・札幌駅へは地下鉄で1〜2駅、地下のポールタウンとチ・カ・ホを歩いても雪に当たらずに行け、市電（路面電車）の「すすきの」停留場から藻岩山へも出られます。",
+  "夜は元祖ラーメン横丁の味噌ラーメン、だるまのジンギスカン、そして飲んだ後の「シメパフェ」。2月の雪まつりの間は駅前通に氷の彫刻が並びます。"
+ ],
+ "town_en": [
+  "Susukino, spread over South 3–7 and West 2–6 in central Sapporo, is Hokkaido's largest dining and drinking district; the Nikka Whisky sign has stood over its main crossing since 1969.",
+  "Odori and Sapporo Station are one or two subway stops away — or walk the Pole Town and Chi-Ka-Ho underpasses without touching snow — and the Susukino streetcar stop is the way to Mt Moiwa.",
+  "Evenings mean miso ramen in Ganso Ramen Yokocho, lamb at Daruma, then a late-night 'shime parfait'. During February's Snow Festival, ice sculptures line Ekimae-dori."
+ ],
+ "sight_notes": {
+  "nikka": {
+   "tip_ja": "看板は2026年4月6日に13年ぶりに掛け替えられ、今は5代目。交差点の南西の角から見上げると看板と市電が一緒に写ります。",
+   "tip_en": "The sign was replaced on 6 April 2026 for the first time in 13 years — this is the fifth version. From the south-west corner you can frame it with the streetcar.",
+   "miss_ja": "看板が灯るのは日没後。昼は目立ちません。",
+   "miss_en": "It only really shows after dark.",
+   "src": [
+    "https://www.hokkaido-np.co.jp/article/1297470/",
+    "https://kumanichi.com/articles/1977401"
+   ]
+  },
+  "odori": {
+   "tip_ja": "すすきのからは地下のポールタウン（約400m）を北へ歩けば大通駅。テレビ塔の展望台から公園を西へ見下ろします。",
+   "tip_en": "From Susukino walk north through the Pole Town underpass (about 400 m) to Odori; the TV Tower deck looks west down the park.",
+   "miss_ja": "雪まつり（2027年は2月4〜11日）の大雪像は大通会場、氷の彫刻はすすきの会場と分かれています。",
+   "miss_en": "In Snow Festival week (4–11 Feb 2027) the big snow statues are at Odori; the ice carvings are in Susukino.",
+   "src": [
+    "https://www.sapporo.travel/en/find/sightseeing/sapporo_tv_tower/",
+    "https://www.visit-hokkaido.jp/event/detail_11001.html",
+    "https://www.sapporo.travel/spot/feature/sapporo-nijo-market-curb-market/"
+   ]
+  },
+  "moiwa": {
+   "tip_ja": "市電はループ運転で、すすきのから外回り・内回りのどちらでも「ロープウェイ入口」へ行けます。運賃は乗る前ではなく降りるときに1回230円。",
+   "tip_en": "The streetcar runs as a loop, so either direction from Susukino reaches Ropeway-iriguchi; pay a flat ¥230 when you get off.",
+   "miss_ja": "上りの最終は21:30。12〜3月は11:00からの営業です。",
+   "miss_en": "Last ride up 21:30; from December to March it opens at 11:00.",
+   "src": [
+    "https://www.city.sapporo.jp/sogokotsu/shisaku/romen/loopka-jigyougaiyou.html",
+    "https://pricey.jp/web/articles/4612",
+    "https://www.walkerplus.com/spot/ar0101s393678/price.html",
+    "https://iko-yo.net/facilities/29719"
+   ]
+  },
+  "tanukikoji": {
+   "tip_ja": "1丁目から7丁目まで東西約900m・約200店。7丁目だけは昭和のアーケードが残っています。",
+   "tip_en": "About 900 m and some 200 shops from 1-chome to 7-chome; only 7-chome keeps its Showa-era arcade roof.",
+   "miss_ja": "2丁目の脇の路地を入ると、シメパフェの「佐藤」の旧店の通り。今の佐藤本店は2024年に丸井今井の向かいへ移りました。",
+   "miss_en": "The famous parfait house Sato moved in 2024 to a building opposite Marui Imai ; it is no longer in the old alley.",
+   "src": [
+    "https://www.sapporo.travel/spot/facility/tanukikoji/",
+    "https://www.walkerplus.com/spot/ar0101s580278/",
+    "https://www.hokkaido-np.co.jp/article/952039/",
+    "https://www.visit-hokkaido.jp/etabigift/shop/detail_13089.html"
+   ]
+  },
+  "ramenyokocho": {
+   "tip_ja": "長さ42m・幅1.8mの路地に17軒。1951年に7軒で始まった「公楽ラーメン名店街」が前身です。",
+   "tip_en": "Seventeen shops in a lane 42 m long and 1.8 m wide, descended from a seven-shop ramen alley of 1951.",
+   "miss_ja": "近くに「新ラーメン横丁」もあり、名前が似ています。元祖は南5条西3丁目。",
+   "miss_en": "A similarly named 'Shin Ramen Yokocho' is nearby; the original is at South 5 West 3.",
+   "src": [
+    "https://www.hokkaido-np.co.jp/article/1292603/",
+    "https://www.sapporo.travel/gourmet/shop/ganso-ramen-yokocho/"
+   ]
+  },
+  "nijo": {
+   "tip_ja": "すすきのからは歩いて約15分、または地下鉄東西線「バスセンター前」駅から3分。朝7時台から食堂が開きます。",
+   "tip_en": "About 15 min on foot from Susukino, or 3 min from Bus Center-mae Station; diners open from 7am.",
+   "miss_ja": "11時を過ぎると品が減り、食堂は昼過ぎから閉まり始めます。",
+   "miss_en": "Stock thins after 11am and diners start closing after lunch.",
+   "src": [
+    "https://www.ana.co.jp/ja/hk/japan-travel-planner/hokkaido/0000003.html",
+    "https://www.visit-hokkaido.jp/etabigift/shop/detail_12631.html"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "nakajima",
+   "band": "walk",
+   "area": "nakajima-koen",
+   "name_ja": "中島公園と豊平館",
+   "name_en": "Nakajima Park and Hoheikan",
+   "kind_label_ja": "公園",
+   "kind_label_en": "Park",
+   "lat": 43.0453,
+   "lon": 141.3539,
+   "min": 10,
+   "what_ja": "すすきのの南にある池のある公園。6月の札幌まつりには屋台が並び、2月は「スノーライト」の灯りの催しがあります。",
+   "what_en": "A lakeside park just south of Susukino; food stalls line it during the Sapporo Festival in June, and it hosts the Snow Light lantern event in February.",
+   "do_ja": [
+    "池の周りを一周",
+    "6月14〜16日の札幌まつりの屋台",
+    "冬は雪の中の灯りの催し"
+   ],
+   "do_en": [
+    "Walk around the pond",
+    "Festival stalls on 14–16 June",
+    "Winter lantern event in the snow"
+   ],
+   "route_ja": "地下鉄南北線で「すすきの」から1駅の「中島公園」駅、または駅前通を南へ歩いて約10分",
+   "route_en": "One stop on the Namboku Line from Susukino to Nakajima-koen, or about 10 min on foot south along Ekimae-dori",
+   "freq_ja": "地下鉄は日中おおむね数分おき",
+   "freq_en": "Subway every few minutes in the daytime",
+   "last_ja": "地下鉄の終電は深夜0時ごろ",
+   "last_en": "Last subway around midnight",
+   "cost_ja": "地下鉄 210円、公園は無料",
+   "cost_en": "Subway ¥210; park free",
+   "season_ja": "6月（札幌まつり）・2月（スノーライト）",
+   "season_en": "June (festival), February (Snow Light)",
+   "yen": 210,
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar0101e598340/",
+    "https://www.sapporo.travel/event/feature/snow_light_in_nakajima_park/"
+   ]
+  },
+  {
+   "id": "noria",
+   "band": "walk",
+   "name_ja": "ノルベサの観覧車「ノリア」",
+   "name_en": "nORIA Ferris wheel (Norbesa)",
+   "kind_label_ja": "屋上の観覧車",
+   "kind_label_en": "Rooftop Ferris wheel",
+   "lat": 43.0574,
+   "lon": 141.3517,
+   "min": 3,
+   "what_ja": "南3条西5丁目のビル「ノルベサ」の屋上にある直径45.5m・地上78mの観覧車。1周約10分で、すすきののネオンを真上から見ます。",
+   "what_en": "A 45.5 m wheel on the roof of the Norbesa building (South 3 West 5), topping out 78 m above the street; one turn of about 10 min looks straight down on Susukino's neon.",
+   "do_ja": [
+    "夜のすすきのを上から",
+    "冬の電飾の時期"
+   ],
+   "do_en": [
+    "Susukino's lights from above",
+    "Winter illuminations"
+   ],
+   "route_ja": "地下鉄南北線「すすきの」駅から徒歩約2分",
+   "route_en": "About 2 min on foot from Susukino Station (Namboku Line)",
+   "freq_ja": "ゴンドラは32台で待たずに乗れることが多い",
+   "freq_en": "32 gondolas, usually little wait",
+   "last_ja": "11:00〜23:00（金・土・祝前日は深夜まで。時間は公式で確認）",
+   "last_en": "11:00–23:00, later on Fri, Sat and before holidays (check current hours)",
+   "cost_ja": "大人1,500円前後（2026年4月からの料金。公式で確認）",
+   "cost_en": "About ¥1,500 adults from April 2026 (check)",
+   "season_ja": "通年（夜）",
+   "season_en": "Year-round, after dark",
+   "yen": 1500,
+   "src": [
+    "https://rurubu.jp/andmore/spot/80000226",
+    "https://www.walkerplus.com/spot/ar0101s30188/",
+    "https://premium.gamepedia.jp/hobby/?p=129825"
+   ]
+  },
+  {
+   "id": "beer",
+   "band": "30",
+   "name_ja": "サッポロビール博物館",
+   "name_en": "Sapporo Beer Museum",
+   "kind_label_ja": "明治の赤れんがのビール館",
+   "kind_label_en": "Red-brick beer museum",
+   "lat": 43.0715,
+   "lon": 141.3689,
+   "min": 20,
+   "what_ja": "明治の製糖工場を使った赤れんがの博物館。開拓使が始めた札幌のビールの歴史を見て、有料のツアーでは試飲もあります。2026年7月1日に展示を新しくして再開しました。",
+   "what_en": "A Meiji-era red-brick building telling the story of beer brewing begun by the Hokkaido Colonization Commission; the paid tour ends with tasting. It reopened with new displays on 1 July 2026.",
+   "do_ja": [
+    "無料の展示を見る",
+    "有料のプレミアムツアー（予約制）",
+    "隣のビール園でジンギスカン"
+   ],
+   "do_en": [
+    "Free exhibition floors",
+    "Paid Premium Tour (book ahead)",
+    "Jingisukan at the beer garden next door"
+   ],
+   "route_ja": "地下鉄東豊線「東区役所前」駅から徒歩約10分（すすきのからは南北線で「大通」、東豊線に乗り換え）、またはJR「苗穂」駅から徒歩約8分",
+   "route_en": "About 10 min on foot from Higashi-Kuyakusho-mae (Toho Line; from Susukino change at Odori), or 8 min from JR Naebo Station",
+   "freq_ja": "地下鉄は日中おおむね数分おき",
+   "freq_en": "Subway every few minutes in the daytime",
+   "last_ja": "11:00〜18:00（入館17:30まで）。月曜（祝日は翌日）と年末年始は休み",
+   "last_en": "11:00–18:00 (last entry 17:30); closed Mondays (next day after a holiday) and over New Year",
+   "cost_ja": "展示は無料、ツアーは有料（料金は公式で確認）",
+   "cost_en": "Exhibits free; tours paid (check current price)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.visit-hokkaido.jp/spot/detail_10025.html",
+    "https://rurubu.jp/andmore/spot/80000280",
+    "https://www.sapporobeer.jp/news_release/items/20260126SapporoBeerMuseum_1.pdf"
+   ]
+  },
+  {
+   "id": "jingu",
+   "band": "30",
+   "area": "maruyama",
+   "name_ja": "北海道神宮と円山公園",
+   "name_en": "Hokkaido Jingu Shrine and Maruyama Park",
+   "kind_label_ja": "神社・公園",
+   "kind_label_en": "Shrine & park",
+   "lat": 43.0544,
+   "lon": 141.3077,
+   "min": 30,
+   "what_ja": "北海道の総鎮守の神社と、隣の円山公園。6月14〜16日の札幌まつりは、16日に神輿の渡御が市の中心部まで練り歩きます。",
+   "what_en": "Hokkaido's principal shrine beside Maruyama Park. During the Sapporo Festival (14–16 June) a mikoshi procession leaves the shrine for downtown on the 16th.",
+   "do_ja": [
+    "円山公園から森の参道を歩いて本殿へ",
+    "帰りに円山の喫茶店（森彦・宮越屋珈琲）",
+    "6月16日の神輿渡御"
+   ],
+   "do_en": [
+    "Walk through Maruyama Park and the forest approach to the main hall",
+    "Coffee in Maruyama afterwards (Morihico, Miyakoshiya)",
+    "The procession on 16 June"
+   ],
+   "route_ja": "地下鉄南北線で「すすきの」から「大通」へ、東西線に乗り換えて「円山公園」駅。駅から歩いて約15分",
+   "route_en": "Namboku Line from Susukino to Odori, change to the Tozai Line for Maruyama-koen; then about 15 min on foot",
+   "freq_ja": "地下鉄は日中おおむね数分おき",
+   "freq_en": "Subway every few minutes in the daytime",
+   "last_ja": "境内は夕方に閉門（季節で変わる）",
+   "last_en": "Shrine grounds close in the late afternoon (varies by season)",
+   "cost_ja": "地下鉄 250円、参拝は無料",
+   "cost_en": "Subway ¥250; shrine free",
+   "season_ja": "6月（札幌まつり）",
+   "season_en": "June (Sapporo Festival)",
+   "yen": 250,
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar0101e598340/",
+    "https://www.gutabi.jp/spot/detail/1536"
+   ]
+  },
+  {
+   "id": "jogai",
+   "band": "30",
+   "name_ja": "札幌場外市場",
+   "name_en": "Sapporo Curb Market (Jogai Shijo)",
+   "kind_label_ja": "市場",
+   "kind_label_en": "Market",
+   "lat": 43.0663,
+   "lon": 141.3235,
+   "min": 20,
+   "what_ja": "札幌市中央卸売市場の隣にある約60店の市場。かに・えびの店と、朝7時から開く食堂が集まります。",
+   "what_en": "About 60 shops beside Sapporo's central wholesale market — crab and shrimp dealers plus diners opening at 7am.",
+   "do_ja": [
+    "朝7時から食堂で海鮮丼",
+    "かにを買って宿や自宅へ送る",
+    "11時前に行く（以降は品が減る）"
+   ],
+   "do_en": [
+    "Seafood bowl in a diner from 7am",
+    "Buy crab and ship it home",
+    "Arrive before 11am, when stock starts to thin"
+   ],
+   "route_ja": "地下鉄南北線で「大通」へ、東西線に乗り換えて「二十四軒」駅から徒歩約7分",
+   "route_en": "Namboku Line to Odori, then the Tozai Line to Nijuyonken and about 7 min on foot",
+   "freq_ja": "地下鉄は日中おおむね数分おき",
+   "freq_en": "Subway every few minutes in the daytime",
+   "last_ja": "一般の店は15時ごろ、大型店は17時まで",
+   "last_en": "Most shops close around 15:00; larger ones at 17:00",
+   "cost_ja": "地下鉄 250円前後",
+   "cost_en": "Subway about ¥250",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.visit-hokkaido.jp/spot/detail_10005.html",
+    "https://rurubu.jp/andmore/spot/80000091",
+    "https://www.sapporo.travel/spot/feature/sapporo-nijo-market-curb-market/"
+   ]
+  },
+  {
+   "id": "shiroikoibito",
+   "band": "30",
+   "name_ja": "白い恋人パーク",
+   "name_en": "Shiroi Koibito Park",
+   "kind_label_ja": "菓子の工場",
+   "kind_label_en": "Confectionery factory",
+   "lat": 43.0897,
+   "lon": 141.2716,
+   "min": 30,
+   "what_ja": "北海道の代表的な土産「白い恋人」の工場。製造ラインの見学と、手作り体験、洋館風の庭があります。",
+   "what_en": "The factory behind Hokkaido's best-known souvenir biscuit, with a production-line viewing gallery, hands-on baking classes and a European-style garden.",
+   "do_ja": [
+    "製造ラインを見学（有料エリア）",
+    "クッキーの手作り体験",
+    "庭と時計塔は無料"
+   ],
+   "do_en": [
+    "Watch the production line (paid area)",
+    "Biscuit-decorating class",
+    "Garden and clock tower are free"
+   ],
+   "route_ja": "地下鉄南北線で「大通」へ、東西線に乗り換えて終点の「宮の沢」駅から徒歩約7分",
+   "route_en": "Namboku Line to Odori, then the Tozai Line to the Miyanosawa terminus and about 7 min on foot",
+   "freq_ja": "地下鉄は日中おおむね数分おき",
+   "freq_en": "Subway every few minutes in the daytime",
+   "last_ja": "10:00〜18:00、有料エリアの入館は16:30まで",
+   "last_en": "10:00–18:00; last entry to the paid area 16:30",
+   "cost_ja": "高校生以上800円、4歳〜中学生400円",
+   "cost_en": "¥800 high-school age and over; ¥400 ages 4–15",
+   "season_ja": "通年（冬は庭の電飾）",
+   "season_en": "Year-round",
+   "yen": 800,
+   "src": [
+    "https://iko-yo.net/facilities/2561/coupon",
+    "https://www.gutabi.jp/spot/detail/49"
+   ]
+  },
+  {
+   "id": "okurayama",
+   "band": "30",
+   "name_ja": "大倉山ジャンプ競技場（展望台）",
+   "name_en": "Okurayama Ski Jump Stadium (observatory)",
+   "kind_label_ja": "ジャンプ台と展望",
+   "kind_label_en": "Ski jump & view",
+   "lat": 43.0466,
+   "lon": 141.2925,
+   "min": 40,
+   "what_ja": "1972年の札幌オリンピックで使われたジャンプ台。2人乗りのリフトで約5分のジャンプ台の頂上から、選手の目線で札幌の街を見下ろします。",
+   "what_en": "The ski jump of the 1972 Sapporo Olympics; a two-seat chairlift (about 5 min) takes you to the top for the jumpers' view down over the city.",
+   "do_ja": [
+    "リフトで頂上の展望台へ",
+    "麓の札幌オリンピックミュージアム",
+    "冬は大会の日の練習を下から見る"
+   ],
+   "do_en": [
+    "Chairlift to the summit deck",
+    "Sapporo Olympic Museum at the base",
+    "Watch training from below in winter"
+   ],
+   "route_ja": "地下鉄東西線「円山公園」駅の円山バスターミナルからJR北海道バス「円14」荒井山線で「大倉山競技場入口」へ。バスは10〜15分、降りて歩いて約10分",
+   "route_en": "JR Hokkaido Bus route En-14 from the bus terminal at Maruyama-koen Station to Okurayama Kyogijo Iriguchi. The ride takes 10–15 min, then about 10 min on foot",
+   "freq_ja": "バスはおおむね1時間に1〜2本（時刻表で確かめます）",
+   "freq_en": "Buses roughly 1–2 an hour (check the timetable)",
+   "last_ja": "リフトは大会・行事の日は運休。帰りのバスの時刻を先に確かめます",
+   "last_en": "The lift stops on competition days; check return bus times first",
+   "cost_ja": "リフト往復 中学生以上500円前後（公式で確認）。タクシーは地下鉄の駅から約10分・約1,200円",
+   "cost_en": "Lift return about ¥500 (check current fare). A taxi from the subway station takes about 10 min, ¥1,200",
+   "season_ja": "通年（夏は緑、冬は雪のジャンプ台）",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.visit-hokkaido.jp/spot/detail_10524.html",
+    "https://www.airtrip.jp/travel-column/12301/amp"
+   ]
+  },
+  {
+   "id": "jozankei",
+   "band": "90",
+   "area": "jozankei",
+   "name_ja": "定山渓温泉",
+   "name_en": "Jozankei Onsen",
+   "kind_label_ja": "温泉",
+   "kind_label_en": "Hot-spring town",
+   "lat": 42.9673,
+   "lon": 141.1622,
+   "min": 60,
+   "what_ja": "札幌市内の山あいの温泉街。豊平川の渓谷に宿が並び、日帰り入浴、足湯、秋の紅葉の二見吊橋があります。",
+   "what_en": "A gorge-side hot-spring town within Sapporo city limits, with day bathing, free foot baths and the Futami suspension bridge in autumn colour.",
+   "do_ja": [
+    "日帰り入浴と足湯",
+    "二見吊橋と河童淵",
+    "10月の紅葉"
+   ],
+   "do_en": [
+    "Day bathing and foot baths",
+    "Futami Suspension Bridge and Kappa-buchi pool",
+    "Autumn leaves in October"
+   ],
+   "route_ja": "札幌駅前からじょうてつバスの「かっぱライナー号」（予約制、片道約60分、1日8往復）、または路線バスの定山渓行き",
+   "route_en": "Jotetsu Bus 'Kappa Liner' from Sapporo Station (reservations, about 60 min, eight round trips a day), or regular Jotetsu buses to Jozankei",
+   "freq_ja": "かっぱライナーは1日8往復。路線バスもあり",
+   "freq_en": "Kappa Liner eight round trips a day, plus regular buses",
+   "last_ja": "かっぱライナーの予約は前日17時まで。帰りの最終便を先に確かめます",
+   "last_en": "Book the Kappa Liner by 17:00 the day before; check the last bus back",
+   "cost_ja": "バス 片道1,260円前後（便により異なる）＋日帰り入浴 1,000〜2,000円",
+   "cost_en": "Bus about ¥1,260 each way (varies) + day bathing ¥1,000–2,000",
+   "season_ja": "10月（紅葉）・冬（雪見の湯）",
+   "season_en": "October (foliage), winter (snow-view baths)",
+   "src": [
+    "https://www.sapporo.travel/?p=115176",
+    "https://www.gltjp.com/ja/directory/item/13932/"
+   ]
+  },
+  {
+   "id": "otaru",
+   "band": "90",
+   "area": "otaru",
+   "name_ja": "小樽",
+   "name_en": "Otaru",
+   "kind_label_ja": "運河の港町",
+   "kind_label_en": "Canal port town",
+   "lat": 43.1977,
+   "lon": 140.9937,
+   "min": 36,
+   "what_ja": "石造りの倉庫が並ぶ小樽運河、堺町通りのガラス工房とオルゴール堂、寿司屋通りの港町。札幌から最も近い日帰りの町です。",
+   "what_en": "Stone warehouses on the Otaru Canal, glass studios and the music-box hall on Sakaimachi-dori, and Sushi-ya-dori — the easiest day trip from Sapporo.",
+   "do_ja": [
+    "小樽運河を浅草橋から中央橋へ",
+    "堺町通りのガラスとオルゴール堂",
+    "昼は寿司か三角市場の海鮮丼"
+   ],
+   "do_en": [
+    "Walk the canal from Asakusabashi to Chuobashi",
+    "Glass and the Music Box Museum on Sakaimachi-dori",
+    "Sushi or a seafood bowl at Sankaku Market for lunch"
+   ],
+   "route_ja": "地下鉄南北線で「さっぽろ」駅（約4分）へ出て、JR函館本線の快速エアポートなどで小樽駅まで約32〜36分",
+   "route_en": "Namboku Line to Sapporo (about 4 min), then the JR Hakodate Line (Rapid Airport and others) to Otaru, about 32–36 min",
+   "freq_ja": "快速は1時間に3本ほど",
+   "freq_en": "About three rapids an hour",
+   "last_ja": "札幌行きは夜遅くまであります",
+   "last_en": "Trains back to Sapporo run late",
+   "cost_ja": "JR 片道800円（高速おたる号のバスは730円）",
+   "cost_en": "JR ¥800 each way (Highway Otaru bus ¥730)",
+   "season_ja": "2月（小樽雪あかりの路）",
+   "season_en": "February (Snow Light Path festival)",
+   "yen": 1600,
+   "src": [
+    "https://www.cotaru.co/post/A1-sapporo-otaru-access",
+    "https://www.visit-hokkaido.jp/access/in_hokkaido.html"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "miso",
+   "name_ja": "札幌味噌ラーメン",
+   "name_en": "Sapporo miso ramen",
+   "what_ja": "ラードで炒めた野菜と濃い味噌のスープの太い縮れ麺。すすきのでは飲んだ後の「締め」に食べる人が多い一杯です。",
+   "what_en": "Thick wavy noodles in a rich miso broth topped with lard-fried vegetables — in Susukino, the classic last bowl of the night.",
+   "order_ja": "味噌ラーメン（バターやコーンをのせる店も）",
+   "order_en": "Miso ramen (butter or corn on top at some shops)",
+   "where_ja": "元祖さっぽろラーメン横丁（南5条西3）、けやき すすきの本店",
+   "where_en": "Ganso Sapporo Ramen Yokocho (South 5 West 3); Keyaki Susukino",
+   "season_ja": "通年。冬はとくに",
+   "season_en": "Year-round, especially winter",
+   "src": [
+    "https://www.hokkaido-np.co.jp/article/1292603/",
+    "https://www.sapporo.travel/gourmet/shop/ganso-ramen-yokocho/",
+    "https://www.gltjp.com/ja/directory/item/16240/"
+   ]
+  },
+  {
+   "id": "jingisukan",
+   "name_ja": "ジンギスカン",
+   "name_en": "Jingisukan (grilled lamb)",
+   "what_ja": "中央が盛り上がった鉄鍋で羊肉と野菜を焼く北海道の料理。すすきのには七輪のカウンターの老舗が並びます。",
+   "what_en": "Mutton and vegetables grilled on a domed iron pan; Susukino has the old charcoal-brazier counters.",
+   "order_ja": "ジンギスカン（上肉）とたれ、締めにたれのお茶割り",
+   "order_en": "Jingisukan (prime cut) with dipping sauce",
+   "where_ja": "成吉思汗だるま 本店（南5条西4）",
+   "where_en": "Jingisukan Daruma main shop (South 5 West 4)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14002/",
+    "https://rurubu.jp/andmore/article/22385"
+   ]
+  },
+  {
+   "id": "parfait",
+   "name_ja": "シメパフェ",
+   "name_en": "Shime parfait (late-night parfait)",
+   "what_ja": "飲んだ後の締めにパフェを食べる札幌の夜の習慣。2015年開業のパフェテリア パルが先駆けとされ、酒を使ったパフェもあります。",
+   "what_en": "Sapporo's habit of ending a night out with a parfait; Parfaiteria PaL (opened 2015) is credited with starting it, and some parfaits use liqueur.",
+   "order_ja": "季節の果物のパフェ（アルコール入りもある）",
+   "order_en": "Seasonal fruit parfait (some with alcohol)",
+   "where_ja": "パフェ、珈琲、酒、佐藤 本店／夜パフェ専門店 パフェテリア パル",
+   "where_en": "Parfait, Coffee, Sake, Sato (main shop); Parfaiteria PaL",
+   "season_ja": "通年。果物は季節で変わります",
+   "season_en": "Year-round; fruit changes by season",
+   "src": [
+    "https://www.visit-hokkaido.jp/etabigift/shop/detail_13089.html",
+    "https://rurubu.jp/andmore/article/10282",
+    "https://co-trip.jp/article/311927"
+   ]
+  },
+  {
+   "id": "kaisen",
+   "name_ja": "海鮮（かに・うに・いくら）",
+   "name_en": "Seafood (crab, sea urchin, salmon roe)",
+   "what_ja": "朝は二条市場の食堂で海鮮丼、夜はすすきのの居酒屋で刺身とかに。",
+   "what_en": "Seafood bowls in Nijo Market's diners in the morning; sashimi and crab in Susukino izakaya at night.",
+   "order_ja": "海鮮丼（うに・いくら）",
+   "order_en": "Seafood bowl with uni and ikura",
+   "where_ja": "二条市場（すすきのから徒歩約15分）",
+   "where_en": "Nijo Market, about 15 min on foot",
+   "season_ja": "通年。冬はかに",
+   "season_en": "Year-round; crab in winter",
+   "src": [
+    "https://www.ana.co.jp/ja/hk/japan-travel-planner/hokkaido/0000003.html",
+    "https://www.visit-hokkaido.jp/etabigift/shop/detail_12631.html"
+   ]
+  },
+  {
+   "id": "cocktail",
+   "name_ja": "バーのカクテル「サッポロ」",
+   "name_en": "The 'Sapporo' cocktail",
+   "what_ja": "1958年創業のBARやまざきの看板カクテル。すすきのには、こうした古い本格のバーが残っています。",
+   "what_en": "The signature cocktail of Bar Yamazaki, opened in 1958 — one of Susukino's surviving old-school bars.",
+   "order_ja": "カクテル「サッポロ」",
+   "order_en": "The 'Sapporo' cocktail",
+   "where_ja": "BARやまざき（南3条西3 克美ビル4階）",
+   "where_en": "Bar Yamazaki (South 3 West 3, Katsumi Bldg 4F)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tabelog.com/matome/32347/",
+    "https://www.mapple.net/original/402825/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "daruma",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "成吉思汗だるま 本店",
+   "name_en": "Jingisukan Daruma (main shop)",
+   "why_ja": "1954年創業とされるすすきののジンギスカン店。カウンターだけの店で、開店前から列ができます。",
+   "why_en": "A Susukino jingisukan counter said to date from 1954; queues form before opening.",
+   "order_ja": "ジンギスカン（上肉）",
+   "order_en": "Jingisukan (prime cut)",
+   "hours_ja": "17:00〜翌5:00ごろ（公式で確認）",
+   "hours_en": "About 17:00–5:00 (check official hours)",
+   "closed_ja": "無休（年末年始を除く）",
+   "station_ja": "地下鉄南北線すすきの駅のそば（南5条西4、クリスタルビル1階）",
+   "station_en": "Near Susukino Station on the Namboku Line (Minami-5 Nishi-4, Crystal Bldg 1F)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14002/",
+    "https://rurubu.jp/andmore/article/22385"
+   ]
+  },
+  {
+   "id": "ramen-yokocho",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "元祖さっぽろラーメン横丁",
+   "name_en": "Ganso Sapporo Ramen Yokocho",
+   "why_ja": "1951年に7軒で始まった「公楽ラーメン名店街」が前身。長さ42m・幅1.8mの路地に味噌ラーメンの店17軒が並びます。",
+   "why_en": "Began in 1951 as a seven-shop ramen alley; today 17 shops line a 42 m by 1.8 m lane in Susukino.",
+   "order_ja": "味噌ラーメン（店ごとに味が違う）",
+   "order_en": "Miso ramen — each shop has its own take",
+   "hours_ja": "店により異なり、深夜まで開く店が多い",
+   "hours_en": "Varies by shop; many open late",
+   "station_ja": "地下鉄南北線すすきの駅のそば（南5条西3）",
+   "station_en": "By Susukino Station (Minami-5 Nishi-3)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.hokkaido-np.co.jp/article/1292603/",
+    "https://www.sapporo.travel/gourmet/shop/ganso-ramen-yokocho/"
+   ]
+  },
+  {
+   "id": "keyaki",
+   "cat": "food",
+   "name_ja": "札幌味噌ラーメン専門店 けやき すすきの本店",
+   "name_en": "Keyaki (Susukino main shop)",
+   "why_ja": "1999年開店の味噌ラーメンの専門店。カウンターだけの小さな店に列ができます。",
+   "why_en": "Miso-ramen specialist opened in 1999; queues form at its small counter.",
+   "order_ja": "味噌ラーメン",
+   "order_en": "Miso ramen",
+   "hours_ja": "10:30〜翌3:00（日・祝は翌2:00まで）",
+   "hours_en": "10:30–3:00 (Sun/holidays to 2:00)",
+   "closed_ja": "無休",
+   "station_ja": "地下鉄南北線「すすきの」駅から徒歩約3分",
+   "station_en": "About 3 min on foot from Susukino Station",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/16240/",
+    "https://rurubu.jp/andmore/spot/80071663"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "sato",
+   "cat": "sweets",
+   "name_ja": "パフェ、珈琲、酒、佐藤 本店",
+   "name_en": "Parfait, Coffee, Sake, Sato (main shop)",
+   "why_ja": "シメパフェの人気を広げた店のひとつ。2024年4月に丸井今井札幌店の向かいのビルへ移転しました。",
+   "why_en": "One of the shops that made the late-night parfait famous; moved in April 2024 to a building opposite Marui Imai Sapporo.",
+   "order_ja": "季節のパフェと珈琲",
+   "order_en": "Seasonal parfait with coffee",
+   "hours_ja": "13:00〜24:00（金・土は翌1:00まで）",
+   "hours_en": "13:00–24:00 (Fri/Sat to 1:00)",
+   "closed_ja": "月1回の不定休",
+   "station_ja": "地下鉄「大通」駅から徒歩約3分（すすきのから徒歩約8分）",
+   "station_en": "About 3 min from Odori Station (8 min from Susukino)",
+   "src": [
+    "https://www.visit-hokkaido.jp/etabigift/shop/detail_13089.html",
+    "https://www.mapple.net/article/42065/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "pal",
+   "cat": "sweets",
+   "name_ja": "夜パフェ専門店 パフェテリア パル",
+   "name_en": "Parfaiteria PaL",
+   "why_ja": "2015年開業。札幌のシメパフェの先駆けとされる夜だけのパフェ店。",
+   "why_en": "Opened in 2015 and credited as the pioneer of Sapporo's late-night parfait; evenings only.",
+   "order_ja": "季節の果物のパフェ（シャンパンを使うものも）",
+   "order_en": "Seasonal fruit parfait (some with champagne)",
+   "hours_ja": "18:00〜23:30L.O.（金・土・祝前日は翌1:30L.O.）",
+   "hours_en": "18:00–23:30 last order (Fri, Sat and pre-holidays to 1:30)",
+   "station_ja": "南4条西2 南4西2ビル6階（すすきの駅から徒歩約3分）",
+   "station_en": "South 4 West 2, 6F (about 3 min from Susukino Station)",
+   "src": [
+    "https://rurubu.jp/andmore/article/10282",
+    "https://co-trip.jp/article/311927"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "yamazaki",
+   "cat": "izakaya",
+   "name_ja": "BARやまざき",
+   "name_en": "Bar Yamazaki",
+   "why_ja": "1958年創業のすすきのの本格のバー。カウンター15席・テーブル16席。",
+   "why_en": "An authentic Susukino bar founded in 1958, with 15 counter seats and 16 at tables.",
+   "order_ja": "カクテル「サッポロ」",
+   "order_en": "The 'Sapporo' cocktail",
+   "hours_ja": "夜のみ（時間は店で確認）",
+   "hours_en": "Evenings (check hours)",
+   "station_ja": "南3条西3 克美ビル4階、すすきの駅から徒歩約2分",
+   "station_en": "South 3 West 3, Katsumi Bldg 4F, about 2 min from Susukino Station",
+   "src": [
+    "https://tabelog.com/matome/32347/",
+    "https://www.mapple.net/original/402825/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "donburichaya",
+   "type": "shop",
+   "cat": "market",
+   "name_ja": "どんぶり茶屋 さっぽろ二条市場店",
+   "name_en": "Donburi Chaya (Nijo Market)",
+   "why_ja": "二条市場で朝7:30から開く海鮮丼の店。",
+   "why_en": "A seafood-bowl diner in Nijo Market that opens at 7:30.",
+   "order_ja": "うに・いくら・かにの丼",
+   "order_en": "Sea urchin, salmon roe and crab bowls",
+   "hours_ja": "7:30〜17:00",
+   "hours_en": "7:30–17:00",
+   "closed_ja": "元日のみ",
+   "station_ja": "地下鉄「大通」駅から徒歩約5分",
+   "station_en": "About 5 min from Odori Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.visit-hokkaido.jp/etabigift/shop/detail_12631.html"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "ice",
+   "months": [
+    2
+   ],
+   "name_ja": "さっぽろ雪まつり すすきの会場",
+   "name_en": "Snow Festival — Susukino site",
+   "when_ja": "2月上旬（2027年は2月4〜11日）",
+   "when_en": "Early February (4–11 Feb 2027)",
+   "what_ja": "南4条から南6条までの駅前通に氷の彫刻が並びます。地下鉄すすきの駅を出てすぐ。",
+   "what_en": "Ice sculptures line Ekimae-dori from South 4 to South 6, right outside Susukino Station.",
+   "src": [
+    "https://www.hankyu-travel.com/kokunai/yukimatsuri/?id=spk",
+    "https://www.visit-hokkaido.jp/event/detail/154"
+   ]
+  },
+  {
+   "id": "snowlight",
+   "months": [
+    2
+   ],
+   "name_ja": "中島公園の雪の灯り",
+   "name_en": "Snow lanterns in Nakajima Park",
+   "when_ja": "2月",
+   "when_en": "February",
+   "what_ja": "すすきのの南の中島公園で、雪の中に灯りがともる催し。",
+   "what_en": "A lantern event in the snow at Nakajima Park, just south of Susukino.",
+   "src": [
+    "https://www.sapporo.travel/event/feature/snow_light_in_nakajima_park/"
+   ]
+  },
+  {
+   "id": "sapporomatsuri",
+   "months": [
+    6
+   ],
+   "name_ja": "札幌まつり（中島公園の屋台）",
+   "name_en": "Sapporo Festival stalls (Nakajima Park)",
+   "when_ja": "毎年6月14〜16日",
+   "when_en": "14–16 June every year",
+   "what_ja": "中島公園に屋台が並び、16日は神輿の渡御が中心部を練り歩きます。",
+   "what_en": "Food stalls fill Nakajima Park; on the 16th the mikoshi procession passes through downtown.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar0101e598340/"
+   ]
+  },
+  {
+   "id": "susukinofest",
+   "months": [
+    8
+   ],
+   "name_ja": "すすきの祭り",
+   "name_en": "Susukino Festival",
+   "when_ja": "8月上旬の3日間（2026年は8月6〜8日、17:30〜23:00）",
+   "when_en": "Three days in early August (6–8 Aug 2026, 17:30–23:00)",
+   "what_ja": "南4条〜南7条の駅前通が歩行者天国になり、屋台と花魁道中・神輿が出ます。入場無料。",
+   "what_en": "Ekimae-dori from South 4 to 7 becomes a food-stall street with a courtesan parade and mikoshi; free.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar0101e74795/"
+   ]
+  },
+  {
+   "id": "autumn",
+   "months": [
+    9,
+    10
+   ],
+   "name_ja": "さっぽろオータムフェスト",
+   "name_en": "Sapporo Autumn Fest",
+   "when_ja": "9月中旬〜10月上旬",
+   "when_en": "Mid-September to early October",
+   "what_ja": "すすきのから歩いて行ける大通公園に、北海道各地の食の屋台が並びます。",
+   "what_en": "Food stalls from across Hokkaido along Odori Park, a walk from Susukino.",
+   "src": [
+    "https://www.city.sapporo.jp/documents/11836/r8event-calender-ver9-done.pdf"
+   ]
+  },
+  {
+   "id": "illumi",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "name_ja": "さっぽろホワイトイルミネーション",
+   "name_en": "Sapporo White Illumination",
+   "when_ja": "11月下旬〜3月中旬",
+   "when_en": "Late November to mid-March",
+   "what_ja": "大通公園と駅前通・南1条通が電飾で飾られます。すすきのから北へ歩いて見に行けます。",
+   "what_en": "Odori Park, Ekimae-dori and Minami-1-jo-dori are lit up — walk north from Susukino.",
+   "src": [
+    "https://www.city.sapporo.jp/documents/11836/r8event-calender-ver9-done.pdf"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "touts",
+   "text_ja": "すすきのを含む北8条〜南7条・創成川〜西7丁目の路上での客引きは、札幌市の条例（2022年施行）で禁じられています。",
+   "text_en": "Street touting in the zone from North 8 to South 7 and Sosei River to West 7 is banned by a 2022 Sapporo city ordinance.",
+   "src": [
+    "https://www.city.sapporo.jp/shimin/chiiki-bohan/kyakuhikikouitouboushijourei/kyakuhikiboushijourei.html"
+   ]
+  },
+  {
+   "id": "sato-moved",
+   "text_ja": "シメパフェの「佐藤」は2024年4月に移転しました。古い案内の狸小路の路地には今はありません。",
+   "text_en": "Parfait house Sato moved in April 2024; older guides still show the old alley location.",
+   "src": [
+    "https://www.visit-hokkaido.jp/etabigift/shop/detail_13089.html"
+   ]
+  },
+  {
+   "id": "tram-fare",
+   "text_ja": "市電は降りるときに運賃を払います（大人230円、2024年12月から）。地下鉄とは別の運賃です。",
+   "text_en": "On the streetcar you pay when you get off (¥230 adults since December 2024) — it's a separate fare from the subway.",
+   "src": [
+    "https://pricey.jp/web/articles/4612",
+    "https://www.city.sapporo.jp/sogokotsu/shisaku/romen/loopka-jigyougaiyou.html"
+   ]
+  },
+  {
+   "id": "snowfes",
+   "text_ja": "雪まつりの週（2027年は2月4〜11日）はすすきのの宿も早く埋まり、料金が上がります。",
+   "text_en": "Snow Festival week (4–11 Feb 2027) fills Susukino hotels early and prices jump.",
+   "src": [
+    "https://www.visit-hokkaido.jp/event/detail_11001.html"
+   ]
+  },
+  {
+   "id": "ice-walk",
+   "text_ja": "冬の歩道は凍ります。すすきの〜大通〜札幌駅はポールタウンとチ・カ・ホの地下通路を歩くと滑りません。",
+   "text_en": "Pavements ice over in winter; walk the Pole Town and Chi-Ka-Ho underpasses between Susukino, Odori and Sapporo Station.",
+   "src": [
+    "https://www.sapporo.travel/spot/feature/sapporo-nijo-market-curb-market/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "すすきのの夜（はしご）",
+   "title_en": "A Susukino night out",
+   "steps": [
+    {
+     "t": "17:00",
+     "x_ja": "成吉思汗だるま 本店でジンギスカン（開店前から並ぶ）",
+     "x_en": "Jingisukan at Daruma (queue before opening)"
+    },
+    {
+     "t": "19:00",
+     "x_ja": "ノルベサの観覧車ノリアからネオンを見下ろす",
+     "x_en": "Look down on the neon from the nORIA wheel"
+    },
+    {
+     "t": "20:00",
+     "x_ja": "BARやまざきでカクテル「サッポロ」",
+     "x_en": "A 'Sapporo' cocktail at Bar Yamazaki"
+    },
+    {
+     "t": "21:30",
+     "x_ja": "元祖ラーメン横丁かけやきで味噌ラーメン",
+     "x_en": "Miso ramen at Ramen Yokocho or Keyaki"
+    },
+    {
+     "t": "22:30",
+     "x_ja": "パフェテリア パルか佐藤でシメパフェ",
+     "x_en": "A shime parfait at PaL or Sato"
+    }
+   ],
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14002/",
+    "https://rurubu.jp/andmore/article/22385",
+    "https://rurubu.jp/andmore/spot/80000226",
+    "https://tabelog.com/matome/32347/",
+    "https://www.hokkaido-np.co.jp/article/1292603/",
+    "https://www.sapporo.travel/gourmet/shop/ganso-ramen-yokocho/",
+    "https://www.gltjp.com/ja/directory/item/16240/",
+    "https://rurubu.jp/andmore/article/10282",
+    "https://www.visit-hokkaido.jp/etabigift/shop/detail_13089.html"
+   ]
+  },
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "朝の市場から藻岩山の夜景まで（午後半日）",
+   "title_en": "Afternoon to Mt Moiwa's night view",
+   "steps": [
+    {
+     "t": "14:00",
+     "x_ja": "狸小路を1丁目から7丁目へ（7丁目は昭和のアーケード）",
+     "x_en": "Walk Tanukikoji from 1-chome to the Showa-era 7-chome"
+    },
+    {
+     "t": "15:30",
+     "x_ja": "佐藤 本店でパフェと珈琲",
+     "x_en": "Parfait and coffee at Sato"
+    },
+    {
+     "t": "16:30",
+     "x_ja": "「すすきの」停留場から市電で「ロープウェイ入口」",
+     "x_en": "Streetcar from Susukino stop to Ropeway-iriguchi"
+    },
+    {
+     "t": "17:00",
+     "x_ja": "もいわ山ロープウェイで山頂、日没から夜景",
+     "x_en": "Ropeway to the summit for sunset and the night view"
+    },
+    {
+     "t": "19:30",
+     "x_ja": "市電で戻り、すすきので夕食",
+     "x_en": "Streetcar back for dinner in Susukino"
+    }
+   ],
+   "src": [
+    "https://www.sapporo.travel/spot/facility/tanukikoji/",
+    "https://www.visit-hokkaido.jp/etabigift/shop/detail_13089.html",
+    "https://www.city.sapporo.jp/sogokotsu/shisaku/romen/loopka-jigyougaiyou.html",
+    "https://www.walkerplus.com/spot/ar0101s393678/price.html",
+    "https://iko-yo.net/facilities/29719"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雪・雨の日（地下と屋根の下）",
+   "title_en": "Snow or rain (underground and under cover)",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "地下鉄東西線「バスセンター前」から二条市場で海鮮丼",
+     "x_en": "Seafood bowl at Nijo Market via Bus Center-mae"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "狸小路のアーケードで買い物",
+     "x_en": "Shopping under the Tanukikoji arcade"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "地下のポールタウンとチ・カ・ホで札幌駅方面へ",
+     "x_en": "Underground through Pole Town and Chi-Ka-Ho toward Sapporo Station"
+    },
+    {
+     "t": "15:30",
+     "x_ja": "地下鉄東豊線でサッポロビール博物館（月曜休み）",
+     "x_en": "Toho Line to the Sapporo Beer Museum (closed Mondays)"
+    }
+   ],
+   "src": [
+    "https://www.ana.co.jp/ja/hk/japan-travel-planner/hokkaido/0000003.html",
+    "https://www.visit-hokkaido.jp/etabigift/shop/detail_12631.html",
+    "https://www.sapporo.travel/spot/facility/tanukikoji/",
+    "https://www.sapporo.travel/spot/feature/sapporo-nijo-market-curb-market/",
+    "https://www.visit-hokkaido.jp/spot/detail_10025.html"
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "子ども連れの1日",
+   "title_en": "A day with kids",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "地下鉄東西線で白い恋人パーク（クッキーの手作り体験）",
+     "x_en": "Tozai Line to Shiroi Koibito Park (biscuit class)"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "すすきのへ戻り、けやきで味噌ラーメン",
+     "x_en": "Back to Susukino for miso ramen at Keyaki"
+    },
+    {
+     "t": "14:30",
+     "x_ja": "中島公園の池のまわりを散歩（冬は雪遊び）",
+     "x_en": "Stroll round the pond in Nakajima Park (snow play in winter)"
+    },
+    {
+     "t": "17:00",
+     "x_ja": "ノリアの観覧車（1周約10分）",
+     "x_en": "The nORIA wheel, about 10 min a turn"
+    }
+   ],
+   "src": [
+    "https://iko-yo.net/facilities/2561/coupon",
+    "https://www.gltjp.com/ja/directory/item/16240/",
+    "https://rurubu.jp/andmore/spot/80000226"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-noria",
+   "name_ja": "ノリアの観覧車",
+   "name_en": "nORIA Ferris wheel",
+   "text_ja": "地上78mからすすきの交差点のネオンを真上に。",
+   "text_en": "Susukino crossing's neon from 78 m up.",
+   "best_ja": "日没後",
+   "best_en": "After dark",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80000226"
+   ]
+  },
+  {
+   "id": "v-moiwa",
+   "name_ja": "藻岩山の山頂",
+   "name_en": "Mt Moiwa summit",
+   "text_ja": "標高531mから、すすきのの灯りと碁盤の目の街。",
+   "text_en": "From 531 m, Susukino's glow and the city grid.",
+   "best_ja": "日没後（冬は16時台に日が沈みます）",
+   "best_en": "After sunset (around 16:00 in winter)",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0101s393678/price.html",
+    "https://iko-yo.net/facilities/29719"
+   ]
+  },
+  {
+   "id": "v-nikka",
+   "name_ja": "すすきの交差点の南西の角",
+   "name_en": "South-west corner of Susukino crossing",
+   "text_ja": "ニッカの看板と、駅前通を走る市電を一緒に。",
+   "text_en": "The Nikka sign with a streetcar passing on Ekimae-dori.",
+   "best_ja": "日没後、雪の夜",
+   "best_en": "After dark, best on a snowy night",
+   "src": [
+    "https://www.hokkaido-np.co.jp/article/1297470/",
+    "https://www.city.sapporo.jp/sogokotsu/shisaku/romen/loopka-jigyougaiyou.html"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "tanuki",
+   "name_ja": "狸小路商店街",
+   "name_en": "Tanukikoji Shopping Arcade",
+   "text_ja": "明治初期からの商店街。1〜7丁目の約900mに約200店、ドラッグストアと土産物、7丁目は昭和の古いアーケード。",
+   "text_en": "A shopping street dating to the early Meiji era: some 200 shops along 900 m from 1- to 7-chome, with drugstores and souvenirs; 7-chome keeps its old Showa arcade.",
+   "src": [
+    "https://www.sapporo.travel/spot/facility/tanukikoji/",
+    "https://www.walkerplus.com/spot/ar0101s580278/",
+    "https://www.hokkaido-np.co.jp/article/952039/"
+   ]
+  },
+  {
+   "id": "pole",
+   "name_ja": "ポールタウン（地下街）",
+   "name_en": "Pole Town (underground mall)",
+   "text_ja": "大通駅とすすきの駅を結ぶ駅前通の下の地下街。冬の移動の道。",
+   "text_en": "The underground mall beneath Ekimae-dori linking Odori and Susukino stations — the winter route.",
+   "src": [
+    "https://www.sapporo.travel/spot/feature/sapporo-nijo-market-curb-market/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-parfait",
+   "text_ja": "夕食の後の1時間でシメパフェ（パルは18時から、佐藤は13時から）。",
+   "text_en": "An hour after dinner for a shime parfait (PaL from 18:00, Sato from 13:00).",
+   "src": [
+    "https://rurubu.jp/andmore/article/10282",
+    "https://www.visit-hokkaido.jp/etabigift/shop/detail_13089.html"
+   ]
+  },
+  {
+   "id": "mh-noria",
+   "text_ja": "すすきの駅から2分のノリアで夜景を1周（約10分）。",
+   "text_en": "One 10-minute turn of nORIA, 2 min from the station.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80000226"
+   ]
+  },
+  {
+   "id": "mh-nakajima",
+   "text_ja": "地下鉄で1駅の中島公園を一周し、明治の洋館の豊平館を外から見る。",
+   "text_en": "One subway stop to Nakajima Park and the Meiji-era Hoheikan guesthouse.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar0101e598340/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-pole",
+   "text_ja": "すすきの駅〜大通駅〜札幌駅はポールタウンとチ・カ・ホでつながり、段差のない地下通路をベビーカーや車いすで通れます。",
+   "text_en": "Susukino, Odori and Sapporo stations are joined by the step-free Pole Town and Chi-Ka-Ho walkways — fine for strollers and wheelchairs.",
+   "src": [
+    "https://www.sapporo.travel/spot/feature/sapporo-nijo-market-curb-market/"
+   ]
+  },
+  {
+   "id": "acc-yokocho",
+   "text_ja": "元祖ラーメン横丁は幅1.8mの路地で、店も数席の小さなカウンターです。ベビーカーや大きな荷物は入りにくい。",
+   "text_en": "Ramen Yokocho is a 1.8 m-wide lane of tiny counters — hard with a stroller or big bags.",
+   "src": [
+    "https://www.hokkaido-np.co.jp/article/1292603/",
+    "https://www.sapporo.travel/gourmet/shop/ganso-ramen-yokocho/"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

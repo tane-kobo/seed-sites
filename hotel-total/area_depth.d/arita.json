@@ -1,0 +1,596 @@
+{
+ "town_ja": [
+  "佐賀県西部、山あいの細長い谷に広がる焼き物の町。JR佐世保線の有田駅から上有田駅まで約3kmの道沿いに、窯元・商社・古い商家が並びます。",
+  "1616年に泉山で陶石が見つかり、日本の磁器が始まったとされます。陶山神社の磁器の鳥居、九州陶磁文化館（常設無料）。毎年4月29日〜5月5日の有田陶器市には約400の店が出て、例年約120万人が来ます。",
+  "食べるのはごどうふ（くず粉で固めた有田の豆腐）。町で今もごどうふを作り続ける店は少なく、器まで有田焼の店で味わいます。"
+ ],
+ "town_en": [
+  "A pottery town stretched along a narrow mountain valley in western Saga. Kilns, trading houses and old merchant homes line the roughly 3 km road between Arita and Kami-Arita stations on the JR Sasebo Line.",
+  "Porcelain stone found at Izumiyama in 1616 is said to mark the start of Japanese porcelain. There's Toyama Shrine's porcelain torii and the Kyushu Ceramic Museum (free permanent collection). The Arita Ceramic Fair on 29 April–5 May brings about 400 stalls and some 1.2 million visitors.",
+  "Eat godofu — Arita's tofu set with kudzu starch — served on Arita ware."
+ ],
+ "sight_notes": {
+  "izumiyama": {
+   "tip_ja": "有田町のバス停「泉山」すぐ。上有田駅から歩けます。",
+   "tip_en": "By the 'Izumiyama' town bus stop; walkable from Kami-Arita Station.",
+   "miss_ja": "陶石の発見は地元の言い伝えでは1600年代初めの数十年の間とされ、年代に幅があります。",
+   "miss_en": "Local tradition dates the discovery loosely to the early 1600s.",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R2-01931.html",
+    "https://www.qsr.mlit.go.jp/suishin/story2019/06_7.html"
+   ]
+  },
+  "kcm": {
+   "tip_ja": "有田駅から歩けます。月曜休み。",
+   "tip_en": "Walkable from Arita Station; closed Mondays.",
+   "src": [
+    "https://www.ana.co.jp/ja/us/japan-travel-planner/saga/0000002.html"
+   ]
+  },
+  "toyama": {
+   "tip_ja": "「札の辻」バス停の近く。石段の上に磁器の大鳥居。",
+   "tip_en": "Near the 'Fudanotsuji' stop; the porcelain torii is at the top of the steps.",
+   "src": [
+    "https://www.ana.co.jp/ja/us/japan-travel-planner/saga/0000002.html"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "okawachiyama",
+   "band": "30",
+   "name_ja": "鍋島藩窯 大川内山",
+   "name_en": "Okawachiyama (Nabeshima kilns)",
+   "short_ja": "大川内山",
+   "short_en": "Okawachiyama",
+   "kind_label_ja": "鍋島藩の御用窯の里",
+   "kind_label_en": "Village of the Nabeshima official kilns",
+   "lat": 33.2363,
+   "lon": 129.8928,
+   "min": 40,
+   "what_ja": "伊万里市の山あい、鍋島藩の御用窯があった里。トンバイ塀が続く細い道に約30の窯元が並び、レンガの煙突が立ちます。",
+   "what_en": "A mountain hamlet in Imari where the Nabeshima domain's official kilns stood; about 30 kilns line narrow lanes of tonbai walls, with brick chimneys.",
+   "do_ja": [
+    "窯元めぐり",
+    "鍋島藩窯公園の登り窯"
+   ],
+   "do_en": [
+    "Browse the kilns",
+    "The climbing kiln in the park"
+   ],
+   "route_ja": "JR伊万里駅から西肥バスで約15〜20分、終点「大川内山」",
+   "route_en": "Saihi bus from JR Imari Station, about 15–20 min to the 'Okawachiyama' terminus",
+   "freq_ja": "バスは少ない",
+   "freq_en": "Few buses",
+   "last_ja": "帰りのバスを先に",
+   "last_en": "Check the return bus first",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 0,
+   "src": [
+    "https://rurubu.jp/andmore/spot/80038869",
+    "https://www.mapple.net/article/101886/"
+   ]
+  },
+  {
+   "id": "takeo",
+   "band": "30",
+   "area": "takeo",
+   "name_ja": "武雄温泉",
+   "name_en": "Takeo Onsen",
+   "short_ja": "武雄温泉",
+   "short_en": "Takeo",
+   "kind_label_ja": "辰野金吾の楼門の温泉",
+   "kind_label_en": "Spa with Tatsuno Kingo's gate",
+   "lat": 33.1967,
+   "lon": 130.0235,
+   "min": 17,
+   "what_ja": "1915年に辰野金吾が設計した楼門と、1876年からの元湯。",
+   "what_en": "The 1915 gate by Tatsuno Kingo and the Motoyu bathhouse from 1876.",
+   "do_ja": [
+    "元湯（大人500円）",
+    "武雄神社の大楠"
+   ],
+   "do_en": [
+    "Motoyu (¥500)",
+    "Takeo Shrine's giant camphor"
+   ],
+   "route_ja": "JR佐世保線で武雄温泉駅へ",
+   "route_en": "JR Sasebo Line to Takeo-Onsen",
+   "freq_ja": "特急みどり・ハウステンボスと普通",
+   "freq_en": "Midori/Huis Ten Bosch expresses and locals",
+   "last_ja": "夜まで列車あり",
+   "last_en": "Trains into the evening",
+   "cost_ja": "区間で違います",
+   "cost_en": "By distance",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 300,
+   "src": [
+    "https://www.ana.co.jp/ja/in/japan-travel-planner/saga/0000018.html",
+    "https://www.mapple.net/region/a0702070000_g05050000_s-situation=rain/spot/"
+   ]
+  },
+  {
+   "id": "ureshino",
+   "band": "30",
+   "area": "ureshino",
+   "name_ja": "嬉野温泉",
+   "name_en": "Ureshino Onsen",
+   "short_ja": "嬉野温泉",
+   "short_en": "Ureshino",
+   "kind_label_ja": "美肌の湯と湯どうふ",
+   "kind_label_en": "Silky water and onsen tofu",
+   "lat": 33.0962,
+   "lon": 129.9815,
+   "min": 31,
+   "what_ja": "とろりとした湯と温泉湯どうふの町。",
+   "what_en": "A spa of silky water and tofu simmered in hot-spring water.",
+   "do_ja": [
+    "シーボルトの湯（450円）",
+    "宗庵よこ長の温泉湯どうふ"
+   ],
+   "do_en": [
+    "Siebold-no-Yu (¥450)",
+    "Onsen tofu at Soan Yokocho"
+   ],
+   "route_ja": "JR佐世保線で武雄温泉、西九州新幹線で嬉野温泉駅",
+   "route_en": "JR Sasebo Line to Takeo-Onsen, then the Nishi-Kyushu Shinkansen to Ureshino-Onsen",
+   "freq_ja": "新幹線は1時間に1〜2本",
+   "freq_en": "1–2 Shinkansen an hour",
+   "last_ja": "温泉街へは駅からバス",
+   "last_en": "Bus from the station to the spa town",
+   "cost_ja": "区間で違います",
+   "cost_en": "By distance",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 1000,
+   "src": [
+    "https://rurubu.jp/andmore/spot/80039002",
+    "https://rurubu.jp/andmore/spot/80038993"
+   ]
+  },
+  {
+   "id": "karatsu",
+   "band": "90",
+   "area": "karatsu",
+   "name_ja": "唐津",
+   "name_en": "Karatsu",
+   "short_ja": "唐津",
+   "short_en": "Karatsu",
+   "kind_label_ja": "玄界灘の城下町",
+   "kind_label_en": "Castle town on the Genkai Sea",
+   "lat": 33.4459,
+   "lon": 129.9687,
+   "min": 73,
+   "what_ja": "唐津城と呼子のイカ、11月の唐津くんち。",
+   "what_en": "Karatsu Castle, Yobuko squid and Kunchi in November.",
+   "do_ja": [
+    "唐津城（一般500円）",
+    "呼子朝市（7:30〜12:00）"
+   ],
+   "do_en": [
+    "Karatsu Castle (¥500)",
+    "Yobuko market (7:30–12:00)"
+   ],
+   "route_ja": "松浦鉄道西九州線で伊万里、JR筑肥線で唐津",
+   "route_en": "Matsuura Railway to Imari, then the JR Chikuhi Line to Karatsu",
+   "freq_ja": "乗り継ぎは本数が少ない",
+   "freq_en": "Few connections",
+   "last_ja": "時刻表で乗り継ぎを確かめます",
+   "last_en": "Check connections in the timetable",
+   "cost_ja": "区間で違います",
+   "cost_en": "By distance",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 1300,
+   "src": [
+    "https://www.airtrip.jp/travel-column/21934",
+    "https://rurubu.jp/andmore/spot/80038801"
+   ]
+  },
+  {
+   "id": "hakata",
+   "band": "day",
+   "area": "hakata",
+   "name_ja": "博多",
+   "name_en": "Hakata",
+   "short_ja": "博多",
+   "short_en": "Hakata",
+   "kind_label_ja": "九州の玄関口",
+   "kind_label_en": "Kyushu's gateway",
+   "lat": 33.5897,
+   "lon": 130.4207,
+   "min": 78,
+   "what_ja": "特急みどりで直通。陶器市の時期は臨時特急も出ます。",
+   "what_en": "Direct on the Midori limited express; extra expresses run during the fair.",
+   "do_ja": [
+    "中洲の屋台",
+    "博多ラーメン"
+   ],
+   "do_en": [
+    "Nakasu yatai",
+    "Hakata ramen"
+   ],
+   "route_ja": "JR特急「みどり」で博多へ",
+   "route_en": "JR limited express 'Midori' to Hakata",
+   "freq_ja": "特急はおおむね1時間に1本",
+   "freq_en": "Roughly one express an hour",
+   "last_ja": "陶器市の期間は混むので指定席を",
+   "last_en": "Reserve seats during the fair",
+   "cost_ja": "区間で違います",
+   "cost_en": "By distance",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 3000,
+   "src": [
+    "https://www.toretabi.jp/event/entry-25152.html",
+    "https://tetsudo-ch.com/13027134.html"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "godofu",
+   "name_ja": "ごどうふ",
+   "name_en": "Godofu",
+   "what_ja": "豆乳をくず粉などで固めた、もちもちした有田の豆腐。タレをかけて食べます。",
+   "what_en": "Arita's chewy tofu set with kudzu starch, eaten with a sweet sauce.",
+   "order_ja": "ギャラリー有田のごどうふ膳（1,870円）",
+   "order_en": "Godofu set at Gallery Arita (¥1,870)",
+   "where_ja": "ギャラリー有田、高島豆腐店",
+   "where_en": "Gallery Arita, Takashima Tofu",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80039098",
+    "https://rurubu.jp/andmore/spot/80039081",
+    "https://www.pref.saga.lg.jp/kiji003116658/3_116658_371795_up_6pgkqi4m.pdf"
+   ]
+  },
+  {
+   "id": "aritadori",
+   "name_ja": "ありたどり",
+   "name_en": "Arita chicken",
+   "what_ja": "佐賀県産の鶏「ありたどり」のランチ。",
+   "what_en": "Lunch with Saga's 'Aritadori' chicken.",
+   "order_ja": "ありたどりのランチセット",
+   "order_en": "Aritadori lunch set",
+   "where_ja": "アリタポーセリンラボCafe",
+   "where_en": "Arita Porcelain Lab Cafe",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tabiiro.jp/gourmet/s/316286-Nishimatsuura-porcelainlabcafe/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "gallery-arita",
+   "cat": "cafe",
+   "name_ja": "ギャラリー有田",
+   "name_en": "Gallery Arita",
+   "why_ja": "有田焼のカップを選んでコーヒーを飲める店。料理の器もすべて有田焼。",
+   "why_en": "Choose an Arita cup for your coffee; every dish comes on Arita ware.",
+   "order_ja": "ごどうふ膳（1,870円）",
+   "order_en": "Godofu set (¥1,870)",
+   "station_ja": "有田駅の近く",
+   "station_en": "Near Arita Station",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80039098"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "takashima",
+   "cat": "souvenir",
+   "name_ja": "高島豆腐店",
+   "name_en": "Takashima Tofu",
+   "why_ja": "ごどうふを作って売る店。",
+   "why_en": "Makes and sells godofu.",
+   "order_ja": "タレ付きごどうふ（1丁230円）",
+   "order_en": "Godofu with sauce (¥230)",
+   "station_ja": "有田町内",
+   "station_en": "Central Arita",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80039081"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "porcelainlab",
+   "cat": "cafe",
+   "name_ja": "アリタポーセリンラボCafe",
+   "name_en": "Arita Porcelain Lab Cafe",
+   "why_ja": "窯元のカフェ。ありたどりのランチとごどうふのデザート。",
+   "why_en": "A kiln-run cafe with Aritadori lunches and godofu dessert.",
+   "order_ja": "ランチセット",
+   "order_en": "Lunch set",
+   "hours_ja": "11:00〜16:00",
+   "hours_en": "11:00–16:00",
+   "station_ja": "有田町内",
+   "station_en": "Central Arita",
+   "src": [
+    "https://tabiiro.jp/gourmet/s/316286-Nishimatsuura-porcelainlabcafe/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  }
+ ],
+ "calendar": [
+  {
+   "id": "toukiichi",
+   "months": [
+    4,
+    5
+   ],
+   "name_ja": "有田陶器市",
+   "name_en": "Arita Ceramic Fair",
+   "when_ja": "4月29日〜5月5日（2026年は第122回）",
+   "when_en": "29 April–5 May (122nd in 2026)",
+   "what_ja": "町内約3kmに約400店。9:00〜17:00頃（店で違う）。博多7:38発の臨時特急「みどり89号」も（2026年）。",
+   "what_en": "About 400 stalls along 3 km, roughly 9:00–17:00; a special 'Midori 89' left Hakata at 7:38 in 2026.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/20001770",
+    "https://tabi-mag.jp/arita-toukifes/",
+    "https://www.toretabi.jp/event/entry-25152.html"
+   ]
+  },
+  {
+   "id": "aki",
+   "months": [
+    11
+   ],
+   "name_ja": "秋の有田陶磁器まつり",
+   "name_en": "Autumn Arita Ceramics Festival",
+   "when_ja": "2026年は11月19〜23日（第22回）",
+   "when_en": "19–23 November in 2026 (22nd)",
+   "what_ja": "町内各所で器の市と紅葉。9:00〜17:00、入場無料。",
+   "what_en": "Pottery stalls around town with autumn leaves; 9:00–17:00, free.",
+   "src": [
+    "https://www.iwafu.com/en/events/1157076",
+    "https://ja.japantravel.com/saga/arita-ceramics-fair/33829"
+   ]
+  },
+  {
+   "id": "museumclose",
+   "months": [
+    12
+   ],
+   "name_ja": "九州陶磁文化館の年末休館",
+   "name_en": "Ceramic Museum year-end closure",
+   "when_ja": "12月29〜31日",
+   "when_en": "29–31 December",
+   "what_ja": "休館。",
+   "what_en": "Closed.",
+   "src": [
+    "https://www.ana.co.jp/ja/us/japan-travel-planner/saga/0000002.html"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "toukiichi",
+   "text_ja": "陶器市の期間は道が混み、駐車場は泉山（200台）・磁石場（100台）などに限られます。シャトルバス（1日500円）か列車で。",
+   "text_en": "During the fair roads jam and parking is limited (Izumiyama 200, quarry 100 spaces). Use the ¥500 shuttle or the train.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/20001770",
+    "https://tabi-mag.jp/arita-toukifes/"
+   ]
+  },
+  {
+   "id": "monday",
+   "text_ja": "九州陶磁文化館は月曜休み（祝日は開館）。",
+   "text_en": "The Kyushu Ceramic Museum closes Mondays (open on holidays).",
+   "src": [
+    "https://www.ana.co.jp/ja/us/japan-travel-planner/saga/0000002.html"
+   ]
+  },
+  {
+   "id": "night",
+   "text_ja": "店は夕方に閉まるところが多い（アリタポーセリンラボCafeは16:00まで）。昼のうちに回ります。",
+   "text_en": "Many shops close by late afternoon (Arita Porcelain Lab Cafe at 16:00) — browse in daylight.",
+   "src": [
+    "https://tabiiro.jp/gourmet/s/316286-Nishimatsuura-porcelainlabcafe/",
+    "https://rurubu.jp/andmore/spot/20001770"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "上有田から下る半日",
+   "title_en": "Half day walking down from Kami-Arita",
+   "steps": [
+    {
+     "t": "9:30",
+     "x_ja": "上有田駅から泉山磁石場",
+     "x_en": "Kami-Arita Station to Izumiyama"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "内山の町並みを歩いて下る",
+     "x_en": "Walk down through Uchiyama"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "陶山神社の磁器の鳥居",
+     "x_en": "Toyama Shrine's porcelain torii"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "ギャラリー有田でごどうふ膳",
+     "x_en": "Godofu set at Gallery Arita"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "九州陶磁文化館（月曜休み）",
+     "x_en": "Kyushu Ceramic Museum (closed Mondays)"
+    }
+   ],
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R2-01931.html",
+    "https://www.ana.co.jp/ja/us/japan-travel-planner/saga/0000002.html",
+    "https://rurubu.jp/andmore/spot/80039098"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "有田と伊万里の窯",
+   "title_en": "Kilns of Arita and Imari",
+   "steps": [
+    {
+     "t": "9:30",
+     "x_ja": "泉山磁石場と内山",
+     "x_en": "Izumiyama and Uchiyama"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "アリタポーセリンラボCafeでランチ",
+     "x_en": "Lunch at Arita Porcelain Lab Cafe"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "伊万里へ移り、バスで大川内山",
+     "x_en": "On to Imari; bus to Okawachiyama"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "約30の窯元とトンバイ塀の道",
+     "x_en": "About 30 kilns and tonbai-walled lanes"
+    }
+   ],
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R2-01931.html",
+    "https://tabiiro.jp/gourmet/s/316286-Nishimatsuura-porcelainlabcafe/",
+    "https://rurubu.jp/andmore/spot/80038869",
+    "https://www.mapple.net/article/101886/"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日",
+   "title_en": "Rainy day",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "九州陶磁文化館をじっくり",
+     "x_en": "Take your time at the Kyushu Ceramic Museum"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "ギャラリー有田で有田焼のカップのコーヒー",
+     "x_en": "Coffee in an Arita cup at Gallery Arita"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "列車で武雄温泉へ（17分）、元湯",
+     "x_en": "Train to Takeo-Onsen (17 min) and the Motoyu bath"
+    }
+   ],
+   "src": [
+    "https://www.ana.co.jp/ja/us/japan-travel-planner/saga/0000002.html",
+    "https://rurubu.jp/andmore/spot/80039098",
+    "https://www.mapple.net/region/a0702070000_g05050000_s-situation=rain/spot/"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-izumi",
+   "name_ja": "泉山磁石場",
+   "name_en": "Izumiyama Quarry",
+   "text_ja": "白く削られた山肌。",
+   "text_en": "The mountain carved white.",
+   "best_ja": "晴れた昼",
+   "best_en": "Clear midday",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R2-01931.html"
+   ]
+  },
+  {
+   "id": "v-torii",
+   "name_ja": "陶山神社の磁器の鳥居",
+   "name_en": "Porcelain torii",
+   "text_ja": "「陶山神社」の磁器でできた大鳥居。",
+   "text_en": "A great torii made of porcelain.",
+   "best_ja": "昼",
+   "best_en": "Daytime",
+   "src": [
+    "https://www.ana.co.jp/ja/us/japan-travel-planner/saga/0000002.html"
+   ]
+  },
+  {
+   "id": "v-okawachi",
+   "name_ja": "大川内山",
+   "name_en": "Okawachiyama",
+   "text_ja": "山を背にレンガの煙突が立つ窯の里。",
+   "text_en": "Brick chimneys against the hills.",
+   "best_ja": "昼",
+   "best_en": "Daytime",
+   "src": [
+    "https://www.mapple.net/article/101886/"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "st-uchiyama",
+   "name_ja": "内山の町並み",
+   "name_en": "Uchiyama streets",
+   "text_ja": "有田駅から上有田駅へ、窯元と商家が続く谷の道。",
+   "text_en": "The valley road of kilns and merchant houses between the two stations.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/20001770",
+    "https://www.qsr.mlit.go.jp/suishin/story2019/06_7.html"
+   ]
+  }
+ ],
+ "baths": [],
+ "more_hour": [
+  {
+   "id": "mh-godofu",
+   "text_ja": "高島豆腐店でごどうふ（1丁230円）。",
+   "text_en": "Godofu at Takashima Tofu (¥230).",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80039081"
+   ]
+  },
+  {
+   "id": "mh-torii",
+   "text_ja": "陶山神社の磁器の鳥居と狛犬。",
+   "text_en": "Toyama Shrine's porcelain torii and guardian dogs.",
+   "src": [
+    "https://www.ana.co.jp/ja/us/japan-travel-planner/saga/0000002.html"
+   ]
+  },
+  {
+   "id": "mh-izumi",
+   "text_ja": "「泉山」バス停の泉山磁石場で、1616年の陶石の山を見る。",
+   "text_en": "See the 1616 porcelain-stone mountain at Izumiyama.",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R2-01931.html"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-slope",
+   "text_ja": "陶山神社は石段の上。九州陶磁文化館は有田駅から歩ける県立の施設です。",
+   "text_en": "Toyama Shrine is up a flight of steps; the prefectural Ceramic Museum is a walk from Arita Station.",
+   "src": [
+    "https://www.ana.co.jp/ja/us/japan-travel-planner/saga/0000002.html"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

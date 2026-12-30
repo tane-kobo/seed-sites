@@ -1,0 +1,974 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "東武日光駅から社寺の入口の神橋までは国道沿いの一本道で、バスなら約10分。いろは坂を上ると華厳の滝と中禅寺湖、終点は硫黄泉の湯元温泉です。",
+  "日光の湯波（湯葉を二重に引き上げる）、揚げゆばまんじゅう、羊羹の老舗、天然氷のかき氷、金谷ホテルの百年ライスカレーが地元の定番。",
+  "5月17・18日と10月の千人武者行列、10月中旬〜11月上旬の紅葉。紅葉の週末のいろは坂は下から上まで渋滞します。"
+ ],
+ "town_en": [
+  "From Tobu-Nikko Station one straight street climbs to Shinkyo Bridge at the shrine entrance, about 10 min by bus. Up the Irohazaka hairpins are Kegon Falls and Lake Chuzenji; the road ends at the sulphur springs of Yumoto.",
+  "Local standbys: Nikko yuba (pulled up as a double layer), fried yuba buns, old yokan makers, shaved ice from natural ice, and the Kanaya Hotel's 'hundred-year' curry.",
+  "The calendar runs from the Thousand Samurai Procession (17–18 May and October) to the autumn colour of mid-October to early November, when Irohazaka jams from bottom to top on weekends."
+ ],
+ "sight_notes": {
+  "toshogu": {
+   "tip_ja": "拝観券1枚で表門・陽明門・拝殿・眠り猫の東回廊・奥宮・鳴き龍の本地堂まで。宝物館とのセット券は2,400円。1月1日0:00〜2:00ごろは無料。",
+   "tip_en": "One ticket covers the front gate, Yomeimon, the worship hall, the Sleeping Cat corridor, the inner tomb and the Crying Dragon hall; with the treasure museum it's ¥2,400. Free from midnight to about 2:00 on 1 January.",
+   "miss_ja": "受付は閉門の30分前まで。11〜3月は15:30で締め切ります。",
+   "miss_en": "Entry stops 30 min before closing — 15:30 from November to March.",
+   "src": [
+    "https://matcha-jp.com/jp/27310",
+    "https://www.walkerplus.com/spot/ar0309s30322/price.html",
+    "https://jp.trip.com/blog/nikko-toshogu-shrine/"
+   ]
+  },
+  "taiyuin": {
+   "tip_ja": "三仏堂との共通の輪王寺券（大人900円）が単独で2か所買うより安くなります。",
+   "tip_en": "The combined Rinnoji ticket with Sanbutsudo (¥900) beats buying both separately.",
+   "combo_ja": "隣の二荒山神社の神苑は大人300円。",
+   "combo_en": "Futarasan Shrine's inner garden next door is ¥300.",
+   "src": [
+    "https://www.gltjp.com/zh-hant/directory/item/10113/",
+    "https://www.nap-camp.com/mag/spot/99052"
+   ]
+  },
+  "kegon": {
+   "tip_ja": "東武日光駅から東武バスの中禅寺温泉行き・湯元温泉行きで約40〜50分「中禅寺温泉」、徒歩5分。",
+   "tip_en": "Tobu bus toward Chuzenji Onsen or Yumoto Onsen from Tobu-Nikko, 40–50 min to 'Chuzenji Onsen', then 5 min on foot.",
+   "miss_ja": "エレベーターの受付は運行終了の20分前まで。",
+   "miss_en": "The elevator stops selling 20 min before closing.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80006962",
+    "https://www.nap-camp.com/mag/spot/99054"
+   ]
+  },
+  "chuzenji": {
+   "tip_ja": "遊覧船の一周券は途中下船ができ、菖蒲ヶ浜・大使館別荘記念公園・立木観音を回ります。",
+   "tip_en": "The circuit ticket lets you hop off at Shobugahama, the Embassy Villa park and Tachiki Kannon.",
+   "miss_ja": "2026年6月は湖の水位が下がり、一部の桟橋に寄れない・運休することがありました。",
+   "miss_en": "In June 2026 low water meant some piers were skipped or sailings cancelled.",
+   "src": [
+    "https://www.tochinavi.net/spot/home/index.shtml?id=9831",
+    "https://www.gltjp.com/ja/directory/item/14980/"
+   ]
+  },
+  "shinkyo": {
+   "tip_ja": "渡らずに見るだけなら無料。橋を渡るのは大人300円。",
+   "tip_en": "Viewing is free; crossing costs ¥300.",
+   "src": [
+    "https://www.nap-camp.com/mag/spot/99052",
+    "https://www.gltjp.com/zh-hant/directory/item/10113/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "tamozawa",
+   "band": "walk",
+   "name_ja": "日光田母沢御用邸記念公園",
+   "name_en": "Tamozawa Imperial Villa",
+   "kind_label_ja": "皇室の別邸",
+   "kind_label_en": "Imperial villa",
+   "lat": 36.7495,
+   "lon": 139.5876,
+   "min": 20,
+   "what_ja": "大正天皇の静養のために造られた御用邸。和室が続く大きな木造の建物と庭。",
+   "what_en": "The villa built for Emperor Taisho's stays: a sprawling wooden building of tatami rooms and its garden.",
+   "do_ja": [
+    "部屋から部屋へ続く廊下",
+    "紅葉の庭"
+   ],
+   "do_en": [
+    "Corridors running room to room",
+    "The garden in autumn"
+   ],
+   "route_ja": "神橋から西へ徒歩約20分、またはバスで「日光田母沢御用邸記念公園」",
+   "route_en": "About 20 min on foot west of Shinkyo, or bus to the villa stop",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "9:00〜17:00（入園16:30まで）。火曜休みの掲載",
+   "last_en": "9:00–17:00 (last entry 16:30); listed as closed Tuesdays",
+   "cost_ja": "大人・高校生600円、小中学生300円",
+   "cost_en": "Adults ¥600, children ¥300",
+   "season_ja": "秋",
+   "season_en": "Autumn",
+   "src": [
+    "https://www.tochinavi.net/spot/home/index.shtml?id=3945"
+   ],
+   "yen": 600
+  },
+  {
+   "id": "kanmangafuchi",
+   "band": "walk",
+   "name_ja": "憾満ヶ淵と並び地蔵",
+   "name_en": "Kanmangafuchi Abyss",
+   "kind_label_ja": "渓谷と石の地蔵",
+   "kind_label_en": "Gorge and stone Jizo",
+   "lat": 36.748,
+   "lon": 139.588,
+   "min": 25,
+   "what_ja": "男体山の溶岩流がつくった大谷川の渓谷に、天海の弟子たちが寄進したと伝わる地蔵が並びます。1902年の洪水で多くが流され、今は約70体。数えるたびに数が違うと言われ「化け地蔵」とも。",
+   "what_en": "A gorge cut by lava from Mt Nantai, lined with Jizo statues said to have been donated by the disciples of the priest Tenkai; most were swept away in the 1902 flood and about 70 remain. They are nicknamed 'ghost Jizo' because the count is said to change each time.",
+   "do_ja": [
+    "地蔵の列を歩く",
+    "渓谷の水音"
+   ],
+   "do_en": [
+    "Walk the row of Jizo",
+    "The sound of the gorge"
+   ],
+   "route_ja": "東武バスで「田母沢」、徒歩約15分",
+   "route_en": "Tobu bus to 'Tamozawa', then about 15 min on foot",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "日没までに",
+   "last_en": "Before dusk",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "新緑と紅葉",
+   "season_en": "Spring green and autumn",
+   "src": [
+    "https://tabi-mag.jp/tg0331/",
+    "https://www.mlit.go.jp/tagengo-db/H30-00303.html"
+   ],
+   "yen": 0
+  },
+  {
+   "id": "kirifuri",
+   "band": "30",
+   "name_ja": "霧降高原 キスゲ平",
+   "name_en": "Kirifuri Plateau, Kisuge-daira",
+   "kind_label_ja": "高原の花",
+   "kind_label_en": "Highland flowers",
+   "lat": 36.793,
+   "lon": 139.628,
+   "min": 30,
+   "what_ja": "標高約1,200mの高原。6月下旬〜7月中旬に約26万株のニッコウキスゲが咲きます。",
+   "what_en": "A plateau at about 1,200 m where some 260,000 day lilies bloom from late June to mid-July.",
+   "do_ja": [
+    "ハイキングコースの階段",
+    "黄色い花の斜面"
+   ],
+   "do_en": [
+    "The hiking stairway",
+    "A slope of yellow lilies"
+   ],
+   "route_ja": "JR日光駅から東武バスの霧降高原行きで約30分",
+   "route_en": "Tobu bus from JR Nikko Station to Kirifuri Plateau, about 30 min",
+   "freq_ja": "本数は少なめ。時刻表で確かめます",
+   "freq_en": "Infrequent; check the timetable",
+   "last_ja": "帰りのバスの最終を先に",
+   "last_en": "Check the last bus first",
+   "cost_ja": "バス代のみ",
+   "cost_en": "Bus fare only",
+   "season_ja": "6月下旬〜7月中旬",
+   "season_en": "Late June–mid-July",
+   "src": [
+    "https://wwwtb.mlit.go.jp/kanto/content/000244785.pdf",
+    "https://www.pref.tochigi.lg.jp/h03/koukyoulrt/documents/nikkokoukyoukotsu.pdf"
+   ]
+  },
+  {
+   "id": "irohazaka",
+   "band": "30",
+   "name_ja": "いろは坂と明智平",
+   "name_en": "Irohazaka and Akechidaira",
+   "kind_label_ja": "紅葉の坂道",
+   "kind_label_en": "Autumn hairpin road",
+   "lat": 36.74,
+   "lon": 139.52,
+   "min": 30,
+   "what_ja": "中禅寺湖へ上るつづら折りの坂。紅葉は例年10月中旬〜11月上旬で、その時期は渋滞します。",
+   "what_en": "The hairpin road up to Lake Chuzenji; autumn colour runs mid-October to early November, when it jams.",
+   "do_ja": [
+    "バスの窓から紅葉",
+    "明智平の展望"
+   ],
+   "do_en": [
+    "Leaves from the bus window",
+    "The Akechidaira lookout"
+   ],
+   "route_ja": "東武日光駅から東武バスの中禅寺温泉・湯元温泉行きで上る",
+   "route_en": "Tobu bus toward Chuzenji Onsen or Yumoto Onsen from Tobu-Nikko",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "下りは平日15時、土日祝14時までに通ると渋滞を避けやすい",
+   "last_en": "Coming down, pass by 15:00 weekdays or 14:00 weekends to beat the jam",
+   "cost_ja": "バス代のみ",
+   "cost_en": "Bus fare only",
+   "season_ja": "10月中旬〜11月上旬",
+   "season_en": "Mid-October–early November",
+   "src": [
+    "https://matcha-jp.com/jp/22137",
+    "https://weathernews.jp/s/koyo/spot/24105/"
+   ]
+  },
+  {
+   "id": "yumoto",
+   "band": "90",
+   "name_ja": "日光湯元温泉と湯ノ湖",
+   "name_en": "Yumoto Onsen and Lake Yunoko",
+   "kind_label_ja": "硫黄の温泉",
+   "kind_label_en": "Sulphur spring",
+   "lat": 36.804,
+   "lon": 139.423,
+   "min": 80,
+   "what_ja": "奥日光の終点の温泉。単純硫黄泉で、湧いた湯は空気に触れて乳白色になります。お寺の湯や宿の日帰り入浴があります。",
+   "what_en": "The hot-spring village at the end of the road; its sulphur water turns milky white on contact with air. Day baths at a temple and at inns.",
+   "do_ja": [
+    "日帰りで硫黄泉",
+    "湯ノ湖のほとりを歩く"
+   ],
+   "do_en": [
+    "A day soak in sulphur water",
+    "Walk around Lake Yunoko"
+   ],
+   "route_ja": "東武日光駅から東武バスの湯元温泉行きで終点まで約75〜80分",
+   "route_en": "Tobu bus from Tobu-Nikko to the Yumoto Onsen terminus, 75–80 min",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "休暇村日光湯元の日帰り受付は14時まで",
+   "last_en": "Kyukamura day-bath entry until 14:00",
+   "cost_ja": "日帰り入浴 500円（温泉寺）〜1,200円（休暇村）",
+   "cost_en": "Day baths ¥500 (temple) to ¥1,200 (Kyukamura)",
+   "season_ja": "紅葉は奥日光がいちばん早い",
+   "season_en": "Earliest autumn colour in the region",
+   "src": [
+    "https://onsen.nifty.com/nikkouyumoto-onsen/",
+    "https://tabiiro.jp/onsen/article/nikkoyumoto-hotspring/",
+    "https://sp.jorudan.co.jp/onsen/details/2600/"
+   ],
+   "yen": 1200
+  },
+  {
+   "id": "ashio",
+   "band": "90",
+   "name_ja": "足尾銅山",
+   "name_en": "Ashio Copper Mine",
+   "kind_label_ja": "鉱山の跡",
+   "kind_label_en": "Former copper mine",
+   "lat": 36.639,
+   "lon": 139.449,
+   "min": 55,
+   "what_ja": "かつての銅山の坑道を観光用に公開。足尾線の廃線跡や産業遺産が残る町です。わたらせ渓谷鐵道の通洞駅からも歩けます。",
+   "what_en": "A former copper mine with tunnels open to visitors, in a town of old rail lines and industrial heritage, also walkable from Tsudo Station on the Watarase Keikoku Railway.",
+   "do_ja": [
+    "坑道の見学",
+    "足尾の町並み"
+   ],
+   "do_en": [
+    "Tour the mine tunnels",
+    "The old mining town"
+   ],
+   "route_ja": "日光駅・東武日光駅から市営バス足尾行きで約53分「銅山観光前」、徒歩約2分",
+   "route_en": "Nikko city bus toward Ashio from JR/Tobu Nikko, about 53 min to 'Dozan Kanko-mae', 2 min on foot",
+   "freq_ja": "本数は少なめ",
+   "freq_en": "Infrequent",
+   "last_ja": "帰りのバスの最終を先に",
+   "last_en": "Check the last bus first",
+   "cost_ja": "バス代と入場料",
+   "cost_en": "Bus fare plus admission",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://media.jreast.co.jp/articles/1905",
+    "https://tetsudo-ch.com/12869077.html"
+   ]
+  },
+  {
+   "id": "kinugawa",
+   "band": "day",
+   "name_ja": "鬼怒川温泉",
+   "name_en": "Kinugawa Onsen",
+   "kind_label_ja": "温泉街",
+   "kind_label_en": "Spa town",
+   "lat": 36.826,
+   "lon": 139.717,
+   "min": 40,
+   "what_ja": "東武の鬼怒川線沿いの温泉街。詳しくは鬼怒川温泉のページへ。",
+   "what_en": "A spa town on the Tobu Kinugawa Line — see the Kinugawa page.",
+   "do_ja": [
+    "温泉",
+    "東武ワールドスクウェア"
+   ],
+   "do_en": [
+    "Hot springs",
+    "Tobu World Square"
+   ],
+   "route_ja": "東武日光線で下今市、東武鬼怒川線に乗り換えて鬼怒川温泉",
+   "route_en": "Tobu Nikko Line to Shimo-Imaichi, then the Tobu Kinugawa Line",
+   "freq_ja": "乗り換えの時刻を確かめます",
+   "freq_en": "Check the connection",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "東武の運賃",
+   "cost_en": "Tobu fare",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.tobu.co.jp/railway/special_express/transit_fare/",
+    "https://www.pref.tochigi.lg.jp/koutsu/syuyou_nikko.html"
+   ],
+   "area": "kinugawa"
+  },
+  {
+   "id": "asakusa",
+   "band": "day",
+   "name_ja": "浅草",
+   "name_en": "Asakusa",
+   "kind_label_ja": "東京の下町",
+   "kind_label_en": "Old Tokyo",
+   "lat": 35.7118,
+   "lon": 139.7966,
+   "min": 110,
+   "what_ja": "東武の特急の東京側の始発駅。詳しくは浅草のページへ。",
+   "what_en": "The Tokyo terminus of Tobu's limited expresses — see the Asakusa page.",
+   "do_ja": [
+    "浅草寺",
+    "隅田川"
+   ],
+   "do_en": [
+    "Sensoji",
+    "The Sumida River"
+   ],
+   "route_ja": "東武の特急スペーシアXで東武日光から浅草まで約1時間50分（全席指定）",
+   "route_en": "Tobu Spacia X limited express, Tobu-Nikko to Asakusa about 1 h 50 min (all seats reserved)",
+   "freq_ja": "特急は時刻表で確かめます",
+   "freq_en": "Check the limited-express timetable",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "運賃と特急料金（季節で変わる）",
+   "cost_en": "Fare plus express surcharge (varies by season)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://ekitan.com/zh-tw/article/spacia-x",
+    "https://www.tobu.co.jp/spaciax/guide/"
+   ],
+   "area": "asakusa"
+  }
+ ],
+ "food": [
+  {
+   "id": "yuba",
+   "name_ja": "日光湯波",
+   "name_en": "Nikko yuba",
+   "what_ja": "豆乳の膜を二重にして引き上げる日光の湯波（京都は一重）。煮物、刺身、揚げたものまで。",
+   "what_en": "Soy-milk skin pulled up as a double layer (Kyoto lifts a single one), served simmered, raw or fried.",
+   "order_ja": "「湯波膳」やゆば料理のコース",
+   "order_en": "A yuba set or yuba course",
+   "where_ja": "恵比寿家、山内茶寮 大光坊",
+   "where_en": "Ebisuya, Daikobo",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/article/25197",
+    "https://rurubu.jp/andmore/spot/80006939"
+   ]
+  },
+  {
+   "id": "ageyuba",
+   "name_ja": "揚げゆばまんじゅう",
+   "name_en": "Fried yuba bun",
+   "what_ja": "ゆばで包んだまんじゅうを揚げたもの。参道へ向かう途中で。",
+   "what_en": "A bean-paste bun wrapped in yuba and deep-fried, eaten on the way to the shrines.",
+   "order_ja": "揚げゆばまんじゅう（1個240円）",
+   "order_en": "Age-yuba manju (¥240)",
+   "where_ja": "さかえや",
+   "where_en": "Sakaeya",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.jal.co.jp/ja-jp/ontrip/kanto/17798485.html",
+    "https://rurubu.jp/andmore/article/25197"
+   ]
+  },
+  {
+   "id": "yokan",
+   "name_ja": "日光羊羹",
+   "name_en": "Nikko yokan",
+   "what_ja": "駅から社寺への通りに羊羹の老舗が並びます。夏は水羊羹。",
+   "what_en": "Old yokan makers line the road from the station to the shrines; mizu-yokan in summer.",
+   "order_ja": "煉羊羹、水羊羹",
+   "order_en": "Neri-yokan or mizu-yokan",
+   "where_ja": "綿半、吉田屋羊羹本舗、三ッ山羊羹本舗",
+   "where_en": "Watahan, Yoshidaya, Mitsuyama",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tochinavi.net/spot/home/?id=1495",
+    "https://tochinavi.net/spot/home/?id=7858",
+    "https://rurubu.jp/andmore/article/25652"
+   ]
+  },
+  {
+   "id": "kakigori",
+   "name_ja": "天然氷のかき氷",
+   "name_en": "Natural-ice kakigori",
+   "what_ja": "冬に池で凍らせて切り出した天然氷のかき氷。日光の三大氷室は松月氷室・四代目徳次郎・三ツ星氷室。",
+   "what_en": "Shaved ice made from ice cut from ponds in winter; Nikko's three big ice-houses are Shogetsu, Yondaime Tokujiro and Mitsuboshi.",
+   "order_ja": "天然氷のかき氷",
+   "order_en": "Natural-ice kakigori",
+   "where_ja": "松月氷室（今市）ほか",
+   "where_en": "Shogetsu Himuro (Imaichi) and others",
+   "season_ja": "夏がいちばん混みます",
+   "season_en": "Busiest in summer",
+   "src": [
+    "https://rurubu.jp/andmore/article/21311",
+    "https://tochinavi.net/spot/home/?id=1438"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "ebisuya",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "元祖日光ゆば料理 恵比寿家",
+   "name_en": "Ebisuya",
+   "why_ja": "創業100年以上、4代目が営む湯波料理の店。",
+   "why_en": "A yuba restaurant over 100 years old, now in its fourth generation.",
+   "order_ja": "ゆば料理のコース（2,400円〜）",
+   "order_en": "A yuba course (from ¥2,400)",
+   "hours_ja": "11:00〜14:30 L.O.",
+   "hours_en": "11:00 to 14:30 last order",
+   "closed_ja": "火曜",
+   "closed_en": "Tuesdays",
+   "station_ja": "バス「日光郷土センター前」から徒歩2分（下鉢石町955）",
+   "station_en": "2 min from the 'Nikko Kyodo Center-mae' bus stop",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80006939",
+    "https://www.mapple.net/article/35596/"
+   ]
+  },
+  {
+   "id": "daikobo",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "山内茶寮 大光坊",
+   "name_en": "Sannai Saryo Daikobo",
+   "why_ja": "社寺のある山内の湯波の店。",
+   "why_en": "A yuba restaurant in the shrine precinct area.",
+   "order_ja": "湯波膳（3,080円）",
+   "order_en": "Yuba set (¥3,080)",
+   "hours_ja": "11:00〜17:00（L.O.16:00）",
+   "hours_en": "11:00–17:00 (last order 16:00)",
+   "closed_ja": "水曜",
+   "closed_en": "Wednesdays",
+   "station_ja": "神橋から山内へ",
+   "station_en": "In the Sannai area past Shinkyo",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/article/25197"
+   ]
+  },
+  {
+   "id": "sakaeya",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "さかえや",
+   "name_en": "Sakaeya",
+   "why_ja": "揚げゆばまんじゅうの店。",
+   "why_en": "The fried-yuba-bun shop.",
+   "order_ja": "揚げゆばまんじゅう（1個240円）",
+   "order_en": "Age-yuba manju (¥240)",
+   "hours_ja": "9:30〜17:30（季節で変わる）",
+   "hours_en": "9:30–17:30 (varies by season)",
+   "closed_ja": "不定休（ほぼ無休）",
+   "closed_en": "Irregular, almost daily",
+   "station_ja": "東武日光駅から社寺への通り沿い",
+   "station_en": "On the main street from the station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.jal.co.jp/ja-jp/ontrip/kanto/17798485.html",
+    "https://rurubu.jp/andmore/article/25197"
+   ]
+  },
+  {
+   "id": "watahan",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "綿半",
+   "name_en": "Watahan",
+   "why_ja": "日光の羊羹の老舗。水羊羹と一口の塩羊羹。",
+   "why_en": "An old Nikko yokan maker known for mizu-yokan and bite-size salt yokan.",
+   "order_ja": "水羊羹",
+   "order_en": "Mizu-yokan",
+   "hours_ja": "9:00〜17:00",
+   "hours_en": "9:00–17:00",
+   "closed_ja": "水曜（以前は火曜）",
+   "closed_en": "Wednesdays (formerly Tuesdays)",
+   "station_ja": "社寺の近く、駅からの通り沿い",
+   "station_en": "Near the shrines on the main street",
+   "checked": "2026-12-30",
+   "src": [
+    "https://tochinavi.net/spot/home/?id=1495",
+    "https://tochinavi.net/spot/grapevine/?id=1495"
+   ]
+  },
+  {
+   "id": "yoshidaya",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "日光煉羊羹 吉田屋羊羹本舗",
+   "name_en": "Yoshidaya",
+   "why_ja": "煉羊羹の店。水羊羹は売り切れることがあります。",
+   "why_en": "A neri-yokan maker; the mizu-yokan sells out.",
+   "order_ja": "水ようかん",
+   "order_en": "Mizu-yokan",
+   "hours_ja": "9:00〜17:00",
+   "hours_en": "9:00–17:00",
+   "closed_ja": "水曜・木曜",
+   "closed_en": "Wednesdays and Thursdays",
+   "station_ja": "駅から社寺への通り沿い",
+   "station_en": "On the main street",
+   "checked": "2026-12-30",
+   "src": [
+    "https://tochinavi.net/spot/home/?id=7858"
+   ]
+  },
+  {
+   "id": "mitsuyama",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "三ッ山羊羹本舗",
+   "name_en": "Mitsuyama Yokan",
+   "why_ja": "明治28年（1895年）創業の羊羹専業の店。",
+   "why_en": "A yokan-only maker founded in 1895.",
+   "order_ja": "煉羊羹",
+   "order_en": "Neri-yokan",
+   "hours_ja": "9:00〜18:30",
+   "hours_en": "9:00–18:30",
+   "closed_ja": "元日のみ",
+   "closed_en": "New Year's Day only",
+   "station_ja": "駅から社寺への通り沿い",
+   "station_en": "On the main street",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/article/25652"
+   ]
+  },
+  {
+   "id": "kanaya",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "日光金谷ホテル メインダイニング",
+   "name_en": "Nikko Kanaya Hotel main dining room",
+   "why_ja": "敷地の石蔵で見つかった大正時代のレシピを再現した「百年ライスカレー」。売店では「百年カレーパイ」も。",
+   "why_en": "Serves the 'hundred-year curry', recreated from a Taisho-era recipe found in the hotel's stone storehouse; the shop sells curry pies.",
+   "order_ja": "百年ライスカレー",
+   "order_en": "Hundred-year rice curry",
+   "hours_ja": "売店8:00〜18:00（時期で変わる）",
+   "hours_en": "Shop 8:00–18:00 (varies)",
+   "station_ja": "神橋のすぐ上",
+   "station_en": "Just above Shinkyo Bridge",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/article/25589",
+    "https://www.yukoyuko.net/6592"
+   ]
+  },
+  {
+   "id": "shogetsu",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "松月氷室",
+   "name_en": "Shogetsu Himuro",
+   "why_ja": "今市の天然氷の氷室。開店前から列ができ整理券が出ることも。",
+   "why_en": "A natural-ice house in Imaichi; queues form before opening and numbered tickets are issued.",
+   "order_ja": "天然氷のかき氷",
+   "order_en": "Natural-ice kakigori",
+   "hours_ja": "10:00〜17:00の掲載（11:00〜16:00とする掲載もあり）",
+   "hours_en": "Listed 10:00–17:00 (some say 11:00–16:00)",
+   "closed_ja": "月曜（火曜もとする掲載あり）",
+   "closed_en": "Mondays (some say also Tuesdays)",
+   "station_ja": "今市（東武の下今市駅のエリア）",
+   "station_en": "Imaichi area",
+   "checked": "2026-12-30",
+   "src": [
+    "https://tochinavi.net/spot/home/?id=1438",
+    "https://tabelog.com/tochigi/A0903/A090302/9003227/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "spring",
+   "months": [
+    5
+   ],
+   "name_ja": "東照宮 春季例大祭",
+   "name_en": "Toshogu spring festival",
+   "when_ja": "毎年5月17・18日",
+   "when_en": "17–18 May every year",
+   "what_ja": "17日に流鏑馬、18日に家康の神輿を中心に約1,000人が歩く百物揃千人武者行列。",
+   "what_en": "Mounted archery on the 17th; on the 18th the Thousand Samurai Procession escorts Ieyasu's portable shrine.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/20002129",
+    "https://tabi-mag.jp/toshogu-spring/"
+   ]
+  },
+  {
+   "id": "kisuge",
+   "months": [
+    6,
+    7
+   ],
+   "name_ja": "霧降高原のニッコウキスゲ",
+   "name_en": "Kirifuri day lilies",
+   "when_ja": "6月下旬〜7月中旬",
+   "when_en": "Late June–mid-July",
+   "what_ja": "キスゲ平に約26万株。",
+   "what_en": "Some 260,000 plants at Kisuge-daira.",
+   "src": [
+    "https://wwwtb.mlit.go.jp/kanto/content/000244785.pdf"
+   ]
+  },
+  {
+   "id": "koyo",
+   "months": [
+    10,
+    11
+   ],
+   "name_ja": "紅葉",
+   "name_en": "Autumn colour",
+   "when_ja": "奥日光・いろは坂は10月中旬〜11月上旬",
+   "when_en": "Oku-Nikko and Irohazaka mid-October–early November",
+   "what_ja": "関東でいちばん早く色づく奥日光から下りてきます。週末のいろは坂は大渋滞。",
+   "what_en": "Colour starts in Oku-Nikko, among the earliest in Kanto, and works downhill; weekend jams on the Irohazaka.",
+   "src": [
+    "https://matcha-jp.com/jp/22137",
+    "https://weathernews.jp/s/koyo/spot/24105/"
+   ]
+  },
+  {
+   "id": "autumn",
+   "months": [
+    10
+   ],
+   "name_ja": "東照宮 秋季大祭",
+   "name_en": "Toshogu autumn festival",
+   "when_ja": "10月16・17日（2026年）",
+   "when_en": "16–17 October (2026)",
+   "what_ja": "秋も百物揃千人武者行列。",
+   "what_en": "The Thousand Samurai Procession again.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/20000049"
+   ]
+  },
+  {
+   "id": "newyear",
+   "months": [
+    1
+   ],
+   "name_ja": "東照宮の初詣",
+   "name_en": "New Year at Toshogu",
+   "when_ja": "1月1日0:00〜2:00ごろは無料",
+   "when_en": "Free from midnight to about 2:00 on 1 January",
+   "what_ja": "年明けの深夜は拝観料なしで参拝できます。",
+   "what_en": "No admission charge in the first hours of the year.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0309s30322/price.html"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "ticket",
+   "text_ja": "東照宮の拝観券（1,600円）に輪王寺と二荒山神社は含まれません。それぞれ別に払います。",
+   "text_en": "The ¥1,600 Toshogu ticket doesn't include Rinnoji or Futarasan; pay separately.",
+   "src": [
+    "https://matcha-jp.com/jp/27310"
+   ]
+  },
+  {
+   "id": "iroha",
+   "text_ja": "紅葉の週末は、いろは坂の馬返〜明智平だけで1時間半かかることがあり、バスも遅れます。上りは朝6〜7時が空いています。",
+   "text_en": "On autumn weekends the Umagaeshi–Akechidaira stretch alone can take 90 minutes, and buses run late; 6–7am is clear going up.",
+   "src": [
+    "https://matcha-jp.com/jp/22137"
+   ]
+  },
+  {
+   "id": "winter-close",
+   "text_ja": "11〜3月は東照宮の受付が15:30、大猷院は15:30まで、神橋は15:30まで。冬は午後早めに回ります。",
+   "text_en": "From November to March Toshogu's last entry is 15:30, and Taiyuin and Shinkyo close at 15:30 — start early in winter.",
+   "src": [
+    "https://jp.trip.com/blog/nikko-toshogu-shrine/",
+    "https://www.gltjp.com/zh-hant/directory/item/10113/"
+   ]
+  },
+  {
+   "id": "boat-winter",
+   "text_ja": "中禅寺湖の遊覧船は冬は休航。水位が低いと一部の桟橋に寄らないことがあります。",
+   "text_en": "Lake Chuzenji boats don't run in winter, and skip some piers when water is low.",
+   "src": [
+    "https://www.tochinavi.net/spot/home/index.shtml?id=9831"
+   ]
+  },
+  {
+   "id": "spacia",
+   "text_ja": "スペーシアXは全席指定で、特急料金は時期と列車で変わります。",
+   "text_en": "Spacia X is all-reserved and its surcharge varies by season and train.",
+   "src": [
+    "https://ekitan.com/zh-tw/article/spacia-x",
+    "https://www.tobu.co.jp/railway/special_express/transit_fare/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "shrines",
+   "kind": "half",
+   "title_ja": "社寺の半日",
+   "title_en": "The shrines in half a day",
+   "steps": [
+    {
+     "t": "8:30",
+     "x_ja": "東武日光駅から歩いて神橋へ（途中でさかえやの揚げゆばまんじゅう）",
+     "x_en": "Walk from Tobu-Nikko to Shinkyo, stopping at Sakaeya for a fried yuba bun"
+    },
+    {
+     "t": "9:00",
+     "x_ja": "東照宮（陽明門、眠り猫、奥宮）",
+     "x_en": "Toshogu: Yomeimon, the Sleeping Cat, the inner tomb"
+    },
+    {
+     "t": "10:45",
+     "x_ja": "二荒山神社と大猷院（輪王寺券）",
+     "x_en": "Futarasan and Taiyuin (Rinnoji ticket)"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "大光坊で湯波膳（水曜休み）、帰りに羊羹を買う",
+     "x_en": "Yuba set at Daikobo (closed Wed); buy yokan on the way back"
+    }
+   ],
+   "src": [
+    "https://matcha-jp.com/jp/27310",
+    "https://www.gltjp.com/zh-hant/directory/item/10113/",
+    "https://rurubu.jp/andmore/article/25197"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "社寺と奥日光の1日",
+   "title_en": "Shrines and Oku-Nikko in a day",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "東照宮",
+     "x_en": "Toshogu"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "大猷院",
+     "x_en": "Taiyuin"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "金谷ホテルで百年ライスカレー",
+     "x_en": "Hundred-year curry at the Kanaya Hotel"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "東武バスでいろは坂を上り、華厳の滝のエレベーター",
+     "x_en": "Tobu bus up the Irohazaka to the Kegon Falls elevator"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "中禅寺湖の湖畔（春〜秋は遊覧船）",
+     "x_en": "Lake Chuzenji (boats spring to autumn)"
+    },
+    {
+     "t": "16:30",
+     "x_ja": "バスで日光駅へ下る（紅葉期は早めに）",
+     "x_en": "Bus back down (leave earlier in autumn)"
+    }
+   ],
+   "src": [
+    "https://matcha-jp.com/jp/27310",
+    "https://rurubu.jp/andmore/article/25589",
+    "https://rurubu.jp/andmore/spot/80006962",
+    "https://matcha-jp.com/jp/22137"
+   ]
+  },
+  {
+   "id": "onsen",
+   "kind": "rain",
+   "title_ja": "雨の日と温泉",
+   "title_en": "Rainy day with a hot spring",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "東照宮（回廊と拝殿は屋根の下）",
+     "x_en": "Toshogu (much of it under roofs)"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "田母沢御用邸の室内",
+     "x_en": "Inside the Tamozawa Imperial Villa"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "恵比寿家でゆば料理（火曜休み）",
+     "x_en": "Yuba course at Ebisuya (closed Tue)"
+    },
+    {
+     "t": "14:30",
+     "x_ja": "バスで湯元温泉、温泉寺の湯（500円）",
+     "x_en": "Bus to Yumoto for the temple bath (¥500)"
+    }
+   ],
+   "src": [
+    "https://matcha-jp.com/jp/27310",
+    "https://www.tochinavi.net/spot/home/index.shtml?id=3945",
+    "https://rurubu.jp/andmore/spot/80006939",
+    "https://onsen.nifty.com/nikkouyumoto-onsen/"
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "子ども連れの日光",
+   "title_en": "Nikko with kids",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "東照宮の眠り猫と三猿",
+     "x_en": "Toshogu's Sleeping Cat and three monkeys"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "神橋を渡る（小中学生100円）",
+     "x_en": "Cross Shinkyo (children ¥100)"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "華厳の滝のエレベーター（小学生400円）",
+     "x_en": "Kegon Falls elevator (children ¥400)"
+    }
+   ],
+   "src": [
+    "https://matcha-jp.com/jp/27310",
+    "https://www.nap-camp.com/mag/spot/99052",
+    "https://rurubu.jp/andmore/spot/80006962"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "kegon-v",
+   "name_ja": "華厳の滝の観瀑台",
+   "name_en": "Kegon Falls platform",
+   "text_ja": "エレベーターで下りた滝つぼ近くから見上げます。",
+   "text_en": "Look up from near the plunge pool after the elevator ride.",
+   "best_ja": "新緑と紅葉の時期",
+   "best_en": "Spring green and autumn",
+   "src": [
+    "https://koyo.walkerplus.com/detail/ar0309e520848/data.html"
+   ]
+  },
+  {
+   "id": "iroha-v",
+   "name_ja": "いろは坂の紅葉",
+   "name_en": "Irohazaka in autumn",
+   "text_ja": "つづら折りの坂が一面の紅葉に。",
+   "text_en": "The hairpins wrapped in autumn colour.",
+   "best_ja": "10月下旬の早朝",
+   "best_en": "Early morning, late October",
+   "src": [
+    "https://matcha-jp.com/jp/22137"
+   ]
+  },
+  {
+   "id": "kisuge-v",
+   "name_ja": "キスゲ平",
+   "name_en": "Kisuge-daira",
+   "text_ja": "斜面一面の黄色い花。",
+   "text_en": "A hillside of yellow lilies.",
+   "best_ja": "6月下旬〜7月中旬",
+   "best_en": "Late June–mid-July",
+   "src": [
+    "https://wwwtb.mlit.go.jp/kanto/content/000244785.pdf"
+   ]
+  }
+ ],
+ "baths": [
+  {
+   "id": "yumoto-b",
+   "name_ja": "日光湯元温泉の日帰り湯",
+   "name_en": "Day baths at Yumoto Onsen",
+   "text_ja": "乳白色になる硫黄泉。日光山温泉寺の湯、休暇村日光湯元など。",
+   "text_en": "Sulphur water that turns milky; the Onsenji temple bath, Kyukamura and others.",
+   "cost_ja": "温泉寺 大人500円、休暇村 大人1,200円（現金のみ）",
+   "cost_en": "Onsenji ¥500; Kyukamura ¥1,200 (cash only)",
+   "hours_ja": "休暇村の日帰り受付は14時まで",
+   "hours_en": "Kyukamura day entry until 14:00",
+   "src": [
+    "https://onsen.nifty.com/nikkouyumoto-onsen/"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "main-st",
+   "name_ja": "駅から神橋への通り（国道119号）",
+   "name_en": "The road from the station to Shinkyo",
+   "text_ja": "東武日光駅から神橋まで上る一本道。揚げゆばまんじゅうのさかえや、羊羹の老舗が並びます。",
+   "text_en": "The single street climbing from Tobu-Nikko to Shinkyo, with Sakaeya's fried yuba buns and old yokan makers.",
+   "src": [
+    "https://www.jal.co.jp/ja-jp/ontrip/kanto/17798485.html",
+    "https://rurubu.jp/andmore/article/25652"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-kanman",
+   "text_ja": "バスを「田母沢」で降り、徒歩15分の憾満ヶ淵の並び地蔵へ（無料）。",
+   "text_en": "Get off the bus at 'Tamozawa' and walk 15 min to the Jizo row at Kanmangafuchi (free).",
+   "src": [
+    "https://tabi-mag.jp/tg0331/"
+   ]
+  },
+  {
+   "id": "mh-yokan",
+   "text_ja": "駅への帰り道で三ッ山羊羹本舗（18:30まで）か綿半（17:00まで）で羊羹。",
+   "text_en": "Buy yokan on the way back at Mitsuyama (to 18:30) or Watahan (to 17:00).",
+   "src": [
+    "https://rurubu.jp/andmore/article/25652",
+    "https://tochinavi.net/spot/home/?id=1495"
+   ]
+  },
+  {
+   "id": "mh-tamozawa",
+   "text_ja": "田母沢御用邸の庭と部屋（入園16:30まで）。",
+   "text_en": "The rooms and garden of the Tamozawa villa (last entry 16:30).",
+   "src": [
+    "https://www.tochinavi.net/spot/home/index.shtml?id=3945"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-bus",
+   "text_ja": "駅から社寺の入口まではバスで約10分。「世界遺産めぐり手形」（大人600円）でその日は乗り降り自由、片道350円なので往復で元が取れます。",
+   "text_en": "Buses reach the shrine entrance in about 10 min; the World Heritage pass (¥600) gives unlimited rides that day and pays for itself on a return trip (¥350 each way).",
+   "src": [
+    "https://rurubu.jp/andmore/article/25640"
+   ]
+  },
+  {
+   "id": "acc-kanman",
+   "text_ja": "憾満ヶ淵の並び地蔵はバス停「田母沢」から徒歩約15分の渓谷沿いの道です。",
+   "text_en": "Kanmangafuchi's Jizo row is a 15-min riverside walk from the 'Tamozawa' bus stop.",
+   "src": [
+    "https://tabi-mag.jp/tg0331/"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "tagline_ja": "赤瓦の鶴ヶ城と白虎隊の飯盛山。酒蔵と漆の会津の城下町",
+ "tagline_en": "Red-tiled Tsuruga Castle and the Byakkotai's Iimoriyama — the sake and lacquer castle town of Aizu",
+ "intro_ja": "会津若松は会津藩の城下町で、戊辰戦争で籠城した鶴ヶ城（若松城）と、少年兵の白虎隊が自刃した飯盛山が残ります。七日町通りには大正・昭和の蔵と洋館の店、市内には末廣など酒蔵が並びます。駅から城下は周遊バス「ハイカラさん」「あかべぇ」で回ります。",
+ "intro_en": "Aizu-Wakamatsu was the castle town of the Aizu domain: Tsuruga Castle withstood a siege in the Boshin War, and on Iimoriyama the boy soldiers of the Byakkotai took their lives. Nanukamachi-dori is lined with Taisho- and Showa-era storehouses and Western-style shops, and breweries such as Suehiro dot the town. Loop buses 'Haikarasan' and 'Akabe' link the station and the sights.",
+ "known_for": [
+  "history",
+  "dining",
+  "local-life"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "calm",
+  "night": "some",
+  "best_time_ja": "4月中旬の鶴ヶ城の桜、9月下旬の会津まつり、冬の雪の城と大内宿",
+  "best_time_en": "Castle blossom mid-April, the Aizu Festival in late September, snowy castle and Ouchi-juku in winter"
+ },
+ "stay_if_ja": "城下町と大内宿・東山温泉を組み合わせる人",
+ "stay_if_en": "You're combining the castle town with Ouchi-juku or Higashiyama Onsen",
+ "skip_if_ja": "徒歩だけで回りたい人（見どころが広く散らばります）",
+ "skip_if_en": "You want to do it all on foot — sights are spread out",
+ "highlights": [
+  {
+   "id": "tsurugajo",
+   "name_ja": "鶴ヶ城（若松城）",
+   "name_en": "Tsuruga Castle",
+   "type": "culture",
+   "desc_ja": "日本で唯一の赤瓦の天守。戊辰戦争で籠城した城で、天守は郷土博物館。",
+   "desc_en": "Japan's only keep with red roof tiles; besieged in the Boshin War, it now houses a local history museum.",
+   "mins": 75,
+   "cost_ja": "天守閣 大人410円（茶室麟閣と共通520円）",
+   "cost_en": "Keep ¥410 adults (¥520 with the Rinkaku tea house)",
+   "fee": 410,
+   "when_ja": "8:30〜17:00（最終入場16:30）、無休",
+   "when_en": "8:30–17:00 (last entry 16:30); open daily",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Tsuruga Castle Aizu",
+   "wikipedia_en": "Aizuwakamatsu Castle",
+   "lat": 37.4875,
+   "lon": 139.9297
+  },
+  {
+   "id": "iimoriyama",
+   "name_ja": "飯盛山とさざえ堂",
+   "name_en": "Iimoriyama and Sazaedo",
+   "type": "culture",
+   "desc_ja": "白虎隊士の墓と、上りと下りが交わらない二重らせんの木造の仏堂「さざえ堂」。",
+   "desc_en": "The Byakkotai graves and Sazaedo, a wooden hall whose double-helix ramps never cross.",
+   "mins": 60,
+   "cost_ja": "さざえ堂 大人400円",
+   "cost_en": "Sazaedo ¥400 adults",
+   "fee": 400,
+   "when_ja": "4〜11月 8:15〜日没、12〜3月 9:00〜16:00",
+   "when_en": "Apr–Nov 8:15–sunset; Dec–Mar 9:00–16:00",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Sazaedo Aizu",
+   "wikipedia_en": "Sazaedō",
+   "lat": 37.5013,
+   "lon": 139.9455
+  },
+  {
+   "id": "nanukamachi",
+   "name_ja": "七日町通りと末廣酒造 嘉永蔵",
+   "name_en": "Nanukamachi-dori and Suehiro Brewery",
+   "type": "culture",
+   "desc_ja": "蔵と洋館の店が並ぶ通りと、嘉永3年創業の末廣酒造の蔵の無料見学。",
+   "desc_en": "A street of storehouses and Western-style shops, and free tours of Suehiro, a brewery since 1850.",
+   "mins": 90,
+   "cost_ja": "見学無料",
+   "cost_en": "Tours free",
+   "fee": 0,
+   "when_ja": "9:30〜16:30、第2水曜休み",
+   "when_en": "9:30–16:30; closed 2nd Wednesday",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Nanukamachi Aizuwakamatsu",
+   "wikipedia_en": "Aizuwakamatsu",
+   "lat": 37.493,
+   "lon": 139.922
+  }
+ ],
+ "half_day": [
+  0,
+  1
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   2000
+  ],
+  "dinner": [
+   2500,
+   5000
+  ],
+  "drink": [
+   500,
+   900
+  ],
+  "cafe": [
+   500,
+   900
+  ]
+ },
+ "local_take_ja": "会津でカツ丼といえばソースカツ丼を指します。白孔雀食堂の、器からはみ出すカツが知られています。",
+ "local_take_en": "In Aizu, 'katsudon' means sauce katsudon; Shirokujaku is known for cutlets that overflow the bowl.",
+ "good_to_know_ja": [
+  "ハイカラさん・あかべぇは1回250円、1日フリー乗車券700円（2025年10月から）",
+  "大内宿は会津鉄道の湯野上温泉駅から猿游号で約20分"
+ ],
+ "good_to_know_en": [
+  "Haikarasan and Akabe buses cost ¥250 a ride or ¥700 a day (from October 2025)",
+  "Ouchi-juku is about 20 min by the Saruyu-go bus from Yunokami-Onsen on the Aizu Railway"
+ ],
+ "sources": [
+  "https://www.tsurugajo.com/tsurugajo/",
+  "https://aizu-kyouiku.com/%E3%80%8C%E3%83%8F%E3%82%A4%E3%82%AB%E3%83%A9%E3%81%95%E3%82%93%E3%80%8D%E3%80%8C%E3%81%82%E3%81%8B%E3%81%B9%E3%81%87%E3%80%8D%E9%81%8B%E8%B3%83%E6%94%B9%E5%AE%9A%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+  "https://co-trip.jp/spot/14127",
+  "https://www.aizukanko.com/spot/14",
+  "https://aizu-katudon.com/kameiten/shirokujaku/"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

@@ -1,0 +1,141 @@
+{
+ "tagline_ja": "佐世保バーガーの本場と、208の島が浮かぶ九十九島。展海峰と弓張岳から見下ろす海と港の夜景",
+ "tagline_en": "Home of the Sasebo burger and the Kujukushima islands, 208 islands in all, seen from Tenkaiho and from Yumiharidake's night view over the port",
+ "intro_ja": "佐世保は長崎県北部の港町です。手作りのハンバーガー「佐世保バーガー」の店が駅のまわりに点在します。西の海には大小の島が並ぶ九十九島。遊覧船で島の間を約50分、展海峰（166m）から島々を見下ろし、夜は弓張岳（364m）から港の灯り。ハウステンボスへはJRで約20分です。",
+ "intro_en": "Sasebo is a port city in northern Nagasaki with hand-made 'Sasebo burger' shops scattered around the station. West lie the Kujukushima islands: about 50 minutes among them by sightseeing boat, the view down from Tenkaiho (166 m), and the port lights from Yumiharidake (364 m) at night. Huis Ten Bosch is about 20 minutes by JR.",
+ "known_for": [
+  "food",
+  "islands",
+  "views"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "normal",
+  "night": "some",
+  "best_time_ja": "通年。大晦日のサンセットクルーズと初日の出クルーズ",
+  "best_time_en": "Year-round; New Year's Eve sunset and New Year's Day sunrise cruises"
+ },
+ "stay_if_ja": [
+  "弓張岳の夜景を見たい",
+  "ハウステンボスと九十九島を両方回りたい"
+ ],
+ "stay_if_en": [
+  "Seeing the Yumiharidake night view",
+  "Doing both Huis Ten Bosch and Kujukushima"
+ ],
+ "skip_if_ja": [
+  "車なしで展望台をいくつも回りたい：バスは少ない"
+ ],
+ "skip_if_en": [
+  "Hopping between lookouts without a car — buses are infrequent"
+ ],
+ "highlights": [
+  {
+   "id": "pearlqueen",
+   "name_ja": "九十九島遊覧船 パールクィーン",
+   "name_en": "Kujukushima cruise 'Pearl Queen'",
+   "type": "experience",
+   "desc_ja": "パールシーリゾートから出て、九十九島の南部の島々の間を約50分めぐる遊覧船。",
+   "desc_en": "A sightseeing boat from Pearl Sea Resort, threading the southern Kujukushima islands for about 50 minutes.",
+   "mins": 50,
+   "cost_ja": "大人1,500円・小人750円（掲載による。特別便は別料金）",
+   "cost_en": "¥1,500 adults, ¥750 children (per listing; special sailings cost more)",
+   "fee": 1500,
+   "when_ja": "昼の便。大晦日のサンセットクルーズ（2026年12月31日は大人2,500円）",
+   "when_en": "Daytime sailings; New Year's Eve sunset cruise (¥2,500 adults on 31 Dec 2026)",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Kujukushima",
+   "wikipedia_en": "Kujūku Islands",
+   "lat": 33.1614,
+   "lon": 129.6802
+  },
+  {
+   "id": "tenkaiho",
+   "name_ja": "展海峰",
+   "name_en": "Tenkaiho lookout",
+   "type": "view",
+   "desc_ja": "佐世保と九十九島を隔てる俵ヶ浦半島のほぼ中央、標高166mの展望台。九十九島を見下ろします。",
+   "desc_en": "A 166 m lookout in the middle of the Tawaragaura Peninsula, looking down on the Kujukushima islands.",
+   "mins": 30,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "晴れた昼〜夕方",
+   "when_en": "Clear days into late afternoon",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Tenkaiho Sasebo",
+   "wikipedia_en": "Kujūku Islands",
+   "lat": 33.1312,
+   "lon": 129.6934
+  },
+  {
+   "id": "yumiharidake",
+   "name_ja": "弓張岳展望台",
+   "name_en": "Yumiharidake lookout",
+   "type": "view",
+   "desc_ja": "標高364m。佐世保の市街と港を一望し、夜景と漁火の名所。",
+   "desc_en": "At 364 m, the whole city and harbour below — Sasebo's night-view and fishing-light spot.",
+   "mins": 30,
+   "cost_ja": "無料（駐車場30台無料）",
+   "cost_en": "Free (30 free parking spaces)",
+   "fee": 0,
+   "when_ja": "日没後",
+   "when_en": "After dark",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Yumiharidake",
+   "wikipedia_en": "Sasebo",
+   "lat": 33.1797,
+   "lon": 129.7008
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  2
+ ],
+ "budget": {
+  "lunch": [
+   900,
+   1800
+  ],
+  "dinner": [
+   2000,
+   5000
+  ],
+  "drink": [
+   500,
+   800
+  ],
+  "cafe": [
+   500,
+   900
+  ]
+ },
+ "local_take_ja": "佐世保バーガーは店ごとに作りが異なり、駅前のログキットや京町のBigMan（元祖ベーコンエッグバーガー）などが代表的な店です。九十九島は遊覧船で島の間から、展海峰で上から見る二つの見方があります。",
+ "local_take_en": "Sasebo burgers vary from shop to shop; Log Kit by the station and BigMan in Kyomachi (original bacon-and-egg burger) are representative. Kujukushima can be seen from among the islands by boat and from above at Tenkaiho.",
+ "good_to_know_ja": [
+  "JR佐世保駅からパールシーリゾート行きの路線バスで約25分",
+  "弓張岳へはJR佐世保駅から市営バスで約25分、車なら中心街から約15分"
+ ],
+ "good_to_know_en": [
+  "About 25 min by bus from JR Sasebo Station to Pearl Sea Resort",
+  "Yumiharidake: about 25 min by city bus from JR Sasebo, or 15 min by car from downtown"
+ ],
+ "sources": [
+  "https://rurubu.jp/andmore/spot/80039407",
+  "https://tabi-mag.jp/ns0051/",
+  "https://tabi-mag.jp/ns0088/",
+  "https://tabi-mag.jp/ns0089/",
+  "https://tabelog.com/nagasaki/A4202/A420201/42004515/",
+  "https://tabelog.com/nagasaki/A4202/A420201/42000078/"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

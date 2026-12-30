@@ -1,0 +1,667 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "JR中央線（新宿まで快速約12分）と京王井の頭線（渋谷へ）の吉祥寺駅。北口は商店街とハモニカ横丁、南口は井の頭公園。",
+  "北口のダイヤ街の角に、羊羹と最中だけの小ざさと、元祖丸メンチカツのさとう。ハモニカ横丁は戦後の闇市から続く約100軒。",
+  "南口を出て数分で井の頭池。森の中を三鷹方面へ歩くと三鷹の森ジブリ美術館（予約制・火曜休）。"
+ ],
+ "town_en": [
+  "Kichijoji Station is on the JR Chuo Line (Shinjuku about 12 min by rapid) and the Keio Inokashira Line (to Shibuya). Shops and Harmonica Alley to the north, Inokashira Park to the south.",
+  "On Diamond-gai north of the station are Ozasa (yokan and monaka only) and Satou (original round menchi-katsu). Harmonica Alley's 100-odd shops grew from a postwar black market.",
+  "A few minutes from the south exit is Inokashira Pond; walk on through the woods toward Mitaka for the Ghibli Museum (booking only, closed Tuesdays)."
+ ],
+ "sight_notes": {
+  "inokashira": {
+   "tip_ja": "ボートは手こぎ・サイクル・スワンの3種で、手こぎがいちばん安い。12〜2月は水曜休み、ほかは通年。",
+   "tip_en": "Rowing, pedal and swan boats — rowing is cheapest. Closed Wednesdays December–February, otherwise year-round.",
+   "src": [
+    "https://tabi-mag.jp/tk0792/",
+    "https://www.timesclub.jp/sp/tanomachi_ex/tokyo/kichijoji/002.html"
+   ]
+  },
+  "ghibli": {
+   "tip_ja": "大人1,000円、中高生700円、小学生400円、4歳以上100円。毎月10日10時に翌月分をローソンチケットで発売、窓口販売はなし。火曜休館。",
+   "tip_en": "¥1,000 adults, ¥700 teens, ¥400 children, ¥100 age 4+. Next month's tickets go on sale at 10:00 on the 10th via Lawson Ticket; nothing sold at the door. Closed Tuesdays.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s199888/price.html",
+    "https://l-tike.com/ghibli/info.html"
+   ]
+  },
+  "harmonica": {
+   "tip_ja": "駅北口から平和通り・ダイヤ街・武蔵通りに囲まれた一角。名前はハーモニカの吹き口のように店が並ぶことから（1962年の亀井勝一郎の講演からとされる）。",
+   "tip_en": "The block between Heiwa-dori, Diamond-gai and Musashi-dori north of the station; named for shops lined up like a harmonica's holes (from a 1962 talk by writer Katsuichiro Kamei).",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/10156/",
+    "https://www.timeout.jp/tokyo/ja/nightlife/yokocho-guide-hamonica-yokocho",
+    "https://tetsudo-ch.com/12962097.html"
+   ]
+  },
+  "ozasa": {
+   "tip_ja": "羊羹は朝の整理券（8時15分ごろ配布の掲載）で1日限定。最中は営業時間中いつでも買えます。火曜定休の掲載。",
+   "tip_en": "The yokan is limited daily and needs a ticket handed out in the morning (around 8:15 per reports). Monaka can be bought any time; reported closed Tuesdays.",
+   "src": [
+    "https://ontrip.jal.co.jp/tokyo/17691261",
+    "https://www.tv-tokyo.co.jp/adomachi/backnumber/20220514/142787.html"
+   ]
+  },
+  "zoo": {
+   "tip_ja": "一般400円、65歳以上200円、中学生150円、小学生以下無料。",
+   "tip_en": "¥400 adults, ¥200 over-65s, ¥150 junior high, under-12s free.",
+   "src": [
+    "https://iko-yo.net/facilities/84/tickets"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "satou",
+   "band": "walk",
+   "name_ja": "さとう",
+   "name_en": "Satou",
+   "kind_label_ja": "元祖丸メンチカツ",
+   "kind_label_en": "The original round menchi-katsu",
+   "lat": 35.704,
+   "lon": 139.5798,
+   "min": 2,
+   "what_ja": "精肉店の店頭で揚げる元祖丸メンチカツ。1日3,000個が夕方には売り切れると紹介される。",
+   "what_en": "A butcher frying its 'original round menchi-katsu' at the counter; reported to sell 3,000 a day, gone by evening.",
+   "do_ja": [
+    "揚げたてのメンチカツ"
+   ],
+   "do_en": [
+    "Menchi-katsu straight from the fryer"
+   ],
+   "route_ja": "吉祥寺駅北口から徒歩約2分（ダイヤ街）",
+   "route_en": "About 2 min from the north exit, on Diamond-gai",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "夕方には売り切れることが多い",
+   "last_en": "Often sold out by evening",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.tv-tokyo.co.jp/adomachi/backnumber/20220514/142787.html",
+    "https://aumo.jp/articles/21432"
+   ]
+  },
+  {
+   "id": "iseya",
+   "band": "walk",
+   "name_ja": "いせや 公園店",
+   "name_en": "Iseya, park branch",
+   "kind_label_ja": "井の頭公園の入口の焼き鳥",
+   "kind_label_en": "Yakitori at the park entrance",
+   "lat": 35.7015,
+   "lon": 139.5788,
+   "min": 5,
+   "what_ja": "井の頭公園の散歩の合間に寄る、焼き鳥と手作りの焼売の老舗酒場。",
+   "what_en": "An old-school bar of yakitori and handmade shumai, a stop on a walk in Inokashira Park.",
+   "do_ja": [
+    "焼き鳥",
+    "シュウマイ"
+   ],
+   "do_en": [
+    "Yakitori",
+    "Shumai"
+   ],
+   "route_ja": "吉祥寺駅南口（公園口）から徒歩約5分",
+   "route_en": "About 5 min from the south (park) exit",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/article/3607"
+   ]
+  },
+  {
+   "id": "benzaiten",
+   "band": "walk",
+   "name_ja": "井の頭弁財天",
+   "name_en": "Inokashira Benzaiten",
+   "kind_label_ja": "池の西の弁天堂",
+   "kind_label_en": "Benzaiten hall on the pond",
+   "lat": 35.6991,
+   "lon": 139.5717,
+   "min": 12,
+   "what_ja": "井の頭池の西端の朱塗りの弁天堂。",
+   "what_en": "The vermilion Benten hall at the pond's west end.",
+   "do_ja": [
+    "池越しの弁天堂"
+   ],
+   "do_en": [
+    "The hall across the water"
+   ],
+   "route_ja": "吉祥寺駅南口から井の頭公園を歩いて約12分",
+   "route_en": "About 12 min on foot through the park from the south exit",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "3月末〜4月初めの桜",
+   "season_en": "Cherry blossom late Mar–early Apr",
+   "src": [
+    "https://www.jeepe.jp/ja/articles/inokashira-park-walk-guide-1550"
+   ],
+   "yen": 0
+  },
+  {
+   "id": "ghibli-walk",
+   "band": "walk",
+   "name_ja": "ジブリ美術館への森の道",
+   "name_en": "Woodland walk to the Ghibli Museum",
+   "kind_label_ja": "玉川上水沿いの道",
+   "kind_label_en": "Along the Tamagawa Aqueduct",
+   "lat": 35.6962,
+   "lon": 139.5704,
+   "min": 15,
+   "what_ja": "井の頭公園の西園を抜けて歩いて行けます。",
+   "what_en": "You can walk through the park's western section to the museum.",
+   "do_ja": [
+    "西園の森"
+   ],
+   "do_en": [
+    "The western woods"
+   ],
+   "route_ja": "吉祥寺駅南口から井の頭公園を通って徒歩約15分",
+   "route_en": "About 15 min on foot from the south exit through the park",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "入館は予約制で1,000円",
+   "cost_en": "Entry ¥1,000, booking only",
+   "season_ja": "通年（火曜休館）",
+   "season_en": "Year-round (closed Tue)",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/60/index.html",
+    "https://www.jeepe.jp/ja/articles/inokashira-park-walk-guide-1550"
+   ],
+   "yen": 1000
+  },
+  {
+   "id": "tachikawa-k",
+   "band": "30",
+   "name_ja": "立川",
+   "name_en": "Tachikawa",
+   "kind_label_ja": "昭和記念公園",
+   "kind_label_en": "Showa Kinen Park",
+   "lat": 35.698,
+   "lon": 139.4137,
+   "min": 15,
+   "what_ja": "中央線で西へ。広い国営昭和記念公園。詳しくは立川のページへ。",
+   "what_en": "West on the Chuo Line for the huge Showa Kinen Park — see the Tachikawa page.",
+   "do_ja": [
+    "国営昭和記念公園"
+   ],
+   "do_en": [
+    "Showa Kinen Park"
+   ],
+   "route_ja": "JR中央線で吉祥寺駅から立川駅まで",
+   "route_en": "JR Chuo Line from Kichijoji to Tachikawa",
+   "freq_ja": "日中は頻繁",
+   "freq_en": "Frequent in the daytime",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-1978/st-2334"
+   ],
+   "area": "tachikawa"
+  },
+  {
+   "id": "takao-k",
+   "band": "90",
+   "name_ja": "高尾山",
+   "name_en": "Mount Takao",
+   "kind_label_ja": "ケーブルカーのある山",
+   "kind_label_en": "Mountain with a cable car",
+   "lat": 35.6251,
+   "lon": 139.2437,
+   "min": 37,
+   "what_ja": "中央線と京王線で。詳しくは高尾のページへ。",
+   "what_en": "By Chuo and Keio lines — see the Takao page.",
+   "do_ja": [
+    "薬王院",
+    "山頂の眺め"
+   ],
+   "do_en": [
+    "Yakuoin temple",
+    "The summit view"
+   ],
+   "route_ja": "JR中央線と京王高尾線で吉祥寺駅から高尾山口駅へ",
+   "route_en": "JR Chuo Line and Keio Takao Line from Kichijoji to Takaosanguchi",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "11月の紅葉",
+   "season_en": "Autumn leaves in November",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-1978/st-2334"
+   ],
+   "area": "takao"
+  }
+ ],
+ "food": [
+  {
+   "id": "menchi",
+   "name_ja": "メンチカツ",
+   "name_en": "Menchi-katsu",
+   "what_ja": "さとうの元祖丸メンチカツ。精肉店の揚げたて。",
+   "what_en": "Satou's original round menchi-katsu, fried at a butcher's counter.",
+   "order_ja": "元祖丸メンチカツ",
+   "order_en": "Ganso maru menchi-katsu",
+   "where_ja": "さとう（ダイヤ街）",
+   "where_en": "Satou on Diamond-gai",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.tv-tokyo.co.jp/adomachi/backnumber/20220514/142787.html",
+    "https://aumo.jp/articles/21432"
+   ]
+  },
+  {
+   "id": "yokan",
+   "name_ja": "小ざさの羊羹と最中",
+   "name_en": "Ozasa's yokan and monaka",
+   "what_ja": "羊羹職人が手で練る羊羹は1日限定、整理券制。最中はいつでも。",
+   "what_en": "Hand-kneaded yokan, limited daily by ticket; the monaka any time.",
+   "order_ja": "最中（こし餡・小倉）",
+   "order_en": "Monaka",
+   "where_ja": "小ざさ",
+   "where_en": "Ozasa",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://ontrip.jal.co.jp/tokyo/17691261",
+    "https://macaro-ni.jp/37483?page=3"
+   ]
+  },
+  {
+   "id": "yakitori",
+   "name_ja": "いせやの焼き鳥",
+   "name_en": "Iseya yakitori",
+   "what_ja": "公園のそばの老舗酒場の焼き鳥と大きな手作り焼売。",
+   "what_en": "Yakitori and big handmade shumai at an old bar by the park.",
+   "order_ja": "焼き鳥の盛り合わせ",
+   "order_en": "Mixed yakitori",
+   "where_ja": "いせや 公園店",
+   "where_en": "Iseya park branch",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/article/3607",
+    "https://retty.me/restaurant/100000004858/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "ozasa-s",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "小ざさ",
+   "name_en": "Ozasa",
+   "why_ja": "羊羹と最中だけを売る小さな店。羊羹は整理券で1日限定。",
+   "why_en": "A tiny shop selling only yokan and monaka; yokan by morning ticket.",
+   "order_ja": "最中、羊羹",
+   "order_en": "Monaka, yokan",
+   "hours_ja": "10:00〜19:30の掲載",
+   "hours_en": "Listed 10:00–19:30",
+   "closed_ja": "火曜の掲載",
+   "closed_en": "Reported closed Tuesdays",
+   "station_ja": "吉祥寺駅北口から徒歩約2分（ダイヤ街）",
+   "station_en": "About 2 min from the north exit",
+   "checked": "2026-12-30",
+   "src": [
+    "https://ontrip.jal.co.jp/tokyo/17691261",
+    "https://www.tv-tokyo.co.jp/adomachi/backnumber/20220514/142787.html"
+   ]
+  },
+  {
+   "id": "satou-s",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "さとう",
+   "name_en": "Satou",
+   "why_ja": "精肉店の元祖丸メンチカツ。",
+   "why_en": "A butcher's original round menchi-katsu.",
+   "order_ja": "元祖丸メンチカツ",
+   "order_en": "Original round menchi-katsu",
+   "station_ja": "吉祥寺駅北口から徒歩約2分",
+   "station_en": "About 2 min from the north exit",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.tv-tokyo.co.jp/adomachi/backnumber/20220514/142787.html",
+    "https://aumo.jp/articles/21432"
+   ]
+  },
+  {
+   "id": "iseya-s",
+   "type": "shop",
+   "cat": "izakaya",
+   "name_ja": "いせや 公園店",
+   "name_en": "Iseya park branch",
+   "why_ja": "井の頭公園入口の焼き鳥屋。",
+   "why_en": "Yakitori at the entrance to Inokashira Park.",
+   "order_ja": "焼き鳥、焼売",
+   "order_en": "Yakitori, shumai",
+   "station_ja": "吉祥寺駅南口から徒歩約5分",
+   "station_en": "About 5 min from the south exit",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/article/3607",
+    "https://retty.me/restaurant/100000004858/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "sakura",
+   "months": [
+    3,
+    4
+   ],
+   "name_ja": "井の頭公園の桜",
+   "name_en": "Inokashira cherry blossom",
+   "when_ja": "3月末〜4月初め",
+   "when_en": "Late March–early April",
+   "what_ja": "池の上に張り出す桜とボート。週末のボートは長い列。",
+   "what_en": "Cherry trees leaning over the pond; long weekend queues for boats.",
+   "src": [
+    "https://www.jeepe.jp/ja/articles/inokashira-park-walk-guide-1550",
+    "https://tabi-mag.jp/tk0792/"
+   ]
+  },
+  {
+   "id": "boat-winter",
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "name_ja": "ボートの冬の水曜休み",
+   "name_en": "Winter Wednesday boat closures",
+   "when_ja": "12〜2月の水曜",
+   "when_en": "Wednesdays, December–February",
+   "what_ja": "ほかの月は通年営業。",
+   "what_en": "Otherwise open year-round.",
+   "src": [
+    "https://tabi-mag.jp/tk0792/"
+   ]
+  },
+  {
+   "id": "ghibli-sale",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "name_ja": "ジブリ美術館の券の発売日",
+   "name_en": "Ghibli ticket release",
+   "when_ja": "毎月10日10時（翌月分）",
+   "when_en": "10:00 on the 10th of each month (for the next month)",
+   "what_ja": "ローソンチケットで一斉発売。",
+   "what_en": "Released via Lawson Ticket.",
+   "src": [
+    "https://l-tike.com/ghibli/info.html"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "ghibli-door",
+   "text_ja": "ジブリ美術館は窓口で券を売っていません。毎月10日10時にローソンチケットで翌月分が出たら早めに。火曜は休館。",
+   "text_en": "No tickets at the Ghibli Museum door. Book via Lawson Ticket when next month's go on sale at 10:00 on the 10th; closed Tuesdays.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s199888/price.html",
+    "https://l-tike.com/ghibli/info.html"
+   ]
+  },
+  {
+   "id": "ozasa-ticket",
+   "text_ja": "小ざさの羊羹は朝の整理券で1日限定。並べないなら最中を（いつでも買える）。",
+   "text_en": "Ozasa's yokan needs a morning ticket and is limited; if you can't queue, buy the monaka, available all day.",
+   "src": [
+    "https://ontrip.jal.co.jp/tokyo/17691261",
+    "https://www.tv-tokyo.co.jp/adomachi/backnumber/20220514/142787.html"
+   ]
+  },
+  {
+   "id": "tuesday",
+   "text_ja": "火曜はジブリ美術館が休館で、小ざさも火曜定休の掲載。吉祥寺は火曜を避けると無駄がありません。",
+   "text_en": "On Tuesdays the Ghibli Museum is closed and Ozasa is reported closed too — avoid Tuesdays.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s199888/price.html",
+    "https://ontrip.jal.co.jp/tokyo/17691261"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "吉祥寺の朝の半日",
+   "title_en": "A Kichijoji morning",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "小ざさで最中を買う（北口、ダイヤ街）",
+     "x_en": "Monaka at Ozasa on Diamond-gai"
+    },
+    {
+     "t": "10:20",
+     "x_ja": "さとうの元祖丸メンチカツ",
+     "x_en": "Satou's menchi-katsu"
+    },
+    {
+     "t": "10:45",
+     "x_ja": "ハモニカ横丁を抜けて南口へ",
+     "x_en": "Through Harmonica Alley to the south exit"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "井の頭公園でボート",
+     "x_en": "Rowing on Inokashira Pond"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "いせや 公園店で焼き鳥と焼売",
+     "x_en": "Yakitori and shumai at Iseya by the park"
+    }
+   ],
+   "src": [
+    "https://ontrip.jal.co.jp/tokyo/17691261",
+    "https://www.tv-tokyo.co.jp/adomachi/backnumber/20220514/142787.html",
+    "https://www.gltjp.com/ja/directory/item/10156/",
+    "https://tabi-mag.jp/tk0792/",
+    "https://rurubu.jp/andmore/article/3607"
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "子ども連れの吉祥寺",
+   "title_en": "Kichijoji with kids",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "井の頭公園を歩いてジブリ美術館へ（予約の時間に）",
+     "x_en": "Walk through the park to the Ghibli Museum (at your booked time)"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "井の頭自然文化園（小学生以下無料）",
+     "x_en": "Inokashira Park Zoo (under-12s free)"
+    },
+    {
+     "t": "14:30",
+     "x_ja": "スワンボート",
+     "x_en": "A swan boat"
+    }
+   ],
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s199888/price.html",
+    "https://iko-yo.net/facilities/84/tickets",
+    "https://tabi-mag.jp/tk0792/"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "吉祥寺の夜",
+   "title_en": "Kichijoji at night",
+   "steps": [
+    {
+     "t": "17:00",
+     "x_ja": "いせやで焼き鳥と一杯",
+     "x_en": "Yakitori and a drink at Iseya"
+    },
+    {
+     "t": "18:30",
+     "x_ja": "ハモニカ横丁の小さな店をはしご",
+     "x_en": "Hop between tiny bars in Harmonica Alley"
+    },
+    {
+     "t": "20:30",
+     "x_ja": "中央線快速で新宿へ約12分",
+     "x_en": "Chuo Line Rapid back to Shinjuku, about 12 min"
+    }
+   ],
+   "src": [
+    "https://rurubu.jp/andmore/article/3607",
+    "https://www.timeout.jp/tokyo/ja/nightlife/yokocho-guide-hamonica-yokocho",
+    "https://ekitan.com/transit/fare/sf-1978/st-2334"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "pond-v",
+   "name_ja": "七井橋から見る井の頭池",
+   "name_en": "Inokashira Pond from Nanai Bridge",
+   "text_ja": "池の真ん中の橋から、桜とボート。",
+   "text_en": "Cherry trees and boats from the bridge across the middle of the pond.",
+   "best_ja": "3月末〜4月初めの朝",
+   "best_en": "Early mornings in late March–early April",
+   "src": [
+    "https://www.jeepe.jp/ja/articles/inokashira-park-walk-guide-1550"
+   ]
+  },
+  {
+   "id": "harmo-v",
+   "name_ja": "ハモニカ横丁の灯り",
+   "name_en": "Harmonica Alley lights",
+   "text_ja": "約100軒の小さな店の灯り。",
+   "text_en": "The lights of about 100 tiny shops.",
+   "best_ja": "夕方18時以降",
+   "best_en": "After 18:00",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/10156/"
+   ]
+  },
+  {
+   "id": "benten-v",
+   "name_ja": "池越しの井の頭弁財天",
+   "name_en": "Inokashira Benzaiten across the pond",
+   "text_ja": "池の西端の朱の弁天堂を水面越しに。",
+   "text_en": "The vermilion Benten hall seen across the water at the pond's west end.",
+   "best_ja": "朝9時前の人の少ない時間",
+   "best_en": "Before 9:00, when it is quiet",
+   "src": [
+    "https://www.jeepe.jp/ja/articles/inokashira-park-walk-guide-1550"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-park",
+   "text_ja": "井の頭公園へは南口（公園口）からの道に階段があります。池のまわりは平らで、ベビーカーで「七井橋」も渡れます。",
+   "text_en": "The route from the south exit to the park has steps; around the pond it's flat, and strollers can cross Nanai Bridge.",
+   "src": [
+    "https://www.jeepe.jp/ja/articles/inokashira-park-walk-guide-1550"
+   ]
+  },
+  {
+   "id": "acc-zoo",
+   "text_ja": "「井の頭自然文化園」はベビーカーで回れ、小学生以下は無料。",
+   "text_en": "Inokashira Park Zoo is stroller-friendly; under-12s free.",
+   "src": [
+    "https://iko-yo.net/facilities/84/tickets"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "diamond",
+   "name_ja": "ダイヤ街",
+   "name_en": "Diamond-gai",
+   "text_ja": "北口のアーケード。角に小ざさとさとう、ハモニカ横丁が面する。",
+   "text_en": "The arcade north of the station, with Ozasa and Satou on the corner and Harmonica Alley alongside.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/10156/",
+    "https://www.tv-tokyo.co.jp/adomachi/backnumber/20220514/142787.html"
+   ]
+  },
+  {
+   "id": "harmo-st",
+   "name_ja": "ハモニカ横丁",
+   "name_en": "Harmonica Yokocho",
+   "text_ja": "約100軒の小さな店の路地。",
+   "text_en": "About 100 tiny shops in narrow lanes.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/10156/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-benten",
+   "text_ja": "井の頭池の西端の弁天堂まで歩く。",
+   "text_en": "Walk to the Benten hall at the pond's west end.",
+   "src": [
+    "https://www.jeepe.jp/ja/articles/inokashira-park-walk-guide-1550"
+   ]
+  },
+  {
+   "id": "mh-zoo",
+   "text_ja": "井の頭自然文化園（一般400円）。",
+   "text_en": "Inokashira Park Zoo (¥400).",
+   "src": [
+    "https://iko-yo.net/facilities/84/tickets"
+   ]
+  },
+  {
+   "id": "mh-menchi",
+   "text_ja": "さとうの「元祖丸メンチカツ」を揚げたてで。",
+   "text_en": "Satou's menchi-katsu hot from the fryer.",
+   "src": [
+    "https://www.tv-tokyo.co.jp/adomachi/backnumber/20220514/142787.html"
+   ]
+  }
+ ]
+}

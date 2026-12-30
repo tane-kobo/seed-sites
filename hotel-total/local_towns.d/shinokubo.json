@@ -1,0 +1,84 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "order": 35,
+ "area": "shin-okubo",
+ "is_area": true,
+ "name_ja": "新大久保・大久保",
+ "name_en": "Shin-Okubo / Okubo",
+ "kind_ja": "コリアタウンから多国籍の街へ",
+ "kind_en": "From Koreatown to a multinational town",
+ "hook_ja": "韓流の街として知られる大久保通りの裏に、ハラルの食材店が集まる「イスラム横丁」やネパール・ベトナムの店。住民の3割以上が外国人という町丁目もあります。",
+ "hook_en": "Behind K-culture Okubo-dori lie 'Islam Yokocho' with its halal grocers and Nepali and Vietnamese shops; in some blocks over 30% of residents are foreign nationals.",
+ "lat": 35.7009,
+ "lon": 139.7002,
+ "history": [
+  {
+   "text_ja": "1990年代からエスニック料理の店が増え、2000年ごろに韓国系の店が増えました。2002年の日韓W杯や「冬のソナタ」で「韓流の街」の印象が定着しています。",
+   "text_en": "Ethnic restaurants multiplied from the 1990s and Korean businesses around 2000; the 2002 World Cup and the drama Winter Sonata fixed its image as a K-culture town.",
+   "src": [
+    "https://www.nippon.com/ja/features/c02401/",
+    "https://toyo.repo.nii.ac.jp/record/9784/files/shakaigakubu55-2_049-065.pdf"
+   ]
+  },
+  {
+   "text_ja": "2020年の国勢調査で、新宿区の外国人の割合は8.4%、大久保地域は16.1%で区内で最も高く、百人町・大久保の一部の町丁目では30%を超えます。",
+   "text_en": "In the 2020 census foreign residents were 8.4% of Shinjuku ward and 16.1% in the Okubo district, the highest in the ward; in parts of Hyakunincho and Okubo the share exceeds 30%.",
+   "src": [
+    "https://www.city.shinjuku.lg.jp/content/000358132.pdf",
+    "https://bunshun.jp/articles/-/43107"
+   ]
+  }
+ ],
+ "enjoy": [
+  {
+   "text_ja": "新大久保駅の西側、百人町の「イスラム横丁」にはムスリム向けの食材店や礼拝所があり、ベトナムやネパールの店も並びます。",
+   "text_en": "West of Shin-Okubo Station, 'Islam Yokocho' in Hyakunincho has halal grocers and a prayer room, alongside Vietnamese and Nepali shops.",
+   "src": [
+    "https://bunshun.jp/articles/-/41687",
+    "https://bunshun.jp/articles/-/15639?page=4"
+   ]
+  },
+  {
+   "text_ja": "大久保通りの韓国料理・屋台は週末の昼と大型連休に非常に混み、歩道で身動きが取りにくくなると区が案内しています。",
+   "text_en": "Shinjuku ward notes that Okubo-dori's Korean restaurants and stalls get extremely crowded at weekend lunchtimes and holidays, to the point that the pavements jam.",
+   "src": [
+    "https://www.city.shinjuku.lg.jp/kusei/okubodori_iken.html"
+   ]
+  }
+ ],
+ "hours": [
+  {
+   "text_ja": "週末の昼と連休が最も混みます。そよかぜ橋の飲食スペースは土日祝の10〜18時に使えます。",
+   "text_en": "Weekend lunchtimes and holidays are busiest. The Soyokaze-bashi eating area is open 10:00–18:00 on weekends and holidays.",
+   "src": [
+    "https://www.city.shinjuku.lg.jp/kusei/okubo01_000001_00006.html"
+   ]
+  }
+ ],
+ "access": {
+  "text_ja": "JR山手線の新大久保駅、JR中央・総武線の大久保駅。イスラム横丁は新大久保駅を出て西側の路地です。",
+  "text_en": "JR Yamanote Line Shin-Okubo and JR Chuo-Sobu Line Okubo stations; Islam Yokocho is in the lanes west of Shin-Okubo Station.",
+  "src": [
+   "https://www.gotokyo.org/jp/destinations/western-tokyo/okubo/index.html",
+   "https://bunshun.jp/articles/-/41687"
+  ]
+ },
+ "etiquette": [
+  {
+   "text_ja": "新宿区の「新大久保ルール」：店の前で並ぶときや立ち止まるときに通行をふさがない、食べ歩きをせず店の中か西大久保公園などで食べる、ごみのポイ捨て・路上喫煙をしない。",
+   "text_en": "Shinjuku ward's 'Shin-Okubo rules': don't block the pavement when queuing or stopping, eat inside shops or in places such as Nishi-Okubo Park rather than while walking, and no littering or smoking on the street.",
+   "src": [
+    "https://www.city.shinjuku.lg.jp/kusei/okubo01_000001_00006.html"
+   ]
+  },
+  {
+   "text_ja": "イスラム横丁の礼拝所や食材店は地元のムスリムの暮らしの場。礼拝の時間帯は入口をふさがず、人の撮影は許可を得てから。",
+   "text_en": "The prayer room and grocers of Islam Yokocho serve the local Muslim community; keep entrances clear at prayer times and ask before photographing people.",
+   "src": [
+    "https://bunshun.jp/articles/-/41687",
+    "https://www.city.shinjuku.lg.jp/kusei/okubo01_000001_00006.html"
+   ]
+  }
+ ]
+}

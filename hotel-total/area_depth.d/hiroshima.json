@@ -1,0 +1,651 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "太田川の三角州の上の町で、1945年8月6日の原爆の記憶を伝える平和記念公園が中心にあります。",
+  "路面電車（広島電鉄）で市内を回り、JRで約30分の宮島口からフェリー約10分で世界遺産の厳島神社のある宮島へ。",
+  "食べ物は麺を重ねる広島のお好み焼き、冬の牡蠣、宮島口のあなごめし、もみじ饅頭。"
+ ],
+ "town_en": [
+  "A city on the Ota River delta, centred on the Peace Memorial Park that remembers the atomic bombing of 6 August 1945.",
+  "Get around by Hiroden streetcar; JR runs about 30 min to Miyajimaguchi, then a 10-min ferry to Miyajima and Itsukushima Shrine.",
+  "Eat layered Hiroshima-style okonomiyaki with noodles, winter oysters, anago-meshi at Miyajimaguchi and momiji manju."
+ ],
+ "sight_notes": {
+  "miyajima": {
+   "tip_ja": "宮島へは2023年10月から訪問税1回100円がかかり、フェリー運賃（片道200円）と一緒に払います。JRフェリーには大鳥居の近くを通る便があります。",
+   "tip_en": "Since October 2023 Miyajima charges a ¥100 visitor tax, paid with the ¥200 one-way ferry fare. Some JR ferries detour past the Great Torii.",
+   "miss_ja": "大鳥居は干潮の時に根元まで歩いて行けます。潮見表で干潮の時刻を先に確かめます。",
+   "miss_en": "At low tide you can walk right up to the Great Torii — check the tide table first.",
+   "combo_ja": "昇殿料は大人300円。大鳥居は境内の外から無料で見られます。",
+   "combo_en": "Shrine entry is ¥300; the torii can be seen free from outside the precinct.",
+   "src": [
+    "https://monomoney-living.com/miyajima-ferry-2026/",
+    "https://sp.m.jiji.com/english/show/13725",
+    "https://www.mapple.net/article/65043/",
+    "https://www.nap-camp.com/mag/124638"
+   ]
+  },
+  "peacepark": {
+   "tip_ja": "平和記念資料館は7:30に開き、大人200円。開館直後の7:30〜8:30と閉館前の1時間はWEB予約が要ります。8月は20時まで（8月5・6日は21時）。",
+   "tip_en": "The Peace Memorial Museum opens at 7:30 (adults ¥200). Entry 7:30–8:30 and in the last hour needs a web booking; open until 20:00 in August (21:00 on 5–6 August).",
+   "miss_ja": "2026年5月から、被爆した建物の旧広島逓信病院外来棟が平和資料館として毎日開いています（9:00〜17:00）。",
+   "miss_en": "Since May 2026 the A-bombed outpatient wing of the former Hiroshima Communications Hospital opens daily as a peace museum (9:00–17:00).",
+   "src": [
+    "https://www.city.hiroshima.lg.jp/shisei/kouhou/1004010/1045546/1050818/1052232.html",
+    "https://www.walkerplus.com/spot/ar0834s388899/price.html",
+    "https://www.city.hiroshima.lg.jp/site/atomicbomb-peace/10169.html"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "misen",
+   "band": "90",
+   "area": "miyajima",
+   "name_ja": "弥山（宮島ロープウェー）",
+   "name_en": "Mt Misen (Miyajima Ropeway)",
+   "short_ja": "弥山",
+   "short_en": "Mt Misen",
+   "kind_label_ja": "山の上の展望",
+   "kind_label_en": "Summit views",
+   "lat": 34.2797,
+   "lon": 132.3197,
+   "min": 75,
+   "what_ja": "宮島の最高峰で、ロープウェーの獅子岩駅を降りてすぐの展望台から瀬戸内の島々が見えます。",
+   "what_en": "Miyajima's highest peak; from Shishiiwa ropeway station the lookout spans the Seto Inland Sea islands.",
+   "do_ja": [
+    "獅子岩展望台",
+    "山頂まで歩いて登る"
+   ],
+   "do_en": [
+    "Shishiiwa lookout",
+    "Hike on to the summit"
+   ],
+   "route_ja": "JR広島駅からJR山陽本線で宮島口（約30分）→ フェリー約10分 → 宮島桟橋から紅葉谷駅まで徒歩約20分（紅葉谷公園入口から無料送迎バス約3分）→ ロープウェーで獅子岩駅",
+   "route_en": "JR Sanyo Line from Hiroshima to Miyajimaguchi (about 30 min) → 10-min ferry → 20 min on foot to Momijidani Station (or free shuttle bus, 3 min, from Momijidani Park entrance) → ropeway to Shishiiwa",
+   "freq_ja": "フェリーは約15分おき（多い時は約10分おき）",
+   "freq_en": "Ferries every 15 min (10 min at busy times)",
+   "last_ja": "ロープウェーの上りは16:00、下りは16:30まで。年2回の整備で運休",
+   "last_en": "Last ropeway up 16:00, down 16:30; closed for two maintenance periods a year",
+   "cost_ja": "ロープウェー往復2,000円 ＋ フェリー往復400円 ＋ 訪問税100円",
+   "cost_en": "Ropeway ¥2,000 return + ferry ¥400 return + ¥100 visitor tax",
+   "season_ja": "秋（紅葉谷の紅葉）",
+   "season_en": "Autumn (Momijidani maples)",
+   "yen": 3500,
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14910/",
+    "https://www.nap-camp.com/mag/124623",
+    "https://monomoney-living.com/miyajima-ferry-2026/"
+   ]
+  },
+  {
+   "id": "miyajimaguchi",
+   "band": "30",
+   "name_ja": "宮島口（あなごめしともみじ饅頭の発祥）",
+   "name_en": "Miyajimaguchi (anago-meshi and the first momiji manju)",
+   "short_ja": "宮島口",
+   "short_en": "Miyajimaguchi",
+   "kind_label_ja": "名物の発祥の地",
+   "kind_label_en": "Birthplace of two local foods",
+   "lat": 34.3117,
+   "lon": 132.3036,
+   "min": 30,
+   "what_ja": "1901年創業のあなごめし「うえの」の本店と、1906年にもみじ饅頭を焼き始めた高津堂がある、フェリー乗り場の町です。",
+   "what_en": "The ferry town with the main shop of Ueno, which created anago-meshi in 1901, and Takatsudo, where momiji manju was first baked in 1906.",
+   "do_ja": [
+    "うえので、あなごめし",
+    "高津堂の元祖もみぢ饅頭"
+   ],
+   "do_en": [
+    "Anago-meshi at Ueno",
+    "Original momiji manju at Takatsudo"
+   ],
+   "route_ja": "JR広島駅からJR山陽本線で宮島口駅（約30分）→ うえのは徒歩約3分、高津堂は徒歩約5分",
+   "route_en": "JR Sanyo Line from Hiroshima to Miyajimaguchi (about 30 min) → Ueno 3 min, Takatsudo 5 min on foot",
+   "freq_ja": "山陽本線は日中も多く走ります",
+   "freq_en": "Frequent Sanyo Line trains",
+   "last_ja": "うえのは昼に行列ができます。弁当を持ち帰りにもできます",
+   "last_en": "Ueno queues at lunchtime; takeaway bento is an option",
+   "cost_ja": "JR往復 約860円 ＋ あなごめし",
+   "cost_en": "JR about ¥860 return + anago-meshi",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 3500,
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14838/",
+    "https://rurubu.jp/andmore/spot/80034724",
+    "https://www.moneypost.jp/290464",
+    "https://macaro-ni.jp/90038"
+   ]
+  },
+  {
+   "id": "kure",
+   "band": "90",
+   "area": "kure",
+   "name_ja": "呉（大和ミュージアム）",
+   "name_en": "Kure (Yamato Museum)",
+   "short_ja": "呉",
+   "short_en": "Kure",
+   "kind_label_ja": "海軍の港町",
+   "kind_label_en": "Naval port town",
+   "lat": 34.2414,
+   "lon": 132.5559,
+   "min": 45,
+   "what_ja": "戦艦大和を造った軍港の町。大和ミュージアムは約1年の改修を経て2026年4月23日にリニューアルし、10分の1の大和の模型が最新の調査をもとに更新されました。",
+   "what_en": "The naval port that built the battleship Yamato. The Yamato Museum reopened on 23 April 2026 after a year's renovation, with its 1/10 Yamato model updated from the latest research.",
+   "do_ja": [
+    "大和ミュージアムの10分の1戦艦大和",
+    "「誉」エンジンなどの実物展示"
+   ],
+   "do_en": [
+    "The 1/10-scale Yamato",
+    "Original engines such as the 'Homare'"
+   ],
+   "route_ja": "JR広島駅からJR呉線で呉駅（快速で約40分前後、時刻表で確認）→ 大和ミュージアムまで徒歩約5分",
+   "route_en": "JR Kure Line from Hiroshima to Kure (around 40 min by rapid; check the timetable) → 5 min on foot",
+   "freq_ja": "呉線の快速・普通の時刻表で確かめます",
+   "freq_en": "Check the Kure Line timetable",
+   "last_ja": "入館料と休館日は公式で確認します",
+   "last_en": "Check admission and closing days officially",
+   "cost_ja": "JR往復 約1,000円 ＋ 入館料",
+   "cost_en": "JR about ¥1,000 return + entry",
+   "season_ja": "通年（雨の日にも）",
+   "season_en": "Year-round (good in rain)",
+   "yen": 2000,
+   "src": [
+    "https://co-trip.jp/article/716854",
+    "https://www.city.kure.lg.jp/uploaded/attachment/110596.pdf"
+   ]
+  },
+  {
+   "id": "iwakuni",
+   "band": "90",
+   "area": "iwakuni",
+   "name_ja": "岩国（錦帯橋）",
+   "name_en": "Iwakuni (Kintaikyo Bridge)",
+   "short_ja": "岩国",
+   "short_en": "Iwakuni",
+   "kind_label_ja": "木の5連アーチ橋",
+   "kind_label_en": "Five-arch wooden bridge",
+   "lat": 34.1677,
+   "lon": 132.1787,
+   "min": 75,
+   "what_ja": "錦川に架かる5つのアーチの木の橋。山の上に岩国城があります。",
+   "what_en": "A five-arched wooden bridge over the Nishiki River, with Iwakuni Castle on the hill above.",
+   "do_ja": [
+    "錦帯橋を渡る",
+    "吉香公園と岩国城",
+    "白蛇の観覧所"
+   ],
+   "do_en": [
+    "Cross Kintaikyo",
+    "Kikko Park and Iwakuni Castle",
+    "The white snakes"
+   ],
+   "route_ja": "JR広島駅からJR山陽本線の普通で岩国駅（約51分）→ 駅前から錦帯橋行きの路線バス（約20分）",
+   "route_en": "JR Sanyo Line local from Hiroshima to Iwakuni (about 51 min) → local bus from the station to Kintaikyo (about 20 min)",
+   "freq_ja": "バスは系統によって白蛇神社を通ります",
+   "freq_en": "Some buses route via the White Snake shrine",
+   "last_ja": "入橋料が要ります（金額は現地で確認）",
+   "last_en": "A bridge toll applies (check on site)",
+   "cost_ja": "JR往復 約1,700円 ＋ バス往復 約600円",
+   "cost_en": "JR about ¥1,700 return + bus about ¥600",
+   "season_ja": "春（桜）",
+   "season_en": "Spring (cherry blossom)",
+   "yen": 2700,
+   "src": [
+    "https://ekitan.com/transit/fare/sf-6858/st-9660",
+    "https://yamaguchi-tourism.jp/blog/detail_460.html",
+    "https://www.nap-camp.com/mag/?p=121585"
+   ]
+  },
+  {
+   "id": "okunoshima",
+   "band": "day",
+   "name_ja": "大久野島（うさぎの島）",
+   "name_en": "Okunoshima (rabbit island)",
+   "short_ja": "大久野島",
+   "short_en": "Okunoshima",
+   "kind_label_ja": "うさぎの島",
+   "kind_label_en": "Rabbit island",
+   "lat": 34.3089,
+   "lon": 132.9928,
+   "min": 135,
+   "what_ja": "野生のうさぎが多く暮らす島で、車は入れません。島の食事は休暇村大久野島の館内だけです。",
+   "what_en": "An island full of free-roaming rabbits, car-free; the only place to eat is inside the Kyukamura Okunoshima hotel.",
+   "do_ja": [
+    "島を歩いてうさぎに会う",
+    "休暇村で食事"
+   ],
+   "do_en": [
+    "Walk the island among the rabbits",
+    "Eat at the Kyukamura hotel"
+   ],
+   "route_ja": "JR忠海駅から忠海港まで徒歩約7分 → 休暇村客船か大三島フェリーで約15分。広島から電車とフェリーで約2時間〜2時間30分",
+   "route_en": "From JR Tadanoumi Station walk 7 min to the port → Kyukamura or Omishima ferry, about 15 min. About 2–2.5 h from Hiroshima by train and boat",
+   "freq_ja": "船は平日と土日祝でダイヤが違います",
+   "freq_en": "Ferry timetables differ on weekdays and weekends",
+   "last_ja": "天候で欠航があります。帰りの船を先に確かめます",
+   "last_en": "Sailings can be cancelled in bad weather; check the return boat first",
+   "cost_ja": "フェリー片道360円 ＋ JR",
+   "cost_en": "Ferry ¥360 one way + JR",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 3500,
+   "src": [
+    "https://www.mapple.net/article/65124/",
+    "https://dive-hiroshima.com/feature/usagi-tadanoumi/",
+    "https://newt.net/jpn/hiroshima/mag-1914938342"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "okonomiyaki",
+   "name_ja": "広島のお好み焼き",
+   "name_en": "Hiroshima okonomiyaki",
+   "what_ja": "生地・キャベツ・麺・卵を重ねて焼きます。1950年に屋台で始まったみっちゃん総本店が原点の一つとされ、戦後の新天地の屋台村は1963年にビルへ移って「お好み村」になりました。",
+   "what_en": "Batter, cabbage, noodles and egg cooked in layers. Micchan Sohonten, started as a street stall in 1950, is credited as one origin; the postwar Shintenchi stall village moved into a building in 1963 to become Okonomimura.",
+   "order_ja": "そば肉玉（中華麺）、うどん入りも選べます",
+   "order_en": "'Soba niku tama' (ramen noodles, pork, egg); udon instead if you like",
+   "where_ja": "八丁堀・新天地のお好み村、広島駅のekie",
+   "where_en": "Hatchobori, Okonomimura in Shintenchi, ekie at Hiroshima Station",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://r.gnavi.co.jp/mbbcwxms0000/",
+    "https://rurubu.jp/andmore/article/24614",
+    "https://co-trip.jp/article/676183"
+   ]
+  },
+  {
+   "id": "anagomeshi",
+   "name_ja": "あなごめし",
+   "name_en": "Anago-meshi",
+   "what_ja": "宮島口の「うえの」の上野他人吉が考案し、1901年に駅弁として売り出したのが始まりです。",
+   "what_en": "Created by Ueno Tanikichi at Miyajimaguchi and sold as a station bento from 1901.",
+   "order_ja": "あなごめし（店で、または弁当）",
+   "order_en": "Anago-meshi, in the shop or as a bento",
+   "where_ja": "宮島口駅から徒歩約3分",
+   "where_en": "3 min from Miyajimaguchi Station",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14838/",
+    "https://serai.jp/gourmet/225732"
+   ]
+  },
+  {
+   "id": "momiji",
+   "name_ja": "もみじ饅頭",
+   "name_en": "Momiji manju",
+   "what_ja": "高津常助が考案し1906年に焼き始め、1910年に「紅葉形焼饅頭」として商標登録しました。宮島では串に刺して揚げた「揚げもみじ」も名物です。",
+   "what_en": "Invented by Takatsu Tsunesuke, first baked in 1906 and trademarked in 1910 as 'maple-shaped baked manju'; on Miyajima, deep-fried 'age-momiji' on a stick is the newer favourite.",
+   "order_ja": "こしあん・つぶあん、宮島では揚げもみじ",
+   "order_en": "Smooth or chunky bean; age-momiji on Miyajima",
+   "where_ja": "宮島の表参道商店街、宮島口の高津堂",
+   "where_en": "Miyajima's Omotesando shopping street; Takatsudo at Miyajimaguchi",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.moneypost.jp/290464",
+    "https://macaro-ni.jp/90038"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "micchan",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "みっちゃん総本店 八丁堀本店",
+   "name_en": "Micchan Sohonten (Hatchobori)",
+   "why_ja": "1950年に屋台で始まり、創業者は広島のお好み焼きを生んだ一人とされます。",
+   "why_en": "Began as a stall in 1950; its founder is counted among the creators of Hiroshima okonomiyaki.",
+   "order_ja": "そば肉玉",
+   "order_en": "Soba niku tama",
+   "station_ja": "広島電鉄 八丁堀から徒歩圏",
+   "station_en": "Walkable from Hatchobori streetcar stop",
+   "checked": "2026-12-30",
+   "src": [
+    "https://r.gnavi.co.jp/mbbcwxms0000/",
+    "https://hitosara.com/0006075171/"
+   ]
+  },
+  {
+   "id": "okonomimura",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "お好み村",
+   "name_en": "Okonomimura",
+   "why_ja": "戦後の新天地の屋台村が1963年にビルへ移った、お好み焼き店が集まる建物です。",
+   "why_en": "The postwar Shintenchi stall village, moved into a building in 1963 — floors of okonomiyaki counters.",
+   "order_ja": "店を選んでお好み焼き",
+   "order_en": "Pick a counter, order okonomiyaki",
+   "station_ja": "広島電鉄 八丁堀から徒歩約5分（新天地）",
+   "station_en": "About 5 min from Hatchobori (Shintenchi)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/article/24614"
+   ]
+  },
+  {
+   "id": "ueno",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "あなごめし うえの 宮島口本店",
+   "name_en": "Anagomeshi Ueno (Miyajimaguchi)",
+   "why_ja": "1901年創業、あなごめしを考案した店です。",
+   "why_en": "Founded 1901 by the creator of anago-meshi.",
+   "order_ja": "あなごめし、あなごめし弁当",
+   "order_en": "Anago-meshi; the bento",
+   "station_ja": "JR宮島口駅から徒歩約3分",
+   "station_en": "3 min from JR Miyajimaguchi",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14838/",
+    "https://rurubu.jp/andmore/spot/80034724"
+   ]
+  },
+  {
+   "id": "takatsudo",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "高津堂",
+   "name_en": "Takatsudo",
+   "why_ja": "もみじ饅頭を初めて焼いた店。2代目で途絶え、2009年に3代目が元祖の味を復活させました。",
+   "why_en": "Where momiji manju was first baked; production stopped under the second generation and was revived by the third in 2009.",
+   "order_ja": "元祖もみぢ饅頭",
+   "order_en": "The original momiji manju",
+   "station_ja": "JR宮島口駅から徒歩約5分",
+   "station_en": "5 min from JR Miyajimaguchi",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.moneypost.jp/290464",
+    "https://macaro-ni.jp/90038"
+   ]
+  },
+  {
+   "id": "momijido",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "紅葉堂",
+   "name_en": "Momijido",
+   "why_ja": "宮島の新名物、串に刺した「揚げもみじ」の店。",
+   "why_en": "The Miyajima shop behind 'age-momiji', deep-fried manju on a stick.",
+   "order_ja": "揚げもみじ",
+   "order_en": "Age-momiji",
+   "station_ja": "宮島の表参道商店街",
+   "station_en": "Omotesando shopping street, Miyajima",
+   "checked": "2026-12-30",
+   "src": [
+    "https://macaro-ni.jp/90038"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "aug6",
+   "months": [
+    8
+   ],
+   "name_ja": "平和記念式典と灯籠流し",
+   "name_en": "Peace Memorial Ceremony and lantern floating",
+   "when_ja": "毎年8月6日",
+   "when_en": "6 August every year",
+   "what_ja": "朝に平和記念公園で式典があり、公園の周りは規制されます。",
+   "what_en": "The morning ceremony in the Peace Park brings road closures around the park.",
+   "src": [
+    "https://dive-hiroshima.com/information/faq-010/"
+   ]
+  },
+  {
+   "id": "momiji",
+   "months": [
+    11
+   ],
+   "name_ja": "宮島 紅葉谷の紅葉",
+   "name_en": "Momijidani autumn colour, Miyajima",
+   "when_ja": "11月",
+   "when_en": "November",
+   "what_ja": "ロープウェー乗り場のある紅葉谷公園が色づき、フェリーも混みます。",
+   "what_en": "Momijidani Park, where the ropeway starts, turns red; ferries get crowded.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14910/"
+   ]
+  },
+  {
+   "id": "oyster",
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "name_ja": "牡蠣の季節",
+   "name_en": "Oyster season",
+   "when_ja": "冬",
+   "when_en": "Winter",
+   "what_ja": "宮島の表参道では焼き牡蠣の店が並びます。",
+   "what_en": "Grilled-oyster stands line Miyajima's Omotesando street.",
+   "src": [
+    "https://www.mapple.net/article/65043/"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "tax",
+   "text_ja": "宮島は訪問税が1回100円。行きのフェリーで運賃と一緒に払います（交通系ICカード可）。",
+   "text_en": "Miyajima's ¥100 visitor tax is paid with the outbound ferry fare (IC cards accepted).",
+   "src": [
+    "https://monomoney-living.com/miyajima-ferry-2026/"
+   ]
+  },
+  {
+   "id": "ropeway",
+   "text_ja": "宮島ロープウェーは上り16:00が最終。昼過ぎに島へ渡ると弥山に間に合いません。",
+   "text_en": "The last Miyajima ropeway up is 16:00 — arrive on the island after lunch and you'll miss Misen.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14910/"
+   ]
+  },
+  {
+   "id": "tide",
+   "text_ja": "大鳥居の根元まで歩けるのは干潮の時だけ。満潮の時は海に浮かぶ姿になります。潮見表を先に見ます。",
+   "text_en": "You can walk to the Great Torii only at low tide; at high tide it stands in the sea. Check the tide table.",
+   "src": [
+    "https://www.nap-camp.com/mag/124638"
+   ]
+  },
+  {
+   "id": "okunoshima",
+   "text_ja": "大久野島の食事は休暇村の館内だけ。船は天候で欠航します。",
+   "text_en": "Okunoshima's only food is inside the Kyukamura hotel, and boats cancel in bad weather.",
+   "src": [
+    "https://dive-hiroshima.com/feature/usagi-tadanoumi/"
+   ]
+  },
+  {
+   "id": "museum",
+   "text_ja": "平和記念資料館の8月6日は9:45開館で、19:30以降は完全予約制。チケット売り場に長く並ぶので、WEBチケットを先に買います。",
+   "text_en": "On 6 August the Peace Memorial Museum opens at 9:45 and only pre-booked visitors enter after 19:30; buy web tickets to skip long queues.",
+   "src": [
+    "https://www.city.hiroshima.lg.jp/shisei/kouhou/1004010/1045546/1050818/1052232.html"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "宮島の半日",
+   "title_en": "Miyajima half day",
+   "steps": [
+    {
+     "t": "8:00",
+     "x_ja": "JR広島駅から山陽本線で宮島口（約30分）",
+     "x_en": "JR Sanyo Line from Hiroshima to Miyajimaguchi (about 30 min)"
+    },
+    {
+     "t": "8:40",
+     "x_ja": "JRフェリーの大鳥居に寄る便で宮島へ（訪問税100円）",
+     "x_en": "JR ferry via the Great Torii to Miyajima (¥100 tax)"
+    },
+    {
+     "t": "9:00",
+     "x_ja": "厳島神社（昇殿料300円）、干潮なら大鳥居の根元まで",
+     "x_en": "Itsukushima Shrine (¥300); walk to the torii if the tide is out"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "表参道で揚げもみじ、冬は焼き牡蠣",
+     "x_en": "Age-momiji on Omotesando — grilled oysters in winter"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "宮島口へ戻り、うえのであなごめし",
+     "x_en": "Back to Miyajimaguchi for anago-meshi at Ueno"
+    }
+   ],
+   "src": [
+    "https://monomoney-living.com/miyajima-ferry-2026/",
+    "https://www.gltjp.com/ja/directory/item/14838/"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "広島の1日（平和公園と宮島・弥山）",
+   "title_en": "Peace Park, Miyajima and Misen",
+   "steps": [
+    {
+     "t": "8:30",
+     "x_ja": "平和記念公園と平和記念資料館",
+     "x_en": "Peace Memorial Park and Museum"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "JRで宮島口、うえのであなごめし",
+     "x_en": "JR to Miyajimaguchi; anago-meshi at Ueno"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "フェリーで宮島、厳島神社",
+     "x_en": "Ferry to Miyajima; Itsukushima Shrine"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "ロープウェーで獅子岩（上りは16:00まで）",
+     "x_en": "Ropeway to Shishiiwa (last up 16:00)"
+    },
+    {
+     "t": "18:00",
+     "x_ja": "広島へ戻り、お好み村でお好み焼き",
+     "x_en": "Back to Hiroshima for okonomiyaki at Okonomimura"
+    }
+   ],
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14910/",
+    "https://rurubu.jp/andmore/article/24614"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日の広島",
+   "title_en": "Hiroshima on a rainy day",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "平和記念資料館（屋内）",
+     "x_en": "Peace Memorial Museum (indoors)"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "JR呉線で呉へ、大和ミュージアム（駅から徒歩約5分）",
+     "x_en": "JR Kure Line to Kure; Yamato Museum, 5 min from the station"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "広島駅に戻り、ekieでお好み焼き",
+     "x_en": "Back to Hiroshima Station for okonomiyaki at ekie"
+    }
+   ],
+   "src": [
+    "https://co-trip.jp/article/716854",
+    "https://co-trip.jp/article/676183"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-shishiiwa",
+   "name_ja": "獅子岩展望台（弥山）",
+   "name_en": "Shishiiwa lookout, Mt Misen",
+   "text_ja": "ロープウェーを降りてすぐ、瀬戸内の島々を見渡します。",
+   "text_en": "Right by the ropeway station, over the Inland Sea islands.",
+   "best_ja": "晴れた午前",
+   "best_en": "Clear mornings",
+   "src": [
+    "https://www.nap-camp.com/mag/124623"
+   ]
+  },
+  {
+   "id": "v-torii",
+   "name_ja": "大鳥居（JRフェリーの船上から）",
+   "name_en": "Great Torii from the JR ferry",
+   "text_ja": "JRフェリーの大鳥居便は鳥居の近くを通ります。",
+   "text_en": "The JR 'Otorii' sailings pass close by the gate.",
+   "best_ja": "満潮の時",
+   "best_en": "At high tide",
+   "src": [
+    "https://monomoney-living.com/miyajima-ferry-2026/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-ueno",
+   "text_ja": "宮島口で降りて、うえののあなごめし弁当を買う（駅から徒歩約3分）。",
+   "text_en": "Grab Ueno's anago-meshi bento, 3 min from Miyajimaguchi Station.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14838/"
+   ]
+  },
+  {
+   "id": "mh-takatsu",
+   "text_ja": "宮島口の高津堂で元祖もみぢ饅頭（駅から徒歩約5分）。",
+   "text_en": "Original momiji manju at Takatsudo, 5 min from Miyajimaguchi.",
+   "src": [
+    "https://www.moneypost.jp/290464"
+   ]
+  },
+  {
+   "id": "mh-okonomimura",
+   "text_ja": "八丁堀のお好み村で1枚（1963年からの建物）。",
+   "text_en": "One okonomiyaki at Okonomimura (in its building since 1963).",
+   "src": [
+    "https://rurubu.jp/andmore/article/24614"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-misen",
+   "text_ja": "宮島の紅葉谷駅までは桟橋から坂道を徒歩約20分。紅葉谷公園入口から無料送迎バス（約3分）があります。",
+   "text_en": "From Miyajima pier to Momijidani ropeway station is a 20-min uphill walk; a free shuttle runs 3 min from the Momijidani Park entrance.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14910/"
+   ]
+  },
+  {
+   "id": "acc-okuno",
+   "text_ja": "大久野島は車が入れず、島の中は歩いて回ります。食事は休暇村の館内だけです。",
+   "text_en": "Okunoshima is car-free, so you explore on foot; the only food is inside the Kyukamura hotel.",
+   "src": [
+    "https://www.mapple.net/article/65124/"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "tagline_ja": "白壁の蔵と柳の倉敷川。大原美術館と、児島の国産ジーンズ",
+ "tagline_en": "White-walled storehouses on the willow-lined Kurashiki River — the Ohara Museum, and Kojima's home-grown jeans",
+ "intro_ja": "倉敷は江戸時代に幕府の直轄地（天領）として栄えた商人町です。倉敷駅から南へ歩いて15分ほどの美観地区には、倉敷川沿いに白壁の蔵と町家が並び、日本初の西洋美術中心の私立美術館・大原美術館や、紡績工場を改修した倉敷アイビースクエアがあります。",
+ "intro_en": "Kurashiki prospered as a shogunate-ruled merchant town in the Edo period. About 15 minutes' walk south of the station, the Bikan district lines the Kurashiki River with white-walled storehouses and townhouses, the Ohara Museum of Art and Ivy Square, a converted spinning mill.",
+ "known_for": [
+  "history",
+  "museums",
+  "shopping",
+  "culture"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "slow",
+  "night": "quiet",
+  "best_time_ja": "3月の倉敷春宵あかり、7月下旬の天領夏祭り。朝の美観地区は人が少ない",
+  "best_time_en": "Kurashiki Shunsho Akari lanterns in March; Tenryo summer festival in late July; the Bikan district is quiet early in the morning"
+ },
+ "stay_if_ja": [
+  "夜と朝の人の少ない美観地区を歩きたい",
+  "大原美術館をゆっくり見たい"
+ ],
+ "stay_if_en": [
+  "Walking the Bikan district at night and early morning",
+  "Taking the Ohara Museum slowly"
+ ],
+ "skip_if_ja": [
+  "にぎやかな夜を過ごしたい：岡山駅周辺のほうが店が多い"
+ ],
+ "skip_if_en": [
+  "A lively night out — Okayama has more"
+ ],
+ "highlights": [
+  {
+   "id": "bikan",
+   "name_ja": "倉敷美観地区と川舟流し",
+   "name_en": "Bikan district and river boats",
+   "type": "sight",
+   "desc_ja": "倉敷川沿いの白壁の蔵の町並み。小さな川舟で約20分川をめぐれます。",
+   "desc_en": "The storehouse streetscape on the Kurashiki River; small boats make a 20-minute circuit.",
+   "mins": 90,
+   "cost_ja": "散策は無料、川舟は大人700円",
+   "cost_en": "Free to walk; boat ¥700",
+   "fee": 700,
+   "when_ja": "川舟は9:30〜17:00（1日14便・各6人）",
+   "when_en": "Boats 9:30–17:00 (14 a day, 6 seats each)",
+   "book": "recommended",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Kurashiki Bikan Historical Quarter",
+   "wikipedia_en": "Kurashiki",
+   "lat": 34.5955,
+   "lon": 133.7717
+  },
+  {
+   "id": "ohara",
+   "name_ja": "大原美術館",
+   "name_en": "Ohara Museum of Art",
+   "type": "culture",
+   "desc_ja": "倉敷の実業家・大原孫三郎が開いた美術館。エル・グレコの「受胎告知」やモネの睡蓮を所蔵します。",
+   "desc_en": "Founded by Kurashiki industrialist Ohara Magosaburo; its collection includes El Greco's Annunciation and Monet's water lilies.",
+   "mins": 90,
+   "cost_ja": "大人2,000円、18歳未満500円",
+   "cost_en": "Adults ¥2,000; under 18 ¥500",
+   "fee": 2000,
+   "when_ja": "3〜11月9:00〜17:00、12〜2月9:00〜15:00。月曜休み（祝日は開館、7月下旬〜8月は無休）",
+   "when_en": "Mar–Nov 9:00–17:00, Dec–Feb 9:00–15:00; closed Mondays (open on holidays and daily late July–August)",
+   "book": "no",
+   "tags": [
+    "rainy_day"
+   ],
+   "commons_query": "Ohara Museum of Art",
+   "wikipedia_en": "Ohara Museum of Art",
+   "lat": 34.5961,
+   "lon": 133.7704
+  },
+  {
+   "id": "ivy",
+   "name_ja": "倉敷アイビースクエア",
+   "name_en": "Kurashiki Ivy Square",
+   "type": "culture",
+   "desc_ja": "明治の倉敷紡績所の工場を1974年にホテルなどに改修した赤れんがの施設。壁の蔦は工場時代に温度を下げるため植えられました。",
+   "desc_en": "The Meiji-era Kurashiki spinning mill, converted into a hotel complex in 1974; the ivy was planted in mill days to keep the buildings cool.",
+   "mins": 30,
+   "cost_ja": "敷地は無料",
+   "cost_en": "Grounds free",
+   "fee": 0,
+   "when_ja": "いつでも",
+   "when_en": "Any time",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Kurashiki Ivy Square",
+   "wikipedia_en": "Kurashiki Ivy Square",
+   "lat": 34.5943,
+   "lon": 133.7731
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  2
+ ],
+ "budget": {
+  "lunch": [
+   800,
+   1800
+  ],
+  "dinner": [
+   2000,
+   5000
+  ],
+  "drink": [
+   500,
+   800
+  ],
+  "cafe": [
+   600,
+   1200
+  ]
+ },
+ "local_take_ja": "地元の人は、昼の団体客が来る前の朝か、夕方以降に美観地区を歩きます。昼はふるいちのぶっかけうどん。",
+ "local_take_en": "Locals walk the Bikan district in the morning before the tour groups or after dusk; lunch is Furuichi's bukkake udon.",
+ "good_to_know_ja": [
+  "大原美術館は月曜休み（7月下旬〜8月は無休）、12〜2月は15時閉館",
+  "川舟は30日前からWEB予約でき、1便6人まで"
+ ],
+ "good_to_know_en": [
+  "The Ohara Museum closes Mondays (open daily late July–August) and at 15:00 in Dec–Feb",
+  "River boats can be booked online 30 days ahead; 6 people per boat"
+ ],
+ "sources": [
+  "https://www.museum.or.jp/museum/6129",
+  "https://www.walkerplus.com/spot/ar0833s48267/price.html",
+  "https://www.okayama-kanko.jp/spot/detail_10397.html",
+  "https://www.mapple.net/article/10019/",
+  "https://www.okayama-kanko.jp/business/restaurant/10438"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

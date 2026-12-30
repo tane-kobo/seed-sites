@@ -1,0 +1,772 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "JR山手線・京浜東北線・東海道線・横須賀線、銀座線、都営浅草線、ゆりかもめが集まる。銀座へ銀座線で約2分、台場へゆりかもめで約15分。",
+  "西口のSL広場に面して1971年完成のニュー新橋ビル、東口に新橋駅前ビル。どちらも地下と上階に昭和からの飲食店が入る。",
+  "1872年に日本初の鉄道が新橋〜横浜で開業。東の汐留に駅舎を再現した旧新橋停車場と、高層ビルの無料展望スペースがある。"
+ ],
+ "town_en": [
+  "JR Yamanote, Keihin-Tohoku, Tokaido and Yokosuka lines, the Ginza Line, Toei Asakusa Line and Yurikamome all meet here. Ginza is about 2 min on the Ginza Line; Daiba about 15 min on the Yurikamome.",
+  "New Shimbashi Building (1971) faces the SL Square on the west side; Shimbashi Ekimae Building is on the east. Both have Showa-era eateries in the basements and upper floors.",
+  "Japan's first railway opened from Shimbashi to Yokohama in 1872. In Shiodome to the east are the rebuilt Old Shimbashi Station and free sky-high viewing decks."
+ ],
+ "sight_notes": {
+  "gadoshita": {
+   "tip_ja": "多くの店は平日の夕方から混み、土曜は早じまい、日曜・祝日は休む店が多い。",
+   "tip_en": "Most places fill on weekday evenings; many close early on Saturdays and shut on Sundays and holidays.",
+   "miss_ja": "西口のニュー新橋ビル地下と、東口の新橋駅前ビル地下にも昼から開く酒場と食堂が集まる。",
+   "miss_en": "The basements of New Shimbashi Building (west) and Shimbashi Ekimae Building (east) also hold bars and diners, some open from midday.",
+   "src": [
+    "https://www.lifehacker.jp/article/247848hatawara_shinbashi_building/",
+    "https://san-tatsu.jp/spots/205104/"
+   ]
+  },
+  "slsquare": {
+   "tip_ja": "広場に面したニュー新橋ビル1階には金券ショップが約15軒並ぶ。",
+   "tip_en": "The ground floor of New Shimbashi Building facing the square has around 15 discount-ticket shops.",
+   "miss_ja": "ビルは1971年完成。再開発の準備組合が2016年に発足しており、建て替えの時期は未定。",
+   "miss_en": "The building dates from 1971; a redevelopment association formed in 2016, but no rebuild date is set.",
+   "src": [
+    "https://www.lifehacker.jp/article/247848hatawara_shinbashi_building/",
+    "https://toyokeizai.net/articles/-/219053?display=b"
+   ]
+  },
+  "skyview": {
+   "tip_ja": "46階、約200mの無料展望スペース。11:00〜23:00の掲載。",
+   "tip_en": "A free 46th-floor viewing space about 200 m up; listed hours 11:00–23:00.",
+   "miss_ja": "46階と47階を結ぶ階段脇の限られたスペースで、夜は浜離宮と東京湾の夜景。",
+   "miss_en": "It is a small area by the stairs between floors 46 and 47, looking over Hamarikyu and the bay at night.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80010994",
+    "https://www.gltjp.com/ja/directory/item/10500/"
+   ]
+  },
+  "admt": {
+   "tip_ja": "入館無料。カレッタ汐留の地下にあり、SKY VIEWと続けて回れる。",
+   "tip_en": "Free entry, in the basement of Caretta Shiodome — easy to pair with SKY VIEW.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80011019"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "teishajo",
+   "band": "walk",
+   "name_ja": "旧新橋停車場 鉄道歴史展示室",
+   "name_en": "Old Shimbashi Station Railway History Exhibition Hall",
+   "kind_label_ja": "日本の鉄道の起点",
+   "kind_label_en": "Where Japan's railway began",
+   "lat": 35.6646,
+   "lon": 139.7612,
+   "min": 5,
+   "what_ja": "1872年開業の新橋停車場の駅舎を再現。ガラスの床の下に開業当時の基礎石、外に「0哩標識」。国の史跡。",
+   "what_en": "A rebuild of the 1872 station. Glass floors show the original foundations; outside is the '0-mile' marker. A national historic site.",
+   "do_ja": [
+    "ガラス床の遺構",
+    "0哩標識"
+   ],
+   "do_en": [
+    "Foundations under glass",
+    "The 0-mile marker"
+   ],
+   "route_ja": "JR新橋駅銀座口から徒歩5分",
+   "route_en": "5 min on foot from JR Shimbashi Ginza Exit",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "10:00〜17:00（入館16:45まで）、月曜休み（祝日は翌日）",
+   "last_en": "10:00–17:00 (last entry 16:45); closed Mon (Tue if Mon is a holiday)",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://livejapan.com/ja/in-tokyo/in-pref-tokyo/in-shimbashi/spot-lj0000662/",
+    "https://tabi-mag.jp/tk1735/"
+   ],
+   "yen": 0
+  },
+  {
+   "id": "karasumori",
+   "band": "walk",
+   "name_ja": "烏森神社",
+   "name_en": "Karasumori Shrine",
+   "kind_label_ja": "飲み屋街の中の神社",
+   "kind_label_en": "A shrine amid the bars",
+   "lat": 35.666,
+   "lon": 139.7565,
+   "min": 2,
+   "what_ja": "西口の飲み屋街の路地にある神社。色づかいの多い御朱印と、正月・節分・七夕など行事ごとの御朱印で知られる。",
+   "what_en": "A shrine in the alleys of the west-side bar district, known for colourful goshuin stamps and seasonal editions (New Year, Setsubun, Tanabata).",
+   "do_ja": [
+    "御朱印（書き置き）"
+   ],
+   "do_en": [
+    "Goshuin (pre-written)"
+   ],
+   "route_ja": "JR新橋駅から徒歩2分",
+   "route_en": "2 min on foot from JR Shimbashi",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/17240/",
+    "https://san-tatsu.jp/spots/19469/"
+   ],
+   "yen": 0
+  },
+  {
+   "id": "hamarikyu-s",
+   "band": "walk",
+   "name_ja": "浜離宮恩賜庭園",
+   "name_en": "Hamarikyu Gardens",
+   "kind_label_ja": "潮入の池",
+   "kind_label_en": "The tidal pond",
+   "lat": 35.6597,
+   "lon": 139.7633,
+   "min": 12,
+   "what_ja": "汐留の高層ビルの南にある将軍家の庭園。園内から水上バスで浅草へ。",
+   "what_en": "The shoguns' garden south of the Shiodome towers, with a water bus to Asakusa.",
+   "do_ja": [
+    "中島の御茶屋で抹茶"
+   ],
+   "do_en": [
+    "Matcha at the Nakajima teahouse"
+   ],
+   "route_ja": "汐留駅から徒歩約7分、JR新橋駅から徒歩約12分",
+   "route_en": "About 7 min on foot from Shiodome; 12 min from JR Shimbashi",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "9:00〜17:00",
+   "last_en": "9:00–17:00",
+   "cost_ja": "一般300円",
+   "cost_en": "¥300",
+   "season_ja": "2月の梅・3月の菜の花",
+   "season_en": "Plum Feb, rapeseed Mar",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/20"
+   ],
+   "yen": 300
+  },
+  {
+   "id": "tsukiji-s",
+   "band": "walk",
+   "name_ja": "築地場外市場",
+   "name_en": "Tsukiji Outer Market",
+   "kind_label_ja": "朝の市場",
+   "kind_label_en": "Morning market",
+   "lat": 35.6655,
+   "lon": 139.7707,
+   "min": 15,
+   "what_ja": "汐留を抜けて歩ける。詳しくは築地のページへ。",
+   "what_en": "Walkable through Shiodome — see the Tsukiji page.",
+   "do_ja": [
+    "玉子焼の食べ歩き"
+   ],
+   "do_en": [
+    "Tamagoyaki on the go"
+   ],
+   "route_ja": "JR新橋駅から徒歩約15分",
+   "route_en": "About 15 min on foot from JR Shimbashi",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "朝から昼過ぎまで、水・日・祝は休む店が多い",
+   "last_en": "Morning to early afternoon; many shops close Wed/Sun/holidays",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/38/index.html"
+   ],
+   "area": "tsukiji"
+  },
+  {
+   "id": "ginza-shi",
+   "band": "30",
+   "name_ja": "銀座",
+   "name_en": "Ginza",
+   "kind_label_ja": "百貨店と老舗",
+   "kind_label_en": "Department stores",
+   "lat": 35.6717,
+   "lon": 139.765,
+   "min": 2,
+   "what_ja": "詳しくは銀座のページへ。",
+   "what_en": "See the Ginza page.",
+   "do_ja": [
+    "百貨店と老舗"
+   ],
+   "do_en": [
+    "Department stores"
+   ],
+   "route_ja": "銀座線で新橋駅から銀座駅",
+   "route_en": "Ginza Line from Shimbashi to Ginza",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tabi-mag.jp/tk1735/"
+   ],
+   "area": "ginza"
+  },
+  {
+   "id": "hamamatsucho-shi",
+   "band": "30",
+   "name_ja": "浜松町",
+   "name_en": "Hamamatsucho",
+   "kind_label_ja": "増上寺と東京タワー",
+   "kind_label_en": "Zojoji and Tokyo Tower",
+   "lat": 35.6555,
+   "lon": 139.757,
+   "min": 2,
+   "what_ja": "詳しくは浜松町のページへ。",
+   "what_en": "See the Hamamatsucho page.",
+   "do_ja": [
+    "増上寺と東京タワー"
+   ],
+   "do_en": [
+    "Zojoji and Tokyo Tower"
+   ],
+   "route_ja": "JR山手線・京浜東北線で新橋駅から浜松町駅",
+   "route_en": "JR Yamanote/Keihin-Tohoku from Shimbashi to Hamamatsucho",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/20"
+   ],
+   "area": "hamamatsucho"
+  },
+  {
+   "id": "odaiba-shi",
+   "band": "30",
+   "name_ja": "台場",
+   "name_en": "Odaiba",
+   "kind_label_ja": "レインボーブリッジ",
+   "kind_label_en": "Rainbow Bridge",
+   "lat": 35.625,
+   "lon": 139.7756,
+   "min": 15,
+   "what_ja": "詳しくは台場のページへ。",
+   "what_en": "See the Odaiba page.",
+   "do_ja": [
+    "レインボーブリッジ"
+   ],
+   "do_en": [
+    "Rainbow Bridge"
+   ],
+   "route_ja": "ゆりかもめで新橋駅から台場駅",
+   "route_en": "Yurikamome from Shimbashi to Daiba",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tabi-mag.jp/tk1735/"
+   ],
+   "area": "odaiba"
+  },
+  {
+   "id": "asakusa-shi",
+   "band": "30",
+   "name_ja": "浅草",
+   "name_en": "Asakusa",
+   "kind_label_ja": "浅草寺",
+   "kind_label_en": "Sensoji",
+   "lat": 35.7148,
+   "lon": 139.7967,
+   "min": 15,
+   "what_ja": "詳しくは浅草のページへ。",
+   "what_en": "See the Asakusa page.",
+   "do_ja": [
+    "浅草寺"
+   ],
+   "do_en": [
+    "Sensoji"
+   ],
+   "route_ja": "都営浅草線で新橋駅から浅草駅",
+   "route_en": "Toei Asakusa Line from Shimbashi to Asakusa",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tabi-mag.jp/tk1735/"
+   ],
+   "area": "asakusa"
+  },
+  {
+   "id": "nihonbashi-shi",
+   "band": "30",
+   "name_ja": "日本橋",
+   "name_en": "Nihonbashi",
+   "kind_label_ja": "老舗と百貨店",
+   "kind_label_en": "Old shops",
+   "lat": 35.682,
+   "lon": 139.774,
+   "min": 5,
+   "what_ja": "詳しくは日本橋のページへ。",
+   "what_en": "See the Nihonbashi page.",
+   "do_ja": [
+    "老舗と百貨店"
+   ],
+   "do_en": [
+    "Old shops"
+   ],
+   "route_ja": "銀座線で新橋駅から日本橋駅",
+   "route_en": "Ginza Line from Shimbashi to Nihonbashi",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tabi-mag.jp/tk1735/"
+   ],
+   "area": "nihonbashi"
+  }
+ ],
+ "food": [
+  {
+   "id": "napolitan",
+   "name_ja": "ナポリタン",
+   "name_en": "Napolitan spaghetti",
+   "what_ja": "喫茶店のケチャップ味の炒めスパゲティ。新橋駅前ビルのポンヌフは1967年創業。",
+   "what_en": "Ketchup-fried spaghetti from the kissaten era; Pont Neuf in the Ekimae Building dates from 1967.",
+   "order_ja": "ナポリタン",
+   "order_en": "Napolitan",
+   "where_ja": "カフェテラス ポンヌフ",
+   "where_en": "Café Terrace Pont Neuf",
+   "season_ja": "通年（平日の昼）",
+   "season_en": "Year-round, weekday lunch",
+   "src": [
+    "https://san-tatsu.jp/spots/205104/",
+    "https://bunshun.jp/articles/-/76154?page=3"
+   ]
+  },
+  {
+   "id": "bifun",
+   "name_ja": "ビーフン",
+   "name_en": "Rice vermicelli (bifun)",
+   "what_ja": "新橋駅前ビル2階のビーフン東は、台湾出身の創業者の味を半世紀以上続ける店。",
+   "what_en": "Bifun Higashi on the 2nd floor of the Ekimae Building has served its Taiwanese founder's recipes for over half a century.",
+   "order_ja": "汁ビーフン、焼ビーフン",
+   "order_en": "Soup or fried bifun",
+   "where_ja": "ビーフン東",
+   "where_en": "Bifun Higashi",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://gurunavi.com/en/ggzn700/rst",
+    "https://hitosara.com/0032003549/"
+   ]
+  },
+  {
+   "id": "seppuku",
+   "name_ja": "切腹最中",
+   "name_en": "'Seppuku' monaka",
+   "what_ja": "1912年創業の新正堂の、あんがはみ出した最中。忠臣蔵の浅野内匠頭が切腹した田村右京大夫屋敷跡にちなむ。",
+   "what_en": "Shinseido's (1912) monaka bursting with bean paste, named after the site where Asano Naganori of the Chushingura story committed seppuku.",
+   "order_ja": "切腹最中",
+   "order_en": "Seppuku monaka",
+   "where_ja": "新正堂",
+   "where_en": "Shinseido",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.walkerplus.com/article/1192598/",
+    "https://macaro-ni.jp/42290"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "pontneuf",
+   "type": "shop",
+   "cat": "cafe",
+   "name_ja": "カフェテラス ポンヌフ",
+   "name_en": "Café Terrace Pont Neuf",
+   "why_ja": "1967年創業の喫茶店。客の多くがナポリタンを頼む。",
+   "why_en": "A café since 1967, where most customers order the napolitan.",
+   "order_ja": "ナポリタン",
+   "order_en": "Napolitan",
+   "hours_ja": "昼と夜の営業（11:00〜15:00頃・18:00頃〜、売り切れ次第終了）",
+   "hours_en": "Lunch and dinner (about 11:00–15:00, from 18:00; until sold out)",
+   "closed_ja": "日曜・祝日（土曜は不定）",
+   "closed_en": "Sun & holidays (Sat irregular)",
+   "station_ja": "新橋駅前ビル1号館1階、JR新橋駅から徒歩1分",
+   "station_en": "Ekimae Building No.1, 1F; 1 min from JR Shimbashi",
+   "checked": "2026-12-30",
+   "src": [
+    "https://san-tatsu.jp/spots/205104/",
+    "https://bunshun.jp/articles/-/76154?page=3",
+    "https://www.timeout.jp/tokyo/ja/レストラン/新橋-ナポリタン5選"
+   ]
+  },
+  {
+   "id": "bifunhigashi",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "ビーフン東",
+   "name_en": "Bifun Higashi",
+   "why_ja": "台湾出身の創業者の味を半世紀以上続けるビーフンの店。",
+   "why_en": "A bifun specialist serving its Taiwanese founder's recipes for over 50 years.",
+   "order_ja": "汁ビーフン、焼ビーフン",
+   "order_en": "Soup or fried bifun",
+   "hours_ja": "平日11:30〜14:00・17:00〜21:00、土曜は昼のみ",
+   "hours_en": "Weekdays 11:30–14:00, 17:00–21:00; Sat lunch only",
+   "closed_ja": "日曜・祝日",
+   "closed_en": "Sundays & holidays",
+   "station_ja": "新橋駅前ビル1号館2階、JR新橋駅から徒歩1分",
+   "station_en": "Ekimae Building No.1, 2F; 1 min from JR Shimbashi",
+   "checked": "2026-12-30",
+   "src": [
+    "https://gurunavi.com/en/ggzn700/rst",
+    "https://hitosara.com/0032003549/"
+   ]
+  },
+  {
+   "id": "shinseido",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "新正堂",
+   "name_en": "Shinseido",
+   "why_ja": "1912年創業。関東大震災と空襲を経ても新橋で営業を続ける和菓子店。",
+   "why_en": "A wagashi shop founded in 1912 that stayed in Shimbashi through the 1923 quake and wartime fires.",
+   "order_ja": "切腹最中（1個270円の掲載）",
+   "order_en": "Seppuku monaka (listed at ¥270)",
+   "hours_ja": "平日9:00〜19:00、土曜9:00〜17:00",
+   "hours_en": "Weekdays 9:00–19:00, Sat 9:00–17:00",
+   "closed_ja": "日曜・祝日、8月の土曜",
+   "closed_en": "Sun & holidays, Saturdays in August",
+   "station_ja": "新橋4-27-2、新橋駅から徒歩5分",
+   "station_en": "Shimbashi 4-27-2; 5 min from Shimbashi Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.walkerplus.com/article/1192598/",
+    "https://macaro-ni.jp/42290"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "ume",
+   "months": [
+    2
+   ],
+   "name_ja": "浜離宮の梅",
+   "name_en": "Plum blossom at Hamarikyu",
+   "when_ja": "2月",
+   "when_en": "February",
+   "what_ja": "汐留から歩いて行ける庭園の梅林。",
+   "what_en": "The plum grove a walk from Shiodome.",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/20"
+   ]
+  },
+  {
+   "id": "nanohana",
+   "months": [
+    3
+   ],
+   "name_ja": "浜離宮の菜の花",
+   "name_en": "Rapeseed at Hamarikyu",
+   "when_ja": "3月",
+   "when_en": "March",
+   "what_ja": "菜の花畑と汐留の高層ビル。",
+   "what_en": "Rapeseed against the towers.",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/20"
+   ]
+  },
+  {
+   "id": "karasumori-fest",
+   "months": [
+    5
+   ],
+   "name_ja": "烏森神社の例大祭",
+   "name_en": "Karasumori Shrine festival",
+   "when_ja": "5月（本祭は隔年）",
+   "when_en": "May (main festival every other year)",
+   "what_ja": "新橋駅前から氏子町会を神輿が渡御する。",
+   "what_en": "Mikoshi are carried from the station square through the parish.",
+   "src": [
+    "https://san-tatsu.jp/spots/19469/"
+   ]
+  },
+  {
+   "id": "tanabata",
+   "months": [
+    7
+   ],
+   "name_ja": "烏森神社の七夕の御朱印",
+   "name_en": "Tanabata goshuin at Karasumori",
+   "when_ja": "7月",
+   "when_en": "July",
+   "what_ja": "行事ごとの限定の御朱印のひとつ。",
+   "what_en": "One of the shrine's seasonal goshuin.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/17240/"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "sunday",
+   "text_ja": "新橋の飲食店は会社員向けで、日曜・祝日休み、土曜は短縮の店が多い（ポンヌフ・ビーフン東・新正堂も日祝休み）。",
+   "text_en": "Shimbashi caters to office workers: many places close on Sundays and holidays and shorten Saturday hours (Pont Neuf, Bifun Higashi and Shinseido all close Sun/holidays).",
+   "src": [
+    "https://san-tatsu.jp/spots/205104/",
+    "https://gurunavi.com/en/ggzn700/rst",
+    "https://www.walkerplus.com/article/1192598/"
+   ]
+  },
+  {
+   "id": "teisha-mon",
+   "text_ja": "旧新橋停車場は月曜休館（祝日は翌日）、展示替えの期間も休む。",
+   "text_en": "Old Shimbashi Station closes on Mondays (the next day after a holiday) and between exhibitions.",
+   "src": [
+    "https://livejapan.com/ja/in-tokyo/in-pref-tokyo/in-shimbashi/spot-lj0000662/"
+   ]
+  },
+  {
+   "id": "exits",
+   "text_ja": "JRの改札は「銀座口」「汐留口」「日比谷口（SL広場）」「烏森口」に分かれ、出口を間違えると遠回りになる。",
+   "text_en": "JR Shimbashi has several exits — Ginza, Shiodome, Hibiya (SL Square) and Karasumori — and the wrong one means a detour.",
+   "src": [
+    "https://livejapan.com/ja/in-tokyo/in-pref-tokyo/in-shimbashi/spot-lj0000662/",
+    "https://www.gltjp.com/ja/directory/item/17240/"
+   ]
+  },
+  {
+   "id": "pont-sold",
+   "text_ja": "ポンヌフは売り切れ次第終了。昼は12時台に会社員の列ができる。",
+   "text_en": "Pont Neuf closes when it sells out; office workers queue during the noon hour.",
+   "src": [
+    "https://san-tatsu.jp/spots/205104/",
+    "https://www.timeout.jp/tokyo/ja/レストラン/新橋-ナポリタン5選"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "昭和の新橋を昼に",
+   "title_en": "Showa-era Shimbashi at lunchtime",
+   "steps": [
+    {
+     "t": "11:00",
+     "x_ja": "旧新橋停車場の鉄道歴史展示室（無料、月曜休み）",
+     "x_en": "Old Shimbashi Station exhibition hall (free; closed Mon)"
+    },
+    {
+     "t": "11:45",
+     "x_ja": "新橋駅前ビルのポンヌフでナポリタン（12時台は混む）",
+     "x_en": "Napolitan at Pont Neuf in the Ekimae Building (busy at noon)"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "烏森神社で御朱印",
+     "x_en": "Goshuin at Karasumori Shrine"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "新正堂で切腹最中",
+     "x_en": "Seppuku monaka at Shinseido"
+    }
+   ],
+   "src": [
+    "https://livejapan.com/ja/in-tokyo/in-pref-tokyo/in-shimbashi/spot-lj0000662/",
+    "https://san-tatsu.jp/spots/205104/",
+    "https://www.gltjp.com/ja/directory/item/17240/",
+    "https://www.walkerplus.com/article/1192598/"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "汐留の夜景から高架下へ",
+   "title_en": "Shiodome views, then under the tracks",
+   "steps": [
+    {
+     "t": "17:30",
+     "x_ja": "アドミュージアム東京（無料）",
+     "x_en": "ADMT advertising museum (free)"
+    },
+    {
+     "t": "18:30",
+     "x_ja": "カレッタ汐留46階のSKY VIEWで夜景",
+     "x_en": "Night view from SKY VIEW, Caretta Shiodome 46F"
+    },
+    {
+     "t": "19:30",
+     "x_ja": "高架下とニュー新橋ビル周りの酒場へ（平日）",
+     "x_en": "Bars under the tracks and around New Shimbashi Building (weekdays)"
+    }
+   ],
+   "src": [
+    "https://rurubu.jp/andmore/spot/80011019",
+    "https://rurubu.jp/andmore/spot/80010994",
+    "https://www.lifehacker.jp/article/247848hatawara_shinbashi_building/"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "新橋から築地・浜離宮へ",
+   "title_en": "Shimbashi to Tsukiji and Hamarikyu",
+   "steps": [
+    {
+     "t": "8:30",
+     "x_ja": "新橋から歩いて築地場外市場で朝食",
+     "x_en": "Walk to Tsukiji Outer Market for breakfast"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "浜離宮で潮入の池と抹茶",
+     "x_en": "Hamarikyu's tidal pond and matcha"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "汐留から新橋に戻りビーフン東で昼食",
+     "x_en": "Back via Shiodome to Bifun Higashi for lunch"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "銀座線で銀座へ約2分",
+     "x_en": "Ginza Line to Ginza, about 2 min"
+    }
+   ],
+   "src": [
+    "https://www.gotokyo.org/jp/spot/38/index.html",
+    "https://www.gotokyo.org/jp/spot/20",
+    "https://gurunavi.com/en/ggzn700/rst"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "skyview-v",
+   "name_ja": "カレッタ汐留 SKY VIEW",
+   "name_en": "Caretta Shiodome SKY VIEW",
+   "text_ja": "地上約200mから浜離宮と東京湾。無料。",
+   "text_en": "Hamarikyu and the bay from about 200 m, free.",
+   "best_ja": "日没後",
+   "best_en": "After sunset",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80010994",
+    "https://www.gltjp.com/ja/directory/item/10500/"
+   ]
+  },
+  {
+   "id": "sl-v",
+   "name_ja": "SL広場のC11形蒸気機関車",
+   "name_en": "The C11 steam locomotive on SL Square",
+   "text_ja": "鉄道発祥の地を示す機関車。",
+   "text_en": "The locomotive marking the birthplace of Japan's railways.",
+   "best_ja": "夕方、会社帰りの人で埋まる頃",
+   "best_en": "Early evening, when commuters fill the square",
+   "src": [
+    "https://www.lifehacker.jp/article/247848hatawara_shinbashi_building/"
+   ]
+  },
+  {
+   "id": "hamarikyu-v",
+   "name_ja": "浜離宮から汐留の高層ビル",
+   "name_en": "Shiodome towers from Hamarikyu",
+   "text_ja": "江戸の庭園の後ろにビル群。",
+   "text_en": "Skyscrapers behind an Edo garden.",
+   "best_ja": "3月の菜の花の頃",
+   "best_en": "Rapeseed season in March",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/20"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "newbldg-st",
+   "name_ja": "ニュー新橋ビル",
+   "name_en": "New Shimbashi Building",
+   "text_ja": "1971年完成。1階に金券ショップ約15軒、地下に昼から飲める店。",
+   "text_en": "Opened 1971: about 15 ticket shops on the ground floor and bars in the basement, some open from midday.",
+   "src": [
+    "https://www.lifehacker.jp/article/247848hatawara_shinbashi_building/",
+    "https://toyokeizai.net/articles/-/219053?display=b"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-teisha",
+   "text_ja": "「旧新橋停車場」の0哩標識を見る（銀座口から徒歩5分、無料）。",
+   "text_en": "See the '0-mile' marker at Old Shimbashi Station (5 min from the Ginza Exit, free).",
+   "src": [
+    "https://livejapan.com/ja/in-tokyo/in-pref-tokyo/in-shimbashi/spot-lj0000662/"
+   ]
+  },
+  {
+   "id": "mh-sky",
+   "text_ja": "カレッタ汐留46階の無料展望スペースへ。",
+   "text_en": "Go up to the free viewing space on Caretta Shiodome's 46th floor.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80010994"
+   ]
+  },
+  {
+   "id": "mh-seppuku",
+   "text_ja": "「新正堂」で切腹最中を土産に。",
+   "text_en": "Seppuku monaka from Shinseido to take home.",
+   "src": [
+    "https://www.walkerplus.com/article/1192598/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-shiodome",
+   "text_ja": "汐留へはJR新橋駅汐留口から地下通路・ペデストリアンデッキで雨に濡れずに行ける。",
+   "text_en": "From JR Shimbashi's Shiodome Exit, underground passages and decks reach Shiodome under cover.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/10500/",
+    "https://rurubu.jp/andmore/spot/80011019"
+   ]
+  },
+  {
+   "id": "acc-bldg",
+   "text_ja": "ニュー新橋ビル・新橋駅前ビルの地下や上階の店は階段が狭い所がある。",
+   "text_en": "Some basement and upper-floor shops in the two station buildings have narrow stairs.",
+   "src": [
+    "https://www.lifehacker.jp/article/247848hatawara_shinbashi_building/"
+   ]
+  }
+ ]
+}

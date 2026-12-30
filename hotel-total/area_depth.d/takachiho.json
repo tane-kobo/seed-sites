@@ -1,0 +1,671 @@
+{
+ "town_ja": [
+  "宮崎県の北、五ヶ瀬川の上流の山あいにある神話の町。中心の高千穂バスセンターから高千穂神社は歩いて、峡谷・天岩戸・国見ヶ丘は車かタクシーで回ります。",
+  "高千穂峡は阿蘇の火砕流が冷えて固まり、川に削られた柱状節理の峡谷。天岩戸・天安河原は天照大神の岩戸隠れの舞台とされ、11月〜2月には約20の集落の民家で夜通しの夜神楽が舞われます。",
+  "食べるのは高千穂牛（年間出荷約200頭）、峡谷の流しそうめん、竹筒で焼くかっぽ鶏とかっぽ酒、釜炒り茶。"
+ ],
+ "town_en": [
+  "A mythic town in the mountains of northern Miyazaki on the upper Gokase River. From Takachiho Bus Center you can walk to Takachiho Shrine; the gorge, Amano-Iwato and Kunimigaoka need a car or taxi.",
+  "The gorge is columnar basalt from ancient Aso pyroclastic flows, cut by the river. Amano-Iwato and Ama-no-Yasukawara are held to be where Amaterasu hid; from November to February about 20 hamlets hold all-night yokagura in private homes.",
+  "Eat Takachiho beef (only about 200 head a year), nagashi-somen in the gorge, bamboo-roasted 'kappo-dori' chicken with 'kappo-zake', and pan-fired tea."
+ ],
+ "sight_notes": {
+  "gorge": {
+   "tip_ja": "ボートは30分で平日4,100円・休日5,100円、定員3人。ネット予約が強く勧められ、朝のうちに埋まります。荒天・増水の日は休み。",
+   "tip_en": "Boats are ¥4,100 weekdays / ¥5,100 holidays for 30 min, up to three people. Online booking is strongly advised — morning slots go first. Closed in bad weather or high water.",
+   "miss_ja": "遊歩道の途中に1931年創業の「千穂の家」。湧き水の流しそうめんと、窯で4時間焼く鶏の丸焼き。",
+   "miss_en": "Halfway along the path is Chiho no Ie (founded 1931): spring-water nagashi-somen and a whole chicken roasted four hours in a kiln.",
+   "src": [
+    "https://watabi.org/articles/takachiho-guide",
+    "https://www.jal.co.jp/ja-jp/ontrip/kyushu/17869301.html",
+    "https://www.mlit.go.jp/tagengo-db/H30-01362.html",
+    "https://www.mapple.net/article/18030/"
+   ]
+  },
+  "shrine": {
+   "tip_ja": "神楽は毎晩20時から約1時間、4番。約150席のうち80席はネットで予約でき、残り70席は当日19時から会場で受付。",
+   "tip_en": "Kagura runs about an hour from 20:00 nightly, four dances. About 80 of the 150 seats can be booked online; the other 70 are sold at the hall from 19:00.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14676/",
+    "https://www.mlit.go.jp/tagengo-db/en/R1-01021.html"
+   ]
+  },
+  "iwato": {
+   "tip_ja": "西本宮から天安河原へは岩戸川沿いの遊歩道を歩きます。",
+   "tip_en": "From the West Shrine follow the path along the Iwato River to Ama-no-Yasukawara.",
+   "miss_ja": "天安河原の洞窟は石を積んで願いをかける場所。積まれた石を崩さないように歩きます。",
+   "miss_en": "In the cavern people stack stones with a wish — step carefully around them.",
+   "src": [
+    "https://www.nap-camp.com/mag/43764",
+    "https://www.mlit.go.jp/tagengo-db/en/H30-01351.html"
+   ]
+  },
+  "kunimi": {
+   "tip_ja": "雲海は9月中旬〜11月下旬、気象条件がそろった早朝。前日の夜に晴れて冷え込み、風の弱い朝が狙い目。",
+   "tip_en": "Cloud seas mid-September to late November on dawns when conditions align — clear, cold, still nights are the clue.",
+   "miss_ja": "展望所には瓊々杵尊の像があります。車で約10分の槵觸神社は天孫降臨の地の一つとされます。",
+   "miss_en": "A statue of Ninigi stands at the lookout; Kushifuru Shrine, about 10 min by car, is one of the claimed sites of the descent from heaven.",
+   "src": [
+    "https://www.ana.co.jp/ja/fr/japan-travel-planner/miyazaki/0000016.html",
+    "https://www.mlit.go.jp/tagengo-db/en/H30-01350.html",
+    "https://gazoo.com/drive/mura/24/10/11/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "amaterasu",
+   "band": "walk",
+   "name_ja": "高千穂あまてらす鉄道",
+   "name_en": "Takachiho Amaterasu Railway",
+   "short_ja": "あまてらす鉄道",
+   "short_en": "Amaterasu Railway",
+   "kind_label_ja": "廃線を走るカート",
+   "kind_label_en": "Open cart on a closed line",
+   "lat": 32.7146,
+   "lon": 131.3075,
+   "min": 15,
+   "what_ja": "廃止された高千穂線の線路を、高千穂駅から高千穂鉄橋まで往復5.1km、時速20kmで約30分走るカート。鉄橋は川面から105mの高さです。",
+   "what_en": "An open cart on the abandoned Takachiho Line: 5.1 km return from Takachiho Station to the Takachiho Bridge at 20 km/h, about 30 min. The bridge is 105 m above the river.",
+   "do_ja": [
+    "グランドスーパーカートで鉄橋の上へ",
+    "トンネルを2つ抜ける"
+   ],
+   "do_en": [
+    "Ride the Grand Super Cart out onto the bridge",
+    "Through two tunnels"
+   ],
+   "route_ja": "高千穂バスセンターから旧高千穂駅まで徒歩約15分",
+   "route_en": "About 15 min on foot from Takachiho Bus Center to the old Takachiho Station",
+   "freq_ja": "1日10本程度（9:40から40分おきとする掲載。木曜は運休とする資料も）",
+   "freq_en": "About 10 runs a day (every 40 min from 9:40 per one listing; some say no runs on Thursdays)",
+   "last_ja": "雨・悪天候で運休。週末は満席になりやすい",
+   "last_en": "Cancelled in rain or bad weather; weekends sell out",
+   "cost_ja": "維持管理費として料金を払います（駅で確かめます）",
+   "cost_en": "Fare paid as an upkeep fee (check at the station)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 2000,
+   "src": [
+    "https://travel.rakuten.co.jp/mytrip/howto/amaterasu-railway-guide",
+    "https://www.nta.co.jp/media/tripa/articles/U7W3d",
+    "https://www.mlit.go.jp/tagengo-db/common/001538002.docx"
+   ]
+  },
+  {
+   "id": "yokagura",
+   "band": "30",
+   "name_ja": "集落の夜神楽",
+   "name_en": "Village yokagura",
+   "short_ja": "夜神楽",
+   "short_en": "Yokagura",
+   "kind_label_ja": "民家で夜通し舞う神事",
+   "kind_label_en": "All-night ritual dance in homes",
+   "lat": 32.71,
+   "lon": 131.307,
+   "min": 20,
+   "what_ja": "約20の集落で、選ばれた民家を神楽宿として33番の神楽を夕方から翌朝まで舞う神事。観光客も参列者として迎えられます（国の重要無形民俗文化財）。",
+   "what_en": "In about 20 hamlets, a chosen home becomes the kagura lodge and all 33 dances are performed from dusk to dawn; visitors join as worshippers (Important Intangible Folk Cultural Property).",
+   "do_ja": [
+    "夜の数番だけ見て帰る",
+    "33番の物語を先に読んでおく"
+   ],
+   "do_en": [
+    "Watch a few dances and leave",
+    "Read up on the stories of the 33 dances first"
+   ],
+   "route_ja": "会場の集落は年ごとに違うので、高千穂町観光協会で日程と場所を聞き、高千穂バスセンターからタクシーで",
+   "route_en": "Venues change yearly — ask the Takachiho tourism association for dates and places, then take a taxi",
+   "freq_ja": "11月中旬〜2月上旬の週末が中心",
+   "freq_en": "Mainly weekends, mid-November to early February",
+   "last_ja": "夜通しの山あいの集落。帰りのタクシーを先に頼みます",
+   "last_en": "Remote hamlets through the night — arrange your taxi back first",
+   "cost_ja": "無料（初穂料を納める人が多い）",
+   "cost_en": "Free (many leave an offering)",
+   "season_ja": "11月〜2月",
+   "season_en": "November–February",
+   "yen": 0,
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/en/H30-01351.html",
+    "https://www.mlit.go.jp/tagengo-db/en/R1-01024.html"
+   ]
+  },
+  {
+   "id": "nobeoka",
+   "band": "90",
+   "name_ja": "延岡",
+   "name_en": "Nobeoka",
+   "short_ja": "延岡",
+   "short_en": "Nobeoka",
+   "kind_label_ja": "高千穂へのJRの玄関口",
+   "kind_label_en": "JR gateway to Takachiho",
+   "lat": 32.59,
+   "lon": 131.6725,
+   "min": 80,
+   "what_ja": "JR日豊本線の駅がある城下町で、高千穂へのバスの起点。",
+   "what_en": "The castle town on the JR Nippo Line where Takachiho buses start.",
+   "do_ja": [
+    "特急にちりんに乗り継ぐ"
+   ],
+   "do_en": [
+    "Change to the Nichirin limited express"
+   ],
+   "route_ja": "高千穂バスセンターから宮崎交通の高千穂線（バイパス経由）で延岡駅（約1時間20分）",
+   "route_en": "Miyazaki Kotsu Takachiho Line (bypass route) from Takachiho Bus Center to Nobeoka Station (about 1 h 20 min)",
+   "freq_ja": "時刻表で確かめます（予約制の特急たかちほ号は運休の注記あり）",
+   "freq_en": "Check the timetable (the reserved 'Takachiho' express bus carries a suspension notice)",
+   "last_ja": "最終バスは早めです",
+   "last_en": "The last bus leaves early",
+   "cost_ja": "時刻表・運賃表で確かめます",
+   "cost_en": "Check the fare table",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 1800,
+   "src": [
+    "https://kanko-miyazaki.jp/storage/files/shares/access/bus/timetable1.pdf",
+    "https://www.mapple.net/region/a0704020000_g04060300/spot/"
+   ]
+  },
+  {
+   "id": "aso",
+   "band": "day",
+   "area": "aso",
+   "name_ja": "阿蘇",
+   "name_en": "Aso",
+   "short_ja": "阿蘇",
+   "short_en": "Aso",
+   "kind_label_ja": "カルデラと草千里",
+   "kind_label_en": "Caldera and grasslands",
+   "lat": 32.95,
+   "lon": 131.121,
+   "min": 120,
+   "what_ja": "高千穂峡を作った火砕流の元の火山。草千里と門前町。",
+   "what_en": "The volcano whose pyroclastic flows made the gorge: Kusasenri and the shrine town.",
+   "do_ja": [
+    "草千里ヶ浜",
+    "阿蘇神社の門前町"
+   ],
+   "do_en": [
+    "Kusasenri",
+    "Aso Shrine town"
+   ],
+   "route_ja": "車で国道325号経由。バスは熊本行きを途中で降ります",
+   "route_en": "By car on Route 325; or get off a Kumamoto-bound bus",
+   "freq_ja": "バスは1日数本",
+   "freq_en": "A few buses a day",
+   "last_ja": "中岳火口は2026年12月時点でレベル2（火口に近づけません）",
+   "last_en": "Nakadake at level 2 in December 2026 (no crater access)",
+   "cost_ja": "区間で違います",
+   "cost_en": "By section",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 2000,
+   "src": [
+    "https://www.jma.go.jp/jma/press/2609/01b/asosan_20260901.html",
+    "https://travel.willer.co.jp/bus_search/kumamoto/all/miyazaki/takachiho/"
+   ]
+  },
+  {
+   "id": "kumamoto",
+   "band": "day",
+   "area": "kumamoto",
+   "name_ja": "熊本",
+   "name_en": "Kumamoto",
+   "short_ja": "熊本",
+   "short_en": "Kumamoto",
+   "kind_label_ja": "城下町・バスの起点",
+   "kind_label_en": "Castle town and bus hub",
+   "lat": 32.7893,
+   "lon": 130.6887,
+   "min": 180,
+   "what_ja": "熊本城と市電の町。高千穂へのバスが出ます。",
+   "what_en": "Castle and tram city, with buses to Takachiho.",
+   "do_ja": [
+    "熊本城の特別見学通路",
+    "阿蘇を経由して戻る"
+   ],
+   "do_en": [
+    "Kumamoto Castle's elevated walkway",
+    "Return via Aso"
+   ],
+   "route_ja": "高千穂バスセンターから熊本駅方面のバス（約3時間）",
+   "route_en": "Bus from Takachiho Bus Center toward Kumamoto Station (about 3 hours)",
+   "freq_ja": "1日数本（予約制の便あり）",
+   "freq_en": "A few a day (some reserved)",
+   "last_ja": "最終便は早いので先に予約",
+   "last_en": "The last bus is early — book ahead",
+   "cost_ja": "便と予約サイトで違います",
+   "cost_en": "Varies by service",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 2800,
+   "src": [
+    "https://travel.willer.co.jp/bus_search/kumamoto/all/miyazaki/takachiho/",
+    "https://www.veltra.com/jp/japan/kumamoto/a/197346"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "somen",
+   "name_ja": "流しそうめん",
+   "name_en": "Nagashi-somen",
+   "what_ja": "峡谷の湧き水で流すそうめん。",
+   "what_en": "Somen noodles sent down a flume of gorge spring water.",
+   "order_ja": "流しそうめんと鶏の丸焼き",
+   "order_en": "Somen and the whole roast chicken",
+   "where_ja": "千穂の家（高千穂峡の遊歩道）",
+   "where_en": "Chiho no Ie (gorge footpath)",
+   "season_ja": "通年（夏に混雑）",
+   "season_en": "Year-round (best in summer)",
+   "src": [
+    "https://www.mapple.net/article/18030/",
+    "https://www.mlit.go.jp/tagengo-db/common/001552888.pdf"
+   ]
+  },
+  {
+   "id": "gyu",
+   "name_ja": "高千穂牛",
+   "name_en": "Takachiho beef",
+   "what_ja": "全国和牛能力共進会で内閣総理大臣賞を受けた黒毛和牛。年間出荷は約200頭で、県外にはほとんど出ません。",
+   "what_en": "Black Wagyu that won the Prime Minister's Prize at the national Wagyu show; only about 200 head a year, rarely sold outside the prefecture.",
+   "order_ja": "昼の焼肉定食",
+   "order_en": "A yakiniku lunch set",
+   "where_ja": "老舗の精肉店が営む「焼肉&ステーキの店 初栄」",
+   "where_en": "Hatsue, run by an old butcher",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/H30-01362.html"
+   ]
+  },
+  {
+   "id": "kappo",
+   "name_ja": "かっぽ鶏・かっぽ酒",
+   "name_en": "Kappo-dori and kappo-zake",
+   "what_ja": "青竹の筒に鶏や酒を入れて火にかける高千穂の料理。",
+   "what_en": "Chicken or sake heated over a fire in a green bamboo tube.",
+   "order_ja": "かっぽ鶏と、竹の香りの燗酒",
+   "order_en": "Bamboo chicken and bamboo-warmed sake",
+   "where_ja": "神楽の館など",
+   "where_en": "Kagura no Yakata and others",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/H30-01361.html"
+   ]
+  },
+  {
+   "id": "cha",
+   "name_ja": "釜炒り茶",
+   "name_en": "Pan-fired tea",
+   "what_ja": "鉄釜で炒る手間のかかる緑茶。高千穂地域には33の家族経営の茶園があります。",
+   "what_en": "Green tea fired in an iron pan — laborious, so rare; the Takachiho area has 33 family tea farms.",
+   "order_ja": "土産に茶葉",
+   "order_en": "Leaves to take home",
+   "where_ja": "甲斐製茶園（2015年に農林水産大臣賞）など",
+   "where_en": "Kai Tea Garden (2015 Agriculture Minister's Prize) and others",
+   "season_ja": "新茶は5月",
+   "season_en": "New tea in May",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/common/001538006.docx"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "chihonoie",
+   "cat": "food",
+   "name_ja": "千穂の家",
+   "name_en": "Chiho no Ie",
+   "why_ja": "1931年創業の、元祖流しそうめんを名乗る店。窯で4時間焼く鶏の丸焼きが看板。",
+   "why_en": "Founded 1931 and billed as the original nagashi-somen house; its signature is a chicken roasted four hours in a kiln.",
+   "order_ja": "流しそうめん、鶏の丸焼き",
+   "order_en": "Nagashi-somen, roast chicken",
+   "station_ja": "高千穂峡の遊歩道の途中",
+   "station_en": "On the gorge footpath",
+   "src": [
+    "https://www.mapple.net/article/18030/",
+    "https://www.mlit.go.jp/tagengo-db/common/001552888.pdf"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "hatsue",
+   "cat": "food",
+   "name_ja": "焼肉&ステーキの店 初栄",
+   "name_en": "Yakiniku & Steak Hatsue",
+   "why_ja": "老舗の精肉店が営む焼肉店。昼の定食で高千穂牛を手ごろに。",
+   "why_en": "A yakiniku house run by an old butcher; lunch sets are the affordable way into Takachiho beef.",
+   "order_ja": "高千穂牛の昼定食",
+   "order_en": "Takachiho beef lunch set",
+   "station_ja": "高千穂の町なか",
+   "station_en": "In central Takachiho",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/H30-01362.html"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "kaiseicha",
+   "cat": "souvenir",
+   "name_ja": "甲斐製茶園",
+   "name_en": "Kai Tea Garden",
+   "why_ja": "釜炒り茶の茶園。2015年の全国茶品評会で農林水産大臣賞。",
+   "why_en": "A pan-fired tea farm that won the Agriculture Minister's Prize at the 2015 national tea fair.",
+   "order_ja": "釜炒り茶",
+   "order_en": "Kamairi-cha",
+   "station_ja": "高千穂町内（車で）",
+   "station_en": "In Takachiho (by car)",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/common/001538006.docx"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  }
+ ],
+ "calendar": [
+  {
+   "id": "shinryoku",
+   "months": [
+    5
+   ],
+   "name_ja": "新緑と新茶",
+   "name_en": "Fresh green and new tea",
+   "when_ja": "5月",
+   "when_en": "May",
+   "what_ja": "峡谷が新緑に包まれ、釜炒り茶の新茶が出ます。",
+   "what_en": "The gorge turns fresh green and new pan-fired tea appears.",
+   "src": [
+    "https://www.jal.co.jp/ja-jp/ontrip/kyushu/17869301.html",
+    "https://www.mlit.go.jp/tagengo-db/common/001538006.docx"
+   ]
+  },
+  {
+   "id": "unkai",
+   "months": [
+    9,
+    10,
+    11
+   ],
+   "name_ja": "国見ヶ丘の雲海",
+   "name_en": "Kunimigaoka cloud sea",
+   "when_ja": "9月中旬〜11月下旬の早朝",
+   "when_en": "Dawns, mid-September–late November",
+   "what_ja": "高千穂盆地を雲が埋めます。",
+   "what_en": "Cloud fills the Takachiho basin.",
+   "src": [
+    "https://www.ana.co.jp/ja/fr/japan-travel-planner/miyazaki/0000016.html",
+    "https://www.mapple.net/region/a0704020000_g04060300/spot/"
+   ]
+  },
+  {
+   "id": "yokagura",
+   "months": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "name_ja": "高千穂の夜神楽",
+   "name_en": "Takachiho yokagura",
+   "when_ja": "11月中旬〜2月上旬",
+   "when_en": "Mid-November–early February",
+   "what_ja": "約20の集落の民家で33番を夜通し舞います。",
+   "what_en": "All 33 dances through the night in homes across about 20 hamlets.",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/en/H30-01351.html"
+   ]
+  },
+  {
+   "id": "kagura",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "name_ja": "高千穂神社の神楽",
+   "name_en": "Nightly kagura at Takachiho Shrine",
+   "when_ja": "毎晩20:00〜21:00",
+   "when_en": "Every night 20:00–21:00",
+   "what_ja": "代表的な4番を舞います。",
+   "what_en": "Four representative dances.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14676/"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "boat",
+   "text_ja": "ボートは定員3人で30分。朝のうちに予約で埋まり、雨や増水の日は休み。予約なしで行くと乗れないことが多い。",
+   "text_en": "Boats take three people for 30 min, sell out early by reservation and close on rainy or high-water days — turning up without a booking often means no boat.",
+   "src": [
+    "https://watabi.org/articles/takachiho-guide",
+    "https://www.jal.co.jp/ja-jp/ontrip/kyushu/17869301.html"
+   ]
+  },
+  {
+   "id": "bus",
+   "text_ja": "鉄道はありません。延岡・熊本・福岡からのバスは本数が少なく、予約制の便もあります。",
+   "text_en": "No railway; buses from Nobeoka, Kumamoto and Fukuoka are few and some need reservations.",
+   "src": [
+    "https://kanko-miyazaki.jp/storage/files/shares/access/bus/timetable1.pdf",
+    "https://www.miyakoh.co.jp/rosen/0_jikoku/7-01_20260401.pdf"
+   ]
+  },
+  {
+   "id": "kagura",
+   "text_ja": "神楽の当日券は19時から70席だけ。確実に見るならネットで80席の予約枠を取ります。",
+   "text_en": "Only 70 door seats go on sale at 19:00; to be sure, book one of the 80 online seats.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14676/"
+   ]
+  },
+  {
+   "id": "taxi",
+   "text_ja": "峡谷・天岩戸・国見ヶ丘は離れていて、路線バスでは回りにくい。タクシーかレンタカーを考えます。",
+   "text_en": "The gorge, Amano-Iwato and Kunimigaoka are spread out and hard to link by bus — consider a taxi or rental car.",
+   "src": [
+    "https://www.mapple.net/region/a0704020000_g04060300/spot/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "峡谷・天岩戸・神楽の1日",
+   "title_en": "Gorge, Amano-Iwato and kagura in a day",
+   "steps": [
+    {
+     "t": "8:30",
+     "x_ja": "高千穂峡のボート（予約の時間に）",
+     "x_en": "Gorge boat (at your booked time)"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "遊歩道を歩き、真名井の滝を上から",
+     "x_en": "Walk the footpath; Manai Falls from above"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "千穂の家で流しそうめん",
+     "x_en": "Nagashi-somen at Chiho no Ie"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "タクシーで天岩戸神社、天安河原へ歩く",
+     "x_en": "Taxi to Amano-Iwato Shrine; walk to Ama-no-Yasukawara"
+    },
+    {
+     "t": "16:00",
+     "x_ja": "あまてらす鉄道のカートで鉄橋へ",
+     "x_en": "Amaterasu Railway cart out to the bridge"
+    },
+    {
+     "t": "20:00",
+     "x_ja": "高千穂神社の神楽",
+     "x_en": "Kagura at Takachiho Shrine"
+    }
+   ],
+   "src": [
+    "https://watabi.org/articles/takachiho-guide",
+    "https://www.mapple.net/article/18030/",
+    "https://travel.rakuten.co.jp/mytrip/howto/amaterasu-railway-guide",
+    "https://www.gltjp.com/ja/directory/item/14676/"
+   ]
+  },
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "雲海の朝",
+   "title_en": "Cloud-sea morning",
+   "steps": [
+    {
+     "t": "5:30",
+     "x_ja": "タクシーで国見ヶ丘（9月中旬〜11月下旬）",
+     "x_en": "Taxi to Kunimigaoka (mid-Sep–late Nov)"
+    },
+    {
+     "t": "7:00",
+     "x_ja": "帰りに槵觸神社",
+     "x_en": "Kushifuru Shrine on the way back"
+    },
+    {
+     "t": "8:00",
+     "x_ja": "宿で朝食",
+     "x_en": "Breakfast at your inn"
+    },
+    {
+     "t": "9:00",
+     "x_ja": "高千穂神社に参拝",
+     "x_en": "Visit Takachiho Shrine"
+    }
+   ],
+   "src": [
+    "https://www.ana.co.jp/ja/fr/japan-travel-planner/miyazaki/0000016.html",
+    "https://gazoo.com/drive/mura/24/10/11/",
+    "https://www.gltjp.com/ja/directory/item/14676/"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "冬の夜：集落の夜神楽",
+   "title_en": "Winter night: village yokagura",
+   "steps": [
+    {
+     "t": "18:00",
+     "x_ja": "観光協会で聞いた神楽宿へタクシーで",
+     "x_en": "Taxi to the kagura lodge the tourism office told you about"
+    },
+    {
+     "t": "19:00",
+     "x_ja": "参列者として座る",
+     "x_en": "Sit with the worshippers"
+    },
+    {
+     "t": "21:00",
+     "x_ja": "数番を見て、頼んでおいたタクシーで戻る",
+     "x_en": "Watch several dances and ride back in your pre-booked taxi"
+    }
+   ],
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/en/H30-01351.html",
+    "https://www.mlit.go.jp/tagengo-db/en/R1-01024.html"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-manai",
+   "name_ja": "真名井の滝",
+   "name_en": "Manai Falls",
+   "text_ja": "柱状節理の崖から落ちる滝を、ボートから見上げます。",
+   "text_en": "Look up at the falls from a boat beneath the basalt cliffs.",
+   "best_ja": "5月の午前",
+   "best_en": "May mornings",
+   "src": [
+    "https://www.jal.co.jp/ja-jp/ontrip/kyushu/17869301.html",
+    "https://watabi.org/articles/takachiho-guide"
+   ]
+  },
+  {
+   "id": "v-kunimi",
+   "name_ja": "国見ヶ丘",
+   "name_en": "Kunimigaoka",
+   "text_ja": "雲海と阿蘇の山並み。",
+   "text_en": "Cloud sea and the Aso range.",
+   "best_ja": "秋の日の出前後",
+   "best_en": "Autumn sunrise",
+   "src": [
+    "https://www.ana.co.jp/ja/fr/japan-travel-planner/miyazaki/0000016.html"
+   ]
+  },
+  {
+   "id": "v-bridge",
+   "name_ja": "高千穂鉄橋",
+   "name_en": "Takachiho Bridge",
+   "text_ja": "川面から105mの鉄橋の上で、カートが止まります。",
+   "text_en": "The cart stops on the bridge 105 m above the river.",
+   "best_ja": "晴れた昼",
+   "best_en": "Clear days",
+   "src": [
+    "https://travel.rakuten.co.jp/mytrip/howto/amaterasu-railway-guide"
+   ]
+  }
+ ],
+ "streets": [],
+ "baths": [],
+ "more_hour": [
+  {
+   "id": "mh-manai",
+   "text_ja": "遊歩道から真名井の滝を上から見下ろす。",
+   "text_en": "Look down on Manai Falls from the footpath.",
+   "src": [
+    "https://www.jal.co.jp/ja-jp/ontrip/kyushu/17869301.html"
+   ]
+  },
+  {
+   "id": "mh-cart",
+   "text_ja": "あまてらす鉄道のカート（往復約30分）。",
+   "text_en": "The Amaterasu Railway cart (about 30 min return).",
+   "src": [
+    "https://travel.rakuten.co.jp/mytrip/howto/amaterasu-railway-guide"
+   ]
+  },
+  {
+   "id": "mh-cha",
+   "text_ja": "「釜炒り茶」の茶葉を土産に（新茶は5月）。",
+   "text_en": "Take home some pan-fired tea.",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/common/001538006.docx"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-gorge",
+   "text_ja": "「高千穂峡」の遊歩道は坂と階段があり、ボート乗り場へも階段を下ります。",
+   "text_en": "The gorge path has slopes and steps, and the boat landing is down a flight of stairs.",
+   "src": [
+    "https://www.jal.co.jp/ja-jp/ontrip/kyushu/17869301.html",
+    "https://www.jeepe.jp/ja/articles/takachiho-gorge-miyazaki-1467"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

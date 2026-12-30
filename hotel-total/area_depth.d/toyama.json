@@ -1,0 +1,661 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "富山は富山湾に面した県都で、街の南東に立山連峰がそびえます。",
+  "北陸新幹線の富山駅から、路面電車が街なかへ、富山地方鉄道が立山・宇奈月温泉へ、JR高山本線が八尾へ出ます。",
+  "食は富山湾の白えびと寿司、ます寿司、昭和22年に生まれた富山ブラック。"
+ ],
+ "town_en": [
+  "Toyama is the prefectural capital on Toyama Bay, with the Tateyama range rising to the south-east.",
+  "From Toyama Station on the Hokuriku Shinkansen, trams run downtown, the Toyama Chiho Railway goes to Tateyama and Unazuki Onsen, and the JR Takayama Line to Yatsuo.",
+  "Eat Toyama Bay white shrimp and sushi, masu-zushi trout sushi and Toyama Black ramen, born in 1947."
+ ],
+ "sight_notes": {
+  "black": {
+   "tip_ja": "創業者が復興期の働く人の塩分補給に、ご飯のおかずになる濃い中華そばを考えたのが始まり。ライスと一緒に頼みます。",
+   "tip_en": "The founder created the salty, dark broth for post-war reconstruction workers, as a side dish for rice — order rice with it.",
+   "miss_ja": "西町本店は水曜休み（祝日の場合は翌日）。",
+   "miss_en": "The Nishicho main shop closes Wednesdays (next day if a holiday).",
+   "src": [
+    "https://www.nisicho-taiki.com/history/",
+    "https://toyama-stationcity.jp/shop/detail.php?id=83"
+   ]
+  },
+  "glass": {
+   "tip_ja": "富山地方鉄道の路面電車「グランドプラザ前」から徒歩約2分。",
+   "tip_en": "About 2 min on foot from the Grand Plaza-mae tram stop.",
+   "miss_ja": "年末年始（12月29日〜1月3日）と第1・第3水曜は休館。",
+   "miss_en": "Closed 29 Dec–3 Jan and on the 1st and 3rd Wednesdays.",
+   "src": [
+    "https://www.toyamashi-kankoukyoukai.jp/spot/toyama-glassart-museum/",
+    "https://www.jalan.net/kankou/spt_guide000000190938/"
+   ]
+  },
+  "toyamarche": {
+   "tip_ja": "のれん横丁の「氷見きときと寿し」は11:00〜21:00。",
+   "tip_en": "Himi Kitokito-zushi in the Noren Yokocho is open 11:00–21:00.",
+   "src": [
+    "https://www.toyamashi-kankoukyoukai.jp/spot/toyamarche/",
+    "https://kitokito.jp/shop/shop=35"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "tateyama",
+   "band": "day",
+   "area": "tateyama",
+   "name_ja": "立山黒部アルペンルート（室堂・雪の大谷）",
+   "name_en": "Tateyama Kurobe Alpine Route (Murodo, snow walls)",
+   "kind_label_ja": "山岳ルート",
+   "kind_label_en": "Mountain route",
+   "lat": 36.5768,
+   "lon": 137.5975,
+   "min": 56,
+   "what_ja": "ケーブルカーと高原バスで室堂へ。春は最高12mの雪の壁の間を歩く「雪の大谷ウォーク」。",
+   "what_en": "Cable car and highland bus up to Murodo; in spring, walk between snow walls up to 12 m high.",
+   "do_ja": [
+    "雪の大谷ウォーク（4月15日〜6月25日）",
+    "みくりが池"
+   ],
+   "do_en": [
+    "Snow-wall walk (15 Apr–25 Jun)",
+    "Mikurigaike pond"
+   ],
+   "route_ja": "電鉄富山駅から富山地方鉄道立山線で「立山」駅、立山ケーブルカーと立山高原バスを乗り継いで室堂",
+   "route_en": "Toyama Chiho Railway Tateyama Line from Dentetsu-Toyama to Tateyama, then the cable car and highland bus to Murodo",
+   "freq_ja": "電車は1時間に1本ほど",
+   "freq_en": "About one train an hour",
+   "last_ja": "2026年は4月15日〜11月30日。冬は閉鎖",
+   "last_en": "Open 15 Apr–30 Nov in 2026; closed in winter",
+   "cost_ja": "区間ごとの運賃（通し券あり）",
+   "cost_en": "Fares by section (through tickets available)",
+   "season_ja": "4〜6月（雪の大谷）、10月（紅葉）",
+   "season_en": "Apr–Jun (snow walls), Oct (colour)",
+   "src": [
+    "https://car.watch.impress.co.jp/docs/news/2101931.html",
+    "https://trepo.jp/select/327165/"
+   ]
+  },
+  {
+   "id": "unazuki",
+   "band": "day",
+   "area": "unazuki",
+   "name_ja": "宇奈月温泉と黒部峡谷トロッコ電車",
+   "name_en": "Unazuki Onsen and the Kurobe Gorge trolley train",
+   "kind_label_ja": "峡谷のトロッコ",
+   "kind_label_en": "Gorge railway",
+   "lat": 36.8146,
+   "lon": 137.5824,
+   "min": 70,
+   "what_ja": "宇奈月から黒部川のV字の峡谷をトロッコ電車でさかのぼります。",
+   "what_en": "Ride open trolley cars from Unazuki up the V-shaped Kurobe River gorge.",
+   "do_ja": [
+    "トロッコ電車",
+    "宇奈月温泉の日帰り入浴"
+   ],
+   "do_en": [
+    "The trolley train",
+    "A bath at Unazuki Onsen"
+   ],
+   "route_ja": "電鉄富山駅から富山地方鉄道本線で「宇奈月温泉」駅、トロッコの宇奈月駅へ徒歩",
+   "route_en": "Toyama Chiho Railway main line from Dentetsu-Toyama to Unazuki-Onsen, then walk to the trolley station",
+   "freq_ja": "1時間に1本ほど",
+   "freq_en": "About hourly",
+   "last_ja": "2026年は4月20日〜11月30日運行。9月末までは猫又駅で折り返し、10月から欅平まで",
+   "last_en": "Ran 20 Apr–30 Nov 2026; turned back at Nekomata until end of September, through to Keyakidaira from October",
+   "cost_ja": "猫又まで往復 大人2,820円",
+   "cost_en": "Return to Nekomata ¥2,820",
+   "season_ja": "4月下旬〜11月",
+   "season_en": "Late April to November",
+   "yen": 2820,
+   "src": [
+    "https://news.yahoo.co.jp/articles/d082598b6ca8eabc1e0067f2e84c8cefeb99a255",
+    "https://tetsudou-tabi.com/kurobe-gorge-railway/"
+   ]
+  },
+  {
+   "id": "takaoka",
+   "band": "30",
+   "area": "takaoka",
+   "name_ja": "高岡（国宝 瑞龍寺）",
+   "name_en": "Takaoka (Zuiryuji, National Treasure)",
+   "kind_label_ja": "前田家の禅寺",
+   "kind_label_en": "Maeda clan Zen temple",
+   "lat": 36.7354,
+   "lon": 137.0153,
+   "min": 20,
+   "what_ja": "加賀前田家の3代利常が、高岡城を築いた兄の利長を弔って建てた禅寺。山門・仏殿・法堂が国宝です。",
+   "what_en": "Zen temple built by Maeda Toshitsune for his brother Toshinaga, founder of Takaoka Castle; its gate, Buddha hall and lecture hall are National Treasures.",
+   "do_ja": [
+    "国宝の仏殿と回廊",
+    "冬の夜間拝観（別料金）"
+   ],
+   "do_en": [
+    "The National Treasure halls and cloister",
+    "Winter night viewing (extra fee)"
+   ],
+   "route_ja": "あいの風とやま鉄道で「高岡」駅、南口から徒歩約10分",
+   "route_en": "Ainokaze Toyama Railway to Takaoka, then about 10 min on foot from the south exit",
+   "freq_ja": "1時間に2〜3本",
+   "freq_en": "2–3 trains an hour",
+   "last_ja": "2月〜12月9日は16:30まで、12月10日〜1月は16:00まで",
+   "last_en": "Until 16:30 Feb–9 Dec; 16:00 from 10 Dec to January",
+   "cost_ja": "拝観 大人500円",
+   "cost_en": "Admission ¥500",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 500,
+   "src": [
+    "https://rurubu.jp/andmore/spot/80015793",
+    "https://www.takaoka.or.jp/blog/detail_138.html"
+   ]
+  },
+  {
+   "id": "iwase",
+   "band": "30",
+   "name_ja": "岩瀬（北前船の港町）",
+   "name_en": "Iwase (Kitamaebune port town)",
+   "kind_label_ja": "廻船問屋の町並み",
+   "kind_label_en": "Merchant-shipping street",
+   "lat": 36.7591,
+   "lon": 137.2306,
+   "min": 23,
+   "what_ja": "北前船の廻船問屋が並んだ港町。森家（重要文化財）は能登半島地震の影響で耐震工事の間休館中です。近くの富山港展望台は無料。",
+   "what_en": "Old port street of Kitamaebune shipping merchants. The Mori House (Important Cultural Property) is closed for quake-proofing after the 2024 Noto earthquake; the nearby Toyama Port observatory is free.",
+   "do_ja": [
+    "廻船問屋の町並み",
+    "富山港展望台（無料）"
+   ],
+   "do_en": [
+    "The merchant street",
+    "Toyama Port observatory (free)"
+   ],
+   "route_ja": "富山駅北口から富山地方鉄道富山港線（路面電車）で「東岩瀬」駅（約23分）、徒歩約10〜12分",
+   "route_en": "Toyama Chiho Railway Toyamako Line tram from the north side of Toyama Station to Higashi-Iwase (about 23 min), then 10–12 min on foot",
+   "freq_ja": "路面電車（本数は時刻表で確かめます）",
+   "freq_en": "Tram (check the timetable)",
+   "last_ja": "森家は当面休館",
+   "last_en": "Mori House closed for now",
+   "cost_ja": "電車 片道 数百円",
+   "cost_en": "Tram a few hundred yen",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.city.toyama.lg.jp/bunka/bunka/1010547/1010551/1007443.html",
+    "https://www.toyamashi-kankoukyoukai.jp/spot/morike/"
+   ]
+  },
+  {
+   "id": "yatsuo",
+   "band": "90",
+   "name_ja": "越中八尾（おわら風の盆）",
+   "name_en": "Etchu-Yatsuo (Owara Kaze-no-Bon)",
+   "kind_label_ja": "坂の町と踊り",
+   "kind_label_en": "Hillside town & dance",
+   "lat": 36.5786,
+   "lon": 137.1373,
+   "min": 30,
+   "what_ja": "毎年9月1〜3日、胡弓の音に合わせて編み笠の踊り手が坂の町を流す約300年続く祭り。20万人以上が訪れます。",
+   "what_en": "Every 1–3 September, hat-shrouded dancers drift through the hillside streets to the kokyu fiddle — a 300-year tradition drawing over 200,000.",
+   "do_ja": [
+    "町流し",
+    "有料の競演会"
+   ],
+   "do_en": [
+    "Street dancing",
+    "Ticketed stage shows"
+   ],
+   "route_ja": "JR高山本線で富山駅から「越中八尾」駅（約30分）",
+   "route_en": "JR Takayama Line from Toyama to Etchu-Yatsuo (about 30 min)",
+   "freq_ja": "1時間に1本ほど（祭りは臨時列車）",
+   "freq_en": "About hourly (extra trains at festival time)",
+   "last_ja": "祭りの夜は23時まで。雨で中断します",
+   "last_en": "Dancing until 23:00; stops for rain",
+   "cost_ja": "JR 片道 数百円",
+   "cost_en": "JR a few hundred yen",
+   "season_ja": "9月1〜3日",
+   "season_en": "1–3 September",
+   "src": [
+    "https://www.toyamashi-kankoukyoukai.jp/event/owara-kazenobon/",
+    "https://www.city.toyama.lg.jp/bunka/kanko/1010540/1005747.html"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "black-f",
+   "name_ja": "富山ブラック",
+   "name_en": "Toyama Black",
+   "what_ja": "真っ黒な醤油スープと粗びきこしょうのラーメン。",
+   "what_en": "Jet-black soy broth with coarse black pepper.",
+   "order_ja": "中華そば＋ライス",
+   "order_en": "Ramen with rice",
+   "where_ja": "西町大喜 西町本店・富山駅店",
+   "where_en": "Nishicho Taiki main shop or station branch",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.nisicho-taiki.com/history/",
+    "https://toyama-stationcity.jp/shop/detail.php?id=83"
+   ]
+  },
+  {
+   "id": "sushi",
+   "name_ja": "富山湾の寿司",
+   "name_en": "Toyama Bay sushi",
+   "what_ja": "富山湾の地魚の寿司。駅ナカの「氷見きときと寿し」で食べられます。",
+   "what_en": "Sushi of Toyama Bay fish, served in the station at Himi Kitokito-zushi.",
+   "order_ja": "地魚のにぎり",
+   "order_en": "Local-fish nigiri",
+   "where_ja": "とやマルシェの氷見きときと寿し",
+   "where_en": "Himi Kitokito-zushi, Toyamarche",
+   "season_ja": "冬は寒ブリ",
+   "season_en": "Winter yellowtail",
+   "src": [
+    "https://kitokito.jp/shop/shop=35",
+    "https://www.toyamashi-kankoukyoukai.jp/spot/toyamarche/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "taiki",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "西町大喜 西町本店",
+   "name_en": "Nishicho Taiki (main shop)",
+   "why_ja": "昭和22年（1947年）創業、富山ブラックの元祖。",
+   "why_en": "The originator of Toyama Black, founded in 1947.",
+   "order_ja": "中華そば",
+   "order_en": "Chuka soba",
+   "hours_ja": "11:00〜20:00",
+   "hours_en": "11:00–20:00",
+   "closed_ja": "水曜（祝日の場合は翌日）",
+   "station_ja": "市内電車「西町」停留場のそば（太田口通り）",
+   "station_en": "By the Nishicho tram stop",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.nisicho-taiki.com/history/",
+    "https://toyama-stationcity.jp/shop/detail.php?id=83"
+   ]
+  },
+  {
+   "id": "kitokito",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "氷見きときと寿し（とやマルシェ店）",
+   "name_en": "Himi Kitokito-zushi (Toyamarche)",
+   "why_ja": "富山駅の中で富山湾の魚の回転寿司。",
+   "why_en": "Conveyor sushi of Toyama Bay fish inside the station.",
+   "order_ja": "地魚のにぎり",
+   "order_en": "Local-fish nigiri",
+   "hours_ja": "11:00〜21:00",
+   "hours_en": "11:00–21:00",
+   "station_ja": "富山駅 とやマルシェ のれん横丁",
+   "station_en": "Toyamarche Noren Yokocho, Toyama Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://kitokito.jp/shop/shop=35"
+   ]
+  },
+  {
+   "id": "marche",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "きときと市場 とやマルシェ",
+   "name_en": "Toyamarche",
+   "why_ja": "ます寿司や白えびの土産が揃う駅ナカの市場。",
+   "why_en": "In-station market for masu-zushi and white-shrimp souvenirs.",
+   "order_ja": "ます寿司、白えびせんべい",
+   "order_en": "Masu-zushi; white-shrimp crackers",
+   "hours_ja": "物販 9:00〜20:30",
+   "hours_en": "Shops 9:00–20:30",
+   "closed_ja": "不定休",
+   "station_ja": "富山駅直結",
+   "station_en": "Inside Toyama Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.toyamashi-kankoukyoukai.jp/spot/toyamarche/",
+    "https://rurubu.jp/andmore/spot/80015761"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "yukinootani",
+   "months": [
+    4,
+    5,
+    6
+   ],
+   "name_ja": "雪の大谷ウォーク",
+   "name_en": "Snow-wall walk",
+   "when_ja": "4月中旬〜6月下旬（2026年は4月15日〜6月25日、9:30〜15:00）",
+   "when_en": "Mid-April to late June (15 Apr–25 Jun 2026, 9:30–15:00)",
+   "what_ja": "室堂の最高12mの雪の壁の間を歩きます。",
+   "what_en": "Walk between snow walls up to 12 m high at Murodo.",
+   "src": [
+    "https://car.watch.impress.co.jp/docs/news/2101931.html",
+    "https://trepo.jp/select/327165/"
+   ]
+  },
+  {
+   "id": "owara",
+   "months": [
+    9
+   ],
+   "name_ja": "おわら風の盆",
+   "name_en": "Owara Kaze-no-Bon",
+   "when_ja": "毎年9月1〜3日（1・2日17:00〜23:00、3日19:00〜23:00）",
+   "when_en": "1–3 September (17:00–23:00 on 1st–2nd, 19:00–23:00 on 3rd)",
+   "what_ja": "八尾の坂の町を踊り手が流します。",
+   "what_en": "Dancers drift through Yatsuo's hillside streets.",
+   "src": [
+    "https://www.toyamashi-kankoukyoukai.jp/event/owara-kazenobon/",
+    "https://www.city.toyama.lg.jp/bunka/kanko/1010540/1005747.html"
+   ]
+  },
+  {
+   "id": "trolley",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11
+   ],
+   "name_ja": "黒部峡谷トロッコ電車",
+   "name_en": "Kurobe Gorge trolley train",
+   "when_ja": "4月下旬〜11月30日",
+   "when_en": "Late April to 30 November",
+   "what_ja": "峡谷の新緑と紅葉の季節。",
+   "what_en": "Green gorge in spring, colour in autumn.",
+   "src": [
+    "https://news.yahoo.co.jp/articles/d082598b6ca8eabc1e0067f2e84c8cefeb99a255"
+   ]
+  },
+  {
+   "id": "closed",
+   "months": [
+    12,
+    1
+   ],
+   "name_ja": "アルペンルートの冬季閉鎖",
+   "name_en": "Alpine Route winter closure",
+   "when_ja": "12月〜4月中旬",
+   "when_en": "December to mid-April",
+   "what_ja": "全区間が閉鎖。冬は街で寒ブリと寿司を。",
+   "what_en": "The whole route closes; stay in town for winter seafood.",
+   "src": [
+    "https://trepo.jp/select/327165/"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "morike",
+   "text_ja": "岩瀬の北前船廻船問屋 森家は、能登半島地震のあとの耐震補強工事のため当面休館です。",
+   "text_en": "Iwase's Mori House is closed for quake-proofing work after the Noto earthquake.",
+   "src": [
+    "https://www.city.toyama.lg.jp/bunka/bunka/1010547/1010551/1007443.html",
+    "https://www.toyamashi-kankoukyoukai.jp/spot/morike/"
+   ]
+  },
+  {
+   "id": "alp-winter",
+   "text_ja": "立山黒部アルペンルートは12月〜4月中旬は冬季閉鎖で、全区間通れません。",
+   "text_en": "The Tateyama Kurobe Alpine Route is closed from December to mid-April.",
+   "src": [
+    "https://trepo.jp/select/327165/"
+   ]
+  },
+  {
+   "id": "trolley-section",
+   "text_ja": "黒部峡谷トロッコ電車は2024年の地震の影響で、2026年は9月末まで猫又駅折り返しでした。乗る区間を確かめます。",
+   "text_en": "After the 2024 earthquake the Kurobe trolley turned back at Nekomata until end of September 2026 — check how far it runs.",
+   "src": [
+    "https://news.yahoo.co.jp/articles/d082598b6ca8eabc1e0067f2e84c8cefeb99a255",
+    "https://tetsudou-tabi.com/kurobe-gorge-railway/"
+   ]
+  },
+  {
+   "id": "owara-car",
+   "text_ja": "おわら風の盆の日は八尾の町に交通規制があり、臨時駐車場は1台3,000円。電車で行きます。",
+   "text_en": "Owara days bring road closures in Yatsuo and ¥3,000 temporary parking — go by train.",
+   "src": [
+    "https://www.toyamashi-kankoukyoukai.jp/event/owara-kazenobon/"
+   ]
+  },
+  {
+   "id": "taiki-wed",
+   "text_ja": "西町大喜の本店は水曜休み。",
+   "text_en": "Nishicho Taiki's main shop closes on Wednesdays.",
+   "src": [
+    "https://toyama-stationcity.jp/shop/detail.php?id=83"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "乗り継ぎの半日",
+   "title_en": "Half day between trains",
+   "steps": [
+    {
+     "t": "11:00",
+     "x_ja": "路面電車で西町大喜の富山ブラック",
+     "x_en": "Tram to Nishicho Taiki for Toyama Black"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "グランドプラザ前のガラス美術館",
+     "x_en": "Glass Art Museum by Grand Plaza-mae"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "とやマルシェでます寿司を土産に",
+     "x_en": "Masu-zushi souvenirs at Toyamarche"
+    }
+   ],
+   "src": [
+    "https://toyama-stationcity.jp/shop/detail.php?id=83",
+    "https://www.toyamashi-kankoukyoukai.jp/spot/toyama-glassart-museum/",
+    "https://www.toyamashi-kankoukyoukai.jp/spot/toyamarche/"
+   ]
+  },
+  {
+   "id": "alpine",
+   "kind": "full",
+   "title_ja": "雪の大谷の1日",
+   "title_en": "Snow-wall day",
+   "steps": [
+    {
+     "t": "7:00",
+     "x_ja": "電鉄富山駅から立山線",
+     "x_en": "Tateyama Line from Dentetsu-Toyama"
+    },
+    {
+     "t": "8:30",
+     "x_ja": "立山ケーブルカーと高原バス",
+     "x_en": "Cable car and highland bus"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "室堂で雪の大谷ウォーク",
+     "x_en": "Snow-wall walk at Murodo"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "富山に戻り、寿司",
+     "x_en": "Back to Toyama for sushi"
+    }
+   ],
+   "src": [
+    "https://car.watch.impress.co.jp/docs/news/2101931.html",
+    "https://trepo.jp/select/327165/",
+    "https://kitokito.jp/shop/shop=35"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日",
+   "title_en": "Rainy day",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "ガラス美術館",
+     "x_en": "Glass Art Museum"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "富山ブラック",
+     "x_en": "Toyama Black"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "駅ナカのとやマルシェ",
+     "x_en": "Toyamarche in the station"
+    }
+   ],
+   "src": [
+    "https://www.toyamashi-kankoukyoukai.jp/spot/toyama-glassart-museum/",
+    "https://www.nisicho-taiki.com/history/",
+    "https://www.toyamashi-kankoukyoukai.jp/spot/toyamarche/"
+   ]
+  },
+  {
+   "id": "owara-night",
+   "kind": "night",
+   "title_ja": "おわらの夜（9月1〜3日）",
+   "title_en": "Owara night (1–3 Sep)",
+   "steps": [
+    {
+     "t": "16:00",
+     "x_ja": "JR高山本線で越中八尾",
+     "x_en": "JR Takayama Line to Etchu-Yatsuo"
+    },
+    {
+     "t": "17:00",
+     "x_ja": "坂の町を歩き、町流しを待つ",
+     "x_en": "Walk the slopes, wait for the dancers"
+    },
+    {
+     "t": "21:00",
+     "x_ja": "夜更けの静かな町流し",
+     "x_en": "The quieter late-night dancing"
+    },
+    {
+     "t": "23:00",
+     "x_ja": "臨時列車で富山へ",
+     "x_en": "Extra train back to Toyama"
+    }
+   ],
+   "src": [
+    "https://www.toyamashi-kankoukyoukai.jp/event/owara-kazenobon/",
+    "https://www.city.toyama.lg.jp/bunka/kanko/1010540/1005747.html"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-murodo",
+   "name_ja": "室堂の雪の大谷",
+   "name_en": "Murodo snow walls",
+   "text_ja": "最高12mの雪の壁。",
+   "text_en": "Snow walls up to 12 m.",
+   "best_ja": "4月中旬〜5月",
+   "best_en": "Mid-April to May",
+   "src": [
+    "https://car.watch.impress.co.jp/docs/news/2101931.html"
+   ]
+  },
+  {
+   "id": "v-kurobe",
+   "name_ja": "黒部峡谷",
+   "name_en": "Kurobe Gorge",
+   "text_ja": "トロッコ電車から見るV字の峡谷。",
+   "text_en": "The V-shaped gorge from the trolley train.",
+   "best_ja": "10〜11月の紅葉",
+   "best_en": "Autumn colour, Oct–Nov",
+   "src": [
+    "https://tetsudou-tabi.com/kurobe-gorge-railway/"
+   ]
+  },
+  {
+   "id": "v-owara",
+   "name_ja": "八尾の町流し",
+   "name_en": "Yatsuo street dancing",
+   "text_ja": "ぼんぼりの灯る坂道を流す踊り手。",
+   "text_en": "Dancers on lantern-lit slopes.",
+   "best_ja": "9月1〜3日の深夜",
+   "best_en": "Late nights, 1–3 Sep",
+   "src": [
+    "https://www.toyamashi-kankoukyoukai.jp/event/owara-kazenobon/"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "noren",
+   "name_ja": "とやマルシェ のれん横丁",
+   "name_en": "Toyamarche Noren Yokocho",
+   "text_ja": "富山駅の中の飲食の小路。寿司・白えび・富山ブラックの店が並びます。",
+   "text_en": "The station's dining alley: sushi, white shrimp and Toyama Black.",
+   "src": [
+    "https://www.toyamashi-kankoukyoukai.jp/spot/toyamarche/",
+    "https://kitokito.jp/shop/shop=35",
+    "https://toyama-stationcity.jp/shop/detail.php?id=83"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-black",
+   "text_ja": "路面電車で西町へ、富山ブラックとライス。",
+   "text_en": "Tram to Nishicho for Toyama Black and rice.",
+   "src": [
+    "https://toyama-stationcity.jp/shop/detail.php?id=83"
+   ]
+  },
+  {
+   "id": "mh-glass",
+   "text_ja": "ガラス美術館の常設展（一般200円）。",
+   "text_en": "Glass museum permanent galleries (¥200).",
+   "src": [
+    "https://www.toyamashi-kankoukyoukai.jp/spot/toyama-glassart-museum/"
+   ]
+  },
+  {
+   "id": "mh-sushi",
+   "text_ja": "駅のとやマルシェで富山湾の寿司。",
+   "text_en": "Toyama Bay sushi in the station.",
+   "src": [
+    "https://kitokito.jp/shop/shop=35"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-tram",
+   "text_ja": "富山の路面電車は富山駅の高架下から乗れ、ガラス美術館へは「グランドプラザ前」から徒歩約2分。",
+   "text_en": "Trams leave from under Toyama Station; the glass museum is 2 min from Grand Plaza-mae.",
+   "src": [
+    "https://www.toyamashi-kankoukyoukai.jp/spot/toyama-glassart-museum/"
+   ]
+  },
+  {
+   "id": "acc-murodo",
+   "text_ja": "雪の大谷ウォークは9:30〜15:00。雪の上を歩くので滑りにくい靴で。",
+   "text_en": "The snow-wall walk runs 9:30–15:00 on packed snow — wear grippy shoes.",
+   "src": [
+    "https://trepo.jp/select/327165/"
+   ]
+  }
+ ]
+}

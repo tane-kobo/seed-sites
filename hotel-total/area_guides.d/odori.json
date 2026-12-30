@@ -1,0 +1,198 @@
+{
+ "tagline_ja": "札幌の真ん中の公園の街。テレビ塔、時計台、赤れんが庁舎、雪まつりの会場",
+ "tagline_en": "Sapporo's central park district — the TV Tower, Clock Tower, red-brick government office and the Snow Festival grounds",
+ "intro_ja": "大通は札幌の中心で、東西約1.5kmの大通公園を軸に、テレビ塔、時計台、2025年に改修を終えた赤れんが庁舎が歩いて回れる範囲にあります。地下鉄3線が交わる大通駅から、札幌駅へもすすきのへも地下通路で行けます。2月の雪まつり、夏のビアガーデン、秋のオータムフェストの会場です。",
+ "intro_en": "Odori is the heart of Sapporo: the 1.5 km Odori Park runs east–west past the TV Tower, the Clock Tower and the red-brick former government office (reopened in 2025 after renovation), all within walking distance. Odori Station, where three subway lines meet, connects underground to both Sapporo Station and Susukino. The park hosts the Snow Festival in February, beer gardens in summer and the Autumn Fest.",
+ "known_for": [
+  "history",
+  "shopping",
+  "dining",
+  "local-life"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "moderate",
+  "night": "lively",
+  "best_time_ja": "2月の雪まつり、7〜8月のビアガーデン、9月のオータムフェスト、11〜12月のクリスマス市",
+  "best_time_en": "The Snow Festival in February, beer gardens in July–August, Autumn Fest in September, the Christmas market in November–December"
+ },
+ "stay_if_ja": "札幌駅・すすきののどちらにも地下で歩いて出たい人。地下鉄3線で動きたい人",
+ "stay_if_en": "You want to walk underground to both Sapporo Station and Susukino, with three subway lines on the doorstep",
+ "skip_if_ja": "空港の列車にすぐ乗りたい人（快速エアポートは札幌駅から。大通から地下鉄で1駅）",
+ "skip_if_en": "You want to step straight onto the airport train — the Rapid Airport leaves from Sapporo Station, one subway stop away",
+ "highlights": [
+  {
+   "id": "park",
+   "name_ja": "大通公園",
+   "name_en": "Odori Park",
+   "type": "sight",
+   "desc_ja": "西1丁目から西12丁目まで約1.5km続く公園。丁目ごとに花壇・噴水・彫刻があり、季節の祭りの会場になります。",
+   "desc_en": "A 1.5 km park from West 1 to West 12, with flower beds, fountains and sculptures block by block — the stage for the city's seasonal festivals.",
+   "mins": 45,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "5月のライラック、2月の雪まつり",
+   "when_en": "Lilacs in May; the Snow Festival in February",
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
+   "commons_query": "Odori Park Sapporo",
+   "wikipedia_en": "Ōdōri Park",
+   "lat": 43.0597,
+   "lon": 141.3468
+  },
+  {
+   "id": "tvtower",
+   "name_ja": "さっぽろテレビ塔",
+   "name_en": "Sapporo TV Tower",
+   "type": "sight",
+   "desc_ja": "大通公園の東端に立つ塔。地上約90mの展望台から、公園が西へまっすぐ延びるのを見下ろします。",
+   "desc_en": "The tower at the park's east end; its deck about 90 m up looks straight down the length of the park to the west.",
+   "mins": 40,
+   "cost_ja": "大人1,200円",
+   "cost_en": "Adults ¥1,200",
+   "fee": 1200,
+   "when_ja": "9:00〜22:00（最終入場21:50）",
+   "when_en": "9:00–22:00 (last entry 21:50)",
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "night"
+   ],
+   "commons_query": "Sapporo TV Tower",
+   "wikipedia_en": "Sapporo TV Tower",
+   "lat": 43.0611,
+   "lon": 141.3564
+  },
+  {
+   "id": "tokeidai",
+   "name_ja": "札幌市時計台",
+   "name_en": "Sapporo Clock Tower",
+   "type": "culture",
+   "desc_ja": "1878年に札幌農学校の演武場として建った木造の建物。今も時計が鐘で時を打ちます。",
+   "desc_en": "A wooden drill hall built for the Sapporo Agricultural College in 1878; its clock still strikes the hours.",
+   "mins": 30,
+   "cost_ja": "大人200円前後（公式で確認）",
+   "cost_en": "About ¥200 adults (check)",
+   "when_ja": "8:45〜17:10、月曜休み",
+   "when_en": "8:45–17:10; closed Mondays",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Sapporo Clock Tower",
+   "wikipedia_en": "Sapporo Clock Tower",
+   "lat": 43.0626,
+   "lon": 141.3536
+  },
+  {
+   "id": "akarenga",
+   "name_ja": "北海道庁旧本庁舎（赤れんが庁舎）",
+   "name_en": "Former Hokkaido Government Office (Akarenga)",
+   "type": "culture",
+   "desc_ja": "1888年の赤れんがの庁舎。改修を終えて2025年7月25日に再開し、北海道の歴史の展示と庭があります。",
+   "desc_en": "The 1888 red-brick government building, reopened on 25 July 2025 after renovation, with exhibits on Hokkaido's history and a garden.",
+   "mins": 60,
+   "cost_ja": "一般300円、高校・大学生200円、中学生以下無料",
+   "cost_en": "¥300 adults, ¥200 students, free for under-16s",
+   "fee": 300,
+   "when_ja": "8:45〜21:00。12月29日〜1月3日休み",
+   "when_en": "8:45–21:00; closed 29 Dec–3 Jan",
+   "book": "no",
+   "tags": [
+    "rainy_day"
+   ],
+   "commons_query": "Former Hokkaido Government Office Building",
+   "wikipedia_en": "Former Hokkaidō Government Office Building",
+   "lat": 43.0636,
+   "lon": 141.348
+  },
+  {
+   "id": "shiryokan",
+   "name_ja": "札幌市資料館（旧札幌控訴院）",
+   "name_en": "Sapporo City Archive Museum (former Court of Appeals)",
+   "type": "culture",
+   "desc_ja": "大通公園の西端に建つ1926年の石造りの旧控訴院。入館無料で、法廷の再現と札幌の歴史の展示があります。",
+   "desc_en": "The 1926 stone Court of Appeals at the west end of the park; free, with a reconstructed courtroom and city-history displays.",
+   "mins": 30,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "9:00〜19:00、月曜休み",
+   "when_en": "9:00–19:00; closed Mondays",
+   "book": "no",
+   "tags": [
+    "rainy_day"
+   ],
+   "commons_query": "Sapporo City Archive Museum",
+   "wikipedia_en": "Sapporo City Archive Museum",
+   "lat": 43.0594,
+   "lon": 141.3378
+  },
+  {
+   "id": "nijo",
+   "name_ja": "二条市場",
+   "name_en": "Nijo Market",
+   "type": "shopping",
+   "desc_ja": "大通の東、創成川沿いの市場。鮮魚店と、朝から開く海鮮丼の食堂が並びます。",
+   "desc_en": "A market by the Sosei River east of Odori, with fishmongers and diners serving seafood bowls from breakfast time.",
+   "mins": 45,
+   "cost_ja": "海鮮丼 2,000〜5,000円ほど",
+   "cost_en": "Seafood bowls about ¥2,000–5,000",
+   "when_ja": "朝7時台から昼過ぎ",
+   "when_en": "From about 7am to early afternoon",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Nijo Market Sapporo",
+   "wikipedia_en": "Nijō Market",
+   "lat": 43.0573,
+   "lon": 141.3567
+  }
+ ],
+ "half_day": [
+  1,
+  2,
+  3
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   2500
+  ],
+  "dinner": [
+   2500,
+   6000
+  ],
+  "drink": [
+   500,
+   900
+  ],
+  "cafe": [
+   500,
+   1000
+  ]
+ },
+ "local_take_ja": "冬は地下歩行空間のチ・カ・ホとポールタウンで札幌駅からすすきのまで地上に出ずに移動できます。雪まつりの週は大通周辺の宿から満室になります。",
+ "local_take_en": "In winter, the Chi-Ka-Ho and Pole Town underground walkways connect Sapporo Station to Susukino. During Snow Festival week, hotels around Odori fill first.",
+ "good_to_know_ja": [
+  "時計台と札幌市資料館は月曜休み",
+  "赤れんが庁舎は2025年7月に再開。21時まで開いています"
+ ],
+ "good_to_know_en": [
+  "The Clock Tower and the City Archive Museum close on Mondays",
+  "The red-brick office reopened in July 2025 and stays open until 21:00"
+ ],
+ "sources": [
+  "https://www.walkerplus.com/spot/ar0101s03872/price.html",
+  "https://www.sapporo.travel/news/akarengagovernment-renewal/",
+  "https://www.city.sapporo.jp/ncms/reiki/d1w_reiki/H410901010011/H410901010011_j.html",
+  "https://www.city.sapporo.jp/shimin/bunka/sapporoshishiryokan/shiryokan.html",
+  "https://www.ana.co.jp/ja/hk/japan-travel-planner/hokkaido/0000003.html",
+  "https://www.visit-hokkaido.jp/etabigift/shop/detail_12631.html"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

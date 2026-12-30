@@ -1,0 +1,1335 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "京都の西の端、大堰川（保津川）に渡月橋がかかる景勝地。JR嵯峨野線の嵯峨嵐山駅、嵐電の嵐山駅、川の南の阪急嵐山駅の3つの駅があります。",
+  "北の嵯峨野へは竹林の小径から常寂光寺・祇王寺・あだし野念仏寺と小倉山のふもとを歩き、東の嵯峨には大覚寺と大沢池。夏は鵜飼、秋は竹林のライトアップ「嵐山月灯路」。",
+  "食は、天龍寺の塔頭にある嵯峨最古の湯豆腐の店・西山艸堂、安政年間創業の嵯峨豆腐 森嘉、渡月橋北詰の琴きき茶屋の桜餅、明治41年創業の老松の夏柑糖。"
+ ],
+ "town_en": [
+  "Kyoto's western edge, where Togetsukyo bridge crosses the Oi (Hozu) river. Three stations serve it: JR Saga-Arashiyama, Randen Arashiyama and, south of the river, Hankyu Arashiyama.",
+  "North into Sagano, walk from the bamboo grove past Jojakkoji, Gioji and Adashino Nenbutsuji below Mt Ogura; east lies Daikakuji and Osawa Pond. Cormorant fishing in summer; the bamboo light-up 'Arashiyama Tsukitouro' in autumn.",
+  "Eat yudofu at Nishiyama Sodo, Saga's oldest tofu restaurant inside a Tenryuji sub-temple; tofu from Morika (founded in the Ansei era); sakura-mochi at Kotokiki Chaya by the bridge; and Oimatsu's natsukanto citrus jelly (since 1908)."
+ ],
+ "sight_notes": {
+  "bamboo": {
+   "tip_ja": "9月30日〜11月8日（2026年）の夜は「嵐山月灯路」で竹林の小径がライトアップされます（18:00〜21:00、当日券1,500円・現金のみ）。",
+   "tip_en": "From 30 Sep to 8 Nov (2026) the bamboo path is lit for 'Arashiyama Tsukitouro' (18:00–21:00; same-day tickets ¥1,500, cash only).",
+   "miss_ja": "竹林を抜けて大河内山荘・常寂光寺へ北に歩くと、人がぐっと減ります。",
+   "miss_en": "Keep walking north past Okochi Sanso to Jojakkoji and the crowds fall away.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=5579",
+    "https://watabi.org/articles/arashiyama-tsukitouro-guide"
+   ]
+  },
+  "tenryuji": {
+   "tip_ja": "塔頭の妙智院には嵯峨で最古といわれる湯豆腐の店「西山艸堂」があります（水曜休み）。",
+   "tip_en": "Its sub-temple Myochiin houses Nishiyama Sodo, said to be Saga's oldest yudofu restaurant (closed Wednesdays).",
+   "miss_ja": "南隣の塔頭・宝厳院の「獅子吼の庭」は春と秋だけ公開されます。",
+   "miss_en": "The neighbouring sub-temple Hogonin opens its Shishiku garden only in spring and autumn.",
+   "src": [
+    "https://www.walkerplus.com/article/203185/",
+    "https://allabout.co.jp/gm/gc/479469/"
+   ]
+  },
+  "togetsukyo": {
+   "tip_ja": "7月1日〜9月23日（2026年）は大堰川で鵜飼があり、乗合船は1時間で大人3,000円です。",
+   "tip_en": "From 1 July to 23 September (2026) there is cormorant fishing on the river; shared boats cost ¥3,000 for an hour.",
+   "miss_ja": "北詰の西角に、餡を入れない道明寺餅を桜の葉2枚ではさんだ桜餅の琴きき茶屋があります。",
+   "miss_en": "On the bridge's northwest corner, Kotokiki Chaya sells sakura-mochi — plain domyoji rice cake between two cherry leaves.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4927",
+    "https://rurubu.jp/andmore/spot/80027200"
+   ]
+  },
+  "torokko": {
+   "tip_ja": "今の車両は2026年12月29日で引退。新しい列車は2027年3月1日からの予定で、新料金は1,500円と報じられています。",
+   "tip_en": "The current trains retired on 29 December 2026; new trains are due from 1 March 2027, with a reported fare of ¥1,500.",
+   "miss_ja": "トロッコのない冬は、JRで亀岡へ行き保津川下りで嵐山へ下る（冬も1日4便）手があります。",
+   "miss_en": "With no torokko in winter, take JR to Kameoka and ride the Hozugawa boats back down (four boats a day even in winter).",
+   "src": [
+    "https://www.westjr.co.jp/press/article/2026/11/25/items/261125_00_press_saganotorokko_lastrun.pdf",
+    "https://tinpanblog.com/?p=82278",
+    "https://rurubu.jp/andmore/spot/80027551"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "jojakkoji",
+   "band": "walk",
+   "name_ja": "常寂光寺",
+   "name_en": "Jojakkoji",
+   "short_ja": "小倉山の斜面の紅葉の寺",
+   "short_en": "Maple-covered temple on Mt Ogura",
+   "kind_label_ja": "寺",
+   "kind_label_en": "Temple",
+   "lat": 35.0157,
+   "lon": 135.6696,
+   "min": 15,
+   "what_ja": "小倉山の斜面に建つ寺で、石段を上ると多宝塔の上から嵯峨野を見下ろせます。紅葉は例年11月中旬〜下旬。",
+   "what_en": "A temple on the slopes of Mt Ogura; climb past the two-storey pagoda for a view over Sagano. Autumn colour usually peaks mid to late November.",
+   "do_ja": [
+    "多宝塔の上から嵯峨野を見る",
+    "苔の参道"
+   ],
+   "do_en": [
+    "Look over Sagano from beside the pagoda",
+    "The mossy approach"
+   ],
+   "route_ja": "JR嵯峨嵐山駅から徒歩約15分",
+   "route_en": "About 15 min on foot from JR Saga-Arashiyama",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "9:00〜17:00（受付16:30まで）",
+   "last_en": "9:00–17:00 (last entry 16:30)",
+   "cost_ja": "500円",
+   "cost_en": "¥500",
+   "yen": 500,
+   "season_ja": "紅葉（11月中旬〜下旬）",
+   "season_en": "Autumn colour (mid–late Nov)",
+   "src": [
+    "https://koyo.walkerplus.com/detail/ar0726e13149/data.html",
+    "https://ja.kyoto.travel/flower/momiji/single.php?flower_id=1227",
+    "https://weathernews.jp/koyo/spot/26134/"
+   ]
+  },
+  {
+   "id": "gioji",
+   "band": "walk",
+   "name_ja": "祇王寺",
+   "name_en": "Gioji",
+   "short_ja": "平家物語の苔の庵",
+   "short_en": "A moss-garden hermitage from the Tale of the Heike",
+   "kind_label_ja": "寺",
+   "kind_label_en": "Temple",
+   "lat": 35.0213,
+   "lon": 135.6673,
+   "min": 20,
+   "what_ja": "平清盛に愛された白拍子・祇王が出家して暮らしたと平家物語に語られる小さな寺。20〜30種類の苔の庭と、竹林に囲まれた草庵です。",
+   "what_en": "A tiny temple where, in the Tale of the Heike, the dancer Gio retired after losing Taira no Kiyomori's favour; a thatched hut ringed by bamboo and a garden of 20–30 kinds of moss.",
+   "do_ja": [
+    "苔の庭",
+    "竹林に囲まれた草庵"
+   ],
+   "do_en": [
+    "The moss garden",
+    "The thatched hut in the bamboo"
+   ],
+   "route_ja": "JR嵯峨嵐山駅・嵐電嵐山駅から徒歩約20分",
+   "route_en": "About 20 min on foot from JR Saga-Arashiyama or Randen Arashiyama",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "9:00〜16:30（閉門16:50）、12月31日は15:00まで",
+   "last_en": "9:00–16:30 (gate closes 16:50); to 15:00 on 31 Dec",
+   "cost_ja": "大人300円（大覚寺との共通券600円）",
+   "cost_en": "¥300 (combined ticket with Daikakuji ¥600)",
+   "yen": 300,
+   "season_ja": "青もみじ（6〜7月）、紅葉（11月）",
+   "season_en": "Green maples (Jun–Jul), autumn colour (Nov)",
+   "src": [
+    "https://allabout.co.jp/gm/gc/479469/",
+    "https://www.mlit.go.jp/tagengo-db/en/R2-01525.html",
+    "https://rurubu.jp/andmore/article/7872"
+   ]
+  },
+  {
+   "id": "adashino",
+   "band": "walk",
+   "name_ja": "あだし野念仏寺",
+   "name_en": "Adashino Nenbutsuji",
+   "short_ja": "8000体の石仏",
+   "short_en": "8,000 stone Buddhas",
+   "kind_label_ja": "寺",
+   "kind_label_en": "Temple",
+   "lat": 35.0249,
+   "lon": 135.6647,
+   "min": 25,
+   "what_ja": "風葬の地だったあだし野に残された約8000体の石仏・石塔を集めた寺。境内の裏手に竹林の小道があります。",
+   "what_en": "A temple gathering some 8,000 stone Buddhas and stupas from Adashino, once a burial ground; a small bamboo path lies behind it.",
+   "do_ja": [
+    "西院の河原の石仏",
+    "裏手の竹林"
+   ],
+   "do_en": [
+    "The field of stone Buddhas",
+    "The bamboo path behind"
+   ],
+   "route_ja": "JR嵯峨嵐山駅から嵯峨鳥居本へ徒歩約25分",
+   "route_en": "About 25 min on foot from JR Saga-Arashiyama toward Saga-Toriimoto",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "9:00〜16:30（12〜2月は15:30まで）",
+   "last_en": "9:00–16:30 (to 15:30 Dec–Feb)",
+   "cost_ja": "大人500円",
+   "cost_en": "¥500",
+   "yen": 500,
+   "season_ja": "千灯供養（8月下旬）",
+   "season_en": "Sento Kuyo candle rite (late Aug)",
+   "src": [
+    "https://www.gltjp.com/zh-hans/directory/item/15371/",
+    "https://ja.kyoto.travel/event/single.php?event_id=4724"
+   ]
+  },
+  {
+   "id": "daikakuji",
+   "band": "walk",
+   "name_ja": "大覚寺と大沢池",
+   "name_en": "Daikakuji & Osawa Pond",
+   "short_ja": "嵯峨天皇の離宮の池",
+   "short_en": "Emperor Saga's villa pond",
+   "kind_label_ja": "寺・池",
+   "kind_label_en": "Temple & pond",
+   "lat": 35.0279,
+   "lon": 135.6782,
+   "min": 20,
+   "what_ja": "嵯峨天皇の離宮が寺になった門跡寺院。大沢池は昔から月見の名所です。2026年4月から料金が大沢池エリアとお堂エリアに分かれました。",
+   "what_en": "A former imperial villa of Emperor Saga turned into a temple; its Osawa Pond has long been a moon-viewing spot. Since April 2026 the pond and the halls are ticketed separately.",
+   "do_ja": [
+    "大沢池を一周",
+    "宸殿の廊下"
+   ],
+   "do_en": [
+    "Walk around Osawa Pond",
+    "The Shinden hall corridors"
+   ],
+   "route_ja": "JR嵯峨嵐山駅から北へ徒歩約20分、または京都バスで「大覚寺」",
+   "route_en": "About 20 min on foot north of JR Saga-Arashiyama, or Kyoto Bus to Daikakuji",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "9:00〜17:00（受付16:30まで）",
+   "last_en": "9:00–17:00 (last entry 16:30)",
+   "cost_ja": "大沢池エリア500円、お堂エリア800円",
+   "cost_en": "Pond area ¥500, halls ¥800",
+   "yen": 800,
+   "season_ja": "桜（4月上旬）、観月（9〜10月）",
+   "season_en": "Cherry blossom (early April), moon viewing (Sep–Oct)",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80027222/",
+    "https://ja.kyoto.travel/flower/sakura/single.php?flower_id=1123"
+   ]
+  },
+  {
+   "id": "hogonin",
+   "band": "walk",
+   "name_ja": "宝厳院（獅子吼の庭）",
+   "name_en": "Hogonin (Shishiku Garden)",
+   "short_ja": "春と秋だけ開く庭",
+   "short_en": "A garden open only spring and autumn",
+   "kind_label_ja": "寺・庭",
+   "kind_label_en": "Temple garden",
+   "lat": 35.0148,
+   "lon": 135.6758,
+   "min": 5,
+   "what_ja": "天龍寺の塔頭で、カエデと苔の回遊式庭園「獅子吼の庭」は春と秋の特別公開のときだけ入れます。11月中旬〜12月上旬は夜間拝観もあります。",
+   "what_en": "A Tenryuji sub-temple whose maple-and-moss stroll garden, Shishiku no Niwa, opens only during spring and autumn special viewings, with night openings mid November–early December.",
+   "do_ja": [
+    "獅子吼の庭を一周"
+   ],
+   "do_en": [
+    "Walk the Shishiku garden"
+   ],
+   "route_ja": "嵐電嵐山駅から徒歩約5分",
+   "route_en": "About 5 min on foot from Randen Arashiyama",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "3月中旬〜6月末、10月上旬〜12月上旬だけ",
+   "last_en": "Open mid March–end June and early October–early December only",
+   "cost_ja": "大人700円（本堂は別）",
+   "cost_en": "¥700 (main hall extra)",
+   "yen": 700,
+   "season_ja": "紅葉（11月）",
+   "season_en": "Autumn colour (November)",
+   "src": [
+    "https://allabout.co.jp/gm/gc/479469/"
+   ]
+  },
+  {
+   "id": "matsuo",
+   "band": "30",
+   "name_ja": "松尾大社",
+   "name_en": "Matsunoo Taisha",
+   "short_ja": "酒の神と重森三玲の庭",
+   "short_en": "The sake god and Shigemori Mirei's gardens",
+   "kind_label_ja": "神社・庭",
+   "kind_label_en": "Shrine & gardens",
+   "lat": 34.9957,
+   "lon": 135.6853,
+   "min": 5,
+   "what_ja": "酒造りの神として酒蔵の人が参る神社。重森三玲が1975年に造った最後の作品「松風苑」の3つの庭（曲水・上古・蓬莱）があります。春は一ノ井川沿いの山吹。",
+   "what_en": "The shrine brewers pray to as the god of sake, with Shofuen — three gardens finished in 1975, Shigemori Mirei's last work. In spring, yellow kerria blooms along the Ichinoi stream.",
+   "do_ja": [
+    "松風苑の3つの庭",
+    "一ノ井川沿いの山吹（春）"
+   ],
+   "do_en": [
+    "The three Shofuen gardens",
+    "Kerria along the Ichinoi stream (spring)"
+   ],
+   "route_ja": "阪急嵐山線で嵐山から1駅の松尾大社駅、すぐ",
+   "route_en": "One stop on the Hankyu Arashiyama Line to Matsuo-taisha, right by the station",
+   "freq_ja": "阪急嵐山線は10〜15分おき",
+   "freq_en": "Hankyu Arashiyama Line every 10–15 minutes",
+   "last_ja": "9:00〜16:00（日祝は16:30まで）",
+   "last_en": "9:00–16:00 (to 16:30 Sundays and holidays)",
+   "cost_ja": "庭園500円",
+   "cost_en": "Gardens ¥500",
+   "yen": 500,
+   "season_ja": "山吹（春）、風鈴（夏）",
+   "season_en": "Kerria (spring), wind chimes (summer)",
+   "src": [
+    "https://www.walkerplus.com/article/119639/",
+    "https://co-trip.jp/article/533733",
+    "https://www.mlit.go.jp/tagengo-db/en/R5-00183.html"
+   ]
+  },
+  {
+   "id": "saihoji",
+   "band": "30",
+   "name_ja": "西芳寺（苔寺）",
+   "name_en": "Saihoji (Moss Temple)",
+   "short_ja": "事前申込だけの苔の庭",
+   "short_en": "Moss garden by advance application only",
+   "kind_label_ja": "寺・庭",
+   "kind_label_en": "Temple garden",
+   "lat": 34.9917,
+   "lon": 135.6826,
+   "min": 25,
+   "what_ja": "苔に覆われた庭の寺。1977年から人数を限っていて、往復はがきなどで事前に申し込んだ人だけが入れます。",
+   "what_en": "A temple garden carpeted in moss; visitor numbers have been limited since 1977 and you can enter only by applying in advance (by return postcard or online).",
+   "do_ja": [
+    "苔の庭を歩く"
+   ],
+   "do_en": [
+    "Walk the moss garden"
+   ],
+   "route_ja": "阪急嵐山線で松尾大社駅、徒歩約15分",
+   "route_en": "Hankyu Arashiyama Line to Matsuo-taisha, then about 15 min on foot",
+   "freq_ja": "阪急嵐山線は10〜15分おき",
+   "freq_en": "Hankyu Arashiyama Line every 10–15 minutes",
+   "last_ja": "申込の指定時刻に",
+   "last_en": "At your assigned time",
+   "cost_ja": "冥加料は申込時に確認",
+   "cost_en": "Fee confirmed when you apply",
+   "yen": 3000,
+   "season_ja": "梅雨（6月）の苔",
+   "season_en": "Moss in the rainy season (June)",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R1-00443.html",
+    "https://www.mlit.go.jp/tagengo-db/en/R1-00443.html"
+   ]
+  },
+  {
+   "id": "hozugawa",
+   "band": "30",
+   "name_ja": "保津川下り",
+   "name_en": "Hozugawa River Boat Ride",
+   "short_ja": "亀岡から嵐山へ16kmの舟",
+   "short_en": "16 km by boat from Kameoka to Arashiyama",
+   "kind_label_ja": "川下り",
+   "kind_label_en": "River boat",
+   "lat": 35.0168,
+   "lon": 135.5866,
+   "min": 20,
+   "what_ja": "亀岡から嵐山まで約16kmの渓谷を、平底の舟で約2時間かけて下ります。船頭が竿と櫂で岩をかわし、着くのは渡月橋の上流です。",
+   "what_en": "A flat-bottomed boat down 16 km of gorge from Kameoka to Arashiyama in about 2 hours, boatmen poling past the rocks, landing just upstream of Togetsukyo.",
+   "do_ja": [
+    "舟で嵐山まで下る（そのまま嵐山観光へ）"
+   ],
+   "do_en": [
+    "Ride down and step off straight into Arashiyama"
+   ],
+   "route_ja": "JR嵯峨野線で嵯峨嵐山から亀岡（約10分）、乗船場まで約600m（徒歩8〜10分）",
+   "route_en": "JR Sagano Line from Saga-Arashiyama to Kameoka (about 10 min), then 600 m (8–10 min) to the pier",
+   "freq_ja": "冬（12月8日〜3月9日）は1日4便。ほかの時季は便が増えます",
+   "freq_en": "Four boats a day in winter (8 Dec–9 Mar); more in other seasons",
+   "last_ja": "12月29日〜1月4日と増水の日は運休",
+   "last_en": "No boats 29 Dec–4 Jan or when the river is high",
+   "cost_ja": "大人6,000円、4歳〜小学生4,500円",
+   "cost_en": "Adults ¥6,000, ages 4–12 ¥4,500",
+   "yen": 6000,
+   "season_ja": "紅葉（11月）、新緑（5月）",
+   "season_en": "Autumn colour (Nov), fresh green (May)",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80027551",
+    "https://ja.kyoto.travel/event/single.php?event_id=4450",
+    "https://www.city.kameoka.kyoto.jp/site/english/2284.html"
+   ]
+  },
+  {
+   "id": "koryuji",
+   "band": "30",
+   "name_ja": "広隆寺（太秦）",
+   "name_en": "Koryuji (Uzumasa)",
+   "short_ja": "国宝の弥勒菩薩",
+   "short_en": "The Miroku Bosatsu statue",
+   "kind_label_ja": "寺",
+   "kind_label_en": "Temple",
+   "lat": 35.0152,
+   "lon": 135.7059,
+   "min": 15,
+   "what_ja": "国宝の弥勒菩薩半跏思惟像を安置する太秦の寺です。近くに東映太秦映画村があります。",
+   "what_en": "An Uzumasa temple housing the National Treasure Miroku Bosatsu in a pensive pose; the Toei Uzumasa movie park is nearby.",
+   "do_ja": [
+    "霊宝殿の弥勒菩薩"
+   ],
+   "do_en": [
+    "The Miroku Bosatsu in the treasure hall"
+   ],
+   "route_ja": "嵐電嵐山本線で太秦広隆寺駅、すぐ",
+   "route_en": "Randen Arashiyama Line to Uzumasa-Koryuji, right by the station",
+   "freq_ja": "嵐電は10分おき程度",
+   "freq_en": "Randen roughly every 10 minutes",
+   "last_ja": "夕方まで",
+   "last_en": "Until late afternoon",
+   "cost_ja": "拝観料あり（嵐電は大人250円均一）",
+   "cost_en": "Admission charged (Randen flat fare ¥250)",
+   "yen": 800,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.triptojapan.com/ja/places/koryu-ji-temple/UoqBmdT2TPWh4RW3IJpyww",
+    "https://www.veltra.com/jp/japan/kyoto/a/171764"
+   ]
+  },
+  {
+   "id": "kinkakuji-a",
+   "band": "30",
+   "name_ja": "金閣寺・北野天満宮",
+   "name_en": "Kinkakuji & Kitano Tenmangu",
+   "short_ja": "嵐電で北へ",
+   "short_en": "North by Randen tram",
+   "kind_label_ja": "寺・神社",
+   "kind_label_en": "Temple & shrine",
+   "lat": 35.0394,
+   "lon": 135.7292,
+   "min": 30,
+   "what_ja": "嵐電で帷子ノ辻から北野線に乗り換えると、金閣寺と北野天満宮のある北野白梅町に着きます。毎月25日は天満宮の天神市。",
+   "what_en": "Change at Katabiranotsuji to the Randen Kitano Line for Kitano-Hakubaicho, near Kinkakuji and Kitano Tenmangu (Tenjin-ichi fair on the 25th).",
+   "do_ja": [
+    "金閣を池越しに",
+    "25日の天神市"
+   ],
+   "do_en": [
+    "The pavilion across its pond",
+    "The 25th-of-month fair"
+   ],
+   "route_ja": "嵐電（京福電車）で帷子ノ辻乗り換え、北野線で北野白梅町（約30分）",
+   "route_en": "Randen with a change at Katabiranotsuji to Kitano-Hakubaicho (about 30 min)",
+   "freq_ja": "嵐電は10分おき程度",
+   "freq_en": "Randen roughly every 10 minutes",
+   "last_ja": "金閣寺は夕方まで",
+   "last_en": "Kinkakuji closes in the late afternoon",
+   "cost_ja": "嵐電250円×2回（1日フリーきっぷ700円）",
+   "cost_en": "¥250 per Randen ride (day pass ¥700)",
+   "yen": 500,
+   "season_ja": "雪の金閣（1〜2月）",
+   "season_en": "Snow (Jan–Feb)",
+   "src": [
+    "https://www.veltra.com/jp/japan/kyoto/a/171764",
+    "https://rurubu.jp/andmore/article/15752"
+   ],
+   "area": "kinkakuji"
+  },
+  {
+   "id": "nijo-a",
+   "band": "30",
+   "name_ja": "二条城",
+   "name_en": "Nijo Castle",
+   "short_ja": "国宝の二の丸御殿",
+   "short_en": "The Ninomaru Palace",
+   "kind_label_ja": "城",
+   "kind_label_en": "Castle",
+   "lat": 35.0142,
+   "lon": 135.7481,
+   "min": 30,
+   "what_ja": "徳川家康が築いた城。国宝の二の丸御殿で大政奉還が表明されました。",
+   "what_en": "Tokugawa Ieyasu's castle, whose National Treasure palace saw the return of power to the emperor.",
+   "do_ja": [
+    "二の丸御殿"
+   ],
+   "do_en": [
+    "The Ninomaru Palace"
+   ],
+   "route_ja": "嵐電で嵐電天神川、地下鉄東西線に乗り換えて二条城前駅",
+   "route_en": "Randen to Randen-Tenjingawa, then the Tozai subway to Nijojo-mae (about 30 min)",
+   "freq_ja": "数分〜10分おき",
+   "freq_en": "Every few to 10 minutes",
+   "last_ja": "8:45〜17:00（最終入城16:00）",
+   "last_en": "8:45–17:00 (last entry 16:00)",
+   "cost_ja": "入城＋二の丸御殿1,300円",
+   "cost_en": "Grounds + palace ¥1,300",
+   "yen": 1300,
+   "season_ja": "桜（3月下旬〜4月中旬）",
+   "season_en": "Cherry blossom",
+   "src": [
+    "https://www.city.kyoto.lg.jp/bunshi/cmsfiles/contents/0000347/347684/houdou_soushun2026.pdf"
+   ],
+   "area": "nijo"
+  },
+  {
+   "id": "kyotost-a",
+   "band": "30",
+   "name_ja": "京都駅（東寺・伏見稲荷）",
+   "name_en": "Kyoto Station (To-ji, Fushimi Inari)",
+   "short_ja": "JR嵯峨野線で一本",
+   "short_en": "Straight down the JR Sagano Line",
+   "kind_label_ja": "駅・寺社",
+   "kind_label_en": "Station & temples",
+   "lat": 34.9858,
+   "lon": 135.7588,
+   "min": 28,
+   "what_ja": "JR嵯峨野線で京都駅へ。そこから奈良線の普通で稲荷駅、八条口から東寺へ。",
+   "what_en": "JR Sagano Line to Kyoto Station, then a Nara Line local to Inari, or walk from the Hachijo exit to To-ji.",
+   "do_ja": [
+    "伏見稲荷の千本鳥居",
+    "毎月21日の東寺の弘法市"
+   ],
+   "do_en": [
+    "Fushimi Inari's Senbon Torii",
+    "To-ji's Kobo-ichi on the 21st"
+   ],
+   "route_ja": "JR嵯峨野線で嵯峨嵐山から京都（31〜33番のりばに着きます）",
+   "route_en": "JR Sagano Line from Saga-Arashiyama to Kyoto (arrives at tracks 31–33)",
+   "freq_ja": "嵯峨野線は数分〜15分おき",
+   "freq_en": "Sagano Line every few to 15 minutes",
+   "last_ja": "終電は深夜",
+   "last_en": "Last trains around midnight",
+   "cost_ja": "240円前後",
+   "cost_en": "About ¥240",
+   "yen": 240,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.jr-odekake.net/eki/premises?id=0610116",
+    "https://ja.kyoto.travel/event/single.php?event_id=9231"
+   ],
+   "area": "kyoto-station"
+  },
+  {
+   "id": "gion-a",
+   "band": "30",
+   "name_ja": "祇園・河原町",
+   "name_en": "Gion & Kawaramachi",
+   "short_ja": "嵐電と阪急で東へ",
+   "short_en": "East by Randen and Hankyu",
+   "kind_label_ja": "街",
+   "kind_label_en": "District",
+   "lat": 35.0037,
+   "lon": 135.772,
+   "min": 37,
+   "what_ja": "花見小路・錦市場・先斗町。夕方に嵐山の店が閉まったあとは、こちらで夕食に。",
+   "what_en": "Hanamikoji, Nishiki Market and Pontocho — head here for dinner once Arashiyama's shops close in the late afternoon.",
+   "do_ja": [
+    "錦市場",
+    "先斗町の夜"
+   ],
+   "do_en": [
+    "Nishiki Market",
+    "Evening in Pontocho"
+   ],
+   "route_ja": "嵐電（京福電車）で四条大宮、阪急京都線に乗り換えて京都河原町（約37分）",
+   "route_en": "Randen to Shijo-Omiya, then Hankyu to Kyoto-kawaramachi (about 37 min)",
+   "freq_ja": "嵐電は10分おき程度",
+   "freq_en": "Randen roughly every 10 minutes",
+   "last_ja": "夜遅くまで電車があります",
+   "last_en": "Trains run late",
+   "cost_ja": "嵐電250円＋阪急",
+   "cost_en": "Randen ¥250 plus Hankyu",
+   "yen": 420,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.veltra.com/jp/japan/kyoto/a/171764",
+    "https://rurubu.jp/andmore/article/18632"
+   ],
+   "area": "gion"
+  },
+  {
+   "id": "umeda-a",
+   "band": "90",
+   "name_ja": "大阪・梅田",
+   "name_en": "Osaka (Umeda)",
+   "short_ja": "阪急で乗り換え1回",
+   "short_en": "One change on Hankyu",
+   "kind_label_ja": "都市",
+   "kind_label_en": "City",
+   "lat": 34.7051,
+   "lon": 135.4983,
+   "min": 61,
+   "what_ja": "阪急嵐山線で桂へ、京都線に乗り換えて大阪梅田へ。大阪に泊まって嵐山へ日帰りする人の定番の道です。",
+   "what_en": "Hankyu Arashiyama Line to Katsura, then the Kyoto Line to Osaka-umeda — the usual route for day-trippers staying in Osaka.",
+   "do_ja": [
+    "大阪梅田で夕食"
+   ],
+   "do_en": [
+    "Dinner in Umeda"
+   ],
+   "route_ja": "阪急嵐山で乗って桂で京都線に乗り換え、大阪梅田（約1時間）",
+   "route_en": "Hankyu from Arashiyama, change at Katsura for Osaka-umeda (about 1 hour)",
+   "freq_ja": "桂で特急・準特急に乗り換え",
+   "freq_en": "Change at Katsura to a limited or semi-limited express",
+   "last_ja": "終電は深夜",
+   "last_en": "Last trains around midnight",
+   "cost_ja": "400円前後",
+   "cost_en": "About ¥400",
+   "yen": 400,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://odekake.hankyu.co.jp/routemap/arashiyama"
+   ],
+   "area": "umeda"
+  },
+  {
+   "id": "fushimiinari-a",
+   "band": "90",
+   "name_ja": "伏見稲荷大社",
+   "name_en": "Fushimi Inari Taisha",
+   "short_ja": "千本鳥居の稲荷山",
+   "short_en": "Mountain of vermilion gates",
+   "kind_label_ja": "神社",
+   "kind_label_en": "Shrine",
+   "lat": 34.9671,
+   "lon": 135.7727,
+   "min": 38,
+   "what_ja": "朱の鳥居が稲荷山の上まで続く、全国の稲荷神社の総本宮。嵐山と同じ日に回るならJRで乗り換え1回です。",
+   "what_en": "Head shrine of all Inari shrines, its vermilion gates climbing the mountain; one change on JR if combining with Arashiyama.",
+   "do_ja": [
+    "千本鳥居から四ツ辻へ"
+   ],
+   "do_en": [
+    "Through the Senbon Torii to Yotsutsuji"
+   ],
+   "route_ja": "JR嵯峨野線で京都、奈良線の普通に乗り換えて稲荷（約38分）",
+   "route_en": "JR Sagano Line to Kyoto, then a Nara Line local to Inari (about 38 min)",
+   "freq_ja": "奈良線の快速は稲荷に止まりません",
+   "freq_en": "Nara Line rapids skip Inari",
+   "last_ja": "24時間参拝できます",
+   "last_en": "Open 24 hours",
+   "cost_ja": "無料（電車は200円台）",
+   "cost_en": "Free (about ¥200–300 by train)",
+   "yen": 0,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.westjr.co.jp/press/article/items/251017_00_press_sagano_nara.pdf"
+   ],
+   "area": "fushimi-inari"
+  }
+ ],
+ "food": [
+  {
+   "id": "yudofu",
+   "name_ja": "湯豆腐",
+   "name_en": "Yudofu",
+   "what_ja": "昆布だしの土鍋で豆腐を温めて食べる、嵯峨野の寺の精進料理から来た料理。",
+   "what_en": "Tofu warmed in a kelp-broth clay pot, descended from the temple vegetarian cooking of Sagano.",
+   "order_ja": "西山艸堂の湯豆腐の定食",
+   "order_en": "The yudofu set at Nishiyama Sodo",
+   "where_ja": "西山艸堂、松籟庵、湯豆腐 嵯峨野",
+   "where_en": "Nishiyama Sodo, Shoraian, Yudofu Sagano",
+   "season_ja": "通年（冬に人気）",
+   "season_en": "Year-round, popular in winter",
+   "src": [
+    "https://www.walkerplus.com/article/203185/",
+    "https://retty.me/restaurant/100000007874/"
+   ]
+  },
+  {
+   "id": "sagatofu",
+   "name_ja": "嵯峨豆腐",
+   "name_en": "Saga tofu",
+   "what_ja": "森嘉の4代目が、にがりの代わりにすまし粉（石膏）で固めて生まれた、なめらかな豆腐。川端康成や司馬遼太郎の小説にも出てきます。",
+   "what_en": "Silky tofu born when Morika's fourth master set it with gypsum instead of nigari; it appears in novels by Kawabata Yasunari and Shiba Ryotaro.",
+   "order_ja": "嵯峨豆腐、銀杏入りの飛龍頭（ひろうす）",
+   "order_en": "Saga tofu and hiryozu (tofu fritters with ginkgo nuts)",
+   "where_ja": "清凉寺の仁王門近くの森嘉",
+   "where_en": "Morika, near Seiryoji's gate",
+   "season_ja": "通年（夏はきぬごし・からし豆腐も）",
+   "season_en": "Year-round (summer adds kinugoshi and mustard tofu)",
+   "src": [
+    "https://www.walkerplus.com/article/203190/",
+    "https://4travel.jp/dm_shisetsu/10203112"
+   ]
+  },
+  {
+   "id": "sakuramochi",
+   "name_ja": "嵐山の桜餅",
+   "name_en": "Arashiyama sakura-mochi",
+   "what_ja": "餡を入れない道明寺餅を桜の葉2枚ではさんだ桜餅。",
+   "what_en": "Domyoji rice cake with no bean paste, sandwiched between two salted cherry leaves.",
+   "order_ja": "桜餅と抹茶のセット",
+   "order_en": "Sakura-mochi with matcha",
+   "where_ja": "渡月橋北詰の琴きき茶屋",
+   "where_en": "Kotokiki Chaya at the north end of Togetsukyo",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80027200"
+   ]
+  },
+  {
+   "id": "taichazuke",
+   "name_ja": "鯛茶漬け",
+   "name_en": "Tai chazuke",
+   "what_ja": "胡麻だれで和えた鯛の刺身をご飯にのせ、だしをかけて食べる茶漬け。",
+   "what_en": "Sea bream sashimi in sesame sauce over rice, finished with hot broth.",
+   "order_ja": "鯛匠HANANAの鯛茶漬けの膳",
+   "order_en": "The tai chazuke set at Taisho Hanana",
+   "where_ja": "鯛匠HANANA（売り切れ次第終了）",
+   "where_en": "Taisho Hanana (until sold out)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://ssl.tabelog.com/en/kyoto/A2601/A260403/26007108",
+    "https://retty.me/restaurant/100000007566/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "nishiyamasodo",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "西山艸堂",
+   "name_en": "Nishiyama Sodo",
+   "why_ja": "天龍寺の塔頭・妙智院の中にある、嵯峨で最古とされる湯豆腐の店。縁側に面した座敷で食べます。",
+   "why_en": "Said to be Saga's oldest yudofu restaurant, inside Tenryuji's sub-temple Myochiin, with tatami rooms facing a sunny veranda.",
+   "order_ja": "湯豆腐の定食",
+   "order_en": "The yudofu set",
+   "hours_ja": "11:30〜17:00（ラストオーダー16:30）",
+   "hours_en": "11:30–17:00 (last order 16:30)",
+   "closed_ja": "水曜と月1回の火曜",
+   "closed_en": "Wednesdays and one Tuesday a month",
+   "station_ja": "嵐電嵐山駅から徒歩約3分（妙智院の中）",
+   "station_en": "About 3 min on foot from Randen Arashiyama (inside Myochiin)",
+   "lat": 35.0153,
+   "lon": 135.6748,
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.walkerplus.com/article/203185/",
+    "https://retty.me/restaurant/100000007874/"
+   ]
+  },
+  {
+   "id": "shoraian",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "松籟庵",
+   "name_en": "Shoraian",
+   "why_ja": "大堰川の上流、山の中の元別荘で食べる豆腐懐石。",
+   "why_en": "Tofu kaiseki in a former villa in the hills upstream on the Oi river.",
+   "order_ja": "豆腐懐石（昼は予約）",
+   "order_en": "Tofu kaiseki (book for lunch)",
+   "hours_ja": "月〜木11:00〜17:00、金土日祝11:00〜20:00",
+   "hours_en": "Mon–Thu 11:00–17:00; Fri–Sun and holidays 11:00–20:00",
+   "closed_ja": "12月29日〜1月3日",
+   "closed_en": "29 Dec–3 Jan",
+   "station_ja": "嵐山公園の川沿いの道を上流へ",
+   "station_en": "Upstream along the riverside path through Arashiyama Park",
+   "lat": 35.0137,
+   "lon": 135.6692,
+   "checked": "2026-12-30",
+   "src": [
+    "https://retty.me/restaurant/100000014069/",
+    "https://www.mapple.net/article/88261/"
+   ]
+  },
+  {
+   "id": "hanana",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "鯛匠HANANA",
+   "name_en": "Taisho Hanana",
+   "why_ja": "鯛茶漬けの専門店。開店前から並び、40分ほど待つこともあります。",
+   "why_en": "A tai chazuke specialist where people queue before opening, sometimes waiting 40 minutes.",
+   "order_ja": "鯛茶漬け",
+   "order_en": "Tai chazuke",
+   "hours_ja": "11:00〜17:00（鯛がなくなり次第終了）",
+   "hours_en": "11:00–17:00 (until the fish runs out)",
+   "closed_ja": "12月30日〜1月1日",
+   "closed_en": "30 Dec–1 Jan",
+   "station_ja": "JR嵯峨嵐山駅・嵐電嵐山駅から徒歩約5分",
+   "station_en": "About 5 min on foot from JR Saga-Arashiyama or Randen Arashiyama",
+   "lat": 35.0165,
+   "lon": 135.6788,
+   "checked": "2026-12-30",
+   "src": [
+    "https://ssl.tabelog.com/en/kyoto/A2601/A260403/26007108",
+    "https://retty.me/restaurant/100000007566/"
+   ]
+  },
+  {
+   "id": "nakamuraya",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "中村屋総本店",
+   "name_en": "Nakamuraya Sohonten",
+   "why_ja": "嵐山の精肉店のコロッケ。1枚から買えて、休日は列ができます。",
+   "why_en": "A butcher's croquettes, sold singly; weekend queues are common.",
+   "order_ja": "コロッケ",
+   "order_en": "Croquette",
+   "hours_ja": "9:00〜18:30",
+   "hours_en": "9:00–18:30",
+   "closed_ja": "水曜",
+   "closed_en": "Wednesdays",
+   "station_ja": "嵐電嵐山駅から徒歩約3分",
+   "station_en": "About 3 min on foot from Randen Arashiyama",
+   "lat": 35.0158,
+   "lon": 135.6775,
+   "checked": "2026-12-30",
+   "src": [
+    "https://nlab.itmedia.co.jp/cont/articles/3366185/amp/",
+    "https://ssl.tabelog.com/en/kyoto/A2601/A260403/26006957/"
+   ]
+  },
+  {
+   "id": "morika",
+   "type": "shop",
+   "cat": "market",
+   "name_ja": "嵯峨豆腐 森嘉",
+   "name_en": "Saga Tofu Morika",
+   "why_ja": "江戸後期の安政年間に創業した豆腐店。すまし粉で固める嵯峨豆腐を生んだ店です。",
+   "why_en": "A tofu maker founded in the late-Edo Ansei era, origin of gypsum-set Saga tofu.",
+   "order_ja": "嵯峨豆腐、飛龍頭",
+   "order_en": "Saga tofu, hiryozu",
+   "station_ja": "JR嵯峨嵐山駅から北へ徒歩約10分（清凉寺の仁王門の西）",
+   "station_en": "About 10 min north on foot from JR Saga-Arashiyama, just west of Seiryoji's gate",
+   "lat": 35.0255,
+   "lon": 135.6769,
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.walkerplus.com/article/203190/",
+    "https://4travel.jp/dm_shisetsu/10203112"
+   ]
+  },
+  {
+   "id": "kotokiki",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "本家桜もち 琴きき茶屋",
+   "name_en": "Kotokiki Chaya",
+   "why_ja": "渡月橋の北詰にある桜餅の茶屋。餡なしの道明寺餅を桜の葉2枚ではさみます。",
+   "why_en": "A sakura-mochi teahouse at the north end of Togetsukyo — plain domyoji mochi between two cherry leaves.",
+   "order_ja": "桜餅",
+   "order_en": "Sakura-mochi",
+   "hours_ja": "10:00または11:00〜17:00（掲載により違います）",
+   "hours_en": "From 10:00 or 11:00 to 17:00 (listings differ)",
+   "closed_ja": "木曜（祝日は営業）、水曜不定休",
+   "closed_en": "Thursdays (open on holidays); some Wednesdays",
+   "station_ja": "嵐電嵐山駅から徒歩約5分（橋の北詰西角）",
+   "station_en": "About 5 min from Randen Arashiyama, at the bridge's northwest corner",
+   "lat": 35.0138,
+   "lon": 135.6777,
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80027200",
+    "https://4travel.jp/dm_shisetsu/10190881"
+   ]
+  },
+  {
+   "id": "oimatsu",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "老松 嵐山店",
+   "name_en": "Oimatsu (Arashiyama)",
+   "why_ja": "明治41年（1908年）創業の京菓子店。夏みかんの皮を器にした寒天菓子「夏柑糖」は4〜6月ごろだけ。茶房を併設しています。",
+   "why_en": "A Kyoto confectioner founded in 1908; its natsukanto — citrus jelly set in a hollowed summer orange — is sold only around April to June. Tearoom attached.",
+   "order_ja": "夏柑糖（4〜6月ごろ）、季節の生菓子",
+   "order_en": "Natsukanto (Apr–Jun), seasonal namagashi",
+   "hours_ja": "店舗9:00〜17:00、茶房9:30〜16:30",
+   "hours_en": "Shop 9:00–17:00; tearoom 9:30–16:30",
+   "closed_ja": "不定休",
+   "closed_en": "Irregular",
+   "station_ja": "嵐電嵐山駅から徒歩約3分",
+   "station_en": "About 3 min on foot from Randen Arashiyama",
+   "lat": 35.0147,
+   "lon": 135.6768,
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.bring-you.info/?p=73604",
+    "https://co-trip.jp/post/155451",
+    "https://oimatu.co.jp/?mode=f1"
+   ]
+  },
+  {
+   "id": "excafe",
+   "type": "shop",
+   "cat": "cafe",
+   "name_ja": "eX cafe 京都嵐山本店",
+   "name_en": "eX cafe Kyoto Arashiyama",
+   "why_ja": "町家のカフェで、自分の七輪で団子を焼いて食べます。",
+   "why_en": "A townhouse café where you grill your own dango on a little charcoal brazier.",
+   "order_ja": "七輪で焼く団子のセット",
+   "order_en": "The grill-your-own dango set",
+   "hours_ja": "9:00または10:00〜18:00ごろ（掲載により違います）",
+   "hours_en": "About 9:00/10:00–18:00 (listings differ)",
+   "closed_ja": "無休",
+   "closed_en": "Open daily",
+   "station_ja": "嵐電嵐山駅から徒歩約2分",
+   "station_en": "About 2 min on foot from Randen Arashiyama",
+   "lat": 35.0162,
+   "lon": 135.6782,
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80027303",
+    "https://rurubu.jp/andmore/article/8068"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "tsukitouro",
+   "months": [
+    9,
+    10,
+    11
+   ],
+   "name_ja": "嵐山月灯路",
+   "name_en": "Arashiyama Tsukitouro",
+   "when_ja": "秋（2026年は9月30日〜11月8日）",
+   "when_en": "Autumn (30 Sep–8 Nov in 2026)",
+   "what_ja": "竹林の小径のライトアップ。18:00〜21:00、当日券1,500円（現金のみ）、一部は無料。",
+   "what_en": "The bamboo path lit up, 18:00–21:00; same-day tickets ¥1,500 (cash), some sections free.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=5579",
+    "https://watabi.org/articles/arashiyama-tsukitouro-guide"
+   ]
+  },
+  {
+   "id": "ukai",
+   "months": [
+    7,
+    8,
+    9
+   ],
+   "name_ja": "嵐山の鵜飼",
+   "name_en": "Arashiyama cormorant fishing",
+   "when_ja": "7月1日〜9月23日（2026年）",
+   "when_en": "1 July–23 September (2026)",
+   "what_ja": "大堰川で鵜匠が鵜を操って鮎を獲ります。乗合船1時間 大人3,000円、当日券は乗り場で。",
+   "what_en": "Cormorant masters fish for sweetfish on the Oi river; shared boats ¥3,000 for an hour, tickets at the pier.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4927"
+   ]
+  },
+  {
+   "id": "sento",
+   "months": [
+    8
+   ],
+   "name_ja": "あだし野念仏寺 千灯供養",
+   "name_en": "Adashino Sento Kuyo",
+   "when_ja": "8月下旬の2日間（2026年は8月29・30日）",
+   "when_en": "Two evenings in late August (29–30 Aug in 2026)",
+   "what_ja": "約8000体の石仏にろうそくを灯します。17:30受付、18:00から。",
+   "what_en": "Candles are lit among the 8,000 stone Buddhas; reception from 17:30, starts 18:00.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4724"
+   ]
+  },
+  {
+   "id": "momiji-a",
+   "months": [
+    11
+   ],
+   "name_ja": "嵯峨野の紅葉",
+   "name_en": "Sagano autumn colour",
+   "when_ja": "11月中旬〜下旬",
+   "when_en": "Mid to late November",
+   "what_ja": "常寂光寺・二尊院の「紅葉の馬場」・宝厳院の夜間拝観。",
+   "what_en": "Jojakkoji, Nisonin's maple-lined approach, and Hogonin's night openings.",
+   "src": [
+    "https://koyo.walkerplus.com/detail/ar0726e13149/data.html",
+    "https://ja.kyoto.travel/event/single.php?event_id=15397",
+    "https://allabout.co.jp/gm/gc/479469/"
+   ]
+  },
+  {
+   "id": "natsukan",
+   "months": [
+    4,
+    5,
+    6
+   ],
+   "name_ja": "老松の夏柑糖",
+   "name_en": "Oimatsu's natsukanto",
+   "when_ja": "4月〜6月ごろ（夏みかんがなくなり次第終了）",
+   "when_en": "Around April–June, until the oranges run out",
+   "what_ja": "夏みかんの皮を器にした寒天菓子。",
+   "what_en": "Citrus jelly set inside a hollowed summer orange.",
+   "src": [
+    "https://www.bring-you.info/?p=73604"
+   ]
+  },
+  {
+   "id": "torokko-new",
+   "months": [
+    3
+   ],
+   "name_ja": "新しい嵯峨野トロッコ列車",
+   "name_en": "New Sagano Scenic Railway trains",
+   "when_ja": "2027年3月1日から（予定）",
+   "when_en": "From 1 March 2027 (planned)",
+   "what_ja": "今の車両は2026年12月29日で引退しました。",
+   "what_en": "The previous trains retired on 29 December 2026.",
+   "src": [
+    "https://www.westjr.co.jp/press/article/2026/11/25/items/261125_00_press_saganotorokko_lastrun.pdf",
+    "https://tetsudo-ch.com/13040880.html"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "katsura",
+   "text_ja": "阪急で嵐山へは、桂で嵐山線に乗り換えます（行楽期の臨時直通を除く）。阪急嵐山駅は川の南で、渡月橋を渡って北へ歩きます。",
+   "text_en": "By Hankyu, change at Katsura for the Arashiyama Line (except seasonal through trains); Hankyu Arashiyama is south of the river, so walk north over Togetsukyo.",
+   "src": [
+    "https://odekake.hankyu.co.jp/routemap/arashiyama"
+   ]
+  },
+  {
+   "id": "torokko-winter",
+   "text_ja": "嵯峨野トロッコ列車は2026年12月29日で今の車両が引退し、2027年3月1日の新車両まで走りません。",
+   "text_en": "The Sagano Scenic Railway is out of service from 29 December 2026 until its new trains start on 1 March 2027.",
+   "src": [
+    "https://www.westjr.co.jp/press/article/2026/11/25/items/261125_00_press_saganotorokko_lastrun.pdf"
+   ]
+  },
+  {
+   "id": "saihoji-book",
+   "text_ja": "西芳寺（苔寺）は事前申込だけで、当日行っても入れません。",
+   "text_en": "Saihoji (the Moss Temple) admits only visitors who applied in advance — you can't just turn up.",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R1-00443.html"
+   ]
+  },
+  {
+   "id": "wed-a",
+   "text_ja": "西山艸堂と中村屋総本店は水曜休み、琴きき茶屋は木曜休みです。",
+   "text_en": "Nishiyama Sodo and Nakamuraya close on Wednesdays; Kotokiki Chaya on Thursdays.",
+   "src": [
+    "https://www.walkerplus.com/article/203185/",
+    "https://nlab.itmedia.co.jp/cont/articles/3366185/amp/",
+    "https://rurubu.jp/andmore/spot/80027200"
+   ]
+  },
+  {
+   "id": "hogonin-season",
+   "text_ja": "宝厳院の庭は3月中旬〜6月末と10月上旬〜12月上旬だけ公開。夏と冬は入れません。",
+   "text_en": "Hogonin's garden opens only mid March–end June and early October–early December — not in summer or winter.",
+   "src": [
+    "https://allabout.co.jp/gm/gc/479469/"
+   ]
+  },
+  {
+   "id": "randen-pass",
+   "text_ja": "嵐電は1回大人250円の均一運賃。3回以上乗るなら1日フリーきっぷ（700円）が得です。",
+   "text_en": "Randen charges a flat ¥250 per ride; with three or more rides the day pass (¥700) pays off.",
+   "src": [
+    "https://www.veltra.com/jp/japan/kyoto/a/171764",
+    "https://www.keifuku.co.jp/cms/wp-content/uploads/1344dafdaf5fd074fd1fcf7e8a21e316.pdf"
+   ]
+  },
+  {
+   "id": "daikaku-fee",
+   "text_ja": "大覚寺は2026年4月1日から料金が改定され、大沢池エリア500円・お堂エリア800円です。古い料金の載ったページに注意。",
+   "text_en": "Daikakuji's fees changed on 1 April 2026: pond area ¥500, halls ¥800 — older pages show outdated prices.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80027222/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half-a",
+   "kind": "half",
+   "title_ja": "朝の竹林から奥嵯峨へ歩く半日",
+   "title_en": "Half day: dawn bamboo into Oku-Saga",
+   "steps": [
+    {
+     "t": "7:30",
+     "x_ja": "JR嵯峨嵐山駅から竹林の小径へ",
+     "x_en": "From JR Saga-Arashiyama to the bamboo path"
+    },
+    {
+     "t": "8:30",
+     "x_ja": "小倉山のふもとを北へ、常寂光寺（9:00開門）",
+     "x_en": "North along Mt Ogura to Jojakkoji (opens 9:00)"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "祇王寺の苔の庭",
+     "x_en": "Gioji's moss garden"
+    },
+    {
+     "t": "10:45",
+     "x_ja": "あだし野念仏寺の石仏",
+     "x_en": "Adashino Nenbutsuji's stone Buddhas"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "天龍寺に戻り、西山艸堂で湯豆腐（水曜休み）",
+     "x_en": "Back to Tenryuji for yudofu at Nishiyama Sodo (closed Wednesdays)"
+    }
+   ],
+   "src": [
+    "https://koyo.walkerplus.com/detail/ar0726e13149/data.html",
+    "https://allabout.co.jp/gm/gc/479469/",
+    "https://www.gltjp.com/zh-hans/directory/item/15371/",
+    "https://www.walkerplus.com/article/203185/"
+   ]
+  },
+  {
+   "id": "full-a",
+   "kind": "full",
+   "title_ja": "保津川下りで嵐山に入る1日",
+   "title_en": "Full day: arrive by Hozugawa river boat",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "JR嵯峨野線で亀岡へ、乗船場まで徒歩8〜10分",
+     "x_en": "JR Sagano Line to Kameoka, 8–10 min walk to the pier"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "保津川下り（約2時間、大人6,000円）",
+     "x_en": "Hozugawa boat ride (about 2 hours, ¥6,000)"
+    },
+    {
+     "t": "12:15",
+     "x_ja": "嵐山で上陸、鯛匠HANANAで鯛茶漬け",
+     "x_en": "Land at Arashiyama; tai chazuke at Taisho Hanana"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "天龍寺の庭と竹林の小径",
+     "x_en": "Tenryuji's garden and the bamboo path"
+    },
+    {
+     "t": "15:30",
+     "x_ja": "大覚寺の大沢池（受付16:30まで）",
+     "x_en": "Daikakuji's Osawa Pond (last entry 16:30)"
+    },
+    {
+     "t": "17:00",
+     "x_ja": "琴きき茶屋の桜餅を買って帰る",
+     "x_en": "Pick up sakura-mochi at Kotokiki Chaya on the way out"
+    }
+   ],
+   "src": [
+    "https://rurubu.jp/andmore/spot/80027551",
+    "https://ssl.tabelog.com/en/kyoto/A2601/A260403/26007108",
+    "https://rurubu.jp/andmore/spot/80027222/",
+    "https://rurubu.jp/andmore/spot/80027200"
+   ]
+  },
+  {
+   "id": "rain-a",
+   "kind": "rain",
+   "title_ja": "雨の嵐山は座敷と苔",
+   "title_en": "Rainy day: tatami rooms and moss",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "嵐電で太秦広隆寺、弥勒菩薩",
+     "x_en": "Randen to Uzumasa-Koryuji for the Miroku Bosatsu"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "嵐山に戻り、西山艸堂の座敷で湯豆腐",
+     "x_en": "Back for yudofu in Nishiyama Sodo's tatami room"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "雨で苔が映える祇王寺",
+     "x_en": "Gioji, whose moss glows in the rain"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "eX cafeで七輪の団子",
+     "x_en": "Grill-your-own dango at eX cafe"
+    }
+   ],
+   "src": [
+    "https://www.triptojapan.com/ja/places/koryu-ji-temple/UoqBmdT2TPWh4RW3IJpyww",
+    "https://www.walkerplus.com/article/203185/",
+    "https://rurubu.jp/andmore/article/7872",
+    "https://rurubu.jp/andmore/article/8068"
+   ]
+  },
+  {
+   "id": "kids-a",
+   "kind": "kids",
+   "title_ja": "子ども連れの嵐山",
+   "title_en": "Arashiyama with kids",
+   "steps": [
+    {
+     "t": "9:30",
+     "x_ja": "川の南岸の嵐山モンキーパークいわたやまへ山道を登る",
+     "x_en": "Over Togetsukyo to Monkey Park Iwatayama (a 20-min climb)"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "中村屋総本店のコロッケ（水曜休み）",
+     "x_en": "Croquettes at Nakamuraya (closed Wednesdays)"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "eX cafeで七輪の団子",
+     "x_en": "Dango on a charcoal grill at eX cafe"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "嵐電で北野白梅町へ（1日フリーきっぷ700円）",
+     "x_en": "Randen to Kitano-Hakubaicho (day pass ¥700)"
+    }
+   ],
+   "src": [
+    "https://nlab.itmedia.co.jp/cont/articles/3366185/amp/",
+    "https://rurubu.jp/andmore/article/8068",
+    "https://www.veltra.com/jp/japan/kyoto/a/171764"
+   ]
+  },
+  {
+   "id": "night-a",
+   "kind": "night",
+   "title_ja": "夏の鵜飼と秋の月灯路",
+   "title_en": "Evenings: summer cormorants, autumn lights",
+   "steps": [
+    {
+     "t": "17:30",
+     "x_ja": "渡月橋の北詰で夕暮れ",
+     "x_en": "Dusk at the north end of Togetsukyo"
+    },
+    {
+     "t": "18:00",
+     "x_ja": "7〜9月は鵜飼の乗合船（1時間3,000円）",
+     "x_en": "July–September: shared cormorant-fishing boat (¥3,000, 1 hour)"
+    },
+    {
+     "t": "18:00",
+     "x_ja": "秋（9月末〜11月上旬）は嵐山月灯路で竹林の小径",
+     "x_en": "Autumn (late Sep–early Nov): the Tsukitouro bamboo light-up"
+    },
+    {
+     "t": "20:00",
+     "x_ja": "松籟庵（金土日祝は20:00まで）か、嵐電と阪急で河原町へ",
+     "x_en": "Shoraian (open to 20:00 Fri–Sun) or Randen and Hankyu to Kawaramachi"
+    }
+   ],
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4927",
+    "https://ja.kyoto.travel/event/single.php?event_id=5579",
+    "https://retty.me/restaurant/100000014069/"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "jojakko-view",
+   "name_ja": "常寂光寺の多宝塔の上",
+   "name_en": "Above Jojakkoji's pagoda",
+   "text_ja": "石段を上った先から、紅葉越しに嵯峨野と京都の街を見下ろします。",
+   "text_en": "From the top of the steps, look over the maples to Sagano and the city.",
+   "best_ja": "11月中旬〜下旬の朝",
+   "best_en": "Mornings, mid–late November",
+   "src": [
+    "https://koyo.walkerplus.com/detail/ar0726e13149/data.html"
+   ]
+  },
+  {
+   "id": "osawa",
+   "name_ja": "大覚寺の大沢池",
+   "name_en": "Daikakuji's Osawa Pond",
+   "text_ja": "古くからの月見の名所で、桜の季節は池のまわりが花で囲まれます。",
+   "text_en": "A moon-viewing spot since ancient times, ringed with blossom in spring.",
+   "best_ja": "4月上旬、9〜10月の満月",
+   "best_en": "Early April; full moons in Sep–Oct",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80027222/",
+    "https://ja.kyoto.travel/flower/sakura/single.php?flower_id=1123"
+   ]
+  },
+  {
+   "id": "ukai-view",
+   "name_ja": "渡月橋と鵜飼の篝火",
+   "name_en": "Togetsukyo with cormorant-fishing fires",
+   "text_ja": "夏の夜、川面に鵜飼の篝火が揺れ、橋の灯りと重なります。",
+   "text_en": "On summer nights the fishing fires flicker on the river below the bridge lights.",
+   "best_ja": "7〜9月の日没後",
+   "best_en": "After dark, July–September",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4927"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "ogura",
+   "name_ja": "小倉山のふもとの道（常寂光寺〜祇王寺〜あだし野）",
+   "name_en": "The lane below Mt Ogura (Jojakkoji–Gioji–Adashino)",
+   "text_ja": "竹林の北から、常寂光寺・二尊院・祇王寺・あだし野念仏寺へと寺がつながる田畑の道。紅葉の時季も竹林より人が少なめです。",
+   "text_en": "A lane through fields linking Jojakkoji, Nisonin, Gioji and Adashino Nenbutsuji north of the bamboo grove, quieter than the grove even in autumn.",
+   "src": [
+    "https://koyo.walkerplus.com/detail/ar0726e13149/data.html",
+    "https://allabout.co.jp/gm/gc/479469/",
+    "https://www.gltjp.com/zh-hans/directory/item/15371/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-sakura",
+   "text_ja": "琴きき茶屋で桜餅と抹茶（木曜休み）。",
+   "text_en": "Sakura-mochi and matcha at Kotokiki Chaya (closed Thursdays).",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80027200"
+   ]
+  },
+  {
+   "id": "mh-hogon",
+   "text_ja": "春か秋なら宝厳院の獅子吼の庭（700円）。",
+   "text_en": "In spring or autumn, Hogonin's Shishiku garden (¥700).",
+   "src": [
+    "https://allabout.co.jp/gm/gc/479469/"
+   ]
+  },
+  {
+   "id": "mh-matsuo",
+   "text_ja": "阪急で1駅の松尾大社で重森三玲の庭（500円）。",
+   "text_en": "One stop on Hankyu to Matsunoo Taisha for Shigemori Mirei's gardens (¥500).",
+   "src": [
+    "https://www.walkerplus.com/article/119639/"
+   ]
+  },
+  {
+   "id": "mh-morika",
+   "text_ja": "森嘉で飛龍頭を買って宿で食べる。",
+   "text_en": "Buy hiryozu at Morika to eat back at your hotel.",
+   "src": [
+    "https://www.walkerplus.com/article/203190/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-jojakko",
+   "text_ja": "紅葉の時季、常寂光寺の駐車場はタクシー専用になります。電車で行き、駅から歩くか、タクシーに乗ります。",
+   "text_en": "In autumn-leaf season Jojakkoji's car park is taxi-only — come by train and walk or take a taxi.",
+   "src": [
+    "https://weathernews.jp/koyo/spot/26134/"
+   ]
+  },
+  {
+   "id": "acc-hozu",
+   "text_ja": "保津川下りの乗船場はJR亀岡駅から約600m。料金は4歳から必要で、4歳〜小学生は4,500円です。",
+   "text_en": "The Hozugawa boat pier is about 600 m from JR Kameoka Station; fares start at age 4 (¥4,500 for ages 4–12).",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80027551",
+    "https://www.city.kameoka.kyoto.jp/site/english/2284.html"
+   ]
+  }
+ ]
+}

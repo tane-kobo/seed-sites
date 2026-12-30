@@ -1,0 +1,634 @@
+{
+ "town_ja": [
+  "京都市街の北、叡山電車鞍馬線の終点の鞍馬と、一つ手前の貴船口から谷を上る貴船。2つの集落の間に鞍馬山があり、山道でつながっています。",
+  "鞍馬寺は牛若丸（源義経）が修行したと伝わる山の寺、貴船神社は水の神をまつる社で、和歌に詠まれた縁結びの結社もあります。10月22日の由岐神社の鞍馬の火祭は京都三大奇祭の一つに数えられます。",
+  "食は夏の貴船の川床が中心。鞍馬駅前には牛若餅の多聞堂があります。夕方以降は店がほとんど閉まります。"
+ ],
+ "town_en": [
+  "North of the city: Kurama at the end of the Eizan Kurama Line, and Kibune up the valley from Kibuneguchi, one stop before. Mt Kurama sits between them, linked by a mountain trail.",
+  "Kurama-dera is the mountain temple where the young Minamoto no Yoshitsune is said to have trained; Kifune Shrine honours the water god and includes the Yuisha shrine for matchmaking. The Kurama Fire Festival at Yuki Shrine on 22 October is counted among Kyoto's three unusual festivals.",
+  "Food centres on Kibune's summer river platforms; by Kurama station, Tamondo sells Ushiwaka-mochi. Little is open after dusk."
+ ],
+ "sight_notes": {
+  "kuramadera": {
+   "tip_ja": "ケーブルカーは鞍馬山門駅と多宝塔駅を約2分で結び、宗教法人が運営する国内唯一のケーブルカーです。",
+   "tip_en": "The cable car links Sanmon and Tahoto stations in about 2 minutes — the only one in Japan run by a religious body.",
+   "miss_ja": "本殿開扉は16:15まで、下りケーブルの終発は16:26。午後遅くからの参拝は時間が足りません。",
+   "miss_en": "The main hall closes at 16:15 and the last cable car down is 16:26; late-afternoon visits run short.",
+   "src": [
+    "https://tabi-mag.jp/ky0245/",
+    "https://toyokeizai.net/articles/-/282799?display=b",
+    "https://www.keihan.co.jp/recommend/kurama-kibune-ohara/kurama/"
+   ]
+  },
+  "kinone": {
+   "tip_ja": "本殿から奥の院魔王殿を経て貴船側へ下る山道。歩きやすい靴が必要です。",
+   "tip_en": "The trail runs from the main hall via the Maoden down to Kibune; proper shoes are needed.",
+   "src": [
+    "https://tabi-mag.jp/ky0245/",
+    "https://www.keihan.co.jp/tsu/kyoto/course/kuramayama.html"
+   ]
+  },
+  "kifune": {
+   "tip_ja": "京都バス33系統の「貴船」から徒歩5分。本宮・結社・奥宮の順に巡る「三社詣」が案内されています。",
+   "tip_en": "5 min from the Kibune stop on Kyoto Bus 33; the 'three-shrine visit' (Hongu, Yuisha, Okunomiya) is the suggested order.",
+   "miss_ja": "冬期（12月1日〜4月30日）は18:00までと短くなります。",
+   "miss_en": "Hours shorten to 18:00 in winter (1 Dec–30 Apr).",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0726s30751/",
+    "https://www.keihan.co.jp/recommend/kurama-kibune-ohara/kibune/",
+    "https://www.wingontravel.com/discovery/content/kyoto-kurama-kibune-day-trip.html"
+   ]
+  },
+  "kawadoko": {
+   "tip_ja": "2026年は5月1日〜9月30日（店により異なります）。人気店は予約が推奨されます。",
+   "tip_en": "1 May–30 Sep in 2026 (varies by inn); popular places recommend booking.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4453%2F1000",
+    "https://www.veltra.com/jp/yokka/article/kifuneshrine/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "yuki",
+   "band": "walk",
+   "name_ja": "由岐神社",
+   "name_en": "Yuki Shrine",
+   "short_ja": "鞍馬の火祭の神社",
+   "short_en": "Home of the fire festival",
+   "kind_label_ja": "神社",
+   "kind_label_en": "Shrine",
+   "lat": 35.1163,
+   "lon": 135.772,
+   "min": 10,
+   "what_ja": "鞍馬寺の参道の途中にある神社。10月22日の鞍馬の火祭（18:00〜24時過ぎ）の舞台。",
+   "what_en": "A shrine on Kurama-dera's approach, stage of the Kurama Fire Festival on 22 October (18:00 until after midnight).",
+   "do_ja": [
+    "大杉",
+    "火祭"
+   ],
+   "do_en": [
+    "Great cedar",
+    "Fire festival"
+   ],
+   "route_ja": "叡山電車鞍馬駅から鞍馬寺の参道を上って徒歩約10分",
+   "route_en": "About 10 min up the temple approach from Eizan Kurama station",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "参拝自由",
+   "last_en": "Open access",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "yen": 0,
+   "season_ja": "火祭は10月22日",
+   "season_en": "Fire festival 22 October",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4978",
+    "https://tabi-mag.jp/kurama-himatsuri/"
+   ]
+  },
+  {
+   "id": "tamondo",
+   "band": "walk",
+   "name_ja": "多聞堂（牛若餅）",
+   "name_en": "Tamondo (Ushiwaka-mochi)",
+   "short_ja": "鞍馬駅前の餅菓子",
+   "short_en": "Rice cakes by Kurama station",
+   "kind_label_ja": "和菓子",
+   "kind_label_en": "Confectioner",
+   "lat": 35.1135,
+   "lon": 135.7727,
+   "min": 1,
+   "what_ja": "鞍馬駅を出てすぐの茶店。牛若丸にちなむ牛若餅など、店頭のショーケースに10種ほどの餅菓子。",
+   "what_en": "A teahouse just outside Kurama station, with about ten kinds of rice cakes including Ushiwaka-mochi, named after the young Yoshitsune.",
+   "do_ja": [
+    "牛若餅（1個100円台）"
+   ],
+   "do_en": [
+    "Ushiwaka-mochi (about ¥100–200)"
+   ],
+   "route_ja": "叡山電車鞍馬駅から徒歩1分",
+   "route_en": "1 min from Eizan Kurama station",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "日中",
+   "last_en": "Daytime",
+   "cost_ja": "1個100円台",
+   "cost_en": "About ¥100–200 each",
+   "yen": 140,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://ssl.tabelog.com/en/kyoto/A2601/A260502/26001601/",
+    "https://4travel.jp/dm_shisetsu/10210483"
+   ]
+  },
+  {
+   "id": "demachi-ku",
+   "band": "30",
+   "name_ja": "出町柳と下鴨神社",
+   "name_en": "Demachiyanagi & Shimogamo",
+   "short_ja": "叡山電車の起点",
+   "short_en": "Eizan Railway terminus",
+   "kind_label_ja": "川と神社",
+   "kind_label_en": "River & shrine",
+   "lat": 35.03,
+   "lon": 135.7726,
+   "min": 29,
+   "what_ja": "鴨川デルタの飛び石、糺の森と下鴨神社、出町ふたばの豆餅。",
+   "what_en": "The Kamo delta stepping stones, Tadasu-no-mori and Shimogamo Shrine, Demachi Futaba's mame-mochi.",
+   "do_ja": [
+    "鴨川デルタ",
+    "出町ふたば（火曜休み）"
+   ],
+   "do_en": [
+    "Kamo delta",
+    "Demachi Futaba (closed Tue)"
+   ],
+   "route_ja": "叡山電車鞍馬線で鞍馬から出町柳（約29分）",
+   "route_en": "Eizan Railway Kurama Line from Kurama to Demachiyanagi (about 29 min)",
+   "freq_ja": "1時間に数本",
+   "freq_en": "Several an hour",
+   "last_ja": "夜まで本数があります",
+   "last_en": "Trains run into the evening",
+   "cost_ja": "「地下鉄&えいでん 鞍馬・貴船日帰りきっぷ」2,100円もあります",
+   "cost_en": "A Subway & Eiden Kurama-Kibune day pass (¥2,100) is sold",
+   "yen": 2100,
+   "season_ja": "葵祭は5月15日",
+   "season_en": "Aoi Matsuri 15 May",
+   "src": [
+    "https://www.keihan.co.jp/traffic/valueticket/ticket/kuramakifune/",
+    "https://ja.kyoto.travel/times/morning/article/single.php?id=589"
+   ],
+   "area": "demachiyanagi"
+  },
+  {
+   "id": "gion-ku",
+   "band": "90",
+   "name_ja": "祇園",
+   "name_en": "Gion",
+   "short_ja": "叡山電車と京阪",
+   "short_en": "Eizan and Keihan",
+   "kind_label_ja": "花街",
+   "kind_label_en": "Geisha district",
+   "lat": 35.0037,
+   "lon": 135.7752,
+   "min": 46,
+   "what_ja": "花見小路、八坂神社、白川。夕食をとるなら市街へ戻ります。",
+   "what_en": "Hanamikoji, Yasaka Shrine, Shirakawa — back to the city for dinner.",
+   "do_ja": [
+    "花見小路",
+    "八坂神社"
+   ],
+   "do_en": [
+    "Hanamikoji",
+    "Yasaka Shrine"
+   ],
+   "route_ja": "叡山電車で出町柳、京阪鴨東線・本線に乗り換えて祇園四条（約46分）",
+   "route_en": "Eizan Railway to Demachiyanagi, then Keihan to Gion-Shijo (about 46 min)",
+   "freq_ja": "1時間に数本",
+   "freq_en": "Several an hour",
+   "last_ja": "夜まで本数があります",
+   "last_en": "Trains run late",
+   "cost_ja": "合わせて700円前後",
+   "cost_en": "About ¥700 in all",
+   "yen": 680,
+   "season_ja": "祇園祭は7月",
+   "season_en": "Gion Matsuri in July",
+   "src": [
+    "https://www.keihan.co.jp/traffic/valueticket/ticket/kuramakifune/",
+    "https://ja.kyoto.travel/event/major/gion/"
+   ],
+   "area": "gion"
+  },
+  {
+   "id": "hiei-ku",
+   "band": "90",
+   "name_ja": "比叡山延暦寺",
+   "name_en": "Enryaku-ji (Mt Hiei)",
+   "short_ja": "叡山電車とケーブル",
+   "short_en": "Eizan Railway and cable car",
+   "kind_label_ja": "山の寺",
+   "kind_label_en": "Mountain temple",
+   "lat": 35.0705,
+   "lon": 135.841,
+   "min": 70,
+   "what_ja": "延暦寺の根本中堂と、山頂からの琵琶湖。",
+   "what_en": "Enryaku-ji's Konpon Chudo and Lake Biwa from the summit.",
+   "do_ja": [
+    "根本中堂"
+   ],
+   "do_en": [
+    "Konpon Chudo"
+   ],
+   "route_ja": "叡山電車で宝ケ池乗り換え、八瀬比叡山口から叡山ケーブル・ロープウェイ（合わせて約70分）",
+   "route_en": "Eizan Railway changing at Takaragaike to Yase-Hieizanguchi, then cable car and ropeway (about 70 min)",
+   "freq_ja": "ケーブルは30分おきほど",
+   "freq_en": "Cable car about every 30 min",
+   "last_ja": "ケーブルは冬に運休期間があります",
+   "last_en": "The cable car has a winter break",
+   "cost_ja": "合わせて片道1,500円前後",
+   "cost_en": "About ¥1,500 one way",
+   "yen": 1500,
+   "season_ja": "冬はケーブル運休に注意",
+   "season_en": "Check winter closures",
+   "src": [
+    "https://www.keihan.co.jp/traffic/valueticket/ticket/kuramakifune/",
+    "https://kyoto.travel/tw/info/transportation/kurama_kibune.html"
+   ]
+  },
+  {
+   "id": "ohara-ku",
+   "band": "90",
+   "name_ja": "大原",
+   "name_en": "Ohara",
+   "short_ja": "山を越えた北東の里",
+   "short_en": "The valley to the north-east",
+   "kind_label_ja": "山里",
+   "kind_label_en": "Mountain village",
+   "lat": 35.1197,
+   "lon": 135.8346,
+   "min": 75,
+   "what_ja": "三千院、宝泉院の額縁庭園、寂光院、しば漬け。",
+   "what_en": "Sanzen-in, Hosen-in's framed garden, Jakko-in and shibazuke.",
+   "do_ja": [
+    "三千院（700円）",
+    "宝泉院（茶菓付900円）"
+   ],
+   "do_en": [
+    "Sanzen-in (¥700)",
+    "Hosen-in (¥900 with tea)"
+   ],
+   "route_ja": "叡山電車で出町柳、京都バスで大原（合わせて約75分）",
+   "route_en": "Eizan Railway to Demachiyanagi, then Kyoto Bus to Ohara (about 75 min)",
+   "freq_ja": "バスは1時間に数本",
+   "freq_en": "Buses several an hour",
+   "last_ja": "大原の最終バスは夜の早い時間",
+   "last_en": "Last buses from Ohara are early",
+   "cost_ja": "合わせて1,000円前後",
+   "cost_en": "About ¥1,000 in all",
+   "yen": 1000,
+   "season_ja": "紅葉は11月",
+   "season_en": "Autumn colour in November",
+   "src": [
+    "https://ja.kyoto.travel/feature/traffic/access.php?id=16",
+    "https://www.walkerplus.com/article/1007314"
+   ],
+   "area": "ohara"
+  }
+ ],
+ "food": [
+  {
+   "id": "kawadoko-f",
+   "name_ja": "川床料理",
+   "name_en": "Kawadoko dining",
+   "what_ja": "貴船川の上に張った床で出す夏の料理。鮎や流しそうめんを出す店もあります。",
+   "what_en": "Summer meals on platforms over the Kibune river; some inns serve sweetfish or flowing somen.",
+   "order_ja": "川床の昼の会席",
+   "order_en": "A riverside lunch course",
+   "where_ja": "貴船川沿いの料理旅館",
+   "where_en": "Inns along the Kibune river",
+   "season_ja": "5〜9月",
+   "season_en": "May–September",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4453%2F1000",
+    "https://aumo.jp/articles/47159"
+   ]
+  },
+  {
+   "id": "ushiwaka",
+   "name_ja": "牛若餅",
+   "name_en": "Ushiwaka-mochi",
+   "what_ja": "鞍馬で修行したと伝わる牛若丸にちなむ餅菓子。",
+   "what_en": "A rice cake named after the young Yoshitsune, said to have trained at Kurama.",
+   "order_ja": "牛若餅",
+   "order_en": "Ushiwaka-mochi",
+   "where_ja": "多聞堂（鞍馬駅前）",
+   "where_en": "Tamondo (by Kurama station)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://ssl.tabelog.com/en/kyoto/A2601/A260502/26001601/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "tamondo",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "多聞堂",
+   "name_en": "Tamondo",
+   "why_ja": "鞍馬駅前の茶店。牛若餅など10種ほどの餅菓子。",
+   "why_en": "A teahouse by Kurama station selling about ten kinds of rice cakes including Ushiwaka-mochi.",
+   "order_ja": "牛若餅",
+   "order_en": "Ushiwaka-mochi",
+   "price_ja": "1個100円台",
+   "price_en": "About ¥100–200 each",
+   "station_ja": "叡山電車鞍馬駅から徒歩1分",
+   "station_en": "1 min from Eizan Kurama station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://ssl.tabelog.com/en/kyoto/A2601/A260502/26001601/",
+    "https://4travel.jp/dm_shisetsu/10210483"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "hanakuyo",
+   "months": [
+    4
+   ],
+   "name_ja": "鞍馬山の花供養",
+   "name_en": "Kurama flower memorial",
+   "when_ja": "4月中旬（2026年は4月5〜12日）",
+   "when_en": "Mid-April (5–12 Apr 2026)",
+   "what_ja": "桜の時期の鞍馬寺の法要。",
+   "what_en": "Kurama-dera's cherry-season memorial.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4226"
+   ]
+  },
+  {
+   "id": "kawadoko-c",
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "name_ja": "貴船の川床",
+   "name_en": "Kibune kawadoko",
+   "when_ja": "5月1日〜9月30日ごろ",
+   "when_en": "About 1 May–30 Sep",
+   "what_ja": "貴船川の上の床で食事。",
+   "what_en": "Dining on platforms over the river.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4453%2F1000"
+   ]
+  },
+  {
+   "id": "himatsuri",
+   "months": [
+    10
+   ],
+   "name_ja": "鞍馬の火祭（由岐神社）",
+   "name_en": "Kurama Fire Festival (Yuki Shrine)",
+   "when_ja": "毎年10月22日 18:00〜24時過ぎ",
+   "when_en": "22 October, 18:00 until after midnight",
+   "what_ja": "松明を担いだ人々が集落を練り歩く祭。15時から車両通行止め、叡山電車は臨時便が出ます。",
+   "what_en": "Torch-bearers parade through the village; roads close from 15:00 and extra trains run.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4978",
+    "https://tabi-mag.jp/kurama-himatsuri/"
+   ]
+  },
+  {
+   "id": "koyo",
+   "months": [
+    11
+   ],
+   "name_ja": "鞍馬山の紅葉",
+   "name_en": "Autumn colour on Mt Kurama",
+   "when_ja": "11月",
+   "when_en": "November",
+   "what_ja": "参道と山の紅葉。",
+   "what_en": "Maples along the approach and on the mountain.",
+   "src": [
+    "https://koyo.walkerplus.com/detail/ar0726e13174/data.html"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "cable-last",
+   "text_ja": "鞍馬寺の下りケーブルの終発は16:26、本殿開扉は16:15まで。午後遅くの到着では間に合いません。",
+   "text_en": "The last cable car down is 16:26 and the main hall closes 16:15 — late-afternoon arrivals run out of time.",
+   "src": [
+    "https://tabi-mag.jp/ky0245/"
+   ]
+  },
+  {
+   "id": "kibune-walk",
+   "text_ja": "「貴船口」駅から貴船神社までは歩くと約30分の上り坂。京都バス33系統の利用が案内されています。",
+   "text_en": "Kibuneguchi station to the shrine is about 30 minutes uphill on foot; Kyoto Bus 33 is recommended.",
+   "src": [
+    "https://www.keihan.co.jp/recommend/kurama-kibune-ohara/kibune/"
+   ]
+  },
+  {
+   "id": "himatsuri-crowd",
+   "text_ja": "10月22日の火祭の日は叡山電車と鞍馬の集落が非常に混み、15時から車両通行止めです。",
+   "text_en": "On 22 October trains and the village are extremely crowded and roads close from 15:00.",
+   "src": [
+    "https://tabi-mag.jp/kurama-himatsuri/"
+   ]
+  },
+  {
+   "id": "shoes",
+   "text_ja": "「木の根道」は張り出した根と石段の山道。サンダルや革靴では歩きにくい道です。",
+   "text_en": "The root path is a mountain trail of roots and steps — hard going in sandals or dress shoes.",
+   "src": [
+    "https://tabi-mag.jp/ky0245/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "鞍馬から山を越えて貴船へ",
+   "title_en": "Kurama over the mountain to Kibune",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "叡山電車で鞍馬着、由岐神社",
+     "x_en": "Arrive at Kurama; Yuki Shrine"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "鞍馬寺の本殿金堂",
+     "x_en": "Kurama-dera's main hall"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "木の根道を経て奥の院魔王殿",
+     "x_en": "Root path to the Okunoin Maoden"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "西門から貴船へ下り、川床で昼食（5〜9月）",
+     "x_en": "Down to Kibune for lunch on a river platform (May–Sep)"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "貴船神社の本宮・結社・奥宮",
+     "x_en": "Kifune Shrine's three shrines"
+    }
+   ],
+   "src": [
+    "https://tabi-mag.jp/ky0245/",
+    "https://www.keihan.co.jp/recommend/kurama-kibune-ohara/kurama/",
+    "https://www.keihan.co.jp/recommend/kurama-kibune-ohara/kibune/"
+   ]
+  },
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "貴船だけの半日",
+   "title_en": "Kibune only, half a day",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "貴船口駅から京都バス33系統で貴船",
+     "x_en": "Kyoto Bus 33 from Kibuneguchi to Kibune"
+    },
+    {
+     "t": "10:15",
+     "x_ja": "貴船神社の本宮で水占みくじ",
+     "x_en": "Water omikuji at the main shrine"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "結社から奥宮へ川沿いを歩く",
+     "x_en": "Walk upriver via Yuisha to Okunomiya"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "川床で昼食（5〜9月）",
+     "x_en": "Lunch on a river platform (May–Sep)"
+    }
+   ],
+   "src": [
+    "https://www.keihan.co.jp/recommend/kurama-kibune-ohara/kibune/",
+    "https://www.walkerplus.com/spot/ar0726s30751/"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "10月22日の鞍馬の火祭",
+   "title_en": "Kurama Fire Festival night",
+   "steps": [
+    {
+     "t": "16:00",
+     "x_ja": "早めに叡山電車で鞍馬へ（15時から車両通行止め）",
+     "x_en": "Go early by Eizan Railway (roads close 15:00)"
+    },
+    {
+     "t": "18:00",
+     "x_ja": "集落の家々の前でかがり火",
+     "x_en": "Bonfires lit outside village houses"
+    },
+    {
+     "t": "20:00",
+     "x_ja": "由岐神社の石段に松明が集まる",
+     "x_en": "Torches converge on Yuki Shrine's steps"
+    }
+   ],
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4978",
+    "https://tabi-mag.jp/kurama-himatsuri/"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "kondo",
+   "name_ja": "鞍馬寺本殿金堂前",
+   "name_en": "Before Kurama-dera's main hall",
+   "text_ja": "本殿の前の広場から比叡山方面の山並み。",
+   "text_en": "Ridges toward Mt Hiei from the courtyard before the main hall.",
+   "best_ja": "11月の紅葉",
+   "best_en": "November colour",
+   "src": [
+    "https://koyo.walkerplus.com/detail/ar0726e13174/data.html"
+   ]
+  },
+  {
+   "id": "kifune-steps",
+   "name_ja": "貴船神社本宮の石段",
+   "name_en": "Kifune's lantern-lined steps",
+   "text_ja": "朱の春日灯籠が並ぶ本宮への石段。",
+   "text_en": "Steps to the main shrine lined with red lanterns.",
+   "best_ja": "夏の夕方（5〜11月は20時まで）",
+   "best_en": "Summer evenings (open to 20:00 May–Nov)",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0726s30751/"
+   ]
+  },
+  {
+   "id": "kinone-v",
+   "name_ja": "木の根道",
+   "name_en": "Root path",
+   "text_ja": "杉の根が地表に網目のように張り出す山道。",
+   "text_en": "Cedar roots spreading in a lattice across the trail.",
+   "best_ja": "晴れた日の午前",
+   "best_en": "Dry mornings",
+   "src": [
+    "https://tabi-mag.jp/ky0245/"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "kibune-kaido",
+   "name_ja": "貴船川沿いの道",
+   "name_en": "Kibune riverside road",
+   "text_ja": "「貴船」バス停から本宮・結社・奥宮へ川に沿って上る道。夏は川床が並びます。",
+   "text_en": "The road up the river from the Kibune bus stop past the three shrines, lined with river platforms in summer.",
+   "src": [
+    "https://www.keihan.co.jp/recommend/kurama-kibune-ohara/kibune/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-mizuura",
+   "text_ja": "貴船神社本宮で水占みくじを引く。",
+   "text_en": "Draw a water omikuji at Kifune's main shrine.",
+   "src": [
+    "https://www.wingontravel.com/discovery/content/kyoto-kurama-kibune-day-trip.html"
+   ]
+  },
+  {
+   "id": "mh-yuki",
+   "text_ja": "鞍馬駅から10分の由岐神社の大杉を見る。",
+   "text_en": "See the great cedar at Yuki Shrine, 10 min from Kurama station.",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4978"
+   ]
+  },
+  {
+   "id": "mh-tamondo",
+   "text_ja": "鞍馬駅前の多聞堂で牛若餅を買う。",
+   "text_en": "Buy Ushiwaka-mochi at Tamondo by Kurama station.",
+   "src": [
+    "https://ssl.tabelog.com/en/kyoto/A2601/A260502/26001601/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-cable",
+   "text_ja": "鞍馬寺は「ケーブルカー」で多宝塔まで上れますが、その先の本殿や木の根道には石段と山道があります。",
+   "text_en": "The cable car reaches the Tahoto pagoda, but the main hall and root path beyond involve steps and trail.",
+   "src": [
+    "https://tabi-mag.jp/ky0245/"
+   ]
+  },
+  {
+   "id": "acc-bus",
+   "text_ja": "貴船へは「京都バス33系統」で神社近くまで行けます。",
+   "text_en": "Kyoto Bus 33 runs close to Kifune Shrine.",
+   "src": [
+    "https://www.keihan.co.jp/recommend/kurama-kibune-ohara/kibune/"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

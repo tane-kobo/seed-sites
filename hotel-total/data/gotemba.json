@@ -1,0 +1,45 @@
+{
+ "id": "gotemba",
+ "name_ja": "御殿場",
+ "name_en": "Gotemba",
+ "prefecture_ja": "静岡県",
+ "prefecture_en": "Shizuoka",
+ "region": "chubu",
+ "tags": [
+  "resort"
+ ],
+ "page_en": "https://tane-kobo.github.io/seed-sites/hotel-total/en/area/gotemba.html",
+ "page_ja": "https://tane-kobo.github.io/seed-sites/hotel-total/area/gotemba.html",
+ "generated": "2026-12-30",
+ "lodging_tax": [],
+ "taxi_fare": null,
+ "base_station": {
+  "name_ja": "御殿場",
+  "name_en": "御殿場",
+  "lat": 35.29995,
+  "lon": 138.93422,
+  "operators": [
+   "東海旅客鉄道"
+  ]
+ },
+ "stations_within_10min_walk": 1,
+ "stations_within_20min_walk": 1,
+ "same_name_stations": [],
+ "sights": [
+  {
+   "name_en": "Gotemba Premium Outlets",
+   "name_ja": "御殿場プレミアム・アウトレット",
+   "nearest_station_ja": "御殿場",
+   "straight_line_m_from_base": 0
+  }
+ ],
+ "walk_assumption": "80 m per minute; straight-line distance between station coordinates",
+ "sources": [
+  {
+   "what": "stations and lines",
+   "name": "Based on National Land Numerical Information (Railway data, N02-24), MLIT Japan",
+   "license": "CC BY 4.0",
+   "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2024.html"
+  }
+ ]
+}

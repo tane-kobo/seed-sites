@@ -1,0 +1,597 @@
+{
+ "town_ja": [
+  "栄は名古屋の繁華街の中心。久屋大通公園に中部電力 MIRAI TOWER、北に錦三丁目の飲食街、南に大須商店街と大須観音。",
+  "地下鉄東山線・名城線の栄駅。大須へは名城線で矢場町・上前津、鶴舞線で大須観音駅。",
+  "みそかつは矢場町の矢場とん、毎月18日・28日は大須観音の骨董市。"
+ ],
+ "town_en": [
+  "Sakae is the heart of downtown Nagoya: the Chubu Electric Power MIRAI TOWER in Hisaya-odori Park, the Nishiki 3-chome dining district to the north, and Osu's shopping streets and Osu Kannon to the south.",
+  "Sakae Station is on the Higashiyama and Meijo subway lines; for Osu, take the Meijo Line to Yabacho or Kamimaezu, or the Tsurumai Line to Osu Kannon.",
+  "Miso-katsu at Yaba-ton in Yabacho; antique markets at Osu Kannon on the 18th and 28th of every month."
+ ],
+ "sight_notes": {
+  "miraitower": {
+   "tip_ja": "地下鉄栄駅から徒歩3分。展望料金は高校生以上1,300円、小中学生800円。",
+   "tip_en": "3 min on foot from Sakae Station; ¥1,300 adults, ¥800 children.",
+   "miss_ja": "平日・日曜は10:00〜21:00（最終入場20:40）、土曜は21:40まで。年2日程度のメンテナンス休館とイベント時の変更があります。",
+   "miss_en": "10:00–21:00 Sun–Fri (last entry 20:40), to 21:40 Sat; about two maintenance closures a year and event changes.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0623s03873/price.html",
+    "https://l-tike.com/bw-ticket/leisure/nagoya_tv_tower/"
+   ]
+  },
+  "osu": {
+   "tip_ja": "毎月18日・28日は大須観音の境内で骨董市（5:00〜16:00の掲載、店により異なる）。",
+   "tip_en": "Antique markets at Osu Kannon on the 18th and 28th (listed 5:00–16:00; varies by stall).",
+   "miss_ja": "大須観音の本堂は6:00〜19:00、寺務所は9:00〜17:00。",
+   "miss_en": "Osu Kannon's main hall is open 6:00–19:00, the office 9:00–17:00.",
+   "src": [
+    "https://www.city.nagoya.jp/naka/cmsfiles/contents/0000103/103091/kamimaeduosutizu.pdf",
+    "https://osu.nagoya/en/me-ennichi18.php",
+    "https://www.nagoya-info.jp/spot/detail/13/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "mirai-nb",
+   "band": "walk",
+   "name_ja": "中部電力 MIRAI TOWER",
+   "name_en": "Chubu Electric Power MIRAI TOWER",
+   "kind_label_ja": "展望台",
+   "kind_label_en": "Observation deck",
+   "lat": 35.1724,
+   "lon": 136.9085,
+   "min": 3,
+   "what_ja": "久屋大通公園の塔の展望台。",
+   "what_en": "The tower deck in Hisaya-odori Park.",
+   "do_ja": [
+    "展望",
+    "夜景"
+   ],
+   "do_en": [
+    "View",
+    "Night view"
+   ],
+   "route_ja": "地下鉄栄駅から徒歩3分",
+   "route_en": "3 min on foot from Sakae Station",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "Walkable",
+   "last_ja": "最終入場20:40（土曜21:00）",
+   "last_en": "Last entry 20:40 (21:00 Sat)",
+   "cost_ja": "1,300円",
+   "cost_en": "¥1,300",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 1300,
+   "src": [
+    "https://www.walkerplus.com/spot/ar0623s03873/price.html",
+    "https://l-tike.com/bw-ticket/leisure/nagoya_tv_tower/"
+   ]
+  },
+  {
+   "id": "yabaton",
+   "band": "30",
+   "name_ja": "矢場とん 矢場町本店",
+   "name_en": "Yaba-ton main shop",
+   "kind_label_ja": "みそかつ",
+   "kind_label_en": "Miso-katsu",
+   "lat": 35.1608,
+   "lon": 136.9065,
+   "min": 8,
+   "what_ja": "みそかつの店の本店。",
+   "what_en": "The main shop of the miso-katsu chain.",
+   "do_ja": [
+    "みそかつ"
+   ],
+   "do_en": [
+    "Miso-katsu"
+   ],
+   "route_ja": "地下鉄名城線 矢場町駅から徒歩（中区大須3-6-18）",
+   "route_en": "Walk from Yabacho Station, Meijo Line (Osu 3-6-18)",
+   "freq_ja": "地下鉄は頻繁",
+   "freq_en": "Frequent subway",
+   "last_ja": "11:00〜21:00（L.O.20:00）、無休",
+   "last_en": "11:00–21:00 (L.O. 20:00), open daily",
+   "cost_ja": "店で確認",
+   "cost_en": "Check in store",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.nagoya-info.jp/gourmet/detail/24/",
+    "https://www.hotpepper.jp/strJ000107401/",
+    "https://www.gltjp.com/ja/directory/item/11886/"
+   ]
+  },
+  {
+   "id": "osukannon",
+   "band": "30",
+   "name_ja": "大須観音と骨董市",
+   "name_en": "Osu Kannon and antique market",
+   "kind_label_ja": "毎月18日・28日の骨董市",
+   "kind_label_en": "Antiques on the 18th & 28th",
+   "lat": 35.1595,
+   "lon": 136.897,
+   "min": 10,
+   "what_ja": "大須観音（真福寺宝生院）と境内の骨董市。",
+   "what_en": "Osu Kannon (Shinpukuji Hoshoin) and its antique market.",
+   "do_ja": [
+    "骨董市",
+    "参拝"
+   ],
+   "do_en": [
+    "Antique market",
+    "Temple"
+   ],
+   "route_ja": "地下鉄鶴舞線 大須観音駅から徒歩すぐ",
+   "route_en": "Right by Osu Kannon Station, Tsurumai Line",
+   "freq_ja": "地下鉄は頻繁",
+   "freq_en": "Frequent subway",
+   "last_ja": "本堂6:00〜19:00、骨董市は5:00〜16:00の掲載",
+   "last_en": "Hall 6:00–19:00; market listed 5:00–16:00",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "骨董市は毎月18日・28日",
+   "season_en": "Market on the 18th & 28th",
+   "src": [
+    "https://www.nagoya-info.jp/spot/detail/13/",
+    "https://www.city.nagoya.jp/naka/cmsfiles/contents/0000103/103091/kamimaeduosutizu.pdf",
+    "https://osu.nagoya/en/me-ennichi18.php"
+   ]
+  },
+  {
+   "id": "mukashi",
+   "band": "30",
+   "name_ja": "昔の矢場とん 大須観音本店",
+   "name_en": "Mukashi no Yaba-ton (Osu Kannon)",
+   "kind_label_ja": "大須観音そばのみそかつ",
+   "kind_label_en": "Miso-katsu by Osu Kannon",
+   "lat": 35.16,
+   "lon": 136.8985,
+   "min": 10,
+   "what_ja": "大須観音近くの矢場とんの別業態。",
+   "what_en": "A separate Yaba-ton shop near Osu Kannon.",
+   "do_ja": [
+    "みそかつ"
+   ],
+   "do_en": [
+    "Miso-katsu"
+   ],
+   "route_ja": "地下鉄鶴舞線 大須観音駅から徒歩",
+   "route_en": "Walk from Osu Kannon Station, Tsurumai Line",
+   "freq_ja": "地下鉄は頻繁",
+   "freq_en": "Frequent subway",
+   "last_ja": "11:00〜21:00（L.O.20:30）、無休",
+   "last_en": "11:00–21:00 (L.O. 20:30), open daily",
+   "cost_ja": "店で確認",
+   "cost_en": "Check in store",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.nagoya-info.jp/gourmet/detail/110/",
+    "https://www.gltjp.com/ja/directory/item/14771/"
+   ]
+  },
+  {
+   "id": "horaiken-matsuzakaya",
+   "band": "walk",
+   "name_ja": "あつた蓬莱軒 松坂屋店",
+   "name_en": "Atsuta Horaiken (Matsuzakaya)",
+   "kind_label_ja": "栄のひつまぶし",
+   "kind_label_en": "Hitsumabushi in Sakae",
+   "lat": 35.165,
+   "lon": 136.907,
+   "min": 8,
+   "what_ja": "松坂屋名古屋店のひつまぶしの店。",
+   "what_en": "Hitsumabushi inside Matsuzakaya Nagoya.",
+   "do_ja": [
+    "ひつまぶし"
+   ],
+   "do_en": [
+    "Hitsumabushi"
+   ],
+   "route_ja": "地下鉄名城線 矢場町駅直結の松坂屋名古屋店",
+   "route_en": "Matsuzakaya Nagoya, connected to Yabacho Station",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "Walkable",
+   "last_ja": "火曜休み、年末年始休業",
+   "last_en": "Closed Tuesdays and over New Year",
+   "cost_ja": "店で確認",
+   "cost_en": "Check in store",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://gurunavi.com/en/n010000/ph/all/rst",
+    "https://r.gnavi.co.jp/n010000/"
+   ]
+  },
+  {
+   "id": "kanayama",
+   "band": "30",
+   "area": "kanayama",
+   "name_ja": "金山・熱田",
+   "name_en": "Kanayama / Atsuta",
+   "kind_label_ja": "熱田神宮と空港への乗り換え",
+   "kind_label_en": "Atsuta Shrine and airport link",
+   "lat": 35.143,
+   "lon": 136.901,
+   "min": 8,
+   "what_ja": "熱田神宮と宮きしめん。",
+   "what_en": "Atsuta Shrine and Miya Kishimen.",
+   "do_ja": [
+    "熱田神宮"
+   ],
+   "do_en": [
+    "Atsuta Shrine"
+   ],
+   "route_ja": "地下鉄名城線で栄駅から金山駅",
+   "route_en": "Meijo Line from Sakae to Kanayama",
+   "freq_ja": "地下鉄は頻繁",
+   "freq_en": "Frequent subway",
+   "last_ja": "深夜まで運行",
+   "last_en": "Runs until late",
+   "cost_ja": "地下鉄運賃",
+   "cost_en": "Subway fare",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.nagoya-info.jp/access/centrair/"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "misokatsu",
+   "name_ja": "みそかつ",
+   "name_en": "Miso-katsu",
+   "what_ja": "とんかつに豆みその甘いたれをかける名古屋の料理。",
+   "what_en": "Pork cutlet topped with sweet bean-miso sauce.",
+   "order_ja": "みそかつ",
+   "order_en": "Miso-katsu",
+   "where_ja": "矢場とん 矢場町本店、昔の矢場とん",
+   "where_en": "Yaba-ton main shop; Mukashi no Yaba-ton",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.nagoya-info.jp/gourmet/detail/24/",
+    "https://www.nagoya-info.jp/gourmet/detail/110/"
+   ]
+  },
+  {
+   "id": "hitsumabushi",
+   "name_ja": "ひつまぶし",
+   "name_en": "Hitsumabushi",
+   "what_ja": "刻んだうなぎの蒲焼をご飯にのせ、だし茶漬けでも食べる料理。",
+   "what_en": "Chopped grilled eel over rice, finished with dashi.",
+   "order_ja": "ひつまぶし",
+   "order_en": "Hitsumabushi",
+   "where_ja": "あつた蓬莱軒 松坂屋店",
+   "where_en": "Atsuta Horaiken, Matsuzakaya",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://r.gnavi.co.jp/n010000/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "yaba-shop",
+   "cat": "food",
+   "name_ja": "矢場とん 矢場町本店",
+   "name_en": "Yaba-ton main shop",
+   "why_ja": "みそかつの本店。",
+   "why_en": "The miso-katsu flagship.",
+   "order_ja": "みそかつ",
+   "order_en": "Miso-katsu",
+   "hours_ja": "11:00〜21:00（L.O.20:00）",
+   "hours_en": "11:00–21:00 (L.O. 20:00)",
+   "closed_ja": "無休",
+   "station_ja": "地下鉄矢場町駅から徒歩（大須3-6-18）",
+   "station_en": "Walk from Yabacho",
+   "src": [
+    "https://www.nagoya-info.jp/gourmet/detail/24/",
+    "https://www.hotpepper.jp/strJ000107401/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "mukashi-shop",
+   "cat": "food",
+   "name_ja": "昔の矢場とん 大須観音本店",
+   "name_en": "Mukashi no Yaba-ton",
+   "why_ja": "大須観音近くのみそかつ。",
+   "why_en": "Miso-katsu by Osu Kannon.",
+   "order_ja": "みそかつ",
+   "order_en": "Miso-katsu",
+   "hours_ja": "11:00〜21:00（L.O.20:30）",
+   "hours_en": "11:00–21:00 (L.O. 20:30)",
+   "closed_ja": "無休",
+   "station_ja": "地下鉄大須観音駅から徒歩",
+   "station_en": "Walk from Osu Kannon Station",
+   "src": [
+    "https://www.nagoya-info.jp/gourmet/detail/110/",
+    "https://www.gltjp.com/ja/directory/item/14771/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "horai-shop",
+   "cat": "food",
+   "name_ja": "あつた蓬莱軒 松坂屋店",
+   "name_en": "Atsuta Horaiken Matsuzakaya",
+   "why_ja": "栄で食べられるひつまぶし。",
+   "why_en": "Hitsumabushi in Sakae.",
+   "order_ja": "ひつまぶし",
+   "order_en": "Hitsumabushi",
+   "hours_ja": "松坂屋の営業時間内（店で確認）",
+   "hours_en": "Within Matsuzakaya hours (check)",
+   "closed_ja": "火曜、年末年始",
+   "station_ja": "地下鉄矢場町駅直結 松坂屋名古屋店",
+   "station_en": "Matsuzakaya Nagoya, Yabacho Station",
+   "src": [
+    "https://gurunavi.com/en/n010000/ph/all/rst",
+    "https://r.gnavi.co.jp/n010000/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  }
+ ],
+ "calendar": [
+  {
+   "id": "kotto",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "name_ja": "大須観音の骨董市",
+   "name_en": "Osu Kannon antique market",
+   "when_ja": "毎月18日・28日",
+   "when_en": "18th and 28th of every month",
+   "what_ja": "境内に骨董の露店が並びます（早朝〜夕方、店により異なる）。",
+   "what_en": "Antique stalls fill the temple grounds (early morning to evening, by stall).",
+   "src": [
+    "https://www.city.nagoya.jp/naka/cmsfiles/contents/0000103/103091/kamimaeduosutizu.pdf",
+    "https://osu.nagoya/en/me-ennichi18.php"
+   ]
+  },
+  {
+   "id": "mirai-sat",
+   "months": [
+    7,
+    8
+   ],
+   "name_ja": "MIRAI TOWERの延長営業",
+   "name_en": "MIRAI TOWER late hours",
+   "when_ja": "土曜・夏休み期間",
+   "when_en": "Saturdays and summer holidays",
+   "what_ja": "21:40まで（最終入場21:00）。",
+   "what_en": "Open until 21:40 (last entry 21:00).",
+   "src": [
+    "https://l-tike.com/bw-ticket/leisure/nagoya_tv_tower/"
+   ]
+  },
+  {
+   "id": "newyear",
+   "months": [
+    12,
+    1
+   ],
+   "name_ja": "年末年始",
+   "name_en": "New Year",
+   "when_ja": "12月31日〜1月2日",
+   "when_en": "31 Dec–2 Jan",
+   "what_ja": "あつた蓬莱軒松坂屋店は年末年始休業（2025年度は12月31日〜1月2日）。MIRAI TOWERの初日出イベントは別料金・別扱い。",
+   "what_en": "Atsuta Horaiken Matsuzakaya closes over New Year; MIRAI TOWER's New Year sunrise event is separate.",
+   "src": [
+    "https://gurunavi.com/en/n010000/ph/all/rst",
+    "https://l-tike.com/bw-ticket/leisure/nagoya_tv_tower/"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "yaba-two",
+   "text_ja": "「矢場とん 矢場町本店」と「昔の矢場とん 大須観音本店」は別の店で、ラストオーダーも20:00と20:30で異なります。",
+   "text_en": "Yaba-ton's Yabacho main shop and Mukashi no Yaba-ton by Osu Kannon are different shops, with last orders at 20:00 and 20:30.",
+   "src": [
+    "https://www.hotpepper.jp/strJ000107401/",
+    "https://www.nagoya-info.jp/gourmet/detail/110/"
+   ]
+  },
+  {
+   "id": "mirai-event",
+   "text_ja": "MIRAI TOWERはイベント時に営業時間・料金が変わり、年2日程度のメンテナンス休館があります。",
+   "text_en": "MIRAI TOWER hours and prices change for events, with about two maintenance closures a year.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0623s03873/price.html",
+    "https://l-tike.com/bw-ticket/leisure/nagoya_tv_tower/"
+   ]
+  },
+  {
+   "id": "kotto-day",
+   "text_ja": "骨董市は毎月18日・28日だけ。出店時間は店主により異なり、早朝が中心です。",
+   "text_en": "The antique market runs only on the 18th and 28th; stall hours vary, mostly early.",
+   "src": [
+    "https://osu.nagoya/en/me-ennichi18.php"
+   ]
+  },
+  {
+   "id": "horai-tue",
+   "text_ja": "あつた蓬莱軒 松坂屋店は火曜休み。",
+   "text_en": "Atsuta Horaiken's Matsuzakaya branch closes Tuesdays.",
+   "src": [
+    "https://gurunavi.com/en/n010000/ph/all/rst"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "osu28",
+   "kind": "half",
+   "title_ja": "18日・28日の大須",
+   "title_en": "Osu on the 18th or 28th",
+   "steps": [
+    {
+     "t": "8:00",
+     "x_ja": "地下鉄鶴舞線で大須観音駅、骨董市",
+     "x_en": "Tsurumai Line to Osu Kannon for the antique market"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "大須商店街を東へ歩く",
+     "x_en": "Walk east through the Osu shopping streets"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "矢場とん 矢場町本店でみそかつ",
+     "x_en": "Miso-katsu at Yaba-ton's main shop"
+    }
+   ],
+   "src": [
+    "https://www.city.nagoya.jp/naka/cmsfiles/contents/0000103/103091/kamimaeduosutizu.pdf",
+    "https://osu.nagoya/en/me-ennichi18.php",
+    "https://www.nagoya-info.jp/gourmet/detail/24/"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "栄の夜",
+   "title_en": "Sakae evening",
+   "steps": [
+    {
+     "t": "18:00",
+     "x_ja": "あつた蓬莱軒 松坂屋店でひつまぶし（火曜休み）",
+     "x_en": "Hitsumabushi at Horaiken Matsuzakaya (closed Tue)"
+    },
+    {
+     "t": "19:30",
+     "x_ja": "徒歩で中部電力 MIRAI TOWER（最終入場20:40）",
+     "x_en": "Walk to MIRAI TOWER (last entry 20:40)"
+    },
+    {
+     "t": "20:30",
+     "x_ja": "錦三丁目へ",
+     "x_en": "On to Nishiki 3-chome"
+    }
+   ],
+   "src": [
+    "https://gurunavi.com/en/n010000/ph/all/rst",
+    "https://l-tike.com/bw-ticket/leisure/nagoya_tv_tower/"
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "子ども連れの栄",
+   "title_en": "Sakae with kids",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "中部電力 MIRAI TOWER（小中学生800円）",
+     "x_en": "MIRAI TOWER (children ¥800)"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "地下鉄名城線で矢場町、矢場とんで昼",
+     "x_en": "Meijo Line to Yabacho, lunch at Yaba-ton"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "大須商店街を歩いて大須観音へ",
+     "x_en": "Walk through Osu to Osu Kannon"
+    }
+   ],
+   "src": [
+    "https://www.walkerplus.com/spot/ar0623s03873/price.html",
+    "https://www.nagoya-info.jp/gourmet/detail/24/",
+    "https://www.nagoya-info.jp/spot/detail/13/"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-mirai",
+   "name_ja": "MIRAI TOWERのスカイデッキ",
+   "name_en": "MIRAI TOWER Sky Deck",
+   "text_ja": "久屋大通公園と栄の街。",
+   "text_en": "Hisaya-odori Park and downtown.",
+   "best_ja": "日没後（21時まで）",
+   "best_en": "After dark (until 21:00)",
+   "src": [
+    "https://l-tike.com/bw-ticket/leisure/nagoya_tv_tower/"
+   ]
+  },
+  {
+   "id": "v-kannon",
+   "name_ja": "大須観音の骨董市",
+   "name_en": "Osu Kannon market",
+   "text_ja": "境内に並ぶ骨董の露店。",
+   "text_en": "Antique stalls in the grounds.",
+   "best_ja": "18日・28日の朝",
+   "best_en": "Mornings of the 18th and 28th",
+   "src": [
+    "https://www.city.nagoya.jp/naka/cmsfiles/contents/0000103/103091/kamimaeduosutizu.pdf"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-mirai",
+   "text_ja": "MIRAI TOWERの展望（1,300円）。",
+   "text_en": "MIRAI TOWER deck (¥1,300).",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0623s03873/price.html"
+   ]
+  },
+  {
+   "id": "mh-kannon",
+   "text_ja": "大須観音の本堂（6:00〜19:00）。",
+   "text_en": "Osu Kannon's main hall (6:00–19:00).",
+   "src": [
+    "https://www.nagoya-info.jp/spot/detail/13/"
+   ]
+  },
+  {
+   "id": "mh-yaba",
+   "text_ja": "矢場とんでみそかつ（L.O.20:00）。",
+   "text_en": "Miso-katsu at Yaba-ton (L.O. 20:00).",
+   "src": [
+    "https://www.hotpepper.jp/strJ000107401/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-osu",
+   "text_ja": "大須へは名城線の矢場町・上前津、鶴舞線の大須観音駅の3駅が使えます。",
+   "text_en": "Osu is reachable from Yabacho and Kamimaezu (Meijo Line) and Osu Kannon (Tsurumai Line).",
+   "src": [
+    "https://www.city.nagoya.jp/naka/cmsfiles/contents/0000103/103091/kamimaeduosutizu.pdf"
+   ]
+  },
+  {
+   "id": "acc-mirai",
+   "text_ja": "MIRAI TOWERは地下鉄栄駅から徒歩3分。",
+   "text_en": "MIRAI TOWER is 3 min on foot from Sakae Station.",
+   "src": [
+    "https://l-tike.com/bw-ticket/leisure/nagoya_tv_tower/"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

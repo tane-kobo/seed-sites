@@ -1,0 +1,129 @@
+{
+ "tagline_ja": "日光街道の最初の宿場・千住宿。明治10年創業の大はしの煮込み、縁側の銭湯タカラ湯、西新井大師の草だんご",
+ "tagline_en": "Senju-juku, first post town on the Nikko road: Ohashi's stew (since 1877), the Takarayu bathhouse with its garden veranda, and kusa-dango at Nishiarai Daishi",
+ "intro_ja": "北千住は、日本橋から日光街道・奥州街道で最初の宿場町だった千住宿の町です。駅の西の宿場町通りには、街灯ごとに千住宿を通った大名の家紋が掲げられ、旧日光街道沿いに1830年建築の紙問屋・横山家住宅が残ります。JR・東京メトロ・東武・つくばエクスプレスが集まる乗換駅で、浅草へ約6分。明治10年創業の煮込みの大はし、日本庭園の縁側のある銭湯タカラ湯、東武線で西新井大師の草だんご。",
+ "intro_en": "Kita-Senju grew from Senju-juku, the first post town out of Nihonbashi on the Nikko and Oshu roads. On Shukuba-machi Street west of the station each lamp post carries the crest of a daimyo who passed through, and the 1830 Yokoyama house, a paper merchant's, still stands on the old Nikko road. JR, Tokyo Metro, Tobu and the Tsukuba Express meet here — Asakusa is about 6 min away. Ohashi (1877) for stew, the Takarayu bathhouse with its garden veranda, and Nishiarai Daishi's kusa-dango a short ride up the Tobu line.",
+ "known_for": [
+  "local-life",
+  "history",
+  "dining"
+ ],
+ "feel": {
+  "price": 1,
+  "pace": "lively",
+  "night": "busy",
+  "best_time_ja": "夕方〜夜（駅周辺の酒場）。宿場町通りは昼",
+  "best_time_en": "Evenings for the bars; Shukuba-machi Street by day"
+ },
+ "stay_if_ja": [
+  "浅草・上野・日光方面への乗り換えがよく、宿代を抑えたい"
+ ],
+ "stay_if_en": [
+  "You want good links to Asakusa, Ueno and Nikko at lower rates"
+ ],
+ "skip_if_ja": [
+  "大きな観光名所を歩いて回りたい"
+ ],
+ "skip_if_en": [
+  "You want major sights on foot"
+ ],
+ "highlights": [
+  {
+   "id": "shukuba",
+   "name_ja": "宿場町通り（旧日光街道）",
+   "name_en": "Shukuba-machi Street (old Nikko road)",
+   "type": "culture",
+   "desc_ja": "街灯に大名の家紋。横山家住宅（1830年）。",
+   "desc_en": "Daimyo crests on the lamp posts; the 1830 Yokoyama house.",
+   "mins": 60,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Senju-juku",
+   "wikipedia_en": "Senju-juku",
+   "lat": 35.7525,
+   "lon": 139.803
+  },
+  {
+   "id": "nishiarai",
+   "name_ja": "西新井大師",
+   "name_en": "Nishiarai Daishi",
+   "type": "culture",
+   "desc_ja": "参道に元禄創業の清水屋と文化創業の中田屋の草だんご。",
+   "desc_en": "Kusa-dango on the approach from Shimizuya (1689) and Nakataya (1805).",
+   "mins": 60,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [],
+   "commons_query": "Nishiarai Daishi",
+   "wikipedia_en": "Nishiarai Daishi",
+   "lat": 35.7807,
+   "lon": 139.7927
+  },
+  {
+   "id": "takarayu",
+   "name_ja": "タカラ湯",
+   "name_en": "Takarayu",
+   "type": "culture",
+   "desc_ja": "日本庭園の縁側の銭湯。水曜は男女が入れ替わる。",
+   "desc_en": "A bathhouse with a garden veranda; the baths swap on Wednesdays.",
+   "mins": 60,
+   "cost_ja": "大人550円",
+   "cost_en": "¥550",
+   "fee": 550,
+   "book": "no",
+   "tags": [],
+   "commons_query": "Takarayu Senju",
+   "wikipedia_en": "Sentō",
+   "lat": 35.7575,
+   "lon": 139.7975
+  }
+ ],
+ "half_day": [
+  0,
+  2
+ ],
+ "budget": {
+  "lunch": [
+   800,
+   1500
+  ],
+  "dinner": [
+   2000,
+   4000
+  ],
+  "drink": [
+   400,
+   700
+  ],
+  "cafe": [
+   400,
+   800
+  ]
+ },
+ "local_take_ja": "昼は宿場町通りと旧日光街道、夕方はタカラ湯の縁側、夜は駅周辺の酒場、という順が定番です。大はしは土日祝休みのため平日に。",
+ "local_take_en": "A classic order: Shukuba-machi Street and the old Nikko road by day, Takarayu's veranda at dusk, then the bars around the station. Ohashi closes at weekends and on holidays.",
+ "good_to_know_ja": [
+  "JR常磐線・東京メトロ日比谷線/千代田線・東武スカイツリーライン・つくばエクスプレスの北千住駅",
+  "西新井大師へは東武で西新井、大師線に乗り換えて1駅"
+ ],
+ "good_to_know_en": [
+  "Kita-Senju Station: JR Joban, Metro Hibiya/Chiyoda, Tobu Skytree Line, Tsukuba Express",
+  "For Nishiarai Daishi: Tobu to Nishiarai, then one stop on the Daishi Line"
+ ],
+ "sources": [
+  "https://news.mynavi.jp/article/20180111-kitasenju/",
+  "https://san-tatsu.jp/articles/440622/",
+  "https://retty.me/restaurant/100000017389/",
+  "https://www.gltjp.com/ja/directory/item/18048/",
+  "https://www.sakigake.jp/news/article/20251215EN0001/"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

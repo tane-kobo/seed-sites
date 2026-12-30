@@ -1,0 +1,613 @@
+{
+ "town_ja": [
+  "大分県北部、国東半島の付け根の町。宇佐神宮は全国の八幡社の総本宮で、上宮の国宝本殿3棟は前殿と後殿が接する「八幡造」です。",
+  "参拝は二礼四拍手一礼。上宮と下宮の両方を参り、それぞれ一之御殿から三之御殿の順に拝むのが作法とされます。西参道の屋根付きの「呉橋」は日本百名橋のひとつ。",
+  "市西部の四日市は唐揚げ専門店発祥の地とされ、来々軒は1962年から唐揚げを出しています。南の安心院（あじむ）にはワイナリーと、大正9年創業の料亭のすっぽん料理があります。"
+ ],
+ "town_en": [
+  "A town at the base of the Kunisaki Peninsula in northern Oita. Usa Jingu heads all Hachiman shrines; its three National Treasure upper halls are Hachiman-zukuri, front and rear halls joined.",
+  "Worship uses two bows, four claps and a bow; custom asks you to visit both upper and lower shrines, in order from the first hall to the third. The roofed Kurehashi bridge on the west approach is one of Japan's 100 notable bridges.",
+  "Yokkaichi, in the west of the city, is called the birthplace of karaage specialist shops — Rairaiken has fried chicken since 1962 — and Ajimu to the south has a winery and soft-shell turtle at a ryotei founded in 1920."
+ ],
+ "sight_notes": {
+  "jingu": {
+   "tip_ja": "上宮と下宮の「片参り」は避けるものとされます。各御殿の前で二礼四拍手一礼。",
+   "tip_en": "Avoid visiting only one of the upper and lower shrines; four claps at each hall.",
+   "miss_ja": "駐車場は400〜500台規模（有料400円の掲載あり）。",
+   "miss_en": "Parking for about 400–500 cars (¥400 listed).",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/common/001558477.pdf",
+    "https://www.jeepe.jp/ja/articles/usa-jingu-guide-1707",
+    "https://rurubu.jp/andmore/spot/80040929",
+    "https://summer.walkerplus.com/odekake/detail_e/ar1044e601114/data.html"
+   ]
+  },
+  "kurehashi": {
+   "tip_ja": "門が開くのは「臨時奉幣祭」など特別な機会のみ。",
+   "tip_en": "The gates open only for special rites.",
+   "src": [
+    "https://skyticket.jp/guide/381419/",
+    "https://www.mlit.go.jp/tagengo-db/common/001558475.pdf"
+   ]
+  },
+  "homotsukan": {
+   "tip_ja": "中・高校生200円、小学生100円。",
+   "tip_en": "¥200 secondary students, ¥100 primary.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040928"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "rairaiken",
+   "band": "30",
+   "name_ja": "来々軒（天下とり）",
+   "name_en": "Rairaiken (Tenkatori)",
+   "short_ja": "来々軒",
+   "short_en": "Rairaiken",
+   "kind_label_ja": "唐揚げ専門店発祥とされる店",
+   "kind_label_en": "Credited first karaage specialist",
+   "lat": 33.5311,
+   "lon": 131.3285,
+   "min": 10,
+   "what_ja": "1962年から唐揚げを出す老舗。タレに半日以上漬け込みます。向かいの「庄助」とともに唐揚げ専門店発祥の地とされます。",
+   "what_en": "Frying chicken since 1962, marinated for over half a day; with Shosuke opposite, credited as the birthplace of karaage specialist shops.",
+   "do_ja": [
+    "骨付きの唐揚げ"
+   ],
+   "do_en": [
+    "Bone-in karaage"
+   ],
+   "route_ja": "大分交通バスで「四日市」下車（宇佐市四日市72）",
+   "route_en": "Oita Kotsu bus to 'Yokkaichi' (72 Yokkaichi)",
+   "freq_ja": "本数は大分交通で確認",
+   "freq_en": "Check Oita Kotsu timetables",
+   "last_ja": "営業時間は店で確認",
+   "last_en": "Check hours",
+   "cost_ja": "店頭で確認",
+   "cost_en": "Check at the shop",
+   "season_ja": "火曜休み、不定休あり",
+   "season_en": "Closed Tuesdays and irregularly",
+   "yen": 800,
+   "src": [
+    "https://tabi-mag.jp/karaage-rairaiken/",
+    "https://rurubu.jp/andmore/spot/80072303"
+   ]
+  },
+  {
+   "id": "ajimu-wine",
+   "band": "30",
+   "name_ja": "安心院葡萄酒工房",
+   "name_en": "Ajimu Winery",
+   "short_ja": "安心院ワイン",
+   "short_en": "Ajimu Winery",
+   "kind_label_ja": "約20種を試飲できる工房",
+   "kind_label_en": "Taste about 20 wines",
+   "lat": 33.4467,
+   "lon": 131.3666,
+   "min": 30,
+   "what_ja": "安心院産ブドウでワインを造る工房。約20種類を試飲でき、醸造場やブドウ畑を見学できます。シャルドネ リザーブ2016が日本ワインコンクール2018で金賞・部門最高賞。",
+   "what_en": "Makes wine from Ajimu grapes; about 20 to taste, with cellar and vineyard visits. Its 2016 Chardonnay Reserve won gold and category top prize at the 2018 Japan Wine Competition.",
+   "do_ja": [
+    "試飲",
+    "ブドウ畑"
+   ],
+   "do_en": [
+    "Tasting",
+    "Vineyard"
+   ],
+   "route_ja": "JR宇佐駅から車で約30分、東九州道安心院ICから約5分",
+   "route_en": "About 30 min by car from JR Usa; 5 min from Ajimu IC on the Higashi-Kyushu Expressway",
+   "freq_ja": "車が前提",
+   "freq_en": "Car needed",
+   "last_ja": "営業時間は工房で確認",
+   "last_en": "Check hours",
+   "cost_ja": "試飲あり",
+   "cost_en": "Tastings",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 2000,
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040931",
+    "https://japantravel.navitime.com/en/area/jp/spot/02301-13800034/"
+   ]
+  },
+  {
+   "id": "yamasa",
+   "band": "30",
+   "name_ja": "料亭 やまさ旅館",
+   "name_en": "Yamasa Ryokan",
+   "short_ja": "やまさ旅館",
+   "short_en": "Yamasa",
+   "kind_label_ja": "安心院のすっぽん料理",
+   "kind_label_en": "Ajimu soft-shell turtle",
+   "lat": 33.4403,
+   "lon": 131.3533,
+   "min": 30,
+   "what_ja": "大正9年創業。卵・肝・エンペラなど部位ごとに調理したすっぽん料理。",
+   "what_en": "Founded 1920; soft-shell turtle prepared part by part — eggs, liver, fin.",
+   "do_ja": [
+    "すっぽん料理"
+   ],
+   "do_en": [
+    "Soft-shell turtle"
+   ],
+   "route_ja": "JR宇佐駅から車（宇佐市安心院町下毛1785、安心院葡萄酒工房と同じ下毛地区）",
+   "route_en": "By car towards Ajimu IC (1785 Shimoge, Ajimu)",
+   "freq_ja": "車が前提",
+   "freq_en": "Car needed",
+   "last_ja": "予約制",
+   "last_en": "Reservation",
+   "cost_ja": "コースは店で確認",
+   "cost_en": "Check course prices",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 8000,
+   "src": [
+    "https://restaurant.ikyu.com/123631/highlights",
+    "https://rurubu.jp/andmore/spot/80040906"
+   ]
+  },
+  {
+   "id": "beppu",
+   "band": "30",
+   "area": "beppu",
+   "name_ja": "別府",
+   "name_en": "Beppu",
+   "short_ja": "別府",
+   "short_en": "Beppu",
+   "kind_label_ja": "湯けむりの温泉都市",
+   "kind_label_en": "Steaming onsen city",
+   "lat": 33.2794,
+   "lon": 131.5004,
+   "min": 22,
+   "what_ja": "地獄めぐりと共同浴場。",
+   "what_en": "The hells and communal baths.",
+   "do_ja": [
+    "地獄めぐり"
+   ],
+   "do_en": [
+    "The hells"
+   ],
+   "route_ja": "JR日豊本線の特急で別府駅",
+   "route_en": "JR Nippo Line limited express to Beppu",
+   "freq_ja": "特急が運行",
+   "freq_en": "Limited expresses run",
+   "last_ja": "夜まで列車あり",
+   "last_en": "Trains into the evening",
+   "cost_ja": "区間で異なります",
+   "cost_en": "By distance",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 1500,
+   "src": [
+    "https://www.ana.co.jp/ja/jp/japan-travel-planner/oita/0000003.html"
+   ]
+  },
+  {
+   "id": "oita",
+   "band": "30",
+   "area": "oita",
+   "name_ja": "大分",
+   "name_en": "Oita",
+   "short_ja": "大分",
+   "short_en": "Oita",
+   "kind_label_ja": "県都",
+   "kind_label_en": "Prefectural capital",
+   "lat": 33.2333,
+   "lon": 131.6066,
+   "min": 30,
+   "what_ja": "大分空港・九州各地への乗り継ぎ。",
+   "what_en": "Connections across Kyushu.",
+   "do_ja": [
+    "乗り継ぎ"
+   ],
+   "do_en": [
+    "Connections"
+   ],
+   "route_ja": "JR日豊本線の特急で大分駅",
+   "route_en": "JR Nippo Line limited express to Oita",
+   "freq_ja": "特急が運行",
+   "freq_en": "Limited expresses run",
+   "last_ja": "夜まで列車あり",
+   "last_en": "Trains into the evening",
+   "cost_ja": "区間で異なります",
+   "cost_en": "By distance",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 2000,
+   "src": [
+    "https://www.ana.co.jp/ja/jp/japan-travel-planner/oita/0000003.html"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "karaage",
+   "name_ja": "宇佐の唐揚げ",
+   "name_en": "Usa karaage",
+   "what_ja": "唐揚げ専門店発祥の地とされる宇佐の唐揚げ。市内には「宇佐からあげ協会」の加盟店があります。",
+   "what_en": "Fried chicken from the birthplace of karaage specialist shops; the city has a karaage association of member shops.",
+   "order_ja": "唐揚げ",
+   "order_en": "Karaage",
+   "where_ja": "来々軒、からあげ太閤",
+   "where_en": "Rairaiken, Karaage Taiko",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tabi-mag.jp/karaage-rairaiken/",
+    "https://www.walkerplus.com/article/207567/",
+    "https://tabi-mag.jp/usa/"
+   ]
+  },
+  {
+   "id": "suppon",
+   "name_ja": "安心院のすっぽん",
+   "name_en": "Ajimu soft-shell turtle",
+   "what_ja": "安心院の料亭・専門店のすっぽん料理。",
+   "what_en": "Soft-shell turtle at Ajimu's ryotei and specialists.",
+   "order_ja": "すっぽんのコース",
+   "order_en": "Turtle course",
+   "where_ja": "やまさ旅館、安心院亭（完全予約制）",
+   "where_en": "Yamasa Ryokan, Ajimu-tei (reservation only)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://restaurant.ikyu.com/123631/highlights",
+    "https://rurubu.jp/andmore/spot/80040906"
+   ]
+  },
+  {
+   "id": "wine",
+   "name_ja": "安心院ワイン",
+   "name_en": "Ajimu wine",
+   "what_ja": "安心院産ブドウのワイン。",
+   "what_en": "Wine from Ajimu grapes.",
+   "order_ja": "シャルドネ",
+   "order_en": "Chardonnay",
+   "where_ja": "安心院葡萄酒工房",
+   "where_en": "Ajimu Winery",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040931"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "rairaiken-shop",
+   "cat": "food",
+   "name_ja": "来々軒（天下とり）",
+   "name_en": "Rairaiken",
+   "why_ja": "1962年から唐揚げを出す、専門店発祥とされる店。",
+   "why_en": "Karaage since 1962, credited as the first specialist.",
+   "order_ja": "唐揚げ",
+   "order_en": "Karaage",
+   "closed_ja": "火曜、不定休",
+   "closed_en": "Tuesdays, irregular",
+   "station_ja": "大分交通バス「四日市」",
+   "station_en": "Oita Kotsu bus 'Yokkaichi'",
+   "src": [
+    "https://tabi-mag.jp/karaage-rairaiken/",
+    "https://rurubu.jp/andmore/spot/80072303"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "taiko",
+   "cat": "food",
+   "name_ja": "からあげ太閤",
+   "name_en": "Karaage Taiko",
+   "why_ja": "1988年創業。からあげグランプリのしょうゆダレ部門で最高金賞。",
+   "why_en": "Founded 1988; top gold in the soy-marinade category of the Karaage Grand Prix.",
+   "order_ja": "しょうゆダレの唐揚げ",
+   "order_en": "Soy-marinated karaage",
+   "station_ja": "宇佐市内（宇佐神宮から車で20分圏）",
+   "station_en": "In Usa (within 20 min drive of the shrine)",
+   "src": [
+    "https://www.walkerplus.com/article/207567/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "wine-shop",
+   "cat": "souvenir",
+   "name_ja": "安心院葡萄酒工房",
+   "name_en": "Ajimu Winery",
+   "why_ja": "約20種類を試飲して購入できる工房。",
+   "why_en": "Taste and buy from about 20 wines.",
+   "order_ja": "安心院ワイン",
+   "order_en": "Ajimu wine",
+   "station_ja": "東九州道安心院ICから車で約5分",
+   "station_en": "5 min by car from Ajimu IC",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040931",
+    "https://japantravel.navitime.com/en/area/jp/spot/02301-13800034/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  }
+ ],
+ "calendar": [
+  {
+   "id": "hatsumode",
+   "months": [
+    1
+   ],
+   "name_ja": "宇佐神宮の初詣",
+   "name_en": "New Year at Usa Jingu",
+   "when_ja": "1月（正月期間は参拝時間が通常と異なる）",
+   "when_en": "January (special hours over New Year)",
+   "what_ja": "正月期間は6:00〜18:00の通常の開門時間とは異なります。",
+   "what_en": "Hours differ from the usual 6:00–18:00 over New Year.",
+   "src": [
+    "https://www.jeepe.jp/ja/articles/usa-jingu-guide-1707"
+   ]
+  },
+  {
+   "id": "nagoshi",
+   "months": [
+    7,
+    8
+   ],
+   "name_ja": "御神幸祭（夏越祭り）",
+   "name_en": "Goshinko-sai (Nagoshi Festival)",
+   "when_ja": "7月末〜8月初めの3日間（2026年は7月31日〜8月2日）",
+   "when_en": "Three days at the turn of July–August (31 Jul–2 Aug 2026)",
+   "what_ja": "御神体が神輿で境内の頓宮へ遷り三日二夜を過ごす祭礼。流鏑馬神事、最終日に厄除花火大会。入場無料。",
+   "what_en": "The deity is carried by mikoshi to the shrine's temporary hall for three days and two nights; horseback archery and a closing fireworks display. Free.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar1044e601114/data.html",
+    "https://rurubu.jp/andmore/spot/20002822"
+   ]
+  },
+  {
+   "id": "homotsu",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "name_ja": "宝物館の公開",
+   "name_en": "Treasure Hall",
+   "when_ja": "10:00〜15:00、月・火曜休み",
+   "when_en": "10:00–15:00; closed Mon & Tue",
+   "what_ja": "大人300円。",
+   "what_en": "¥300 adults.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040928"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "walk",
+   "text_ja": "JR宇佐駅から宇佐神宮までは約4km（徒歩50〜60分）。大分交通バス「宇佐八幡」下車が現実的です。",
+   "text_en": "Usa Station is about 4 km from the shrine (50–60 min on foot); take the Oita Kotsu bus to 'Usa Hachiman'.",
+   "src": [
+    "https://skyticket.jp/guide/381419/",
+    "https://www.ana.co.jp/ja/jp/japan-travel-planner/oita/0000003.html"
+   ]
+  },
+  {
+   "id": "homotsu",
+   "text_ja": "宇佐神宮宝物館は月・火曜休みで、15:00まで。",
+   "text_en": "The Treasure Hall closes Mondays and Tuesdays and at 15:00.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040928"
+   ]
+  },
+  {
+   "id": "rairai",
+   "text_ja": "「来々軒」は火曜休みのほか不定休があります。",
+   "text_en": "Rairaiken closes Tuesdays and irregularly.",
+   "src": [
+    "https://tabi-mag.jp/karaage-rairaiken/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "宇佐神宮と唐揚げ",
+   "title_en": "Usa Jingu and karaage",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "JR宇佐駅から大分交通バスで「宇佐八幡」",
+     "x_en": "Oita Kotsu bus from JR Usa to 'Usa Hachiman'"
+    },
+    {
+     "t": "9:30",
+     "x_ja": "上宮で二礼四拍手一礼（一之御殿から順に）",
+     "x_en": "Upper shrine: four claps, first hall to third"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "下宮へ（片参りを避ける）",
+     "x_en": "Lower shrine, to avoid a one-sided visit"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "宝物館（月・火曜休み）",
+     "x_en": "Treasure Hall (closed Mon & Tue)"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "バスで四日市へ、来々軒の唐揚げ",
+     "x_en": "Bus to Yokkaichi for karaage at Rairaiken"
+    }
+   ],
+   "src": [
+    "https://www.ana.co.jp/ja/jp/japan-travel-planner/oita/0000003.html",
+    "https://www.jeepe.jp/ja/articles/usa-jingu-guide-1707",
+    "https://rurubu.jp/andmore/spot/80040928",
+    "https://tabi-mag.jp/karaage-rairaiken/"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "車で宇佐と安心院",
+   "title_en": "Usa and Ajimu by car",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "宇佐神宮の上宮・下宮",
+     "x_en": "Usa Jingu upper and lower shrines"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "からあげ太閤で唐揚げ",
+     "x_en": "Karaage at Karaage Taiko"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "安心院葡萄酒工房で試飲（運転しない人のみ）",
+     "x_en": "Tasting at Ajimu Winery (non-drivers)"
+    },
+    {
+     "t": "17:30",
+     "x_ja": "やまさ旅館のすっぽん料理（予約）",
+     "x_en": "Soft-shell turtle at Yamasa (reservation)"
+    }
+   ],
+   "src": [
+    "https://www.ana.co.jp/ja/jp/japan-travel-planner/oita/0000003.html",
+    "https://www.walkerplus.com/article/207567/",
+    "https://rurubu.jp/andmore/spot/80040931",
+    "https://restaurant.ikyu.com/123631/highlights"
+   ]
+  },
+  {
+   "id": "summer",
+   "kind": "night",
+   "title_ja": "夏越祭りの最終日",
+   "title_en": "Last night of the Nagoshi festival",
+   "steps": [
+    {
+     "t": "16:00",
+     "x_ja": "宇佐神宮で御還幸祭",
+     "x_en": "Return procession at Usa Jingu"
+    },
+    {
+     "t": "19:00",
+     "x_ja": "厄除花火大会",
+     "x_en": "Fireworks"
+    },
+    {
+     "t": "21:00",
+     "x_ja": "大分交通バス・JRで帰路",
+     "x_en": "Oita Kotsu bus and JR home"
+    }
+   ],
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar1044e601114/data.html",
+    "https://rurubu.jp/andmore/spot/20002822"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-honden",
+   "name_ja": "上宮の八幡造の本殿",
+   "name_en": "Hachiman-zukuri halls",
+   "text_ja": "前殿と後殿が接する国宝の本殿3棟。",
+   "text_en": "Three National Treasure halls with joined front and rear buildings.",
+   "best_ja": "朝",
+   "best_en": "Morning",
+   "src": [
+    "https://skyticket.jp/guide/381419/",
+    "https://www.ana.co.jp/ja/jp/japan-travel-planner/oita/0000003.html"
+   ]
+  },
+  {
+   "id": "v-kurehashi",
+   "name_ja": "呉橋",
+   "name_en": "Kurehashi",
+   "text_ja": "西参道の屋根付きの神橋。",
+   "text_en": "The roofed sacred bridge on the west approach.",
+   "best_ja": "昼",
+   "best_en": "Daytime",
+   "src": [
+    "https://skyticket.jp/guide/381419/"
+   ]
+  },
+  {
+   "id": "v-hanabi",
+   "name_ja": "夏越祭りの花火",
+   "name_en": "Festival fireworks",
+   "text_ja": "御神幸祭最終日の厄除花火大会。",
+   "text_en": "The closing-day fireworks.",
+   "best_ja": "8月初め",
+   "best_en": "Early August",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar1044e601114/data.html"
+   ]
+  }
+ ],
+ "streets": [],
+ "baths": [],
+ "more_hour": [
+  {
+   "id": "mh-homotsu",
+   "text_ja": "宇佐神宮宝物館（大人300円、10:00〜15:00）。",
+   "text_en": "Treasure Hall (¥300, 10:00–15:00).",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80040928"
+   ]
+  },
+  {
+   "id": "mh-kurehashi",
+   "text_ja": "西参道の呉橋まで歩く。",
+   "text_en": "Walk to the Kurehashi on the west approach.",
+   "src": [
+    "https://skyticket.jp/guide/381419/"
+   ]
+  },
+  {
+   "id": "mh-geku",
+   "text_ja": "上宮のあとに下宮へ（「片参り」を避ける）。",
+   "text_en": "Add the lower shrine after the upper.",
+   "src": [
+    "https://www.jeepe.jp/ja/articles/usa-jingu-guide-1707"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-bus",
+   "text_ja": "バス停「宇佐八幡」から境内まではすぐ。参拝時間は6:00〜18:00（正月期間を除く）。",
+   "text_en": "The 'Usa Hachiman' stop is by the grounds; open 6:00–18:00 (except New Year).",
+   "src": [
+    "https://www.ana.co.jp/ja/jp/japan-travel-planner/oita/0000003.html",
+    "https://skyticket.jp/guide/381419/"
+   ]
+  },
+  {
+   "id": "acc-car",
+   "text_ja": "車は宇佐別府道路「宇佐」ICから約10分、駐車場400〜500台規模。",
+   "text_en": "Driving: Usa IC is about 10 min away. Parking holds about 400–500 cars.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar1044e601114/data.html",
+    "https://rurubu.jp/andmore/spot/80040929"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

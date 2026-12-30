@@ -1,0 +1,602 @@
+{
+ "town_ja": [
+  "兵庫県の西端、播磨灘に面した城下町。JR播州赤穂駅から南へ城跡、さらに南東の海沿いに塩の国、東隣の坂越に港町の町並み。",
+  "1701年の江戸城での刃傷事件で赤穂藩は取り潰され、翌年末に大石内蔵助ら四十七士が吉良邸に討ち入りました（忠臣蔵）。討ち入りの12月14日には、1903年に始まった赤穂義士祭が開かれます。江戸時代は入浜塩田による製塩で栄えました。",
+  "銘菓は赤穂の塩を使った塩味饅頭で、城跡の大手門前にかん川本舗。冬は坂越の牡蠣が出回ります。"
+ ],
+ "town_en": [
+  "A castle town on the Harima Sea at Hyogo's western edge: the castle ruins south of JR Banshu-Ako, the Shio-no-Kuni salt museum on the coast to the south-east, and the harbour village of Sakoshi next door.",
+  "After the 1701 sword incident at Edo Castle the Ako domain was abolished, and late the next year Oishi Kuranosuke and the 47 ronin raided Kira's mansion — the Chushingura story. The Gishi-sai, begun in 1903, is held on the raid's anniversary, 14 December. In the Edo period Ako prospered on salt from tidal salt fields.",
+  "The classic sweet is salt-manju made with Ako salt, sold at Kankawa Honpo before the castle's Ote gate; Sakoshi oysters appear in winter."
+ ],
+ "sight_notes": {
+  "akojo": {
+   "tip_ja": "JR播州赤穂駅から徒歩15〜20分。庭園以外の城跡公園はいつでも歩けます。",
+   "tip_en": "15–20 min on foot from JR Banshu-Ako; the park outside the gardens is always open.",
+   "miss_ja": "本丸・二之丸庭園は16:30閉門。",
+   "miss_en": "The Honmaru and Ninomaru gardens close at 16:30.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80030555",
+    "https://4travel.jp/dm_shisetsu/10007586",
+    "https://tabi-mag.jp/hg0224/"
+   ]
+  },
+  "oishi": {
+   "tip_ja": "12月13日の前夜祭では花岳寺と大石神社で義士追慕の行事。",
+   "tip_en": "On the eve, 13 December, memorial rites are held at Kagaku-ji and Oishi Shrine.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/20000793",
+    "https://tabi-mag.jp/hg0224/"
+   ]
+  },
+  "shionokuni": {
+   "tip_ja": "塩づくり体験は入館料に含まれます。大釜の焚き出し実演は毎月第2・第4日曜。",
+   "tip_en": "Salt-making is included in entry; the cauldron demonstration runs on the 2nd and 4th Sundays.",
+   "miss_ja": "火曜休み（祝日なら翌日）。",
+   "miss_en": "Closed Tuesdays (next day after a holiday).",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80030558",
+    "https://tabi-mag.jp/hg0553/"
+   ]
+  },
+  "sakoshi": {
+   "tip_ja": "大避神社の近くに市内唯一の蔵元・奥藤酒造。",
+   "tip_en": "Okuto Shuzo, Ako's only sake brewery, is near Osake Shrine.",
+   "miss_ja": "船祭りでは神輿を船に移す「バタカケ」と、湾口の生島までの船渡御が見どころ。",
+   "miss_en": "Highlights of the boat festival are the 'batakake' loading of the shrine onto a boat and the procession to Ikishima island.",
+   "src": [
+    "https://tabi-mag.jp/hg0556",
+    "https://tabi-mag.jp/sakoshi-tunamatsuri/",
+    "https://www.kobe-np.co.jp/news/seiban/202303/0016166019.shtml"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "kankawa",
+   "band": "walk",
+   "name_ja": "かん川本舗 大手門前店",
+   "name_en": "Kankawa Honpo (Otemon-mae)",
+   "short_ja": "塩味饅頭「志ほ万」",
+   "short_en": "Salt-manju 'Shihoman'",
+   "kind_label_ja": "和菓子",
+   "kind_label_en": "Confectioner",
+   "lat": 34.7465,
+   "lon": 134.3905,
+   "min": 15,
+   "what_ja": "赤穂城跡の大手門前の和菓子店。赤穂の塩を使った塩味饅頭「志ほ万」が一番人気。",
+   "what_en": "A confectioner before the castle's Ote gate; its best-seller is Shihoman, a salt-manju made with Ako salt.",
+   "do_ja": [
+    "志ほ万（白10個入り1,000円台）"
+   ],
+   "do_en": [
+    "Shihoman (10 for about ¥1,000–1,200)"
+   ],
+   "route_ja": "JR播州赤穂駅から徒歩約15分",
+   "route_en": "About 15 min on foot from JR Banshu-Ako",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "9:00〜18:00、不定休",
+   "last_en": "9:00–18:00; irregular closures",
+   "cost_ja": "10個入り1,000円台",
+   "cost_en": "About ¥1,000–1,200 for 10",
+   "yen": 1100,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80030576",
+    "https://www.yukoyuko.net/onsen/spot/s0002782"
+   ]
+  },
+  {
+   "id": "sakoshi-nb",
+   "band": "walk",
+   "name_ja": "坂越の町並み",
+   "name_en": "Sakoshi old town",
+   "short_ja": "JR赤穂線で一駅",
+   "short_en": "One stop on the JR Ako Line",
+   "kind_label_ja": "港町",
+   "kind_label_en": "Harbour village",
+   "lat": 34.764,
+   "lon": 134.427,
+   "min": 15,
+   "what_ja": "大避神社、奥藤酒造、船祭りの湾。",
+   "what_en": "Osake Shrine, Okuto Shuzo and the festival bay.",
+   "do_ja": [
+    "大避神社の絵馬堂",
+    "奥藤酒造"
+   ],
+   "do_en": [
+    "Osake Shrine votive hall",
+    "Okuto Shuzo"
+   ],
+   "route_ja": "JR赤穂線で播州赤穂から坂越（1駅）、駅から町並みへ徒歩約15分",
+   "route_en": "JR Ako Line from Banshu-Ako to Sakoshi (one stop), then about 15 min on foot",
+   "freq_ja": "1時間に1〜2本",
+   "freq_en": "1–2 trains an hour",
+   "last_ja": "日中",
+   "last_en": "Daytime",
+   "cost_ja": "JRで190円前後",
+   "cost_en": "About ¥190",
+   "yen": 190,
+   "season_ja": "船祭りは10月第2日曜",
+   "season_en": "Boat festival 2nd Sunday of October",
+   "src": [
+    "https://tabi-mag.jp/hg0556",
+    "https://tabi-mag.jp/sakoshi-tunamatsuri/"
+   ]
+  },
+  {
+   "id": "murotsu",
+   "band": "90",
+   "name_ja": "室津",
+   "name_en": "Murotsu",
+   "short_ja": "奈良時代からの港町",
+   "short_en": "A port since the Nara period",
+   "kind_label_ja": "港町",
+   "kind_label_en": "Harbour town",
+   "lat": 34.771,
+   "lon": 134.505,
+   "min": 60,
+   "what_ja": "たつの市の港町。廻船問屋「嶋屋」の建物を修復した室津海駅館、豪商「魚屋」の室津民俗館、石段の上から播磨灘を望む賀茂神社。特産はカキ。",
+   "what_en": "A harbour town in Tatsuno: the Murotsu Kaieki-kan in the restored house of the shipping merchant Shimaya, the folk museum in the Uoya merchant house, and Kamo Shrine overlooking the Harima Sea from atop its steps. Oysters are the local product.",
+   "do_ja": [
+    "室津海駅館（9:30〜17:00、月曜休み）",
+    "賀茂神社からの播磨灘"
+   ],
+   "do_en": [
+    "Murotsu Kaieki-kan (9:30–17:00, closed Mon)",
+    "Harima Sea from Kamo Shrine"
+   ],
+   "route_ja": "JR赤穂線・山陽線で網干、神姫バス大浦行きで「室津」（バス約30分、合わせて約1時間）",
+   "route_en": "JR Ako and Sanyo lines to Aboshi, then Shinki Bus bound for Oura to Murotsu (bus about 30 min; about 1 h in all)",
+   "freq_ja": "バスは1時間に1本ほど",
+   "freq_en": "Buses about hourly",
+   "last_ja": "バスの最終は夕方",
+   "last_en": "Last buses in the early evening",
+   "cost_ja": "JRとバスで合わせて1,000円前後",
+   "cost_en": "About ¥1,000 in all",
+   "yen": 1000,
+   "season_ja": "カキは冬",
+   "season_en": "Oysters in winter",
+   "src": [
+    "https://www.gyokou.or.jp/100sen/pdf/100sen_066.pdf",
+    "https://4travel.jp/dm_shisetsu/10015294",
+    "https://www.asoview.com/note/2300/"
+   ]
+  },
+  {
+   "id": "himeji-ak",
+   "band": "90",
+   "name_ja": "姫路城",
+   "name_en": "Himeji Castle",
+   "short_ja": "JRで東へ",
+   "short_en": "East by JR",
+   "kind_label_ja": "城",
+   "kind_label_en": "Castle",
+   "lat": 34.8394,
+   "lon": 134.6939,
+   "min": 40,
+   "what_ja": "国宝・世界遺産の白い天守。",
+   "what_en": "The white keep, National Treasure and World Heritage site.",
+   "do_ja": [
+    "大天守",
+    "西の丸"
+   ],
+   "do_en": [
+    "Main keep",
+    "West bailey"
+   ],
+   "route_ja": "JR赤穂線・山陽線で播州赤穂から姫路（相生などで乗り換え、約40分）",
+   "route_en": "JR Ako and Sanyo lines from Banshu-Ako to Himeji (change at Aioi etc., about 40 min)",
+   "freq_ja": "1時間に1〜2本",
+   "freq_en": "1–2 trains an hour",
+   "last_ja": "夜まで本数があります",
+   "last_en": "Trains run into the evening",
+   "cost_ja": "JRで990円前後",
+   "cost_en": "About ¥990",
+   "yen": 990,
+   "season_ja": "桜は4月上旬",
+   "season_en": "Cherry blossom early April",
+   "src": [
+    "https://watabi.org/articles/himeji-castle-guide"
+   ],
+   "area": "himeji"
+  },
+  {
+   "id": "akashi-ak",
+   "band": "90",
+   "name_ja": "明石（魚の棚）",
+   "name_en": "Akashi (Uonotana)",
+   "short_ja": "JRで東へ",
+   "short_en": "East by JR",
+   "kind_label_ja": "市場",
+   "kind_label_en": "Market",
+   "lat": 34.649,
+   "lon": 134.993,
+   "min": 65,
+   "what_ja": "魚の棚商店街の鮮魚と明石焼。",
+   "what_en": "Fresh fish on the Uonotana arcade and Akashi-yaki.",
+   "do_ja": [
+    "魚の棚",
+    "明石焼"
+   ],
+   "do_en": [
+    "Uonotana",
+    "Akashi-yaki"
+   ],
+   "route_ja": "JR赤穂線・山陽線で播州赤穂から明石（約65分）",
+   "route_en": "JR Ako and Sanyo lines from Banshu-Ako to Akashi (about 65 min)",
+   "freq_ja": "1時間に1〜2本",
+   "freq_en": "1–2 trains an hour",
+   "last_ja": "夜まで本数があります",
+   "last_en": "Trains run into the evening",
+   "cost_ja": "JRで1,500円前後",
+   "cost_en": "About ¥1,500",
+   "yen": 1500,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.navitime.co.jp/category/0205/28203/",
+    "https://aumo.jp/articles/67161"
+   ],
+   "area": "akashi"
+  }
+ ],
+ "food": [
+  {
+   "id": "shiomanju",
+   "name_ja": "塩味饅頭",
+   "name_en": "Shio-manju",
+   "what_ja": "塩田が盛んだった江戸時代から作られてきたとされる、赤穂の塩を使った饅頭。",
+   "what_en": "Manju made with Ako salt, said to date from the Edo-period salt-field era.",
+   "order_ja": "志ほ万",
+   "order_en": "Shihoman",
+   "where_ja": "かん川本舗（大手門前）",
+   "where_en": "Kankawa Honpo (Otemon-mae)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80030576",
+    "https://prtimes.jp/main/html/rd/p/000000002.000161142.html"
+   ]
+  },
+  {
+   "id": "kaki",
+   "name_ja": "坂越のカキ",
+   "name_en": "Sakoshi oysters",
+   "what_ja": "坂越湾で育つカキ。坂越には直売所があります。",
+   "what_en": "Oysters raised in Sakoshi Bay, sold at a direct-sale shop in Sakoshi.",
+   "order_ja": "焼きガキ、殻付きガキ",
+   "order_en": "Grilled or shell-on oysters",
+   "where_ja": "坂越の直売所",
+   "where_en": "Direct-sale shop in Sakoshi",
+   "season_ja": "冬",
+   "season_en": "Winter",
+   "src": [
+    "https://www.env.go.jp/water/heisa/satoumi/story/assets/pdf/sakoshiura_map.pdf"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "kankawa",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "かん川本舗 大手門前店",
+   "name_en": "Kankawa Honpo (Otemon-mae)",
+   "why_ja": "赤穂城跡の大手門前の和菓子店。塩味饅頭「志ほ万」。",
+   "why_en": "A confectioner before the castle gate, known for Shihoman salt-manju.",
+   "order_ja": "志ほ万",
+   "order_en": "Shihoman",
+   "price_ja": "白10個入り1,000円台",
+   "price_en": "10 for about ¥1,000–1,200",
+   "hours_ja": "9:00〜18:00",
+   "hours_en": "9:00–18:00",
+   "closed_ja": "不定休",
+   "closed_en": "Irregular",
+   "station_ja": "JR播州赤穂駅から徒歩約15分",
+   "station_en": "About 15 min from JR Banshu-Ako",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80030576",
+    "https://www.yukoyuko.net/onsen/spot/s0002782"
+   ]
+  },
+  {
+   "id": "okuto",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "奥藤酒造",
+   "name_en": "Okuto Shuzo",
+   "why_ja": "坂越の大避神社近くの、市内唯一の蔵元。千種川の伏流水で仕込みます。",
+   "why_en": "Ako's only sake brewery, near Osake Shrine in Sakoshi, brewing with Chikusa river water.",
+   "order_ja": "地酒",
+   "order_en": "Local sake",
+   "station_ja": "JR坂越駅から徒歩約15分",
+   "station_en": "About 15 min from JR Sakoshi",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.kobe-np.co.jp/news/seiban/202303/0016166019.shtml",
+    "https://tabi-mag.jp/hg0556"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "funamatsuri",
+   "months": [
+    10
+   ],
+   "name_ja": "坂越の船祭り",
+   "name_en": "Sakoshi boat festival",
+   "when_ja": "10月第2日曜",
+   "when_en": "2nd Sunday of October",
+   "what_ja": "大避神社の神輿を船に移し、湾口の生島へ船渡御。国の重要無形民俗文化財。",
+   "what_en": "Osake Shrine's portable shrine is carried by boat to Ikishima island; an Important Intangible Folk Cultural Property.",
+   "src": [
+    "https://tabi-mag.jp/hg0556",
+    "https://tabi-mag.jp/sakoshi-tunamatsuri/"
+   ]
+  },
+  {
+   "id": "gishisai",
+   "months": [
+    12
+   ],
+   "name_ja": "赤穂義士祭",
+   "name_en": "Ako Gishi-sai",
+   "when_ja": "毎年12月14日（前夜祭は13日）",
+   "when_en": "14 December (eve rites on the 13th)",
+   "what_ja": "大名行列、忠臣蔵の名場面の山車、義士行列。2026年の義士行列は14:10に大手門を出発。入場無料。",
+   "what_en": "Daimyo procession, Chushingura floats and the ronin procession; in 2026 the ronin left the Ote gate at 14:10. Free.",
+   "src": [
+    "https://kyodonewsprwire.jp/corp/shioj/13186/",
+    "https://rurubu.jp/andmore/spot/20000793"
+   ]
+  },
+  {
+   "id": "kaki-c",
+   "months": [
+    1,
+    2,
+    12
+   ],
+   "name_ja": "坂越のカキ",
+   "name_en": "Sakoshi oysters",
+   "when_ja": "冬",
+   "when_en": "Winter",
+   "what_ja": "坂越湾のカキが出回る時期。",
+   "what_en": "Season for Sakoshi Bay oysters.",
+   "src": [
+    "https://www.env.go.jp/water/heisa/satoumi/story/assets/pdf/sakoshiura_map.pdf"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "garden-close",
+   "text_ja": "赤穂城跡の本丸・二之丸庭園は16:30に閉門。午後遅くの到着では庭園に入れません。",
+   "text_en": "The castle gardens close at 16:30 — late-afternoon arrivals miss them.",
+   "src": [
+    "https://4travel.jp/dm_shisetsu/10007586"
+   ]
+  },
+  {
+   "id": "gishisai-road",
+   "text_ja": "12月14日の「赤穂義士祭」は9時頃〜17時30分頃に周辺が車両通行止め。",
+   "text_en": "On 14 December roads near the castle close from about 9:00 to 17:30.",
+   "src": [
+    "https://kyodonewsprwire.jp/corp/shioj/13186/"
+   ]
+  },
+  {
+   "id": "tuesday",
+   "text_ja": "「塩の国」（海洋科学館）は火曜休み。",
+   "text_en": "Shio-no-Kuni (Marine Science Museum) closes Tuesdays.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80030558"
+   ]
+  },
+  {
+   "id": "murotsu-bus",
+   "text_ja": "室津への神姫バスは1時間に1本ほどで、網干駅からの乗り継ぎを先に調べておく必要があります。",
+   "text_en": "Shinki buses to Murotsu run about hourly; check the connection at Aboshi in advance.",
+   "src": [
+    "https://4travel.jp/dm_shisetsu/10015294"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "赤穂城跡の半日",
+   "title_en": "Ako Castle in half a day",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "JR播州赤穂駅から歩いて大手門",
+     "x_en": "Walk from Banshu-Ako to the Ote gate"
+    },
+    {
+     "t": "9:30",
+     "x_ja": "大石神社",
+     "x_en": "Oishi Shrine"
+    },
+    {
+     "t": "10:15",
+     "x_ja": "本丸庭園と二之丸庭園",
+     "x_en": "Honmaru and Ninomaru gardens"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "かん川本舗で志ほ万",
+     "x_en": "Shihoman at Kankawa Honpo"
+    }
+   ],
+   "src": [
+    "https://tabi-mag.jp/hg0224/",
+    "https://rurubu.jp/andmore/spot/80030555",
+    "https://rurubu.jp/andmore/spot/80030576"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "城下町と坂越",
+   "title_en": "Castle town and Sakoshi",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "赤穂城跡と大石神社",
+     "x_en": "Castle ruins and Oishi Shrine"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "塩の国で塩づくり体験",
+     "x_en": "Salt-making at Shio-no-Kuni"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "JR赤穂線で坂越へ",
+     "x_en": "JR Ako Line to Sakoshi"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "大避神社の絵馬堂と奥藤酒造",
+     "x_en": "Osake Shrine's votive hall and Okuto Shuzo"
+    }
+   ],
+   "src": [
+    "https://tabi-mag.jp/hg0224/",
+    "https://rurubu.jp/andmore/spot/80030558",
+    "https://tabi-mag.jp/hg0556"
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "子ども連れ：塩づくり",
+   "title_en": "With kids: making salt",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "塩の国で入浜塩田と塩づくり体験",
+     "x_en": "Salt fields and salt-making at Shio-no-Kuni"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "赤穂城跡の公園",
+     "x_en": "The castle park"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "大手門前で塩味饅頭",
+     "x_en": "Salt-manju by the Ote gate"
+    }
+   ],
+   "src": [
+    "https://rurubu.jp/andmore/spot/80030558",
+    "https://rurubu.jp/andmore/spot/80030555",
+    "https://rurubu.jp/andmore/spot/80030576"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "otemon",
+   "name_ja": "大手門と隅櫓",
+   "name_en": "Ote gate and corner turret",
+   "text_ja": "堀に面した大手門と隅櫓。義士祭の行列の出発点。",
+   "text_en": "The moat-side gate and turret where the Gishi-sai procession starts.",
+   "best_ja": "12月14日の義士祭",
+   "best_en": "Gishi-sai on 14 December",
+   "src": [
+    "https://tabi-mag.jp/hg0224/"
+   ]
+  },
+  {
+   "id": "ninomaru",
+   "name_ja": "二之丸庭園",
+   "name_en": "Ninomaru garden",
+   "text_ja": "国の名勝の池泉庭園。",
+   "text_en": "A pond garden designated a Place of Scenic Beauty.",
+   "best_ja": "昼",
+   "best_en": "Daytime",
+   "src": [
+    "https://tabi-mag.jp/hg0558/"
+   ]
+  },
+  {
+   "id": "kamo-murotsu",
+   "name_ja": "室津・賀茂神社からの播磨灘",
+   "name_en": "Harima Sea from Kamo Shrine, Murotsu",
+   "text_ja": "石段を登った先の参籠所から海を望みます。",
+   "text_en": "The sea from the hall atop the shrine steps.",
+   "best_ja": "晴れた日",
+   "best_en": "Clear days",
+   "src": [
+    "https://4travel.jp/dm_shisetsu/10015294"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "oshiro-dori",
+   "name_ja": "お城通り",
+   "name_en": "Oshiro-dori",
+   "text_ja": "駅から赤穂城跡へ向かう通り。12月14日は義士祭の会場になります。",
+   "text_en": "The street from the station to the castle, a Gishi-sai venue on 14 December.",
+   "src": [
+    "https://kyodonewsprwire.jp/corp/shioj/13186/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-oishi",
+   "text_ja": "大石神社の大石邸長屋門を見る。",
+   "text_en": "See the Oishi residence gate at Oishi Shrine.",
+   "src": [
+    "https://tabi-mag.jp/hg0224/"
+   ]
+  },
+  {
+   "id": "mh-shihoman",
+   "text_ja": "大手門前のかん川本舗で「志ほ万」を買う。",
+   "text_en": "Buy Shihoman at Kankawa Honpo by the Ote gate.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80030576"
+   ]
+  },
+  {
+   "id": "mh-emado",
+   "text_ja": "坂越の大避神社で1722年の船絵馬を見る。",
+   "text_en": "See the 1722 ship tablet at Sakoshi's Osake Shrine.",
+   "src": [
+    "https://tabi-mag.jp/hg0556"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-park",
+   "text_ja": "「赤穂城跡」の公園は平らで、ベビーカーでも歩けます。",
+   "text_en": "The castle park is level and stroller-friendly.",
+   "src": [
+    "https://4travel.jp/dm_shisetsu/10007586"
+   ]
+  },
+  {
+   "id": "acc-kamo",
+   "text_ja": "室津の「賀茂神社」は石段を登ります。",
+   "text_en": "Murotsu's Kamo Shrine is up a flight of steps.",
+   "src": [
+    "https://4travel.jp/dm_shisetsu/10015294"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

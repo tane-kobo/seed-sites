@@ -1,0 +1,162 @@
+{
+ "tagline_ja": "柱状節理の峡谷をボートで真名井の滝の下へ。毎晩20時の神楽と、天岩戸の神話の里",
+ "tagline_en": "Row a boat beneath Manai Falls in a basalt gorge, watch kagura at 20:00 every night, and walk the valley of the Amano-Iwato myth",
+ "intro_ja": "高千穂は、宮崎県の北の山あいにある神話の町です。阿蘇の火砕流が冷えてできた柱状節理の高千穂峡、天照大神が隠れたと伝わる天岩戸、毎晩20時に神楽を舞う高千穂神社があります。鉄道はなく、延岡・熊本・福岡からバスで入ります。",
+ "intro_en": "Takachiho is a town of myths in the mountains of northern Miyazaki: the Takachiho Gorge of columnar basalt left by Aso's ancient pyroclastic flows, the cave where the sun goddess Amaterasu is said to have hidden, and Takachiho Shrine, where kagura is danced at 20:00 every night. There's no railway — buses come from Nobeoka, Kumamoto and Fukuoka.",
+ "known_for": [
+  "nature",
+  "myth",
+  "shrines",
+  "gorge"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "slow",
+  "night": "quiet",
+  "best_time_ja": "新緑の5月、雲海の9月中旬〜11月下旬、夜神楽の11月〜2月",
+  "best_time_en": "Fresh green in May, cloud seas mid-September–late November, village night kagura November–February"
+ },
+ "stay_if_ja": [
+  "夜の神楽と、早朝の国見ヶ丘の雲海を両方見たい",
+  "ボートの朝一番の時間を取りたい"
+ ],
+ "stay_if_en": [
+  "Seeing both the night kagura and the dawn cloud sea at Kunimigaoka",
+  "Getting the first boat slots of the morning"
+ ],
+ "skip_if_ja": [
+  "車なしで日帰り：バスが少なく、峡谷・神社・天岩戸を回るとほぼ1日です"
+ ],
+ "skip_if_en": [
+  "A car-free day trip — buses are few and the gorge, shrine and Amano-Iwato fill a whole day"
+ ],
+ "highlights": [
+  {
+   "id": "gorge",
+   "name_ja": "高千穂峡",
+   "name_en": "Takachiho Gorge",
+   "type": "nature",
+   "desc_ja": "阿蘇の火砕流が五ヶ瀬川に浸食されてできた柱状節理の峡谷。日本の滝百選の真名井の滝が落ち、貸しボートで滝の下まで漕げます。",
+   "desc_en": "A gorge of columnar basalt where the Gokase River cut through ancient Aso pyroclastic flows. Manai Falls, one of Japan's top 100 waterfalls, drops into it, and rental boats can row right beneath.",
+   "mins": 90,
+   "cost_ja": "遊歩道は無料。ボート30分 平日4,100円・休日5,100円（定員3人）",
+   "cost_en": "Footpath free; boats ¥4,100 weekdays / ¥5,100 holidays for 30 min (up to 3 people)",
+   "fee": 4100,
+   "when_ja": "ボートは8:30〜17:00（受付16:30）。荒天・増水で休み",
+   "when_en": "Boats 8:30–17:00 (last 16:30); closed in bad weather or high water",
+   "book": "recommended",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Takachiho Gorge",
+   "wikipedia_en": "Takachiho Gorge",
+   "lat": 32.7024,
+   "lon": 131.3007
+  },
+  {
+   "id": "shrine",
+   "name_ja": "高千穂神社と神楽",
+   "name_en": "Takachiho Shrine and kagura",
+   "type": "culture",
+   "desc_ja": "杉の大木に囲まれた神社。神楽殿で毎晩20時から約1時間、33番ある高千穂神楽のうち「手力雄の舞」「鈿女の舞」など代表的な4番を舞います。",
+   "desc_en": "A shrine among towering cedars. Every night from 20:00 for about an hour, four of the 33 Takachiho kagura dances — including 'Tajikarao' and 'Uzume' — are performed in the kagura hall.",
+   "mins": 60,
+   "cost_ja": "神楽 大人1,000円",
+   "cost_en": "Kagura ¥1,000",
+   "fee": 1000,
+   "when_ja": "毎晩20:00〜21:00。約150席のうち80席はネット予約、70席は当日19時から受付",
+   "when_en": "20:00–21:00 nightly; of about 150 seats, 80 can be booked online and 70 are sold from 19:00 on the day",
+   "book": "recommended",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Takachiho Shrine",
+   "wikipedia_en": "Takachiho-jinja",
+   "lat": 32.7067,
+   "lon": 131.3017
+  },
+  {
+   "id": "iwato",
+   "name_ja": "天岩戸神社と天安河原",
+   "name_en": "Amano-Iwato Shrine and Ama-no-Yasukawara",
+   "type": "culture",
+   "desc_ja": "天照大神が隠れた岩戸を御神体としてまつる神社。西本宮から川沿いを歩くと、神々が相談したと伝わる洞窟「天安河原」に石積みが無数に並びます。",
+   "desc_en": "A shrine whose object of worship is the cave where Amaterasu hid. From the West Shrine a riverside path leads to Ama-no-Yasukawara, the cavern where the gods are said to have conferred, filled with stacked stones.",
+   "mins": 90,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "日中",
+   "when_en": "Daytime",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Amano Iwato Shrine",
+   "wikipedia_en": "Amano Iwato Shrine",
+   "lat": 32.734,
+   "lon": 131.353
+  },
+  {
+   "id": "kunimi",
+   "name_ja": "国見ヶ丘",
+   "name_en": "Kunimigaoka",
+   "type": "viewpoint",
+   "desc_ja": "高千穂盆地を見下ろす展望所。秋の早朝、条件がそろうと高千穂盆地が雲海に沈み、阿蘇の山並みが浮かびます。",
+   "desc_en": "A lookout over the basin; on autumn dawns when conditions line up, the Takachiho basin sinks under a sea of cloud with the Aso peaks floating beyond.",
+   "mins": 40,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "9月中旬〜11月下旬の日の出前後",
+   "when_en": "Around sunrise, mid-September to late November",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Kunimigaoka Takachiho",
+   "wikipedia_en": "Takachiho, Miyazaki",
+   "lat": 32.7216,
+   "lon": 131.2823
+  }
+ ],
+ "half_day": [
+  0,
+  1
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   2500
+  ],
+  "dinner": [
+   2500,
+   6000
+  ],
+  "drink": [
+   500,
+   800
+  ],
+  "cafe": [
+   500,
+   900
+  ]
+ },
+ "local_take_ja": "高千穂峡のボートは朝の早い時間帯の予約が取りやすい傾向があります。昼は峡谷内の千穂の家で流しそうめん、午後に天岩戸神社、夜は高千穂神社の神楽という順路が一般的です。雲海は翌朝の国見ヶ丘で見られることがあります。",
+ "local_take_en": "Early-morning slots for the gorge boats tend to be easier to book. A typical day continues with flowing somen at Chiho no Ie in the gorge, Amano-Iwato Shrine in the afternoon and kagura at Takachiho Shrine at night; the sea of clouds may appear the next morning.",
+ "good_to_know_ja": [
+  "延岡駅から宮崎交通の高千穂線で高千穂バスセンター（約1時間20分）",
+  "熊本駅から高千穂バスセンターまでバスで約3時間"
+ ],
+ "good_to_know_en": [
+  "Miyazaki Kotsu's Takachiho Line from Nobeoka Station to Takachiho Bus Center (about 1 h 20 min)",
+  "About 3 hours by bus from Kumamoto Station"
+ ],
+ "sources": [
+  "https://www.jal.co.jp/ja-jp/ontrip/kyushu/17869301.html",
+  "https://watabi.org/articles/takachiho-guide",
+  "https://www.gltjp.com/ja/directory/item/14676/",
+  "https://www.mlit.go.jp/tagengo-db/en/R1-01021.html",
+  "https://www.mapple.net/region/a0704020000_g04060300/spot/",
+  "https://www.ana.co.jp/ja/fr/japan-travel-planner/miyazaki/0000016.html",
+  "https://www.miyakoh.co.jp/rosen/0_jikoku/7-01_20260401.pdf"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

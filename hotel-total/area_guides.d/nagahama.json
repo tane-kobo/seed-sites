@@ -1,0 +1,165 @@
+{
+ "tagline_ja": "明治の銀行建築「黒壁一號館」を中心にガラス工房が並ぶ黒壁スクエア、焼鯖そうめんとのっぺいうどん、秀吉が最初に築いた長浜城、船で30分の竹生島、4月の曳山まつりの子ども歌舞伎",
+ "tagline_en": "Kurokabe Square's glass shops around a Meiji bank building, grilled-mackerel somen and noppei udon, Nagahama Castle (Hideyoshi's first), Chikubushima 30 minutes by boat, and children's kabuki on festival floats in April",
+ "intro_ja": "長浜は琵琶湖北東岸、羽柴（豊臣）秀吉が初めて城主となって築いた城下町です。JR長浜駅から徒歩5分の黒壁スクエアは、明治時代に「黒壁銀行」と呼ばれた旧第百三十国立銀行長浜支店（黒壁一號館 黒壁ガラス館）を中心に、ガラス工房や町家の店が並ぶ一帯。湖岸に長浜城歴史博物館、駅前に旧長浜駅舎を含む長浜鉄道スクエア、長浜港から竹生島へ船で約30分です。",
+ "intro_en": "Nagahama, on Lake Biwa's northeastern shore, is the castle town Hashiba (Toyotomi) Hideyoshi built when he first became a castle lord. Five minutes from JR Nagahama station, Kurokabe Square centres on the former 130th National Bank branch — the Meiji 'Black Wall Bank', now Kurokabe Glass Museum — amid glass studios and townhouse shops. The castle history museum stands by the lake, Nagahama Railway Square is by the station, and boats reach Chikubushima in about 30 minutes.",
+ "known_for": [
+  "history",
+  "food",
+  "crafts",
+  "festivals"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "calm",
+  "night": "quiet",
+  "best_time_ja": "4月の曳山まつり（13〜16日に子ども歌舞伎）、桜の長浜城",
+  "best_time_en": "The Hikiyama festival in April (children's kabuki 13–16), cherry blossom at the castle"
+ },
+ "stay_if_ja": [
+  "竹生島と湖北を回る",
+  "曳山まつりの夜の子ども歌舞伎を見る"
+ ],
+ "stay_if_en": [
+  "Touring Chikubushima and the north of the lake",
+  "Evening children's kabuki at the festival"
+ ],
+ "skip_if_ja": [
+  "夜の街歩き：黒壁スクエアの店は18時ごろまでが中心です"
+ ],
+ "skip_if_en": [
+  "Night strolling — Kurokabe shops mostly close by 18:00"
+ ],
+ "highlights": [
+  {
+   "id": "kurokabe",
+   "name_ja": "黒壁スクエア",
+   "name_en": "Kurokabe Square",
+   "type": "street",
+   "desc_ja": "明治の「黒壁銀行」（黒壁一號館 黒壁ガラス館）を中心にガラス工房や町家の店が並ぶ一帯。",
+   "desc_en": "Glass studios and townhouse shops around the Meiji 'Black Wall Bank', now Kurokabe Glass Museum.",
+   "mins": 90,
+   "cost_ja": "",
+   "cost_en": "",
+   "fee": 0,
+   "when_ja": "10:00〜18:00ごろ（時期・店により異なります）",
+   "when_en": "About 10:00–18:00 (varies)",
+   "book": "no",
+   "tags": [
+    "rainy_day"
+   ],
+   "commons_query": "Kurokabe Square",
+   "wikipedia_en": "",
+   "lat": 35.381,
+   "lon": 136.269,
+   "official_url": "https://www.kurokabe.co.jp/"
+  },
+  {
+   "id": "nagahamajo",
+   "name_ja": "長浜城歴史博物館",
+   "name_en": "Nagahama Castle History Museum",
+   "type": "museum",
+   "desc_ja": "秀吉が初めて築いた城の跡に建つ天守形の博物館。最上階から琵琶湖。",
+   "desc_en": "A keep-shaped museum on the site of Hideyoshi's first castle, with lake views from the top.",
+   "mins": 60,
+   "cost_ja": "大人500円、小・中学生200円（特別展は別料金）",
+   "cost_en": "¥500; school-age ¥200 (special exhibitions extra)",
+   "fee": 500,
+   "when_ja": "9:00〜17:00（入館16:30まで）、月曜（祝日なら翌平日）・12月27日〜1月2日休館",
+   "when_en": "9:00–17:00 (last entry 16:30); closed Mondays (next weekday after holidays) and 27 Dec–2 Jan",
+   "book": "no",
+   "tags": [
+    "rainy_day"
+   ],
+   "commons_query": "Nagahama Castle",
+   "wikipedia_en": "Nagahama Castle",
+   "lat": 35.377,
+   "lon": 136.262
+  },
+  {
+   "id": "chikubushima",
+   "name_ja": "竹生島",
+   "name_en": "Chikubushima",
+   "type": "temple",
+   "desc_ja": "琵琶湖に浮かぶ信仰の島。長浜港から琵琶湖汽船で約30分。",
+   "desc_en": "A sacred island in Lake Biwa, about 30 minutes from Nagahama port on Biwako Kisen.",
+   "mins": 180,
+   "cost_ja": "往復大人3,800円＋入島料600円の掲載",
+   "cost_en": "Listed ¥3,800 return plus ¥600 landing fee",
+   "fee": 4400,
+   "book": "recommended",
+   "tags": [],
+   "commons_query": "Chikubu Island",
+   "wikipedia_en": "Chikubu Island",
+   "lat": 35.419,
+   "lon": 136.145
+  },
+  {
+   "id": "hikiyama",
+   "name_ja": "長浜曳山まつり",
+   "name_en": "Nagahama Hikiyama Festival",
+   "type": "festival",
+   "desc_ja": "毎年4月9〜16日。13〜16日に曳山の舞台で子ども歌舞伎。ユネスコ無形文化遺産「山・鉾・屋台行事」のひとつ。",
+   "desc_en": "Held 9–16 April; children perform kabuki on the float stages on 13–16 April. Part of UNESCO's 'Yama, Hoko, Yatai' float festivals.",
+   "mins": 120,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "4月9〜16日",
+   "when_en": "9–16 April",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Nagahama Hikiyama Festival",
+   "wikipedia_en": "Nagahama Hikiyama Festival",
+   "lat": 35.3815,
+   "lon": 136.27
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  3
+ ],
+ "budget": {
+  "lunch": [
+   900,
+   2000
+  ],
+  "dinner": [
+   2000,
+   5000
+  ],
+  "drink": [
+   500,
+   900
+  ],
+  "cafe": [
+   500,
+   1000
+  ]
+ },
+ "local_take_ja": "焼鯖そうめんの翼果楼は売り切れ次第終了で予約不可、月曜休み。長浜城歴史博物館も月曜休館です。曳山まつりの子ども歌舞伎は13日夜、14日午前、15・16日は終日。詳しい時間と場所は例年3月中旬に公開されます。",
+ "local_take_en": "Yokaro's grilled-mackerel somen sells out, takes no bookings and closes Mondays — as does the castle museum. Children's kabuki runs on the evening of the 13th, morning of the 14th and all day on the 15th–16th; detailed schedules appear in mid-March.",
+ "good_to_know_ja": [
+  "京都から米原で新幹線を使うと約39分",
+  "竹生島の船は乗船料と入島料が別"
+ ],
+ "good_to_know_en": [
+  "About 39 min from Kyoto via shinkansen to Maibara",
+  "Chikubushima boats charge fare and landing fee separately"
+ ],
+ "sources": [
+  "https://www.mapple.net/article/91206/",
+  "https://www.biwako-visitors.jp/spot/detail/761/",
+  "https://www.museum.or.jp/museum/5041",
+  "https://www.biwako-visitors.jp/spot/detail/762/",
+  "https://www.biwako-visitors.jp/spot/detail/575/",
+  "https://www.gltjp.com/ja/directory/item/13843/",
+  "https://www.walkerplus.com/article/121934/",
+  "https://www.gltjp.com/ja/directory/item/16800/",
+  "https://kitabiwako.jp/spot/spot_30292",
+  "https://kitabiwako.jp/highlight/highlight_17377"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

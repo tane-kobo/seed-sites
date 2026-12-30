@@ -1,0 +1,159 @@
+{
+ "tagline_ja": "闇市から続く約800店の鶴橋市場、焼肉の煙、御幸通のコリアタウン。近鉄で奈良・伊勢へ乗り換えなし",
+ "tagline_en": "The 800-shop Tsuruhashi market born from a post-war black market, yakiniku smoke, the Miyuki-dori Koreatown — and direct Kintetsu trains to Nara and Ise",
+ "intro_ja": "鶴橋はJR大阪環状線・近鉄・地下鉄千日前線の乗り換え駅です。駅の周りに、約3,000人の露天商が集まった戦後の闇市から始まった「大阪鶴橋市場」（6つの市場・商店街で約800店）が広がり、焼肉店の煙が駅のホームまで届きます。南東へ歩いて10〜15分の御幸通（大阪コリアタウン）には、東西約500mに韓国の食材・キムチ・コスメの店が約120〜150店並びます。",
+ "intro_en": "Tsuruhashi is the JR Loop Line–Kintetsu–Sennichimae Line interchange. Around the station spreads the Osaka Tsuruhashi Market — six markets and arcades, some 800 shops, grown from a post-war black market of about 3,000 stallholders — and yakiniku smoke drifts onto the platforms. A 10–15 minute walk south-east, Miyuki-dori (Osaka Koreatown) packs 120–150 shops of Korean food, kimchi and cosmetics into about 500 m.",
+ "known_for": [
+  "markets",
+  "street-food",
+  "dining",
+  "local-life"
+ ],
+ "feel": {
+  "price": 1,
+  "pace": "lively",
+  "night": "moderate",
+  "best_time_ja": "市場は昼〜夕方、焼肉は夜。御幸通は週末が混みます",
+  "best_time_en": "Market from midday to late afternoon, yakiniku at night; Miyuki-dori is busiest at weekends"
+ },
+ "stay_if_ja": [
+  "近鉄で奈良・伊勢に、JRで大阪城・USJにも出やすい場所がいい",
+  "焼肉と韓国の食べ歩きが目当て"
+ ],
+ "stay_if_en": [
+  "Kintetsu to Nara and Ise, JR to Osaka Castle and USJ",
+  "Yakiniku and Korean street food"
+ ],
+ "skip_if_ja": [
+  "煙やにおいが苦手：駅の周りは焼肉の煙が流れ、服ににおいが付きます"
+ ],
+ "skip_if_en": [
+  "You mind smoke and smells — yakiniku smoke drifts round the station and clings to clothes"
+ ],
+ "highlights": [
+  {
+   "id": "market",
+   "name_ja": "大阪鶴橋市場",
+   "name_en": "Osaka Tsuruhashi Market",
+   "type": "shopping",
+   "desc_ja": "6つの市場・商店街に約800店。戦後の闇市から始まり、1947年に鶴橋国際商店街連盟ができました。狭い通路にキムチ、干物、韓国の食材、チマチョゴリの店。",
+   "desc_en": "About 800 shops in six markets and arcades, grown from the post-war black market (the merchants' league formed in 1947): kimchi, dried fish, Korean groceries and hanbok in narrow lanes.",
+   "mins": 60,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "店ごとに違い、多くは昼〜夕方",
+   "when_en": "Varies; most shops midday to early evening",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Tsuruhashi Market",
+   "wikipedia_en": "Tsuruhashi",
+   "lat": 34.666,
+   "lon": 135.531
+  },
+  {
+   "id": "yakiniku",
+   "name_ja": "鶴橋の焼肉",
+   "name_en": "Tsuruhashi yakiniku",
+   "type": "dining",
+   "desc_ja": "闇市で人気だったホルモン焼きが始まりとされる焼肉の町。駅の高架の周りに焼肉店が並び、つけダレの焼肉の元祖と呼ばれる「鶴一」も。",
+   "desc_en": "Yakiniku here is said to descend from the horumon offal grilled in the black market; restaurants cluster round the tracks, including Tsuruichi, called the originator of dipping-sauce yakiniku.",
+   "mins": 90,
+   "cost_ja": "1人3,000〜6,000円ほど",
+   "cost_en": "About ¥3,000–6,000 per person",
+   "book": "recommended",
+   "tags": [],
+   "commons_query": "Yakiniku Tsuruhashi",
+   "wikipedia_en": "Yakiniku",
+   "lat": 34.665,
+   "lon": 135.5298
+  },
+  {
+   "id": "koreatown",
+   "name_ja": "大阪コリアタウン（御幸通）",
+   "name_en": "Osaka Koreatown (Miyuki-dori)",
+   "type": "shopping",
+   "desc_ja": "東西約500mに3つの商店街が続き、キムチの専門店、韓国のカフェ・コスメ・食堂など約120〜150店。",
+   "desc_en": "Three arcades over about 500 m with some 120–150 kimchi specialists, Korean cafés, cosmetics shops and diners.",
+   "mins": 90,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "店ごとに違います",
+   "when_en": "Varies by shop",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Miyukidori Korea Town Osaka",
+   "wikipedia_en": "Ikuno-ku, Osaka",
+   "lat": 34.662,
+   "lon": 135.5345
+  },
+  {
+   "id": "ikutama",
+   "name_ja": "生國魂神社（いくたまさん）",
+   "name_en": "Ikukunitama Shrine",
+   "type": "sight",
+   "desc_ja": "上町台地の西の端の古社。上方落語の祖・米沢彦八の碑があり、5月に上方落語の「彦八まつり」（2026年は5月16・17日）、7月11・12日に生國魂祭。",
+   "desc_en": "An ancient shrine on the Uemachi plateau with a memorial to Yonezawa Hikohachi, founder of Kamigata rakugo; the Hikohachi Festival in May (16–17 May 2026) and the Ikutama Festival on 11–12 July.",
+   "mins": 30,
+   "cost_ja": "参拝無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [
+    "stroller_ok"
+   ],
+   "commons_query": "Ikukunitama Shrine",
+   "wikipedia_en": "Ikukunitama Shrine",
+   "lat": 34.664,
+   "lon": 135.5145
+  }
+ ],
+ "half_day": [
+  0,
+  2,
+  1
+ ],
+ "budget": {
+  "lunch": [
+   800,
+   1800
+  ],
+  "dinner": [
+   3000,
+   6000
+  ],
+  "drink": [
+   400,
+   800
+  ],
+  "cafe": [
+   500,
+   900
+  ]
+ },
+ "local_take_ja": "大阪の人は、鶴橋の焼肉にはにおいが付いてもいい服で行き、店のビニール袋に上着を入れます。キムチは市場で量り売りを少しずつ買って食べ比べ。",
+ "local_take_en": "Locals wear clothes they don't mind smelling of smoke and bag their coats in the shop's plastic sacks; at the market they buy small amounts of several kimchi to compare.",
+ "good_to_know_ja": [
+  "JR・近鉄・地下鉄の鶴橋駅は同じ場所。近鉄はここから奈良・伊勢・名古屋へ",
+  "市場の通路は狭く、迷いやすい。出口の番号を覚えて入ります",
+  "御幸通へはJR桃谷駅からも歩けます（約10〜15分）"
+ ],
+ "good_to_know_en": [
+  "JR, Kintetsu and subway Tsuruhashi share one hub; Kintetsu runs to Nara, Ise and Nagoya",
+  "Market lanes are narrow and maze-like — note which exit you entered by",
+  "Miyuki-dori is also 10–15 min from JR Momodani"
+ ],
+ "sources": [
+  "https://osaka-info.jp/spot/osaka-tsuruhashi-market",
+  "https://livejapan.com/ja/in-kansai/in-pref-osaka/in-shinsekai_tennouji_tsuruhashi/article-a2000119/",
+  "https://osaka-info.jp/spot/miyuki-dori-korea-town/",
+  "https://www.gltjp.com/ja/directory/item/11675/",
+  "https://www.walkerplus.com/article/217892/",
+  "https://summer.walkerplus.com/odekake/detail_e/ar0727e313173/"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

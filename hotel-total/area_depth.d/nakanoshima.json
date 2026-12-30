@@ -1,0 +1,834 @@
+{
+ "town_ja": [
+  "堂島川と土佐堀川に挟まれた東西約3kmの中洲。東の中之島公園から西の美術館まで、1904年の図書館、1918年の中央公会堂、市役所、ビル街が一列に並びます。",
+  "江戸時代は諸藩の蔵屋敷が並んだ島で、明治以後は住友などの寄付で図書館や公会堂が建ちました。川の南の北浜は株と米の取引の町で、1838年の適塾、1912年の北浜レトロビルヂング、1922年の新井ビルが残ります。",
+  "食は、享保年間（1716〜1736年）創業とされる本家柴藤のうなぎの「まむし」、天保のころからの菊壽堂義信の高麗餅、新井ビルの五感の「お米の純生ルーロ」、北浜レトロのアフタヌーンティー。"
+ ],
+ "town_en": [
+  "A 3 km island between the Dojima and Tosabori rivers. From Nakanoshima Park in the east to the museums in the west run the 1904 library, the 1918 Public Hall, City Hall and office towers.",
+  "In the Edo period it was lined with domain rice warehouses; Sumitomo and other benefactors later built the library and hall. South across the river, Kitahama was the stock and rice trading quarter and keeps the 1838 Tekijuku, the 1912 Kitahama Retro Building and the 1922 Arai Building.",
+  "Eat 'mamushi' eel at Honke Shibato (said to date from 1716–36), Kikujudo Yoshinobu's koraimochi (since the 1830s), Gokan's rice-flour roll cake in the Arai Building, and afternoon tea at Kitahama Retro."
+ ],
+ "sight_notes": {
+  "koukaidou": {
+   "tip_ja": "京阪中之島線のなにわ橋駅から徒歩1分、御堂筋線の淀屋橋駅1号出口から東へ約5分。地下1階の展示室で建設の経緯を見られます。",
+   "tip_en": "1 min from Naniwabashi (Keihan Nakanoshima Line), about 5 min east of Yodoyabashi exit 1; the basement room tells how it was built.",
+   "miss_ja": "天井画のある特別室は、有料のガイドツアーでだけ入れます。",
+   "miss_en": "The Special Room with its painted ceiling is open only on paid guided tours.",
+   "src": [
+    "https://osaka-info.jp/spot/osaka-central-public-hall/",
+    "https://www.mlit.go.jp/tagengo-db/R4-00631.html"
+   ]
+  },
+  "nakka": {
+   "tip_ja": "京阪中之島線の渡辺橋駅2番出口から南西へ約5分、四つ橋線の肥後橋駅4番出口から西へ約10分。",
+   "tip_en": "About 5 min south-west of Watanabebashi exit 2, or 10 min west of Higobashi exit 4.",
+   "miss_ja": "隣の国立国際美術館は地下にある美術館で、地上の銀色の骨組みが入口です。",
+   "miss_en": "Next door, the National Museum of Art is underground — the silver steel sculpture above is its entrance.",
+   "src": [
+    "https://www.museum.or.jp/museum/17870",
+    "https://osaka-info.jp/spot/nakanoshima-museum/"
+   ]
+  },
+  "moco": {
+   "tip_ja": "国宝「油滴天目茶碗」は2024年の改修で専用の独立ケースに入りました。展示の有無は会期で確かめます。",
+   "tip_en": "Since 2024 the oil-spot tenmoku bowl has its own freestanding case — check it is on display.",
+   "src": [
+    "https://bijutsutecho.com/magazine/news/exhibition/28443",
+    "https://www.museum.or.jp/museum/5361"
+   ]
+  },
+  "library": {
+   "tip_ja": "3月・6月・10月の第2木曜も休館。中央ホールの大階段は図書館の利用者として静かに見ます。",
+   "tip_en": "Also closed on the second Thursday of March, June and October; view the grand stair quietly as a library visitor.",
+   "src": [
+    "https://www.pref.osaka.lg.jp/shisetsu/o180090/shisetsu_000007.html",
+    "https://www.walkerplus.com/spot/ar0727s571177/"
+   ]
+  },
+  "tekijuku": {
+   "tip_ja": "御堂筋線の淀屋橋駅8番出口、京阪の淀屋橋駅17番出口から徒歩約3分（北浜3-3-8）。",
+   "tip_en": "About 3 min from Yodoyabashi exit 8 (Midosuji) or exit 17 (Keihan), at Kitahama 3-3-8.",
+   "src": [
+    "https://www.jalan.net/kankou/spt_guide000000127017/",
+    "https://www.tekijuku.osaka-u.ac.jp/ja/event/img/2026_tokubetsutenji.pdf"
+   ]
+  },
+  "park": {
+   "tip_ja": "12月の「光のルネサンス」コアプログラムは2026年は12月11〜25日。中之島のイルミネーションストリートは11月3日〜12月31日。",
+   "tip_en": "OSAKA Hikari Renaissance core programme ran 11–25 December 2026; the Nakanoshima illumination street 3 Nov–31 Dec.",
+   "miss_ja": "秋は10月中旬に、バラとライトアートの「NAKANOSHIMA ART LIGHTS」（2026年は10月16〜25日）。",
+   "miss_en": "In mid-October, NAKANOSHIMA ART LIGHTS pairs autumn roses with light art (16–25 Oct 2026).",
+   "src": [
+    "https://www.city.osaka.lg.jp/hodoshiryo/cmsfiles/contents/0000687/687506/rune.pdf",
+    "https://www.pref.osaka.lg.jp/hodo/fumin/o070080/prs_51240.html"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "kitahama-retro",
+   "band": "walk",
+   "name_ja": "北浜レトロビルヂング",
+   "name_en": "Kitahama Retro Building",
+   "short_ja": "1912年の英国風の喫茶",
+   "short_en": "1912 British-style tearoom",
+   "kind_label_ja": "近代建築・喫茶",
+   "kind_label_en": "Heritage tearoom",
+   "lat": 34.6918,
+   "lon": 135.5068,
+   "min": 10,
+   "what_ja": "1912年に株の仲買の店として建てられた2階建ての洋館で、国の登録有形文化財。1階は英国のケーキと紅茶の店、2階が喫茶。紅茶は約40種類。",
+   "what_en": "A two-storey building of 1912 built for a stockbroker, a registered cultural property; British cakes and tea on the ground floor, tearoom upstairs, about 40 teas.",
+   "do_ja": [
+    "2階でアフタヌーンティー",
+    "スコーンを持ち帰る"
+   ],
+   "do_en": [
+    "Afternoon tea upstairs",
+    "Scones to take away"
+   ],
+   "route_ja": "Osaka Metro堺筋線・京阪の北浜駅から徒歩1分",
+   "route_en": "1 min from Kitahama Station (Sakaisuji Line, Keihan)",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "平日11:00〜19:00、土日祝10:30〜19:00。週末は行列",
+   "last_en": "Weekdays 11:00–19:00, weekends 10:30–19:00; weekend queues",
+   "cost_ja": "アフタヌーンティーのセット2,400円の掲載",
+   "cost_en": "Afternoon tea set listed at ¥2,400",
+   "yen": 2400,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://osaka-info.jp/spot/kitahama-retro-building/",
+    "https://www.walkerplus.com/article/137287/"
+   ]
+  },
+  {
+   "id": "dojima",
+   "band": "walk",
+   "name_ja": "堂島米市場跡",
+   "name_en": "Dojima Rice Exchange site",
+   "short_ja": "1730年公認の米の取引所の跡",
+   "short_en": "Rice exchange licensed in 1730",
+   "kind_label_ja": "史跡",
+   "kind_label_en": "Historic site",
+   "lat": 34.6942,
+   "lon": 135.4972,
+   "min": 8,
+   "what_ja": "1697年に北浜から移り、1730年に幕府が公認した米市場の跡。帳簿だけの取引は組織的な先物取引の先駆けとされ、安藤忠雄のデザインの米粒の碑があります。",
+   "what_en": "The rice exchange that moved from Kitahama in 1697 and was licensed in 1730, a forerunner of organised futures trading; Tadao Ando designed its rice-grain monument.",
+   "do_ja": [
+    "米粒の記念碑「一粒の光」"
+   ],
+   "do_en": [
+    "The 'grain of light' monument"
+   ],
+   "route_ja": "肥後橋から堂島川の大江橋を渡って北へ徒歩約8分（堂島浜1-3）",
+   "route_en": "About 8 min from Higobashi across the Dojima river (Dojimahama 1-3)",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "いつでも見られます",
+   "last_en": "Always accessible",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "yen": 0,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.jpx.co.jp/dojima/ja/index.html",
+    "https://rurubu.jp/andmore/spot/80028122"
+   ],
+   "area": "kitashinchi"
+  },
+  {
+   "id": "doshomachi",
+   "band": "walk",
+   "name_ja": "少彦名神社と道修町",
+   "name_en": "Sukunahikona Shrine & Doshomachi",
+   "short_ja": "薬の町の「神農さん」",
+   "short_en": "Medicine street's shrine",
+   "kind_label_ja": "神社・薬の町",
+   "kind_label_en": "Shrine",
+   "lat": 34.6894,
+   "lon": 135.5052,
+   "min": 10,
+   "what_ja": "江戸時代から薬の問屋が集まる道修町の神社。社務所3階に「くすりの道修町資料館」（無料）。11月22・23日の神農祭で張子の虎。",
+   "what_en": "The shrine of Doshomachi, the medicine wholesalers' street since the Edo period; free medicine museum upstairs, paper tigers at the 22–23 November festival.",
+   "do_ja": [
+    "資料館で薬の町の歴史",
+    "11月の神農祭"
+   ],
+   "do_en": [
+    "Medicine-trade museum",
+    "November Shinno festival"
+   ],
+   "route_ja": "北浜駅から南へ徒歩約5分",
+   "route_en": "About 5 min south of Kitahama Station",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "資料館は10:00〜16:00、日曜・祝日休み",
+   "last_en": "Museum 10:00–16:00; closed Sun and holidays",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "yen": 0,
+   "season_ja": "神農祭は11月22・23日",
+   "season_en": "Shinno festival 22–23 November",
+   "src": [
+    "https://osaka-info.jp/experience/ja/osaka/spot/555",
+    "https://www.city.osaka.lg.jp/kyoiku/cmsfiles/contents/0000673/673968/13.pdf"
+   ],
+   "area": "hommachi"
+  },
+  {
+   "id": "aqualiner",
+   "band": "30",
+   "name_ja": "水上バス アクアライナー",
+   "name_en": "Aqua Liner river cruise",
+   "short_ja": "川から大阪城と中之島を見る船",
+   "short_en": "Boat past the castle and island",
+   "kind_label_ja": "船",
+   "kind_label_en": "River cruise",
+   "lat": 34.6895,
+   "lon": 135.53,
+   "min": 10,
+   "what_ja": "大阪城港を発着する水上バス。大川を下り、中之島の東の端や天満橋をくぐって戻ります。春は桜並木を回る便。",
+   "what_en": "Water buses from Osakajo Port down the Okawa, passing Nakanoshima's eastern tip and under Tenmabashi before returning; cherry-blossom sailings in spring.",
+   "do_ja": [
+    "川から中央公会堂と中之島公園を見る",
+    "3月下旬〜4月上旬の桜の便"
+   ],
+   "do_en": [
+    "See the Public Hall and park from the water",
+    "Cherry-blossom sailings late March–early April"
+   ],
+   "route_ja": "京阪本線で北浜または天満橋から京橋、または徒歩で大阪城港へ。八軒家浜（天満橋）発着の便もあります",
+   "route_en": "Keihan to Kyobashi or walk to Osakajo Port; some sailings use Hachikenyahama pier at Tenmabashi",
+   "freq_ja": "季節と曜日で便数が違います。公式で確かめます",
+   "freq_en": "Sailings vary by season; check the operator",
+   "last_ja": "約40〜55分",
+   "last_en": "About 40–55 min",
+   "cost_ja": "大人2,200円、小学生1,100円（2026年の桜の時期の掲載）",
+   "cost_en": "Adults ¥2,200, children ¥1,100 (2026 cherry season)",
+   "yen": 2200,
+   "season_ja": "桜は3月下旬〜4月上旬",
+   "season_en": "Cherry blossom late March–early April",
+   "src": [
+    "https://osaka-info.jp/spot/suijo-bus-aqua-liner2022/",
+    "https://www.atpress.ne.jp/news/6663280"
+   ],
+   "area": "kyobashi"
+  },
+  {
+   "id": "tenmangu",
+   "band": "30",
+   "name_ja": "大阪天満宮と天神橋筋商店街",
+   "name_en": "Osaka Tenmangu & Tenjinbashi-suji",
+   "short_ja": "天神祭の神社と長い商店街",
+   "short_en": "Tenjin Festival shrine and long arcade",
+   "kind_label_ja": "神社・商店街",
+   "kind_label_en": "Shrine & arcade",
+   "lat": 34.6957,
+   "lon": 135.5125,
+   "min": 10,
+   "what_ja": "949年創建、天神祭の大阪天満宮。北へ約2.6kmの天神橋筋商店街が続きます。",
+   "what_en": "Osaka Tenmangu (founded 949) of the Tenjin Festival, with the 2.6 km arcade running north.",
+   "do_ja": [
+    "天満宮にお参り",
+    "天神橋筋を北へ食べ歩く"
+   ],
+   "do_en": [
+    "Visit the shrine",
+    "Graze north up the arcade"
+   ],
+   "route_ja": "中之島公園から天神橋を渡って北へ徒歩約10分。堺筋線で北浜から南森町（1駅）",
+   "route_en": "Walk north over Tenjin-bashi from the park, about 10 min; or one stop on the Sakaisuji Line from Kitahama to Minami-morimachi",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "繁昌亭の昼席は13:30から",
+   "last_en": "Hanjotei afternoon show from 13:30",
+   "cost_ja": "参拝無料",
+   "cost_en": "Free",
+   "yen": 0,
+   "season_ja": "天神祭は7月24・25日",
+   "season_en": "Tenjin Festival 24–25 July",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/12016/",
+    "https://osaka-info.jp/event/osakatenmangu-tenjinsai/"
+   ],
+   "area": "tenma"
+  },
+  {
+   "id": "osakajo",
+   "band": "30",
+   "name_ja": "大阪城",
+   "name_en": "Osaka Castle",
+   "short_ja": "石垣と堀の大きな城跡",
+   "short_en": "Vast walls and moats",
+   "kind_label_ja": "城",
+   "kind_label_en": "Castle",
+   "lat": 34.6873,
+   "lon": 135.5262,
+   "min": 10,
+   "what_ja": "豊臣秀吉が築き、徳川が築き直した城の跡。今の天守は1931年に市民の寄付で復興した3代目で、中は博物館です。",
+   "what_en": "Hideyoshi's castle rebuilt by the Tokugawa; the 1931 keep is a museum.",
+   "do_ja": [
+    "大手門から天守へ",
+    "天守閣と豊臣石垣館"
+   ],
+   "do_en": [
+    "Otemon gate to the keep",
+    "Keep and stone-wall museum"
+   ],
+   "route_ja": "京阪本線で北浜から天満橋（1駅）、南東へ歩いて大手門まで約15分",
+   "route_en": "Keihan one stop from Kitahama to Tenmabashi, then about 15 min to Otemon gate",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "天守閣は9:00〜18:00ごろ、12月28日〜1月1日は休み",
+   "last_en": "Keep about 9:00–18:00; closed 28 Dec–1 Jan",
+   "cost_ja": "大人1,200円、中学生以下無料",
+   "cost_en": "¥1,200; free for 15 and under",
+   "yen": 1200,
+   "season_ja": "桜は3月下旬〜4月上旬",
+   "season_en": "Cherry blossom late March–early April",
+   "src": [
+    "https://www.city.osaka.lg.jp/hodoshiryo/keizaisenryaku/0000687376.html",
+    "https://www.museum.or.jp/museum/5368"
+   ],
+   "area": "tanimachi"
+  },
+  {
+   "id": "kyoto",
+   "band": "90",
+   "name_ja": "京都（京阪で祇園四条へ）",
+   "name_en": "Kyoto (Keihan to Gion-Shijo)",
+   "short_ja": "淀屋橋・北浜から京阪で乗り換えなし",
+   "short_en": "Direct on Keihan from Yodoyabashi",
+   "kind_label_ja": "古都",
+   "kind_label_en": "Old capital",
+   "lat": 35.0037,
+   "lon": 135.772,
+   "min": 50,
+   "what_ja": "京阪本線は淀屋橋・北浜から京都の祇園四条・出町柳まで乗り換えなし。伏見稲荷（伏見稲荷駅）にも途中で寄れます。",
+   "what_en": "The Keihan main line runs from Yodoyabashi and Kitahama straight to Kyoto's Gion-Shijo and Demachiyanagi, stopping at Fushimi-Inari on the way.",
+   "do_ja": [
+    "伏見稲荷の千本鳥居",
+    "祇園と八坂神社"
+   ],
+   "do_en": [
+    "Fushimi Inari's torii tunnels",
+    "Gion and Yasaka Shrine"
+   ],
+   "route_ja": "京阪本線の特急で淀屋橋・北浜から祇園四条（約50分）",
+   "route_en": "Keihan limited express from Yodoyabashi or Kitahama to Gion-Shijo (about 50 min)",
+   "freq_ja": "特急は1時間に数本",
+   "freq_en": "Several limited expresses an hour",
+   "last_ja": "夜まで本数があります",
+   "last_en": "Trains run late",
+   "cost_ja": "片道400円台（プレミアムカーは別料金）",
+   "cost_en": "About ¥400–500 (Premium Car extra)",
+   "yen": 450,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/article/item/21656/",
+    "https://ekitan.com/transit/fare/sf-5635/st-5128"
+   ],
+   "area": "gion"
+  }
+ ],
+ "food": [
+  {
+   "id": "mamushi",
+   "name_ja": "うなぎの「まむし」",
+   "name_en": "Eel 'mamushi'",
+   "what_ja": "大阪のうなぎ丼。蒸さずに地焼きした上方の焼き方で、ご飯の間にもうなぎを挟みます。高麗橋の本家柴藤は享保年間の創業とされます。",
+   "what_en": "Osaka's eel on rice, grilled without steaming in the Kansai style, with eel tucked inside the rice too; Honke Shibato in Koraibashi is said to date from 1716–36.",
+   "order_ja": "大阪まむし",
+   "order_en": "Osaka mamushi",
+   "where_ja": "高麗橋の本家柴藤",
+   "where_en": "Honke Shibato, Koraibashi",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://ssl.tabelog.com/en/osaka/A2701/A270102/27000005/",
+    "https://retty.me/restaurant/100000040008/"
+   ]
+  },
+  {
+   "id": "koraimochi",
+   "name_ja": "高麗餅",
+   "name_en": "Koraimochi",
+   "what_ja": "求肥を5種類のあん（粒・こし・抹茶・ごま・白）で包んだ小さな餅菓子。看板のない菊壽堂義信の名物です。",
+   "what_en": "Small gyuhi rice cakes in five bean pastes — coarse, smooth, matcha, sesame and white — the speciality of signless Kikujudo Yoshinobu.",
+   "order_ja": "高麗餅（5種1組、お茶付き）",
+   "order_en": "Koraimochi set of five with tea",
+   "where_ja": "高麗橋の菊壽堂義信",
+   "where_en": "Kikujudo Yoshinobu, Koraibashi",
+   "season_ja": "通年。夏は氷ぜんざい",
+   "season_en": "Year-round; shaved-ice zenzai in summer",
+   "src": [
+    "https://www.keihan.co.jp/navi/famous/famous180.html",
+    "https://intojapanwaraku.com/travel/218618/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "shibato",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "本家柴藤",
+   "name_en": "Honke Shibato",
+   "why_ja": "享保年間（1716〜1736年）創業とされる、上方の地焼きのうなぎの店。焼きに時間がかかるため、時間に余裕を見て行きます。",
+   "why_en": "Said to date from 1716–36, grilling eel Kansai-style; grilling takes time, so allow for it.",
+   "order_ja": "大阪まむし",
+   "order_en": "Osaka mamushi",
+   "station_ja": "御堂筋線・京阪の淀屋橋駅から徒歩約5分（高麗橋2-5-2）",
+   "station_en": "About 5 min from Yodoyabashi (Koraibashi 2-5-2)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://ssl.tabelog.com/en/osaka/A2701/A270102/27000005/",
+    "https://retty.me/restaurant/100000040008/"
+   ]
+  },
+  {
+   "id": "kikujudo",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "菊壽堂義信",
+   "name_en": "Kikujudo Yoshinobu",
+   "why_ja": "天保年間（1830年代）創業とされる上生菓子の店。看板ものれんもありません。",
+   "why_en": "A wagashi maker said to date from the 1830s, with neither sign nor curtain outside.",
+   "order_ja": "高麗餅（5種1組）",
+   "order_en": "Koraimochi (set of five)",
+   "hours_ja": "10:00〜16:30（茶房11:00〜16:00）、売り切れ次第終了",
+   "hours_en": "10:00–16:30 (tearoom 11:00–16:00), until sold out",
+   "closed_ja": "土・日曜・祝日",
+   "closed_en": "Sat, Sun and holidays",
+   "station_ja": "北浜駅・淀屋橋駅から徒歩約5分（高麗橋2-3-1）",
+   "station_en": "About 5 min from Kitahama or Yodoyabashi (Koraibashi 2-3-1)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.keihan.co.jp/navi/famous/famous180.html",
+    "https://intojapanwaraku.com/travel/218618/",
+    "https://co-trip.jp/spot/778544"
+   ]
+  },
+  {
+   "id": "gokan",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "五感 北浜本館",
+   "name_en": "Gokan (Kitahama main shop)",
+   "why_ja": "2003年に始まった洋菓子の店。本館は1922年の旧報徳銀行大阪支店（新井ビル、登録有形文化財）で、2階にサロン。",
+   "why_en": "A pâtisserie founded in 2003, its flagship in the 1922 former Hotoku Bank branch (Arai Building, registered cultural property), with an upstairs salon.",
+   "order_ja": "お米の純生ルーロ",
+   "order_en": "Rice-flour fresh-cream roll",
+   "price_ja": "1,080円",
+   "price_en": "¥1,080",
+   "hours_ja": "10:00ごろ〜19:00ごろ（2階サロンは18:00LO）",
+   "hours_en": "About 10:00–19:00 (salon last order 18:00)",
+   "closed_ja": "1月1〜3日など年に数日",
+   "closed_en": "A few days a year, incl. 1–3 Jan",
+   "station_ja": "北浜駅から徒歩約2分（今橋2-1-1 新井ビル）",
+   "station_en": "About 2 min from Kitahama (Arai Building, Imabashi 2-1-1)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://co-trip.jp/article/560063",
+    "https://rurubu.jp/andmore/spot/80028586",
+    "https://tabi-mag.jp/os0144/"
+   ]
+  },
+  {
+   "id": "kitahama-retro",
+   "type": "shop",
+   "cat": "cafe",
+   "name_ja": "北浜レトロ",
+   "name_en": "Kitahama Retro",
+   "why_ja": "1912年の洋館（登録有形文化財）の英国式の喫茶。紅茶は約40種類。",
+   "why_en": "British-style tearoom in a 1912 building (registered cultural property); about 40 teas.",
+   "order_ja": "アフタヌーンティーのセット",
+   "order_en": "Afternoon tea set",
+   "price_ja": "2,400円の掲載",
+   "price_en": "Listed at ¥2,400",
+   "hours_ja": "平日11:00〜19:00、土日祝10:30〜19:00",
+   "hours_en": "Weekdays 11:00–19:00, weekends 10:30–19:00",
+   "station_ja": "北浜駅から徒歩1分",
+   "station_en": "1 min from Kitahama Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://osaka-info.jp/spot/kitahama-retro-building/",
+    "https://www.mec-h.com/town/mh-osaka/174"
+   ]
+  },
+  {
+   "id": "yoshino",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "吉野寿司",
+   "name_en": "Yoshino Sushi",
+   "why_ja": "1841年創業、箱寿司の発祥とされる大阪寿司の店。",
+   "why_en": "Founded 1841; credited with creating Osaka's pressed hako-zushi.",
+   "order_ja": "箱寿司",
+   "order_en": "Hako-zushi",
+   "hours_ja": "昼11:00〜15:00ごろ（掲載で違います）",
+   "hours_en": "Lunch about 11:00–15:00 (listings vary)",
+   "closed_ja": "土・日曜・祝日",
+   "closed_en": "Sat, Sun and holidays",
+   "station_ja": "淀屋橋駅から南へ徒歩約5分（淡路町3-4-14）",
+   "station_en": "About 5 min south of Yodoyabashi (Awajimachi 3-4-14)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://tabiiro.jp/gourmet/s/303286-osaka-yoshino-sushi/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "rose-spring",
+   "months": [
+    5
+   ],
+   "name_ja": "中之島公園の春バラ",
+   "name_en": "Spring roses, Nakanoshima Park",
+   "when_ja": "5月",
+   "when_en": "May",
+   "what_ja": "バラ園の見頃。大阪市が春のローズツアーを開きます。",
+   "what_en": "Peak bloom in the rose garden, with city-run rose tours.",
+   "src": [
+    "https://www.city.osaka.lg.jp/hodoshiryo/kensetsu/0000676979.html"
+   ]
+  },
+  {
+   "id": "tenjin",
+   "months": [
+    7
+   ],
+   "name_ja": "天神祭",
+   "name_en": "Tenjin Matsuri",
+   "when_ja": "毎年7月24・25日",
+   "when_en": "24–25 July",
+   "what_ja": "25日の夕方、大川を約100隻の船が行く船渡御と奉納花火。中之島の東の端から川がよく見えます。",
+   "what_en": "On the evening of the 25th, about 100 boats and fireworks on the Okawa — visible from the island's eastern tip.",
+   "src": [
+    "https://osaka-info.jp/event/osakatenmangu-tenjinsai/",
+    "https://www.gltjp.com/ja/directory/item/12016/"
+   ]
+  },
+  {
+   "id": "artlights",
+   "months": [
+    10
+   ],
+   "name_ja": "NAKANOSHIMA ART LIGHTS と秋バラ",
+   "name_en": "NAKANOSHIMA ART LIGHTS & autumn roses",
+   "when_ja": "10月中旬（2026年は10月16〜25日）",
+   "when_en": "Mid-October (16–25 Oct 2026)",
+   "what_ja": "秋バラの咲く中之島公園一帯でライトアート。",
+   "what_en": "Light art across Nakanoshima Park as the autumn roses bloom.",
+   "src": [
+    "https://www.pref.osaka.lg.jp/hodo/fumin/o070080/prs_51240.html"
+   ]
+  },
+  {
+   "id": "shinno",
+   "months": [
+    11
+   ],
+   "name_ja": "神農祭（道修町）",
+   "name_en": "Shinno festival (Doshomachi)",
+   "when_ja": "毎年11月22・23日",
+   "when_en": "22–23 November",
+   "what_ja": "北浜の南の道修町に露店。病除けの張子の虎。",
+   "what_en": "Stalls fill Doshomachi just south of Kitahama; paper tigers against illness.",
+   "src": [
+    "https://www.city.osaka.lg.jp/kyoiku/cmsfiles/contents/0000673/673968/13.pdf"
+   ]
+  },
+  {
+   "id": "renaissance",
+   "months": [
+    11,
+    12
+   ],
+   "name_ja": "光のルネサンスと中之島イルミネーション",
+   "name_en": "OSAKA Hikari Renaissance & Nakanoshima lights",
+   "when_ja": "イルミネーションストリートは11月3日〜12月31日、コアプログラムは12月中旬（2026年は12月11〜25日）",
+   "when_en": "Illumination street 3 Nov–31 Dec; core programme mid-December (11–25 Dec 2026)",
+   "what_ja": "大阪市役所の周りから中之島公園まで、公会堂へのプロジェクションなど。",
+   "what_en": "From City Hall to Nakanoshima Park, including projections onto the Public Hall.",
+   "src": [
+    "https://www.city.osaka.lg.jp/hodoshiryo/cmsfiles/contents/0000687/687506/rune.pdf"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "monday",
+   "text_ja": "大阪中之島美術館・東洋陶磁美術館は月曜休み（祝日なら翌平日）。中之島図書館は日曜・祝日休みです。",
+   "text_en": "The Nakanoshima Museum of Art and the Oriental Ceramics museum close on Mondays (next weekday after a holiday); the library closes on Sundays and holidays.",
+   "src": [
+    "https://www.museum.or.jp/museum/17870",
+    "https://www.museum.or.jp/museum/5361",
+    "https://www.pref.osaka.lg.jp/shisetsu/o180090/shisetsu_000007.html"
+   ]
+  },
+  {
+   "id": "weekday-shops",
+   "text_ja": "「菊壽堂義信」と吉野寿司は土・日・祝休み。北浜の老舗は平日に行きます。",
+   "text_en": "Kikujudo Yoshinobu and Yoshino Sushi close on weekends and holidays — visit Kitahama's old shops on weekdays.",
+   "src": [
+    "https://co-trip.jp/spot/778544",
+    "https://tabiiro.jp/gourmet/s/303286-osaka-yoshino-sushi/"
+   ]
+  },
+  {
+   "id": "tenjin",
+   "text_ja": "天神祭の7月25日の夕方は中之島の東の橋の周りに人が集まり、通行の規制があります。",
+   "text_en": "On the evening of 25 July, crowds and traffic controls build around the bridges at the island's east end.",
+   "src": [
+    "https://osaka-info.jp/event/osakatenmangu-tenjinsai/"
+   ]
+  },
+  {
+   "id": "stations",
+   "text_ja": "「中之島」は京阪中之島線の駅名ですが、中央公会堂へはなにわ橋駅、美術館へは渡辺橋駅が近い。駅を選んで降ります。",
+   "text_en": "Keihan has a station called 'Nakanoshima', but Naniwabashi is nearest the Public Hall and Watanabebashi the museums — pick your stop.",
+   "src": [
+    "https://osaka-info.jp/spot/osaka-central-public-hall/",
+    "https://www.museum.or.jp/museum/17870"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "北浜と中之島の近代建築の半日（平日）",
+   "title_en": "Half a day of Kitahama and Nakanoshima heritage (weekday)",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "適塾（1838年の塾の建物）",
+     "x_en": "Tekijuku, the 1838 school house"
+    },
+    {
+     "t": "10:45",
+     "x_ja": "菊壽堂義信で高麗餅（平日だけ）",
+     "x_en": "Koraimochi at Kikujudo Yoshinobu (weekdays only)"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "本家柴藤でうなぎのまむし",
+     "x_en": "Eel mamushi at Honke Shibato"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "中之島図書館の大階段、中央公会堂の地下展示室",
+     "x_en": "The library's grand stair, then the Public Hall basement"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "東洋陶磁美術館で油滴天目茶碗（月曜休み）",
+     "x_en": "The oil-spot tenmoku bowl at the ceramics museum (closed Mon)"
+    },
+    {
+     "t": "15:30",
+     "x_ja": "五感 北浜本館の2階サロンで休む",
+     "x_en": "A break in Gokan's upstairs salon"
+    }
+   ],
+   "src": [
+    "https://www.jalan.net/kankou/spt_guide000000127017/",
+    "https://co-trip.jp/spot/778544",
+    "https://www.museum.or.jp/museum/5361",
+    "https://rurubu.jp/andmore/spot/80028586"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日：美術館を2つ",
+   "title_en": "Rainy day: two museums",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "大阪中之島美術館（渡辺橋駅から5分）",
+     "x_en": "Nakanoshima Museum of Art (5 min from Watanabebashi)"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "隣の国立国際美術館（地下）",
+     "x_en": "The underground National Museum of Art next door"
+    },
+    {
+     "t": "14:30",
+     "x_ja": "京阪中之島線で北浜へ、北浜レトロでアフタヌーンティー",
+     "x_en": "Keihan to Kitahama for afternoon tea at Kitahama Retro"
+    }
+   ],
+   "src": [
+    "https://www.museum.or.jp/museum/17870",
+    "https://osaka-info.jp/spot/kitahama-retro-building/"
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "子ども連れ：公園と船",
+   "title_en": "With kids: park and boat",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "中之島公園で遊ぶ（5月・10月はバラ）",
+     "x_en": "Play in Nakanoshima Park (roses in May and October)"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "天満橋の八軒家浜か大阪城港から水上バス",
+     "x_en": "Water bus from Hachikenyahama (Tenmabashi) or Osakajo Port"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "大阪城公園で昼",
+     "x_en": "Lunch in Osaka Castle Park"
+    }
+   ],
+   "src": [
+    "https://osaka-info.jp/spot/suijo-bus-aqua-liner2022/",
+    "https://www.city.osaka.lg.jp/hodoshiryo/kensetsu/0000676979.html"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "冬の夜：中之島の光",
+   "title_en": "Winter evening: Nakanoshima lights",
+   "steps": [
+    {
+     "t": "17:00",
+     "x_ja": "淀屋橋から御堂筋のイルミネーション（11〜12月）",
+     "x_en": "Midosuji's lights from Yodoyabashi (Nov–Dec)"
+    },
+    {
+     "t": "17:30",
+     "x_ja": "市役所の前から中之島イルミネーションストリートを東へ",
+     "x_en": "East along the Nakanoshima illumination street from City Hall"
+    },
+    {
+     "t": "18:30",
+     "x_ja": "中央公会堂の光のプロジェクション（光のルネサンスの期間）",
+     "x_en": "Projection onto the Public Hall (during Hikari Renaissance)"
+    },
+    {
+     "t": "19:30",
+     "x_ja": "北新地へ歩いて夕食",
+     "x_en": "Walk to Kitashinchi for dinner"
+    }
+   ],
+   "src": [
+    "https://www.city.osaka.lg.jp/hodoshiryo/cmsfiles/contents/0000687/687506/rune.pdf",
+    "https://www.city.osaka.lg.jp/hodoshiryo/keizaisenryaku/0000678946.html"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "koukaidou-view",
+   "name_ja": "中央公会堂（土佐堀川の南岸から）",
+   "name_en": "Public Hall from the Tosabori's south bank",
+   "text_ja": "川越しに赤れんがの公会堂の正面を見ます。",
+   "text_en": "The red-brick façade across the river.",
+   "best_ja": "夕方。12月はプロジェクション",
+   "best_en": "Late afternoon; projections in December",
+   "src": [
+    "https://osaka-info.jp/spot/osaka-central-public-hall/"
+   ]
+  },
+  {
+   "id": "park-tip",
+   "name_ja": "中之島公園の東の端（剣先）",
+   "name_en": "Eastern tip of Nakanoshima Park",
+   "text_ja": "大川が堂島川と土佐堀川に分かれる中洲の先。7月25日は天神祭の船が通ります。",
+   "text_en": "The point where the Okawa splits in two; Tenjin Festival boats pass on 25 July.",
+   "best_ja": "夕方",
+   "best_en": "Evening",
+   "src": [
+    "https://osaka-info.jp/event/osakatenmangu-tenjinsai/"
+   ]
+  },
+  {
+   "id": "nakka-black",
+   "name_ja": "大阪中之島美術館の黒い外観",
+   "name_en": "Nakanoshima Museum of Art façade",
+   "text_ja": "堂島川沿いから、黒い箱の建物と前の広場を見ます。",
+   "text_en": "The black box and its plaza from the Dojima riverside.",
+   "best_ja": "昼",
+   "best_en": "Daytime",
+   "src": [
+    "https://osaka-info.jp/spot/nakanoshima-museum/"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "kitahama",
+   "name_ja": "北浜の通り（土佐堀通）",
+   "name_en": "Kitahama (Tosabori-dori)",
+   "text_ja": "大阪取引所の前の土佐堀川沿いの通り。北浜レトロ（1912年）、新井ビル（1922年）、適塾が歩いて数分の間にあります。",
+   "text_en": "The riverside street before the Osaka Exchange; Kitahama Retro (1912), the Arai Building (1922) and Tekijuku are minutes apart.",
+   "src": [
+    "https://osaka-info.jp/spot/kitahama-retro-building/",
+    "https://tabi-mag.jp/os0144/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-library",
+   "text_ja": "中之島図書館の中央ホールで、木の大階段とドームを見る（日曜・祝日休み）。",
+   "text_en": "See the wooden grand stair and dome of the Nakanoshima Library (closed Sun and holidays).",
+   "src": [
+    "https://www.pref.osaka.lg.jp/shisetsu/o180090/shisetsu_000007.html"
+   ]
+  },
+  {
+   "id": "mh-dojima",
+   "text_ja": "大江橋を渡って堂島米市場跡の米粒の碑を見る。",
+   "text_en": "Cross Oebashi to the rice-grain monument of the Dojima Rice Exchange.",
+   "src": [
+    "https://www.jpx.co.jp/dojima/ja/index.html"
+   ]
+  },
+  {
+   "id": "mh-gokan",
+   "text_ja": "新井ビル（1922年の銀行）の五感で「お米の純生ルーロ」を買う。",
+   "text_en": "Buy Gokan's rice-flour roll cake in the 1922 Arai Building.",
+   "src": [
+    "https://co-trip.jp/article/560063"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-flat",
+   "text_ja": "「中之島」の遊歩道は平らで、公園・公会堂・美術館の間をベビーカーや車いすで移動できます。",
+   "text_en": "Nakanoshima's promenades are flat, linking the park, hall and museums for strollers and wheelchairs.",
+   "src": [
+    "https://osaka-info.jp/spot/osaka-central-public-hall/",
+    "https://www.museum.or.jp/museum/17870"
+   ]
+  },
+  {
+   "id": "acc-tekijuku",
+   "text_ja": "「適塾」は江戸時代の町家で、2階へは急な階段だけです。",
+   "text_en": "Tekijuku is an Edo-period townhouse; the upper floor is reached only by steep stairs.",
+   "src": [
+    "https://www.jalan.net/kankou/spt_guide000000127017/"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

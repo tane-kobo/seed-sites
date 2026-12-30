@@ -1,0 +1,67 @@
+{
+ "checked": "2026-12-30",
+ "title_ja": "紅葉の日本 2027：北から南への見頃と名所｜Jimoto Japan",
+ "title_en": "Autumn Leaves in Japan 2027: Timing & Spots |",
+ "desc_ja": "9月中旬の大雪山から12月上旬の京都・東京まで、紅葉の進み方と地方別の名所、ライトアップ、連休の混雑。",
+ "desc_en": "From Daisetsuzan in mid-September to Kyoto and Tokyo in early December: how the colour moves south, spots by region, light-ups and holiday crowds.",
+ "h1_ja": "紅葉の日本（2027年）",
+ "h1_en": "Autumn leaves in Japan (2027)",
+ "card_ja": "北と山から平地へ、地方別の名所とライトアップ",
+ "card_en": "From the north and the mountains to the cities: spots and light-ups",
+ "lead_ja": "紅葉は9月中旬に北海道・大雪山の山頂付近で始まり、10月に北海道・東北・日光・立山などの山、11月に東北の平地と関東・関西の山あいへ進み、東京・京都・大阪・福岡の市街地は11月下旬から12月上旬が見頃です。同じ名所でも標高と年の気温で1〜2週間ずれるため、各地の色づき情報を確かめてから出かけます。",
+ "lead_en": "Autumn colour begins on the summits of Hokkaido's Daisetsuzan in mid-September, spreads through the mountains of Hokkaido, Tohoku, Nikko and Tateyama in October, reaches the Tohoku lowlands and the hills around Kanto and Kansai in November, and peaks in central Tokyo, Kyoto, Osaka and Fukuoka from late November into early December. The same spot can vary by one to two weeks with altitude and the year's temperatures, so check local colour reports before going.",
+ "sections": [
+  {
+   "id": "front",
+   "h_ja": "紅葉の進み方",
+   "h_en": "How the colour moves",
+   "items": [
+    {
+     "mref": "09/daisetsu"
+    },
+    {
+     "id": "kaede-normal",
+     "cat": "nature",
+     "region": "all",
+     "name_ja": "平地の都市は11月下旬〜12月上旬",
+     "name_en": "Cities: late November to early December",
+     "when_ja": "気象庁のかえでの紅葉日の平年値（1991〜2020年）は、東京・大阪・福岡などの平地で11月下旬〜12月上旬",
+     "when_en": "JMA maple colouring averages (1991–2020): late November to early December in lowland cities such as Tokyo, Osaka and Fukuoka",
+     "kind": "typical",
+     "what_ja": "かえでの紅葉日は、標本木の葉の大部分が紅色に変わった最初の日。見頃はこの前後で、近年は平年より遅い年が続いています。",
+     "what_en": "The maple colouring date is the first day most leaves on the reference tree have turned red; the best viewing is around then, and recent years have often been later than average.",
+     "src": [
+      "https://www.data.jma.go.jp/sakura/data/kaede2020.pdf",
+      "https://www.nippon.com/ja/japan-data/h02196/",
+      "https://ds.data.jma.go.jp/cpdinfo/monitor/2023/pdf/ccmr2023_sec2-7.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spots",
+   "h_ja": "地方別の紅葉の名所",
+   "h_en": "Autumn colour by region",
+   "items": [],
+   "auto": {
+    "rx": "紅葉|もみじ|黄葉|イチョウ|koyo|momiji|ginkgo",
+    "not": "菊と|新緑",
+    "cat": "nature",
+    "kind": "typical"
+   }
+  },
+  {
+   "id": "crowd",
+   "h_ja": "混む日と予約",
+   "h_en": "Crowds and booking",
+   "items": [
+    {
+     "mref": "10/sports"
+    },
+    {
+     "mref": "11/nov-hol"
+    }
+   ]
+  }
+ ]
+}

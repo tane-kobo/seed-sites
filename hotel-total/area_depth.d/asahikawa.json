@@ -1,0 +1,796 @@
+{
+ "town_ja": [
+  "旭川は上川盆地の中心、大雪山に囲まれた人口約32万人の北海道第2の街で、冬は氷点下20℃を下回る日もある寒さで知られます。",
+  "札幌から特急ライラック・カムイで約1時間25分。駅からJR富良野線で美瑛（約33分）・富良野へ、バスで旭山動物園・旭岳・層雲峡へ出ます。",
+  "食は魚介と豚骨の醤油味の旭川ラーメン、若鶏の半身を焼く新子焼き、男山・高砂の地酒。"
+ ],
+ "town_en": [
+  "Asahikawa, centre of the Kamikawa Basin ringed by the Daisetsuzan mountains, is Hokkaido's second city (about 320,000) and famous for winter nights below −20°C.",
+  "It's about 1 h 25 min from Sapporo on the Lilac and Kamui limited expresses; local trains take about 33 min to Biei. Buses go to Asahiyama Zoo, Asahidake and Sounkyo.",
+  "Eat soy-sauce Asahikawa ramen on a seafood-and-pork broth, shinko-yaki (half a young chicken grilled whole) and sake from Otokoyama and Takasago."
+ ],
+ "sight_notes": {
+  "zoo": {
+   "tip_ja": "旭川駅前から旭川電気軌道バスの41番・47番で約40分、終点の目の前。冬はペンギンの散歩が名物です。",
+   "tip_en": "Asahikawa Denki Kido bus 41 or 47 from the station, about 40 min, stops at the gate; the winter penguin walk is the star turn.",
+   "miss_ja": "2026年の休園は4月8〜28日、11月4〜10日、12月30日〜1月1日。冬は15:00で入園終了。",
+   "miss_en": "2026 closures: 8–28 April, 4–10 November and 30 Dec–1 Jan; in winter last entry is 15:00.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail/ar0101s03784/data.html",
+    "https://www.nta.co.jp/kokunai/hokkaido/asahiyama/",
+    "https://www.walkerplus.com/spot/ar0101s03784/price.html"
+   ]
+  },
+  "kaimono": {
+   "tip_ja": "駅の北口を出てすぐ。宮下通から7条通まで、冬まつりの期間は雪像が並びます。",
+   "tip_en": "Straight out of the north exit; from Miyashita-dori to 7-jo-dori it fills with snow statues during the Winter Festival.",
+   "miss_ja": "冬まつり（2027年は2月6〜11日）の大雪像は旭橋のそばの河畔会場で、シャトルバスで約30分。",
+   "miss_en": "The giant snow sculptures of the Winter Festival (6–11 Feb 2027) are at the riverside site near Asahibashi, about 30 min by shuttle.",
+   "src": [
+    "https://www.hokkaido-np.co.jp/article/1317317/",
+    "https://www.visit-hokkaido.jp/event/detail_11013.html"
+   ]
+  },
+  "ramenmura": {
+   "tip_ja": "JR南永山駅から歩いて7〜10分。加盟店は旭川らぅめん青葉、山頭火、梅光軒など。",
+   "tip_en": "7–10 min on foot from JR Minami-Nagayama; shops include Aoba, Santoka and Baikohken.",
+   "miss_ja": "郊外にあり、旭川駅から歩いては行けません。",
+   "miss_en": "It's in the suburbs, not walkable from the station.",
+   "src": [
+    "https://www.visit-hokkaido.jp/spot/detail_11227.html",
+    "https://rurubu.jp/andmore/spot/80000783"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "furarito",
+   "band": "walk",
+   "name_ja": "5・7小路ふらりーと",
+   "name_en": "Go-Nana Koji Furarito",
+   "kind_label_ja": "小さな飲み屋の路地",
+   "kind_label_en": "Little bar alley",
+   "lat": 43.7703,
+   "lon": 142.3626,
+   "min": 10,
+   "what_ja": "買物公園の脇の5条通7丁目の路地に、小さな居酒屋と焼き鳥店が並ぶ横丁。1950年創業の新子焼きの「ぎんねこ」があります。",
+   "what_en": "An alley of tiny izakaya and yakitori bars off Kaimono Koen at 5-jo 7-chome, home of Ginneko, the shinko-yaki house founded in 1950.",
+   "do_ja": [
+    "ぎんねこで新子焼き（タレか塩）",
+    "はしご酒"
+   ],
+   "do_en": [
+    "Shinko-yaki at Ginneko (sauce or salt)",
+    "Bar-hop"
+   ],
+   "route_ja": "JR旭川駅から買物公園を北へ歩いて約10分",
+   "route_en": "About 10 min on foot north along Kaimono Koen from JR Asahikawa Station",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "Walkable",
+   "last_ja": "ぎんねこは13:00〜22:00、月曜休み",
+   "last_en": "Ginneko 13:00–22:00, closed Mondays",
+   "cost_ja": "新子焼き 1羽半身で千数百円",
+   "cost_en": "A half chicken costs about ¥1,000–2,000",
+   "season_ja": "通年（夜）",
+   "season_en": "Year-round, evenings",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/15435/",
+    "https://www.mapple.net/article/43069/"
+   ]
+  },
+  {
+   "id": "zoo-nb",
+   "band": "30",
+   "name_ja": "旭山動物園",
+   "name_en": "Asahiyama Zoo",
+   "kind_label_ja": "動物園",
+   "kind_label_en": "Zoo",
+   "lat": 43.7686,
+   "lon": 142.48,
+   "min": 40,
+   "what_ja": "ペンギン館・ほっきょくぐま館・あざらし館の行動展示。冬はペンギンの散歩。",
+   "what_en": "Behavioural exhibits at the penguin, polar bear and seal houses; the winter penguin walk.",
+   "do_ja": [
+    "ペンギンの散歩（冬）",
+    "あざらし館の円柱水槽"
+   ],
+   "do_en": [
+    "Penguin walk (winter)",
+    "The seal house's vertical tube tank"
+   ],
+   "route_ja": "JR旭川駅前から旭川電気軌道バス41番・47番「旭山動物園線」で約40分",
+   "route_en": "Asahikawa Denki Kido bus 41 or 47 (Asahiyama Zoo line) from the station, about 40 min",
+   "freq_ja": "1時間に2〜3本（時刻表で確かめます）",
+   "freq_en": "2–3 buses an hour (check the timetable)",
+   "last_ja": "夏は16:00、冬は15:00で入園終了",
+   "last_en": "Last entry 16:00 in summer, 15:00 in winter",
+   "cost_ja": "入園 1,000円、バス片道500円前後",
+   "cost_en": "Entry ¥1,000; bus about ¥500 each way",
+   "season_ja": "通年（4月・11月に休園期間）",
+   "season_en": "Year-round (closed periods in April and November)",
+   "yen": 1000,
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail/ar0101s03784/data.html",
+    "https://www.nta.co.jp/kokunai/hokkaido/asahiyama/"
+   ]
+  },
+  {
+   "id": "otokoyama",
+   "band": "30",
+   "name_ja": "男山酒造り資料舘",
+   "name_en": "Otokoyama Sake Brewery Museum",
+   "kind_label_ja": "酒蔵",
+   "kind_label_en": "Sake brewery",
+   "lat": 43.79,
+   "lon": 142.429,
+   "min": 25,
+   "what_ja": "江戸時代から続く銘柄「男山」の蔵の資料館。冬の仕込みの時期は窓越しに酒造りを見られ、仕込み水「延命長寿の水」を飲めます。",
+   "what_en": "Museum of the Otokoyama brewery, a label dating to the Edo era; in winter you can watch brewing through windows, and taste the brewing water.",
+   "do_ja": [
+    "資料館の見学",
+    "仕込み水と試飲"
+   ],
+   "do_en": [
+    "Museum visit",
+    "Brewing water and tastings"
+   ],
+   "route_ja": "旭川駅前から道北バスの永山方面行きで約20分「永山2条6丁目」、徒歩約3分",
+   "route_en": "Dohoku Bus toward Nagayama from the station, about 20 min to Nagayama 2-jo 6-chome, then 3 min on foot",
+   "freq_ja": "バスは1時間に数本",
+   "freq_en": "Several buses an hour",
+   "last_ja": "9:00〜17:00、12月31日〜1月3日休み",
+   "last_en": "9:00–17:00; closed 31 Dec–3 Jan",
+   "cost_ja": "無料（料金は公式で確認）",
+   "cost_en": "Free (check)",
+   "season_ja": "通年（仕込みは冬）",
+   "season_en": "Year-round (brewing in winter)",
+   "src": [
+    "https://www.visit-hokkaido.jp/spot/detail_10118.html",
+    "https://www.gltjp.com/ja/directory/item/14337/"
+   ]
+  },
+  {
+   "id": "ramenmura-nb",
+   "band": "30",
+   "name_ja": "あさひかわラーメン村",
+   "name_en": "Asahikawa Ramen Village",
+   "kind_label_ja": "ラーメンの館",
+   "kind_label_en": "Ramen hall",
+   "lat": 43.788,
+   "lon": 142.41,
+   "min": 25,
+   "what_ja": "旭川の有名店7〜8軒が並ぶ。",
+   "what_en": "Seven or eight famous Asahikawa shops in one place.",
+   "do_ja": [
+    "食べ比べ（ミニの量がある店も）"
+   ],
+   "do_en": [
+    "Compare bowls (some offer half sizes)"
+   ],
+   "route_ja": "JR宗谷本線で旭川から2駅の「南永山」駅、徒歩約7〜10分",
+   "route_en": "JR Soya Line two stops from Asahikawa to Minami-Nagayama, then 7–10 min on foot",
+   "freq_ja": "列車は1時間に1〜2本",
+   "freq_en": "1–2 trains an hour",
+   "last_ja": "11:00〜20:00",
+   "last_en": "11:00–20:00",
+   "cost_ja": "1杯1,000円前後から",
+   "cost_en": "From about ¥1,000",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.visit-hokkaido.jp/spot/detail_11227.html",
+    "https://rurubu.jp/andmore/spot/80000783"
+   ]
+  },
+  {
+   "id": "ueno-farm",
+   "band": "30",
+   "name_ja": "上野ファーム",
+   "name_en": "Ueno Farm",
+   "kind_label_ja": "北海道ガーデン",
+   "kind_label_en": "Hokkaido garden",
+   "lat": 43.8183,
+   "lon": 142.452,
+   "min": 30,
+   "what_ja": "ドラマの舞台にもなった英国風の庭。4月下旬〜10月中旬に宿根草の花が咲き継ぎます。",
+   "what_en": "An English-style garden that featured in a TV drama, with perennials blooming from late April to mid-October.",
+   "do_ja": [
+    "庭の散策",
+    "射的山からの眺め",
+    "納屋カフェ"
+   ],
+   "do_en": [
+    "Garden walk",
+    "View from Shateki-yama",
+    "Barn café"
+   ],
+   "route_ja": "JR宗谷本線「桜岡」駅から徒歩約15分、またはJR永山駅から車で約10分",
+   "route_en": "About 15 min on foot from JR Sakuraoka (Soya Line), or 10 min by car from JR Nagayama",
+   "freq_ja": "列車は少ないので時刻表で確かめます",
+   "freq_en": "Few trains — check the timetable",
+   "last_ja": "10:00〜17:00、2026年は4月17日〜10月18日",
+   "last_en": "10:00–17:00; 17 Apr–18 Oct 2026",
+   "cost_ja": "大人1,200円、中学生500円",
+   "cost_en": "Adults ¥1,200, junior-high ¥500",
+   "season_ja": "6〜8月",
+   "season_en": "June–August",
+   "yen": 1200,
+   "src": [
+    "https://www.walkerplus.com/spot/ar0101s582447/price.html",
+    "https://www.gltjp.com/ja/directory/item/13553/"
+   ]
+  },
+  {
+   "id": "biei",
+   "band": "90",
+   "area": "biei",
+   "name_ja": "美瑛",
+   "name_en": "Biei",
+   "kind_label_ja": "丘と青い池",
+   "kind_label_en": "Patchwork hills & Blue Pond",
+   "lat": 43.5883,
+   "lon": 142.467,
+   "min": 33,
+   "what_ja": "パッチワークの丘と、白金の青い池。",
+   "what_en": "The patchwork hills and the Blue Pond at Shirogane.",
+   "do_ja": [
+    "丘をレンタサイクルで",
+    "青い池"
+   ],
+   "do_en": [
+    "Cycle the hills",
+    "The Blue Pond"
+   ],
+   "route_ja": "JR富良野線の普通列車で旭川から美瑛まで約33分",
+   "route_en": "Local train, about 33 min from Asahikawa to Biei",
+   "freq_ja": "1時間に1本ほど（時刻表で確かめます）",
+   "freq_en": "About hourly (check the timetable)",
+   "last_ja": "帰りの列車は夜まであります",
+   "last_en": "Trains back into the evening",
+   "cost_ja": "JR 片道680円",
+   "cost_en": "JR ¥680 one way",
+   "season_ja": "6〜8月（花）、冬の雪原",
+   "season_en": "June–August flowers; winter snowfields",
+   "yen": 680,
+   "src": [
+    "https://www.jrhokkaido.co.jp/travel/furanobiei/train/index.html",
+    "https://ekitan.com/transit/fare/sf-441/st-200"
+   ]
+  },
+  {
+   "id": "furano",
+   "band": "90",
+   "area": "furano",
+   "name_ja": "富良野",
+   "name_en": "Furano",
+   "kind_label_ja": "ラベンダーの町",
+   "kind_label_en": "Lavender town",
+   "lat": 43.3421,
+   "lon": 142.383,
+   "min": 75,
+   "what_ja": "7月のラベンダー畑、チーズとワイン、冬のスキー。",
+   "what_en": "Lavender in July, cheese and wine, winter skiing.",
+   "do_ja": [
+    "ファーム富田（7月）"
+   ],
+   "do_en": [
+    "Farm Tomita in July"
+   ],
+   "route_ja": "JR富良野線の普通列車で富良野まで、またはふらのバスの「ラベンダー号」（旭川駅前発、美瑛・旭川空港経由）",
+   "route_en": "JR Furano Line local train, or the Furano Bus 'Lavender' from Asahikawa Station via Biei and the airport",
+   "freq_ja": "列車・バスとも1時間に1本ほど",
+   "freq_en": "About hourly by train or bus",
+   "last_ja": "帰りの最終を先に確かめます",
+   "last_en": "Check the last service back",
+   "cost_ja": "バス 900円前後",
+   "cost_en": "Bus about ¥900",
+   "season_ja": "7月（ラベンダー）",
+   "season_en": "July (lavender)",
+   "src": [
+    "https://www.furanotourism.com/jp/spot/news_D.php?id=2168",
+    "https://www.jrhokkaido.co.jp/travel/furanobiei/train/index.html"
+   ]
+  },
+  {
+   "id": "sounkyo",
+   "band": "day",
+   "area": "sounkyo",
+   "name_ja": "層雲峡",
+   "name_en": "Sounkyo Gorge",
+   "kind_label_ja": "大雪山の峡谷と温泉",
+   "kind_label_en": "Daisetsuzan gorge & onsen",
+   "lat": 43.7244,
+   "lon": 142.948,
+   "min": 110,
+   "what_ja": "柱状節理の断崖が続く峡谷の温泉地。黒岳ロープウェイ、1〜3月の氷瀑まつり。",
+   "what_en": "A gorge of columnar cliffs with an onsen town, the Kurodake ropeway and the Ice Fall Festival from January to March.",
+   "do_ja": [
+    "銀河・流星の滝",
+    "黒岳ロープウェイ"
+   ],
+   "do_en": [
+    "Ginga and Ryusei falls",
+    "Kurodake ropeway"
+   ],
+   "route_ja": "旭川駅前から道北バスの層雲峡行き（時刻表で確かめます）",
+   "route_en": "Dohoku Bus from Asahikawa Station to Sounkyo (check the timetable)",
+   "freq_ja": "1日数本",
+   "freq_en": "A few buses a day",
+   "last_ja": "帰りの最終が早いので先に確かめます",
+   "last_en": "The last bus back is early — check first",
+   "cost_ja": "運賃は道北バスで確認",
+   "cost_en": "Check fares with Dohoku Bus",
+   "season_ja": "紅葉の9月下旬〜10月上旬、冬の氷瀑まつり",
+   "season_en": "Autumn colour late Sept–early Oct; winter ice festival",
+   "src": [
+    "https://ekitan.com/local-info/gourmet/spot/spid-961ee62c40592e55a3b89fa891d47501"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "ramen",
+   "name_ja": "旭川ラーメン",
+   "name_en": "Asahikawa ramen",
+   "what_ja": "魚介と豚骨のだしの醤油味のスープを、ラードの膜で冷めにくくした寒い街のラーメン。縮れた細めの麺。",
+   "what_en": "A cold-city ramen: soy-sauce broth of seafood and pork stock under a film of lard that keeps it hot, with thin wavy noodles.",
+   "order_ja": "正油らぅめん",
+   "order_en": "Shoyu ramen",
+   "where_ja": "旭川らぅめん青葉 本店（駅から徒歩8分）、あさひかわラーメン村",
+   "where_en": "Aoba main shop (8 min from the station); Asahikawa Ramen Village",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80000752",
+    "https://www.gltjp.com/ja/directory/item/16685/",
+    "https://www.visit-hokkaido.jp/spot/detail_11227.html"
+   ]
+  },
+  {
+   "id": "shinko",
+   "name_ja": "新子焼き",
+   "name_en": "Shinko-yaki",
+   "what_ja": "若鶏の半身を骨付きのまま焼く旭川の名物。ぎんねこでは約40分かけて焼き、タレか塩を選びます。",
+   "what_en": "Asahikawa's half a young chicken grilled on the bone; Ginneko takes about 40 minutes, with sauce or salt.",
+   "order_ja": "新子焼き（タレ）",
+   "order_en": "Shinko-yaki with sauce",
+   "where_ja": "ぎんねこ（5・7小路ふらりーと）",
+   "where_en": "Ginneko (Furarito alley)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/15435/",
+    "https://www.mapple.net/article/43069/"
+   ]
+  },
+  {
+   "id": "sake",
+   "name_ja": "旭川の地酒",
+   "name_en": "Asahikawa sake",
+   "what_ja": "大雪山の水で造る酒。男山は資料館、高砂酒造は予約制の見学があります。",
+   "what_en": "Sake brewed with Daisetsuzan water; Otokoyama has a museum and Takasago offers booked tours.",
+   "order_ja": "男山・国士無双の試飲",
+   "order_en": "Taste Otokoyama and Kokushi Muso",
+   "where_ja": "男山酒造り資料舘、高砂酒造",
+   "where_en": "Otokoyama museum; Takasago Brewery",
+   "season_ja": "冬（仕込み）",
+   "season_en": "Winter (brewing season)",
+   "src": [
+    "https://www.visit-hokkaido.jp/spot/detail_10118.html",
+    "https://www.asoview.com/note/6691/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "aoba",
+   "cat": "food",
+   "name_ja": "旭川らぅめん青葉 本店",
+   "name_en": "Asahikawa Ramen Aoba (main shop)",
+   "why_ja": "1947年に屋台から始まった旭川ラーメンの老舗。",
+   "why_en": "One of the original Asahikawa ramen shops, started as a stall in 1947.",
+   "order_ja": "正油らぅめん",
+   "order_en": "Shoyu ramen",
+   "hours_ja": "9:30〜17:00（14〜15時は休憩）",
+   "hours_en": "9:30–17:00 (break 14:00–15:00)",
+   "closed_ja": "水曜（祝日は翌日）",
+   "station_ja": "JR旭川駅から徒歩約8分（4条通8丁目）",
+   "station_en": "About 8 min on foot from JR Asahikawa (4-jo-dori 8-chome)",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80000752",
+    "https://www.gltjp.com/ja/directory/item/16685/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "hachiya",
+   "cat": "food",
+   "name_ja": "ラーメンの蜂屋 五条創業店",
+   "name_en": "Ramen no Hachiya (Gojo original shop)",
+   "why_ja": "焦がしラードの香りの醤油ラーメンで知られる旭川の老舗の創業の店。",
+   "why_en": "The original shop of an old Asahikawa ramen house known for its burnt-lard aroma.",
+   "order_ja": "醤油ラーメン",
+   "order_en": "Shoyu ramen",
+   "hours_ja": "店で確認",
+   "hours_en": "Check hours",
+   "station_ja": "旭川市5条通（旭川駅から車で数分）",
+   "station_en": "5-jo-dori, a few minutes by car from the station",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80000764"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "ginneko",
+   "cat": "izakaya",
+   "name_ja": "ぎんねこ",
+   "name_en": "Ginneko",
+   "why_ja": "1950年創業の焼き鳥店。新子焼きの名店として知られます。",
+   "why_en": "A yakitori house founded in 1950, famous for shinko-yaki.",
+   "order_ja": "新子焼き（タレか塩）",
+   "order_en": "Shinko-yaki (sauce or salt)",
+   "hours_ja": "13:00〜22:00",
+   "hours_en": "13:00–22:00",
+   "closed_ja": "月曜",
+   "station_ja": "5・7小路ふらりーと内（旭川駅から徒歩約10分）",
+   "station_en": "In the Furarito alley, about 10 min on foot from the station",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/15435/",
+    "https://www.mapple.net/article/43069/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "otokoyama-shop",
+   "cat": "souvenir",
+   "name_ja": "男山酒造り資料舘",
+   "name_en": "Otokoyama Sake Brewery Museum shop",
+   "why_ja": "江戸時代からの銘柄「男山」の蔵の売店と試飲。",
+   "why_en": "Shop and tasting at the brewery of the Edo-era Otokoyama label.",
+   "order_ja": "男山の限定酒",
+   "order_en": "Brewery-only sake",
+   "hours_ja": "9:00〜17:00",
+   "hours_en": "9:00–17:00",
+   "closed_ja": "12月31日〜1月3日",
+   "station_ja": "道北バス「永山2条6丁目」から徒歩約3分",
+   "station_en": "3 min from the Nagayama 2-jo 6-chome bus stop",
+   "src": [
+    "https://www.visit-hokkaido.jp/spot/detail_10118.html",
+    "https://www.gltjp.com/ja/directory/item/14337/"
+   ],
+   "type": "shop",
+   "checked": "2026-12-30"
+  }
+ ],
+ "calendar": [
+  {
+   "id": "winterfest",
+   "months": [
+    2
+   ],
+   "name_ja": "旭川冬まつり",
+   "name_en": "Asahikawa Winter Festival",
+   "when_ja": "2月上旬（2027年は2月6〜11日、第68回）",
+   "when_en": "Early February (6–11 Feb 2027, the 68th)",
+   "what_ja": "旭橋河畔会場の大雪像と、駅前の平和通買物公園会場の氷の彫刻。",
+   "what_en": "A giant snow sculpture at the Asahibashi riverside site and ice carvings along Kaimono Koen by the station.",
+   "src": [
+    "https://www.hokkaido-np.co.jp/article/1317317/",
+    "https://www.visit-hokkaido.jp/event/detail_11013.html"
+   ]
+  },
+  {
+   "id": "penguin",
+   "months": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "name_ja": "旭山動物園のペンギンの散歩",
+   "name_en": "Asahiyama Zoo penguin walk",
+   "when_ja": "冬期開園の期間（雪が積もってから）",
+   "when_en": "During the winter season, once snow has settled",
+   "what_ja": "キングペンギンの列が雪の上を歩きます。冬の開園は10:30〜15:30。",
+   "what_en": "King penguins parade over the snow; winter hours 10:30–15:30.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail/ar0101s03784/data.html",
+    "https://www.nta.co.jp/kokunai/hokkaido/asahiyama/"
+   ]
+  },
+  {
+   "id": "zoo-night",
+   "months": [
+    8
+   ],
+   "name_ja": "旭山動物園の夜の動物園",
+   "name_en": "Asahiyama Zoo night opening",
+   "when_ja": "8月中旬（2026年は8月10〜16日、21:00まで）",
+   "when_en": "Mid-August (10–16 Aug 2026, open to 21:00)",
+   "what_ja": "夜行性の動物が動く時間まで開園を延ばします。",
+   "what_en": "Extended hours to see nocturnal animals active.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail/ar0101s03784/data.html"
+   ]
+  },
+  {
+   "id": "garden",
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "name_ja": "上野ファームの花",
+   "name_en": "Ueno Farm in bloom",
+   "when_ja": "4月下旬〜10月中旬",
+   "when_en": "Late April to mid-October",
+   "what_ja": "宿根草の花が季節ごとに咲き継ぎます。",
+   "what_en": "Perennials bloom in waves through the season.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0101s582447/price.html",
+    "https://www.gltjp.com/ja/directory/item/13553/"
+   ]
+  },
+  {
+   "id": "sake-season",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "name_ja": "酒の仕込み",
+   "name_en": "Sake brewing season",
+   "when_ja": "冬",
+   "when_en": "Winter",
+   "what_ja": "男山の資料館で窓越しに仕込みが見られます。",
+   "what_en": "Watch brewing through the windows at Otokoyama.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14337/"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "zoo-closed",
+   "text_ja": "旭山動物園は4月上旬〜下旬と11月上旬に休園期間があり、12月30日〜1月1日も休み。冬は15:00で入園が終わります。",
+   "text_en": "Asahiyama Zoo closes for spells in early–late April and early November, and 30 Dec–1 Jan; in winter entry ends at 15:00.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail/ar0101s03784/data.html"
+   ]
+  },
+  {
+   "id": "ramenmura-far",
+   "text_ja": "あさひかわラーメン村は郊外の南永山。駅前から歩けないので、JRで2駅か車で。",
+   "text_en": "Ramen Village is out at Minami-Nagayama — take the JR two stops or drive.",
+   "src": [
+    "https://www.visit-hokkaido.jp/spot/detail_11227.html"
+   ]
+  },
+  {
+   "id": "aoba-wed",
+   "text_ja": "青葉 本店は水曜休み、14〜15時は休憩で、17時に閉まります。夜のラーメンは別の店で。",
+   "text_en": "Aoba closes Wednesdays, breaks 14:00–15:00 and shuts at 17:00 — find another shop for evening ramen.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80000752"
+   ]
+  },
+  {
+   "id": "norokko",
+   "text_ja": "富良野線のノロッコ号は2026年9月23日で運転を終えました。美瑛・富良野へは普通列車かバスで。",
+   "text_en": "The Furano Line's Norokko train made its final run on 23 September 2026; use local trains or buses to Biei and Furano.",
+   "src": [
+    "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20260807_AS_HP_mankitsunorokko.pdf",
+    "https://www.jrhokkaido.co.jp/travel/furanobiei/train/index.html"
+   ]
+  },
+  {
+   "id": "cold",
+   "text_ja": "1〜2月の朝は氷点下20℃前後まで下がることがあります。動物園の屋外は長くいると冷えるので、手袋と帽子を。",
+   "text_en": "January–February mornings can approach −20°C; bring gloves and a hat for the outdoor zoo.",
+   "src": [
+    "https://www.nta.co.jp/kokunai/hokkaido/asahiyama/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "zoo-day",
+   "kind": "kids",
+   "title_ja": "動物園とラーメンの1日（子ども連れ）",
+   "title_en": "Zoo and ramen day (with kids)",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "旭川駅前から41番・47番のバスで旭山動物園（約40分）",
+     "x_en": "Bus 41 or 47 from the station to Asahiyama Zoo (about 40 min)"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "ペンギン館・ほっきょくぐま館・あざらし館（冬はペンギンの散歩）",
+     "x_en": "Penguin, polar bear and seal houses (penguin walk in winter)"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "バスで駅に戻り、青葉で正油らぅめん（17時まで）",
+     "x_en": "Back by bus for shoyu ramen at Aoba (to 17:00)"
+    },
+    {
+     "t": "15:00",
+     "x_ja": "平和通買物公園を歩く",
+     "x_en": "Stroll Kaimono Koen"
+    },
+    {
+     "t": "18:00",
+     "x_ja": "ふらりーとのぎんねこで新子焼き（月曜休み）",
+     "x_en": "Shinko-yaki at Ginneko in Furarito (closed Mondays)"
+    }
+   ],
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail/ar0101s03784/data.html",
+    "https://rurubu.jp/andmore/spot/80000752",
+    "https://www.visit-hokkaido.jp/event/detail_11013.html",
+    "https://www.gltjp.com/ja/directory/item/15435/"
+   ]
+  },
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "酒蔵とラーメンの半日",
+   "title_en": "Sake and ramen half day",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "道北バスで男山酒造り資料舘",
+     "x_en": "Dohoku Bus to the Otokoyama museum"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "JR南永山駅のそばのあさひかわラーメン村で昼",
+     "x_en": "Lunch at Ramen Village near Minami-Nagayama"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "JRで旭川駅へ戻り、富良野線で美瑛へ",
+     "x_en": "JR back to Asahikawa, then the Furano Line to Biei"
+    }
+   ],
+   "src": [
+    "https://www.visit-hokkaido.jp/spot/detail_10118.html",
+    "https://www.visit-hokkaido.jp/spot/detail_11227.html",
+    "https://www.jrhokkaido.co.jp/travel/furanobiei/train/index.html"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "冬の夜",
+   "title_en": "Winter evening",
+   "steps": [
+    {
+     "t": "17:00",
+     "x_ja": "冬まつりの期間は買物公園の氷の彫刻",
+     "x_en": "Ice carvings on Kaimono Koen during the Winter Festival"
+    },
+    {
+     "t": "18:00",
+     "x_ja": "ぎんねこで新子焼きと男山の燗",
+     "x_en": "Shinko-yaki and warm Otokoyama sake at Ginneko"
+    },
+    {
+     "t": "20:00",
+     "x_ja": "ふらりーとの小さな店で2軒目",
+     "x_en": "A second stop in the Furarito alley"
+    }
+   ],
+   "src": [
+    "https://www.visit-hokkaido.jp/event/detail_11013.html",
+    "https://www.gltjp.com/ja/directory/item/15435/",
+    "https://www.visit-hokkaido.jp/spot/detail_10118.html"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-zoo",
+   "name_ja": "旭山動物園のペンギン館の水中トンネル",
+   "name_en": "Asahiyama penguin tunnel",
+   "text_ja": "頭の上をペンギンが飛ぶように泳ぎます。",
+   "text_en": "Penguins 'fly' through the water over your head.",
+   "best_ja": "開園直後の空いた時間",
+   "best_en": "Right after opening, before the crowds",
+   "src": [
+    "https://www.nta.co.jp/kokunai/hokkaido/asahiyama/"
+   ]
+  },
+  {
+   "id": "v-ueno",
+   "name_ja": "上野ファームの射的山",
+   "name_en": "Shateki-yama at Ueno Farm",
+   "text_ja": "庭の裏の小山から、庭と上川盆地。",
+   "text_en": "From the hill behind the garden: the beds and the Kamikawa Basin.",
+   "best_ja": "6〜8月の夕方",
+   "best_en": "June–August, late afternoon",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/13553/"
+   ]
+  },
+  {
+   "id": "v-fest",
+   "name_ja": "旭川冬まつりの大雪像",
+   "name_en": "Winter Festival snow sculpture",
+   "text_ja": "旭橋河畔の巨大な雪像のライトアップ。",
+   "text_en": "The illuminated giant snow sculpture by Asahibashi.",
+   "best_ja": "2月の夜",
+   "best_en": "February evenings",
+   "src": [
+    "https://www.visit-hokkaido.jp/event/detail_11013.html"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "kaimono",
+   "name_ja": "平和通買物公園",
+   "name_en": "Heiwa-dori Kaimono Koen",
+   "text_ja": "旭川駅から北へ延びる歩行者専用の商店街。",
+   "text_en": "The car-free shopping street running north from the station.",
+   "src": [
+    "https://www.visit-hokkaido.jp/event/detail_11013.html"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-aoba",
+   "text_ja": "列車の前に青葉 本店の正油らぅめん（駅から8分、水曜休み）。",
+   "text_en": "Shoyu ramen at Aoba before your train (8 min, closed Wednesdays).",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80000752"
+   ]
+  },
+  {
+   "id": "mh-kaimono",
+   "text_ja": "駅の北口から買物公園を歩く。",
+   "text_en": "Walk Kaimono Koen from the north exit.",
+   "src": [
+    "https://www.visit-hokkaido.jp/event/detail_11013.html"
+   ]
+  },
+  {
+   "id": "mh-otokoyama",
+   "text_ja": "バスで20分の男山酒造り資料舘で試飲。",
+   "text_en": "Tastings at Otokoyama, 20 min by bus.",
+   "src": [
+    "https://www.visit-hokkaido.jp/spot/detail_10118.html"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-zoo",
+   "text_ja": "旭山動物園は斜面に建っていて、正門から東門まで坂道です。冬は雪道になります。",
+   "text_en": "Asahiyama Zoo is on a slope with hills between the gates, snowy in winter.",
+   "src": [
+    "https://www.nta.co.jp/kokunai/hokkaido/asahiyama/"
+   ]
+  },
+  {
+   "id": "acc-kaimono",
+   "text_ja": "平和通買物公園は車の通らない平らな通りで、ベビーカーで歩けます。",
+   "text_en": "Kaimono Koen is flat and car-free — easy with a stroller.",
+   "src": [
+    "https://www.visit-hokkaido.jp/event/detail_11013.html"
+   ]
+  }
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

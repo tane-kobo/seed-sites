@@ -1,0 +1,125 @@
+{
+ "tagline_ja": "1,015段の石段の上の岩山の寺。芭蕉が「閑さや」と詠んだ山寺",
+ "tagline_en": "A temple on a crag up 1,015 stone steps, where Basho wrote his poem on silence",
+ "intro_ja": "山寺（宝珠山立石寺）は千年以上の歴史をもつ天台宗の寺で、岩山の斜面に堂が点在します。麓の山門から奥之院まで1,015段の石段を上り、崖の上の五大堂から山寺の谷を見下ろします。松尾芭蕉が「閑さや岩にしみ入る蝉の声」を詠んだ場所で、仙台から仙山線で約1時間、山形から約20分です。",
+ "intro_en": "Yamadera (Hoshusan Risshaku-ji) is a Tendai temple over a thousand years old, its halls scattered over a rocky mountainside. You climb 1,015 stone steps from the gate to the Okunoin, then look down the valley from the cliff-top Godaido. Basho wrote his famous haiku on silence and cicadas here. It's about an hour from Sendai and 20 min from Yamagata on the Senzan Line.",
+ "known_for": [
+  "temples-shrines",
+  "views",
+  "nature"
+ ],
+ "feel": {
+  "price": 1,
+  "pace": "active",
+  "night": "quiet",
+  "best_time_ja": "10月下旬〜11月上旬の紅葉、5〜6月の新緑。冬の雪の山寺",
+  "best_time_en": "Autumn colour late October–early November, fresh green in May–June, snow in winter"
+ },
+ "stay_if_ja": "朝いちばんの静かな石段を上りたい人",
+ "stay_if_en": "You want the steps quiet at opening time",
+ "skip_if_ja": "長い石段が難しい人（往復1時間半〜2時間の上り下り）",
+ "skip_if_en": "Long stairs are hard for you — the round trip is 90–120 min of climbing",
+ "highlights": [
+  {
+   "id": "risshakuji",
+   "name_ja": "立石寺の石段と奥之院",
+   "name_en": "Risshaku-ji steps and Okunoin",
+   "type": "culture",
+   "desc_ja": "根本中堂から山門をくぐり、せみ塚・仁王門を経て奥之院まで1,015段。",
+   "desc_en": "From the Konponchudo through the gate, past the Semizuka and Niomon, 1,015 steps to the Okunoin.",
+   "mins": 120,
+   "cost_ja": "入山料 大人500円（現金のみ）",
+   "cost_en": "Entry ¥500 adults (cash only)",
+   "fee": 500,
+   "when_ja": "4〜9月 8:00〜16:00、12〜3月 8:30〜15:00（閉門16:00）",
+   "when_en": "Apr–Sep 8:00–16:00; Dec–Mar 8:30–15:00 (gate closes 16:00)",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Risshakuji Yamadera",
+   "wikipedia_en": "Risshaku-ji",
+   "lat": 38.3127,
+   "lon": 140.4372
+  },
+  {
+   "id": "godaido",
+   "name_ja": "五大堂",
+   "name_en": "Godaido lookout",
+   "type": "sight",
+   "desc_ja": "崖の上に張り出した堂。山寺の谷と仙山線、門前町を見下ろします。",
+   "desc_en": "A hall jutting from the cliff, looking down on the valley, the railway and the temple town.",
+   "mins": 20,
+   "cost_ja": "入山料に含む",
+   "cost_en": "Included in entry",
+   "fee": 0,
+   "when_ja": "晴れた日、紅葉の時期",
+   "when_en": "Clear days, autumn colour",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Godaido Yamadera",
+   "wikipedia_en": "Risshaku-ji",
+   "lat": 38.3163,
+   "lon": 140.4389
+  },
+  {
+   "id": "basho",
+   "name_ja": "山寺芭蕉記念館",
+   "name_en": "Yamadera Basho Memorial Museum",
+   "type": "culture",
+   "desc_ja": "芭蕉の『おくのほそ道』の旅と山寺の句の資料。",
+   "desc_en": "Materials on Basho's 'Narrow Road to the Deep North' and the Yamadera haiku.",
+   "mins": 40,
+   "cost_ja": "大人400円、高校生以下無料",
+   "cost_en": "¥400 adults, free for high-schoolers and under",
+   "fee": 400,
+   "when_ja": "9:00〜16:30",
+   "when_en": "9:00–16:30",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Yamadera Basho Memorial Museum",
+   "wikipedia_en": "Matsuo Bashō",
+   "lat": 38.3105,
+   "lon": 140.4342
+  }
+ ],
+ "half_day": [
+  0,
+  1
+ ],
+ "budget": {
+  "lunch": [
+   900,
+   1600
+  ],
+  "dinner": [
+   1500,
+   3000
+  ],
+  "drink": [
+   400,
+   700
+  ],
+  "cafe": [
+   400,
+   800
+  ]
+ },
+ "local_take_ja": "駅前の力こんにゃく（玉こんにゃく）と、下山後の冷たい肉そばが山寺の定番です。石段は1,015段あります。",
+ "local_take_en": "Skewered 'chikara konnyaku' by the station and cold chicken soba after the descent are Yamadera staples; the climb is 1,015 steps.",
+ "good_to_know_ja": [
+  "入山料は現金のみ（大人500円）",
+  "立石寺は夜は入山できません"
+ ],
+ "good_to_know_en": [
+  "Entry is cash only (¥500)",
+  "The temple can't be entered at night"
+ ],
+ "sources": [
+  "https://shiorio.jp/columns/18",
+  "https://aihana-travel.com/yamadera-time",
+  "https://yamadera-basho.jp/information/",
+  "https://t280307.gorp.jp/",
+  "https://weathernews.jp/koyo/spot/23521/"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

@@ -1,0 +1,182 @@
+{
+ "tagline_ja": "阪急3線がすべて停まる大阪梅田の隣の駅。ねぎ焼の元祖、注文してから焼くみたらし団子、西口の飲み屋の路地",
+ "tagline_en": "The stop after Osaka-umeda where all three Hankyu lines meet: the birthplace of negiyaki, dango grilled to order and the west-exit drinking alleys",
+ "intro_ja": "十三（じゅうそう）は阪急の京都線・神戸線・宝塚線がすべて停まる、大阪梅田駅から1駅の街です。名は条里制の十三条、または淀川の13番目の渡しに由来するとされ、江戸時代には中国街道の「十三の渡し」でした。西口には1965年創業のねぎ焼やまもと、1948年創業の喜八洲総本舗、1956年創業の十三トリス、2014年の火事から建て直された飲み屋の路地が集まります。",
+ "intro_en": "Juso is one stop from Osaka-umeda, where the Hankyu Kyoto, Kobe and Takarazuka lines all call. The name is traced either to the 13th row of the ancient land grid or to the 13th ferry crossing on the Yodo; in the Edo period it was the Juso ferry on the Chugoku Kaido. By the west exit are Negiyaki Yamamoto (1965), Kiyasu Sohonpo (1948), the Torys bar Juso Torys (1956) and drinking alleys rebuilt after a 2014 fire.",
+ "known_for": [
+  "dining",
+  "nightlife",
+  "local-life",
+  "street-food"
+ ],
+ "feel": {
+  "price": 1,
+  "pace": "lively",
+  "night": "lively",
+  "best_time_ja": "昼のねぎ焼から、夕方の立ち飲みまで",
+  "best_time_en": "From a negiyaki lunch to early-evening standing bars"
+ },
+ "stay_if_ja": [
+  "阪急で京都・神戸・宝塚に乗り換えなしで出たい",
+  "梅田より安く、梅田に1駅の場所がいい"
+ ],
+ "stay_if_en": [
+  "Direct Hankyu trains to Kyoto, Kobe and Takarazuka",
+  "Cheaper than Umeda but one stop away"
+ ],
+ "skip_if_ja": [
+  "夜の繁華街のにぎわいが苦手：駅の西側は深夜まで飲み屋が開いています"
+ ],
+ "skip_if_en": [
+  "You want quiet nights — bars on the west side stay open late"
+ ],
+ "highlights": [
+  {
+   "id": "shomben",
+   "name_ja": "しょんべん横丁（西口の飲み屋街）",
+   "name_en": "Shomben Yokocho (west-exit alleys)",
+   "type": "dining",
+   "desc_ja": "駅の西口に木造の小さな飲み屋が密集する路地。2014年3月7日の火事のあと、店ごとに建て直されています。",
+   "desc_en": "Alleys of tiny wooden bars by the west exit, rebuilt shop by shop after the fire of 7 March 2014.",
+   "mins": 60,
+   "cost_ja": "1軒1,000〜2,000円ほど",
+   "cost_en": "About ¥1,000–2,000 a bar",
+   "when_ja": "昼過ぎ〜深夜（店ごと）",
+   "when_en": "Early afternoon to late (varies)",
+   "book": "no",
+   "tags": [],
+   "lat": 34.7203,
+   "lon": 135.4819,
+   "tip_ja": "立ち飲みは昼過ぎから開く店があり、夕方の早い時間が入りやすい時間です。路地での喫煙はしないこと（2014年の火事はたばこの不始末からと報じられています）。",
+   "tip_en": "Some standing bars open from early afternoon; early evening is the easiest time to get in. Don't smoke in the alleys — the 2014 fire was reportedly caused by a discarded cigarette.",
+   "src": [
+    "https://kansaiscene.com/?p=13981",
+    "https://www.hotpepper.jp/strJ003432425/"
+   ]
+  },
+  {
+   "id": "negiyaki",
+   "name_ja": "ねぎ焼やまもと 本店",
+   "name_en": "Negiyaki Yamamoto (main shop)",
+   "type": "dining",
+   "desc_ja": "1965年創業、ねぎ焼の元祖とされる店。牛すじとこんにゃくの「すじねぎ」が定番。",
+   "desc_en": "Founded in 1965 and credited with inventing negiyaki; the standard is suji-negi with beef tendon and konnyaku.",
+   "mins": 60,
+   "cost_ja": "すじねぎ1,400円",
+   "cost_en": "Suji-negi ¥1,400",
+   "when_ja": "11:30〜21:00LO",
+   "when_en": "11:30–21:00 LO",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Negiyaki",
+   "wikipedia_en": "Okonomiyaki",
+   "lat": 34.7208,
+   "lon": 135.4812,
+   "tip_ja": "11:30開店、21:00ラストオーダー、不定休。醤油だれとレモンで食べます。",
+   "tip_en": "Opens 11:30, last order 21:00, irregular closing days; eaten with soy sauce and lemon.",
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3/negiyakiyamamoto-honten",
+    "https://rurubu.jp/andmore/spot/80028056"
+   ]
+  },
+  {
+   "id": "yodogawa",
+   "name_ja": "淀川の河川敷",
+   "name_en": "Yodo River banks",
+   "type": "nature",
+   "desc_ja": "十三駅の南に広がる淀川の河川敷。「なにわ淀川花火大会」の会場で、十三側に有料席が並びます。",
+   "desc_en": "The Yodo River banks, south of Juso Station, host the Naniwa Yodogawa Fireworks, with paid seating on the Juso side.",
+   "mins": 45,
+   "cost_ja": "無料（花火の有料席は別）",
+   "cost_en": "Free (fireworks seats extra)",
+   "fee": 0,
+   "when_ja": "終日",
+   "when_en": "All day",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Yodo River Osaka",
+   "wikipedia_en": "Yodo River",
+   "lat": 34.7135,
+   "lon": 135.4835,
+   "tip_ja": "2025年の花火は10月18日、約2万発。当日は十三駅が夕方から非常に混み、帰りは駅の入場規制がかかります。",
+   "tip_en": "The 2025 fireworks were on 18 October with about 20,000 shells; Juso Station is extremely crowded from late afternoon and entry is controlled afterwards.",
+   "src": [
+    "https://tetsudo-ch.com/13012833.html",
+    "https://hanabi.walkerplus.com/topics/article/1268982/"
+   ]
+  },
+  {
+   "id": "kozu",
+   "name_ja": "神津神社（十三戎）",
+   "name_en": "Kozu Shrine (Juso Ebisu)",
+   "type": "sight",
+   "desc_ja": "商店街に接する十三の神社。「十三戎」とも呼ばれ、手づくり市が開かれます。",
+   "desc_en": "Juso's neighbourhood shrine, also called Juso Ebisu, beside the shopping street; it hosts a craft market.",
+   "mins": 20,
+   "cost_ja": "参拝無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [],
+   "lat": 34.7224,
+   "lon": 135.4846,
+   "tip_ja": "境内の「百貨創作祭 神津神社手づくり市」は2026年6月20日・12月19日（土）の10〜16時に開かれました。",
+   "tip_en": "The shrine's craft market ran on Saturdays 20 June and 19 December 2026, 10:00–16:00.",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar0727e590339/data.html",
+    "https://www.enjoytokyo.jp/event/2085506/"
+   ]
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  1
+ ],
+ "budget": {
+  "lunch": [
+   800,
+   1500
+  ],
+  "dinner": [
+   2000,
+   4000
+  ],
+  "drink": [
+   300,
+   700
+  ],
+  "cafe": [
+   400,
+   800
+  ]
+ },
+ "local_take_ja": "十三は「梅田の隣の飲み屋街」として知られ、喜八洲のみたらし団子は焼き加減を指定して注文できます。",
+ "local_take_en": "Juso is known as the drinking town next to Umeda; at Kiyasu you can ask for your dango grilled lighter or darker.",
+ "good_to_know_ja": [
+  "阪急の京都線・神戸線・宝塚線のどれでも十三で乗り換えられます",
+  "花火大会の日は十三駅が夕方から入場規制",
+  "喜八洲総本舗は火曜休み"
+ ],
+ "good_to_know_en": [
+  "Change between all three Hankyu lines at Juso",
+  "On fireworks day, Juso Station restricts entry from late afternoon",
+  "Kiyasu is closed on Tuesdays"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified",
+ "sources": [
+  "https://kansaiscene.com/?p=13981",
+  "https://www.hotpepper.jp/strJ003432425/",
+  "https://www.timeout.jp/tokyo/ja/%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3/negiyakiyamamoto-honten",
+  "https://rurubu.jp/andmore/spot/80028056",
+  "https://tetsudo-ch.com/13012833.html",
+  "https://hanabi.walkerplus.com/topics/article/1268982/",
+  "https://summer.walkerplus.com/odekake/detail_e/ar0727e590339/data.html",
+  "https://www.enjoytokyo.jp/event/2085506/",
+  "https://www.oml.city.osaka.lg.jp/image_page/391_20260328_01.pdf",
+  "https://serai.jp/gourmet/314654",
+  "https://rurubu.jp/andmore/spot/80028052",
+  "https://s.tabelog.com/en/osaka/A2701/A270101/27080887/"
+ ]
+}

@@ -1,0 +1,672 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "駅は3つ：池袋から東武東上線の川越駅、西武新宿から西武線の本川越駅、その間の川越市駅。蔵造りの一番街は町の北で、川越駅からは歩いて約20分。",
+  "一番街の南端に1783年創業の龜屋、裏に時の鐘、北に菓子屋横丁（約20軒）、東に喜多院、北東に川越氷川神社。",
+  "名物はうなぎ（1832年創業のいちのや）とさつまいも、駅前のCOEDOビール。10月の川越まつりはユネスコ無形文化遺産の山車行事。"
+ ],
+ "town_en": [
+  "Three stations: Kawagoe (Tobu Tojo Line from Ikebukuro), Hon-Kawagoe (Seibu Line from Seibu-Shinjuku) and Kawagoeshi in between. The Ichibangai storehouses are at the north of town, about 20 min on foot from Kawagoe Station.",
+  "At the south end of Ichibangai is Kameya (founded 1783); behind it the Toki no Kane; north, Candy Alley (about 20 shops); east, Kitain; northeast, Hikawa Shrine.",
+  "Eat eel (Ichinoya, since 1832) and sweet potato, and drink COEDO beer by the station. The October Kawagoe Festival's floats are UNESCO Intangible Cultural Heritage."
+ ],
+ "sight_notes": {
+  "ichibangai": {
+   "tip_ja": "週末は昼前から混みます。小江戸名所めぐりバス（川越駅東口3番のりば、1日400円）で北の札の辻まで行き、南へ歩くと坂も人波も楽。",
+   "tip_en": "Crowded from late morning at weekends. Ride the Koedo Meisho Meguri bus (Kawagoe east exit stop 3, ¥400 a day) to Fudanotsuji at the north end and walk south.",
+   "src": [
+    "https://www.tobu.co.jp/odekake/ticket/tojo-line/koedo.html",
+    "https://allabout.co.jp/gm/gc/424149"
+   ]
+  },
+  "tokinokane": {
+   "tip_ja": "今も1日4回鳴ります。鐘の下をくぐった奥に薬師神社。",
+   "tip_en": "It still rings four times a day; walk under it to the small Yakushi shrine behind.",
+   "src": [
+    "https://aumo.jp/articles/18793"
+   ]
+  },
+  "kashiya": {
+   "tip_ja": "200mほどの石畳に約20軒。昭和初期には今より多くの店がありました。",
+   "tip_en": "About 20 shops on a 200 m cobbled lane — there were more in the early Showa heyday.",
+   "src": [
+    "https://tabi-mag.jp/sa0026/",
+    "https://www.walkerplus.com/article/1292734/"
+   ]
+  },
+  "kitain": {
+   "tip_ja": "客殿・書院・五百羅漢のセットで大人400円。8:50〜16:30（季節で変わる）、不定休。",
+   "tip_en": "Guest halls, study and the 500 Rakan for ¥400; 8:50–16:30 (varies by season), irregular closures.",
+   "src": [
+    "https://www.timesclub.jp/sp/tanomachi_ex/saitama/kawagoe/006.html",
+    "https://san-tatsu.jp/spots/18429/"
+   ]
+  },
+  "hikawa": {
+   "tip_ja": "縁むすび風鈴は2026年は6月27日から9月上旬、8:00〜20:00で、夕方からライトアップ。川越駅・本川越駅から東武バス「川越氷川神社」下車すぐ。",
+   "tip_en": "The wind-chime display ran from 27 June to early September 2026, 8:00–20:00, lit up from dusk. Tobu bus from Kawagoe or Hon-Kawagoe to 'Kawagoe Hikawa Jinja'.",
+   "src": [
+    "https://www.walkerplus.com/event/ar0311e598669/price.html",
+    "https://www.nta.co.jp/media/tripa/articles/Ve7OG"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "taisho",
+   "band": "walk",
+   "name_ja": "大正浪漫夢通り",
+   "name_en": "Taisho Roman Yume-dori",
+   "kind_label_ja": "大正の洋風建築の商店街",
+   "kind_label_en": "Taisho-era shopping street",
+   "lat": 35.9203,
+   "lon": 139.4844,
+   "min": 10,
+   "what_ja": "160mの御影石の石畳に、町家・洋風建築・蔵造りの店が並ぶ商店街。",
+   "what_en": "A 160 m granite-paved shopping street of townhouses, Western-style façades and storehouses.",
+   "do_ja": [
+    "大正の看板建築",
+    "喫茶"
+   ],
+   "do_en": [
+    "Taisho-era façades",
+    "Cafés"
+   ],
+   "route_ja": "本川越駅から徒歩約10分、一番街の南",
+   "route_en": "About 10 min on foot from Hon-Kawagoe, just south of Ichibangai",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://aumo.jp/articles/122512"
+   ],
+   "yen": 0
+  },
+  {
+   "id": "coedo",
+   "band": "walk",
+   "name_ja": "COEDO BREWERY THE RESTAURANT",
+   "name_en": "COEDO Brewery The Restaurant",
+   "kind_label_ja": "川越のクラフトビール",
+   "kind_label_en": "Kawagoe's craft beer",
+   "lat": 35.907,
+   "lon": 139.483,
+   "min": 2,
+   "what_ja": "川越のブルワリーの直営レストラン。8本のタップで6色のCOEDOビール。",
+   "what_en": "The brewery's own restaurant by Kawagoe Station, pouring the six-colour COEDO range from eight taps.",
+   "do_ja": [
+    "COEDOビールの飲み比べ"
+   ],
+   "do_en": [
+    "A COEDO beer flight"
+   ],
+   "route_ja": "川越駅から徒歩約2分",
+   "route_en": "About 2 min on foot from Kawagoe Station",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "ビール1杯800円前後から",
+   "cost_en": "Beer from about ¥800",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://r.gnavi.co.jp/bxcnant00000/",
+    "https://rurubu.jp/andmore/article/12287"
+   ]
+  },
+  {
+   "id": "omiya-n",
+   "band": "30",
+   "name_ja": "大宮",
+   "name_en": "Omiya",
+   "kind_label_ja": "鉄道博物館と氷川神社",
+   "kind_label_en": "Railway Museum and Hikawa Shrine",
+   "lat": 35.9064,
+   "lon": 139.6239,
+   "min": 19,
+   "what_ja": "JR川越線で東へ。鉄道博物館・武蔵一宮氷川神社。詳しくは大宮のページへ。",
+   "what_en": "East on the JR Kawagoe Line for the Railway Museum and Musashi Ichinomiya Hikawa Shrine — see the Omiya page.",
+   "do_ja": [
+    "鉄道博物館",
+    "氷川神社の参道"
+   ],
+   "do_en": [
+    "The Railway Museum",
+    "Hikawa Shrine's long approach"
+   ],
+   "route_ja": "JR川越線で川越駅から大宮駅へ",
+   "route_en": "JR Kawagoe Line from Kawagoe to Omiya",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "320円の掲載",
+   "cost_en": "Listed ¥320",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://allabout.co.jp/gm/gc/424149"
+   ],
+   "area": "omiya",
+   "yen": 320
+  },
+  {
+   "id": "ikebukuro-k",
+   "band": "30",
+   "name_ja": "池袋",
+   "name_en": "Ikebukuro",
+   "kind_label_ja": "東上線の始発駅",
+   "kind_label_en": "Tojo Line terminus",
+   "lat": 35.7295,
+   "lon": 139.7109,
+   "min": 30,
+   "what_ja": "東武東上線の急行で約30分。詳しくは池袋のページへ。",
+   "what_en": "About 30 min by Tobu Tojo express — see the Ikebukuro page.",
+   "do_ja": [
+    "サンシャインシティ"
+   ],
+   "do_en": [
+    "Sunshine City"
+   ],
+   "route_ja": "東武東上線の急行で川越駅から池袋駅まで約30分",
+   "route_en": "Tobu Tojo Line express from Kawagoe to Ikebukuro, about 30 min",
+   "freq_ja": "日中は10分ごと前後",
+   "freq_en": "Roughly every 10 min in the daytime",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "片道500円前後",
+   "cost_en": "About ¥500 one way",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://allabout.co.jp/gm/gc/424149"
+   ],
+   "area": "ikebukuro",
+   "yen": 500
+  },
+  {
+   "id": "shinjuku-k",
+   "band": "90",
+   "name_ja": "西武新宿",
+   "name_en": "Seibu-Shinjuku",
+   "kind_label_ja": "西武線の始発駅",
+   "kind_label_en": "Seibu terminus",
+   "lat": 35.696,
+   "lon": 139.7003,
+   "min": 45,
+   "what_ja": "本川越から西武新宿線で新宿の歌舞伎町の横へ。特急なら約45分（特急券が必要）。",
+   "what_en": "From Hon-Kawagoe the Seibu Shinjuku Line runs to Seibu-Shinjuku beside Kabukicho — about 45 min by limited express (express ticket needed).",
+   "do_ja": [
+    "新宿"
+   ],
+   "do_en": [
+    "Shinjuku"
+   ],
+   "route_ja": "西武新宿線の特急で本川越駅から西武新宿駅まで約45分",
+   "route_en": "Seibu Shinjuku Line limited express from Hon-Kawagoe to Seibu-Shinjuku, about 45 min",
+   "freq_ja": "特急はおおむね1時間に1本、急行は頻繁",
+   "freq_en": "Expresses about hourly; semi-fast trains often",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "運賃＋特急券",
+   "cost_en": "Fare plus express ticket",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://ekitan.com/zh-tw/article/koedo-ltd-express"
+   ],
+   "area": "shinjuku"
+  }
+ ],
+ "food": [
+  {
+   "id": "unagi",
+   "name_ja": "うなぎ",
+   "name_en": "Eel",
+   "what_ja": "川越は舟運と川魚の町で、うなぎ屋が多い。1832年（天保3年）創業のいちのやは、白焼きにせず生のまま蒸してからたれで焼きます。",
+   "what_en": "A river-trade town with many eel houses; Ichinoya, founded 1832, steams the eel raw (no plain grilling first) before glazing it.",
+   "order_ja": "うな重",
+   "order_en": "Unaju",
+   "where_ja": "いちのや 川越本店（松江町）",
+   "where_en": "Ichinoya main shop, Matsuecho",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://selection.tabelog.com/saitama/A1103/A110303/11000139/dtlrvwlst/?PG=24"
+   ]
+  },
+  {
+   "id": "imo",
+   "name_ja": "川越いも",
+   "name_en": "Kawagoe sweet potato",
+   "what_ja": "芋の菓子が名物。龜屋のシナモン風味の「こがね芋」と芋のシュークリーム、エレバートのさつまいもプリン。",
+   "what_en": "Sweet-potato confectionery is the local speciality: Kameya's cinnamon-scented koganeimo and sweet-potato cream puffs, and Elebert's sweet-potato pudding.",
+   "order_ja": "こがね芋、芋のスイーツ",
+   "order_en": "Koganeimo; sweet-potato sweets",
+   "where_ja": "龜屋 本店（仲町）・一番街の芋菓子の店",
+   "where_en": "Kameya main shop and sweet-potato shops on Ichibangai",
+   "season_ja": "秋〜冬が旬",
+   "season_en": "Best autumn–winter",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80008561",
+    "https://co-trip.jp/article/598704/"
+   ]
+  },
+  {
+   "id": "dagashi",
+   "name_ja": "菓子屋横丁の駄菓子",
+   "name_en": "Candy Alley sweets",
+   "what_ja": "飴・麩菓子・せんべいの店が20軒ほど。",
+   "what_en": "About 20 shops of candy, fu-gashi and crackers.",
+   "order_ja": "麩菓子、手焼きせんべい",
+   "order_en": "Fu-gashi, hand-grilled senbei",
+   "where_ja": "菓子屋横丁",
+   "where_en": "Kashiya Yokocho",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://tabi-mag.jp/sa0026/",
+    "https://www.walkerplus.com/article/1292734/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "kameya",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "龜屋 本店",
+   "name_en": "Kameya",
+   "why_ja": "1783年（天明3年）創業、川越藩の御用達を務めた和菓子店。一番街の入口の蔵造りの店。",
+   "why_en": "Founded 1783 and once purveyor to the Kawagoe domain, in a storehouse at the entrance to Ichibangai.",
+   "order_ja": "亀の最中、こがね芋",
+   "order_en": "Kame no monaka, koganeimo",
+   "hours_ja": "9:00〜18:00",
+   "hours_en": "9:00–18:00",
+   "closed_ja": "無休の掲載",
+   "closed_en": "Listed open daily",
+   "station_ja": "本川越駅から徒歩15分（仲町4-3）",
+   "station_en": "15 min on foot from Hon-Kawagoe",
+   "checked": "2026-12-30",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80008561",
+    "https://tabelog.com/en/saitama/A1103/A110303/11027752/"
+   ]
+  },
+  {
+   "id": "ichinoya",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "いちのや 川越本店",
+   "name_en": "Ichinoya",
+   "why_ja": "1832年（天保3年）創業のうなぎ屋。",
+   "why_en": "An eel house founded in 1832.",
+   "order_ja": "うな重",
+   "order_en": "Unaju",
+   "station_ja": "本川越駅から徒歩（松江町）",
+   "station_en": "On foot from Hon-Kawagoe",
+   "checked": "2026-12-30",
+   "src": [
+    "https://selection.tabelog.com/saitama/A1103/A110303/11000139/dtlrvwlst/?PG=24"
+   ]
+  },
+  {
+   "id": "coedo-s",
+   "type": "shop",
+   "cat": "izakaya",
+   "name_ja": "COEDO BREWERY THE RESTAURANT",
+   "name_en": "COEDO Brewery The Restaurant",
+   "why_ja": "川越のCOEDOブルワリーの直営。ブルワリー直送のビール。",
+   "why_en": "Run by the Kawagoe brewery, with beer straight from the brewery.",
+   "order_ja": "COEDOの6種の飲み比べ",
+   "order_en": "A flight of the six COEDO beers",
+   "station_ja": "川越駅から徒歩約2分",
+   "station_en": "About 2 min from Kawagoe Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://r.gnavi.co.jp/bxcnant00000/",
+    "https://rurubu.jp/andmore/article/12287"
+   ]
+  },
+  {
+   "id": "elebert",
+   "type": "shop",
+   "cat": "cafe",
+   "name_ja": "川越アートカフェ エレバート",
+   "name_en": "Kawagoe Art Cafe Elebert",
+   "why_ja": "川越でいちばん古い洋館を使ったカフェ。",
+   "why_en": "A café in Kawagoe's oldest Western-style house.",
+   "order_ja": "さつまいもプリン",
+   "order_en": "Sweet-potato pudding",
+   "station_ja": "一番街の近く",
+   "station_en": "Near Ichibangai",
+   "checked": "2026-12-30",
+   "src": [
+    "https://co-trip.jp/article/598704/",
+    "https://r.gnavi.co.jp/b216803/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "matsuri",
+   "months": [
+    10
+   ],
+   "name_ja": "川越まつり（川越氷川祭の山車行事）",
+   "name_en": "Kawagoe Festival (Hikawa Festival floats)",
+   "when_ja": "10月第3土・日曜ごろ（2026年は10月17・18日）",
+   "when_en": "Around the 3rd weekend of October (17–18 Oct 2026)",
+   "what_ja": "ユネスコ無形文化遺産・国の重要無形民俗文化財。山車どうしの「曳っかわせ」。2024年は2日で約73万人。",
+   "what_en": "UNESCO Intangible Cultural Heritage and a national Important Intangible Folk Property; floats face off in 'hikkawase'. About 730,000 people over two days in 2024.",
+   "src": [
+    "https://online.bunka.go.jp/heritages/detail/200456",
+    "https://tabi-mag.jp/kawagoematsuri/",
+    "https://media.jreast.co.jp/articles/1061"
+   ]
+  },
+  {
+   "id": "furin",
+   "months": [
+    7,
+    8,
+    9
+   ],
+   "name_ja": "川越氷川神社 縁むすび風鈴",
+   "name_en": "Hikawa Shrine wind chimes",
+   "when_ja": "6月下旬〜9月上旬（2026年は6月27日から）",
+   "when_en": "Late June–early September (from 27 June in 2026)",
+   "what_ja": "約2,000個の江戸風鈴。夕方からライトアップ。",
+   "what_en": "About 2,000 Edo wind chimes, lit up from dusk.",
+   "src": [
+    "https://www.walkerplus.com/event/ar0311e598669/price.html",
+    "https://www.nta.co.jp/media/tripa/articles/Ve7OG"
+   ]
+  },
+  {
+   "id": "imo-season",
+   "months": [
+    10,
+    11,
+    12,
+    1
+   ],
+   "name_ja": "さつまいもの季節",
+   "name_en": "Sweet-potato season",
+   "when_ja": "秋〜冬",
+   "when_en": "Autumn–winter",
+   "what_ja": "芋菓子の店が新しい芋に変わる時季。",
+   "what_en": "When the shops switch to the new crop.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80008561"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "stations",
+   "text_ja": "「川越駅」（東武・JR）から蔵の町並みまでは歩いて約20分。西武の「本川越駅」からなら約10分。帰りの駅を間違えないように。",
+   "text_en": "The storehouse streets are about 20 min on foot from Kawagoe Station (Tobu/JR) but 10 min from Hon-Kawagoe (Seibu) — don't mix up stations on the way home.",
+   "src": [
+    "https://allabout.co.jp/gm/gc/424149"
+   ]
+  },
+  {
+   "id": "festival-cars",
+   "text_ja": "川越まつりの両日は10時〜22時に中心部が車両通行止め。公共交通での来訪が前提です。",
+   "text_en": "On both festival days the centre is closed to cars 10:00–22:00; public transport is the practical option.",
+   "src": [
+    "https://tabi-mag.jp/kawagoematsuri/"
+   ]
+  },
+  {
+   "id": "koedo-ex",
+   "text_ja": "西武の特急「小江戸」は、座席指定の新しい列車に置き換える計画が発表されています（2026年度中の予定）。乗る前に西武の案内で確認を。",
+   "text_en": "Seibu plans to replace its 'Koedo' limited express with a new reserved-seat train during fiscal 2026 — check Seibu's notices before relying on it.",
+   "src": [
+    "https://nlab.itmedia.co.jp/cont/articles/3291156/"
+   ]
+  },
+  {
+   "id": "bus-coupon",
+   "text_ja": "池袋からなら東武の「小江戸川越クーポン」（往復割引＋東武バス1日乗り放題）、西武からなら「小江戸・川越フリークーポン」（イーグルバスの巡回バス1日乗り放題）。年末年始やイベントの日は西武のクーポンを売らないことがあります。",
+   "text_en": "From Ikebukuro, Tobu's 'Koedo Kawagoe Coupon' bundles a return discount and a day of Tobu buses; from Seibu lines, the 'Koedo-Kawagoe Free Coupon' includes Eagle Bus's loop. Seibu's isn't sold at New Year or on event days.",
+   "src": [
+    "https://www.tobu.co.jp/odekake/ticket/tojo-line/koedo.html",
+    "https://www.seiburailway.jp/railway/ticket/specialticket/koedokawagoe-freecoupon/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "day",
+   "kind": "full",
+   "title_ja": "池袋から川越の1日",
+   "title_en": "A day in Kawagoe from Ikebukuro",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "池袋から東武東上線の急行（約30分）",
+     "x_en": "Tobu Tojo express from Ikebukuro (about 30 min)"
+    },
+    {
+     "t": "9:45",
+     "x_ja": "川越駅東口3番のりばから小江戸名所めぐりバスで北へ",
+     "x_en": "Koedo loop bus from Kawagoe east exit stop 3 to the north end"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "菓子屋横丁",
+     "x_en": "Kashiya Yokocho"
+    },
+    {
+     "t": "10:45",
+     "x_ja": "一番街の蔵造りと時の鐘",
+     "x_en": "Ichibangai storehouses and Toki no Kane"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "いちのやでうな重",
+     "x_en": "Unaju at Ichinoya"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "喜多院の五百羅漢",
+     "x_en": "Kitain's 500 Rakan"
+    },
+    {
+     "t": "15:30",
+     "x_ja": "龜屋でこがね芋を買い、駅前でCOEDOビール",
+     "x_en": "Koganeimo from Kameya, then COEDO beer by the station"
+    }
+   ],
+   "src": [
+    "https://allabout.co.jp/gm/gc/424149",
+    "https://www.tobu.co.jp/odekake/ticket/tojo-line/koedo.html",
+    "https://tabi-mag.jp/sa0026/",
+    "https://selection.tabelog.com/saitama/A1103/A110303/11000139/dtlrvwlst/?PG=24",
+    "https://www.timesclub.jp/sp/tanomachi_ex/saitama/kawagoe/006.html",
+    "https://rurubu.jp/andmore/spot/80008561",
+    "https://r.gnavi.co.jp/bxcnant00000/"
+   ]
+  },
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "西武で本川越から半日",
+   "title_en": "Half a day from Hon-Kawagoe (Seibu)",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "本川越駅から大正浪漫夢通りへ歩く",
+     "x_en": "Walk from Hon-Kawagoe to Taisho Roman Yume-dori"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "一番街と龜屋",
+     "x_en": "Ichibangai and Kameya"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "時の鐘と菓子屋横丁",
+     "x_en": "Toki no Kane and Kashiya Yokocho"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "川越氷川神社（バスか徒歩）",
+     "x_en": "Hikawa Shrine (bus or on foot)"
+    }
+   ],
+   "src": [
+    "https://aumo.jp/articles/122512",
+    "https://rurubu.jp/andmore/spot/80008561",
+    "https://tabi-mag.jp/sa0026/",
+    "https://www.walkerplus.com/event/ar0311e598669/price.html"
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "子ども連れの川越",
+   "title_en": "Kawagoe with kids",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "菓子屋横丁で駄菓子を選ぶ",
+     "x_en": "Choose sweets in Kashiya Yokocho"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "時の鐘の下をくぐる",
+     "x_en": "Walk under the Toki no Kane"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "芋の軽食で昼",
+     "x_en": "A sweet-potato snack lunch"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "喜多院の五百羅漢で自分に似た顔を探す",
+     "x_en": "Find a face like yours among the 500 Rakan"
+    }
+   ],
+   "src": [
+    "https://tabi-mag.jp/sa0026/",
+    "https://aumo.jp/articles/18793",
+    "https://www.timesclub.jp/sp/tanomachi_ex/saitama/kawagoe/006.html"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "tokinokane-v",
+   "name_ja": "鐘つき通りから見る時の鐘",
+   "name_en": "The bell tower from Kanetsuki-dori",
+   "text_ja": "蔵の並ぶ通りの奥に立つ鐘楼。",
+   "text_en": "The tower rising at the end of a lane of storehouses.",
+   "best_ja": "朝の人の少ない時間",
+   "best_en": "Early morning, before the crowds",
+   "src": [
+    "https://aumo.jp/articles/18793"
+   ]
+  },
+  {
+   "id": "ichibangai-v",
+   "name_ja": "一番街の蔵の屋根",
+   "name_en": "Ichibangai's storehouse roofs",
+   "text_ja": "「一番街」の黒い漆喰と鬼瓦が続く通り。",
+   "text_en": "A run of black plaster walls and heavy ridge tiles.",
+   "best_ja": "夕方17時ごろ、店が閉まり始める頃",
+   "best_en": "Late afternoon as the shops close",
+   "src": [
+    "https://allabout.co.jp/gm/gc/424149"
+   ]
+  },
+  {
+   "id": "furin-v",
+   "name_ja": "氷川神社の風鈴回廊",
+   "name_en": "Hikawa Shrine's wind-chime corridor",
+   "text_ja": "約2,000個の風鈴の夜のライトアップ。",
+   "text_en": "Some 2,000 chimes lit at night.",
+   "best_ja": "7〜8月の夕方",
+   "best_en": "Summer evenings",
+   "src": [
+    "https://www.nta.co.jp/media/tripa/articles/Ve7OG"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-bus",
+   "text_ja": "川越駅から蔵の町並みまで約20分歩くのがつらい場合は、東口3番のりばの小江戸名所めぐりバス（1日400円）か、西口2番のりばの小江戸巡回バス（1回220円）。",
+   "text_en": "If the 20-min walk from Kawagoe Station is too far, take the Koedo Meisho Meguri bus from east exit stop 3 (¥400 a day) or the Koedo loop bus from west exit stop 2 (¥220 a ride).",
+   "src": [
+    "https://www.tobu.co.jp/odekake/ticket/tojo-line/koedo.html"
+   ]
+  },
+  {
+   "id": "acc-crowd",
+   "text_ja": "「一番街」は歩道が狭く、土日の昼はベビーカーや車いすで進みにくい。朝のうちに。",
+   "text_en": "Ichibangai's pavements are narrow; with a stroller or wheelchair go in the morning, not at weekend midday.",
+   "src": [
+    "https://allabout.co.jp/gm/gc/424149"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "ichibangai-st",
+   "name_ja": "川越一番街商店街",
+   "name_en": "Kawagoe Ichibangai",
+   "text_ja": "蔵造りの店が並ぶ通り。龜屋が南の入口。",
+   "text_en": "The storehouse shopping street, with Kameya at its southern entrance.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80008561"
+   ]
+  },
+  {
+   "id": "taisho-st",
+   "name_ja": "大正浪漫夢通り",
+   "name_en": "Taisho Roman Yume-dori",
+   "text_ja": "160mの石畳の商店街。",
+   "text_en": "A 160 m cobbled shopping street.",
+   "src": [
+    "https://aumo.jp/articles/122512"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-hikawa",
+   "text_ja": "東武バスで川越氷川神社へ（夏は風鈴）。",
+   "text_en": "Tobu bus to Hikawa Shrine (wind chimes in summer).",
+   "src": [
+    "https://www.walkerplus.com/event/ar0311e598669/price.html"
+   ]
+  },
+  {
+   "id": "mh-coedo",
+   "text_ja": "帰りに川越駅の目の前でCOEDOビールの飲み比べ。",
+   "text_en": "A COEDO beer flight right by Kawagoe Station before the train.",
+   "src": [
+    "https://r.gnavi.co.jp/bxcnant00000/"
+   ]
+  },
+  {
+   "id": "mh-kitain",
+   "text_ja": "喜多院の五百羅漢（大人400円）。",
+   "text_en": "Kitain's 500 Rakan (¥400).",
+   "src": [
+    "https://www.timesclub.jp/sp/tanomachi_ex/saitama/kawagoe/006.html"
+   ]
+  }
+ ]
+}

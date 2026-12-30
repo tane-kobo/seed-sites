@@ -1,0 +1,625 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "山と尾道水道にはさまれた細長い港町。斜面に寺と家が重なり、千光寺山ロープウェイ（約3分）で上がると向島の造船所を見下ろします。",
+  "駅前から向島へ渡し船が数分で渡り、しまなみ海道のサイクリングもここから。2025年3月に福本渡船が廃止、11月にレンタサイクルの拠点が尾道駅前に移りました。",
+  "食べ物は尾道ラーメン（つたふじ）、1939年創業のからさわのアイスもなか、桂馬蒲鉾のかまぼこ。"
+ ],
+ "town_en": [
+  "A narrow port town between the hills and the Onomichi Channel; take the Senkoji ropeway (about 3 min) to look down on Mukaishima's shipyards.",
+  "Ferries cross to Mukaishima in minutes from by the station, and the Shimanami Kaido cycle route starts here. The Fukumoto ferry closed in March 2025, and the rental-bike hub moved to the station in November 2025.",
+  "Eat Onomichi ramen (Tsutafuji), ice-cream monaka from Karasawa (founded 1939) and Keima's fish cakes."
+ ],
+ "sight_notes": {
+  "senkoji": {
+   "tip_ja": "ロープウェイは9:00〜17:15に15分おき、山麓から約3分。JR尾道駅から徒歩約15分、または東行きバス約5分の「長江口」すぐ。",
+   "tip_en": "The ropeway runs every 15 min 9:00–17:15, about 3 min up. It's 15 min walk from JR Onomichi, or 5 min by eastbound bus to 'Nagaeguchi'.",
+   "combo_ja": "往復700円より、片道500円で上がって石段を歩いて下りるのが尾道らしい回り方です。",
+   "combo_en": "Rather than a ¥700 return, ride up one way for ¥500 and walk down the temple steps.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/17309/",
+    "https://rurubu.jp/andmore/spot/80034479"
+   ]
+  },
+  "ferry": {
+   "tip_ja": "駅前渡船はJR尾道駅から徒歩3分。人・自転車・原付だけで車は乗れません。",
+   "tip_en": "The Ekimae ferry is 3 min from JR Onomichi; foot passengers, bicycles and mopeds only.",
+   "src": [
+    "https://tabi-mag.jp/hm0360",
+    "https://www.mapple.net/article/63840/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "mukaishima",
+   "band": "walk",
+   "name_ja": "向島",
+   "name_en": "Mukaishima",
+   "short_ja": "向島",
+   "short_en": "Mukaishima",
+   "kind_label_ja": "渡し船で渡る島",
+   "kind_label_en": "Island by ferry",
+   "lat": 34.3985,
+   "lon": 133.1995,
+   "min": 5,
+   "what_ja": "尾道水道の対岸の島。造船所と、振り返った尾道の町並み。",
+   "what_en": "The island across the channel, with shipyards and views back at Onomichi.",
+   "do_ja": [
+    "島を自転車で一周（約18km・2時間程度）"
+   ],
+   "do_en": [
+    "Cycle the island loop (about 18 km, 2 h)"
+   ],
+   "route_ja": "駅前渡船（JR尾道駅から徒歩3分）か尾道渡船（約300mを3分）",
+   "route_en": "Ekimae ferry (3 min from the station) or Onomichi ferry (300 m in 3 min)",
+   "freq_ja": "5〜11分おき",
+   "freq_en": "Every 5–11 min",
+   "last_ja": "福本渡船は2025年3月に廃止",
+   "last_en": "The Fukumoto ferry closed in March 2025",
+   "cost_ja": "大人100円前後",
+   "cost_en": "About ¥100",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 200,
+   "src": [
+    "https://tabi-mag.jp/fukumoto-ferry/",
+    "https://tabi-mag.jp/hm0360",
+    "https://www.mapple.net/article/63840/",
+    "https://kaibutsu-blog.com/shimanami-kaido-cycling-2026/"
+   ]
+  },
+  {
+   "id": "peak",
+   "band": "walk",
+   "name_ja": "千光寺頂上展望台「PEAK」",
+   "name_en": "PEAK observation deck",
+   "short_ja": "PEAK",
+   "short_en": "PEAK",
+   "kind_label_ja": "山頂の展望台",
+   "kind_label_en": "Summit deck",
+   "lat": 34.4117,
+   "lon": 133.1993,
+   "min": 3,
+   "what_ja": "千光寺公園の山頂の横に長い展望台。周りに遮るものがありません。",
+   "what_en": "A long, low deck on the summit with nothing blocking the view.",
+   "do_ja": [
+    "尾道水道としまなみの島々"
+   ],
+   "do_en": [
+    "The channel and Shimanami islands"
+   ],
+   "route_ja": "千光寺山ロープウェイ山頂駅のそば",
+   "route_en": "Next to the ropeway's summit station",
+   "freq_ja": "ロープウェイ15分おき",
+   "freq_en": "Ropeway every 15 min",
+   "last_ja": "ロープウェイの最終は17:15",
+   "last_en": "Last ropeway 17:15",
+   "cost_ja": "無料（ロープウェイ代別）",
+   "cost_en": "Free (ropeway extra)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 500,
+   "src": [
+    "https://www.nap-camp.com/mag/121571",
+    "https://www.gltjp.com/ja/directory/item/17309/"
+   ]
+  },
+  {
+   "id": "tomonoura",
+   "band": "90",
+   "name_ja": "鞆の浦",
+   "name_en": "Tomonoura",
+   "short_ja": "鞆の浦",
+   "short_en": "Tomonoura",
+   "kind_label_ja": "江戸の港町",
+   "kind_label_en": "Edo-period harbour",
+   "lat": 34.383,
+   "lon": 133.3812,
+   "min": 70,
+   "what_ja": "潮待ちの港として栄えた港町。常夜燈と雁木が残ります。",
+   "what_en": "A harbour town that thrived as a tide-waiting port, with its stone lantern and stepped quay.",
+   "do_ja": [
+    "港の常夜燈",
+    "古い町並み"
+   ],
+   "do_en": [
+    "The harbour lantern",
+    "Old streets"
+   ],
+   "route_ja": "JR山陽線で福山駅 → 南口5番のりばから鞆鉄バスで約30〜35分（合わせて約1時間10分）",
+   "route_en": "JR Sanyo Line to Fukuyama → Tomotetsu bus from south-exit stop 5, about 30–35 min (about 1 h 10 min in all)",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "尾道からの船は季節運航",
+   "last_en": "Boats from Onomichi are seasonal",
+   "cost_ja": "片道約1,000円",
+   "cost_en": "About ¥1,000 one way",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 2000,
+   "src": [
+    "https://www.airtrip.jp/travel-column/16857",
+    "https://newt.net/jpn/hiroshima/mag-302333281674"
+   ]
+  },
+  {
+   "id": "fukuyama",
+   "band": "30",
+   "area": "fukuyama",
+   "name_ja": "福山",
+   "name_en": "Fukuyama",
+   "short_ja": "福山",
+   "short_en": "Fukuyama",
+   "kind_label_ja": "新幹線の駅と城",
+   "kind_label_en": "Shinkansen town with castle",
+   "lat": 34.4892,
+   "lon": 133.3624,
+   "min": 20,
+   "what_ja": "新幹線のぞみが止まる福山駅の目の前に福山城。鞆の浦への乗り換え地点です。",
+   "what_en": "Fukuyama Castle stands right by the Nozomi-stop station; change here for Tomonoura.",
+   "do_ja": [
+    "福山城",
+    "鞆の浦へのバス"
+   ],
+   "do_en": [
+    "Fukuyama Castle",
+    "Buses to Tomonoura"
+   ],
+   "route_ja": "JR山陽線で福山駅、または鞆鉄道バス（尾道駅前〜福山駅前）",
+   "route_en": "JR Sanyo Line to Fukuyama, or Tomotetsu bus (Onomichi–Fukuyama)",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "新幹線に乗るなら福山へ",
+   "last_en": "Go to Fukuyama for the Shinkansen",
+   "cost_ja": "JR運賃",
+   "cost_en": "JR fare",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "yen": 1000,
+   "src": [
+    "https://mb.jorudan.co.jp/os/bus/3417/line/16682.html",
+    "https://www.airtrip.jp/travel-column/16857"
+   ]
+  },
+  {
+   "id": "shimanami",
+   "band": "day",
+   "name_ja": "しまなみ海道サイクリング",
+   "name_en": "Cycling the Shimanami Kaido",
+   "short_ja": "しまなみ海道",
+   "short_en": "Shimanami Kaido",
+   "kind_label_ja": "島を橋で渡る自転車道",
+   "kind_label_en": "Island-hopping bike route",
+   "lat": 34.3,
+   "lon": 133.1,
+   "min": 120,
+   "what_ja": "尾道から今治まで、島々を橋で渡る自転車道。公式レンタサイクルは乗り捨てができます。",
+   "what_en": "A bike route hopping islands by bridge from Onomichi to Imabari; official rental bikes can be dropped off elsewhere.",
+   "do_ja": [
+    "向島一周（約18km）",
+    "さらに先の島まで"
+   ],
+   "do_en": [
+    "Mukaishima loop (about 18 km)",
+    "Further islands"
+   ],
+   "route_ja": "JR尾道駅前のレンタサイクルターミナル（2025年11月移転）で借りる",
+   "route_en": "Rent at the terminal in front of JR Onomichi Station (moved Nov 2025)",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "返す場所と時間を先に決めます",
+   "last_en": "Decide where and when to return first",
+   "cost_ja": "料金はレンタサイクルで確認",
+   "cost_en": "Check rental prices",
+   "season_ja": "春と秋",
+   "season_en": "Spring and autumn",
+   "yen": 3000,
+   "src": [
+    "https://crexgroup.com/ja/travel/transportation/shimanami-kaido-rental-cycle/",
+    "https://kaibutsu-blog.com/shimanami-kaido-cycling-2026/"
+   ]
+  }
+ ],
+ "food": [
+  {
+   "id": "ramen",
+   "name_ja": "尾道ラーメン",
+   "name_en": "Onomichi ramen",
+   "what_ja": "尾道の醤油味の中華そば。つたふじは11時〜17時の昼の店です。",
+   "what_en": "Onomichi's soy-sauce chuka soba, Tsutafuji is a daytime shop, 11:00–17:00.",
+   "order_ja": "中華そば",
+   "order_en": "Chuka soba",
+   "where_ja": "つたふじ（11席）",
+   "where_en": "Tsutafuji (11 seats)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://retty.me/restaurant/100000014076/",
+    "https://s.tabelog.com/en/hiroshima/A3406/A340302/34002415/"
+   ]
+  },
+  {
+   "id": "monaka",
+   "name_ja": "アイスもなか",
+   "name_en": "Ice-cream monaka",
+   "what_ja": "卵を使った自家製アイスを最中の皮で挟みます。",
+   "what_en": "Home-made egg ice cream sandwiched in a monaka wafer.",
+   "order_ja": "あいすもなか（180円）",
+   "order_en": "Ice monaka (¥180)",
+   "where_ja": "からさわ（海岸通り）",
+   "where_en": "Karasawa (Kaigan-dori)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/11408/",
+    "https://retty.me/restaurant/100000034226/"
+   ]
+  },
+  {
+   "id": "kamaboko",
+   "name_ja": "尾道のかまぼこ",
+   "name_en": "Onomichi fish cakes",
+   "what_ja": "瀬戸内の魚でつくる練り物。",
+   "what_en": "Fish cakes from Inland Sea fish.",
+   "order_ja": "揚げたての天ぷら（練り物）",
+   "order_en": "Fresh-fried fish cake",
+   "where_ja": "桂馬蒲鉾商店 本店（駅から徒歩6分）",
+   "where_en": "Keima Kamaboko main shop (6 min from station)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://retty.me/restaurant/100000025224/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "tsutafuji",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "つたふじ",
+   "name_en": "Tsutafuji",
+   "why_ja": "カウンター11席の尾道ラーメンの店。ミシュランガイドに載ったことがあります。",
+   "why_en": "An 11-seat counter for Onomichi ramen, once listed in the Michelin Guide.",
+   "order_ja": "中華そば",
+   "order_en": "Chuka soba",
+   "hours_ja": "11:00〜17:00",
+   "hours_en": "11:00–17:00",
+   "closed_ja": "火曜",
+   "closed_en": "Tuesdays",
+   "station_ja": "尾道市内（現金のみ）",
+   "station_en": "Central Onomichi (cash only)",
+   "checked": "2026-12-30",
+   "src": [
+    "https://retty.me/restaurant/100000014076/",
+    "https://s.tabelog.com/en/hiroshima/A3406/A340302/34002415/"
+   ]
+  },
+  {
+   "id": "karasawa",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "からさわ",
+   "name_en": "Karasawa",
+   "why_ja": "1939年に喫茶店として海岸通りで始まった自家製アイスクリームの店。",
+   "why_en": "A home-made ice-cream shop that began as a café on Kaigan-dori in 1939.",
+   "order_ja": "あいすもなか",
+   "order_en": "Ice monaka",
+   "hours_ja": "10:00〜17:30",
+   "hours_en": "10:00–17:30",
+   "closed_ja": "火曜（祝日なら翌日）",
+   "closed_en": "Tuesdays (next day if a holiday)",
+   "station_ja": "JR尾道駅から徒歩約8分",
+   "station_en": "About 8 min from JR Onomichi",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/11408/",
+    "https://retty.me/restaurant/100000034226/"
+   ]
+  },
+  {
+   "id": "keima",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "桂馬蒲鉾商店 本店",
+   "name_en": "Keima Kamaboko",
+   "why_ja": "尾道の練り物の店。",
+   "why_en": "An Onomichi fish-cake maker.",
+   "order_ja": "練り物の詰め合わせ",
+   "order_en": "Assorted fish cakes",
+   "hours_ja": "9:00〜18:00",
+   "hours_en": "9:00–18:00",
+   "closed_ja": "年始・お盆",
+   "closed_en": "New Year and Obon",
+   "station_ja": "JR尾道駅から徒歩6分",
+   "station_en": "6 min from JR Onomichi",
+   "checked": "2026-12-30",
+   "src": [
+    "https://retty.me/restaurant/100000025224/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "hanabi",
+   "months": [
+    7
+   ],
+   "name_ja": "おのみち住吉花火まつり",
+   "name_en": "Onomichi Sumiyoshi Fireworks",
+   "when_ja": "7月下旬の土曜（2026年は7月25日、19:30〜20:30）",
+   "when_en": "A Saturday in late July (25 July 2026, 19:30–20:30)",
+   "what_ja": "尾道水道の海上から約1万3000発。人出は約30万人。ロープウェイは延長運行することがあります。",
+   "what_en": "About 13,000 shells over the channel, drawing about 300,000 people; the ropeway may run late.",
+   "src": [
+    "https://tabi-mag.jp/onomichi-sumiyoshihanabi/",
+    "https://hanabi.walkerplus.com/detail/ar0834e00694/data.html",
+    "https://www.gltjp.com/ja/directory/item/17309/"
+   ]
+  },
+  {
+   "id": "sakura",
+   "months": [
+    3,
+    4
+   ],
+   "name_ja": "千光寺公園の桜",
+   "name_en": "Senkoji Park blossom",
+   "when_ja": "3月下旬〜4月上旬",
+   "when_en": "Late March–early April",
+   "what_ja": "花見の時期はロープウェイが延長運行することがあります。",
+   "what_en": "The ropeway may extend its hours.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80034479/sakura"
+   ]
+  },
+  {
+   "id": "ferry-end",
+   "months": [
+    3
+   ],
+   "name_ja": "福本渡船の廃止（2025年）",
+   "name_en": "Fukumoto ferry closure (2025)",
+   "when_ja": "2025年3月",
+   "when_en": "March 2025",
+   "what_ja": "最後の民営の渡船が廃止されました。",
+   "what_en": "The last private ferry stopped.",
+   "src": [
+    "https://tabi-mag.jp/fukumoto-ferry/"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "fukumoto",
+   "text_ja": "古い案内に載っている「福本渡船」は2025年3月に廃止。向島へは駅前渡船か尾道渡船で渡ります。",
+   "text_en": "The 'Fukumoto ferry' in older guides closed in March 2025; use the Ekimae or Onomichi ferry to Mukaishima.",
+   "src": [
+    "https://tabi-mag.jp/fukumoto-ferry/",
+    "https://tabi-mag.jp/hm0360"
+   ]
+  },
+  {
+   "id": "tuesday",
+   "text_ja": "つたふじ・からさわはどちらも火曜休み。火曜に来るとラーメンもアイスもなかも外れます。",
+   "text_en": "Tsutafuji and Karasawa both close on Tuesdays — a Tuesday visit misses both.",
+   "src": [
+    "https://retty.me/restaurant/100000014076/",
+    "https://www.gltjp.com/ja/directory/item/11408/"
+   ]
+  },
+  {
+   "id": "ropeway-last",
+   "text_ja": "千光寺山ロープウェイの最終は17:15。荒天や点検で臨時運休もあります。",
+   "text_en": "The last ropeway is at 17:15, and it may stop for bad weather or inspections.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/17309/",
+    "https://rurubu.jp/andmore/spot/80034479"
+   ]
+  },
+  {
+   "id": "cash",
+   "text_ja": "つたふじ・からさわはクレジットカードが使えません。",
+   "text_en": "Neither Tsutafuji nor Karasawa takes credit cards.",
+   "src": [
+    "https://retty.me/restaurant/100000014076/",
+    "https://www.gltjp.com/ja/directory/item/11408/"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "千光寺から坂を下りる",
+   "title_en": "Down from Senkoji",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "千光寺山ロープウェイで山頂（片道500円）",
+     "x_en": "Ropeway to the summit (¥500 one way)"
+    },
+    {
+     "t": "9:15",
+     "x_ja": "展望台PEAKから尾道水道",
+     "x_en": "PEAK deck over the channel"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "千光寺から石段と路地を下る",
+     "x_en": "Down the steps and lanes from Senkoji"
+    },
+    {
+     "t": "11:30",
+     "x_ja": "つたふじで尾道ラーメン（火曜休み）",
+     "x_en": "Ramen at Tsutafuji (closed Tue)"
+    }
+   ],
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/17309/",
+    "https://rurubu.jp/andmore/spot/80034479",
+    "https://retty.me/restaurant/100000014076/"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "渡し船と向島サイクリング",
+   "title_en": "Ferry and Mukaishima by bike",
+   "steps": [
+    {
+     "t": "9:00",
+     "x_ja": "駅前のレンタサイクルターミナルで自転車",
+     "x_en": "Rent a bike at the station terminal"
+    },
+    {
+     "t": "9:15",
+     "x_ja": "駅前渡船で向島へ",
+     "x_en": "Ekimae ferry to Mukaishima"
+    },
+    {
+     "t": "9:30",
+     "x_ja": "向島を一周（約18km・2時間程度）",
+     "x_en": "Loop Mukaishima (about 18 km, 2 h)"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "尾道に戻ってラーメン",
+     "x_en": "Back for ramen"
+    },
+    {
+     "t": "14:30",
+     "x_ja": "からさわでアイスもなか",
+     "x_en": "Ice monaka at Karasawa"
+    }
+   ],
+   "src": [
+    "https://crexgroup.com/ja/travel/transportation/shimanami-kaido-rental-cycle/",
+    "https://kaibutsu-blog.com/shimanami-kaido-cycling-2026/",
+    "https://tabi-mag.jp/hm0360",
+    "https://www.gltjp.com/ja/directory/item/11408/"
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "子ども連れ：ロープウェイと渡し船",
+   "title_en": "With kids: ropeway and ferry",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "ロープウェイで上がる（小人片道250円）",
+     "x_en": "Ropeway up (children ¥250 one way)"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "ロープウェイで下りて海沿いへ",
+     "x_en": "Ropeway down to the waterfront"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "渡し船で向島を往復",
+     "x_en": "Ferry to Mukaishima and back"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "からさわのアイスもなか",
+     "x_en": "Ice monaka at Karasawa"
+    }
+   ],
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/17309/",
+    "https://rurubu.jp/andmore/spot/80034479",
+    "https://tabi-mag.jp/hm0360",
+    "https://www.gltjp.com/ja/directory/item/11408/"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "v-peak",
+   "name_ja": "千光寺頂上展望台PEAK",
+   "name_en": "PEAK deck",
+   "text_ja": "尾道水道・向島・しまなみの島々。",
+   "text_en": "The channel, Mukaishima and the Shimanami islands.",
+   "best_ja": "夕方",
+   "best_en": "Late afternoon",
+   "src": [
+    "https://www.nap-camp.com/mag/121571"
+   ]
+  },
+  {
+   "id": "v-ferry",
+   "name_ja": "渡し船の上",
+   "name_en": "From the ferry",
+   "text_ja": "水面から見上げる斜面の寺と家。",
+   "text_en": "Temples and houses on the slopes, seen from the water.",
+   "best_ja": "朝",
+   "best_en": "Morning",
+   "src": [
+    "https://www.mapple.net/article/63840/"
+   ]
+  },
+  {
+   "id": "v-mukaishima",
+   "name_ja": "向島の岸",
+   "name_en": "Mukaishima shore",
+   "text_ja": "対岸から尾道の町並みを振り返ります。",
+   "text_en": "Look back at Onomichi from across the channel.",
+   "best_ja": "夕方",
+   "best_en": "Evening",
+   "src": [
+    "https://www.mapple.net/article/63840/"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-ferry",
+   "text_ja": "渡し船で向島を往復（片道数分）。",
+   "text_en": "Ferry to Mukaishima and back (a few minutes each way).",
+   "src": [
+    "https://tabi-mag.jp/hm0360",
+    "https://www.mapple.net/article/63840/"
+   ]
+  },
+  {
+   "id": "mh-monaka",
+   "text_ja": "からさわのアイスもなか（180円）。",
+   "text_en": "An ice monaka at Karasawa (¥180).",
+   "src": [
+    "https://retty.me/restaurant/100000034226/"
+   ]
+  },
+  {
+   "id": "mh-ropeway",
+   "text_ja": "ロープウェイで山頂へ上がって景色だけ（約3分）。",
+   "text_en": "Ropeway up just for the view (about 3 min).",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/17309/",
+    "https://rurubu.jp/andmore/spot/80034479"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-steps",
+   "text_ja": "千光寺から町への道は石段と細い坂。足に不安があればロープウェイを往復（700円）で使います。",
+   "text_en": "The way down from Senkoji is stone steps and narrow slopes; if that's hard, take the ropeway both ways (¥700).",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/17309/",
+    "https://rurubu.jp/andmore/spot/80034479"
+   ]
+  },
+  {
+   "id": "acc-ferry",
+   "text_ja": "駅前渡船は車は乗れず、人・自転車・原付だけ。",
+   "text_en": "The Ekimae ferry carries no cars — only people, bikes and mopeds.",
+   "src": [
+    "https://tabi-mag.jp/hm0360"
+   ]
+  }
+ ]
+}

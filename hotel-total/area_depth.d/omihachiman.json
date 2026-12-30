@@ -1,0 +1,611 @@
+{
+ "town_ja": [
+  "琵琶湖東岸。JR近江八幡駅の北約2kmに旧市街、八幡山の麓に八幡堀と日牟禮八幡宮、北東の西の湖に水郷。",
+  "豊臣秀次が八幡山城を築いて開いた城下町で、のちに近江商人の拠点として栄えました。左義長まつりは国の重要無形民俗文化財。",
+  "たねやとクラブハリエの本拠地。近江牛、赤こんにゃく。"
+ ],
+ "town_en": [
+  "Lake Biwa's east shore: the old town about 2 km north of JR Omi-Hachiman, the canal and Himure Hachimangu at the foot of Mt Hachiman, the water country at Nishinoko to the northeast.",
+  "Founded as Toyotomi Hidetsugu's castle town below Hachimanyama Castle, it later flourished as an Omi-merchant base. The Sagicho festival is a national Important Intangible Folk Cultural Property.",
+  "Home of the confectioners Taneya and Club Harie; Omi beef and red konnyaku."
+ ],
+ "sight_notes": {
+  "hachimanbori": {
+   "tip_ja": "白雲橋から明治橋付近が撮影でよく使われる区間。",
+   "tip_en": "Hakuun to Meiji Bridge is the stretch most used for filming.",
+   "src": [
+    "https://www.omi8.com/course/detail_2.html",
+    "https://www.nap-camp.com/mag/123907"
+   ]
+  },
+  "collina": {
+   "tip_ja": "カフェはラストオーダー17:00、パンショップは11:00から売り切れ次第閉店。",
+   "tip_en": "Café last orders 17:00; bakery from 11:00 until sold out.",
+   "miss_ja": "台風や大雪の際は予告なく時間変更・臨時休業があります。",
+   "miss_en": "Hours may change or close without notice in typhoons or heavy snow.",
+   "src": [
+    "https://taneya.jp/la_collina/",
+    "https://www.omi8.com/spot/detail_1141.html"
+   ]
+  },
+  "shinmachi": {
+   "tip_ja": "かわらミュージアムを含む4館券は大人700円。",
+   "tip_en": "A four-site ticket including the Kawara Museum costs ¥700.",
+   "src": [
+    "https://www.omi8.com/spot/detail_1034.html",
+    "https://www.omi8.com/sightseeing/around/00154/"
+   ]
+  },
+  "suigo": {
+   "tip_ja": "所要60〜80分。手こぎ船とエンジン船があります。",
+   "tip_en": "60–80 minutes, by hand-rowed or motor boat.",
+   "src": [
+    "https://www.omi8.com/omihachiman/suigo/"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "himure",
+   "band": "walk",
+   "name_ja": "日牟禮八幡宮",
+   "name_en": "Himure Hachimangu",
+   "short_ja": "八幡堀沿いの神社",
+   "short_en": "Shrine by the canal",
+   "kind_label_ja": "神社",
+   "kind_label_en": "Shrine",
+   "lat": 35.1385,
+   "lon": 136.086,
+   "min": 3,
+   "what_ja": "左義長まつりの奉火が行われる神社。",
+   "what_en": "The shrine where the Sagicho floats are burned.",
+   "do_ja": [
+    "本殿",
+    "左義長まつり（3月）"
+   ],
+   "do_en": [
+    "Main hall",
+    "Sagicho (March)"
+   ],
+   "route_ja": "八幡堀から徒歩約3分（JR近江八幡駅からバス約10分）",
+   "route_en": "3 min from the canal (about 10 min by bus from JR Omi-Hachiman)",
+   "freq_ja": "歩いて行けます",
+   "freq_en": "On foot",
+   "last_ja": "参拝自由",
+   "last_en": "Open access",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "yen": 0,
+   "season_ja": "3月の左義長まつり",
+   "season_en": "Sagicho in March",
+   "src": [
+    "https://www.omi8.com/sightseeing/around/137/",
+    "https://www.omi8.com/event/detail_1186.html"
+   ]
+  },
+  {
+   "id": "ropeway",
+   "band": "walk",
+   "name_ja": "八幡山ロープウェー",
+   "name_en": "Hachimanyama Ropeway",
+   "short_ja": "山頂から琵琶湖と旧市街",
+   "short_en": "Lake and old town from the summit",
+   "kind_label_ja": "ロープウェー",
+   "kind_label_en": "Ropeway",
+   "lat": 35.139,
+   "lon": 136.0855,
+   "min": 5,
+   "what_ja": "八幡山の山頂へ。琵琶湖と旧市街を一望。",
+   "what_en": "Up Mt Hachiman for views of the lake and old town.",
+   "do_ja": [
+    "山頂の眺め"
+   ],
+   "do_en": [
+    "Summit view"
+   ],
+   "route_ja": "JR近江八幡駅から近江鉄道バスで約10分、日牟禮八幡宮の横から乗車",
+   "route_en": "Ohmi Railway bus from JR Omi-Hachiman (about 10 min), boarding beside Himure Hachimangu",
+   "freq_ja": "数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "9:00〜17:00（上り最終16:30）の掲載",
+   "last_en": "Listed 9:00–17:00 (last up 16:30)",
+   "cost_ja": "往復880〜950円（掲載で異なります）",
+   "cost_en": "¥880–950 return (listings vary)",
+   "yen": 950,
+   "season_ja": "初日の出運行あり",
+   "season_en": "Runs for New Year sunrise",
+   "src": [
+    "https://www.omi8.com/course/detail_2.html",
+    "https://www.nap-camp.com/mag/123907"
+   ]
+  },
+  {
+   "id": "collina-nb",
+   "band": "30",
+   "name_ja": "ラコリーナ近江八幡",
+   "name_en": "La Collina",
+   "short_ja": "草屋根の菓子の店",
+   "short_en": "Grass-roofed confectionery",
+   "kind_label_ja": "菓子",
+   "kind_label_en": "Sweets",
+   "lat": 35.1395,
+   "lon": 136.071,
+   "min": 10,
+   "what_ja": "たねやとクラブハリエの施設。",
+   "what_en": "Taneya and Club Harie's complex.",
+   "do_ja": [
+    "バームクーヘン",
+    "草屋根"
+   ],
+   "do_en": [
+    "Baumkuchen",
+    "Grass roof"
+   ],
+   "route_ja": "八幡堀から近江鉄道バスで約10分",
+   "route_en": "About 10 min by Ohmi Railway bus from the canal area",
+   "freq_ja": "1時間に数本",
+   "freq_en": "Several an hour",
+   "last_ja": "9:00〜18:00",
+   "last_en": "9:00–18:00",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "yen": 0,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://taneya.jp/la_collina/",
+    "https://www.omi8.com/course/detail_2.html"
+   ]
+  },
+  {
+   "id": "suigo-nb",
+   "band": "30",
+   "name_ja": "水郷めぐり",
+   "name_en": "Suigo boats",
+   "short_ja": "ヨシ原の舟",
+   "short_en": "Boats through the reeds",
+   "kind_label_ja": "舟",
+   "kind_label_en": "Boat",
+   "lat": 35.15,
+   "lon": 136.1,
+   "min": 15,
+   "what_ja": "西の湖周辺のヨシ原を舟で。",
+   "what_en": "Through the reed beds around Nishinoko.",
+   "do_ja": [
+    "ヨシ原"
+   ],
+   "do_en": [
+    "Reed beds"
+   ],
+   "route_ja": "旧市街から車かバスで約15分",
+   "route_en": "About 15 min by car or bus from the old town",
+   "freq_ja": "事業者により異なります",
+   "freq_en": "Varies",
+   "last_ja": "事業者により異なります",
+   "last_en": "Varies",
+   "cost_ja": "事業者により異なります",
+   "cost_en": "Varies",
+   "yen": 0,
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.omi8.com/omihachiman/suigo/",
+    "https://www.omi8.com/course/detail_2.html"
+   ]
+  },
+  {
+   "id": "hikone-o",
+   "band": "30",
+   "name_ja": "彦根城",
+   "name_en": "Hikone Castle",
+   "short_ja": "国宝天守",
+   "short_en": "National Treasure keep",
+   "kind_label_ja": "城",
+   "kind_label_en": "Castle",
+   "lat": 35.2763,
+   "lon": 136.2516,
+   "min": 25,
+   "what_ja": "江戸時代からの天守と玄宮園。",
+   "what_en": "Original keep and Genkyu-en.",
+   "do_ja": [
+    "天守"
+   ],
+   "do_en": [
+    "Keep"
+   ],
+   "route_ja": "JR琵琶湖線で近江八幡から彦根（約25分）",
+   "route_en": "JR Biwako Line from Omi-Hachiman to Hikone (about 25 min)",
+   "freq_ja": "1時間に3〜4本",
+   "freq_en": "3–4 an hour",
+   "last_ja": "8:30〜17:00",
+   "last_en": "8:30–17:00",
+   "cost_ja": "一般1,000円",
+   "cost_en": "¥1,000",
+   "yen": 1000,
+   "season_ja": "4月上旬の桜",
+   "season_en": "Early-April blossom",
+   "src": [
+    "https://www.city.hikone.lg.jp/kakuka/kanko_bunka/8/2_1/3/4586.html"
+   ],
+   "area": "hikone"
+  }
+ ],
+ "food": [
+  {
+   "id": "baum",
+   "name_ja": "焼きたてバームクーヘン",
+   "name_en": "Fresh baumkuchen",
+   "what_ja": "クラブハリエのバームクーヘン。ラコリーナのカフェで焼きたて。",
+   "what_en": "Club Harie's baumkuchen, freshly baked at La Collina's café.",
+   "order_ja": "焼きたてバームクーヘン",
+   "order_en": "Fresh baumkuchen",
+   "where_ja": "ラコリーナ近江八幡",
+   "where_en": "La Collina",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.omi8.com/spot/detail_1141.html"
+   ]
+  },
+  {
+   "id": "omigyu-o",
+   "name_ja": "近江牛",
+   "name_en": "Omi beef",
+   "what_ja": "滋賀の銘柄牛。",
+   "what_en": "Shiga's prized beef.",
+   "order_ja": "すき焼き",
+   "order_en": "Sukiyaki",
+   "where_ja": "旧市街の料理店",
+   "where_en": "Old-town restaurants",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.omi8.com/stories/detail_60.html"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "collina",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "ラコリーナ近江八幡",
+   "name_en": "La Collina Omi-Hachiman",
+   "why_ja": "たねや・クラブハリエの菓子とパン、カフェ。",
+   "why_en": "Taneya and Club Harie sweets, bread and café.",
+   "order_ja": "バームクーヘン",
+   "order_en": "Baumkuchen",
+   "hours_ja": "9:00〜18:00",
+   "hours_en": "9:00–18:00",
+   "closed_ja": "1月1日",
+   "closed_en": "1 January",
+   "station_ja": "八幡堀から近江鉄道バスで約10分",
+   "station_en": "About 10 min by bus from the canal",
+   "checked": "2026-12-30",
+   "src": [
+    "https://taneya.jp/la_collina/",
+    "https://www.omi8.com/spot/detail_1141.html"
+   ],
+   "official_url": "https://taneya.jp/la_collina/"
+  },
+  {
+   "id": "himurenoya",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "たねや 日牟禮乃舍",
+   "name_en": "Taneya Himure-no-ya",
+   "why_ja": "日牟禮八幡宮の参道脇のたねやの店。つぶらCHAYAで焼きたての「つぶら餅」（2個286円）。",
+   "why_en": "Taneya's shop by Himure Hachimangu; freshly baked tsubura-mochi at Tsubura Chaya (¥286 for two).",
+   "order_ja": "つぶら餅",
+   "order_en": "Tsubura-mochi",
+   "hours_ja": "9:30〜17:00（食事11:00〜15:00）",
+   "hours_en": "9:30–17:00 (meals 11:00–15:00)",
+   "closed_ja": "無休",
+   "closed_en": "Open daily",
+   "station_ja": "日牟禮八幡宮の横、八幡堀沿い",
+   "station_en": "Beside Himure Hachimangu on the canal",
+   "checked": "2026-12-30",
+   "src": [
+    "https://taneya.jp/shop/shiga_himure/",
+    "https://taneya.jp/shop/shiga_himure_chaya"
+   ],
+   "official_url": "https://taneya.jp/shop/shiga_himure/"
+  }
+ ],
+ "calendar": [
+  {
+   "id": "sagicho",
+   "months": [
+    3
+   ],
+   "name_ja": "左義長まつり",
+   "name_en": "Sagicho festival",
+   "when_ja": "3月中旬の土日（2026年は3月14・15日）",
+   "when_en": "A mid-March weekend (14–15 March 2026)",
+   "what_ja": "高さ約3mの左義長を担いで旧市内を練り歩き、日曜20時から日牟禮八幡宮で奉火。",
+   "what_en": "Three-metre 'sagicho' floats are carried through town and burned at Himure Hachimangu from 20:00 on Sunday.",
+   "src": [
+    "https://www.omi8.com/event/detail_1186.html",
+    "https://www.omi8.com/omihachiman/festival/sagicho/"
+   ]
+  },
+  {
+   "id": "sakura-o",
+   "months": [
+    4
+   ],
+   "name_ja": "八幡堀の桜",
+   "name_en": "Canal cherries",
+   "when_ja": "4月上旬",
+   "when_en": "Early April",
+   "what_ja": "堀沿いの桜。",
+   "what_en": "Cherries along the canal.",
+   "src": [
+    "https://matcha-jp.com/jp/24233"
+   ]
+  },
+  {
+   "id": "hatsuhinode",
+   "months": [
+    1
+   ],
+   "name_ja": "ロープウェーの初日の出運行",
+   "name_en": "New Year sunrise ropeway",
+   "when_ja": "1月1日",
+   "when_en": "1 January",
+   "what_ja": "初日の出に合わせて運行。",
+   "what_en": "Runs early for the first sunrise.",
+   "src": [
+    "https://www.omi8.com/course/detail_2.html"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "far-station",
+   "text_ja": "旧市街は「JR近江八幡駅」から約2km。バスで約10分。",
+   "text_en": "The old town is about 2 km from JR Omi-Hachiman — about 10 min by bus.",
+   "src": [
+    "https://www.omi8.com/course/detail_2.html"
+   ]
+  },
+  {
+   "id": "bakery",
+   "text_ja": "ラコリーナの「パンショップ」は11:00から、売り切れ次第閉店。",
+   "text_en": "La Collina's bakery opens 11:00 and closes when sold out.",
+   "src": [
+    "https://www.omi8.com/spot/detail_1141.html"
+   ]
+  },
+  {
+   "id": "nishikawa-closed",
+   "text_ja": "「旧西川家住宅」は月曜・祝日の翌日休み（4・5・10・11月は無休）。",
+   "text_en": "The Nishikawa residence closes Mondays and post-holiday days (open daily Apr, May, Oct, Nov).",
+   "src": [
+    "https://www.omi8.com/spot/detail_1034.html"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "旧市街",
+   "title_en": "Old town",
+   "steps": [
+    {
+     "t": "9:30",
+     "x_ja": "バスで旧市街へ（約10分）、日牟禮八幡宮",
+     "x_en": "Bus to the old town; Himure Hachimangu"
+    },
+    {
+     "t": "10:00",
+     "x_ja": "八幡山ロープウェー",
+     "x_en": "Hachimanyama Ropeway"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "八幡堀",
+     "x_en": "Hachiman canal"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "新町通りと旧西川家住宅",
+     "x_en": "Shinmachi-dori and the Nishikawa residence"
+    }
+   ],
+   "src": [
+    "https://www.omi8.com/course/detail_2.html",
+    "https://www.omi8.com/spot/detail_1034.html"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "公式の王道コース",
+   "title_en": "The classic circuit",
+   "steps": [
+    {
+     "t": "9:30",
+     "x_ja": "八幡堀",
+     "x_en": "Hachiman canal"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "日牟禮八幡宮とロープウェー",
+     "x_en": "Shrine and ropeway"
+    },
+    {
+     "t": "13:00",
+     "x_ja": "水郷めぐり（60〜80分）",
+     "x_en": "Suigo boat (60–80 min)"
+    },
+    {
+     "t": "15:30",
+     "x_ja": "ラコリーナ近江八幡",
+     "x_en": "La Collina"
+    }
+   ],
+   "src": [
+    "https://www.omi8.com/course/detail_2.html",
+    "https://www.omi8.com/omihachiman/suigo/",
+    "https://taneya.jp/la_collina/"
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "子ども連れ",
+   "title_en": "With kids",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "ラコリーナ近江八幡",
+     "x_en": "La Collina"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "八幡山ロープウェー",
+     "x_en": "Ropeway"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "八幡堀めぐりの舟",
+     "x_en": "Canal boat"
+    }
+   ],
+   "src": [
+    "https://www.omi8.com/stories/detail_130.html",
+    "https://www.omi8.com/course/detail_2.html",
+    "https://www.nap-camp.com/mag/123907"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "summit",
+   "name_ja": "八幡山山頂",
+   "name_en": "Mt Hachiman summit",
+   "text_ja": "琵琶湖と旧市街。",
+   "text_en": "Lake Biwa and the old town.",
+   "best_ja": "晴れた日",
+   "best_en": "Clear days",
+   "src": [
+    "https://www.omi8.com/course/detail_2.html"
+   ]
+  },
+  {
+   "id": "hakuun",
+   "name_ja": "白雲橋〜明治橋の八幡堀",
+   "name_en": "Canal, Hakuun to Meiji Bridge",
+   "text_ja": "時代劇の撮影に使われる堀の景色。",
+   "text_en": "The canal scene used in period dramas.",
+   "best_ja": "4月上旬の桜",
+   "best_en": "Early-April blossom",
+   "src": [
+    "https://www.omi8.com/course/detail_2.html"
+   ]
+  },
+  {
+   "id": "kusayane",
+   "name_ja": "ラコリーナの草屋根",
+   "name_en": "La Collina's grass roof",
+   "text_ja": "藤森照信設計の建物。",
+   "text_en": "Terunobu Fujimori's building.",
+   "best_ja": "初夏の緑",
+   "best_en": "Early-summer green",
+   "src": [
+    "https://www.omi8.com/spot/detail_1141.html"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "shinmachi-st",
+   "name_ja": "新町通り",
+   "name_en": "Shinmachi-dori",
+   "text_ja": "近江商人の屋敷が並ぶ通り。",
+   "text_en": "Street of Omi merchants' houses.",
+   "src": [
+    "https://www.omi8.com/course/detail_19.html"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-boat",
+   "text_ja": "「八幡堀めぐり」の舟（1,500円）。",
+   "text_en": "A canal boat ride (¥1,500).",
+   "src": [
+    "https://www.nap-camp.com/mag/123907"
+   ]
+  },
+  {
+   "id": "mh-nishikawa",
+   "text_ja": "旧西川家住宅（300円）。",
+   "text_en": "The Nishikawa residence (¥300).",
+   "src": [
+    "https://www.omi8.com/spot/detail_1034.html"
+   ]
+  },
+  {
+   "id": "mh-baum",
+   "text_ja": "ラコリーナで焼きたてバームクーヘン。",
+   "text_en": "Fresh baumkuchen at La Collina.",
+   "src": [
+    "https://www.omi8.com/spot/detail_1141.html"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-bus-o",
+   "text_ja": "JR近江八幡駅から旧市街へ「近江鉄道バス」で約10分。",
+   "text_en": "Ohmi Railway buses reach the old town in about 10 min.",
+   "src": [
+    "https://www.omi8.com/course/detail_2.html"
+   ]
+  },
+  {
+   "id": "acc-ropeway",
+   "text_ja": "八幡山へは「ロープウェー」で登れます。",
+   "text_en": "The ropeway saves the climb up Mt Hachiman.",
+   "src": [
+    "https://www.omi8.com/course/detail_2.html"
+   ]
+  }
+ ],
+ "media": {
+  "articles": [
+   {
+    "url": "https://www.omi8.com/course/detail_2.html",
+    "title": "【めぐりん】近江八幡の王道観光地へ",
+    "site": "近江八幡市観光物産協会",
+    "type": "media",
+    "why_ja": "八幡堀から水郷、ラコリーナまでを1日で回る公式モデルコース。",
+    "why_en": "Official one-day route from the canal to the water country and La Collina.",
+    "checked": "2026-12-30"
+   },
+   {
+    "url": "https://www.omi8.com/stories/detail_130.html",
+    "title": "親子で楽しむラ コリーナ完全攻略法",
+    "site": "近江八幡市観光物産協会",
+    "type": "media",
+    "why_ja": "子ども連れでラコリーナを回る順序と注意点。",
+    "why_en": "How to tour La Collina with children.",
+    "checked": "2026-12-30"
+   },
+   {
+    "url": "https://rurubu.jp/andmore/article/18453",
+    "title": "滋賀「ラコリーナ近江八幡」 メニューや楽しみ方",
+    "site": "るるぶ&more.",
+    "type": "media",
+    "why_ja": "ラコリーナの店舗とメニューの紹介。",
+    "why_en": "La Collina's shops and menus.",
+    "checked": "2026-12-30"
+   }
+  ]
+ },
+ "checked": "2026-12-30",
+ "status": "verified"
+}

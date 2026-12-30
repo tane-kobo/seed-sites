@@ -1,0 +1,211 @@
+{
+ "tagline_ja": "堂島川と土佐堀川に挟まれた中洲。赤れんがの中央公会堂、美術館が3つ、北浜の近代建築と老舗の菓子",
+ "tagline_en": "The river island between the Dojima and Tosabori: the red-brick Public Hall, three art museums, and Kitahama's 1910s–20s buildings and old confectioners",
+ "intro_ja": "中之島は、堂島川と土佐堀川に挟まれた東西約3kmの中洲です。東から中之島公園のバラ園、1918年の赤れんがの大阪市中央公会堂、1904年の府立中之島図書館、国宝の油滴天目茶碗のある東洋陶磁美術館、西に2022年開館の大阪中之島美術館と国立国際美術館が並びます。川の南の北浜には、1838年の適塾や大正の銀行ビルを使った菓子店・喫茶店が残ります。",
+ "intro_en": "Nakanoshima is a 3 km island between the Dojima and Tosabori rivers. From the east: the rose garden of Nakanoshima Park, the red-brick Central Public Hall (1918), the Nakanoshima Library (1904), the Museum of Oriental Ceramics with its National Treasure tea bowl, and in the west the Nakanoshima Museum of Art (2022) and the National Museum of Art. Across the river, Kitahama keeps Ogata Koan's 1838 school and pâtisseries and tearooms in 1910s–20s bank buildings.",
+ "known_for": [
+  "museums",
+  "history",
+  "culture",
+  "waterfront",
+  "business"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "calm",
+  "night": "quiet",
+  "best_time_ja": "バラの5月と10月、光のルネサンスの12月。美術館は月曜休みが多い",
+  "best_time_en": "Roses in May and October, lights in December; most museums close Mondays"
+ },
+ "stay_if_ja": [
+  "美術館と近代建築を歩いて回りたい",
+  "梅田にも淀屋橋にも歩ける、夜は静かな場所がいい"
+ ],
+ "stay_if_en": [
+  "Museums and heritage buildings on foot",
+  "Walking distance to Umeda and Yodoyabashi, quiet at night"
+ ],
+ "skip_if_ja": [
+  "夜の食べ歩き・飲み歩きが中心：夜は人通りが少なく、店は北新地か福島へ出ます"
+ ],
+ "skip_if_en": [
+  "Nightlife on the doorstep — evenings are quiet; go to Kitashinchi or Fukushima"
+ ],
+ "highlights": [
+  {
+   "id": "koukaidou",
+   "name_ja": "大阪市中央公会堂",
+   "name_en": "Osaka City Central Public Hall",
+   "type": "sight",
+   "desc_ja": "株の仲買人・岩本栄之助の寄付で1918年に完成した赤れんがの公会堂で、国の重要文化財。地下1階の展示室は無料、天井画のある特別室はガイドツアー（有料）で見られます。",
+   "desc_en": "A red-brick hall completed in 1918 with a stockbroker's donation, now an Important Cultural Property. The basement exhibition room is free; the Special Room with its painted ceiling is shown on paid guided tours.",
+   "mins": 40,
+   "cost_ja": "見学無料（特別室は有料のガイドツアー）",
+   "cost_en": "Free (Special Room on paid tours)",
+   "fee": 0,
+   "when_ja": "9:30〜21:30。第4火曜と12月28日〜1月4日は休み",
+   "when_en": "9:30–21:30; closed fourth Tuesday and 28 Dec–4 Jan",
+   "book": "no",
+   "tags": [
+    "stroller_ok",
+    "rainy_day"
+   ],
+   "commons_query": "Osaka City Central Public Hall",
+   "wikipedia_en": "Osaka City Central Public Hall",
+   "lat": 34.6925,
+   "lon": 135.5045
+  },
+  {
+   "id": "nakka",
+   "name_ja": "大阪中之島美術館",
+   "name_en": "Nakanoshima Museum of Art, Osaka",
+   "type": "culture",
+   "desc_ja": "2022年2月に開館した黒い箱の美術館。19世紀後半から今日までの美術とデザインを6,000点以上持ち、佐伯祐三、モディリアーニ、具体美術協会の吉原治良などが知られます。",
+   "desc_en": "The black-box museum opened in February 2022, holding over 6,000 works of art and design from the late 19th century on — Saeki Yuzo, Modigliani, Gutai leader Yoshihara Jiro.",
+   "mins": 90,
+   "cost_ja": "展覧会ごとに違います",
+   "cost_en": "Varies by exhibition",
+   "when_ja": "10:00〜17:00（入館16:30まで）、月曜休み（祝日なら翌平日）",
+   "when_en": "10:00–17:00 (last entry 16:30); closed Mondays (next weekday after a holiday)",
+   "book": "no",
+   "tags": [
+    "rainy_day",
+    "stroller_ok"
+   ],
+   "commons_query": "Nakanoshima Museum of Art Osaka",
+   "wikipedia_en": "Nakanoshima Museum of Art, Osaka",
+   "lat": 34.6915,
+   "lon": 135.492
+  },
+  {
+   "id": "moco",
+   "name_ja": "大阪市立東洋陶磁美術館",
+   "name_en": "Museum of Oriental Ceramics, Osaka",
+   "type": "culture",
+   "desc_ja": "住友グループから寄贈された安宅コレクションを記念して1982年に開館。国宝2件・重要文化財13件を持ち、2024年4月の改修で国宝「油滴天目茶碗」専用の展示ケースができました。",
+   "desc_en": "Opened in 1982 to house the Ataka Collection donated by the Sumitomo Group, with two National Treasures and 13 Important Cultural Properties; the April 2024 renovation added a dedicated case for the National Treasure oil-spot tenmoku bowl.",
+   "mins": 75,
+   "cost_ja": "展覧会ごとに違います（公式で確認）",
+   "cost_en": "Varies by exhibition (check official)",
+   "when_ja": "9:30〜17:00（入館16:30まで）、月曜休み（祝日なら翌日）",
+   "when_en": "9:30–17:00 (last entry 16:30); closed Mondays (next day after a holiday)",
+   "book": "no",
+   "tags": [
+    "rainy_day"
+   ],
+   "commons_query": "Museum of Oriental Ceramics Osaka",
+   "wikipedia_en": "Museum of Oriental Ceramics, Osaka",
+   "lat": 34.6932,
+   "lon": 135.5052
+  },
+  {
+   "id": "library",
+   "name_ja": "大阪府立中之島図書館",
+   "name_en": "Osaka Prefectural Nakanoshima Library",
+   "type": "sight",
+   "desc_ja": "住友家の寄付で1904年に「大阪図書館」として開館。コリント式の円柱と、中央ホールの木の大階段とドーム。建物は1974年に国の重要文化財。",
+   "desc_en": "Opened in 1904 as the Osaka Library with a Sumitomo donation: Corinthian columns, a dome and a wooden grand staircase in the central hall; an Important Cultural Property since 1974.",
+   "mins": 30,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "月〜金9:00〜20:00、土9:00〜17:00。日曜・祝日休み",
+   "when_en": "Mon–Fri 9:00–20:00, Sat 9:00–17:00; closed Sun and holidays",
+   "book": "no",
+   "tags": [
+    "rainy_day"
+   ],
+   "commons_query": "Osaka Prefectural Nakanoshima Library",
+   "wikipedia_en": "Osaka Prefectural Nakanoshima Library",
+   "lat": 34.6929,
+   "lon": 135.5025
+  },
+  {
+   "id": "tekijuku",
+   "name_ja": "適塾",
+   "name_en": "Tekijuku",
+   "type": "culture",
+   "desc_ja": "緒方洪庵が1838年に開いた蘭学塾で、福沢諭吉らが学びました。町家の建物が残る国の史跡・重要文化財です。",
+   "desc_en": "Ogata Koan's school of Dutch learning, opened in 1838, where Fukuzawa Yukichi studied. The surviving merchant house is a National Historic Site and Important Cultural Property.",
+   "mins": 40,
+   "cost_ja": "一般400円の掲載（公式で確認）",
+   "cost_en": "Adults ¥400 per recent listing (check official)",
+   "fee": 400,
+   "when_ja": "10:00〜16:00、月曜休みの掲載",
+   "when_en": "10:00–16:00; listed as closed Mondays",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Tekijuku Osaka",
+   "wikipedia_en": "Tekijuku",
+   "lat": 34.6907,
+   "lon": 135.5045
+  },
+  {
+   "id": "park",
+   "name_ja": "中之島公園とバラ園",
+   "name_en": "Nakanoshima Park rose garden",
+   "type": "nature",
+   "desc_ja": "中洲の東の端の公園。バラ園の春バラは5月、秋バラは10月。12月は「光のルネサンス」の会場になります。",
+   "desc_en": "The park at the island's eastern tip; spring roses in May, autumn roses in October, and the OSAKA Hikari Renaissance light festival in December.",
+   "mins": 40,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
+   "commons_query": "Nakanoshima Park rose garden",
+   "wikipedia_en": "Nakanoshima Park",
+   "lat": 34.6935,
+   "lon": 135.5085
+  }
+ ],
+ "half_day": [
+  1,
+  0,
+  2,
+  5,
+  4
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   2500
+  ],
+  "dinner": [
+   3000,
+   8000
+  ],
+  "drink": [
+   600,
+   1200
+  ],
+  "cafe": [
+   700,
+   2400
+  ]
+ },
+ "local_take_ja": "地元の人は、北浜の五感でお菓子、菊壽堂義信の高麗餅（平日だけ）を買い、中之島公園の川沿いのベンチで休みます。美術館は月曜休みが多いので、週の初めは北浜の建物めぐりに。",
+ "local_take_en": "Locals pick up cakes at Gokan in Kitahama or Kikujudo's koraimochi (weekdays only) and rest on the riverside benches of Nakanoshima Park. Museums close on Mondays, so start the week with Kitahama's buildings instead.",
+ "good_to_know_ja": [
+  "最寄りは四つ橋線の肥後橋、御堂筋線・京阪の淀屋橋、京阪中之島線の渡辺橋・大江橋・なにわ橋、堺筋線・京阪の北浜",
+  "美術館の多くは月曜休み（祝日なら翌日）"
+ ],
+ "good_to_know_en": [
+  "Stations: Higobashi (Yotsubashi Line), Yodoyabashi (Midosuji, Keihan), Watanabebashi/Oebashi/Naniwabashi (Keihan Nakanoshima Line), Kitahama (Sakaisuji, Keihan)",
+  "Most museums close on Mondays (next day after a holiday)"
+ ],
+ "sources": [
+  "https://osaka-info.jp/spot/osaka-central-public-hall/",
+  "https://www.museum.or.jp/museum/17870",
+  "https://www.museum.or.jp/museum/5361",
+  "https://bijutsutecho.com/magazine/news/exhibition/28443",
+  "https://www.pref.osaka.lg.jp/shisetsu/o180090/shisetsu_000007.html",
+  "https://www.tekijuku.osaka-u.ac.jp/ja/event/img/2026_tokubetsutenji.pdf",
+  "https://www.city.osaka.lg.jp/hodoshiryo/cmsfiles/contents/0000687/687506/rune.pdf"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

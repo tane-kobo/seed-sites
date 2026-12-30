@@ -1,0 +1,139 @@
+{
+ "tagline_ja": "日本の磁器が始まった町。1616年に陶石が見つかった泉山磁石場、焼き物の坂道、磁器の鳥居、GWの有田陶器市",
+ "tagline_en": "Where Japanese porcelain began: the Izumiyama quarry where porcelain stone was found in 1616, sloping streets of potteries, a porcelain torii and the Golden Week pottery fair",
+ "intro_ja": "有田は佐賀県西部の焼き物の町です。1616年、李参平らが泉山で陶石を見つけ、日本で初めて磁器を焼いたとされます。JR有田駅から上有田駅までの谷あいの道に窯元と商家が並び、陶山神社には磁器の大鳥居。毎年4月29日〜5月5日の有田陶器市には約400の店が並びます。",
+ "intro_en": "Arita in western Saga is a pottery town. In 1616 Yi Sam-pyeong and his group are said to have found porcelain stone at Izumiyama and fired Japan's first porcelain. Kilns and merchant houses line the valley road between Arita and Kami-Arita stations, Toyama Shrine has a porcelain torii, and every 29 April–5 May about 400 stalls set up for the Arita Ceramic Fair.",
+ "known_for": [
+  "crafts",
+  "heritage",
+  "shopping"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "slow",
+  "night": "quiet",
+  "best_time_ja": "有田陶器市の4月29日〜5月5日（混む）、静かに見るなら平日",
+  "best_time_en": "The ceramic fair on 29 April–5 May (crowded); weekdays for quiet browsing"
+ },
+ "stay_if_ja": [
+  "有田陶器市の朝から歩きたい"
+ ],
+ "stay_if_en": [
+  "Hitting the ceramic fair from early morning"
+ ],
+ "skip_if_ja": [
+  "夜の食事や飲み屋を楽しみたい：夜は静か"
+ ],
+ "skip_if_en": [
+  "Looking for evening dining and bars — nights are quiet"
+ ],
+ "highlights": [
+  {
+   "id": "izumiyama",
+   "name_ja": "泉山磁石場",
+   "name_en": "Izumiyama Quarry",
+   "type": "culture",
+   "desc_ja": "1616年に李参平（日本名・金ケ江三兵衛）らが陶石を見つけた場所とされ、日本の磁器の始まりの地。山が白く削られた跡が残ります。今はほとんど採掘されていません。",
+   "desc_en": "Where Yi Sam-pyeong (Kanagae Sanbei) and his potters are said to have found porcelain stone in 1616 — the birthplace of Japanese porcelain. The mountain is left carved white; little is quarried now.",
+   "mins": 20,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "昼",
+   "when_en": "Daytime",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Izumiyama quarry Arita",
+   "wikipedia_en": "Arita, Saga",
+   "lat": 33.1915,
+   "lon": 129.9083
+  },
+  {
+   "id": "kcm",
+   "name_ja": "佐賀県立九州陶磁文化館",
+   "name_en": "Kyushu Ceramic Museum",
+   "type": "museum",
+   "desc_ja": "肥前の陶磁器を中心に展示する県立の美術館。常設は無料（特別企画展は有料）。",
+   "desc_en": "The prefectural museum of Hizen ceramics; the permanent collection is free (special shows charged).",
+   "mins": 60,
+   "cost_ja": "無料（特別企画展は有料）",
+   "cost_en": "Free (special shows charged)",
+   "fee": 0,
+   "when_ja": "月曜休み（祝日は開館）、12月29〜31日休み",
+   "when_en": "Closed Mondays (open on holidays) and 29–31 December",
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "rain_ok"
+   ],
+   "commons_query": "Kyushu Ceramic Museum",
+   "wikipedia_en": "Kyushu Ceramic Museum",
+   "lat": 33.179,
+   "lon": 129.8807
+  },
+  {
+   "id": "toyama",
+   "name_ja": "陶山神社",
+   "name_en": "Toyama Shrine",
+   "type": "shrine",
+   "desc_ja": "焼き物の町らしく、磁器でできた大鳥居や狛犬がある神社。",
+   "desc_en": "A shrine with a large porcelain torii and porcelain guardian dogs.",
+   "mins": 20,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "昼",
+   "when_en": "Daytime",
+   "book": "no",
+   "tags": [],
+   "commons_query": "Toyama Shrine Arita",
+   "wikipedia_en": "Arita, Saga",
+   "lat": 33.1889,
+   "lon": 129.8994
+  }
+ ],
+ "half_day": [
+  1,
+  0,
+  2
+ ],
+ "budget": {
+  "lunch": [
+   1200,
+   2500
+  ],
+  "dinner": [
+   2000,
+   4000
+  ],
+  "drink": [
+   500,
+   800
+  ],
+  "cafe": [
+   500,
+   900
+  ]
+ },
+ "local_take_ja": "有田陶器市の期間は早朝から人出が多く、上有田駅側から有田駅側へ坂を下る順路が歩きやすくなります。窯元の店で作り手から話を聞けるのは、陶器市の期間より平日です。昼食はごどうふを出す店が駅の周辺にあります。",
+ "local_take_en": "During the ceramic fair crowds build from early morning; walking downhill from the Kami-Arita end towards Arita Station is the easier direction. Conversations with makers in kiln shops are more likely on weekdays than during the fair. Godofu is served near the station.",
+ "good_to_know_ja": [
+  "有田陶器市は無料。期間中は有田町生涯学習センターとアリタセラからシャトルバス（1日500円）",
+  "泉山磁石場は上有田駅寄り、九州陶磁文化館は有田駅寄り"
+ ],
+ "good_to_know_en": [
+  "The ceramic fair is free; shuttle buses (¥500/day) run from the lifelong-learning centre and Arita Sera",
+  "Izumiyama is at the Kami-Arita end; the Kyushu Ceramic Museum is near Arita Station"
+ ],
+ "sources": [
+  "https://rurubu.jp/andmore/spot/20001770",
+  "https://tabi-mag.jp/arita-toukifes/",
+  "https://www.mlit.go.jp/tagengo-db/R2-01931.html",
+  "https://www.qsr.mlit.go.jp/suishin/story2019/06_7.html",
+  "https://www.ana.co.jp/ja/us/japan-travel-planner/saga/0000002.html",
+  "https://rurubu.jp/andmore/spot/80039098",
+  "https://www.pref.saga.lg.jp/kiji003116658/3_116658_371795_up_6pgkqi4m.pdf"
+ ],
+ "checked": "2026-12-30",
+ "status": "verified"
+}

@@ -1,0 +1,706 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "駅の西が上野公園（博物館・美術館・動物園・不忍池）、南がアメ横と御徒町、北西へ歩くと谷中・根津・千駄木の古い町。",
+  "とんかつの老舗ぽん多本家、どら焼きのうさぎや、あんみつのみはし、寄席の鈴本演芸場が駅から歩ける範囲にあります。",
+  "博物館・美術館・動物園の多くが月曜休み。桜は3月下旬、根津神社のつつじは4月、湯島天神の梅は2〜3月です。"
+ ],
+ "town_en": [
+  "West of the station is Ueno Park — museums, galleries, the zoo and Shinobazu Pond; south are Ameyoko and Okachimachi; walk northwest and you reach the old streets of Yanaka, Nezu and Sendagi.",
+  "Within walking distance: the old tonkatsu house Ponta Honke, Usagiya's dorayaki, Mihashi's anmitsu and the Suzumoto rakugo hall.",
+  "Most museums, galleries and the zoo close on Mondays. Cherry blossom is late March, Nezu Shrine's azaleas April, Yushima Tenjin's plums February–March."
+ ],
+ "sight_notes": {
+  "tnm": {
+   "tip_ja": "総合文化展は一般1,000円、大学生500円、高校生以下・70歳以上は無料。金・土曜は20時まで開いています。",
+   "tip_en": "The permanent galleries cost ¥1,000 (students ¥500; free under 18 and over 70) and stay open to 20:00 on Fridays and Saturdays.",
+   "miss_ja": "月曜休館（祝日なら翌平日）。12月26〜31日も休館。",
+   "miss_en": "Closed Mondays (next weekday if a holiday) and 26–31 December.",
+   "src": [
+    "https://www.tokyoartbeat.com/venue/1DC8EF86"
+   ]
+  },
+  "zoo": {
+   "tip_ja": "一般600円、65歳以上300円、中学生200円、小学生以下は無料。入園は16時まで。",
+   "tip_en": "¥600 adults, ¥300 over 65, ¥200 junior high, free for younger children; last entry 16:00.",
+   "miss_ja": "月曜休園（祝日なら翌日）。",
+   "miss_en": "Closed Mondays (Tuesday if Monday is a holiday).",
+   "src": [
+    "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260917_15_06"
+   ]
+  },
+  "uenopark": {
+   "tip_ja": "桜の見頃は3月下旬で、うえの桜まつりは2026年は3月14日〜4月5日。休日は大変混みます。23時〜5時は立ち入り禁止。",
+   "tip_en": "Cherry blossom peaks in late March; the Ueno Sakura Festival ran 14 March–5 April 2026 and weekends are packed. The park is closed 23:00–5:00.",
+   "combo_ja": "国立西洋美術館は金・土曜20時まで。東京都美術館は第1・3月曜休館。",
+   "combo_en": "The National Museum of Western Art stays open to 20:00 Fri–Sat; the Tokyo Metropolitan Art Museum closes 1st and 3rd Mondays.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/20001135",
+    "https://summer.walkerplus.com/odekake/detail/ar0313s65894/data.html",
+    "https://summer.walkerplus.com/odekake/detail/ar0313s553736/data.html"
+   ]
+  },
+  "yanaka": {
+   "tip_ja": "日暮里駅から谷中霊園の横を通って「夕やけだんだん」の階段を下りると商店街。約60〜70店、全長約170m。",
+   "tip_en": "From Nippori Station, walk past Yanaka Cemetery and down the Yuyake Dandan steps into the street of 60–70 shops, about 170 m long.",
+   "combo_ja": "かき氷のひみつ堂（谷中3-11-18）は月曜休み（11〜6月は火曜も休みの掲載）。",
+   "combo_en": "Himitsudo's shaved ice (Yanaka 3-11-18) closes Mondays (listed also Tuesdays Nov–Jun).",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/13072/",
+    "https://www.jal.co.jp/ja-jp/ontrip/tokyo/17653736.html"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "suzumoto",
+   "band": "walk",
+   "name_ja": "鈴本演芸場",
+   "name_en": "Suzumoto Engeijo",
+   "kind_label_ja": "落語の寄席",
+   "kind_label_en": "Rakugo hall",
+   "lat": 35.709,
+   "lon": 139.7735,
+   "min": 8,
+   "what_ja": "上野の寄席。昼の部と夜の部があり、途中から入れます。未就学児は入れません。",
+   "what_en": "Ueno's rakugo variety hall, with afternoon and evening shows you can join midway; no preschool children.",
+   "do_ja": [
+    "落語・漫才・紙切り",
+    "昼の部か夜の部"
+   ],
+   "do_en": [
+    "Rakugo, manzai and paper-cutting",
+    "Afternoon or evening programme"
+   ],
+   "route_ja": "JR上野駅・御徒町駅から徒歩、中央通り沿い",
+   "route_en": "On foot from JR Ueno or Okachimachi, on Chuo-dori",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "昼の部12:00開演、夜の部16:30開演の掲載",
+   "last_en": "Listed afternoon from 12:00, evening from 16:30",
+   "cost_ja": "一般3,000円（2024年の掲載）",
+   "cost_en": "¥3,000 (2024 listing)",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://lp.p.pia.jp/event/stage/358090/index.html"
+   ],
+   "yen": 3000
+  },
+  {
+   "id": "yushima",
+   "band": "walk",
+   "name_ja": "湯島天神",
+   "name_en": "Yushima Tenjin",
+   "kind_label_ja": "梅の天神さま",
+   "kind_label_en": "Plum-blossom shrine",
+   "lat": 35.7076,
+   "lon": 139.768,
+   "min": 15,
+   "what_ja": "学問の神様の天神。2〜3月の梅まつりに白梅が咲きます。",
+   "what_en": "The shrine to the god of learning, white with plum blossom during its February–March festival.",
+   "do_ja": [
+    "梅を見る",
+    "絵馬の並ぶ境内"
+   ],
+   "do_en": [
+    "See the plum trees",
+    "Rows of wish plaques"
+   ],
+   "route_ja": "JR御徒町駅北口から徒歩8分、または東京メトロ千代田線 湯島駅3番出口から徒歩3分",
+   "route_en": "8 min on foot from JR Okachimachi north exit, or 3 min from Exit 3 of Yushima Station (Chiyoda Line)",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "境内は無料",
+   "last_en": "Grounds free",
+   "cost_ja": "宝物殿は大人300円（梅まつり期間）",
+   "cost_en": "Treasure hall ¥300 during the festival",
+   "season_ja": "2月中旬〜3月上旬",
+   "season_en": "Mid-February–early March",
+   "src": [
+    "https://www.city.bunkyo.lg.jp/bunka/kanko/event/matsuri/ume.html",
+    "https://matcha-jp.com/jp/23606"
+   ],
+   "yen": 0
+  },
+  {
+   "id": "nezu",
+   "band": "walk",
+   "name_ja": "根津神社",
+   "name_en": "Nezu Shrine",
+   "kind_label_ja": "つつじの神社",
+   "kind_label_en": "Azalea shrine",
+   "lat": 35.7202,
+   "lon": 139.7607,
+   "min": 25,
+   "what_ja": "つつじ苑に100種・約3,000株。4月の文京つつじまつりには例年4月中旬が見頃。",
+   "what_en": "Its azalea garden holds some 3,000 plants of 100 varieties, peaking around mid-April during the Bunkyo Azalea Festival.",
+   "do_ja": [
+    "つつじ苑",
+    "朱の鳥居が続く小道"
+   ],
+   "do_en": [
+    "The azalea garden",
+    "A path of vermilion torii"
+   ],
+   "route_ja": "東京メトロ千代田線 根津駅・千駄木駅から徒歩5分（上野公園から歩いても行けます）",
+   "route_en": "5 min on foot from Nezu or Sendagi stations (Chiyoda Line); walkable from Ueno Park",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "つつじ苑は9:00〜17:30（まつり期間）",
+   "last_en": "Azalea garden 9:00–17:30 during the festival",
+   "cost_ja": "つつじ苑は寄進料500〜1,000円（日程で変わる）",
+   "cost_en": "Azalea garden ¥500–1,000 depending on the day",
+   "season_ja": "4月",
+   "season_en": "April",
+   "src": [
+    "https://www.city.bunkyo.lg.jp/bunka/kanko/event/matsuri/tutuji.html",
+    "https://www.gotokyo.org/jp/spot/ev186/index.html"
+   ],
+   "yen": 500
+  },
+  {
+   "id": "asakusa",
+   "band": "30",
+   "name_ja": "浅草",
+   "name_en": "Asakusa",
+   "kind_label_ja": "下町と浅草寺",
+   "kind_label_en": "Old town and Sensoji",
+   "lat": 35.7148,
+   "lon": 139.7967,
+   "min": 5,
+   "what_ja": "銀座線で1本。詳しくは浅草のページへ。",
+   "what_en": "One hop on the Ginza Line — see the Asakusa page.",
+   "do_ja": [
+    "浅草寺",
+    "仲見世"
+   ],
+   "do_en": [
+    "Sensoji",
+    "Nakamise"
+   ],
+   "route_ja": "東京メトロ銀座線で上野から浅草まで約5分",
+   "route_en": "Ginza Line from Ueno to Asakusa, about 5 min",
+   "freq_ja": "数分ごと",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "メトロの運賃のみ",
+   "cost_en": "Metro fare only",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://matcha-jp.com/jp/1024",
+    "https://ekitan.com/transit/fare/sf-1627/st-1491"
+   ],
+   "area": "asakusa"
+  },
+  {
+   "id": "kahaku",
+   "band": "walk",
+   "name_ja": "国立科学博物館",
+   "name_en": "National Museum of Nature and Science",
+   "kind_label_ja": "自然と科学の博物館",
+   "kind_label_en": "Science museum",
+   "lat": 35.7163,
+   "lon": 139.7764,
+   "min": 5,
+   "what_ja": "恐竜の骨格や日本の自然史の展示。高校生以下は無料。",
+   "what_en": "Dinosaur skeletons and Japan's natural history; free for under-18s.",
+   "do_ja": [
+    "地球館の恐竜",
+    "日本館の建物"
+   ],
+   "do_en": [
+    "Dinosaurs in the Global Gallery",
+    "The Japan Gallery building"
+   ],
+   "route_ja": "JR上野駅公園口から徒歩5分",
+   "route_en": "5 min on foot from JR Ueno Park exit",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "9:00〜17:00（入館16:30まで）。月曜休館、12月28日〜1月1日休館。金・土の夜間開館は休止中",
+   "last_en": "9:00–17:00 (last entry 16:30); closed Mondays and 28 Dec–1 Jan; Friday/Saturday late opening suspended",
+   "cost_ja": "一般・大学生630円、高校生以下無料",
+   "cost_en": "¥630; free under 18",
+   "season_ja": "雨の日に",
+   "season_en": "Good on rainy days",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s03560/data.html",
+    "https://web.kahaku.go.jp/userguide/access/pamphlet/download/guide_jp_2.pdf"
+   ],
+   "yen": 630
+  }
+ ],
+ "food": [
+  {
+   "id": "tonkatsu",
+   "name_ja": "上野のとんかつ・カツレツ",
+   "name_en": "Ueno tonkatsu",
+   "what_ja": "上野・御徒町はとんかつの老舗が集まる町。ぽん多本家はカツレツの店。",
+   "what_en": "Ueno and Okachimachi are home to old tonkatsu houses; Ponta Honke serves katsuretsu.",
+   "order_ja": "カツレツ",
+   "order_en": "Katsuretsu",
+   "where_ja": "ぽん多本家（上野3-23-3）",
+   "where_en": "Ponta Honke",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://savorjapan.com/0006082532/menus",
+    "https://hitosara.com/0006082532/"
+   ]
+  },
+  {
+   "id": "dorayaki",
+   "name_ja": "うさぎやのどら焼き",
+   "name_en": "Usagiya dorayaki",
+   "what_ja": "1913年創業の和菓子店。どら焼きは昭和初期から。",
+   "what_en": "A confectioner founded in 1913, making dorayaki since the early Showa era.",
+   "order_ja": "どらやき",
+   "order_en": "Dorayaki",
+   "where_ja": "うさぎや（上野1-10-10）",
+   "where_en": "Usagiya",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14629/",
+    "https://intojapanwaraku.com/travel/218653/"
+   ]
+  },
+  {
+   "id": "anmitsu",
+   "name_ja": "あんみつ",
+   "name_en": "Anmitsu",
+   "what_ja": "寒天・あんこ・黒蜜の甘味。不忍口の近くのみはしで。",
+   "what_en": "Agar jelly, red-bean paste and black syrup, at Mihashi near the Shinobazu exit.",
+   "order_ja": "「クリームあんみつ」（760円の掲載）",
+   "order_en": "Cream anmitsu (listed ¥760)",
+   "where_ja": "みはし上野本店",
+   "where_en": "Mihashi Ueno main shop",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.enjoytokyo.jp/spot/l_20005489/",
+    "https://www.mapple.net/article/67683/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "ponta",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "ぽん多本家",
+   "name_en": "Ponta Honke",
+   "why_ja": "上野の老舗のカツレツの店。",
+   "why_en": "An old katsuretsu house in Ueno.",
+   "order_ja": "カツレツ",
+   "order_en": "Katsuretsu",
+   "hours_ja": "火〜土 11:00〜14:00、16:30〜20:00（日祝の夜は16:00から）",
+   "hours_en": "Tue–Sat 11:00–14:00 and 16:30–20:00 (Sun/holiday evenings from 16:00)",
+   "closed_ja": "月曜",
+   "closed_en": "Mondays",
+   "station_ja": "JR御徒町駅から徒歩（上野3-23-3）",
+   "station_en": "On foot from JR Okachimachi",
+   "checked": "2026-12-30",
+   "src": [
+    "https://savorjapan.com/0006082532/menus",
+    "https://hitosara.com/0006082532/"
+   ]
+  },
+  {
+   "id": "usagiya",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "うさぎや",
+   "name_en": "Usagiya",
+   "why_ja": "1913年創業。16時以降のどら焼きは予約が必要という案内も。",
+   "why_en": "Founded 1913; one listing says dorayaki after 16:00 need reserving.",
+   "order_ja": "どらやき",
+   "order_en": "Dorayaki",
+   "hours_ja": "9:00〜18:00",
+   "hours_en": "9:00–18:00",
+   "closed_ja": "水曜",
+   "closed_en": "Wednesdays",
+   "station_ja": "JR御徒町駅から徒歩（上野1-10-10）",
+   "station_en": "On foot from JR Okachimachi",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14629/",
+    "https://retty.me/restaurant/100000009976/"
+   ]
+  },
+  {
+   "id": "mihashi",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "あんみつ みはし 上野本店",
+   "name_en": "Mihashi",
+   "why_ja": "不忍口から3分のあんみつの店。",
+   "why_en": "An anmitsu house 3 min from the Shinobazu exit.",
+   "order_ja": "クリームあんみつ",
+   "order_en": "Cream anmitsu",
+   "hours_ja": "10:30〜21:00（土日は19:30まで）の掲載",
+   "hours_en": "Listed 10:30–21:00 (to 19:30 weekends)",
+   "closed_ja": "1月1日",
+   "closed_en": "1 January",
+   "station_ja": "JR上野駅不忍口から徒歩約3分（上野4-9-7）",
+   "station_en": "About 3 min from JR Ueno Shinobazu exit",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.enjoytokyo.jp/spot/l_20005489/",
+    "https://www.mapple.net/article/67683/"
+   ]
+  },
+  {
+   "id": "kojo",
+   "type": "shop",
+   "cat": "cafe",
+   "name_ja": "古城",
+   "name_en": "Kojo",
+   "why_ja": "1963年開店の、駅近くの地下の純喫茶。",
+   "why_en": "A basement kissaten opened in 1963.",
+   "order_ja": "コーヒーと喫茶の軽食",
+   "order_en": "Coffee and kissaten snacks",
+   "hours_ja": "9:00〜20:00",
+   "hours_en": "9:00–20:00",
+   "closed_ja": "日曜",
+   "closed_en": "Sundays",
+   "station_ja": "上野駅から徒歩約3分（東上野3-39-10 B1）",
+   "station_en": "About 3 min from Ueno Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://tabelog.com/tokyo/A1311/A131101/13016742/",
+    "https://kinarino.jp/cat8/36917"
+   ]
+  },
+  {
+   "id": "himitsudo",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "ひみつ堂",
+   "name_en": "Himitsudo",
+   "why_ja": "谷中の天然氷のかき氷の店。",
+   "why_en": "A Yanaka shaved-ice shop.",
+   "order_ja": "かき氷",
+   "order_en": "Kakigori",
+   "hours_ja": "10時ごろ〜18時ごろ（曜日により19時）",
+   "hours_en": "About 10:00–18:00 (19:00 some days)",
+   "closed_ja": "月曜（11〜6月は火曜も）",
+   "closed_en": "Mondays (also Tuesdays Nov–Jun)",
+   "station_ja": "日暮里駅から谷中銀座方面（谷中3-11-18）",
+   "station_en": "Toward Yanaka Ginza from Nippori",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.jal.co.jp/ja-jp/ontrip/tokyo/17653736.html"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "ume",
+   "months": [
+    2,
+    3
+   ],
+   "name_ja": "湯島天神 梅まつり",
+   "name_en": "Yushima Tenjin plum festival",
+   "when_ja": "2月上旬〜3月上旬（2026年は2月8日〜3月8日）",
+   "when_en": "Early February–early March (8 Feb–8 Mar 2026)",
+   "what_ja": "境内の梅の見頃は2月中旬〜3月上旬。",
+   "what_en": "Peak bloom mid-February to early March.",
+   "src": [
+    "https://www.city.bunkyo.lg.jp/bunka/kanko/event/matsuri/ume.html"
+   ]
+  },
+  {
+   "id": "sakura",
+   "months": [
+    3,
+    4
+   ],
+   "name_ja": "うえの桜まつり",
+   "name_en": "Ueno Sakura Festival",
+   "when_ja": "3月中旬〜4月上旬（見頃は3月下旬）",
+   "when_en": "Mid-March–early April (peak late March)",
+   "what_ja": "休日は大変混みます。",
+   "what_en": "Extremely crowded at weekends.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/20001135"
+   ]
+  },
+  {
+   "id": "tsutsuji",
+   "months": [
+    4
+   ],
+   "name_ja": "文京つつじまつり（根津神社）",
+   "name_en": "Bunkyo Azalea Festival, Nezu Shrine",
+   "when_ja": "4月1〜30日（見頃は4月中旬）",
+   "when_en": "1–30 April (peak mid-April)",
+   "what_ja": "100種・約3,000株。つつじ苑は寄進料500〜1,000円。",
+   "what_en": "About 3,000 plants; ¥500–1,000 entry to the azalea garden.",
+   "src": [
+    "https://www.city.bunkyo.lg.jp/bunka/kanko/event/matsuri/tutuji.html"
+   ]
+  },
+  {
+   "id": "ameyoko-m",
+   "months": [
+    12
+   ],
+   "name_ja": "アメ横の年末の買い出し",
+   "name_en": "Ameyoko year-end shopping",
+   "when_ja": "12月下旬",
+   "when_en": "Late December",
+   "what_ja": "1970年代から続く年末の風物詩。正月の食材を求める人で通りが埋まります。",
+   "what_en": "A tradition since the 1970s: the street fills with people buying New Year food.",
+   "src": [
+    "https://banzokubiology.com/ameyoko-nenmatsu-konzatsu/",
+    "https://www.mlit.go.jp/tagengo-db/en/R1-00099.html"
+   ]
+  },
+  {
+   "id": "nenmatsu",
+   "months": [
+    12
+   ],
+   "name_ja": "東博の年末休館",
+   "name_en": "Tokyo National Museum year-end closure",
+   "when_ja": "12月26〜31日",
+   "when_en": "26–31 December",
+   "what_ja": "1月1日から開館します。",
+   "what_en": "Reopens on 1 January.",
+   "src": [
+    "https://www.tokyoartbeat.com/venue/1DC8EF86"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "monday",
+   "text_ja": "東京国立博物館・国立西洋美術館・上野動物園は月曜休み（祝日なら翌日）。月曜に上野の文化施設をまとめて回るのは難しい日です。",
+   "text_en": "Tokyo National Museum, the Western Art museum and the zoo all close on Mondays (next day after a holiday) — avoid Monday for a museum day.",
+   "src": [
+    "https://www.tokyoartbeat.com/venue/1DC8EF86",
+    "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260917_15_06",
+    "https://summer.walkerplus.com/odekake/detail/ar0313s65894/data.html"
+   ]
+  },
+  {
+   "id": "usagiya",
+   "text_ja": "うさぎやは水曜休み。16時以降のどら焼きは予約が必要という案内があります。",
+   "text_en": "Usagiya closes on Wednesdays; one listing says dorayaki after 16:00 must be reserved.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14629/"
+   ]
+  },
+  {
+   "id": "park-night",
+   "text_ja": "上野公園は23時〜5時は立ち入り禁止。",
+   "text_en": "Ueno Park is closed to the public from 23:00 to 5:00.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/20001135"
+   ]
+  },
+  {
+   "id": "ameyoko-dec",
+   "text_ja": "アメ横は12月下旬、正月の買い出しで大混雑します。店はおおむね10時ごろ〜19〜20時ごろで、大みそかも営業する店が多い。",
+   "text_en": "Ameyoko is jammed with New Year shoppers in late December; shops run roughly 10:00 to 19:00–20:00 and most stay open on New Year's Eve.",
+   "src": [
+    "https://banzokubiology.com/ameyoko-nenmatsu-konzatsu/",
+    "https://www.mlit.go.jp/tagengo-db/en/R1-00099.html"
+   ]
+  },
+  {
+   "id": "zoo-entry",
+   "text_ja": "上野動物園の入園は16時まで（閉園17時）。",
+   "text_en": "Zoo entry stops at 16:00 (closes 17:00).",
+   "src": [
+    "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260917_15_06"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "museum",
+   "kind": "full",
+   "title_ja": "博物館と下町の1日",
+   "title_en": "Museums and old streets in a day",
+   "steps": [
+    {
+     "t": "9:30",
+     "x_ja": "東京国立博物館の総合文化展",
+     "x_en": "Tokyo National Museum permanent galleries"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "御徒町のぽん多本家でカツレツ（月曜休み）",
+     "x_en": "Katsuretsu at Ponta Honke (closed Mon)"
+    },
+    {
+     "t": "13:30",
+     "x_ja": "うさぎやでどら焼きを買う（水曜休み）",
+     "x_en": "Dorayaki from Usagiya (closed Wed)"
+    },
+    {
+     "t": "14:30",
+     "x_ja": "日暮里から夕やけだんだんを下りて谷中銀座",
+     "x_en": "From Nippori down the Yuyake Dandan steps to Yanaka Ginza"
+    },
+    {
+     "t": "16:30",
+     "x_ja": "鈴本演芸場の夜の部（16:30開演）",
+     "x_en": "Evening show at Suzumoto (from 16:30)"
+    }
+   ],
+   "src": [
+    "https://www.tokyoartbeat.com/venue/1DC8EF86",
+    "https://savorjapan.com/0006082532/menus",
+    "https://www.gltjp.com/ja/directory/item/14629/",
+    "https://www.gltjp.com/ja/directory/item/13072/",
+    "https://lp.p.pia.jp/event/stage/358090/index.html"
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "kids",
+   "title_ja": "子ども連れの上野",
+   "title_en": "Ueno with kids",
+   "steps": [
+    {
+     "t": "9:30",
+     "x_ja": "上野動物園（小学生以下無料）",
+     "x_en": "Ueno Zoo (free for primary-age and under)"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "みはしであんみつ",
+     "x_en": "Anmitsu at Mihashi"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "東京国立博物館（高校生以下無料）",
+     "x_en": "Tokyo National Museum (free under 18)"
+    }
+   ],
+   "src": [
+    "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260917_15_06",
+    "https://www.enjoytokyo.jp/spot/l_20005489/",
+    "https://www.tokyoartbeat.com/venue/1DC8EF86"
+   ]
+  },
+  {
+   "id": "night",
+   "kind": "night",
+   "title_ja": "金曜・土曜の夜の上野",
+   "title_en": "Ueno on a Friday or Saturday evening",
+   "steps": [
+    {
+     "t": "17:00",
+     "x_ja": "東京国立博物館（金・土は20時まで）",
+     "x_en": "Tokyo National Museum (open to 20:00 Fri–Sat)"
+    },
+    {
+     "t": "18:00",
+     "x_ja": "国立西洋美術館の常設展（金・土は20時まで）",
+     "x_en": "Western Art museum permanent collection (to 20:00 Fri–Sat)"
+    },
+    {
+     "t": "19:30",
+     "x_ja": "みはし上野本店であんみつ（平日21時まで）",
+     "x_en": "Anmitsu at Mihashi (to 21:00 weekdays)"
+    }
+   ],
+   "src": [
+    "https://www.tokyoartbeat.com/venue/1DC8EF86",
+    "https://summer.walkerplus.com/odekake/detail/ar0313s65894/data.html",
+    "https://www.enjoytokyo.jp/spot/l_20005489/"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "dandan",
+   "name_ja": "夕やけだんだん",
+   "name_en": "Yuyake Dandan steps",
+   "text_ja": "谷中銀座を見下ろす階段。夕焼けの名所。",
+   "text_en": "Steps overlooking Yanaka Ginza, known for sunsets.",
+   "best_ja": "夕方",
+   "best_en": "Sunset",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/13072/"
+   ]
+  },
+  {
+   "id": "sakura-v",
+   "name_ja": "上野公園の桜並木",
+   "name_en": "Ueno Park cherry avenue",
+   "text_ja": "公園の通りを覆う桜。",
+   "text_en": "Cherry trees arching over the park's main walk.",
+   "best_ja": "3月下旬の平日の朝",
+   "best_en": "Weekday mornings in late March",
+   "src": [
+    "https://rurubu.jp/andmore/spot/20001135"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-dandan",
+   "text_ja": "谷中銀座へは日暮里側から「夕やけだんだん」の階段を下ります。ベビーカーや車いすは、階段を避けて千駄木側から入ると楽です。",
+   "text_en": "From Nippori you reach Yanaka Ginza down the Yuyake Dandan steps; with a stroller or wheelchair, enter from the Sendagi end instead.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/13072/"
+   ]
+  },
+  {
+   "id": "acc-kahaku",
+   "text_ja": "国立科学博物館と東京国立博物館は公園口から歩いて5〜10分の平らな道です。",
+   "text_en": "The science museum and Tokyo National Museum are a flat 5–10 min walk from the Park exit.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s03560/data.html"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "ameyoko-st",
+   "name_ja": "アメ横商店街",
+   "name_en": "Ameyoko",
+   "text_ja": "上野駅から御徒町駅までJRの高架沿いに続く市場の通り。店はおおむね10時ごろ〜19〜20時ごろ。",
+   "text_en": "The market street running beside the JR viaduct from Ueno to Okachimachi; shops roughly 10:00 to 19:00–20:00.",
+   "src": [
+    "https://banzokubiology.com/ameyoko-nenmatsu-konzatsu/",
+    "https://www.mlit.go.jp/tagengo-db/en/R1-00099.html"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-usagiya",
+   "text_ja": "御徒町のうさぎやでどら焼き（水曜休み、18時まで）。",
+   "text_en": "Dorayaki from Usagiya in Okachimachi (closed Wed; to 18:00).",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14629/"
+   ]
+  },
+  {
+   "id": "mh-yushima",
+   "text_ja": "御徒町駅北口から8分の湯島天神に参る。",
+   "text_en": "Walk 8 min from Okachimachi north exit to Yushima Tenjin.",
+   "src": [
+    "https://matcha-jp.com/jp/23606"
+   ]
+  },
+  {
+   "id": "mh-tnm",
+   "text_ja": "金・土曜なら20時まで開く東京国立博物館へ。",
+   "text_en": "On Friday or Saturday, the Tokyo National Museum is open to 20:00.",
+   "src": [
+    "https://www.tokyoartbeat.com/venue/1DC8EF86"
+   ]
+  }
+ ]
+}

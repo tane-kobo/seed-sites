@@ -1,0 +1,712 @@
+{
+ "checked": "2026-12-30",
+ "status": "verified",
+ "town_ja": [
+  "銀座線・東西線・浅草線の日本橋駅、銀座線・半蔵門線の三越前駅。人形町へ浅草線で約2分。",
+  "老舗の町。鰹節のにんべん（1699年）、山本海苔店（1849年）、弁松総本店（1850年、折詰め）、榮太樓總本鋪（金鍔と飴）。",
+  "10月19・20日のべったら市（約500の露店、約10万人）、3月下旬〜4月初めの桜フェスティバル。"
+ ],
+ "town_en": [
+  "Nihonbashi Station (Ginza, Tozai and Asakusa lines) and Mitsukoshimae (Ginza and Hanzomon lines). Ningyocho is about 2 min on the Asakusa Line.",
+  "A town of old shops: Ninben for katsuobushi (1699), Yamamoto Noriten (1849), Benmatsu (1850, boxed meals) and Eitaro (kintsuba and candy).",
+  "Bettara-ichi on 19–20 October (about 500 stalls, ~100,000 people) and the cherry festival from late March to early April."
+ ],
+ "sight_notes": {
+  "bridge": {
+   "tip_ja": "2026年4月5日に架橋115周年の「春の名橋日本橋まつり」。桜の季節は三井本館などのライトアップ。",
+   "tip_en": "The bridge turned 115 in 2026, marked by a spring festival on 5 April; in cherry season, buildings such as the Mitsui Main Building are lit up.",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/ev191/index.html",
+    "https://www.gotokyo.org/jp/kanko/chuo/event/nihonbashi_sakura.html"
+   ]
+  },
+  "muromachi": {
+   "tip_ja": "コレド室町のにんべん「日本橋だし場」で削りたての本枯鰹節のだしをその場で飲める。",
+   "tip_en": "At Ninben's 'Nihonbashi Dashi Bar' in Coredo Muromachi you can drink freshly shaved katsuobushi broth on the spot.",
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/レストラン/nihonbashi-dashi-honten",
+    "https://serai.jp/gourmet/87339"
+   ]
+  }
+ },
+ "nearby": [
+  {
+   "id": "ninben-n",
+   "band": "walk",
+   "name_ja": "にんべん 日本橋本店",
+   "name_en": "Ninben Nihonbashi",
+   "kind_label_ja": "1699年創業の鰹節",
+   "kind_label_en": "Katsuobushi since 1699",
+   "lat": 35.6866,
+   "lon": 139.7735,
+   "min": 3,
+   "what_ja": "元禄12年創業。鰹節の小分けパックを最初に出した店。削りたてのだしを一杯。",
+   "what_en": "Founded 1699; first to sell katsuobushi in small packs. Sip a cup of fresh dashi.",
+   "do_ja": [
+    "日本橋だし場のだし"
+   ],
+   "do_en": [
+    "Broth at the Dashi Bar"
+   ],
+   "route_ja": "銀座線・半蔵門線の三越前駅から（コレド室町）",
+   "route_en": "From Mitsukoshimae Station (Coredo Muromachi)",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/レストラン/nihonbashi-dashi-honten",
+    "https://serai.jp/gourmet/87339"
+   ]
+  },
+  {
+   "id": "nori-n",
+   "band": "walk",
+   "name_ja": "山本海苔店 日本橋本店",
+   "name_en": "Yamamoto Noriten",
+   "kind_label_ja": "1849年創業の海苔",
+   "kind_label_en": "Nori since 1849",
+   "lat": 35.6862,
+   "lon": 139.774,
+   "min": 3,
+   "what_ja": "明治2年に味附海苔を始めた店。焼きたての海苔を試食。一番人気は焼海苔「梅の花」。",
+   "what_en": "Began making seasoned nori in 1869; taste freshly toasted sheets. The best seller is 'Ume no Hana'.",
+   "do_ja": [
+    "焼海苔の試食"
+   ],
+   "do_en": [
+    "Toasted nori tasting"
+   ],
+   "route_ja": "三越前駅から歩いて",
+   "route_en": "On foot from Mitsukoshimae",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/10879/",
+    "https://www.arukikata.co.jp/webmagazine/407187/"
+   ]
+  },
+  {
+   "id": "eitaro-n",
+   "band": "walk",
+   "name_ja": "榮太樓總本鋪 日本橋本店",
+   "name_en": "Eitaro Nihonbashi",
+   "kind_label_ja": "金鍔と梅ぼ志飴",
+   "kind_label_en": "Kintsuba and umeboshi candy",
+   "lat": 35.683,
+   "lon": 139.774,
+   "min": 3,
+   "what_ja": "1818年の金鍔の考案にさかのぼるとされる。手焼きの名代金鍔は本店と日本橋の百貨店だけ。2020年8月改装、喫茶あり。",
+   "what_en": "Traces its origins to 1818. Hand-grilled kintsuba only at the main shop and a few Nihonbashi department stores. Renovated August 2020, with a café.",
+   "do_ja": [
+    "名代金鍔",
+    "梅ぼ志飴"
+   ],
+   "do_en": [
+    "Kintsuba",
+    "Umeboshi candy"
+   ],
+   "route_ja": "日本橋駅から歩いて",
+   "route_en": "On foot from Nihonbashi",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://san-tatsu.jp/articles/219774/",
+    "https://macaro-ni.jp/58199"
+   ]
+  },
+  {
+   "id": "bettara-n",
+   "band": "walk",
+   "name_ja": "宝田恵比寿神社（べったら市）",
+   "name_en": "Takarada Ebisu Shrine",
+   "kind_label_ja": "べったら市の神社",
+   "kind_label_en": "Shrine of Bettara-ichi",
+   "lat": 35.688,
+   "lon": 139.777,
+   "min": 8,
+   "what_ja": "10月19・20日にべったら漬けの露店が約500。",
+   "what_en": "About 500 stalls selling bettara-zuke pickles on 19–20 October.",
+   "do_ja": [
+    "べったら漬け"
+   ],
+   "do_en": [
+    "Bettara-zuke"
+   ],
+   "route_ja": "日比谷線の小伝馬町駅、または三越前駅から歩いて",
+   "route_en": "On foot from Kodenmacho (Hibiya Line) or Mitsukoshimae",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "2025年は12時〜21時",
+   "last_en": "12:00–21:00 in 2025",
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "season_ja": "10月19・20日",
+   "season_en": "19–20 October",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/ev137/index.html",
+    "https://www.walkerplus.com/article/1291235/"
+   ],
+   "yen": 0
+  },
+  {
+   "id": "ningyocho-nb",
+   "band": "30",
+   "name_ja": "人形町",
+   "name_en": "Ningyocho",
+   "kind_label_ja": "甘酒横丁",
+   "kind_label_en": "Amazake Yokocho",
+   "lat": 35.6862,
+   "lon": 139.7826,
+   "min": 2,
+   "what_ja": "浅草線で1駅。詳しくは人形町のページへ。",
+   "what_en": "One Asakusa Line stop — see the Ningyocho page.",
+   "do_ja": [
+    "甘酒横丁"
+   ],
+   "do_en": [
+    "Amazake Yokocho"
+   ],
+   "route_ja": "都営浅草線で日本橋駅から人形町駅",
+   "route_en": "Toei Asakusa Line from Nihonbashi to Ningyocho",
+   "freq_ja": "日中は数分おき",
+   "freq_en": "Every few minutes",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gotokyo.org/jp/story/walks-and-tours/edo_nihonbashi/index.html"
+   ],
+   "area": "ningyocho"
+  },
+  {
+   "id": "tsukiji-nb",
+   "band": "30",
+   "name_ja": "築地",
+   "name_en": "Tsukiji",
+   "kind_label_ja": "場外市場",
+   "kind_label_en": "Outer market",
+   "lat": 35.6655,
+   "lon": 139.7707,
+   "min": 11,
+   "what_ja": "詳しくは築地のページへ。",
+   "what_en": "See the Tsukiji page.",
+   "do_ja": [
+    "築地場外市場"
+   ],
+   "do_en": [
+    "The outer market"
+   ],
+   "route_ja": "東西線と日比谷線で日本橋駅から築地駅",
+   "route_en": "Tozai and Hibiya lines from Nihonbashi to Tsukiji",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gotokyo.org/jp/story/walks-and-tours/edo_nihonbashi/index.html"
+   ],
+   "area": "tsukiji"
+  },
+  {
+   "id": "jimbocho-nb",
+   "band": "30",
+   "name_ja": "神保町",
+   "name_en": "Jimbocho",
+   "kind_label_ja": "古書店街",
+   "kind_label_en": "Bookshops",
+   "lat": 35.6959,
+   "lon": 139.7577,
+   "min": 12,
+   "what_ja": "詳しくは神保町のページへ。",
+   "what_en": "See the Jimbocho page.",
+   "do_ja": [
+    "古書店街"
+   ],
+   "do_en": [
+    "Bookshops"
+   ],
+   "route_ja": "東西線と半蔵門線で日本橋駅から神保町駅",
+   "route_en": "Tozai and Hanzomon lines from Nihonbashi to Jimbocho",
+   "freq_ja": "—",
+   "freq_en": "—",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gotokyo.org/jp/story/walks-and-tours/edo_nihonbashi/index.html"
+   ],
+   "area": "jimbocho"
+  },
+  {
+   "id": "haneda-nb",
+   "band": "90",
+   "name_ja": "羽田空港",
+   "name_en": "Haneda Airport",
+   "kind_label_ja": "空港へ",
+   "kind_label_en": "To the airport",
+   "lat": 35.5494,
+   "lon": 139.7798,
+   "min": 31,
+   "what_ja": "浅草線から京急線へ直通。",
+   "what_en": "Asakusa Line through-running onto the Keikyu Line.",
+   "do_ja": [
+    "空港"
+   ],
+   "do_en": [
+    "The airport"
+   ],
+   "route_ja": "都営浅草線で日本橋駅から羽田空港へ",
+   "route_en": "Toei Asakusa Line from Nihonbashi toward Haneda",
+   "freq_ja": "時刻表で確かめます",
+   "freq_en": "Check the timetable",
+   "last_ja": "—",
+   "last_en": "—",
+   "cost_ja": "—",
+   "cost_en": "—",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.gotokyo.org/jp/story/walks-and-tours/edo_nihonbashi/index.html"
+   ],
+   "area": "haneda"
+  }
+ ],
+ "food": [
+  {
+   "id": "dashi",
+   "name_ja": "鰹節のだし",
+   "name_en": "Katsuobushi broth",
+   "what_ja": "にんべんの削りたての本枯鰹節のだし。",
+   "what_en": "Ninben's broth from freshly shaved katsuobushi.",
+   "order_ja": "だし",
+   "order_en": "Dashi",
+   "where_ja": "にんべん 日本橋だし場",
+   "where_en": "Ninben Dashi Bar",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/レストラン/nihonbashi-dashi-honten"
+   ]
+  },
+  {
+   "id": "bento",
+   "name_ja": "折詰め弁当",
+   "name_en": "Boxed meals",
+   "what_ja": "1850年創業、日本初の折詰め料理専門店とされる弁松総本店。",
+   "what_en": "Benmatsu (1850), said to be Japan's first boxed-meal specialist.",
+   "order_ja": "折詰め弁当",
+   "order_en": "A boxed meal",
+   "where_ja": "日本橋 弁松総本店",
+   "where_en": "Benmatsu",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://san-tatsu.jp/articles/520885/"
+   ]
+  },
+  {
+   "id": "hanpen",
+   "name_ja": "はんぺん",
+   "name_en": "Hanpen",
+   "what_ja": "元禄元年創業の練り物の神茂。名物は手取り半ぺん。",
+   "what_en": "Kamomo, a fish-cake maker since 1688; known for hand-shaped hanpen.",
+   "order_ja": "手取り半ぺん",
+   "order_en": "Tedori hanpen",
+   "where_ja": "日本橋 神茂",
+   "where_en": "Kamomo",
+   "season_ja": "通年（おでんは冬）",
+   "season_en": "Year-round (oden in winter)",
+   "src": [
+    "https://san-tatsu.jp/articles/520885/"
+   ]
+  },
+  {
+   "id": "kintsuba",
+   "name_ja": "金鍔",
+   "name_en": "Kintsuba",
+   "what_ja": "榮太樓の手焼きの名代金鍔。",
+   "what_en": "Eitaro's hand-grilled kintsuba.",
+   "order_ja": "名代金鍔",
+   "order_en": "Kintsuba",
+   "where_ja": "榮太樓總本鋪",
+   "where_en": "Eitaro",
+   "season_ja": "通年",
+   "season_en": "Year-round",
+   "src": [
+    "https://san-tatsu.jp/articles/219774/"
+   ]
+  }
+ ],
+ "shops": [
+  {
+   "id": "ninben-s",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "にんべん 日本橋本店",
+   "name_en": "Ninben",
+   "why_ja": "1699年創業の鰹節専門店。",
+   "why_en": "Katsuobushi specialist since 1699.",
+   "order_ja": "薫る味だし",
+   "order_en": "Kaoru Ajidashi stock packs",
+   "station_ja": "コレド室町",
+   "station_en": "Coredo Muromachi",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/レストラン/nihonbashi-dashi-honten",
+    "https://serai.jp/gourmet/87339"
+   ]
+  },
+  {
+   "id": "nori-s",
+   "type": "shop",
+   "cat": "souvenir",
+   "name_ja": "山本海苔店",
+   "name_en": "Yamamoto Noriten",
+   "why_ja": "1849年創業の海苔店。",
+   "why_en": "Nori shop since 1849.",
+   "order_ja": "焼海苔「梅の花」",
+   "order_en": "'Ume no Hana' nori",
+   "station_ja": "三越前駅から歩いて",
+   "station_en": "Near Mitsukoshimae",
+   "checked": "2026-12-30",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/10879/",
+    "https://www.arukikata.co.jp/webmagazine/407187/"
+   ]
+  },
+  {
+   "id": "eitaro-s",
+   "type": "shop",
+   "cat": "sweets",
+   "name_ja": "榮太樓總本鋪",
+   "name_en": "Eitaro",
+   "why_ja": "金鍔と梅ぼ志飴の老舗。",
+   "why_en": "The kintsuba and candy maker.",
+   "order_ja": "名代金鍔",
+   "order_en": "Kintsuba",
+   "station_ja": "日本橋駅から歩いて",
+   "station_en": "Near Nihonbashi Station",
+   "checked": "2026-12-30",
+   "src": [
+    "https://san-tatsu.jp/articles/219774/",
+    "https://macaro-ni.jp/58199"
+   ]
+  },
+  {
+   "id": "benmatsu",
+   "type": "shop",
+   "cat": "food",
+   "name_ja": "日本橋 弁松総本店",
+   "name_en": "Benmatsu",
+   "why_ja": "1850年創業の折詰め料理。",
+   "why_en": "Boxed meals since 1850.",
+   "order_ja": "折詰め弁当",
+   "order_en": "Boxed meal",
+   "station_ja": "日本橋",
+   "station_en": "Nihonbashi",
+   "checked": "2026-12-30",
+   "src": [
+    "https://san-tatsu.jp/articles/520885/"
+   ]
+  },
+  {
+   "id": "kamomo",
+   "type": "shop",
+   "cat": "market",
+   "name_ja": "日本橋 神茂",
+   "name_en": "Kamomo",
+   "why_ja": "元禄元年創業の練り物。",
+   "why_en": "Fish cakes since 1688.",
+   "order_ja": "手取り半ぺん",
+   "order_en": "Hand-shaped hanpen",
+   "station_ja": "日本橋",
+   "station_en": "Nihonbashi",
+   "checked": "2026-12-30",
+   "src": [
+    "https://san-tatsu.jp/articles/520885/"
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "id": "bettara-c",
+   "months": [
+    10
+   ],
+   "name_ja": "べったら市",
+   "name_en": "Bettara-ichi",
+   "when_ja": "毎年10月19・20日",
+   "when_en": "19–20 October every year",
+   "what_ja": "江戸中期からの恵比寿講の市。約500の露店、約10万人。",
+   "what_en": "A market tied to the Ebisu festival since the mid-Edo period; about 500 stalls and 100,000 people.",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/ev137/index.html",
+    "https://san-tatsu.jp/news/468599/"
+   ]
+  },
+  {
+   "id": "sakura-c",
+   "months": [
+    3,
+    4
+   ],
+   "name_ja": "日本橋桜フェスティバル",
+   "name_en": "Sakura Fes Nihonbashi",
+   "when_ja": "3月中旬〜4月初め（2026年は3月18日〜4月5日）",
+   "when_en": "Mid-March to early April (18 Mar–5 Apr in 2026)",
+   "what_ja": "店の桜メニュー、三井本館などのライトアップ。",
+   "what_en": "Cherry menus in shops and lit-up buildings such as the Mitsui Main Building.",
+   "src": [
+    "https://www.gotokyo.org/jp/kanko/chuo/event/nihonbashi_sakura.html",
+    "https://www.gotokyo.org/jp/spot/ev191/index.html"
+   ]
+  },
+  {
+   "id": "shichifuku-n",
+   "months": [
+    1
+   ],
+   "name_ja": "日本橋七福神めぐり",
+   "name_en": "Nihonbashi Seven Lucky Gods walk",
+   "when_ja": "正月",
+   "when_en": "New Year",
+   "what_ja": "観光公式サイトの散策コースにもある。",
+   "what_en": "Also on the official tourism site's walking routes.",
+   "src": [
+    "https://www.gotokyo.org/jp/story/walks-and-tours/edo_nihonbashi/index.html"
+   ]
+  }
+ ],
+ "traps": [
+  {
+   "id": "bettara-crowd",
+   "text_ja": "べったら市は約10万人。10月19・20日の夜は小伝馬町まで混み合う。",
+   "text_en": "Bettara-ichi draws about 100,000 people; evenings of 19–20 October are packed as far as Kodenmacho.",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/ev137/index.html",
+    "https://www.walkerplus.com/article/1291235/"
+   ]
+  },
+  {
+   "id": "kintsuba",
+   "text_ja": "榮太樓の手焼きの名代金鍔は本店と日本橋の百貨店数店だけ。",
+   "text_en": "Eitaro's hand-grilled kintsuba is sold only at the main shop and a few Nihonbashi department stores.",
+   "src": [
+    "https://san-tatsu.jp/articles/219774/"
+   ]
+  },
+  {
+   "id": "sakura-dates",
+   "text_ja": "桜フェスティバルの期間は年ごとに違う（2026年は3月18日〜4月5日）。開花と合わせて確かめる。",
+   "text_en": "Sakura Fes dates change every year (18 Mar–5 Apr in 2026) — check against the bloom forecast.",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/ev191/index.html"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "id": "half",
+   "kind": "half",
+   "title_ja": "日本橋の老舗めぐり",
+   "title_en": "Nihonbashi's old shops",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "三越前駅から日本橋（1911年の石橋）",
+     "x_en": "From Mitsukoshimae to the 1911 stone bridge"
+    },
+    {
+     "t": "10:30",
+     "x_ja": "にんべんでだしを一杯",
+     "x_en": "A cup of dashi at Ninben"
+    },
+    {
+     "t": "11:15",
+     "x_ja": "山本海苔店で焼海苔の試食",
+     "x_en": "Nori tasting at Yamamoto Noriten"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "榮太樓で金鍔",
+     "x_en": "Kintsuba at Eitaro"
+    }
+   ],
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/レストラン/nihonbashi-dashi-honten",
+    "https://www.gltjp.com/ja/directory/item/10879/",
+    "https://san-tatsu.jp/articles/219774/"
+   ]
+  },
+  {
+   "id": "full",
+   "kind": "full",
+   "title_ja": "日本橋から人形町へ",
+   "title_en": "Nihonbashi to Ningyocho",
+   "steps": [
+    {
+     "t": "10:00",
+     "x_ja": "日本橋と三越",
+     "x_en": "The bridge and Mitsukoshi"
+    },
+    {
+     "t": "11:00",
+     "x_ja": "にんべん・山本海苔店",
+     "x_en": "Ninben and Yamamoto Noriten"
+    },
+    {
+     "t": "12:30",
+     "x_ja": "弁松の折詰め弁当",
+     "x_en": "A Benmatsu boxed lunch"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "浅草線で人形町へ1駅、甘酒横丁",
+     "x_en": "One Asakusa Line stop to Ningyocho's Amazake Yokocho"
+    }
+   ],
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/レストラン/nihonbashi-dashi-honten",
+    "https://san-tatsu.jp/articles/520885/",
+    "https://www.gotokyo.org/jp/story/walks-and-tours/edo_nihonbashi/index.html"
+   ]
+  },
+  {
+   "id": "rain",
+   "kind": "rain",
+   "title_ja": "雨の日の日本橋",
+   "title_en": "Nihonbashi in the rain",
+   "steps": [
+    {
+     "t": "11:00",
+     "x_ja": "コレド室町でにんべんのだし",
+     "x_en": "Ninben's broth in Coredo Muromachi"
+    },
+    {
+     "t": "12:00",
+     "x_ja": "榮太樓の喫茶",
+     "x_en": "Eitaro's café"
+    },
+    {
+     "t": "14:00",
+     "x_ja": "三越前駅から百貨店へ",
+     "x_en": "Department stores by Mitsukoshimae Station"
+    }
+   ],
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/レストラン/nihonbashi-dashi-honten",
+    "https://san-tatsu.jp/articles/219774/"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "sakura-v",
+   "name_ja": "桜の季節のライトアップ",
+   "name_en": "Cherry-season illuminations",
+   "text_ja": "三井本館などが照らされる。",
+   "text_en": "The Mitsui Main Building and others lit up.",
+   "best_ja": "3月下旬の夜",
+   "best_en": "Late-March evenings",
+   "src": [
+    "https://www.gotokyo.org/jp/kanko/chuo/event/nihonbashi_sakura.html"
+   ]
+  },
+  {
+   "id": "bettara-v",
+   "name_ja": "べったら市の露店の灯り",
+   "name_en": "Bettara-ichi stalls at night",
+   "text_ja": "ビルの間に約500の露店。",
+   "text_en": "About 500 stalls among the office towers.",
+   "best_ja": "10月19日の夜",
+   "best_en": "Evening of 19 October",
+   "src": [
+    "https://www.walkerplus.com/article/1291235/"
+   ]
+  }
+ ],
+ "access": [
+  {
+   "id": "acc-nb",
+   "text_ja": "「三越前駅」は銀座線・半蔵門線、「日本橋駅」は銀座線・東西線・浅草線。",
+   "text_en": "Mitsukoshimae is on the Ginza and Hanzomon lines; Nihonbashi on the Ginza, Tozai and Asakusa lines.",
+   "src": [
+    "https://www.gotokyo.org/jp/story/walks-and-tours/edo_nihonbashi/index.html"
+   ]
+  },
+  {
+   "id": "acc-ningyo",
+   "text_ja": "人形町へは浅草線で1駅、約2分。",
+   "text_en": "Ningyocho is one Asakusa Line stop, about 2 min.",
+   "src": [
+    "https://www.gotokyo.org/jp/story/walks-and-tours/edo_nihonbashi/index.html"
+   ]
+  }
+ ],
+ "streets": [
+  {
+   "id": "chuo",
+   "name_ja": "中央通りの老舗",
+   "name_en": "Old shops on Chuo-dori",
+   "text_ja": "鰹節・海苔・菓子の老舗が残る通り。",
+   "text_en": "Katsuobushi, nori and sweet shops line the avenue.",
+   "src": [
+    "https://san-tatsu.jp/articles/520885/",
+    "https://www.gotokyo.org/jp/story/walks-and-tours/edo_nihonbashi/index.html"
+   ]
+  }
+ ],
+ "more_hour": [
+  {
+   "id": "mh-dashi",
+   "text_ja": "にんべんで削りたての鰹節のだし。",
+   "text_en": "Fresh dashi at Ninben.",
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/レストラン/nihonbashi-dashi-honten"
+   ]
+  },
+  {
+   "id": "mh-nori",
+   "text_ja": "山本海苔店で焼海苔の試食。",
+   "text_en": "Nori tasting at Yamamoto.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/10879/"
+   ]
+  },
+  {
+   "id": "mh-kamomo",
+   "text_ja": "神茂の「手取り半ぺん」を土産に。",
+   "text_en": "Kamomo's hanpen to take home.",
+   "src": [
+    "https://san-tatsu.jp/articles/520885/"
+   ]
+  }
+ ]
+}
