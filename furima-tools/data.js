@@ -1,148 +1,80 @@
-// 道具箱のデータ（発送方法・手数料）。数値はすべて公式の案内で確かめてから公開する。
-// 2026-12-29 確認。未確認のもの：封筒20円・シール5円、ラクマの手数料の変動、端数の扱い、Yahoo!のヤマト系の送料（12/28改定後の額が読めないため null）、名前に（未確認）のある検索リンク。
-// size: 寸法の条件（cm）。box: 専用の箱・封筒の内寸（縦・横・厚さ）。maxSum: 3辺合計。maxLong: 長辺。maxThick: 厚さ。kg: 重さの上限。
-// price: 送料（円）。extra: 箱・封筒・シール代（円）。
-const CHECKED = "2026-12-29";
-// 販売手数料（販売価格に対する割合）と、端数の扱い。売上の振込手数料（円）。
-const FEE_RATE = 0.10;
-const FEE_ROUND = "floor"; // 1円未満の扱い（floor=切り捨て）
+// scripts/build_furima.py が data/experiments/furima-tools/fees.json から作る（手で直さない）。
+const FEE_ROUND = "floor";
+const CLOSE_GAP = {"yen": 100, "rate": 0.05};
 const PAYOUT_FEE = 200;
-// 売り先ごとの販売手数料（手取り比較用）。
-const PLATFORMS = [
-  { name: "メルカリ", rate: 0.10, note: "" },
-  { name: "ラクマ", rate: null, note: "手数料は未確認" },
-  { name: "Yahoo!オークション", rate: 0.10, note: "特定のカテゴリは手数料が異なります" }
-];
-// 一括検索のリンク。{q} に品名が入る。各リンクが目的のページ（売れた商品・落札相場など）を開くか確かめる。
-// kinds: その品物の種類のときだけ出す（無ければ常に出す）。id: アクセス計測の名前。
-const SEARCH = [
-  { modes: ["sell"], group: "売れた価格", id: "mercari", name: "メルカリ（開いて「売り切れ」で絞る）", url: "https://jp.mercari.com/search?keyword={q}&status=sold_out" },
-  { modes: ["sell"], group: "売れた価格", id: "rakuma", name: "ラクマ（売り切れ）", url: "https://fril.jp/s?query={q}&transaction=soldout" },
-  { modes: ["sell"], group: "売れた価格", id: "yahooauc", name: "ヤフオク（落札相場）", url: "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p={q}" },
-  { modes: ["sell"], group: "売れた価格", id: "paypayfleamarket", name: "Yahoo!フリマ", url: "https://paypayfleamarket.yahoo.co.jp/search/{q}" },
-  { modes: ["sell"], group: "売れた価格", id: "snkrdunk", name: "スニダン", url: "https://snkrdunk.com/search?keywords={q}", kinds: ["スニーカー"] },
-  { group: "新品の価格", id: "amazon", name: "Amazon（未確認）", url: "https://www.amazon.co.jp/s?k={q}", aff: "amazon" },
-  { group: "新品の価格", id: "rakuten", name: "楽天市場", url: "https://search.rakuten.co.jp/search/mall/{q}/", aff: "rakuten" },
-  { group: "新品の価格", id: "yshopping", name: "Yahoo!ショッピング", url: "https://shopping.yahoo.co.jp/search?p={q}" },
-  { group: "新品の価格", id: "kakaku", name: "価格.com", url: "https://search.kakaku.com/{q}/", kinds: ["ゲーム機・家電", "その他"] },
-  { group: "中古店の価格", id: "surugaya", name: "駿河屋", url: "https://www.suruga-ya.jp/search?search_word={q}", kinds: ["ゲーム機・家電", "本・CD・ソフト", "トレカ・グッズ", "その他"] },
-  { group: "中古店の価格", id: "bookoff", name: "ブックオフ", url: "https://shopping.bookoff.co.jp/search/keyword/{q}", kinds: ["本・CD・ソフト", "ゲーム機・家電", "その他"] },
-  { group: "中古店の価格", id: "hardoff", name: "ハードオフ（オフモール）", url: "https://netmall.hardoff.co.jp/search/?q={q}", kinds: ["ゲーム機・家電", "その他"] },
-  { group: "中古店の価格", id: "2ndstreet", name: "セカンドストリート（未確認）", url: "https://www.2ndstreet.jp/search?keyword={q}", kinds: ["服・バッグ・靴", "ブランド品", "スニーカー"] },
-  { group: "中古店の価格", id: "komehyo", name: "コメ兵", url: "https://komehyo.jp/search/?q={q}", kinds: ["ブランド品", "香水・化粧品"] },
-  { modes: ["sell"], group: "海外の価格（英語の品名で）", id: "ebay", name: "eBay（売れた商品・未確認）", url: "https://www.ebay.com/sch/i.html?_nkw={q}&LH_Sold=1&LH_Complete=1" },
-  // 買う人向け：いま出品されているもの
-  { modes: ["buy"], group: "フリマ・オークションで出品中", id: "b-mercari", name: "メルカリ（販売中）", url: "https://jp.mercari.com/search?keyword={q}&status=on_sale" },
-  { modes: ["buy"], group: "フリマ・オークションで出品中", id: "b-rakuma", name: "ラクマ", url: "https://fril.jp/s?query={q}" },
-  { modes: ["buy"], group: "フリマ・オークションで出品中", id: "b-paypayfleamarket", name: "Yahoo!フリマ", url: "https://paypayfleamarket.yahoo.co.jp/search/{q}" },
-  { modes: ["buy"], group: "フリマ・オークションで出品中", id: "b-yahooauc", name: "ヤフオク（出品中・未確認）", url: "https://auctions.yahoo.co.jp/search/search?p={q}" },
-  { modes: ["buy"], group: "フリマ・オークションで出品中", id: "b-snkrdunk", name: "スニダン", url: "https://snkrdunk.com/search?keywords={q}", kinds: ["スニーカー"] },
-  { modes: ["buy"], group: "相場の確認（売れた価格）", id: "b-mercari-sold", name: "メルカリ（開いて「売り切れ」で絞る）", url: "https://jp.mercari.com/search?keyword={q}&status=sold_out" },
-  { modes: ["buy"], group: "相場の確認（売れた価格）", id: "b-yahooauc-sold", name: "ヤフオク（落札相場）", url: "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p={q}" }
-];
-// 買う人向けの、種類ごとの確認ポイント
-const BUY_TIPS = [
-  { kind: "ゲーム機・家電", tip: "型番とモデル（旧型・新型）、動作確認の有無、付属品、メーカー保証が残っているか。新品の価格と比べて差が小さければ新品も検討" },
-  { kind: "香水・化粧品", tip: "容量と残量、開封の有無、購入時期と保管状態。使用期限のあるものは製造時期も聞く" },
-  { kind: "服・バッグ・靴", tip: "表記サイズだけでなく実寸、素材、汚れの写真。ブランド品は購入場所や付属品（箱・保存袋）" },
-  { kind: "ブランド品", tip: "正規店での購入を示すもの（レシート・保証書）、付属品、シリアル。相場より大幅に安いものは慎重に" },
-  { kind: "本・CD・ソフト", tip: "巻数・版、書き込みや日焼け、ディスクの傷、特典や帯の有無" },
-  { kind: "共通", tip: "送料込みかどうかで総額が変わる。出品者の評価と、発送までの日数も見る" }
-];
+const PLATFORMS = [{"name": "メルカリ", "rate": 0.1, "note": ""}, {"name": "ラクマ", "rate": 0.1, "note": "基本は10%。前の月の販売実績（回数と金額）に応じて、翌月は最低4.5%まで下がります"}, {"name": "ヤフオク", "rate": 0.1, "note": "落札価格の10%（税込）。LYPプレミアム会員でも同じです"}];
 const KINDS = ["その他", "ゲーム機・家電", "服・バッグ・靴", "ブランド品", "スニーカー", "香水・化粧品", "本・CD・ソフト", "トレカ・グッズ"];
-// アフィリエイト（紹介料）。空欄なら普通のリンク。入れると、そのリンクに「PR」と表示する（広告であることを示す決まり）。
-const AFFILIATE = { amazon: "", rakuten: "" };
+const AFFILIATE = {"amazon": "", "rakuten": "5baa1727.3ab74cad.5baa1728.231a791e"};
+const SEARCH = [{"modes": ["sell"], "group": "売れた価格", "id": "mercari", "name": "メルカリ（売り切れで絞る）", "url": "https://jp.mercari.com/search?keyword={q}&status=sold_out"}, {"modes": ["sell"], "group": "売れた価格", "id": "rakuma", "name": "ラクマ（売り切れ）", "url": "https://fril.jp/s?query={q}&transaction=soldout"}, {"modes": ["sell"], "group": "売れた価格", "id": "yahooauc", "name": "ヤフオク（落札相場）", "url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p={q}"}, {"modes": ["sell"], "group": "売れた価格", "id": "paypayfleamarket", "name": "Yahoo!フリマ", "url": "https://paypayfleamarket.yahoo.co.jp/search/{q}"}, {"modes": ["sell"], "group": "売れた価格", "id": "snkrdunk", "name": "スニダン", "url": "https://snkrdunk.com/search?keywords={q}", "kinds": ["スニーカー"]}, {"group": "新品の価格", "id": "amazon", "name": "Amazon", "url": "https://www.amazon.co.jp/s?k={q}", "aff": "amazon"}, {"group": "新品の価格", "id": "rakuten", "name": "楽天市場", "url": "https://search.rakuten.co.jp/search/mall/{q}/", "aff": "rakuten"}, {"group": "新品の価格", "id": "yshopping", "name": "Yahoo!ショッピング", "url": "https://shopping.yahoo.co.jp/search?p={q}"}, {"group": "新品の価格", "id": "kakaku", "name": "価格.com", "url": "https://search.kakaku.com/{q}/", "kinds": ["ゲーム機・家電", "その他"]}, {"group": "中古店の価格", "id": "surugaya", "name": "駿河屋", "url": "https://www.suruga-ya.jp/search?search_word={q}", "kinds": ["ゲーム機・家電", "本・CD・ソフト", "トレカ・グッズ", "その他"]}, {"group": "中古店の価格", "id": "bookoff", "name": "ブックオフ", "url": "https://shopping.bookoff.co.jp/search/keyword/{q}", "kinds": ["本・CD・ソフト", "ゲーム機・家電", "その他"]}, {"group": "中古店の価格", "id": "hardoff", "name": "ハードオフ（オフモール）", "url": "https://netmall.hardoff.co.jp/search/?q={q}", "kinds": ["ゲーム機・家電", "その他"]}, {"group": "中古店の価格", "id": "2ndstreet", "name": "セカンドストリート", "url": "https://www.2ndstreet.jp/search?keyword={q}", "kinds": ["服・バッグ・靴", "ブランド品", "スニーカー"]}, {"group": "中古店の価格", "id": "komehyo", "name": "コメ兵", "url": "https://komehyo.jp/search/?q={q}", "kinds": ["ブランド品", "香水・化粧品"]}, {"modes": ["sell"], "group": "海外の価格（英語の品名で）", "id": "ebay", "name": "eBay（売れた商品）", "url": "https://www.ebay.com/sch/i.html?_nkw={q}&LH_Sold=1&LH_Complete=1"}, {"modes": ["buy"], "group": "フリマ・オークションで出品中", "id": "b-mercari", "name": "メルカリ（販売中）", "url": "https://jp.mercari.com/search?keyword={q}&status=on_sale"}, {"modes": ["buy"], "group": "フリマ・オークションで出品中", "id": "b-rakuma", "name": "ラクマ", "url": "https://fril.jp/s?query={q}"}, {"modes": ["buy"], "group": "フリマ・オークションで出品中", "id": "b-paypayfleamarket", "name": "Yahoo!フリマ", "url": "https://paypayfleamarket.yahoo.co.jp/search/{q}"}, {"modes": ["buy"], "group": "フリマ・オークションで出品中", "id": "b-yahooauc", "name": "ヤフオク（出品中）", "url": "https://auctions.yahoo.co.jp/search/search?p={q}"}, {"modes": ["buy"], "group": "フリマ・オークションで出品中", "id": "b-snkrdunk", "name": "スニダン", "url": "https://snkrdunk.com/search?keywords={q}", "kinds": ["スニーカー"]}, {"modes": ["buy"], "group": "相場の確認（売れた価格）", "id": "b-mercari-sold", "name": "メルカリ（売り切れで絞る）", "url": "https://jp.mercari.com/search?keyword={q}&status=sold_out"}, {"modes": ["buy"], "group": "相場の確認（売れた価格）", "id": "b-yahooauc-sold", "name": "ヤフオク（落札相場）", "url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p={q}"}];
+const TIPS = [{"kind": "ゲーム機・家電", "tip": "型番やモデル名を足す（有機ELモデル、Lite など）。限定デザインは、その名前も足す"}, {"kind": "香水・化粧品", "tip": "ブランド名＋商品名＋容量（50ml など）。残量が少ないと安くなるので、状態の近いものを見る"}, {"kind": "服・バッグ・靴", "tip": "ブランド名＋品名＋サイズ。型番やシーズンが分かれば足す"}, {"kind": "本・CD・ソフト", "tip": "題名＋巻数や版。裏の番号（ISBN・JAN）で探すと確実"}, {"kind": "トレカ・グッズ", "tip": "作品名＋キャラクター名＋カード番号や弾の名前"}];
+const BUY_TIPS = [{"kind": "ゲーム機・家電", "tip": "型番とモデル（旧型・新型）、動作確認の有無、付属品、メーカー保証が残っているか。新品の価格と比べて差が小さければ新品も検討"}, {"kind": "香水・化粧品", "tip": "容量と残量、開封の有無、購入時期と保管状態。使用期限のあるものは製造時期も聞く"}, {"kind": "服・バッグ・靴", "tip": "表記サイズだけでなく実寸、素材、汚れの写真。ブランド品は購入場所や付属品（箱・保存袋）"}, {"kind": "ブランド品", "tip": "正規店での購入を示すもの（レシート・保証書）、付属品、シリアル。相場より大幅に安いものは慎重に"}, {"kind": "本・CD・ソフト", "tip": "巻数・版、書き込みや日焼け、ディスクの傷、特典や帯の有無"}, {"kind": "共通", "tip": "送料込みかどうかで総額が変わる。出品者の評価と、発送までの日数も見る"}, {"kind": "共通", "tip": "写真に写っていない所（裏側・付属品・傷の場所）は、買う前にコメントで聞く。写真が少ない出品は、追加の写真を頼む"}, {"kind": "共通", "tip": "「即購入禁止」「コメント必須」などの出品者の決まりは、プロフィールと説明文の最後まで読んでから従う"}, {"kind": "共通", "tip": "届いたら、中身と状態を確かめてから受け取りの評価をする。評価のあとに問題が見つかると、やりとりが難しくなる"}];
+const METHODS = [{"pf": "メルカリ", "group": "らくらくメルカリ便", "name": "ネコポス", "maxSum": 60, "maxLong": 34, "maxThick": 3, "kg": 1, "price": 210, "extra": 0, "note": "厚さ3cm以内の薄い荷物"}, {"pf": "メルカリ", "group": "らくらくメルカリ便", "name": "宅急便コンパクト", "box": [25, 20, 5], "kg": null, "price": 450, "extra": 70, "note": "専用BOX（外寸25×20×5cm。入る大きさは少し小さめ）"}, {"pf": "メルカリ", "group": "ゆうゆうメルカリ便", "name": "ゆうパケットポストmini", "box": [21.1, 16.8, 3], "kg": 2, "price": 160, "extra": 20, "note": "専用封筒（内寸21.1×16.8cm・厚さ3cmが目安）"}, {"pf": "メルカリ", "group": "ゆうゆうメルカリ便", "name": "ゆうパケットポスト", "maxSum": 60, "maxLong": 34, "maxThick": 3, "kg": 2, "price": 215, "extra": 5, "note": "発送用シールを貼り、郵便ポストに入るもの"}, {"pf": "メルカリ", "group": "ゆうゆうメルカリ便", "name": "ゆうパケット", "maxSum": 60, "maxLong": 34, "maxThick": 3, "kg": 1, "price": 230, "extra": 0, "note": "厚さ3cm以内"}, {"pf": "メルカリ", "group": "ゆうゆうメルカリ便", "name": "ゆうパケットプラス", "box": [24, 17, 7], "kg": 2, "price": 455, "extra": 65, "note": "専用箱（24×17×7cm）に入るもの"}, {"pf": "メルカリ", "group": "らくらくメルカリ便", "name": "宅急便 60サイズ", "maxSum": 60, "kg": 2, "price": 750, "extra": 0, "note": "3辺合計60cm以内・2kgまで"}, {"pf": "メルカリ", "group": "らくらくメルカリ便", "name": "宅急便 80サイズ", "maxSum": 80, "kg": 5, "price": 850, "extra": 0, "note": "3辺合計80cm以内・5kgまで"}, {"pf": "メルカリ", "group": "らくらくメルカリ便", "name": "宅急便 100サイズ", "maxSum": 100, "kg": 10, "price": 1050, "extra": 0, "note": "3辺合計100cm以内・10kgまで"}, {"pf": "メルカリ", "group": "らくらくメルカリ便", "name": "宅急便 120サイズ", "maxSum": 120, "kg": 15, "price": 1200, "extra": 0, "note": "3辺合計120cm以内・15kgまで"}, {"pf": "メルカリ", "group": "らくらくメルカリ便", "name": "宅急便 140サイズ", "maxSum": 140, "kg": 20, "price": 1450, "extra": 0, "note": "3辺合計140cm以内・20kgまで"}, {"pf": "メルカリ", "group": "らくらくメルカリ便", "name": "宅急便 160サイズ", "maxSum": 160, "kg": 25, "price": 1700, "extra": 0, "note": "3辺合計160cm以内・25kgまで"}, {"pf": "メルカリ", "group": "らくらくメルカリ便", "name": "宅急便 180サイズ", "maxSum": 180, "kg": 30, "price": 2100, "extra": 0, "note": "3辺合計180cm以内・30kgまで"}, {"pf": "メルカリ", "group": "らくらくメルカリ便", "name": "宅急便 200サイズ", "maxSum": 200, "kg": 30, "price": 2500, "extra": 0, "note": "3辺合計200cm以内・30kgまで"}, {"pf": "メルカリ", "group": "ゆうゆうメルカリ便", "name": "ゆうパック 60サイズ", "maxSum": 60, "kg": 25, "price": 750, "extra": 0, "note": "3辺合計60cm以内・25kgまで"}, {"pf": "メルカリ", "group": "ゆうゆうメルカリ便", "name": "ゆうパック 80サイズ", "maxSum": 80, "kg": 25, "price": 870, "extra": 0, "note": "3辺合計80cm以内・25kgまで"}, {"pf": "メルカリ", "group": "ゆうゆうメルカリ便", "name": "ゆうパック 100サイズ", "maxSum": 100, "kg": 25, "price": 1070, "extra": 0, "note": "3辺合計100cm以内・25kgまで"}, {"pf": "メルカリ", "group": "ゆうゆうメルカリ便", "name": "ゆうパック 120サイズ", "maxSum": 120, "kg": 25, "price": 1200, "extra": 0, "note": "3辺合計120cm以内・25kgまで"}, {"pf": "メルカリ", "group": "ゆうゆうメルカリ便", "name": "ゆうパック 140サイズ", "maxSum": 140, "kg": 25, "price": 1450, "extra": 0, "note": "3辺合計140cm以内・25kgまで"}, {"pf": "メルカリ", "group": "ゆうゆうメルカリ便", "name": "ゆうパック 160サイズ", "maxSum": 160, "kg": 25, "price": 1700, "extra": 0, "note": "3辺合計160cm以内・25kgまで"}, {"pf": "メルカリ", "group": "ゆうゆうメルカリ便", "name": "ゆうパック 170サイズ", "maxSum": 170, "kg": 25, "price": 1900, "extra": 0, "note": "3辺合計170cm以内・25kgまで"}, {"pf": "ラクマ", "group": "かんたんラクマパック", "name": "ゆうパケット", "maxSum": 60, "maxLong": 34, "maxThick": 3, "kg": 1, "price": 200, "extra": 0, "note": "厚さ3cm以内"}, {"pf": "ラクマ", "group": "かんたんラクマパック", "name": "宅急便コンパクト", "box": [25, 20, 5], "kg": null, "price": 430, "extra": 70, "note": "専用BOX（外寸25×20×5cm）に入るもの", "minPrice": 470}, {"pf": "ラクマ", "group": "かんたんラクマパック", "name": "宅急便 60サイズ", "maxSum": 60, "kg": 2, "price": 650, "extra": 0, "note": "3辺合計60cm以内・2kgまで", "minPrice": 750}, {"pf": "ラクマ", "group": "かんたんラクマパック", "name": "宅急便 80サイズ", "maxSum": 80, "kg": 5, "price": 750, "extra": 0, "note": "3辺合計80cm以内・5kgまで", "minPrice": 750}, {"pf": "ラクマ", "group": "かんたんラクマパック", "name": "宅急便 100サイズ", "maxSum": 100, "kg": 10, "price": 1050, "extra": 0, "note": "3辺合計100cm以内・10kgまで", "minPrice": 750}, {"pf": "ラクマ", "group": "かんたんラクマパック", "name": "ゆうパック 60サイズ", "maxSum": 60, "kg": 25, "price": 700, "extra": 0, "note": "3辺合計60cm以内・25kgまで", "minPrice": 750}, {"pf": "ラクマ", "group": "かんたんラクマパック", "name": "ゆうパック 80サイズ", "maxSum": 80, "kg": 25, "price": 800, "extra": 0, "note": "3辺合計80cm以内・25kgまで", "minPrice": 750}, {"pf": "ラクマ", "group": "かんたんラクマパック", "name": "ゆうパック 100サイズ", "maxSum": 100, "kg": 25, "price": 1150, "extra": 0, "note": "3辺合計100cm以内・25kgまで", "minPrice": 750}, {"pf": "ヤフオク", "group": "おてがる配送（日本郵便）", "name": "ゆうパケット", "maxSum": 60, "maxLong": 34, "maxThick": 3, "kg": 1, "price": 215, "extra": 0, "note": "厚さ3cm以内"}, {"pf": "ヤフオク", "group": "おてがる配送（日本郵便）", "name": "ゆうパック 60サイズ", "maxSum": 60, "kg": 25, "price": 750, "extra": 0, "note": "3辺合計60cm以内・25kgまで"}, {"pf": "ヤフオク", "group": "おてがる配送（日本郵便）", "name": "ゆうパック 80サイズ", "maxSum": 80, "kg": 25, "price": 850, "extra": 0, "note": "3辺合計80cm以内・25kgまで"}, {"pf": "ヤフオク", "group": "おてがる配送（日本郵便）", "name": "ゆうパック 100サイズ", "maxSum": 100, "kg": 25, "price": 1050, "extra": 0, "note": "3辺合計100cm以内・25kgまで"}, {"pf": "ラクマ", "group": "かんたんラクマパック", "name": "ネコポス", "maxSum": 60, "maxLong": 34, "maxThick": 3, "kg": 1, "price": 200, "extra": 0, "note": "厚さ3cm以内の薄い荷物"}, {"pf": "ラクマ", "group": "かんたんラクマパック", "name": "ゆうパケットポストmini", "box": [21.1, 16.8, 3], "kg": 2, "price": 150, "extra": 20, "note": "専用封筒（内寸21.1×16.8cm・厚さ3cmが目安）"}, {"pf": "ラクマ", "group": "かんたんラクマパック", "name": "ゆうパケットポスト", "maxSum": 60, "maxLong": 34, "maxThick": 3, "kg": 2, "price": 175, "extra": 5, "note": "発送用シールを貼り、郵便ポストに入るもの", "minPrice": 300}, {"pf": "ラクマ", "group": "かんたんラクマパック", "name": "ゆうパケットプラス", "box": [24, 17, 7], "kg": 2, "price": 380, "extra": 65, "note": "専用箱（24×17×7cm）に入るもの", "minPrice": 410}, {"pf": "ラクマ", "group": "かんたんラクマパック", "name": "宅急便 120サイズ", "maxSum": 120, "kg": 15, "price": 1200, "extra": 0, "note": "3辺合計120cm以内・15kgまで", "minPrice": 750}, {"pf": "ラクマ", "group": "かんたんラクマパック", "name": "宅急便 140サイズ", "maxSum": 140, "kg": 20, "price": 1400, "extra": 0, "note": "3辺合計140cm以内・20kgまで", "minPrice": 750}, {"pf": "ラクマ", "group": "かんたんラクマパック", "name": "宅急便 160サイズ", "maxSum": 160, "kg": 25, "price": 1500, "extra": 0, "note": "3辺合計160cm以内・25kgまで", "minPrice": 750}, {"pf": "ラクマ", "group": "かんたんラクマパック", "name": "ゆうパック 120サイズ", "maxSum": 120, "kg": 25, "price": 1350, "extra": 0, "note": "3辺合計120cm以内・25kgまで", "minPrice": 750}, {"pf": "ラクマ", "group": "かんたんラクマパック", "name": "ゆうパック 140サイズ", "maxSum": 140, "kg": 25, "price": 1500, "extra": 0, "note": "3辺合計140cm以内・25kgまで", "minPrice": 750}, {"pf": "ラクマ", "group": "かんたんラクマパック", "name": "ゆうパック 160サイズ", "maxSum": 160, "kg": 25, "price": 1500, "extra": 0, "note": "3辺合計160cm以内・25kgまで", "minPrice": 750}, {"pf": "ラクマ", "group": "かんたんラクマパック", "name": "ゆうパック 170サイズ", "maxSum": 170, "kg": 25, "price": 1500, "extra": 0, "note": "3辺合計170cm以内・25kgまで", "minPrice": 750}, {"pf": "ヤフオク", "group": "おてがる配送（日本郵便）", "name": "ゆうパケットポストmini", "box": [21.1, 16.8, 3], "kg": 2, "price": 160, "extra": 20, "note": "専用封筒（内寸21.1×16.8cm・厚さ3cmが目安）"}, {"pf": "ヤフオク", "group": "おてがる配送（日本郵便）", "name": "ゆうパケットポスト", "maxSum": 60, "maxLong": 34, "maxThick": 3, "kg": 2, "price": 210, "extra": 5, "note": "発送用シールを貼り、郵便ポストに入るもの"}, {"pf": "ヤフオク", "group": "おてがる配送（日本郵便）", "name": "ゆうパケットプラス", "box": [24, 17, 7], "kg": 2, "price": 410, "extra": 65, "note": "専用箱（24×17×7cm）に入るもの"}, {"pf": "ヤフオク", "group": "おてがる配送（日本郵便）", "name": "ゆうパック 120サイズ", "maxSum": 120, "kg": 25, "price": 1200, "extra": 0, "note": "3辺合計120cm以内・25kgまで"}, {"pf": "ヤフオク", "group": "おてがる配送（日本郵便）", "name": "ゆうパック 140サイズ", "maxSum": 140, "kg": 25, "price": 1400, "extra": 0, "note": "3辺合計140cm以内・25kgまで"}, {"pf": "ヤフオク", "group": "おてがる配送（日本郵便）", "name": "ゆうパック 160サイズ", "maxSum": 160, "kg": 25, "price": 1700, "extra": 0, "note": "3辺合計160cm以内・25kgまで"}, {"pf": "ヤフオク", "group": "おてがる配送（日本郵便）", "name": "ゆうパック 170サイズ", "maxSum": 170, "kg": 25, "price": 1900, "extra": 0, "note": "3辺合計170cm以内・25kgまで"}];
+const SIZE_PRESETS = [{"id": "thin", "label": "薄い物（厚さ3cmまで・A4より小さい）", "dims": [25, 18, 2.5], "kg": 0.5}, {"id": "small", "label": "小さな箱（25×20×5cmくらい）", "dims": [24, 19, 4.5], "kg": 0.8}, {"id": "s60", "label": "60サイズの箱（2kgまで）", "dims": [25, 20, 15], "kg": 2}, {"id": "s80", "label": "80サイズの箱（5kgまで）", "dims": [35, 25, 20], "kg": 5}, {"id": "s100", "label": "100サイズの箱（10kgまで）", "dims": [40, 30, 30], "kg": 10}, {"id": "s120", "label": "120サイズの箱（15kgまで）", "dims": [45, 40, 35], "kg": 15}, {"id": "s140", "label": "140サイズの箱（20kgまで）", "dims": [55, 45, 40], "kg": 20}, {"id": "s160", "label": "160サイズの箱（25kgまで）", "dims": [60, 50, 45], "kg": 25}];
+const POST = [{"name": "ミニレター", "group": "郵便書簡", "box": [16.5, 9.2, 1], "kg": 0.025, "price": 85, "track": false, "note": "便箋と封筒が一体の郵便書簡。中に入れられるのは薄い物だけ（全体で25gまで・厚さ1cmまで）", "extra": 0}, {"name": "定形郵便", "group": "普通郵便", "box": [23.5, 12, 1], "kg": 0.05, "price": 110, "track": false, "note": "長3封筒くらいまで（23.5×12cm・厚さ1cm・50gまで）", "extra": 0}, {"name": "定形外郵便（規格内）50g", "group": "普通郵便", "maxLong": 34, "maxShort": 25, "maxThick": 3, "kg": 0.05, "price": 140, "track": false, "note": "34×25cm・厚さ3cmまで", "extra": 0}, {"name": "定形外郵便（規格内）100g", "group": "普通郵便", "maxLong": 34, "maxShort": 25, "maxThick": 3, "kg": 0.1, "price": 180, "track": false, "note": "34×25cm・厚さ3cmまで", "extra": 0}, {"name": "定形外郵便（規格内）150g", "group": "普通郵便", "maxLong": 34, "maxShort": 25, "maxThick": 3, "kg": 0.15, "price": 270, "track": false, "note": "34×25cm・厚さ3cmまで", "extra": 0}, {"name": "定形外郵便（規格内）250g", "group": "普通郵便", "maxLong": 34, "maxShort": 25, "maxThick": 3, "kg": 0.25, "price": 320, "track": false, "note": "34×25cm・厚さ3cmまで", "extra": 0}, {"name": "定形外郵便（規格内）500g", "group": "普通郵便", "maxLong": 34, "maxShort": 25, "maxThick": 3, "kg": 0.5, "price": 510, "track": false, "note": "34×25cm・厚さ3cmまで", "extra": 0}, {"name": "定形外郵便（規格内）1kg", "group": "普通郵便", "maxLong": 34, "maxShort": 25, "maxThick": 3, "kg": 1, "price": 750, "track": false, "note": "34×25cm・厚さ3cmまで", "extra": 0}, {"name": "定形外郵便（規格外）50g", "group": "普通郵便", "maxSum": 90, "maxLong": 60, "kg": 0.05, "price": 260, "track": false, "note": "長い辺60cm・3辺の合計90cmまで", "extra": 0}, {"name": "定形外郵便（規格外）100g", "group": "普通郵便", "maxSum": 90, "maxLong": 60, "kg": 0.1, "price": 290, "track": false, "note": "長い辺60cm・3辺の合計90cmまで", "extra": 0}, {"name": "定形外郵便（規格外）150g", "group": "普通郵便", "maxSum": 90, "maxLong": 60, "kg": 0.15, "price": 390, "track": false, "note": "長い辺60cm・3辺の合計90cmまで", "extra": 0}, {"name": "定形外郵便（規格外）250g", "group": "普通郵便", "maxSum": 90, "maxLong": 60, "kg": 0.25, "price": 450, "track": false, "note": "長い辺60cm・3辺の合計90cmまで", "extra": 0}, {"name": "定形外郵便（規格外）500g", "group": "普通郵便", "maxSum": 90, "maxLong": 60, "kg": 0.5, "price": 660, "track": false, "note": "長い辺60cm・3辺の合計90cmまで", "extra": 0}, {"name": "定形外郵便（規格外）1kg", "group": "普通郵便", "maxSum": 90, "maxLong": 60, "kg": 1, "price": 920, "track": false, "note": "長い辺60cm・3辺の合計90cmまで", "extra": 0}, {"name": "定形外郵便（規格外）2kg", "group": "普通郵便", "maxSum": 90, "maxLong": 60, "kg": 2, "price": 1350, "track": false, "note": "長い辺60cm・3辺の合計90cmまで", "extra": 0}, {"name": "定形外郵便（規格外）4kg", "group": "普通郵便", "maxSum": 90, "maxLong": 60, "kg": 4, "price": 1750, "track": false, "note": "長い辺60cm・3辺の合計90cmまで", "extra": 0}, {"name": "クリックポスト", "group": "日本郵便", "maxSum": 60, "maxLong": 34, "maxThick": 3, "kg": 2, "price": 240, "track": true, "note": "ネットで運賃を払い、ラベルを印刷して郵便ポストに入れる（3辺の合計60cm・長い辺34cm・ポストに入る厚さ・2kgまで）", "extra": 0}];
+
+// ---- ここから下は計算と表示の関数（scripts/build_furima.py の CORE_JS。Python 側の fits・fee と同じ計算） ----
+function fits(m, dims, kg) {
+  const [L, W, H] = [...dims].sort((a, b) => b - a);
+  if (m.kg != null && kg > m.kg) return false;
+  if (m.box) { const [a, b, c] = [...m.box].sort((x, y) => y - x); return L <= a && W <= b && H <= c; }
+  if (m.maxSum != null && L + W + H > m.maxSum) return false;
+  if (m.maxLong != null && L > m.maxLong) return false;
+  if (m.maxShort != null && W > m.maxShort) return false;
+  if (m.maxThick != null && H > m.maxThick) return false;
+  return true;
+}
+function fee(price, rate) { const f = price * rate; return FEE_ROUND === "floor" ? Math.floor(f + 1e-9) : Math.round(f); }
+function total(m) { return m.price == null ? null : m.price + m.extra; }
+function byTotal(a, b) { return (total(a) ?? 1e9) - (total(b) ?? 1e9); }
+function usable(m, price) { return !(price && m.minPrice && price < m.minPrice); }
+function cheapest(pf, dims, kg, price) { return METHODS.filter(m => m.pf === pf && total(m) != null && fits(m, dims, kg) && usable(m, price)).sort(byTotal)[0] || null; }
+// 売り先ごとの手元に残る額（入口・売り先くらべ・ヤフオクのページで使う）。extra：[{ name, net, f, s, note }] を足す
+function netView(price, sp, pfs, extra) {
+  if (!price) return '<p class="hint">売れそうな値段を入れてください。</p>';
+  const res = (pfs || FEE_PLATFORMS).map(p => { const ship = cheapest(p.name, sp.dims, sp.kg, price), f = fee(price, p.rate); return { name: p.name, p, ship, f, s: ship ? total(ship) : 0, net: ship ? price - f - total(ship) : null }; })
+    .concat(extra || []);
+  const ok = res.filter(r => r.net != null).sort((a, b) => b.net - a.net), best = ok[0], mx = Math.max(price, ...res.map(r => r.net || 0), 1);
+  // 差が小さい（CLOSE_GAP の円か率より小さい）ときは、どこか1つを勝ちにしない
+  const gap = closeGap(price), near = ok.filter(r => best && best.net - r.net < gap), same = near.length > 1;
+  const line = r => r.ship ? `${yen(r.p ? price : r.gross)} − 手数料 ${yen(r.f)} − 送料 ${yen(r.s)}（${esc(r.ship.name)}）` : r.note || "";
+  const lo = same ? near[near.length - 1].net : 0, d = best ? best.net - lo : 0;
+  const who = near.length === ok.length ? (ok.length > 2 ? "どこで売っても" : "どちらで売っても") : `${near.map(r => esc(r.name)).join("・")}の${near.length > 2 ? "どれ" : "どちら"}で売っても`;
+  return (best && ok.length > 1 ? (same
+      ? `<div class="best even">${who}、手元に残るのは約 <b>${d ? `${yen(lo)}〜${yen(best.net)}` : yen(best.net)}</b><small>${d ? `差は${yen(d)}です。この程度の差なら、手取りより、その品物がよく売れている売り先（売り切れの件数・売れるまでの早さ）で選ぶのがおすすめです。` : "手取りは同じです。その品物がよく売れている売り先（売り切れの件数・売れるまでの早さ）で選べます。"}</small></div>`
+      : `<div class="best"><b class="pf">${esc(best.name)}</b>で売ると、手元に残るのは約 <b>${yen(best.net)}</b><small>${line(best)}</small></div>`) : "") +
+    `<div class="qb">` + res.map(r => `<div class="qrow${r === best && !same && ok.length > 1 ? " win" : ""}"><div class="ql"><span>${esc(r.name)}</span><b>${r.net == null ? "この大きさは扱いがありません" : yen(r.net)}</b></div>` +
+      (r.net == null ? "" : `<div class="bt" role="img" aria-label="手取り ${yen(r.net)}"><i class="s" style="width:${(Math.max(r.net, 0) / mx * 100).toFixed(1)}%"></i><i class="f" style="width:${(r.f / mx * 100).toFixed(1)}%"></i><i class="m" style="width:${(r.s / mx * 100).toFixed(1)}%"></i></div>` +
+      `<small>${r.p ? `手数料 ${yen(r.f)}（${Math.round(r.p.rate * 100)}%）・送料 ${yen(r.s)}（${esc(r.ship.name)}）` : esc(r.note || "")}</small>`) + `</div>`).join("") +
+    `<div class="lg"><span><i class="s"></i>手元に残る額</span><span><i class="f"></i>手数料</span><span><i class="m"></i>送料・資材</span></div></div>`;
+}
+function minp(m) { return m.minPrice ? `<small class="minp">${m.minPrice.toLocaleString("ja-JP")}円以上の品物</small>` : ""; }
+function closeGap(price) { return Math.max(CLOSE_GAP.yen, Math.round(price * CLOSE_GAP.rate)); }
+function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
+function yen(n) { return Math.round(n).toLocaleString("ja-JP") + "円"; }
+const FEE_PLATFORMS = PLATFORMS.filter(p => p.rate != null);
+// 荷物の大きさの目安（寸法の分からない人向け）。SIZE_PRESETS は data.js の上の方（build_furima.py の SIZE_PRESETS）
+// アフィリエイト（紹介料）。ID が空なら普通のリンクで、PR も出さない。
 function affUrl(x, url) {
   if (x.aff === "amazon" && AFFILIATE.amazon) return url + "&tag=" + encodeURIComponent(AFFILIATE.amazon);
   if (x.aff === "rakuten" && AFFILIATE.rakuten) return "https://hb.afl.rakuten.co.jp/hgc/" + encodeURIComponent(AFFILIATE.rakuten) + "/?pc=" + encodeURIComponent(url);
   return url;
 }
 function isAff(x) { return !!(x.aff && AFFILIATE[x.aff]); }
-// 品物の種類ごとの、検索を正確にするコツ
-const TIPS = [
-  { kind: "ゲーム機・家電", tip: "型番やモデル名を足す（有機ELモデル、Lite など）。限定デザインは、その名前も足す" },
-  { kind: "香水・化粧品", tip: "ブランド名＋商品名＋容量（50ml など）。残量が少ないと安くなるので、状態の近いものを見る" },
-  { kind: "服・バッグ・靴", tip: "ブランド名＋品名＋サイズ。型番やシーズンが分かれば足す" },
-  { kind: "本・CD・ソフト", tip: "題名＋巻数や版。裏の番号（ISBN・JAN）で探すと確実" },
-  { kind: "トレカ・グッズ", tip: "作品名＋キャラクター名＋カード番号や弾の名前" }
-];
-// 出典。料金はメルカリが決めているためメルカリの案内、寸法の決まりは各配送会社、手数料は各売り先の公式の案内。
-// 確かめるときは、トップページではなく、その数字が書かれているページのURLに直す。
-const SOURCES = [
-  { name: "メルカリ（手数料）", url: "https://help.jp.mercari.com/guide/articles/65/" },
-  { name: "メルカリ（ネコポス）", url: "https://help.jp.mercari.com/guide/articles/134/" },
-  { name: "メルカリ（宅急便コンパクト）", url: "https://help.jp.mercari.com/guide/articles/135/" },
-  { name: "メルカリ（宅急便）", url: "https://help.jp.mercari.com/guide/articles/136/" },
-  { name: "メルカリ（ゆうパケット）", url: "https://help.jp.mercari.com/guide/articles/176/" },
-  { name: "メルカリ（ゆうパック）", url: "https://help.jp.mercari.com/guide/articles/177/" },
-  { name: "メルカリ（ゆうパケットプラス）", url: "https://help.jp.mercari.com/guide/articles/816/" },
-  { name: "メルカリ（ゆうパケットポスト）", url: "https://help.jp.mercari.com/guide/articles/834/" },
-  { name: "メルカリ（ゆうパケットポストmini）", url: "https://help.jp.mercari.com/guide/articles/1479/" },
-  { name: "ラクマ（かんたんラクマパック）", url: "https://fril.jp/ts/kantanrakumapack/" },
-  { name: "Yahoo!オークション（落札システム利用料）", url: "https://support.yahoo-net.jp/PccAuctions/s/article/H000005317" },
-  { name: "Yahoo!オークション（おてがる配送）", url: "https://auctions.yahoo.co.jp/guide/deliver/" }
-];
-const METHODS = [
-  { pf: "メルカリ", group: "らくらくメルカリ便", name: "ネコポス", maxSum: 60, maxLong: 34, maxThick: 3, kg: 1, price: 210, extra: 0, note: "厚さ3cm以内の薄い荷物" },
-  { pf: "メルカリ", group: "らくらくメルカリ便", name: "宅急便コンパクト", box: [25, 20, 5], kg: null, price: 450, extra: 70, note: "専用BOX（外寸25×20×5cm。入る大きさは少し小さめ）" },
-  { pf: "メルカリ", group: "ゆうゆうメルカリ便", name: "ゆうパケットポストmini", box: [21.1, 16.8, 3], kg: 2, price: 160, extra: 20, note: "専用封筒（内寸21.1×16.8cm・厚さ3cmが目安）。封筒代20円は未確認" },
-  { pf: "メルカリ", group: "ゆうゆうメルカリ便", name: "ゆうパケットポスト", maxSum: 60, maxLong: 34, maxThick: 3, kg: 2, price: 215, extra: 5, note: "発送用シールを貼り、郵便ポストに入るもの。シール代5円は未確認" },
-  { pf: "メルカリ", group: "ゆうゆうメルカリ便", name: "ゆうパケット", maxSum: 60, maxLong: 34, maxThick: 3, kg: 1, price: 230, extra: 0, note: "厚さ3cm以内" },
-  { pf: "メルカリ", group: "ゆうゆうメルカリ便", name: "ゆうパケットプラス", box: [24, 17, 7], kg: 2, price: 455, extra: 65, note: "専用箱（24×17×7cm）に入るもの" },
-  ...[[60, 2, 750], [80, 5, 850], [100, 10, 1050], [120, 15, 1200], [140, 20, 1450], [160, 25, 1700], [180, 30, 2100], [200, 30, 2500]]
-    .map(([s, kg, p]) => ({ pf: "メルカリ", group: "らくらくメルカリ便", name: `宅急便 ${s}サイズ`, maxSum: s, kg, price: p, extra: 0, note: `3辺合計${s}cm以内・${kg}kgまで` })),
-  ...[[60, 750], [80, 870], [100, 1070], [120, 1200], [140, 1450], [160, 1700], [170, 1900]]
-    .map(([s, p]) => ({ pf: "メルカリ", group: "ゆうゆうメルカリ便", name: `ゆうパック ${s}サイズ`, maxSum: s, kg: 25, price: p, extra: 0, note: `3辺合計${s}cm以内・25kgまで` }))
-,
-  // ラクマ（かんたんラクマパック）とヤフオク（おてがる配送）。price が null の間は「確認中」と表示。
-  ...[["ラクマ", "かんたんラクマパック", 200, 430, [650, 750, 1050], [700, 800, 1150]],
-    ["Yahoo!オークション", "おてがる配送", 215, null, [null, null, null], [750, 850, 1050]]].flatMap(([pf, g, packet, compact, yamato, post]) => [
-    { pf, group: g, name: "ゆうパケット", maxSum: 60, maxLong: 34, maxThick: 3, kg: 1, price: packet, extra: 0, note: "厚さ3cm以内" },
-    { pf, group: g, name: "宅急便コンパクト", box: [25, 20, 5], kg: null, price: compact, extra: 70, note: "専用BOX（外寸25×20×5cm）に入るもの" },
-    ...[[60, 2], [80, 5], [100, 10]].map(([s, kg], i) => ({ pf, group: g, name: `宅急便 ${s}サイズ`, maxSum: s, kg, price: yamato[i], extra: 0, note: `3辺合計${s}cm以内・${kg}kgまで` })),
-    ...[60, 80, 100].map((s, i) => ({ pf, group: g, name: `ゆうパック ${s}サイズ`, maxSum: s, kg: 25, price: post[i], extra: 0, note: `3辺合計${s}cm以内・25kgまで` }))
-  ])
-];
-
-// 寸法（cm）と重さ（kg）から、送れるかを判定する
-function fits(m, dims, kg) {
-  const [L, W, H] = [...dims].sort((a, b) => b - a);
-  if (m.kg != null && kg > m.kg) return false;
-  if (m.box) {
-    const [a, b, c] = [...m.box].sort((x, y) => y - x);
-    return L <= a && W <= b && H <= c;
-  }
-  if (m.maxSum != null && L + W + H > m.maxSum) return false;
-  if (m.maxLong != null && L > m.maxLong) return false;
-  if (m.maxThick != null && H > m.maxThick) return false;
-  return true;
+// 検索リンク（mode: sell / buy、kind: 品物の種類）
+function searchLinks(q, kind, mode) {
+  if (!q) return "";
+  const e = encodeURIComponent(q);
+  const list = SEARCH.filter(x => (!x.modes || x.modes.includes(mode)) && (!x.kinds || x.kinds.includes(kind)));
+  const rank = g => mode === "buy" ? (g.includes("出品中") ? 0 : g.includes("新品") ? 1 : g.includes("中古") ? 2 : 3) : (g.includes("売れた") ? 0 : 1);
+  const groups = [...new Set(list.map(x => x.group))].sort((a, b) => rank(a) - rank(b));
+  return groups.map(g => `<div class="lg-g"><p class="grp">${esc(g)}</p><div class="chips">` +
+    list.filter(x => x.group === g).map(x => `<a class="chip ext" href="${esc(affUrl(x, x.url.replace("{q}", e)))}" target="_blank" rel="nofollow noopener${isAff(x) ? " sponsored" : ""}" data-goatcounter-click="/furima-tools/out/${esc(x.id)}">${esc(x.name)}${isAff(x) ? ' <small class="pr">PR</small>' : ""}</a>`).join("") + "</div></div>").join("")
+    + (list.some(isAff) ? '<p class="note">PR の付いたリンクから買い物があると、このサイトの運営者に紹介料が入ることがあります。値段や順番には影響しません。</p>' : "");
 }
-function fee(price, rate = FEE_RATE) { const f = price * rate; return FEE_ROUND === "floor" ? Math.floor(f) : Math.round(f); }
 function copyBtn(id) {
   const t = document.getElementById(id); navigator.clipboard?.writeText(t.value ?? t.textContent).then(
-    () => { const b = document.querySelector(`[data-copy="${id}"]`); if (b) { b.textContent = "コピーしました"; setTimeout(() => b.textContent = "コピー", 1500); } },
+    () => { const b = document.querySelector(`[data-copy="${id}"]`); if (b) { const o = b.textContent; b.textContent = "コピーしました"; setTimeout(() => b.textContent = o, 1500); } },
     () => { t.select?.(); });
 }
-document.addEventListener("click", e => { const id = e.target.dataset?.copy; if (id) copyBtn(id); });
-function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
-function total(m) { return m.price == null ? null : m.price + m.extra; }
-function byTotal(a, b) { return (total(a) ?? 1e9) - (total(b) ?? 1e9); }
-function pfOptions(sel) { return [...new Set(METHODS.map(m => m.pf))].map(p => `<option${p === sel ? " selected" : ""}>${esc(p)}</option>`).join(""); }
-function rows(list) {
-  return list.map(m => `<tr><td>${esc(m.name)}<br><small>${esc(m.group)}</small></td><td>${esc(m.note)}</td><td class="n">${m.kg == null ? "制限なし" : m.kg + "kg"}</td><td class="n">${total(m) == null ? "確認中" : `<b>${total(m)}円</b>${m.extra ? `<br><small>送料${m.price}＋資材${m.extra}</small>` : ""}`}</td></tr>`).join("");
-}
-function table(list) {
-  return `<table><thead><tr><th>方法</th><th>条件</th><th>重さ</th><th>合計</th></tr></thead><tbody>${rows(list)}</tbody></table>`;
-}
-function sourcesHtml() {
-  return `<p class="src">確認日：${esc(CHECKED)}。送料や条件は変わることがあります。最新は公式の案内で確かめてください。<br>出典：` +
-    SOURCES.map(s => `<a href="${esc(s.url)}" rel="nofollow noopener" target="_blank">${esc(s.name)}</a>`).join("、") + `</p>`;
-}
-document.addEventListener("DOMContentLoaded", () => {
-  document.querySelectorAll("[data-sources]").forEach(e => { e.innerHTML = sourcesHtml(); });
-  document.querySelectorAll("[data-table]").forEach(e => {
-    const f = e.dataset.table;
-    const pick = { all: () => true, thin: m => m.maxThick === 3 || (m.box && Math.min(...m.box) <= 3), small: m => m.box && !m.maxSum }[f] || (() => true);
-    e.innerHTML = [...new Set(METHODS.map(m => m.pf))].map(p => `<h3>${esc(p)}</h3>` + table(METHODS.filter(m => m.pf === p).filter(pick).sort(byTotal))).join("");
-  });
-});
+document.addEventListener("click", e => { const id = e.target.closest?.("[data-copy]")?.dataset.copy; if (id) copyBtn(id); });
+function qs(k) { return new URLSearchParams(location.search).get(k); }

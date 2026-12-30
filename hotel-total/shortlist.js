@@ -83,7 +83,7 @@
     const shin = d => d.s.shin >= 0.8 ? T.slc_shin_y : d.s.shin >= 0.6 ? T.slc_shin_m : T.slc_shin_n;
     return [
       R.any && { k: "fit", l: T.slc_fit, v: A.map(d => { const p = Math.round((fitOf(d.i) || 0) * 100); return `<b>${p}%</b><span class="prbar"><i style="width:${p}%"></i></span>`; }), s: A.map(d => fitOf(d.i)) },
-      A.some(d => d.px) && { k: "px", l: T.ag_hotel_px, v: A.map(d => d.px ? `<span class="px">${"¥".repeat(d.px)}<span class="dim">${"¥".repeat(3 - d.px)}</span></span><br><small>${esc(T["px_" + d.px])}</small>` : "—"), s: A.map(d => (d.px ? -d.px : null)) },
+      A.some(d => d.px || d.hp) && { k: "px", l: T.ag_hotel_px, v: A.map(d => d.hp ? `<span class="hp">${esc(d.hp)}</span>` : d.px ? `<span class="px">${"¥".repeat(d.px)}<span class="dim">${"¥".repeat(3 - d.px)}</span></span><br><small>${esc(T["px_" + d.px])}</small>` : "—"), s: A.map(() => null) },
       { k: "walk", l: T.slc_walk, v: A.map(d => esc(d.x.wk)), s: A.map(d => d.x.wk) },
       { k: "air", l: T.slc_air, v: A.map(d => `${esc(d.s.air >= 0.8 ? T.slc_air_y : T.slc_air_n)}<br>${esc(shin(d))}`), s: A.map(d => d.s.air + d.s.shin) },
       { k: "tr", l: T.slc_tr, v: A.map(d => esc(d.x.lg ? f(T.slc_tr_n, { n: d.x.lg }) : T.slc_tr_0) + (d.x.gt ? `<br><small>${esc(T.slc_tr_g)}</small>` : "")), s: A.map(d => -(d.x.lg + (d.x.gt ? 1 : 0))) },

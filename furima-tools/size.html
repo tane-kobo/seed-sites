@@ -1,37 +1,40 @@
 <!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>発送サイズ判定｜メルカリ・ラクマ・ヤフオクで寸法と重さから送れる方法と送料</title><meta name="description" content="梱包した荷物の縦・横・厚さと重さを入れると、らくらくメルカリ便・ゆうゆうメルカリ便のどの方法で送れるかと、安い順の送料が分かる非公式の道具です。"><link rel="stylesheet" href="style.css"></head><body>
-<header class="bar"><div class="in"><a class="site" href="index.html">フリマ総額くらべ</a><nav><a href="sell.html">相場・総額</a><a href="price.html">手取り計算</a><a href="listing.html">説明文</a><a href="size.html" aria-current="page">発送サイズ</a><a href="message.html">取引メッセージ</a></nav></div></header><main>
-<h1>発送サイズ判定</h1>
-<p>梱包後の縦・横・厚さと重さから、売り先（メルカリ・ラクマ・Yahoo!オークション）ごとに、送れる方法を安い順に表示します。</p>
-<div class="tool">
-<div class="grid">
-<label>売り先<select id="pf"></select></label>
-<label>縦（cm）<input id="d1" type="number" inputmode="decimal" min="0" step="0.1" value="30"></label>
-<label>横（cm）<input id="d2" type="number" inputmode="decimal" min="0" step="0.1" value="22"></label>
-<label>厚さ（cm）<input id="d3" type="number" inputmode="decimal" min="0" step="0.1" value="2.5"></label>
-<label>重さ（g）<input id="w" type="number" inputmode="numeric" min="0" step="10" value="400"></label>
-</div>
-<div id="result" aria-live="polite"></div>
-</div>
-<p class="note">厚さは、いちばん厚いところで測ります。ぎりぎりの場合は、窓口で測られて別の方法に変わることがあります（その場合は差額がかかることがあります）。</p>
-<div data-sources></div>
-<div class="more"><h2>関連ページ</h2><ul><li><a href="index.html">道具の一覧</a></li><li><a href="price.html">手取り計算</a></li><li><a href="sell.html">相場と総額をくらべる</a></li><li><a href="listing.html">商品説明の下書き</a></li><li><a href="message.html">取引メッセージ文例</a></li><li><a href="thin.html">厚さ3cm以内の送り方の比較</a></li><li><a href="box.html">専用の箱・封筒の送り方の比較</a></li><li><a href="all.html">発送方法の送料一覧</a></li></ul></div></main>
-<footer>個人が作った非公式のページです。メルカリ、ヤマト運輸、日本郵便とは関係ありません。計算・判定は目安です。条件は変わることがあるため、各社の公式の案内で確かめてください。入力した内容は送信されません。</footer>
+<title>発送サイズ判定：いちばん安い送り方と送料｜フリマ総額くらべ</title><meta name="description" content="梱包した荷物の縦・横・厚さと重さを入れると、メルカリ（らくらく・ゆうゆうメルカリ便）・ラクマ・Yahoo!オークションで送れる方法と送料を安い順に表示します。"><link rel="stylesheet" href="style.css"><meta name="theme-color" content="#d8432f"><!--seo--><link rel="canonical" href="https://tane-kobo.github.io/seed-sites/furima-tools/size.html"><meta property="og:title" content="発送サイズ判定：いちばん安い送り方と送料｜フリマ総額くらべ"><meta property="og:description" content="梱包した荷物の縦・横・厚さと重さを入れると、メルカリ（らくらく・ゆうゆうメルカリ便）・ラクマ・Yahoo!オークションで送れる方法と送料を安い順に表示します。"><meta property="og:url" content="https://tane-kobo.github.io/seed-sites/furima-tools/size.html"><meta property="og:type" content="article"><meta property="og:site_name" content="フリマ総額くらべ"><meta property="og:locale" content="ja_JP"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://tane-kobo.github.io/seed-sites/furima-tools/index.html"}, {"@type": "ListItem", "position": 2, "name": "発送サイズ判定：いちばん安い送り方と送料"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "発送サイズ判定：いちばん安い送り方と送料", "description": "梱包した荷物の縦・横・厚さと重さを入れると、メルカリ（らくらく・ゆうゆうメルカリ便）・ラクマ・Yahoo!オークションで送れる方法と送料を安い順に表示します。", "url": "https://tane-kobo.github.io/seed-sites/furima-tools/size.html", "inLanguage": "ja", "isPartOf": {"@type": "WebSite", "name": "フリマ総額くらべ", "url": "https://tane-kobo.github.io/seed-sites/furima-tools/index.html"}}</script><!--/seo-->
+</head><body>
+<header class="bar"><div class="in"><a class="site" href="index.html"><svg class="mark" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="var(--ac)"/><path d="M8 15.5l7.5-7.5H24v8.5L16.5 24z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 16h6M13.5 19h6" stroke="#fff" stroke-width="1.8" stroke-linecap="round" transform="rotate(-45 16.5 17.5)"/><circle cx="20" cy="12" r="1.6" fill="#fff"/></svg><span>フリマ総額くらべ</span></a><nav aria-label="メインメニュー"><a href="sell.html">売る</a><a href="buy.html">買う</a><a href="size.html" aria-current="page">送る</a><a href="items/index.html">ガイド</a><a href="index.html#tools">道具一覧</a></nav></div></header>
+<main>
+<h1>発送サイズ判定</h1><p class="lead">梱包したあとの縦・横・厚さと重さを入れると、売り先ごとにいちばん安い送り方が分かります。</p>
+<section class="tool"><p class="grp">よくある大きさから選ぶ</p><div class="chips" id="pre"><button type="button" class="chip" data-d="33,24,2,300">A4の封筒（厚さ2cm）</button><button type="button" class="chip" data-d="19,14,2.5,300">本・漫画1冊</button><button type="button" class="chip" data-d="30,25,5,500">服を畳んで袋に</button><button type="button" class="chip" data-d="33,22,12,1200">靴の箱</button><button type="button" class="chip" data-d="35,25,15,2500">ゲーム機の箱</button></div><div class="grid g4"><label>縦（cm）<input id="d1" type="number" inputmode="decimal" min="0" step="0.1" value="30"></label><label>横（cm）<input id="d2" type="number" inputmode="decimal" min="0" step="0.1" value="22"></label><label>厚さ（cm）<input id="d3" type="number" inputmode="decimal" min="0" step="0.1" value="2.5"></label><label>重さ（g）<input id="w" type="number" inputmode="numeric" min="0" step="10" value="400"></label></div><div id="best" aria-live="polite"></div></section>
+<section><h2>送れる方法（安い順）</h2><div class="chips" id="pfs"></div><div id="result"></div><p class="note">厚さは、いちばん厚い所で測ります。ぎりぎりの場合、窓口で測り直されて別の方法になることがあります。</p></section>
+<section id="postw"><h2>宛名を書いて送る郵便</h2><p>フリマの発送の仕組みのほかに、自分で宛名を書いて送る日本郵便の郵便でも送れます。相手と住所・名前を知らせ合うことになり、匿名では送れません。追跡も補償もない方法があるため、安い物・壊れにくい物に向きます。</p><div id="post"></div><p class="note">メルカリでは、発送方法として「普通郵便（定形、定形外）」と「クリックポスト」を選べます。普通郵便には、配送中の破損や紛失の補償がありません。ラクマ・ヤフオクで選べる方法は、出品画面の発送方法の一覧で確かめてください。 料金の一覧は<a href="thin.html#post">厚さ3cm以内の送り方</a>と<a href="all.html#post">送料の一覧</a>にあります。</p></section>
+<details class="words"><summary>言葉の意味（60サイズ・ネコポスなど）</summary><dl><dt>60サイズ・80サイズ…</dt><dd>箱の縦・横・高さを足した長さ（cm）。60サイズは合計60cmまで。重さの上限もあります。</dd><dt>らくらくメルカリ便・ゆうゆうメルカリ便</dt><dd>メルカリの発送の仕組み。らくらくはヤマト運輸、ゆうゆうは日本郵便が運びます。宛名を書かず、相手に住所を知られずに送れます。</dd><dt>ネコポス・ゆうパケット</dt><dd>厚さ3cmまでの薄い荷物を、ポストや窓口から安く送る方法。</dd><dt>宅急便コンパクト・ゆうパケットプラス</dt><dd>専用の箱（有料）に入る小さな荷物の方法。</dd><dt>おてがる配送</dt><dd>Yahoo!オークション・Yahoo!フリマの発送の仕組み。</dd><dt>かんたんラクマパック</dt><dd>ラクマの発送の仕組み。</dd></dl></details>
+</main>
+<footer class="ft"><div class="in"><a class="site" href="index.html"><svg class="mark" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="var(--ac)"/><path d="M8 15.5l7.5-7.5H24v8.5L16.5 24z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 16h6M13.5 19h6" stroke="#fff" stroke-width="1.8" stroke-linecap="round" transform="rotate(-45 16.5 17.5)"/><circle cx="20" cy="12" r="1.6" fill="#fff"/></svg><span>フリマ総額くらべ</span></a><nav class="flinks" aria-label="サイトの案内"><a href="sell.html">売り先くらべ</a><a href="buy.html">買う先くらべ</a><a href="price.html">手取り計算</a><a href="size.html">発送サイズ判定</a><a href="listing.html">出品文の下書き</a><a href="message.html">取引メッセージ文例</a><a href="all.html">送料の一覧</a><a href="items/index.html">ガイド</a><a href="sources.html">参考リンク・出典</a></nav></div><div class="fbot"><p>メルカリ、ラクマ、Yahoo!オークション、Yahoo!フリマ、ヤマト運輸、日本郵便とは関係のない、個人が運営する非公式のサイトです。計算は目安です。料金や条件は変わることがあるため、取引の前に各社の公式の案内で確かめてください。入力した内容は送信されません。</p></div></footer>
 <script src="data.js"></script>
+<script src="signal.js"></script>
 <script>
 {
-  const $ = i => document.getElementById(i);
+  const $ = i => document.getElementById(i), PFS = [...new Set(METHODS.map(m => m.pf))];
+  let cur = PFS[0];
+  $("pfs").innerHTML = PFS.map(p => `<button type="button" class="chip${p === cur ? " on" : ""}" data-pf="${esc(p)}">${esc(p)}</button>`).join("");
   function run() {
     const d = ["d1", "d2", "d3"].map(i => parseFloat($(i).value) || 0), kg = (parseFloat($("w").value) || 0) / 1000;
-    const ok = METHODS.filter(m => m.pf === $("pf").value && fits(m, d, kg)).sort(byTotal);
-    if (!d.every(x => x > 0)) { $("result").innerHTML = "<p>縦・横・厚さを入れてください。</p>"; return; }
-    if (!ok.length) { $("result").innerHTML = "<p>この寸法・重さで送れる方法は見つかりませんでした。大型の荷物向けの方法を、公式の案内で確かめてください。</p>"; return; }
-    const b = ok.find(m => total(m) != null);
-    $("result").innerHTML = (b ? `<div class="best">料金が分かる中でいちばん安いのは <b>${esc(b.name)}</b>（${esc(b.group)}）で <b>${total(b)}円</b> です。</div>` : `<div class="best">送れる方法はありますが、料金はまだ確認中です。</div>`) + table(ok);
+    if (!d.every(x => x > 0)) { $("best").innerHTML = '<p class="hint">縦・横・厚さを入れてください。</p>'; $("result").innerHTML = ""; return; }
+    const sum = d.reduce((a, b) => a + b, 0);
+    const per = PFS.map(p => ({ p, m: cheapest(p, d, kg) }));
+    $("best").innerHTML = `<p class="hint">3辺の合計 ${Math.round(sum * 10) / 10}cm・${Math.round(kg * 1000)}g</p><div class="pfbest">` + per.map(x => `<div class="pb${x.m && per.every(y => !y.m || total(y.m) >= total(x.m)) ? " win" : ""}"><span>${esc(x.p)}</span>${x.m ? `<b>${yen(total(x.m))}</b><small>${esc(x.m.name)}</small>${minp(x.m)}` : `<small>この大きさは扱いがありません</small>`}</div>`).join("") + `</div>`;
+    const ok = METHODS.filter(m => m.pf === cur && total(m) != null && fits(m, d, kg)).sort(byTotal);
+    $("result").innerHTML = ok.length ? `<ol class="mlist">` + ok.map((m, i) => `<li${i === 0 ? ' class="win"' : ""}><div><b>${esc(m.name)}</b><small>${esc(m.group)}・${esc(m.note)}</small>${minp(m)}</div><div class="n"><b>${yen(total(m))}</b>${m.extra ? `<small>送料${m.price}＋資材${m.extra}</small>` : ""}</div></li>`).join("") + `</ol>`
+      : `<p class="hint">この大きさ・重さは、${esc(cur)}の発送の仕組みでは扱いがありません。大きな物の送り方は<a href="jikka.html">実家の片付け・大きな物</a>にまとめています。</p>`;
+    // 宛名を書いて送る郵便：重さの区分ごとに1つ（いちばん安いもの）
+    const seen = new Set(), po = POST.filter(m => fits(m, d, kg)).sort(byTotal).filter(m => { const g = m.name.split("（")[0]; if (seen.has(g)) return false; seen.add(g); return true; });
+    $("post").innerHTML = po.length ? `<ol class="mlist">` + po.map(m => `<li><div><b>${esc(m.name)}</b><small>${esc(m.note)}</small><small class="trk${m.track ? "" : " no"}">${m.track ? "追跡あり・補償なし" : "追跡なし・補償なし"}</small></div><div class="n"><b>${yen(m.price)}</b></div></li>`).join("") + `</ol>`
+      : `<p class="hint">この大きさ・重さは、ミニレター・定形郵便・定形外郵便・クリックポストでは送れません。</p>`;
   }
-  $("pf").innerHTML = pfOptions("メルカリ");
-  ["pf", "d1", "d2", "d3", "w"].forEach(i => $(i).addEventListener("input", run));
-  document.addEventListener("DOMContentLoaded", run);
+  $("pfs").addEventListener("click", e => { const b = e.target.closest("[data-pf]"); if (!b) return; cur = b.dataset.pf; $("pfs").querySelectorAll(".chip").forEach(x => x.classList.toggle("on", x === b)); run(); });
+  $("pre").addEventListener("click", e => { const b = e.target.closest("[data-d]"); if (!b) return; const [a, c, t, w] = b.dataset.d.split(","); $("d1").value = a; $("d2").value = c; $("d3").value = t; $("w").value = w; run(); });
+  ["d1", "d2", "d3", "w"].forEach(i => $(i).addEventListener("input", run));
+  run();
 }
 </script>
 <script data-goatcounter="https://tane-kobo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>

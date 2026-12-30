@@ -1,55 +1,58 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Japanese Mercari & Yahoo Auctions listing decoder: what ジャンク, 専用, 即購入禁止 really mean</title><meta name="description" content="Paste a Japanese listing from Mercari, Yahoo! Auctions or Rakuma and see what each marketplace term really means for a buyer: junk, reserved, comment before buying, not tested, no returns and more."><link rel="stylesheet" href="style.css"></head><body>
-<header class="bar"><div class="in"><a class="site" href="index.html">Japan Listing Decoder</a><nav><a href="index.html" aria-current="page">Decode a listing</a><a href="search.html">Japanese search words</a><a href="glossary.html">Glossary</a><a href="tools.html">Tools</a><a href="stationery.html">Stationery</a><a href="cards.html">Trading cards</a></nav></div></header><main>
-<h1>Decode a Japanese listing</h1>
-<p>Machine translation turns words like ジャンク or 専用 into English, but not into what they mean for you as a buyer. Paste the listing title and description below.</p>
-<div class="tool">
-<label>Japanese listing text<textarea id="t" rows="6"></textarea></label>
-<p class="note" id="isSample">The text above is a sample listing written for this page.</p>
-<button type="button" id="sample">Load a sample listing</button> <button type="button" id="clear">Clear</button>
-</div>
-<div id="sum" class="best" aria-live="polite"></div>
-<div id="view" class="decoded"></div>
-<div id="list"></div>
-<p class="note">Before you buy through a proxy service, check that the listing does not say 専用 (reserved) or 即購入禁止 (comment first): a proxy usually cannot comment for you.</p>
-<p><a href="glossary.html">See all terms</a> · <a href="search.html">Build a Japanese search</a></p>
+<title>Japan Listing Decoder: Mercari &amp; Yahoo Auctions Terms</title><meta name="description" content="Paste a Japanese listing from Mercari, Yahoo! Auctions or Rakuma and see what each marketplace term means for a buyer: junk, reserved, comment before…"><link rel="stylesheet" href="style.css"><meta name="theme-color" content="#2f5bd3"><!--seo--><link rel="canonical" href="https://tane-kobo.github.io/seed-sites/jp-listing-decoder/index.html"><meta property="og:title" content="Japan Listing Decoder: Mercari &amp; Yahoo Auctions Terms"><meta property="og:description" content="Paste a Japanese listing from Mercari, Yahoo! Auctions or Rakuma and see what each marketplace term means for a buyer: junk, reserved, comment before…"><meta property="og:url" content="https://tane-kobo.github.io/seed-sites/jp-listing-decoder/index.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Japan Listing Decoder"><meta property="og:locale" content="en_US"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Japan Listing Decoder", "url": "https://tane-kobo.github.io/seed-sites/jp-listing-decoder/index.html", "inLanguage": "en", "description": "Paste a Japanese listing from Mercari, Yahoo! Auctions or Rakuma and see what each marketplace term means for a buyer: junk, reserved, comment before…"}</script><!--/seo-->
+</head><body>
+<header class="bar"><div class="in"><a class="site" href="index.html"><svg class="mark" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="var(--ac)"/><circle cx="14" cy="14" r="6.5" fill="none" stroke="#fff" stroke-width="2.2"/><path d="M19 19l5.5 5.5" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><path d="M11 12.5h6M14 10.5v7" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg><span>Japan Listing Decoder</span></a><nav aria-label="Main"><a href="index.html" aria-current="page">Decode</a><a href="search.html">Search</a><a href="categories.html">Categories</a><a href="glossary.html">Glossary</a><a href="how-to-buy.html">Buying</a></nav></div></header>
+<main>
+<section class="hero"><h1>Understand any Japanese listing before you buy</h1><p>Machine translation turns ジャンク or 専用 into English words, but not into what they mean for you as a buyer. Paste a listing from Mercari, Yahoo! Auctions or Rakuma and every term is explained.</p></section>
+<div class="doors"><a class="door" href="#tool" data-door="decode"><span class="di"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span><span class="dt"><b>I found a listing</b><span>Paste it and see what every term means for you</span></span><span class="go"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="door" href="search.html" data-door="search"><span class="di"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></span><span class="dt"><b>I want to find an item</b><span>Build the Japanese search words sellers use</span></span><span class="go"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="door" href="categories.html" data-door="grid"><span class="di"><svg class="ic" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></span><span class="dt"><b>Browse by category</b><span>Hand tools, cards, cameras, kimono, pottery, pens</span></span><span class="go"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
+<section class="tool" id="tool"><h2>Decode a listing</h2><label for="t">Japanese listing text (title and description)</label><textarea id="t" rows="6" placeholder="Paste the Japanese text here"></textarea><p class="hint" id="isSample">This is a sample listing. Paste your own text to replace it.</p><div class="row"><button type="button" id="sample" hidden>Show the sample listing</button><button type="button" id="clear" class="sec">Clear</button></div><div id="sum" aria-live="polite"></div><div id="view" class="decoded"></div><p class="trl" id="trl" hidden></p><div id="list"></div></section>
+<div class="callout"><b>Buying through a proxy?</b> Check that the listing does not say 専用 (reserved for someone) or 即購入禁止 (comment before buying). A proxy service usually cannot comment for you. <a href="how-to-buy.html">How buying from Japan works</a></div>
+<section><h2>Category guides</h2><ul class="items"><li><a href="tools.html"><svg class="ic" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 5.5a4 4 0 00-5 5L4 16l4 4 5.5-5.5a4 4 0 005-5l-2.5 2.5-2.5-.5-.5-2.5z"/></svg><b>Hand tools</b></a></li><li><a href="stationery.html"><svg class="ic" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1L19 8l-3-3L5 16zM14 7l3 3"/></svg><b>Stationery</b></a></li><li><a href="cards.html"><svg class="ic" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="3" width="11" height="16" rx="1.5"/><path d="M9 21h9.5a1.5 1.5 0 001.5-1.5V7"/></svg><b>Trading cards</b></a></li><li><a href="cameras.html"><svg class="ic" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7l1.5-3h5L16 7"/><circle cx="12" cy="13.5" r="3.5"/></svg><b>Cameras</b></a></li><li><a href="kimono.html"><svg class="ic" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3l4 5 4-5 5 4-3 4-2-1v11H8V10l-2 1-3-4zM8 13h8"/></svg><b>Kimono</b></a></li><li><a href="ceramics.html"><svg class="ic" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9h14l-1.5 9a3 3 0 01-3 2.5h-5a3 3 0 01-3-2.5zM4 9h16M9 5c0 1 1 1 1 2M14 4c0 1 1 1 1 2"/></svg><b>Ceramics</b></a></li></ul></section>
 </main>
-<footer>An independent, unofficial page. Not affiliated with Mercari, Yahoo! Auctions, Rakuma or any proxy service. Explanations describe how these words are commonly used; individual sellers may use them differently. Text you paste stays in your browser and is not sent anywhere; only anonymous counts of which terms were found are recorded, to improve the glossary.</footer>
+<footer class="ft"><div class="in"><a class="site" href="index.html"><svg class="mark" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="var(--ac)"/><circle cx="14" cy="14" r="6.5" fill="none" stroke="#fff" stroke-width="2.2"/><path d="M19 19l5.5 5.5" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><path d="M11 12.5h6M14 10.5v7" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg><span>Japan Listing Decoder</span></a><nav class="flinks" aria-label="Site"><a href="index.html">Decode a listing</a><a href="search.html">Search in Japanese</a><a href="glossary.html">Glossary</a><a href="how-to-buy.html">How to buy from Japan</a><a href="tools.html">Hand tools</a><a href="stationery.html">Stationery</a><a href="cards.html">Trading cards</a><a href="cameras.html">Cameras</a><a href="kimono.html">Kimono</a><a href="ceramics.html">Ceramics</a></nav></div><div class="fbot"><p>An independent, unofficial site. Not affiliated with Mercari, Yahoo! Auctions, Rakuma or any proxy service. Explanations describe how these words are commonly used; individual sellers may use them differently. Text you paste stays in your browser; it is sent nowhere unless you choose to open it in Google Translate.</p></div></footer>
 <script src="data.js"></script>
 <script src="terms.js"></script>
+<script src="cats.js"></script>
 <script src="signal.js"></script>
 <script>
 {
   const $ = i => document.getElementById(i);
-  const SAMPLE_TEXT = "【美品】ニンテンドースイッチ 本体のみ 動作確認済み\n目立った傷や汚れなしですが、自宅保管のため神経質な方はご遠慮ください。\n即購入OK・値下げ不可です。送料込み、匿名配送で発送します。\nノークレーム・ノーリターンでお願いします。";
+  const SAMPLE_TEXT = "【美品】ニンテンドースイッチ 本体のみ 動作確認済み\n目立った傷や汚れなしですが、自宅保管のため神経質な方はご遠慮ください。\n即購入OK・値下げ不可です。送料込みで発送します。\nノークレーム・ノーリターンでお願いします。";
   const ORDER = { warn: 0, note: 1, ok: 2 }, LABEL = { warn: "Read before buying", note: "Good to know", ok: "Good sign" };
-  const RX = GLOSSARY.map(g => new RegExp(g.p, "g"));
+  const ALL = GLOSSARY.concat(CAT_TERMS.filter(c => !GLOSSARY.some(g => g.jp === c.jp)));
+  const RX = ALL.map(g => new RegExp(g.p, "g"));
   function decode(text) {
     const hits = [];
-    GLOSSARY.forEach((g, i) => { RX[i].lastIndex = 0; let m; while ((m = RX[i].exec(text)) && m[0]) hits.push({ s: m.index, e: m.index + m[0].length, i }); });
+    ALL.forEach((g, i) => { RX[i].lastIndex = 0; let m; while ((m = RX[i].exec(text)) && m[0]) hits.push({ s: m.index, e: m.index + m[0].length, i }); });
     hits.sort((a, b) => (b.e - b.s) - (a.e - a.s) || a.s - b.s);
     const taken = [], used = new Array(text.length).fill(false);
     for (const h of hits) { let free = true; for (let k = h.s; k < h.e; k++) if (used[k]) { free = false; break; } if (free) { taken.push(h); for (let k = h.s; k < h.e; k++) used[k] = true; } }
     return taken.sort((a, b) => a.s - b.s);
   }
+  const page = g => TERM_PAGES[g.jp] ? `term/${TERM_PAGES[g.jp]}.html` : (g.cat ? `${g.cat}.html#t-${encodeURIComponent(g.jp)}` : "glossary.html");
   function run() {
     const text = $("t").value, hits = decode(text);
-    $("isSample").hidden = text !== SAMPLE_TEXT;
-    let html = "", pos = 0;
-    for (const h of hits) { const g = GLOSSARY[h.i]; html += esc(text.slice(pos, h.s)) + `<mark class="${g.lvl}" title="${esc(g.en)}">${esc(text.slice(h.s, h.e))}</mark>`; pos = h.e; }
-    html += esc(text.slice(pos));
-    $("view").innerHTML = text.trim() ? html.replace(/\n/g, "<br>") : "";
-    const uniq = [...new Map(hits.map(h => [GLOSSARY[h.i].jp, { g: GLOSSARY[h.i], w: text.slice(h.s, h.e) }])).values()].sort((a, b) => ORDER[a.g.lvl] - ORDER[b.g.lvl]);
-    const warns = uniq.filter(u => u.g.lvl === "warn").length;
-    $("sum").innerHTML = !text.trim() ? "" : uniq.length ? `Found ${uniq.length} marketplace term${uniq.length > 1 ? "s" : ""}` + (warns ? `, <b>${warns} to read before buying</b>.` : ".") : "No marketplace terms found.";
-    if (text !== SAMPLE_TEXT) signalLater(() => { uniq.forEach(u => signal("term", TERM_PAGES[u.g.jp])); if (text.trim() && !uniq.length) signal("term", "none"); });
-    $("list").innerHTML = uniq.length ? `<table><thead><tr><th>Term</th><th>Meaning</th><th>What it means for you</th></tr></thead><tbody>` +
-      uniq.map(({ g, w }) => `<tr class="${g.lvl}"><td><a href="term/${TERM_PAGES[g.jp]}.html"><b lang="ja">${esc(w)}</b></a><br><small>${LABEL[g.lvl]}</small></td><td>${esc(g.en)}</td><td>${esc(g.m)}</td></tr>`).join("") + "</tbody></table>" : "";
+    let h = "", pos = 0;
+    for (const x of hits) { const g = ALL[x.i]; h += esc(text.slice(pos, x.s)) + `<mark class="${g.lvl}" title="${esc(g.en)}">${esc(text.slice(x.s, x.e))}</mark>`; pos = x.e; }
+    h += esc(text.slice(pos));
+    $("view").innerHTML = text.trim() ? h.replace(/\n/g, "<br>") : "";
+    const uniq = [...new Map(hits.map(x => [ALL[x.i].jp, { g: ALL[x.i], w: text.slice(x.s, x.e) }])).values()].sort((a, b) => ORDER[a.g.lvl] - ORDER[b.g.lvl]);
+    const warns = uniq.filter(u => u.g.lvl === "warn").length, blocks = uniq.filter(u => u.g.px === "block");
+    const verdict = blocks.length ? `<p class="pxv bad"><b>${blocks.length} proxy blocker${blocks.length > 1 ? "s" : ""}:</b> <span lang="ja">${blocks.map(u => esc(u.w)).join("、")}</span> — a proxy service usually cannot complete this purchase.</p>`
+      : `<p class="pxv good"><b>No proxy blockers found.</b> None of the words we recognise stop a proxy service from ordering it.</p>`;
+    $("sum").innerHTML = !text.trim() ? "" : uniq.length ? `<div class="best">${verdict}<small>Found ${uniq.length} marketplace term${uniq.length > 1 ? "s" : ""}` + (warns ? ` — ${warns} to read before buying.` : ". Nothing that needs special attention.") + `</small></div>` : `<div class="best">${verdict}<small>No marketplace terms found. Try pasting the full description, not only the title.</small></div>`;
+    $("sample").hidden = text === SAMPLE_TEXT; $("isSample").hidden = text !== SAMPLE_TEXT;
+    const rest = text.trim() && hits.reduce((n, x) => n - (x.e - x.s), text.replace(/\s/g, "").length) > 8;
+    $("trl").hidden = !rest;
+    if (rest) $("trl").innerHTML = `Words without a highlight are ordinary description. <a href="https://translate.google.com/?sl=ja&amp;tl=en&amp;op=translate&amp;text=${encodeURIComponent([...text].slice(0, 1500).join(""))}" target="_blank" rel="nofollow noopener" data-goatcounter-click="/jp-listing-decoder/out/translate">Translate the rest</a> <small>(opens Google Translate in a new tab with this text)</small>`;
+    if (text !== SAMPLE_TEXT) signalLater(() => { uniq.forEach(u => signal("term", TERM_PAGES[u.g.jp] || ("c-" + (u.g.cat || "")))); if (text.trim() && !uniq.length) signal("term", "none"); });
+    $("list").innerHTML = uniq.length ? `<ul class="terms">` + uniq.map(({ g, w }) => `<li class="${g.lvl}"><div class="th"><a href="${page(g)}" lang="ja">${esc(w)}</a><span class="lv">${LABEL[g.lvl]}</span></div><b class="en">${esc(g.en)}</b>${g.m ? `<p>${esc(g.m)}</p>` : ""}</li>`).join("") + "</ul>" : "";
   }
   $("t").addEventListener("input", run);
   $("sample").addEventListener("click", () => { $("t").value = SAMPLE_TEXT; run(); });
   $("clear").addEventListener("click", () => { $("t").value = ""; run(); $("t").focus(); });
-  document.addEventListener("DOMContentLoaded", () => { if (!$("t").value) $("t").value = SAMPLE_TEXT; run(); });
+  document.addEventListener("click", e => { const d = e.target.closest("[data-door]"); if (d) signal("door", d.dataset.door); });
+  if (!$("t").value) $("t").value = SAMPLE_TEXT; run();
 }
 </script>
 <script data-goatcounter="https://tane-kobo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>

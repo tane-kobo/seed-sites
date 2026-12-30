@@ -1,86 +1,35 @@
 <!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>相場と総額をくらべる｜メルカリ・ラクマ・ヤフオク・買取の手取り、新品・中古・フリマの送料込み総額</title><meta name="description" content="表示価格ではなく、手元に残るお金と支払う総額でくらべます。売るならメルカリ・ラクマ・ヤフオク・買取の手取り、買うなら新品・中古店・フリマの送料込みの総額。各サイトの相場へのリンクつき。"><link rel="stylesheet" href="style.css"></head><body>
-<header class="bar"><div class="in"><a class="site" href="index.html">フリマ総額くらべ</a><nav><a href="sell.html" aria-current="page">相場・総額</a><a href="price.html">手取り計算</a><a href="listing.html">説明文</a><a href="size.html">発送サイズ</a><a href="message.html">取引メッセージ</a></nav></div></header><main>
-<h1>相場と総額をくらべる</h1>
-<p>表示されている値段ではなく、手元に残るお金・支払う総額でくらべます。売るときは手数料と送料を引いた手取り、買うときは送料を足した総額です。</p>
-<div class="tool">
-<div class="chips" style="margin-bottom:8px"><button type="button" class="chip on" data-mode="sell">売る</button><button type="button" class="chip" data-mode="buy">買う</button></div>
-<div class="grid"><label>品名<input id="q" placeholder="ニンテンドースイッチ 有機ELモデル"></label><label>品物の種類<select id="k"></select></label></div>
-<p class="grp">1. 各サイトで値段を調べる（新しいタブで開きます）</p>
-<div id="links"><p><small>品名を入れると、各サイトの検索結果へのリンクが出ます。</small></p></div>
-<p class="grp" id="step2">2. 見つけた値段を入れて、総額でくらべる</p>
-<div style="overflow-x:auto"><table class="cmp"><thead><tr><th>売り先・買う先</th><th id="hp">売れる値段</th><th id="hf">手数料</th><th>送料</th><th id="ht">手取り</th></tr></thead><tbody id="rows"></tbody></table></div>
-<div id="out" class="best" aria-live="polite"></div>
-<p class="note" id="cmpnote"></p>
-</div>
-<h2 id="tipsh">検索を正確にするコツ</h2>
-<table><tbody id="tips"></tbody></table>
-<div data-sources></div>
-<div class="more"><h2>関連ページ</h2><ul><li><a href="index.html">道具の一覧</a></li><li><a href="price.html">手取り計算</a></li><li><a href="listing.html">商品説明の下書き</a></li><li><a href="size.html">発送サイズ判定</a></li><li><a href="message.html">取引メッセージ文例</a></li><li><a href="thin.html">厚さ3cm以内の送り方の比較</a></li><li><a href="box.html">専用の箱・封筒の送り方の比較</a></li><li><a href="all.html">発送方法の送料一覧</a></li></ul></div></main>
-<footer>個人が作った非公式のページです。メルカリ、ヤマト運輸、日本郵便とは関係ありません。計算・判定は目安です。条件は変わることがあるため、各社の公式の案内で確かめてください。入力した内容は送信されません。</footer>
+<title>メルカリ・ラクマ・ヤフオク・買取の手取りくらべ｜フリマ総額くらべ</title><meta name="description" content="品名を入れると、メルカリ・ラクマ・ヤフオク・Yahoo!フリマの売れた値段へのリンクが出ます。売れそうな値段を1つ入れると、手数料と送料を引いた手元に残る額を売り先ごとにくらべます。"><link rel="stylesheet" href="style.css"><meta name="theme-color" content="#d8432f"><!--seo--><link rel="canonical" href="https://tane-kobo.github.io/seed-sites/furima-tools/sell.html"><meta property="og:title" content="メルカリ・ラクマ・ヤフオク・買取の手取りくらべ｜フリマ総額くらべ"><meta property="og:description" content="品名を入れると、メルカリ・ラクマ・ヤフオク・Yahoo!フリマの売れた値段へのリンクが出ます。売れそうな値段を1つ入れると、手数料と送料を引いた手元に残る額を売り先ごとにくらべます。"><meta property="og:url" content="https://tane-kobo.github.io/seed-sites/furima-tools/sell.html"><meta property="og:type" content="article"><meta property="og:site_name" content="フリマ総額くらべ"><meta property="og:locale" content="ja_JP"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://tane-kobo.github.io/seed-sites/furima-tools/index.html"}, {"@type": "ListItem", "position": 2, "name": "メルカリ・ラクマ・ヤフオク・買取の手取りくらべ"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "メルカリ・ラクマ・ヤフオク・買取の手取りくらべ", "description": "品名を入れると、メルカリ・ラクマ・ヤフオク・Yahoo!フリマの売れた値段へのリンクが出ます。売れそうな値段を1つ入れると、手数料と送料を引いた手元に残る額を売り先ごとにくらべます。", "url": "https://tane-kobo.github.io/seed-sites/furima-tools/sell.html", "inLanguage": "ja", "isPartOf": {"@type": "WebSite", "name": "フリマ総額くらべ", "url": "https://tane-kobo.github.io/seed-sites/furima-tools/index.html"}}</script><!--/seo-->
+</head><body>
+<header class="bar"><div class="in"><a class="site" href="index.html"><svg class="mark" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="var(--ac)"/><path d="M8 15.5l7.5-7.5H24v8.5L16.5 24z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 16h6M13.5 19h6" stroke="#fff" stroke-width="1.8" stroke-linecap="round" transform="rotate(-45 16.5 17.5)"/><circle cx="20" cy="12" r="1.6" fill="#fff"/></svg><span>フリマ総額くらべ</span></a><nav aria-label="メインメニュー"><a href="sell.html" aria-current="page">売る</a><a href="buy.html">買う</a><a href="size.html">送る</a><a href="items/index.html">ガイド</a><a href="index.html#tools">道具一覧</a></nav></div></header>
+<main>
+<h1>売り先くらべ</h1><p class="lead">売れそうな値段を1つ入れると、手数料と送料を引いた<b>手元に残る額</b>を、メルカリ・ラクマ・ヤフオクで並べてくらべます。</p>
+<section class="tool step"><h2><span class="num">1</span>手元に残る額をくらべる</h2><div class="grid"><label>売れそうな値段（円）<input id="p" type="number" inputmode="numeric" min="0" step="100" value="3000"></label><label>荷物の大きさ<select id="sz"><option value="0" selected>薄い物（厚さ3cmまで・A4より小さい）</option><option value="1">小さな箱（25×20×5cmくらい）</option><option value="2">60サイズの箱（2kgまで）</option><option value="3">80サイズの箱（5kgまで）</option><option value="4">100サイズの箱（10kgまで）</option><option value="5">120サイズの箱（15kgまで）</option><option value="6">140サイズの箱（20kgまで）</option><option value="7">160サイズの箱（25kgまで）</option></select></label><label>買取店の査定額（分かれば・円）<input id="bb" type="number" inputmode="numeric" min="0" step="100" placeholder="例：1500"></label></div><div id="out" aria-live="polite"></div><p class="note">ラクマ：基本は10%。前の月の販売実績（回数と金額）に応じて、翌月は最低4.5%まで下がります。</p><p class="note">ヤフオク：落札価格の10%（税込）。LYPプレミアム会員でも同じです。</p><p class="note">送料は、その大きさでいちばん安い方法です。買取は、査定額がそのまま入るものとして計算します（送料無料の宅配買取の場合）。</p></section>
+<section class="tool step"><h2><span class="num">2</span>売れた値段を調べる</h2><div class="grid"><label>品名<input id="q" placeholder="例：ニンテンドースイッチ 有機ELモデル"></label><label>品物の種類<select id="k"><option selected>その他</option><option>ゲーム機・家電</option><option>服・バッグ・靴</option><option>ブランド品</option><option>スニーカー</option><option>香水・化粧品</option><option>本・CD・ソフト</option><option>トレカ・グッズ</option></select></label></div><div id="links" aria-live="polite"></div><p class="tip" id="tip"></p></section>
+<section><h2>はじめて売るときの流れ</h2><ol class="flow"><li><b>売れた値段を調べる</b><span>同じ品物が実際にいくらで売れたかを見ます（上の手順2）。出品中の値段ではなく、売り切れ・落札の値段を見るのがコツです。</span></li><li><b>売り先と値段を決める</b><span>手数料と送料を引いて、手元に残る額でくらべます（上の手順1・<a href="price.html">手取り計算</a>）。</span></li><li><b>写真と説明文を用意する</b><span>傷や汚れは近くから撮ります。商品名と説明文は<a href="listing.html">出品文の下書き</a>で作れます。</span></li><li><b>梱包して送る</b><span>梱包後に寸法と重さを測り、<a href="size.html">発送サイズ判定</a>でいちばん安い方法を選びます。</span></li><li><b>取引のメッセージ</b><span>お礼や発送の連絡は<a href="message.html">文例</a>をコピーして使えます。</span></li></ol></section>
+</main>
+<footer class="ft"><div class="in"><a class="site" href="index.html"><svg class="mark" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="var(--ac)"/><path d="M8 15.5l7.5-7.5H24v8.5L16.5 24z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 16h6M13.5 19h6" stroke="#fff" stroke-width="1.8" stroke-linecap="round" transform="rotate(-45 16.5 17.5)"/><circle cx="20" cy="12" r="1.6" fill="#fff"/></svg><span>フリマ総額くらべ</span></a><nav class="flinks" aria-label="サイトの案内"><a href="sell.html">売り先くらべ</a><a href="buy.html">買う先くらべ</a><a href="price.html">手取り計算</a><a href="size.html">発送サイズ判定</a><a href="listing.html">出品文の下書き</a><a href="message.html">取引メッセージ文例</a><a href="all.html">送料の一覧</a><a href="items/index.html">ガイド</a><a href="sources.html">参考リンク・出典</a></nav></div><div class="fbot"><p>メルカリ、ラクマ、Yahoo!オークション、Yahoo!フリマ、ヤマト運輸、日本郵便とは関係のない、個人が運営する非公式のサイトです。計算は目安です。料金や条件は変わることがあるため、取引の前に各社の公式の案内で確かめてください。入力した内容は送信されません。</p></div></footer>
 <script src="data.js"></script>
+<script src="signal.js"></script>
 <script>
 {
   const $ = i => document.getElementById(i);
-  // 売るときの比較先：各売り先の手数料の率。買取は手数料なし（査定額がそのまま入る）。送料は入力。
-  const SELL_ROWS = [...PLATFORMS.map(p => ({ name: p.name, rate: p.rate })), { name: "買取店・宅配買取", rate: 0 }];
-  const BUY_ROWS = ["メルカリなどのフリマ", "ヤフオク", "新品（Amazon・楽天など）", "中古店"].map(name => ({ name }));
-  let mode = "sell";
-  const ev = path => { try { window.goatcounter?.count?.({ path: "/furima-tools/ev/" + path, event: true }); } catch (e) {} };
-  const links = () => {
-    const q = $("q").value.trim(), e = encodeURIComponent(q), k = $("k").value;
-    const list = SEARCH.filter(x => (!x.modes || x.modes.includes(mode)) && (!x.kinds || x.kinds.includes(k)));
-    const rank = g => mode === "buy" ? (g.includes("出品中") ? 0 : g.includes("新品") ? 1 : g.includes("中古") ? 2 : 3) : 0;
-    const groups = [...new Set(list.map(x => x.group))].sort((a, b) => rank(a) - rank(b));
-    if (!q) { $("links").innerHTML = "<p><small>品名を入れると、各サイトの検索結果へのリンクが出ます。</small></p>"; return; }
-    $("links").innerHTML = groups.map(g => `<p class="grp">${esc(g)}</p><div class="chips">` +
-      list.filter(x => x.group === g).map(x => `<a class="chip" href="${esc(affUrl(x, x.url.replace("{q}", e)))}" target="_blank" rel="nofollow noopener${isAff(x) ? " sponsored" : ""}" data-goatcounter-click="/furima-tools/out/${esc(x.id)}">${esc(x.name)}${isAff(x) ? " <small>PR</small>" : ""}</a>`).join("") + "</div>").join("")
-      + (list.some(isAff) ? '<p class="note">PR の付いたリンクから買い物があると、このページの運営者に紹介料が入ることがあります。</p>' : "");
-  };
-  const n = v => Math.max(0, +v || 0);
-  const draw = () => {
-    const rs = mode === "sell" ? SELL_ROWS : BUY_ROWS;
-    $("hp").textContent = mode === "sell" ? "売れる値段" : "本体の値段";
-    $("hf").textContent = mode === "sell" ? "手数料" : "—";
-    $("ht").textContent = mode === "sell" ? "手取り" : "総額";
-    $("rows").innerHTML = rs.map((r, i) => `<tr><td>${esc(r.name)}</td><td><input id="p${i}" type="number" inputmode="numeric" min="0" aria-label="${esc(r.name)}の値段"></td>` +
-      `<td class="n" id="f${i}">${mode === "sell" ? (r.rate == null ? "未確認" : Math.round(r.rate * 1000) / 10 + "%") : ""}</td><td><input id="s${i}" type="number" inputmode="numeric" min="0" aria-label="${esc(r.name)}の送料"></td><td class="n" id="t${i}"></td></tr>`).join("");
-    $("cmpnote").textContent = mode === "sell"
-      ? "手数料は各売り先の基本の率です（キャンペーンなどで変わります。ラクマは販売実績で下がることがあるようですが未確認です。端数で1円ずれることがあります）。送料は自分で払う場合に入れてください。買取は送料無料のことが多いですが、査定は品物を送ってから決まります。"
-      : "送料込みの値段なら、送料は0のままにしてください。中古は状態で値段が変わるので、状態の近いものでくらべてください。";
-    rs.forEach((_, i) => ["p", "s"].forEach(c => $(c + i).addEventListener("input", calc)));
-    calc();
-  };
-  const calc = () => {
-    const rs = mode === "sell" ? SELL_ROWS : BUY_ROWS;
-    const res = rs.map((r, i) => {
-      const p = n($("p" + i).value), s = n($("s" + i).value);
-      if (mode === "sell" && r.rate == null) { $("t" + i).textContent = ""; return null; }
-      if (!p) { $("t" + i).textContent = ""; if (mode === "sell") $("f" + i).textContent = Math.round(r.rate * 1000) / 10 + "%"; return null; }
-      if (mode === "sell") { const f = fee(p, r.rate); $("f" + i).textContent = f.toLocaleString() + "円"; const t = p - f - s; $("t" + i).textContent = t.toLocaleString() + "円"; return { r, t }; }
-      const t = p + s; $("t" + i).textContent = t.toLocaleString() + "円"; return { r, t };
-    }).filter(Boolean);
-    if (res.length < 2) { $("out").innerHTML = res.length ? "" : ""; return; }
-    res.sort((a, b) => mode === "sell" ? b.t - a.t : a.t - b.t);
-    const d = Math.abs(res[0].t - res[res.length - 1].t);
-    $("out").innerHTML = mode === "sell"
-      ? `いちばん多く残るのは <b>${esc(res[0].r.name)}</b>（手取り ${res[0].t.toLocaleString()}円）。いちばん少ない所との差は ${d.toLocaleString()}円です。`
-      : `総額がいちばん安いのは <b>${esc(res[0].r.name)}</b>（${res[0].t.toLocaleString()}円）。いちばん高い所との差は ${d.toLocaleString()}円です。`;
-  };
-  const tips = () => {
-    $("tipsh").textContent = mode === "sell" ? "検索を正確にするコツ" : "買う前の確認ポイント";
-    $("tips").innerHTML = (mode === "sell" ? TIPS : BUY_TIPS).map(t => `<tr><th>${esc(t.kind)}</th><td>${esc(t.tip)}</td></tr>`).join("");
-  };
-  document.addEventListener("DOMContentLoaded", () => {
-    $("k").innerHTML = KINDS.map(k => `<option>${esc(k)}</option>`).join("");
-    document.querySelectorAll("[data-mode]").forEach(b => b.addEventListener("click", () => {
-      mode = b.dataset.mode; document.querySelectorAll("[data-mode]").forEach(x => x.classList.toggle("on", x === b));
-      links(); tips(); draw(); ev("mode/" + mode);
-    }));
-    $("q").addEventListener("input", links);
-    $("k").addEventListener("input", () => { links(); ev("kind/" + KINDS.indexOf($("k").value)); });
-    links(); tips(); draw();
-  });
+  const HINT = '<p class="hint">品名を入れると、各サイトの「売れた値段」の検索結果へのリンクが出ます（新しいタブで開きます）。<button type="button" class="chip" id="ex">例を入れてみる</button></p>';
+  function links() {
+    const q = $("q").value.trim(), k = $("k").value;
+    $("links").innerHTML = q ? searchLinks(q, k, "sell") : HINT;
+    const t = TIPS.find(t => t.kind === k); $("tip").innerHTML = t ? `<b>検索のコツ（${esc(k)}）</b> ${esc(t.tip)}` : "";
+  }
+  function calc() {
+    const sp = SIZE_PRESETS[+$("sz").value], price = parseInt($("p").value) || 0, bb = parseInt($("bb").value) || 0;
+    $("out").innerHTML = netView(price, sp, null, bb ? [{ name: "買取店・宅配買取", net: bb, f: 0, s: 0, note: `査定額 ${yen(bb)}（手数料・送料なしの場合）` }] : []);
+  }
+  $("q").addEventListener("input", links);
+  $("k").addEventListener("input", () => { links(); signal("kind", KINDS.indexOf($("k").value)); });
+  ["p", "sz", "bb"].forEach(i => $(i).addEventListener("input", calc));
+  document.addEventListener("click", e => { if (e.target.id === "ex") { $("q").value = "ニンテンドースイッチ 有機ELモデル"; $("k").value = "ゲーム機・家電"; links(); } });
+  if (qs("q")) $("q").value = qs("q"); if (qs("k") && KINDS.includes(qs("k"))) $("k").value = qs("k"); if (qs("p")) $("p").value = qs("p");
+  links(); calc();
 }
 </script>
 <script data-goatcounter="https://tane-kobo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>

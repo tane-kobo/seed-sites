@@ -903,6 +903,12 @@ section.ag>h2{font-size:var(--fs-24);margin:0 0 var(--s4)}
 .px-go{display:inline-block;margin-top:4px;font-size:13px;font-weight:700}
 .prt .px{margin-left:8px;font-size:13px}
 .px-lg{margin-top:8px}
+/* 駅の近くの宿の実際の値段の幅（楽天トラベル。¥/¥¥/¥¥¥ の代わり） */
+.hp{font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums}
+.prt:has(.hp){flex-wrap:wrap;row-gap:0}.prt .hp{margin-left:auto;font-size:12.5px;font-weight:700;color:var(--sub);white-space:nowrap}
+.hp-rk{margin:10px 0 0;font-size:13.5px;line-height:1.6}.hp-rk a{font-weight:600}
+.ad-tag{display:inline-block;padding:0 6px;margin-right:2px;border:1px solid var(--fline);border-radius:4px;font-size:11px;font-weight:700;color:var(--sub);line-height:1.6;vertical-align:1px}
+.hp-cr{margin:6px 0 0}.hp-cr a{color:inherit}
 /* 節ごとに1つの「ご意見」 */
 .fbs{margin-top:12px}
 .fb-w{flex-basis:100%;display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:2px 0 6px;font-size:12.5px;color:var(--sub)}
@@ -1101,6 +1107,8 @@ section.ag>h2{font-size:var(--fs-24);margin:0 0 var(--s4)}
 .cq-exact input{width:100%;margin-top:4px}
 .cq-sl{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0 2px}
 .cq-sl .chip{min-height:34px;font-size:13.5px}
+.cq-sl .chip small.hp{display:block;font-size:11px;font-weight:600;color:var(--sub);margin:0;line-height:1.3}.cq-sl .chip.on small.hp{color:inherit}
+.cq-hp{margin:6px 0 0}.cq-hp a{color:inherit}
 .cq-sl .chip.on{background:var(--brand);color:var(--brand-ink,#fff);border-color:var(--brand)}
 .cq-adj>summary{font-weight:400}.cq-adj>summary b{font-weight:600}
 #res{width:100%;table-layout:fixed}
