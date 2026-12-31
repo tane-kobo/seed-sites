@@ -1,6 +1,6 @@
 // scripts/sitekit.py が作る（手で直さない。元は data/design/sitekit.js と sitekit.i18n.json）
-const SK_T = {"ja": {"q_label": "サイト内を検索", "q_ph": "サイト内を検索（{ex}）", "q_go": "検索", "q_none": "「{q}」に合うページは見つかりませんでした。", "q_none_note": "見つからなかった言葉は、匿名の件数として数え、ページを足す参考にします。", "q_count": "{n}件", "saved_link": "保存した一覧", "save": "保存", "saved": "保存済み", "save_l": "「{n}」を保存", "save_calc": "この結果をメモに保存", "save_calc_done": "保存しました（保存した一覧で見られます）", "toast": "保存しました", "toast_open": "保存した一覧を見る", "removed": "保存を外しました", "fb_q": "このページは役に立ちましたか？", "helpful": "役に立った", "wrong": "情報が違う", "thanks": "ありがとうございます。いただいた印は、匿名の件数として、確かめ直しの順番に使います。", "w_q": "どこが違いましたか？（押したボタンだけを匿名で数えます。文章は送りません）", "w_old": "古い・変わった", "w_fact": "事実の誤り", "w_link": "リンク切れ", "w_other": "そのほか", "sv_h1": "保存した一覧", "sv_lead": "このサイトで保存したページと、メモに保存した計算の結果です。", "sv_local": "アカウントは不要です。保存した内容とメモはこの端末（ブラウザ）の中にだけ置かれ、外へは送られません。別の端末へ移すときは「ファイルに書き出す」を使います。", "sv_empty": "まだ保存したものはありません。各ページの「☆ 保存」や、計算の下の「この結果をメモに保存」を押すと、ここに集まります。", "sv_note_ph": "メモ（この端末にだけ保存。名前や連絡先は書かない）", "sv_del": "外す", "sv_exp": "ファイルに書き出す", "sv_imp": "ファイルから読み込む", "sv_copy": "文字でコピー", "sv_copied": "コピーしました", "sv_print": "印刷する", "sv_clear": "すべて消す", "sv_clear_q": "保存したものとメモをすべて消します。よろしいですか？", "sv_imp_ok": "{n}件を読み込みました", "sv_imp_bad": "読み込めませんでした（このサイトで書き出したファイルを選んでください）", "sv_calc": "計算", "sv_page": "ページ", "sv_open": "開く", "sv_privacy_h": "数えているもの・数えていないもの", "sv_privacy": "サイトを良くするために、どのページや機能が使われたか（保存・役に立った・情報が違う・検索の言葉と結果の件数）を、個人の分からない件数として数えています。検索の言葉は、同じ言葉が3回以上あったときだけ参考にし、メールアドレス・URL・電話番号の形を含む言葉は送りません。名前・メール・位置・入力した金額や文章は送りません。ブラウザの「トラッキング拒否」の設定があるときは、何も送りません。"}};
-const SK_C = {"site": "furima-tools", "saved": {"ja": "saved.html"}, "calc": {"sell.html": "#out", "price.html": "#out", "buy.html": "#out", "size.html": "#best", "listing.html": "#txt"}};
+const SK_T = {"ja": {"q_label": "サイト内を検索", "q_ph": "サイト内を検索（{ex}）", "q_go": "検索", "q_none": "「{q}」に合うページは見つかりませんでした。", "q_none_note": "見つからなかった言葉は、匿名の件数として数え、ページを足す参考にします。", "q_count": "{n}件", "saved_link": "保存した一覧", "save": "保存", "saved": "保存済み", "save_l": "「{n}」を保存", "save_calc": "この結果をメモに保存", "save_calc_done": "保存しました（保存した一覧で見られます）", "toast": "保存しました", "toast_open": "保存した一覧を見る", "removed": "保存を外しました", "fb_q": "このページは役に立ちましたか？", "helpful": "役に立った", "wrong": "情報が違う", "thanks": "ありがとうございます。いただいた印は、匿名の件数として、確かめ直しの順番に使います。", "w_q": "どこが違いましたか？（押したボタンだけを匿名で数えます。文章は送りません）", "w_old": "古い・変わった", "w_fact": "事実の誤り", "w_link": "リンク切れ", "w_other": "そのほか", "sv_h1": "保存した一覧", "sv_lead": "このサイトで保存したページと、メモに保存した計算の結果です。", "sv_local": "アカウントは不要です。保存した内容とメモはこの端末（ブラウザ）の中にだけ置かれ、外へは送られません。別の端末へ移すときは「ファイルに書き出す」を使います。", "sv_empty": "まだ保存したものはありません。各ページの「☆ 保存」や、計算の下の「この結果をメモに保存」を押すと、ここに集まります。", "sv_note_ph": "メモ（この端末にだけ保存。名前や連絡先は書かない）", "sv_del": "外す", "sv_exp": "ファイルに書き出す", "sv_imp": "ファイルから読み込む", "sv_copy": "文字でコピー", "sv_copied": "コピーしました", "sv_print": "印刷する", "sv_clear": "すべて消す", "sv_clear_q": "保存したものとメモをすべて消します。よろしいですか？", "sv_imp_ok": "{n}件を読み込みました", "sv_imp_bad": "読み込めませんでした（このサイトで書き出したファイルを選んでください）", "sv_calc": "計算", "sv_page": "ページ", "sv_open": "開く", "sv_privacy_h": "数えているもの・数えていないもの", "sv_privacy": "サイトを良くするために、どのページや機能が使われたか（保存・役に立った・情報が違う・検索の言葉と結果の件数）を、個人の分からない件数として数えています。検索の言葉は、同じ言葉が3回以上あったときだけ参考にし、メールアドレス・URL・電話番号の形を含む言葉は送りません。名前・メール・位置・入力した金額や文章は送りません。ブラウザの「トラッキング拒否」の設定があるときは、何も送りません。", "w_more": "詳しく書いて知らせる（お問い合わせ）"}};
+const SK_C = {"site": "furima-tools", "saved": {"ja": "saved.html"}, "calc": {"sell.html": "#out", "price.html": "#out", "buy.html": "#out", "size.html": "#best", "listing.html": "#txt"}, "contact": {"ja": "contact.html"}};
 // 共通の部品（どのサイトでも同じ）：サイト内検索・保存（登録なし・この端末だけ）・役に立った／情報が違う。docs/PRINCIPLES.md 6・7
 // scripts/sitekit.py が各サイトの直下に sitekit.js として写す（先頭に文言 SK_T と設定 SK_C を足す）。手で直すのはこのファイル。
 // 文言は data/design/sitekit.i18n.json（言語を足すときはそこに1組足す）。
@@ -24,6 +24,13 @@ const SK_C = {"site": "furima-tools", "saved": {"ja": "saved.html"}, "calc": {"s
   const okRel = u => typeof u === "string" && /^[a-z0-9_\-/.]+\.html(#[^\s"'<>\\]{0,2000})?$/.test(u) && !u.includes("..");
   const dnt = () => navigator.doNotTrack === "1" || window.doNotTrack === "1" || navigator.msDoNotTrack === "1" || navigator.globalPrivacyControl === true;
   const track = (kind, key) => { if (!dnt() && typeof signal === "function") signal(kind, key); };
+  // 「情報が違う」のあと：文章で詳しく知らせたい人のための、お問い合わせのページ（種類「情報の誤りの報告」と、このページを入れた状態）
+  const moreLink = () => {
+    const c = (C.contact || {})[document.documentElement.lang] || (C.contact || {})[LANG] || (C.contact || {}).en || Object.values(C.contact || {})[0];
+    if (!c || !T.w_more) return "";
+    const u = ROOT + c + "?type=error&from=" + encodeURIComponent(location.origin + location.pathname);
+    return `<p class="sk-fb-more"><a href="${esc(u)}">${esc(T.w_more)} →</a></p>`;
+  };
   // 検索の言葉の送り方は旅のサイトの検索（data/design/hotel-total-search.js）と同じ決まり：/<サイト>/req/s0|s1|s4/<言葉>（件数の区分 0・1〜3・4以上）。
   // 40字まで。メール・URL・6桁以上の数字・電話番号の形の言葉は送らない（Pi でも trip_signals.clean_term で外す）
   const unsafe = q => /@|https?:|www\.|\.(com|net|org|jp|io)\b|\d{6,}|\d{2,4}[-\s()]\d{2,4}[-\s]\d{3,4}|\+\d{6,}/.test(q.replace(/(\d)[\s-](?=\d)/g, "$1-"));
@@ -161,7 +168,7 @@ const SK_C = {"site": "furima-tools", "saved": {"ja": "saved.html"}, "calc": {"s
       const b = e.target.closest("button"); if (!b) return;
       if (b.dataset.v === "helpful") { track("helpful", k); fbDone(k); box.innerHTML = `<p class="sk-fb-t">${esc(T.thanks)}</p>`; }
       else if (b.dataset.v === "wrong") { box.querySelector(".sk-fb-w").hidden = false; b.disabled = true; }
-      else if (b.dataset.w) { track("wrong", k); track("wrong-" + b.dataset.w, k); fbDone(k); box.innerHTML = `<p class="sk-fb-t">${esc(T.thanks)}</p>`; }
+      else if (b.dataset.w) { track("wrong", k); track("wrong-" + b.dataset.w, k); fbDone(k); box.innerHTML = `<p class="sk-fb-t">${esc(T.thanks)}</p>` + moreLink(); }
     });
   });
 
@@ -253,7 +260,7 @@ const SK_C = {"site": "furima-tools", "saved": {"ja": "saved.html"}, "calc": {"s
     st = load();
     const xs = Object.values(st.items).sort((a, b) => b.at - a.at);
     R.classList.toggle("is-empty", !xs.length);
-    if (!xs.length) { list.innerHTML = `<p class="sk-empty">${esc(T.sv_empty)}</p>`; return; }
+    if (!xs.length) { list.innerHTML = `<li class="sk-empty">${esc(T.sv_empty)}</li>`; return; }
     list.innerHTML = xs.map(x => `<li data-k="${esc(x.k)}"><div class="sk-top"><span class="sk-kind">${esc(x.t === "calc" ? T.sv_calc : T.sv_page)}</span>`
       + `<a href="${esc(x.u ? ROOT + x.u : "#")}">${esc(x.n)}</a><button type="button" class="sk-del" data-act="del" aria-label="${esc(T.sv_del)}">×</button></div>`
       + (x.r ? `<p class="sk-r">${esc(x.r)}</p>` : "")
