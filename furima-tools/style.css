@@ -117,7 +117,7 @@ body{background:light-dark(#f7f6f4,#121314)}
 .lead b{color:var(--ink)}
 h1+.lead{margin-top:-2px}
 .crumb{display:flex;flex-wrap:wrap;gap:4px 0;font-size:13px;color:var(--sub);margin:18px 0 -10px}
-.crumb a{color:var(--sub);text-decoration:none}
+.crumb a{color:var(--sub);text-decoration:none;display:inline-flex;align-items:center;min-height:44px;min-width:48px}
 .crumb a:hover{color:var(--ac);text-decoration:underline}
 .crumb>*+*:before{content:"/";margin:0 8px;color:var(--line)}
 section>h2:first-child{margin-top:36px}
@@ -309,7 +309,7 @@ details.adv label{margin-top:4px}
 .warnbox{background:light-dark(#fff4e5,#3a2a12);border:1px solid light-dark(#f0b860,#8a6420);color:var(--ink);border-radius:10px;padding:10px 14px;font-size:14.5px;margin:8px 0 0}
 label.need input{border-color:light-dark(#e0a040,#c08a30);background:light-dark(#fffaf2,#2a2214)}
 .row small{font-size:14px;color:var(--ink2)}
-.hint .chip{margin-left:8px;vertical-align:middle;min-height:34px}
+.hint .chip{margin-left:8px;vertical-align:middle;min-height:44px}
 /* くらべる表 */
 table.cmp tbody th{white-space:normal;min-width:6.5em;color:var(--ink)}
 table.cmp td{font-size:14.5px}
@@ -419,6 +419,19 @@ h2,h3{word-break:auto-phrase}
 .outrow textarea.ttl{flex:1 1 auto;margin:0;min-height:0;resize:none;line-height:1.5}
 tr.grow th{background:var(--soft);font-size:13px;color:var(--ink2);text-align:left;padding:7px 12px;white-space:normal}
 .hint.warn{color:var(--warn);font-weight:600}   /* 手取り計算：300円より安い値段の一言（2026-12-31） */
+
+/* 2026-12-31 オーナー「もっとプロフェッショナルに」（docs/STYLE.md 5）：色の付いた角丸のアイコンのタイルをやめ、線のアイコンを文字の色で。角丸と色の面を控えめに */
+.door,.tiles a,.items a,.card,.pb,.mlist li,.flow li,.kv>div,.srcs li,.ck,.checks-ul li{border-radius:6px}
+.door .di{background:none;border-radius:0;width:28px;height:28px;color:var(--ink2,#444)}
+.ihead .ic{background:none;border-radius:0;padding:0;width:40px;height:40px;color:var(--ink2,#444)}
+.tiles .ic,.items .ic{color:var(--ink2,#444)}
+.flow li:before{background:none;border:1px solid var(--line);color:var(--ink2,#444)}
+.tip,.even-note,.warnbox{border-radius:4px}
+.door:hover{box-shadow:none}
+.door .dt b{font-weight:700}
+/* 手数料・送料の最終確認日と変わった記録（build_furima.fee_history） */
+.fh h3{font-size:15px;margin:.8em 0 .3em}.fh-d{list-style:none;padding:0;margin:0}.fh-d li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 10px;border-bottom:1px solid var(--line,#ddd);padding:8px 0;font-size:14px}
+.fh-d b{font-weight:600}.fh-l{padding-left:1.2em}.fh-l li{margin:.3em 0}.fh .note a,.fh-top a{display:inline;padding-block:14px}
 
 /* scripts/area_guide.py・trip_chrome.py の icon_css() が作る */
 :where(.icm){display:inline-block;width:20px;height:20px}
@@ -536,7 +549,7 @@ tr.grow th{background:var(--soft);font-size:13px;color:var(--ink2);text-align:le
 .sk-res a small{display:block;color:var(--sub,#666);font-size:12px;margin-top:1px}
 .sk-res a:hover,.sk-res a.cur{background:var(--soft,#f2f2f2)}
 .sk-none{margin:0;padding:10px;font-size:14px}.sk-none small{display:block;color:var(--sub,#666);margin-top:4px;font-size:12px}
-.sk-savedlink{flex:none;font-size:13px;font-weight:600;color:var(--sub,#555);text-decoration:none;white-space:nowrap;padding:6px 2px}
+.sk-savedlink{display:inline-flex;align-items:center;gap:5px;flex:none;font-size:13px;font-weight:600;color:var(--sub,#555);text-decoration:none;white-space:nowrap;padding:6px 2px}
 .sk-savedlink:hover{color:var(--ac,#333)}
 .sk-act{margin:10px 0 4px}
 .sk-sv,.sk-calc{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;border:1px solid var(--line,#ccc);background:var(--card,#fff);color:var(--ink,#222);cursor:pointer}
