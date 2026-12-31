@@ -12,7 +12,7 @@ const SK_C = {"site": "furima-tools", "saved": {"ja": "saved.html"}, "calc": {"s
   const SCRIPT = document.currentScript;
   const ROOT = SCRIPT ? new URL(".", SCRIPT.src).href : new URL("./", location.href).href;
   const LANG = (document.documentElement.lang || "ja").split("-")[0];
-  const T = SK_T[LANG] || SK_T.ja || SK_T[Object.keys(SK_T)[0]];
+  const T = SK_T[document.documentElement.lang] || SK_T[LANG] || SK_T.ja || SK_T[Object.keys(SK_T)[0]];   // zh-Hant・zh-Hans は字体ごとの組
   const C = SK_C;
   const SITE = C.site;
   const KEY = "sk_saved_v1_" + SITE, KF = "sk_fb_v1_" + SITE, MAXI = 300;
