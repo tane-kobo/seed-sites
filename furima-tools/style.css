@@ -646,6 +646,11 @@ tr.grow th{background:var(--soft);font-size:13px;color:var(--ink2);text-align:le
 .cf-main .cf-actions a.cf-sub,.cf-main .cf-actions a.cf-sub:visited{color:var(--ink);text-decoration:none}
 .cf-privacy li a,.cf-mailrow a{display:inline-flex;align-items:center;min-height:44px}
 
+/* 写真が読めないとき（data/design/photo-fallback.js。scripts/build_pages.py が全サイトの style.css に足す）
+   壊れた画像の枠に代替テキストが字として出ないように（読み上げには今までどおり届く）。代わりの絵に替わった画像は切り抜きで全体を埋める */
+img{color:transparent}
+img.pfb{object-fit:cover;filter:none;background:none}
+
 /* 押す所は44px以上・薄すぎる文字をなくす（docs/PRINCIPLES.md 6a。全サイト共通。build_pages.py が style.css の最後に足す。
    tools/ux_check.py が測る）。見た目の大きさは変えず、押せる範囲だけを広げるものは padding と負の margin で */
 .chip,.xchip,button.chip,a.chip{min-height:44px}
